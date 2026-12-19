@@ -9,6 +9,8 @@ tags:
   - electric blanket
   - winter heating
 draft: true
+manualOrigin: true
+automationBuffer: false
 noindex: false
 contentProfile: buying-guide
 topicId: heating-mats

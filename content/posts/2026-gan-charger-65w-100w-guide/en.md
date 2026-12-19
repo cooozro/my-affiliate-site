@@ -8,7 +8,9 @@ tags:
   - usb pd
   - travel tech
   - charging guide
-draft: false
+draft: true
+manualOrigin: true
+automationBuffer: false
 noindex: false
 contentProfile: buying-guide
 topicId: usb-c-chargers

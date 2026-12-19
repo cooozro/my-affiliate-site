@@ -9,6 +9,8 @@ tags:
   - 여행 테크
   - 충전 가이드
 draft: true
+manualOrigin: true
+automationBuffer: false
 noindex: false
 contentProfile: buying-guide
 topicId: usb-c-chargers

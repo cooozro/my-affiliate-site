@@ -8,7 +8,9 @@ tags:
   - 전기요
   - 전기장판
   - 겨울 난방
-draft: false
+draft: true
+manualOrigin: true
+automationBuffer: false
 noindex: false
 contentProfile: buying-guide
 topicId: heating-mats
