@@ -1,6 +1,6 @@
 ---
 title: 'GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy'
-description: 'Compare four GaN USB-C chargers by their port-sharing tables, USB PD cable rules, and laptop wattage needs before your next trip.'
+description: 'Compare four GaN USB-C chargers from Baseus, UGREEN, and Anker on AliExpress by price, ports, buyer rating, and USB PD cable rules.'
 date: '2026-12-19'
 tags:
   - gan charger
@@ -27,8 +27,10 @@ coverImageAssetId: '5208826'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/top-view-of-cables-and-chargers-on-table-5208826/
 publishedAt: '2026-12-19T10:35:00.000Z'
-updatedAt: '2026-12-19T10:35:00.000Z'
+updatedAt: '2026-12-19T14:50:00.000Z'
 ---
+
+> **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 19 December 2026, and they change often. Product order and comparison criteria are based on listed output, port layout, price, and buyer signals — not on commission rates.
 
 ## The wattage on the box is a one-cable number
 
@@ -47,7 +49,7 @@ Device demand sets a realistic ceiling, too. Apple's published guidance for its 
 | 14-inch MacBook Pro | 67W to 96W adapters recommended by Apple | 100W charger if you want room to spare |
 | 16-inch MacBook Pro (2021 or later) | 140W for fast charging | None of the 65–100W chargers here will fast charge it |
 
-The practical rule: buy for the laptop tier you own, then check the multi-port table so the laptop keeps enough watts while the rest of the kit is charging. For a phone-and-earbuds traveller a 65W charger is already overkill; for a 16-inch laptop none of the chargers below is enough.
+The practical rule: buy for the laptop tier you own, then check the port list and the multi-port behaviour so the laptop keeps enough watts while the rest of the kit is charging. A phone-and-earbuds traveller will rarely ask for more than 20–30W from a wall charger; for a 16-inch laptop none of the chargers below is enough.
 
 ## The cable sets the ceiling: 60W, 100W, or 240W
 
@@ -55,114 +57,131 @@ Chargers and laptops usually get the blame, but the cable is often the bottlenec
 
 That matters in two directions. If you buy a 100W charger but plug in a cheap 60W (3A) cable, the charger sees no 5A e-marker and limits the port to 3A — about 60W — no matter what the box says. Conversely, a 100W-rated cable is backward compatible with 20W phones and 30W tablets. The same logic applies to "65W" laptop charging: 60W is the top of the standard 3A range, so pushing past it to a 65W-class laptop over USB-C needs an e-marker cable. Look for "5A", "E-Marker", "100W" or "240W" printed on the cable or its listing.
 
-The charger makers know this. Anker's 100W product page ends with the reminder to use an E-Marker cable for optimal 100W charging, and Apple's fast-charge combinations for the 14-inch MacBook Pro specify a USB-C charge cable or MagSafe 3 cable, not an unrated cable from a drawer.
+The charger makers know this. The Anker Prime listing in this guide prints the reminder on its own product image: "For optimal 100W charging, use an E-Marker cable." Apple's fast-charge combinations for the 14-inch MacBook Pro likewise specify a USB-C charge cable or MagSafe 3 cable, not an unrated cable from a drawer.
 
-## Port-sharing tables, the part most listings hide
+## What the four AliExpress listings actually publish
 
-I compared the published specifications of four GaN chargers sold by Baseus, Anker and UGREEN. Where a manufacturer does not publish a multi-port split, I say so and cite the independent source.
+I checked four GaN USB-C chargers sold on AliExpress by Baseus, UGREEN, and Anker and pulled their listing data on 19 December 2026: title, current USD price, original price, discount, buyer rating, order volume, store name, and official listing images. The table below uses those values. Specifications are the ones the listing title or listing images state; where a listing does not publish a per-port wattage split, this guide does not invent one.
 
-| Charger | Ports | Single port | Two ports | Three or more ports | Size / weight |
-| --- | --- | --- | --- | --- | --- |
-| Baseus PicoGo AE11 67W | 2× USB-C, 1× USB-A | 67W (either USB-C), 33W (USB-A) | C1+C2: 45W+20W; C+A: 45W+18W | Split falls to roughly 45W + 18W + 4W per one published spec database; a retail review lists 45W + 7.5W + 7.5W | 36.8 × 33.2 × 52.9 mm, 118 g |
-| Anker 735 Charger (Nano II 65W, A2667) | 2× USB-C, 1× USB-A | 65W (C1 or C2), 22.5W (USB-A) | C1+C2: 45W+20W; C1+A: 40W+22.5W; C2+A: 12W+12W | C1 40W + C2 12W + USB-A 12W | 38.26 × 29.12 × 66.10 mm |
-| UGREEN Nexode 100W 4-Port (SKU 40737/40749) | 3× USB-C, 1× USB-A | C1/C2: 100W; C3: 22.5W; USB-A: 22.5W | C1+C2: 65W+30W (published review) | Three ports: 45W + 30W + 22.5W; with all four connected the laptop port holds about 45W (published review) | 69 × 69 × 33 mm, 245 g |
-| Anker Prime Charger 100W (3 Ports, GaN, A2688) | 2× USB-C, 1× USB-A | 100W (C1 or C2), 22.5W (USB-A) | 100W total across two ports | 89W total across three ports | 43.5 × 29 × 67.8 mm, 170 g |
+| Charger | Ports shown on listing | Output stated | Features stated on listing | Price (USD) | Rating | Orders | Store |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Baseus Mini 100W Fast Charger | 1× USB-C | 100W (image: "PD 100W Laptop Charging — One Port, Full Speed") | GaN; 9-point safety-protection list; cooling-foil and aerogel claims | $34.41 (list $68.73, −49%) | 96.3% | 15,271 | BASEUS Official Store |
+| Baseus 67W GaN Charger Mini | 2× USB-C + 1× USB-A | 67W | GaN; 3-port body; "60% smaller" claim | $43.41 (list $91.78, −52%) | 97.4% | 945 | BASEUS Official Store |
+| UGREEN Nexode Air 65W GaN Charger | 2× USB-C | 65W single port (image: "Single Port 65W Max") | PD3.2, AVS, PPS; Ultra-Mini; foldable plug; 74×74×29 mm | $53.70 (list $67.12, −20%) | 95.0% | 95 | Ugreen Official Store |
+| Anker Prime GaN Charger 100W 3 Ports | 2× USB-C + 1× USB-A | 100W (image: "Each USB-C Port Delivers a Full 100W of Power") | GaN; PD; ActiveShield 2.0; foldable plug; model A2688 on label | $70.79 (list $117.98, −39%) | No rating listed yet | 17 | SONICEDGE Store |
 
-Read the table from left to right: a charger's single-port headline is almost never what a laptop receives in a three-device setup. The 67W and 65W models drop the laptop port to roughly 40–45W when everything is connected. The UGREEN 100W holds a laptop at about 45W even with four devices attached, while the compact Anker Prime 100W keeps 89W total across three ports — Anker does not publish the per-port split for that case.
+Prices and discounts are the USD values AliExpress showed for each listing on 19 December 2026; the "list" price is the original price displayed on the listing, not a price tracked over time. Order counts are the order-volume figure AliExpress returns for each listing at the same moment, and the rating is the listing's positive-feedback percentage. None of the four listings displayed a per-port wattage table in its title or product images, so the only multi-port output you can plan around is the total the listing states. For the two multi-port 65–67W chargers and the 100W Anker, confirm the split on the listing page before you buy.
 
-### 1. Baseus PicoGo AE11 67W — the pocket pick
+Read the table with that gap in mind. A 65W or 67W headline is shared across the two or three ports once more than one cable is plugged in, so a laptop port does not keep the full number while a phone is charging. The Baseus Mini 100W has a single USB-C port, which makes its 100W a single-device figure by design. The Anker Prime pairs two USB-C ports and one USB-A port with a 100W headline; its listing image says each USB-C port delivers a full 100W, but the listing does not show what remains for the second and third device when all three are connected.
 
-The PicoGo AE11 is one of the smallest 67W GaN chargers on the market, Baseus says: 36.8 × 33.2 × 52.9 mm and 118 g, with two USB-C ports and one USB-A port. It is listed at $29.99 on Baseus's own site (regular $39.99) and supports PD 3.0, QC 4.0 and PPS, with a foldable plug (the US version) and TÜV Rheinland certification. Baseus pairs that with its BCT 2.0 thermal design and graphene cooling layers.
+### 1. Baseus Mini 100W Fast Charger — the single-port price leader
 
-**Strengths:** It is small and light enough to leave in a carry-on pouch, and either USB-C port can deliver the full 67W to one device, which is rare at this size. PPS is listed, so it can serve a Galaxy phone that uses the PPS protocol. For a laptop and one phone, the split is 45W + 20W between the two USB-C ports — enough to keep a 13–14 inch laptop charging steadily while the phone takes the rest. Adding earbuds on the third port pushes the two smaller ports into slow trickle territory.
+<figure class="aipick-figure"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sf40de7acf854433fa5f07b1ae9118cd62.jpg" alt="Baseus Mini 100W GaN charger with a single USB-C port — official AliExpress product image" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>Baseus Mini 100W Fast Charger — official product image from the AliExpress listing (BASEUS Official Store).</figcaption></figure>
 
-**Weaknesses:** All three ports together are a cramped fit. TinkerVault's specification database lists a three-port split of roughly 45W + 18W + 4W, and a retail review lists 45W + 7.5W + 7.5W; either way the third device drops to a slow trickle. TinkerVault also cites a third-party thermal test that recorded surface temperatures up to 88°C at full load — an outlier that this guide did not reproduce, but worth knowing if you routinely run a charger flat out in a closed bag. The USB-A port tops out at 33W per manufacturer data, so it is not a laptop port.
+**Listing title:** "【New Sale】Baseus Mini 100W Fast Charger USB C Charger Quick Charging For iPhone 17 16 15 Pro Max iPad Xiaomi Fast Charger GaN" — BASEUS Official Store · $34.41 (list $68.73, 49% off) · 96.3% buyer rating · 15,271 orders · checked on AliExpress, 19 December 2026.
 
-**Analysis takeaway:** The best value here is the single-port 67W in a tiny body for about $30. Buy it for a phone, a tablet and a smaller laptop; do not count on three full-speed devices at once.
+The Baseus Mini 100W has the highest order volume in this comparison by a wide margin: AliExpress showed 15,271 orders and a 96.3% positive-feedback rate at $34.41, down from a listed $68.73. It is a GaN USB-C charger with one USB-C port. The listing image describes it as "PD 100W Laptop Charging — One Port, Full Speed", so its 100W is a single-device figure and there is no port-sharing table to read. The listing also shows a nine-point safety-protection list (short-circuit, electrostatic, overcurrent, low-leakage-current, voltage-stabilization, lightning-surge, overload and overvoltage protection, plus a flame-retardant shell) and cooling claims: a 520 mm² cooling foil, aerogel insulation, temperature monitoring 1,000 times per second, and a "10°C cooler" claim. Those are the seller's stated figures, not independent lab results.
 
-**Where to check:** [Baseus PicoGo charging lineup](https://www.baseus.com/pages/picogo-charging-lineup) (official brand page; list price $29.99 when checked on 19 December 2026).
+**Strengths:** It is the cheapest of the four at $34.41 and has the strongest buyer track record here, with more than sixteen times the order volume of the next listing. A single USB-C port at 100W covers a 13–14 inch ultrabook or a 14-inch MacBook Pro at Apple's recommended adapter tier without any multi-port compromise. The compact GaN body is shown fitted for travel, a workspace, and a bedside outlet in the listing photos.
 
-### 2. Anker 735 Charger (Nano II 65W, A2667) — the known quantity
+**Weaknesses:** One port is the whole story — you cannot charge a phone and earbuds together without adding a hub or a second charger, and a phone-and-earbuds traveller pays for 100W that the phone will never request. The listing title does not state the plug type, included cable, or warranty terms, so check the SKU options and box contents before ordering. The 100W figure applies to one device only; if you routinely charge two or three devices at once, a single-port charger is the wrong shape.
 
-Anker's 735 is the older, fixed-split design that made the "three-port 65W brick" shape familiar. Anker lists two USB-C ports at 65W max each when used alone, a 22.5W USB-A port, and exact splits for every combination: 45W + 20W (C1+C2), 40W + 22.5W (C1+A), 12W + 12W (C2+A), and 40W + 12W + 12W with three devices connected. The body is 38.26 × 29.12 × 66.10 mm and it accepts 100–240V at 1.8A. Anker states conformity with IEC 62368-1, the safety standard for audio/video and IT equipment. It is sold at different regional prices; the UK store listed £34.99 when checked, while the US brand store showed it sold out.
+**Analysis takeaway:** The value pick when your kit is one laptop and one cable. The high order count and 96.3% rating give it the best buyer evidence in this group; the trade-off is that it cannot share its 100W at all.
 
-**Strengths:** The split table is unusually transparent, the charger is compact, and PPS is on the supported list. Two devices — a laptop and a phone — work exactly as most people expect. Anker's newer A2668 version (sold as the 735 Charger 65W, 3 ports, GaN) keeps the same body size while adding PowerIQ 4.0 dynamic power distribution, ActiveShield 2.0 temperature monitoring and a 24-month warranty, so look for the A2668 if both are on the shelf.
+<p><a href="https://s.click.aliexpress.com/e/_c4eObfSV" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Baseus Mini 100W Fast Charger on AliExpress →</strong></a></p>
 
-**Weaknesses:** This generation uses a fixed split rather than dynamic allocation. With three cables connected, the laptop port drops to 40W and the other two get 12W each, which is fine for earbuds and a watch but slow for a tablet. The A2667 carries an 18-month warranty according to Anker, and no cable is included. Anker's own US page marks the A2667 sold out, so availability now depends on regional stores and retailers.
+### 2. Baseus 67W GaN Charger Mini — three ports at 67W
 
-**Analysis takeaway:** A predictable 65W charger for one laptop plus one phone, with the most clearly documented power splits in this group. If you often fill all three ports, the A2667 is the wrong half of the 735 family.
+<figure class="aipick-figure"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S2beaca183abd46cfb045181fd1adbf63Z.jpg" alt="Baseus 67W GaN Charger Mini with two USB-C ports and one USB-A port — official AliExpress product image" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>Baseus 67W GaN Charger Mini — official product image from the AliExpress listing (BASEUS Official Store).</figcaption></figure>
 
-**Where to check:** [Anker 735 Charger (Nano II 65W) product page](https://www.anker.com/products/a2667) (official brand page; availability and regional price vary).
+**Listing title:** "Baseus 67W GaN Charger Mini USB C Fast Charger Quick Charging Phone Charger For iPhone 17 16 Portable Travel Charger For Laptops" — BASEUS Official Store · $43.41 (list $91.78, 52% off) · 97.4% buyer rating · 945 orders · checked on AliExpress, 19 December 2026.
 
-### 3. UGREEN Nexode 100W 4-Port — one outlet for four devices
+The Baseus 67W GaN Charger Mini is the three-port option in this group: its listing images show two USB-C ports (USB-C1 and USB-C2) and one USB-A port in a body Baseus says is 60% smaller than its original 67W charger. The listing's fast-charging image gives 30-minute examples of 42% for a MacBook Air (M14), 40% for a ThinkPad X1 Carbon Aura AI 2025, and 44% for a Dell Inspiron 14 Plus 7440. It also shows Navitas GaNFast branding and seller claims of 3× faster charging, 40% lower temperature, up to 50% smaller size, and 2,000 temperature checks per second, plus thermal conductive graphene, a BCT triple-loop cooling system, and TÜV Rheinland certified safety. All of those are the listing's claims. The listing does not publish a per-port split for charging two or three devices at once.
 
-The Nexode 100W is the largest charger here: 69 × 69 × 33 mm and 245 g, with three USB-C ports and one USB-A port. Its official specification lists USB-C1 and USB-C2 at up to 100W each (20V/5A, PPS 3.3–21V/5A), USB-C3 at 22.5W and USB-A at 22.5W, with PD 3.0/2.0, QC 4.0+, PPS and a UL94-V0 flame-rated polycarbonate shell. The EU store listed it at €39.99, reduced from €49.99.
+**Strengths:** Three ports at $43.41 — $9 more than the single-port Baseus — cover a laptop, a phone, and earbuds from one outlet. Its 97.4% buyer rating is the highest of the four listings, with 945 orders behind it. The compact mini body suits a travel bag, and the 67W headline sits close to the 65W class Apple recommends for MacBook Air and 13–14 inch ultrabooks when used with one device.
 
-**Strengths:** Two ports can each deliver 100W on their own, and the four-port layout lets a laptop, tablet, phone and earbuds share one hotel outlet. UGREEN's published single-port ratings and a 2026 independent review agree that the first two USB-C ports keep 100W alone and split 65W + 30W when used together. PPS is listed, and the foldable plug helps in a travel bag.
+**Weaknesses:** The 67W total is shared once more than one port is busy, and the listing gives no per-port numbers; treat the laptop's share as below 67W whenever a phone is also connected. The USB-A port is for phones, earbuds, and accessories rather than a laptop's USB-C input. The 30-minute charging percentages and cooling figures are seller claims, not independent tests, and the listing title does not state the included contents or warranty.
 
-**Weaknesses:** It is the heaviest and bulkiest of the four, and the square body can crowd a neighbouring socket on a power strip. With three ports busy the published split is 45W + 30W + 22.5W, and with all four connected the laptop port falls to about 45W — enough for a 14-inch ultrabook, but noticeably slower than a single-port charge. No USB-C cable is included.
+**Analysis takeaway:** The balanced pick for laptop plus phone plus earbuds. It keeps the price low and the buyer rating high, but you accept an unpublished port split that you should confirm on the listing before relying on it.
 
-**Analysis takeaway:** The right choice for two people sharing one outlet, or one traveller with a laptop, tablet, phone and earbuds. Accept the weight and the 45W laptop share when everything is connected.
+<p><a href="https://s.click.aliexpress.com/e/_c4WWPkT3" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Baseus 67W GaN Charger Mini on AliExpress →</strong></a></p>
 
-**Where to check:** [UGREEN Nexode 100W USB-C GaN Charger, 4 Ports](https://eu.ugreen.com/products/ugreen-nexode-100w-usb-c-wall-charger) (official EU store page; listed at €39.99 when checked).
+### 3. UGREEN Nexode Air 65W GaN Charger — two USB-C ports in an ultra-mini body
 
-### 4. Anker Prime Charger 100W (3 Ports, GaN, A2688) — compact 100W
+<figure class="aipick-figure"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sc02bb500921c415bbdfa95f7afc02ebc3.jpg" alt="UGREEN Nexode Air 65W GaN charger with two USB-C ports and foldable plug — official AliExpress product image" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>UGREEN Nexode Air 65W GaN Charger — official product image from the AliExpress listing (Ugreen Official Store).</figcaption></figure>
 
-Anker's current Prime 100W three-port charger is the smallest 100W model in this comparison: 43.5 × 29 × 67.8 mm and 170 g, with two USB-C ports and one USB-A port. Anker's official specifications list USB-C1/C2 single-port output at 100W max (20V/5A), 100W max across two ports, and 89W max across all three, alongside PPS and PowerIQ 4.0. It uses ActiveShield 2.0, which Anker says monitors temperature about three million times a day.
+**Listing title:** "【Ultra Mini】UGREEN Nexode Air 65W GaN Charger PD3.2 AVS PPS For iPhone 18 17 ProMax Samsung S26 Ultra iPad Tablet Macbook Laptop" — Ugreen Official Store · $53.70 (list $67.12, 20% off) · 95.0% buyer rating · 95 orders · checked on AliExpress, 19 December 2026.
 
-**Strengths:** It nearly matches a 65W charger in footprint while holding 100W on one port and 100W across two. That makes it a strong "one charger for everything" option for a 14-inch laptop and phone. Anker's own notes explicitly tell owners to use an E-Marker cable for optimal 100W charging and to use the top USB-C port for the laptop when both USB-C ports are occupied.
+The UGREEN Nexode Air 65W is the ultra-mini pick here: the listing images give dimensions of 74×74×29 mm, a 90° foldable plug, and a claim of 64% smaller than traditional models using "Airpyra stacked tech". It has two USB-C ports and no USB-A port. The title lists PD3.2, AVS, and PPS, which makes it the only one of the four listings that names PPS in its title. The listing's product images say "Single Port 65W Max Fast Charging" and show 30-minute examples of about 68% for an iPhone 17 Pro Max and about 51% for a MacBook Air M4, plus Thermal Guard temperature monitoring 200 times per second. Those are seller figures, and the listing does not publish a two-port wattage split.
 
-**Weaknesses:** Three devices cut the total to 89W, so the laptop share shrinks again once a third cable appears. Anker's US product page showed it sold out with a pre-order note when checked on 19 December 2026, and the listing cautioned that macOS 15 and Windows 23H2 or later are recommended for full compatibility. The price is not fixed across regions.
+**Strengths:** Two USB-C ports in a foldable 74×74×29 mm body, sold directly by the Ugreen Official Store. PD3.2, AVS, and PPS are all stated in the listing title; PPS is the protocol Samsung Galaxy phones use for Super Fast Charging, so this is the listing with the clearest stated PPS support in this group. The 95.0% buyer rating is solid, and the single-port 65W output fits MacBook Air-class laptops.
 
-**Analysis takeaway:** The pick when you want 100W and the smallest possible bag footprint, mostly for one or two devices. If you routinely need four ports, the larger UGREEN is the better fit.
+**Weaknesses:** At $53.70 it costs more than the 67W three-port Baseus, and its 20% discount is the smallest of the four listings. Its track record is thin — 95 orders and a 95.0% rating — compared with the two Baseus listings. There is no USB-A port, and with two USB-C devices connected the listing gives no split number, so check the listing page before assuming a laptop keeps 65W while a phone is attached.
 
-**Where to check:** [Anker Prime Charger (100W, 3 Ports, GaN), A2688](https://www.anker.com/products/a2688-anker-prime-charger-100w-3-ports-gan) (official brand page; showed sold out with a pre-order note on 19 December 2026).
+**Analysis takeaway:** The pick for someone who wants an ultra-mini foldable 65W body, two USB-C ports, and a listing that names PD3.2, AVS, and PPS. Accept the higher price and the lighter buyer history.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4X4K5Bn" target="_blank" rel="sponsored nofollow noopener"><strong>Check the UGREEN Nexode Air 65W GaN Charger on AliExpress →</strong></a></p>
+
+### 4. Anker Prime GaN Charger 100W 3 Ports — 100W on USB-C, thin buyer history
+
+<figure class="aipick-figure"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb0e800999edd48959822a3ae0acde30cf.jpg" alt="Anker Prime GaN Charger 100W 3 Ports with two USB-C and one USB-A port — official AliExpress product image" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>Anker Prime GaN Charger 100W 3 Ports — official product image from the AliExpress listing (SONICEDGE Store).</figcaption></figure>
+
+**Listing title:** "Anker Prime GaN Charger 100W 3 Ports USB C PD Fast Charger Multi Port Wall Power Adapter for Laptops IPhone Samsung Smartphones" — SONICEDGE Store · $70.79 (list $117.98, 39% off) · no buyer rating listed yet · 17 orders · checked on AliExpress, 19 December 2026.
+
+The Anker Prime is the only 100W multi-port charger in this comparison. Its listing images show two USB-C ports and one USB-A port, with the text "Each USB-C Port Delivers a Full 100W of Power" and a label printed "Anker Prime Charger (100W, 3 Ports, GaN), Model: A2688". The listing also claims the body is 52% smaller than an original 96W single-port charger, shows an ActiveShield 2.0 temperature-monitoring claim of 3,000,000 checks per day (about 35 per second), a foldable plug, thicker prongs, and a 30-minute, 50% charge example for a 14-inch MacBook Pro (M3 Pro) described as internal lab testing. Its own image adds the reminder to use an E-Marker cable for optimal 100W charging. The listing does not show a per-port split when two or three devices are connected.
+
+**Strengths:** Two USB-C ports rated at up to 100W each according to the listing, plus a USB-A port, in a compact foldable body. ActiveShield 2.0 and the foldable-plug design are stated on the listing, and it is the obvious pick when a 14-inch MacBook Pro or another 100W ultrabook needs the full 100W single-port figure. The 39% discount takes $47.19 off the displayed list price.
+
+**Weaknesses:** It is the most expensive charger here at $70.79, and it is sold by SONICEDGE Store, a third-party store rather than Anker's own store, so check the seller's warranty, return policy, and authenticity before ordering. Buyer evidence is the thinnest of the four: 17 orders and no rating listed yet. The 100W headline does not tell you what the second and third ports get when all three are busy, and the 50%-in-30-minutes figure is the seller's internal lab claim.
+
+**Analysis takeaway:** The choice when you need 100W on a USB-C port and three ports in one compact block. The price and thin buyer history mean it makes most sense for a 14-inch MacBook Pro or 100W ultrabook owner who values the single-port ceiling over the stronger track record of the Baseus listings.
+
+<p><a href="https://s.click.aliexpress.com/e/_c40JiPbn" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Anker Prime GaN Charger 100W 3 Ports on AliExpress →</strong></a></p>
 
 ## Pick by travel kit, not by wattage
 
 | What you are charging | First look | Why |
 | --- | --- | --- |
-| Phone + earbuds only | Baseus PicoGo AE11 67W | Small, light, 67W single port, about $30 |
-| 13–14 inch laptop + phone | Anker 735 (A2667/A2668) or PicoGo AE11 | 45W + 20W split keeps both moving |
-| 14-inch MacBook Pro + phone | UGREEN Nexode 100W | 65W laptop + 30W phone on two USB-C ports |
-| Laptop + tablet + phone + earbuds | UGREEN Nexode 100W 4-Port | Four ports; expect about 45W for the laptop |
-| Compact 100W for one laptop and a phone | Anker Prime Charger 100W (A2688) | 100W on one or two ports in 170 g |
+| One laptop, one cable, lowest price | Baseus Mini 100W Fast Charger | Single USB-C port at 100W for $34.41, the lowest price and largest order volume here |
+| Laptop + phone + earbuds | Baseus 67W GaN Charger Mini | 2× USB-C + 1× USB-A at $43.41, with the highest buyer rating (97.4%) |
+| iPhone/iPad/MacBook Air kit with a Galaxy phone | UGREEN Nexode Air 65W GaN Charger | Two USB-C ports, PD3.2, AVS, and PPS named in the title, in a 74×74×29 mm foldable body |
+| 14-inch MacBook Pro or 100W ultrabook plus two more devices | Anker Prime GaN Charger 100W 3 Ports | Two USB-C ports and a USB-A port at 100W, with ActiveShield 2.0 and a foldable plug |
 | 16-inch MacBook Pro | None of these four | Apple lists a 140W adapter and MagSafe 3 or a 240W cable for fast charging |
-| Galaxy phone wanting 45W Super Fast Charging 2.0 | Check PPS support on the exact model | UGREEN's 65W model states it does not support 45W Super Fast Charge 2.0 |
+| Galaxy phone wanting 45W Super Fast Charging 2.0 | Check PPS support on the exact listing | The UGREEN listing names PPS; the other three titles do not state it |
 
-Regional plugs matter as much as wattage. All four chargers accept 100–240V, but a foldable US flat-pin plug will not fit a UK or EU wall socket without an adapter; buy the regional version of the model or pack a plug adapter. A travel adapter rated for low power can also become a weak point in the chain.
+Regional plugs matter as much as wattage. A foldable US flat-pin plug will not fit a UK or EU wall socket without an adapter; on AliExpress, the plug type and bundle are often separate SKU options on the same listing, so choose the regional option or pack a plug adapter. A travel adapter rated for low power can also become a weak point in the chain.
 
 ## Pre-purchase checklist
 
 1. **Check the adapter your laptop came with.** Apple's published recommendations run from 30–70W for MacBook Air to 67–96W for the 14-inch Pro and 140W for the 16-inch Pro. Write that number down before shopping.
-2. **Read the port-sharing table for the exact combination you will use.** "65W" should be read as "65W for one device only" unless the specification says otherwise.
-3. **Decide whether you need PPS.** Galaxy phones use PPS for their fastest charging steps; PPS is listed on most GaN chargers, but some 65W models still cap Galaxy charging at slower rates.
-4. **Confirm your USB-C cable is rated for the wattage.** Anything above 60W over USB-C needs a 5A e-marker cable; look for 5A, E-Marker, 100W or 240W markings.
-5. **Check the safety marks and input range for your market.** Look for IEC 62368-1 conformity, or the local mark such as TÜV, UL, CE, PSE or KC, and confirm the charger accepts 100–240V if you travel.
-6. **Match the plug to your destination.** A US foldable plug needs an adapter in EU or UK outlets unless you buy the regional version.
-7. **Check stock and warranty terms in your region.** The same model number can carry a different warranty length or be sold out on one brand store while available elsewhere.
+2. **Read the port list and any port-sharing table for the exact combination you will use.** "65W", "67W", and "100W" should be read as single-device figures unless the listing states otherwise; this guide's four listings do not publish a per-port split.
+3. **Decide whether you need PPS.** Galaxy phones use PPS for their fastest charging steps; in this group the UGREEN listing names PPS in its title, while the other three do not, so check the listing text on the exact model.
+4. **Confirm your USB-C cable is rated for the wattage.** Anything above 60W over USB-C needs a 5A e-marker cable; look for 5A, E-Marker, 100W or 240W markings. The Anker Prime listing prints the same reminder.
+5. **Check the safety marks and input range for your market.** Look for IEC 62368-1 conformity, or the local mark such as TÜV, UL, CE, PSE or KC, and confirm the charger accepts 100–240V if you travel. The Baseus Mini 100W listing shows a nine-point protection list and the Baseus 67W listing shows TÜV Rheinland certified safety; treat those as seller statements.
+6. **Match the plug to your destination and check the SKU.** A US foldable plug needs an adapter in EU or UK outlets unless you buy the regional version; on AliExpress the plug or cable bundle is often a selectable option.
+7. **Read the price, rating, and seller before paying.** Prices and discounts on these listings changed with promotions; the Anker listing is sold by SONICEDGE Store rather than Anker's own store, and showed no buyer rating yet, so review the seller's return policy.
 
 ## FAQ
 
 ### Is a 100W charger safe for a phone that only needs 20W?
 
-Yes. USB Power Delivery negotiates the voltage and current; a phone that only asks for 20W will receive 20W, and the charger keeps the rest available for other devices or unused. The charger does not push its maximum into a small device. The parts to confirm are a compliant charger with the right safety marks and a cable in good condition. A cheap, damaged or uncertified cable is a bigger risk than a higher-wattage charger from a known brand.
+Yes. USB Power Delivery negotiates the voltage and current; a phone that only asks for 20W will receive 20W, and the charger keeps the rest available for other devices or unused. The charger does not push its maximum into a small device. The parts to confirm are a compliant charger with the right safety marks and a cable in good condition. A cheap, damaged or uncertified cable is a bigger risk than a higher-wattage charger from a known brand. In this guide the Baseus Mini 100W is the clearest example: its single USB-C port can deliver up to 100W, but a phone will take only what it asks for.
 
 ### Why does my 100W charger charge my laptop at only 60W?
 
-Two common reasons. First, many multi-port chargers divide their total across ports, so when a phone is connected the laptop port drops to 45W, 65W or similar. Second, the cable may be a 3A, 60W-rated cable without an e-marker chip; the charger then assumes a 60W limit. Check both the specification's port-sharing table and the marking on your cable (5A, E-Marker, 100W or 240W) before blaming the charger.
+Two common reasons. First, many multi-port chargers divide their total across ports, so when a phone is connected the laptop port drops to 45W, 65W or similar. Second, the cable may be a 3A, 60W-rated cable without an e-marker chip; the charger then assumes a 60W limit. Check both the listing's port-sharing information and the marking on your cable (5A, E-Marker, 100W or 240W) before blaming the charger. None of the four AliExpress listings in this guide showed a per-port split table, so with the Baseus 67W, the UGREEN Nexode Air 65W, and the Anker Prime 100W, confirm the split on the listing page first.
 
 ### Do I need a special cable for 65W or 100W laptop charging?
 
-For anything above 60W over USB-C, yes: you need a 5A cable with an e-marker chip, which USB-C standards list as supporting up to 100W at 20V. A standard 3A cable is limited to about 60W. Many chargers do not include a cable in the box, so budget for one with 5A, E-Marker or 100W/240W marking. It will also work fine for 20W phones and 30W tablets.
+For anything above 60W over USB-C, yes: you need a 5A cable with an e-marker chip, which USB-C standards list as supporting up to 100W at 20V. A standard 3A cable is limited to about 60W. Many chargers do not include a cable in the box, so budget for one with 5A, E-Marker or 100W/240W marking. It will also work fine for 20W phones and 30W tablets. The Anker Prime listing itself notes that optimal 100W charging needs an E-Marker cable.
 
 ### What does PPS do, and does my Galaxy phone need it?
 
-PPS (Programmable Power Supply) lets a device request small adjustments to voltage and current instead of fixed steps. Samsung uses PPS for its 45W Super Fast Charging 2.0, so a charger without PPS support will charge a Galaxy phone more slowly. Most of the GaN chargers in this comparison list PPS, but the exact implementation varies: one UGREEN 65W model states it supports only 25W Galaxy Super Fast Charging 1.0, while the Baseus PicoGo's published PPS range is 5–11V at 5A.
+PPS (Programmable Power Supply) lets a device request small adjustments to voltage and current instead of fixed steps. Samsung uses PPS for its 45W Super Fast Charging 2.0, so a charger without PPS support will charge a Galaxy phone more slowly. In this comparison the UGREEN Nexode Air 65W listing names PPS (and PD3.2 AVS) in its title, while the two Baseus titles and the Anker Prime title do not state PPS; check the listing description on the exact model you pick before assuming 45W Galaxy charging.
 
 ### Will a 100W GaN charger run hot when three or four ports are full?
 
-It will get warm; that is normal at high load. Heat is handled by the charger's design — Anker's ActiveShield 2.0 monitors temperature and adjusts output, UGREEN uses a flame-rated shell and thermal protection, and Baseus uses its BCT 2.0 cooling design with a TÜV Rheinland certification. Published tests have reported high surface temperatures on compact high-wattage chargers at full load, including one test citing up to 88°C on the PicoGo. Keep the charger out of tight, closed spaces while it is working and do not cover it.
+It will get warm; that is normal at high load. Heat is handled by the charger's design, and each listing in this guide makes its own cooling claim: the Baseus Mini 100W lists a 520 mm² cooling foil, aerogel insulation, and temperature monitoring 1,000 times per second; the Baseus 67W lists thermal conductive graphene, a BCT triple-loop cooling system, and TÜV Rheinland certified safety; the UGREEN Nexode Air 65W lists Thermal Guard monitoring temperature 200 times per second; and the Anker Prime 100W lists ActiveShield 2.0 monitoring 3,000,000 times per day. Those are all seller statements rather than independent lab results. Keep the charger out of tight, closed spaces while it is working and do not cover it.
 
 ## Related guides
 
@@ -174,14 +193,15 @@ It will get warm; that is normal at high load. Heat is handled by the charger's 
 
 | Charger | Buy if | Skip if |
 | --- | --- | --- |
-| Baseus PicoGo AE11 67W | You want a tiny, low-cost 67W charger for a phone, tablet and small laptop | You need three devices charging at once or a laptop port above 45W |
-| Anker 735 Charger (Nano II 65W, A2667) | You want a well-documented 65W split for a laptop plus a phone | You need the newer dynamic allocation (look for A2668) or four ports |
-| UGREEN Nexode 100W 4-Port | You need one outlet for four devices, ideally two people travelling together | You mind the 245 g weight and the 45W laptop share with four devices connected |
-| Anker Prime Charger 100W (A2688) | You want 100W on one or two ports in a compact 170 g body | You need four ports or it is out of stock in your region |
+| Baseus Mini 100W Fast Charger | You want 100W through one USB-C port at the lowest price ($34.41) and the strongest buyer track record | You need to charge a phone and earbuds alongside a laptop |
+| Baseus 67W GaN Charger Mini | You want two USB-C and one USB-A port for laptop, phone and earbuds at $43.41 | You need a published per-port split or a laptop port above the shared 67W |
+| UGREEN Nexode Air 65W GaN Charger | You want an ultra-mini foldable 65W body with two USB-C and PPS/PD3.2 named in the listing | You want a USB-A port or the lowest price per watt |
+| Anker Prime GaN Charger 100W 3 Ports | You need 100W on USB-C and three ports in a compact block for $70.79 | You want a long buyer track record or an Anker-official store listing |
 
 ### Who should buy
 
-Buy the Baseus PicoGo AE11 67W if your kit is a phone, earbuds and a smaller laptop and you want the lowest weight and price. Buy the Anker 735 (Nano II 65W, A2667) if you want a 65W charger with clearly published two- and three-port splits for a laptop and a phone. Buy the UGREEN Nexode 100W 4-Port if you are charging a laptop, tablet, phone and earbuds from a single outlet, or sharing an outlet with a second person. Buy the Anker Prime Charger 100W (A2688) if 100W in the smallest possible body matters more than a fourth port.
+Buy the Baseus Mini 100W Fast Charger if your kit is one laptop and one cable and you want the lowest price ($34.41) plus the largest order volume (15,271) and a 96.3% buyer rating. Buy the Baseus 67W GaN Charger Mini if you want three ports — two USB-C and one USB-A — for $43.41, with the highest buyer rating in the group at 97.4%. Buy the UGREEN Nexode Air 65W GaN Charger if you want an ultra-mini foldable 65W body, two USB-C ports, and a listing that names PD3.2, AVS, and PPS. Buy the Anker Prime GaN Charger 100W 3 Ports if a 14-inch MacBook Pro or 100W ultrabook needs the full 100W USB-C figure alongside two more ports.
+
 ### Who should skip
 
-Skip all four if your laptop is a 16-inch MacBook Pro or another machine that asks for 140W; you need a 140W or 240W EPR charger and the right MagSafe or 240W cable. Skip the three-port 65–67W models if you routinely connect three devices and expect fast charging on all of them, because the third port drops to a slow trickle. Skip any of them if you cannot confirm a 5A e-marker cable for the laptop cable, since above 60W the cable sets the ceiling. And skip a charger whose listing hides the multi-port split: the wattage you never read is the wattage your laptop will not get.
+Skip all four if your laptop is a 16-inch MacBook Pro or another machine that asks for 140W; you need a 140W or 240W EPR charger and the right MagSafe or 240W cable. Skip the single-port Baseus Mini 100W if you routinely charge three devices at once, because it cannot share its output at all. Skip the Baseus 67W and UGREEN 65W if you need the laptop port to keep its full headline wattage while a phone is attached, since neither listing publishes a per-port split. And check the seller before buying the Anker Prime: it is listed by SONICEDGE Store with only 17 orders and no buyer rating yet, so confirm warranty and return terms first.
