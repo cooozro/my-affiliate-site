@@ -136,6 +136,8 @@ updatedAt: '2026-12-19T13:56:00.000Z'
 
 ### 1. 경동나비엔 숙면매트 온수 슬림 EMW520-QS (퀸) — 358,000원
 
+![경동나비엔 숙면매트 온수 슬림 EMW520-QS (퀸) (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/j3LALMCrEbsrOkYojwnxAC8Icq0N22mdZ6SwQHHkfl63eEPjV3-coGMYtOHINjjQyWaA474mDS8sHZV6rlD26549QB74CgBlK-U4AoHYzl45n4LeoXGrbt_PFLYV25J1k5e97KjtqkV4XboXoECtxvuk-BArhUwnqn4DWvhQ_LRVRlaM8RjmLDsLKDUZ1y71hi6P9g0NsC9vODh0e7zZp_Ca5wZOcwff_xPRmfokEblnf41DQg8zDHk2WCdPy5cwWouVBCaYkgx31KdBUQydzfb8QlCwiuNOU3O1Le2-CalhGr53PEEAbiuQK_IrMep17HosTAtgWTVOPKcuR6X7o4DaKgXaLQn9bQgIZwted8jC9JHbPjM886Zh9dl12F8Nfo-9MZYazPjY-S1uLMYONXc_Orb9GPJp5Mx_Z4FHAD4JfDHjeWEqle8guboFpgkBFZxJC0Tqs3txwNVGs7uQSf-FwfHJYvbUY5rw2M1sbgkpqlsp2zyc2VjD5R1J1KM2aaYZjjjEf-4=)
+
 대한민국 보일러 회사로 잘 알려진 경동나비엔의 온수매트입니다. 350W 소비전력, 700ml 물탱크, BLDC 모터 순환식이며, 매트 크기는 1450×1950mm입니다. 온도는 28~45℃ 범위에서 0.5℃ 단위로 맞출 수 있고, 15시간 자동 전원 차단, 과열 방지, 수위 센서, 동파 방지, 누수 알림, 버튼 잠금이 표기되어 있습니다. 제조사 보증은 3년 무상 품질 보증입니다.
 
 **강점:** 온수매트 가운데 온도 조절이 가장 촘촘한 축에 들고, 순환 모터에 BLDC를 썼으며, 안전 기능 목록과 무상 보증 기간(3년)이 길다. 잠자리에 맞춰 온도를 낮게 유지하고 싶은 사람에게 유리하다.
@@ -147,6 +149,8 @@ updatedAt: '2026-12-19T13:56:00.000Z'
 <p><a href="https://link.coupang.com/a/jBImoC5LH2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 경동나비엔 숙면매트 EMW520-QS 현재 가격 보기 →</strong></a></p>
 
 ### 2. 보튼 프리미엄 슬림형 워셔블 온수매트 BT-2511 (퀸) — 119,000원
+
+![보튼 프리미엄 슬림형 워셔블 온수매트 BT-2511 (퀸) (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/SbNwSRXti7Im3avmSWT5ZQJVbd2nOQVUCmRYtVwZBCEpBw_O2q8r8nea7VlvtRQlGuzQwcZ-J5Yr0uPPhNK4KZ2271KYG2iu9vrGAhS_lmzW1MiLI3WOEPFYdJzB8PF23uMcfdcNEP2WK-tuRxvEs9yFu51CD_K4x3LcyKxxPNsfWQV13DH84f-GxZH27--PZQ_ARHFMgWIcMpwCl19Rb1sjx4oEuk3NOo8lmqcEikSUVbavibF30d7dx-G-5PZBnQpC26SHzelEnAokegGNJEydpvJV8Ek5aavN6nW9u3FayYOd9JaaDanmKV7wcnP2GnhXjBgSEsh_U3dYdOxMnHViyW0Ycn0dK5bFDIEmCRZewE1fJkD-7SBmjnlxuLJR28DwXMaUwtlgvxBEtCZLzUnIBhxLWADi1Rk2m70ATo4fJMXpGNGPos1n-S0TMTtSUJAwIayfodyCea6P2pMtNL6lGhTVHY0EV1247TU_IFQpGFTXWC4OA20Um-Nr2mSWzu8fLcimSlARTgGhqcqcFTnE8h6Np-BoBQ==)
 
 보튼의 슬림형 워셔블 온수매트입니다. 퀸 사이즈가 1500×2000mm로, 200cm 길이의 매트리스를 쓰는 침대에 길이를 맞추기 좋습니다. 판매 상세 표기 기준으로 소비전력 400W, 물통 450ml(퀸 호스 250ml 별도 표기), 25~65℃ 온도 조절, 1~15시간 타이머, 보일러 소음 30dB 이하를 안내합니다. 세탁은 호스 마개를 닫고 전용 세탁망에 넣어 중성세제와 울 코스로 단독세탁한 뒤 그늘에서 말리도록 안내합니다.
 
@@ -160,6 +164,8 @@ updatedAt: '2026-12-19T13:56:00.000Z'
 
 ### 3. 한일의료기 EMF 전자파인증 탄소매트 워셔블 카본매트 27년형, 더블(135×180cm) — 76,000원
 
+![한일의료기 EMF 전자파인증 탄소매트 워셔블 카본매트 27년형, 더블(135×180cm) (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/oi9zQDzVK5qE8IpBoqWH2NMUmVWqcfKfBs5dXdb07J-TUHurP39GcAHXXLShQ7Ny9THt_9lWeKZy2INuwxq-Jp6ih5Qk0KkbcTGls_OABzfkqXJeFT7W3Hlvgb44dhEM5ygHrnFE5aIEOY85SDWKYkwdtK0ScLolXrAt3ao-LgMQUPspyLK2FAbTNS7VWf0CclxZtv6vikiKMwKswKznA8WIVCtjr0v_y_wRdXEBsyltayd7i7WhicmEw2vlgNOvo8HOaBhXrGwScYspR2vrI7KXgh7nYwtaev83NzRQ1igs6EYuPefYnUFRDaN4iar4ueJgmQpPSFQ_N0ndnyrrQmkRZzmz1FodKFBi_XpO310zprIDBSbJ_NkWfEU6xMbKaiGCdAH7q8clsOx-OCCdpmtxTgFa1umKJxe37moFV-GjuqDLHmJCsem7Ha9x8ki9w-5ohDlLJpA0yptc2M7NWiT8jw7N8pjCjrfaelTKqlJYFNRBpyNYqwhnLZt-2G0GtYov8WHPop4fa0WuKcid27g=)
+
 한일의료기 브랜드의 27년형 탄소매트 더블입니다. 쿠팡 판매 상세에는 모델명이 없어, 한일의료기 2인용 탄소매트 HI-401F의 상품 고시를 대조하면 소비전력 190W, 9단 온도 조절, 12시간 자동 전원 차단, 과열 방지, 고장 진단, 조절기 분리, 미끄럼 방지, 드럼세탁 가능이 표기되어 있습니다. HI-401F 기준 전기용품 KC 번호는 HC070200-24001C, 적합성평가 번호는 R-R-hl1-HI-401F입니다.
 
 **강점:** 135×180cm 더블 사이즈를 7만 원대로 살 수 있고, 190W로 정격 소비전력이 낮아 전기요금 상한선이 온수매트의 절반 수준이다. 예열이 빠르고, 조절기만 분리하면 세탁기 사용이 가능하다는 점도 관리가 편하다.
@@ -171,6 +177,8 @@ updatedAt: '2026-12-19T13:56:00.000Z'
 <p><a href="https://link.coupang.com/a/jBImoK6kP6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 한일의료기 탄소매트 더블 현재 가격 보기 →</strong></a></p>
 
 ### 4. 한일의료기 탄소열선 고급 전기요 HL-D205(25) (M, 100×180cm) — 27,900원
+
+![한일의료기 탄소열선 고급 전기요 HL-D205(25) (M, 100×180cm) (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/VpEa88jw1X9agEXIVp6hQiQ5cnc_F6vHcRFyZVKe2GSpKiC9R8gCsto7o9y8uGaNgDR14txvVVQsCgadgdDRWG7YbIGXrDkWKfXgyyBbgY7AZqxvHIeLQoI1mrm-yhQcBBMFSZWK_ZFP24Vnahj9MexIll241Hg52qKKKEgB8gG449clC7RNfYY0bXoX0NTKHsjJhDjebcg5eGfQ4TBkYyyfAHW2JlopK6R-pND9M0Huo2suGWaeIW-V_LBX1iH1CEyJTf0oJvad5p2bJrSBv1pTIzfuLUwY8dvcPsZLE4AFiqUSd7QRdAwYC8ZsSyRCo29CV_e5_GfHOtp2UDakX8pscZQ8I1T84Hz859EpWcw1dbqYX0LRs5By4acB9U2NyzBhbJm5H5a2Q5NlRM6006Xiy6z-cy7_0yGe_ofgSz9lwJ9qw93ahz4IK0iaNygOmmhXB5hu5YD5BZQP1iZTk5jTGzDI1vumdJVv5gkYRNttYy6emrT0UOBT-c6Ym4pSuRtvsGJtTNn7a3PhRn-5)
 
 오랜 기간 판매되어 온 한일의료기 탄소열선 전기요입니다. 판매 페이지와 비교 사이트 표기 기준으로 M(100×180cm) 옵션 소비전력은 150W, 9단 온도 조절, 자동 전원 차단 15시간, 과열 방지, 조절기 분리, 양면 사용, 손세탁 가능이 안내됩니다. 적합성평가 번호는 R-R-46A-HL-D205, 전기용품 KC 번호는 HH071257-23028입니다.
 
