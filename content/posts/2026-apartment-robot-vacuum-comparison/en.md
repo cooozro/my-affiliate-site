@@ -22,7 +22,7 @@ coverImageAlt: robot vacuum on a hardwood floor
 coverImageAltKo: 마루 바닥의 로봇 청소기
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Andrey Matveev / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-19T09:17:35.169Z'
+updatedAt: '2026-12-19T09:20:19.857Z'
 automationBuffer: true
 publishedAt: '2026-09-08T01:45:57.258Z'
 noindex: false
@@ -33,7 +33,7 @@ noindex: false
 
 <div style="border: 1px solid #e5e7eb; background-color: #f8fafc; padding: 18px 20px; margin-bottom: 24px; border-radius: 8px; text-align: center;">
   <p style="margin: 0 0 10px 0; font-size: 15px; font-weight: 600; color: #1f2937;">
-    추천 로봇청소기 실시간 가격 및 상세 정보 확인하기
+    아파트용 추천 로봇청소기 실시간 가격 및 상세 정보 확인하기
   </p>
   <a href="https://link.coupang.com/a/jBErbmTWCa" target="_blank" rel="nofollow sponsored noopener" style="display: inline-block; background-color: #e63946; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 28px; border-radius: 6px;">
     쿠팡에서 상품 보러가기 &rarr;
@@ -41,129 +41,110 @@ noindex: false
 </div>
 
 <blockquote>
-  <p><strong>Transparency:</strong> This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit.</p>
+  <p><strong>안내:</strong> 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 교차 분석하여 작성한 구매 가이드입니다. 직접 실물 기기를 장기 대여·테스트한 리뷰가 아닙니다.</p>
 </blockquote>
 
-<h2>Start with Your Budget, Room Size, and Noise Tolerance</h2>
-<p>A robot vacuum in an apartment is a different purchase than one in a two-story house. The floor plan is smaller, the walls are closer, and the neighbors are closer still. Before you scroll through suction ratings or lidar specs, take a hard look at three numbers: what you can spend, how many square feet you actually clean, and how much whirring you can tolerate while you work from home or watch TV.</p>
-<p>Apartment layouts usually fall into one of two camps. The first is a mostly open studio or one-bedroom where the robot can roll from the kitchen into the living area without many obstacles. The second is a multi-room layout with a hallway, a bathroom step, and rugs that sit flush against the floor. These two situations need different navigation logic, and that difference matters more than a 1,000 Pa gap in suction.</p>
-<p>Noise is the quiet factor that rarely shows up in spec sheets. A robot that runs at 70 dB while deep-cleaning might be fine when you are out, but it becomes annoying during a 7 p.m. video call. Some models let you cap the fan speed, which drops the volume but also reduces cleaning power. If you plan to run the robot while you sleep, check whether the model has a quiet mode that stays below 55 dB.</p>
-<p>Budget is the final constraint, and it is the one that shapes everything else. A $200 robot can handle a bare-floor studio, but it will likely lack the mapping memory to skip a rug or avoid a pet bowl. A $700 model adds self-emptying and better mopping, but that money might be better spent on a cordless stick vacuum if your apartment is mostly hard floors and you do not mind ten minutes of manual work.</p>
+<h2>예산, 평수, 소음 허용 범위부터 먼저 정하세요</h2>
+<p>아파트에서 쓰는 로봇청소기는 2층 단독주택에서 쓰는 것과 전혀 다른 기준으로 골라야 합니다. 바닥 면적은 더 좁고, 벽은 더 가까우며, 이웃 세대와도 맞닿아 있기 때문입니다. 흡입력 수치나 LiDAR 스펙을 비교하기 전에 세 가지 기준을 먼저 점검해 보세요. <strong>가용 예산, 실제 청소할 면적, 그리고 재택근무나 TV 시청 중 견딜 수 있는 소음 수준</strong>입니다.</p>
+<p>아파트 구조는 크게 두 가지로 나뉩니다. 첫째는 주방과 거실이 트여 있어 로봇이 큰 장애물 없이 이동할 수 있는 원룸·오픈형 구조이고, 둘째는 복도, 욕실 턱, 러그가 섞여 있는 다실 구조입니다. 이 두 환경에서는 흡입력 1,000 Pa 차이보다 <strong>내비게이션(맵핑) 로직의 차이</strong>가 훨씬 중요합니다.</p>
+<p>소음은 스펙표에서 쉽게 놓치는 요소입니다. 최대 출력으로 청소할 때 70 dB가 넘는 제품은 외출 중에 돌리기엔 괜찮지만, 저녁 7시 화상회의 중에는 꽤 거슬립니다. 취침 중이나 야간에 가동할 계획이라면 <strong>55 dB 이하의 저소음 모드</strong>를 지원하는지 반드시 확인하세요.</p>
+<p>예산 역시 모든 선택을 좌우합니다. 20만~30만 원대 입문형 모델도 마룻바닥 위주 원룸은 충분히 관리하지만, 러그를 피하거나 반려동물 식기를 우회하는 맵핑 기능이 부족할 수 있습니다. 반면 100만 원에 가까운 올인원 모델은 자동 먼지 비움과 물걸레 세척까지 지원하지만, 좁은 바닥 위주 아파트라면 무선 청소기를 함께 쓰는 것이 더 합리적일 수 있습니다.</p>
 
-<h2>The Trade-Offs That Actually Change the Cleaning Bill</h2>
-<p>Every robot vacuum is a bundle of compromises, and the trade-offs are not the same in a small apartment as they are in a house. The first trade-off is suction versus noise. Higher suction usually means a louder motor, and in an apartment the walls are thin. If you have wall-to-wall carpet, you need the higher power. If you have mostly hardwood or tile, a mid-range suction of around 3,000 Pa is enough, and the quieter operation is a better daily experience.</p>
-<p>The second trade-off is mapping sophistication versus setup effort. A robot with LiDAR or camera-based mapping can draw a floor plan, remember no-go zones, and clean in efficient rows. But that mapping often requires a first run to learn the layout, and some apps ask you to label rooms manually. A simpler robot with random or gyroscope navigation is cheaper and starts cleaning out of the box, but it may bump into the same chair leg three times and miss a corner entirely.</p>
-<p>The third trade-off is mopping versus maintenance. A robot with a mop pad can handle the daily dust and light spills on hard floors, but the pad needs to be washed or replaced, and the water tank needs to be refilled. Some models lift the mop when they detect carpet, which is a useful feature but adds moving parts that can fail. If you do not want to think about a wet pad sitting in a dark bin, a vacuum-only model might be the lower-friction choice.</p>
-<p>The final trade-off is self-emptying versus size. A self-emptying base station holds a dust bag and can go weeks without attention, but it takes up floor space and adds height. In a small apartment, that base station might not fit under a low console table. If you are willing to empty a small dustbin every few days, you can save money and floor space.</p>
+<h2>실제 유지비와 만족도를 가르는 핵심 타협점</h2>
+<p>모든 로봇청소기는 장점과 단점이 맞물려 있습니다. 첫 번째 타협점은 <strong>흡입력 vs 소음</strong>입니다. 흡입력이 높을수록 모터 소음이 커집니다. 카펫이 깔린 집이라면 높은 출력이 필수지만, 강마루나 타일 위주의 아파트라면 3,000~5,500 Pa 수준의 중급 출력으로도 충분하고 소음도 훨씬 덜합니다.</p>
+<p>두 번째는 <strong>맵핑 정밀도 vs 초기 설정</strong>입니다. LiDAR나 카메라 기반 맵핑은 도면을 그리고 금지 구역을 기억해 효율적으로 주행하지만, 첫 주행과 앱 내 구역 설정이 필요합니다. 저렴한 자이로/랜덤 주행 모델은 켜자마자 바로 청소하지만, 같은 의자 다리에 여러 번 부딪히거나 구석을 놓치기 쉽습니다.</p>
+<p>세 번째는 <strong>물걸레 기능 vs 관리 번거로움</strong>입니다. 물걸레 패드는 일상 먼지와 가벼운 얼룩에 유용하지만, 패드 세척·교체와 물통 보충이 필요합니다. 카펫을 만나면 걸레를 자동으로 들어 올리는(리프팅) 기능은 편리하지만 구동부가 추가됩니다. 젖은 걸레를 관리하기 싫다면 흡입 전용 모델이 훨씬 스트레스가 적습니다.</p>
+<p>마지막은 <strong>자동 먼지 비움 스테이션 vs 설치 공간</strong>입니다. 먼지 봉투를 쓰는 스테이션은 몇 주간 손을 대지 않아도 되지만, 부피가 크고 높이가 있습니다. 좁은 아파트에서는 콘솔 테이블 아래에 들어가지 않을 수 있으므로, 며칠에 한 번 직접 먼지통을 비우는 대신 공간과 비용을 아끼는 선택도 충분히 좋습니다.</p>
 
-<h2>Three Retail Models That Fit Those Limits</h2>
+<h2>아파트 환경에 맞는 대표 모델 3종 비교</h2>
 
-<h3>Roborock Q5 Pro</h3>
-<p>The Roborock Q5 Pro is a strong fit for a one-bedroom with a mix of hard floors and low-pile rugs. It uses LiDAR navigation, which means it maps the apartment in a single run and then cleans in straight lines rather than bouncing around. The suction is rated at 5,500 Pa, which is plenty for most apartment debris, and the 4,700 mAh battery covers a typical small floor plan on one charge.</p>
-<p>The mopping system is basic: it uses a vibration pad rather than a spinning mop, and it does not lift the pad when it crosses a rug. That means you should set a no-go zone around any area rug you want to keep dry. The dustbin is small, so you will empty it after every couple of runs, but the app gives you a clear indicator when it is full.</p>
-<p><strong>Editorial read:</strong> The Q5 Pro is the best balance of navigation and price for an apartment that does not need serious mopping. The LiDAR mapping is the feature that separates it from cheaper random-bounce models, and it makes the robot feel intentional rather than chaotic.</p>
-<p><strong>A limitation listed in official docs:</strong> The non-lifting mop pad is the weak point. If you have wall-to-wall carpet, this is not the model for you, because the wet pad will drag across the fibers. The app's no-go zones work, but they require you to set them up before the first mopping run.</p>
-<p><strong>Scenario verdict:</strong> Buy the Q5 Pro if you have a studio or one-bedroom with hard floors and a couple of low-pile rugs. Skip it if you have wall-to-wall carpet or if you want a robot that can mop and vacuum without you drawing zones.</p>
+<h3>Roborock Q5 Pro (로보락 Q5 Pro)</h3>
+<p>강마루와 낮은 러그가 섞인 1~2인 가구 아파트에 잘 맞는 모델입니다. LiDAR 내비게이션을 탑재해 한 번의 주행으로 집 구조를 파악하고 직선으로 깔끔하게 청소합니다. 흡입력은 5,500 Pa로 아파트 생활 먼지를 제거하기에 넉넉하며, 4,700 mAh 배터리로 중소형 평수를 한 번에 커버합니다.</p>
+<p>물걸레 시스템은 회전형이 아닌 기본 진동 패드 방식이며, 러그 위를 지날 때 걸레가 들리지 않습니다. 따라서 물에 젖으면 안 되는 러그 주변은 앱에서 금지 구역으로 설정해 두어야 합니다. 먼지통 크기는 작은 편이라 1~2회 청소 후 비워주는 것이 좋습니다.</p>
+<p><strong>에디터 요약:</strong> 본격적인 물걸레질보다 가성비 좋은 LiDAR 내비게이션과 기본 흡입력을 원하는 아파트 거주자에게 가장 균형 잡힌 선택지입니다.</p>
+<p><strong>공식 스펙상 한계:</strong> 걸레 리프팅 기능이 없어 카펫 비중이 높은 집에는 맞지 않습니다.</p>
+<p><strong>추천 판단:</strong> 마루 위주 원룸·투룸이라면 추천, 카펫이 많거나 구역 설정 없이 자동 물걸레를 원한다면 패스하세요.</p>
 
-<h3>iRobot Roomba Combo j5+</h3>
-<p>The Roomba Combo j5+ takes a different approach to navigation. Instead of lidar, it uses a front camera and an edge-sensing sensor to build a map. It also has a feature that detects and avoids pet waste, which is a genuine relief if you have a dog or a cat that occasionally has an accident. The suction is not published as a Pa number, but the dual rubber brushes are good at picking up hair without tangling.</p>
-<p>The mopping system is the most interesting part. The j5+ has a retractable mop arm that lifts the pad when it detects carpet, so you do not need to draw no-go zones around rugs. The self-emptying base holds a bag that lasts about 60 days, which is convenient for an apartment where you do not want to touch a dirty bin.</p>
-<p>The trade-off is the price. The j5+ is significantly more expensive than the Q5 Pro, and the camera-based navigation can be confused in a dark room. It also requires the iRobot app, which is functional but not as polished as some competitors.</p>
-<p><strong>Editorial read:</strong> The j5+ is the model for an apartment with a mix of rugs and hard floors, especially if you have pets. The retractable mop is a genuinely useful feature, and the self-emptying base removes the most annoying part of robot vacuum ownership.</p>
-<p><strong>A limitation listed in official docs:</strong> The camera navigation struggles in low light. If your apartment has dark hallways or you run the robot at night, it may pause or miss spots. The price is also hard to justify if you do not need the pet-waste avoidance.</p>
-<p><strong>Scenario verdict:</strong> Buy the j5+ if you have pets and a mix of floors. Skip it if you are on a tight budget or if you can manually separate vacuuming and mopping.</p>
+<h3>iRobot Roomba Combo j5+ (아이로봇 룸바 콤보 j5+)</h3>
+<p>LiDAR 대신 전면 카메라와 엣지 센서를 활용해 지도를 그립니다. 반려동물 배설물을 감지해 회피하는 기능이 강점이라 강아지나 고양이를 키우는 집에 특히 유용합니다. Pa 수치는 공개하지 않지만 이중 고무 브러시가 털 엉킴을 잘 줄여줍니다.</p>
+<p>카펫을 감지하면 걸레 패드를 들어 올리는 접이식 암 구조라 러그마다 금지 구역을 일일이 그릴 필요가 없습니다. 자동 먼지 비움 스테이션의 먼지 봉투는 약 60일간 사용할 수 있어 위생 관리가 편리합니다.</p>
+<p><strong>에디터 요약:</strong> 러그와 마루가 섞여 있고 반려동물을 키우는 아파트라면 실사용 만족도가 높은 모델입니다.</p>
+<p><strong>공식 스펙상 한계:</strong> 카메라 기반 내비게이션 특성상 어두운 복도나 야간에는 인식이 떨어질 수 있습니다.</p>
+<p><strong>추천 판단:</strong> 반려동물 가구이면서 자동 먼지 비움·러그 회피가 필요하다면 추천, 예산이 빠듯하다면 패스하세요.</p>
 
-<h3>Dreame X40 Ultra</h3>
-<p>The Dreame X40 Ultra is the premium option in this comparison, and it is aimed at an apartment owner who wants a single device to handle everything. It has a high suction rating of 12,000 Pa, a spinning mop that lifts when it detects carpet, and a base station that washes and dries the mop pads. It also self-empties the dustbin and refills the water tank, so you can go weeks without touching it.</p>
-<p>The navigation uses both LiDAR and a camera, which gives it a robust map even in low light. The app lets you set specific cleaning schedules for each room, and the object avoidance is good enough to steer around cables and shoe laces.</p>
-<p>The downside is the size and the cost. The base station is large, and it needs a dedicated spot in your apartment. The price is also more than double the Q5 Pro, which is a hard pill to swallow if you only have a 400-square-foot space.</p>
-<p><strong>Editorial read:</strong> The X40 Ultra is the closest thing to a hands-off cleaning experience in an apartment. The self-washing mop is the standout feature, and it means you never have to touch a dirty pad. For someone who hates floor maintenance, this is the model that eliminates it.</p>
-<p><strong>A limitation listed in official docs:</strong> The base station is a space hog, and the price is steep for a small apartment. If you have a compact layout, the footprint might be a dealbreaker. The advanced features also require a willingness to configure the app thoroughly.</p>
-<p><strong>Scenario verdict:</strong> Buy the X40 Ultra if you want a fully automated cleaning system and have the floor space for the base station. Skip it if you are on a budget or if a simpler robot plus a manual mop is good enough.</p>
+<h3>Dreame X40 Ultra (드리미 X40 Ultra)</h3>
+<p>한 대로 모든 바닥 관리를 끝내고 싶은 아파트 거주자를 겨냥한 프리미엄 모델입니다. 12,000 Pa의 강력한 흡입력, 카펫 감지 시 리프팅되는 회전 물걸레, 그리고 걸레 자동 세척·건조, 먼지 비움, 물통 자동 급수까지 스테이션에서 한 번에 처리합니다.</p>
+<p>LiDAR와 카메라를 함께 사용해 저조도 환경에서도 안정적인 맵핑과 전선·신발끈 등 장애물 회피 성능을 보여줍니다. 다만 스테이션 크기가 크고 가격대가 Q5 Pro의 두 배 이상이므로 소형 평수에는 과할 수 있습니다.</p>
+<p><strong>에디터 요약:</strong> 바닥 청소와 걸레 세척에 거의 손을 대고 싶지 않은 분께 가장 가까운 완전자동 솔루션입니다.</p>
+<p><strong>공식 스펙상 한계:</strong> 스테이션 설치 공간을 꽤 많이 차지하며 초기 도입 비용이 높습니다.</p>
+<p><strong>추천 판단:</strong> 공간과 예산이 충분하고 완전 자동화를 원한다면 추천, 10평대 이하 소형 예산형 환경이라면 패스하세요.</p>
 
-<h2>Three-Year Cost, Not Launch-Day MSRP</h2>
-<p>The sticker price is only the beginning. Over three years, the cost of owning a robot vacuum includes replacement parts, cleaning supplies, and possibly a new battery. Here is a rough comparison of the total cost of ownership for the three models.</p>
+<h2>출시가가 아닌 3년 총소유비용(TCO) 비교</h2>
+<p>로봇청소기는 기기 가격 외에도 필터, 브러시, 먼지 봉투, 걸레 패드 같은 소모품 비용이 꾸준히 발생합니다. 아래 표는 3년 기준 대략적인 유지비를 비교한 것입니다.</p>
 
 <table>
   <thead>
     <tr>
-      <th>Model</th>
-      <th>Launch price (USD)</th>
-      <th>Estimated 3-year parts &amp; consumables</th>
-      <th>Estimated total 3-year cost</th>
-      <th>Key maintenance note</th>
+      <th>모델명</th>
+      <th>출시가 기준 (USD)</th>
+      <th>예상 3년 소모품 비용</th>
+      <th>예상 3년 총비용</th>
+      <th>주요 관리 포인트</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Roborock Q5 Pro</td>
       <td>US $299.99</td>
-      <td>$60–$100 (filters, side brushes, mop pads)</td>
+      <td>$60–$100 (필터, 브러시, 패드)</td>
       <td>$360–$400</td>
-      <td>Small dustbin needs frequent emptying; mop pad requires manual washing</td>
+      <td>먼지통을 자주 비워야 하며 물걸레 패드 수동 세척 필요</td>
     </tr>
     <tr>
       <td>iRobot Roomba Combo j5+</td>
       <td>US $599.99</td>
-      <td>$80–$120 (filters, brushes, bags, mop pads)</td>
+      <td>$80–$120 (필터, 브러시, 봉투, 패드)</td>
       <td>$680–$720</td>
-      <td>Self-emptying bag lasts about 60 days; rubber brushes resist tangles</td>
+      <td>먼지 봉투 약 60일 주기 교체, 고무 브러시 털 엉킴 적음</td>
     </tr>
     <tr>
       <td>Dreame X40 Ultra</td>
       <td>US $1,199.99</td>
-      <td>$120–$200 (filters, brushes, mop pads, cleaning solution)</td>
+      <td>$120–$200 (필터, 브러시, 세제 등)</td>
       <td>$1,320–$1,400</td>
-      <td>Self-washing mop reduces pad replacement; base station needs periodic cleaning</td>
+      <td>자동 세척으로 패드 교체 부담 감소, 스테이션 주기적 관리 필요</td>
     </tr>
   </tbody>
 </table>
 
-<p><strong>Analysis takeaway:</strong> The Q5 Pro is the cheapest to own because the consumables are simple and inexpensive. The j5+ adds the cost of self-emptying bags, which are convenient but not free. The X40 Ultra has the highest upfront cost, but the self-washing mop means you replace pads less often, which narrows the gap slightly.</p>
-<p><strong>Total cost of ownership note:</strong> Over three years, the difference between the Q5 Pro and the X40 Ultra is roughly $1,000. That is a meaningful amount for an apartment dweller, and it should be weighed against the convenience of not touching a mop pad or dustbin.</p>
-
-<ol>
-  <li><strong>Capacity and power</strong> — match real use and the outlet/circuit you actually have.</li>
-  <li><strong>Upkeep cost</strong> — price filters, descaling, and parts over three years.</li>
-  <li><strong>Install and service</strong> — check footprint, plumbing, and a reachable service center before you buy.</li>
-</ol>
+<p><strong>분석 요약:</strong> 3년 기준 Q5 Pro와 X40 Ultra의 총비용 차이는 약 1,000달러 수준입니다. 이 차액을 걸레 세척과 먼지통 비움을 대신해 주는 편의성에 투자할 가치가 있는지 따져보고 결정하시면 됩니다.</p>
 
 <div style="border: 1px solid #e5e7eb; background-color: #f8fafc; padding: 16px 20px; margin: 24px 0; border-radius: 8px; text-align: center;">
   <a href="https://link.coupang.com/a/jBErbmTWCa" target="_blank" rel="nofollow sponsored noopener" style="display: inline-block; background-color: #e63946; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 28px; border-radius: 6px;">
-    쿠팡에서 추천 상품 최저가 확인하기 &rarr;
+    쿠팡에서 추천 로봇청소기 최저가 확인하기 &rarr;
   </a>
 </div>
 
-<h2>FAQ</h2>
+<h2>자주 묻는 질문 (FAQ)</h2>
 
-<h3>Do I need a robot vacuum with LiDAR for a small apartment?</h3>
-<p>LiDAR is helpful but not essential. In a small apartment, a robot with gyroscope navigation can still cover the floor, but it will be less efficient and may miss spots. LiDAR is worth the extra cost if you have multiple rooms, rugs, or furniture that you want the robot to avoid. If you have a simple open layout, a cheaper model can work fine.</p>
+<h3>소형 아파트에도 LiDAR 내비게이션이 꼭 필요한가요?</h3>
+<p>필수는 아니지만 방이 여러 개이거나 러그·가구가 많다면 훨씬 효율적입니다. 장애물 없이 트인 단순한 원룸이라면 저렴한 자이로 방식 모델로도 충분합니다.</p>
 
-<h3>How often do I need to empty the dustbin on an apartment robot vacuum?</h3>
-<p>It depends on the model and how much debris you have. A robot with a small 400 ml dustbin might need emptying after every one or two full cleaning cycles in a one-bedroom apartment. A self-emptying model with a base station can go weeks without attention. If you have pets, you will empty the bin more often.</p>
+<h3>먼지통은 얼마나 자주 비워야 하나요?</h3>
+<p>400 ml급 일반 먼지통 모델은 원룸·투룸 기준 1~2회 청소 후 비워주는 것이 좋고, 자동 비움 스테이션 모델은 몇 주간 비우지 않아도 됩니다. 반려동물이 있다면 주기가 더 짧아집니다.</p>
 
-<h3>Can a robot vacuum replace a regular vacuum in an apartment?</h3>
-<p>For daily maintenance, yes. A robot vacuum can keep hard floors and low-pile rugs clean with minimal effort. However, it is not a replacement for a cordless stick vacuum for deep cleaning, tight corners, or above-floor surfaces like sofas and shelves. Most apartment owners find a robot plus a small stick vacuum is the best combination.</p>
+<h3>로봇청소기가 일반 무선 청소기를 완전히 대체할 수 있나요?</h3>
+<p>일상적인 바닥 유지 관리는 충분히 대체할 수 있지만, 소파 위나 좁은 틈새, 대청소까지 대체하기는 어렵습니다. 로봇청소기와 가벼운 핸디/스틱 청소기를 함께 쓰는 조합이 가장 효율적입니다.</p>
 
-<h3>Are robot vacuum mops safe for hardwood floors?</h3>
-<p>Yes, if you use the right settings. Most robot mops use a damp pad rather than a soaking wet one, which is safe for sealed hardwood. The risk comes from leaving the pad in one spot or using too much water. Look for a model with a water flow control, and always test on an inconspicuous area first.</p>
+<h3>마룻바닥에 물걸레 기능을 써도 안전한가요?</h3>
+<p>코팅된 강마루라면 물량 조절이 가능한 젖은 패드 방식은 대체로 안전합니다. 다만 한 자리에 오래 멈춰 있거나 물을 너무 많이 쓰지 않도록 앱에서 물량을 조절해 주세요.</p>
 
-<h3>How much noise does a robot vacuum make in an apartment?</h3>
-<p>Typical robot vacuums range from 55 dB in quiet mode to 70 dB at full power. In an apartment, 70 dB can be heard through walls, so it is best to run the robot when you are out or during the day. Some models let you schedule cleaning at a lower fan speed to reduce noise.</p>
+<h3>아파트에서 돌릴 때 소음은 어느 정도인가요?</h3>
+<p>보통 저소음 모드 55 dB에서 최대 출력 70 dB 사이입니다. 벽을 넘어 들릴 수 있으므로 최대 출력 청소는 외출 중이나 낮 시간대에 예약해 두는 것이 좋습니다.</p>
 
-<h2>Buy / Wait / Skip</h2>
-<p><strong>Buy the Roborock Q5 Pro</strong> if you have a studio or one-bedroom with mostly hard floors and a modest budget. The LiDAR navigation is the best value feature, and the suction is more than enough for apartment debris. Just be ready to empty the bin often and wash the mop pad manually.</p>
-<p><strong>Buy the iRobot Roomba Combo j5+</strong> if you have pets or a mix of rugs and hard floors. The retractable mop is a genuinely useful feature, and the self-emptying base is convenient. The price is higher, but the pet-waste avoidance is worth it for many owners.</p>
-<p><strong>Wait</strong> if you are not sure whether you will use the mopping feature. If you only need vacuuming, a cheaper model like the Q5 Pro will save you money. Also, wait if you have a very compact apartment where the X40 Ultra's base station will not fit.</p>
-<p><strong>Skip the Dreame X40 Ultra</strong> if you are on a budget or have a small space. The premium price and large base station are hard to justify for a 400-square-foot apartment. It is a great device, but it is overkill for most apartment layouts.</p>
-<p><strong>Who should skip:</strong> If you have a mostly carpeted apartment, skip the Q5 Pro because of the non-lifting mop. If you are not comfortable configuring apps and no-go zones, skip the j5+ and consider a simpler model. If you have very limited floor space, skip the X40 Ultra because of the base station footprint.</p>
-<p><strong>Final verdict:</strong> For most apartment dwellers, the Roborock Q5 Pro offers the best balance of price, navigation, and cleaning power. The iRobot j5+ is the better choice for pet owners, and the Dreame X40 Ultra is for those who want maximum automation and have the space and budget to accommodate it.</p>
-
-<h2>Related guides</h2>
+<h2>최종 선택 가이드: 구매 / 보류 / 패스</h2>
 <ul>
-  <li><a href="/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723" rel="noreferrer">Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum</a> — Case-study checklist for one-person summer apartments.</li>
-  <li><a href="/en/blog/2026-heatwave-blackout-home-readiness-checklist" rel="noreferrer">Heatwave Blackout Home Readiness Checklist for Apartments and Families</a> — A practical apartment checklist for outage alerts, safe cooling, backup power, food, and water.</li>
-  <li><a href="/en/blog/2026-budget-smartphones-under-300" rel="noreferrer">Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads</a> — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update policies.</li>
-  <li><a href="/en/blog/2026-family-3-5-home-essentials-scenario-guide" rel="noreferrer">Family Home Essentials: Five Scenarios for 3–5 Person Households From Fridge Capacity to Floor Care</a> — Family picks for 3–5 person homes covering fridge capacity, washer throughput, shared TV, and room air.</li>
-  <li><a href="/en/blog/2026-summer-bluetooth-speakers-guide" rel="noreferrer">Pool, Picnic, Park: How IP Rating and Watts Pick Your Summer Bluetooth Speaker</a> — Five portable Bluetooth speakers compared for summer outdoors by IP rating, battery, and loudness.</li>
+  <li><strong>Roborock Q5 Pro 추천:</strong> 마루 위주 원룸·투룸에서 가성비 좋은 LiDAR 맵핑과 기본 흡입력을 원하는 분</li>
+  <li><strong>iRobot Roomba Combo j5+ 추천:</strong> 반려동물을 키우며 러그와 마루가 섞인 환경에서 자동 먼지 비움까지 챙기고 싶은 분</li>
+  <li><strong>Dreame X40 Ultra 추천:</strong> 설치 공간과 예산이 넉넉하며 걸레 세척·건조까지 완전 자동화를 원하는 분</li>
 </ul>
