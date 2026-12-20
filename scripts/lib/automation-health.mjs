@@ -17,8 +17,9 @@ import {
   repairMissingPublishedAt,
 } from "./post-timestamps.mjs";
 import {
-  MAX_PUBLISH_PER_DAY,
+  getDailyPublishCap,
   getPublishReadyAt,
+  MIN_PUBLISH_GAP_MINUTES,
   reconcilePublishSlotWithGap,
   reconcileStaleCatchUpSlot,
   TARGET_DRAFT_COUNT,
@@ -75,7 +76,8 @@ export function runAutomationHealthCheck(options = {}) {
   let stateChanged = false;
 
   const todayKst = kstDateString(now);
-  const underDailyCap = state.publishCountToday < MAX_PUBLISH_PER_DAY;
+  const dailyCap = getDailyPublishCap(state);
+  const underDailyCap = state.publishCountToday < dailyCap;
   const readyAt = getPublishReadyAt(state, now);
   const readyMs = readyAt.getTime();
   const nextAt =
@@ -105,7 +107,7 @@ export function runAutomationHealthCheck(options = {}) {
     const waitMin = Math.ceil((readyMs - nowMs) / 60_000);
     issues.push({
       code: "publish-gap-wait",
-      message: `Slot passed; waiting ${waitMin}min for 4h gap after last publish (KST ${todayKst})`,
+      message: `Slot passed; waiting ${waitMin}min for ${MIN_PUBLISH_GAP_MINUTES}min gap after last publish (KST ${todayKst})`,
       severity: "info",
     });
   }

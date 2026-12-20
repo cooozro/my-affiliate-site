@@ -7,7 +7,7 @@ Automated draft writing, publishing, and Google Search Console indexing for AI P
 | Step | Where | Schedule |
 | --- | --- | --- |
 | Publish check | GitHub Actions `blog-automation.yml` | Every 15 min + hourly backup + on `main` push |
-| Publish draft | Same workflow | Max 1/day KST; next slot on following day |
+| Publish draft | Same workflow | Up to 4 new/day KST (+1 legacy draft/day while legacy drafts remain); 52–180 min random gap |
 | Draft replenish | Same workflow + `cursor-draft-replenish.yml` backup | Right after publish; backup every 15 min if pending |
 | Indexing | Google Indexing API | On each publish |
 
@@ -31,20 +31,20 @@ Drafts land as `draft: true` under `content/posts/` and appear in admin **임시
 
 | Rule | Value |
 | --- | --- |
-| Cron check | Every **15 minutes** + **hourly backup** (KST 08:00–23:00) + **every `main` push** |
+| Cron check | `blog-publish-slot.yml` every **15 minutes** (`*/15 * * * *`) + manual / Selahim dispatch |
 | Publish times | **Random** — not fixed clock times |
-| Gap between publishes | N/A within a day (1/day); next day uses first-slot offset |
-| First slot of KST day | **06:00 KST** anchor + **4–6h** random (typically 10:00–12:00) |
-| After daily cap (1/day) | Next slot rolls to **following KST day** |
-| Daily cap | Max **1** publish per KST day |
+| Gap between publishes | **Random 52–180 minutes** (minimum 52 min enforced even if two runs overlap) |
+| First slot of KST day | **06:00 KST** anchor + **52–180 min** random |
+| Daily cap | **4 new posts/day** + **1 legacy draft/day** while unpublished `legacyDraft: true` drafts remain (max 5/day); back to **4/day** once they are all published |
+| Gemini review gate | Before publish: both `en.md` + `ko.md` must be finished editions (no stub) and pass the Gemini review (`GEMINI_API_KEY` → `GEMINI_FALLBACK_API_KEY`, model `gemini-3.5-flash-lite`). Cache: `data/automation/gemini-review/<slug>.json` (hash of both editions) |
 
 `data/automation/state.json` stores `nextPublishAt` (UTC ISO). Admin shows the next slot in KST.
 
 **Draft frontmatter dates:** Buffer drafts should use `createdAt` for admin sort. Plain `date` on drafts is **display-only** — `publish-draft.mjs` overwrites it at go-live. Do **not** set future `date` on buffer drafts (that used to block the scheduler). To defer publication, set `publishAfter: YYYY-MM-DD` explicitly.
 
-**Weekdays:** There is **no** Sunday/weekend skip — publish and replenish run every day (KST) when slots are due and `cursor-draft-request.json` is pending. Low-traffic GitHub cron delay is the usual cause of “missed” slots, not a day-of-week rule.
+**Every day:** Sunday off was removed (2026-12-20) — publish and replenish run every day (KST) when slots are due. Low-traffic GitHub cron delay is the usual cause of “missed” slots.
 
-**GitHub cron reliability:** Scheduled workflows can be delayed or skipped on low-traffic repos. Mitigations: (1) `blog-publish-slot.yml` every **15 minutes** plus hourly backstop, (2) `main` push trigger, (3) catch-up logic when a slot is overdue 15+ minutes, (4) **4h minimum gap** enforced in `publish-draft.mjs` even if two workflows run in parallel.
+**GitHub cron reliability:** Scheduled workflows can be delayed or skipped on low-traffic repos. Mitigations: (1) `blog-publish-slot.yml` every **15 minutes**, (2) catch-up logic when a slot is overdue, (3) **52 min minimum gap** enforced in `publish-draft.mjs` even if two workflows run in parallel.
 
 **Do not** add a second scheduled publish workflow — `blog-automation.yml` only runs publish on `push` / manual dispatch (shares `git-write-main` lock with publish-slot).
 
@@ -54,7 +54,8 @@ Drafts land as `draft: true` under `content/posts/` and appear in admin **임시
 
 - **작성:** Cursor(요미)가 `draft: true` 임시글 작성 — **OpenAI API 미사용**
 - **보충:** 발행 직후 buffer < 1 → GitHub Actions가 **Cursor SDK**로 임시글 1건 작성 (PC 불필요)
-- **발행:** 하루 최대 **1건** (GitHub Actions); 다음 슬롯은 **다음날**
+- **발행:** 하루 새 글 최대 **4건** + 옛 초안(`legacyDraft: true`) 최대 1건 = 최대 5건 (GitHub Actions), 발행 간격 **52–180분 랜덤**
+- **검수:** `en.md`·`ko.md` 둘 다 완성본 + 제미나이 검수 통과만 발행 후보
 - **임시 보관(draft):** 항상 **1건** 대기 유지
 - **콘텐츠 기준:** `docs/CONTENT_STANDARDS.md` (구글 가이드 · 애드센스 · SEO)
 
@@ -89,6 +90,8 @@ Repository → Settings → Secrets and variables → Actions:
 | `CURSOR_API_KEY` | Optional (fallback) | Cursor agent writes drafts when DeepSeek key absent |
 | `DEEPSEEK_API_KEY` | **Preferred** (draft replenish) | DeepSeek JSON writer + module system prompt |
 | `OPENAI_API_KEY` | Optional | Last-resort OpenAI JSON writer |
+| `GEMINI_API_KEY` | Recommended (publish gate) | Primary Gemini key — pre-publish review + free translation (`gemini-3.5-flash-lite`) |
+| `GEMINI_FALLBACK_API_KEY` | Optional | Fallback Gemini key used automatically when the primary key fails / hits 429 |
 
 `REPLENISH_PROVIDER` can force `deepseek` / `cursor` / `openai`. Default order: DeepSeek → Cursor → OpenAI.
 

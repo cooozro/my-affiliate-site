@@ -28,6 +28,26 @@ export function isNeverPublishSlug(slug) {
   return NEVER_PUBLISH_SLUGS.has(slug);
 }
 
+/**
+ * Old DeepSeek-era drafts kept as one-extra-per-day legacy fillers until they
+ * are revised (V2) and unlocked. `legacyDraft: true` in frontmatter is the
+ * source of truth; this list is the fallback for files missing the flag.
+ */
+export const LEGACY_DRAFT_SLUGS = new Set([
+  "2026-power-banks-anker-737-review",
+  "2026-gaming-consoles-buying-guide",
+  "2026-washing-machines-buying-guide",
+  "2026-robot-vacuums-ecovacs-deebot-x8-review",
+  "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026",
+  "2026-webcams-elgato-facecam-pro-review",
+]);
+
+export function isLegacyDraftPost(slug, data) {
+  if (data?.legacyDraft === true) return true;
+  if (data?.legacyDraft === false) return false;
+  return LEGACY_DRAFT_SLUGS.has(slug);
+}
+
 export function listSlugDirs() {
   if (!fs.existsSync(POSTS_DIR)) return [];
   return fs
@@ -85,19 +105,62 @@ export function listDrafts() {
     if (en.data.automationBuffer === false) continue;
     if (en.data.tags?.includes?.("internal")) continue;
     if (!en.data.draft) continue;
-    if (en.data.automationBuffer === false) continue;
-    if (en.data.tags?.includes?.("internal")) continue;
 
     drafts.push({
       slug,
       createdAt: en.data.createdAt ?? fs.statSync(enPath).mtime.toISOString(),
       title: en.data.title,
+      legacyDraft: isLegacyDraftPost(slug, en.data),
     });
   }
 
   return drafts.sort(
     (a, b) => new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime(),
   );
+}
+
+/**
+ * Legacy drafts still unpublished (`draft: true`, `legacyDraft: true`) — whether
+ * or not they are currently queued (`automationBuffer !== false`).
+ */
+export function listLegacyDrafts() {
+  const out = [];
+  for (const slug of listSlugDirs()) {
+    const enPath = path.join(POSTS_DIR, slug, "en.md");
+    if (!fs.existsSync(enPath)) continue;
+    const { data } = readPost(slug, "en");
+    if (!data.draft) continue;
+    if (!isLegacyDraftPost(slug, data)) continue;
+    out.push({
+      slug,
+      title: data.title,
+      queued: data.automationBuffer !== false,
+      deferred: Boolean(data.publishAfter ?? data.scheduledPublishDate),
+    });
+  }
+  return out.sort((a, b) => a.slug.localeCompare(b.slug));
+}
+
+/** True while any unpublished legacy draft remains (drives the +1/day slot). */
+export function hasRemainingLegacyDrafts() {
+  return listLegacyDrafts().length > 0;
+}
+
+/** Count live legacy posts whose KST publish day matches `dateKst`. */
+export function countPublishedLegacyOnKstDate(dateKst = kstDateString()) {
+  let count = 0;
+  for (const slug of listSlugDirs()) {
+    const enPath = path.join(POSTS_DIR, slug, "en.md");
+    if (!fs.existsSync(enPath)) continue;
+    const { data } = readPost(slug, "en");
+    if (data.draft) continue;
+    if (!isLegacyDraftPost(slug, data)) continue;
+    const pubKst = data.publishedAt
+      ? kstDateString(new Date(data.publishedAt))
+      : String(data.date ?? "").slice(0, 10);
+    if (pubKst === dateKst) count++;
+  }
+  return count;
 }
 
 export function countDrafts() {
@@ -230,6 +293,7 @@ export function validatePostFiles(slug, options = {}) {
     phase,
     state,
     applyRepair,
+    skipGeminiReview: options.skipGeminiReview === true,
   });
 
   return integrityIssuesFlat(result);

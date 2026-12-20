@@ -13,17 +13,13 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-09-09T00:57:59.835Z",
-  "nextPublishAt": "2026-09-10T02:33:00.000Z",
-  "scheduledSlots": [
-    "2026-09-08T17:38:00.000Z",
-    "2026-09-09T17:55:00.000Z"
-  ],
-  "scheduledGapHours": 5.55,
-  "publishCountToday": 2,
-  "publishDateKst": "2026-09-09",
+  "lastPublishAt": null,
+  "nextPublishAt": null,
+  "scheduledGapHours": null,
+  "publishCountToday": 0,
+  "publishDateKst": "2026-12-20",
   "writeCountToday": 0,
-  "writeDateKst": "2026-09-09",
+  "writeDateKst": "2026-12-20",
   "history": [
     {
       "action": "publish",
@@ -361,23 +357,7 @@
     }
   ],
   "schedulerPaused": false,
-  "lastHealthCheck": {
-    "at": "2026-09-09T06:55:32.578Z",
-    "issueCount": 2,
-    "issues": [
-      {
-        "code": "draft-integrity-issues",
-        "message": "2 draft(s) have publish gate issues",
-        "severity": "warning"
-      },
-      {
-        "code": "duplicate-topic-drafts",
-        "message": "Duplicate topic drafts: power-banks×3",
-        "severity": "error"
-      }
-    ],
-    "repairs": []
-  },
+  "scheduledSlots": [],
   "topicHistory": [
     {
       "id": "meta-compact-footprint-appliances",
@@ -617,28 +597,6 @@
       "at": "2026-08-13T04:56:27.757Z"
     }
   ],
-  "lastPublishSkipReason": {
-    "at": "2026-09-04T02:05:55.473Z",
-    "reason": "integrity-gate",
-    "triedSlugs": [
-      "2026-budget-wireless-earbuds-spec-comparison",
-      "2026-power-banks-anker-737-review",
-      "2026-gaming-consoles-buying-guide",
-      "2026-apartment-robot-vacuum-comparison",
-      "2026-usb-c-hubs-caldigit-ts4-review",
-      "2026-mechanical-keyboards-keychron-q1-pro-review",
-      "2026-budget-fitness-trackers-checklist",
-      "2026-webcams-remote-work-head-to-head",
-      "2026-budget-monitors-scenario-guide",
-      "2026-washing-machines-buying-guide",
-      "2026-robot-vacuums-ecovacs-deebot-x8-review"
-    ],
-    "deferredSkipped": 10,
-    "integritySkipped": 1,
-    "diversitySkipped": 0,
-    "publishableCount": 1,
-    "publishEligibleCount": 0
-  },
   "modelPickHistory": [
     {
       "topicId": "bluetooth-speakers",
@@ -650,5 +608,6 @@
       "modelId": "bio-bidet-bb-2000",
       "at": "2026-08-26T13:20:01.213Z"
     }
-  ]
+  ],
+  "dailyPublishCap": 4
 }

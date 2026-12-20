@@ -1,8 +1,26 @@
-export const MAX_PUBLISH_PER_DAY = 1;
+/**
+ * Publish schedule helpers (KST) — aipick.shop automation.
+ *
+ * Rules (owner-approved 2026-12-20 11:16 KST):
+ * - Every day (Sunday off removed).
+ * - Up to 4 new posts per KST day, plus up to 1 legacy draft per day while any
+ *   unpublished `legacyDraft: true` draft remains → max 5/day, auto back to 4/day
+ *   once the legacy drafts are gone.
+ * - Random gap of 52–180 minutes between publishes (minimum 52 min).
+ */
+
+export const MAX_PUBLISH_PER_DAY = 4;
+export const MAX_LEGACY_PUBLISH_PER_DAY = 1;
 /** Ready drafts waiting to go live — filled during the DeepSeek discount window. */
 export const TARGET_DRAFT_COUNT = 6;
-export const MIN_PUBLISH_GAP_HOURS = 4;
-export const MAX_PUBLISH_GAP_HOURS = 6;
+
+export const MIN_PUBLISH_GAP_MINUTES = 52;
+export const MAX_PUBLISH_GAP_MINUTES = 180;
+/** @deprecated Use MIN_PUBLISH_GAP_MINUTES — kept for older importers. */
+export const MIN_PUBLISH_GAP_HOURS = MIN_PUBLISH_GAP_MINUTES / 60;
+/** @deprecated Use MAX_PUBLISH_GAP_MINUTES — kept for older importers. */
+export const MAX_PUBLISH_GAP_HOURS = MAX_PUBLISH_GAP_MINUTES / 60;
+
 /**
  * DeepSeek off-peak (50%) in KST — not a UTC clock window.
  * Weekend (Sat–Sun): all day.
@@ -11,7 +29,7 @@ export const MAX_PUBLISH_GAP_HOURS = 6;
  * Continuous cheap block: Friday 19:00 → Monday 10:00.
  */
 export const DEEPSEEK_DISCOUNT_TZ = "Asia/Seoul";
-/** First publish anchor each KST day (06:00) plus a 4–6h random offset. */
+/** First publish anchor each KST day (06:00) plus a 52–180 min random offset. */
 export const KST_DAY_START_HOUR = 6;
 
 function kstDateString(date = new Date()) {
@@ -33,16 +51,48 @@ function parseKstDateString(dateString) {
   return { year, month, day };
 }
 
+function roundHours(ms) {
+  return Math.round((ms / 3_600_000) * 100) / 100;
+}
+
+/** Daily limit: 4 new + 1 legacy draft while legacy drafts remain. */
+export function dailyPublishLimit({ legacyRemaining = false } = {}) {
+  return MAX_PUBLISH_PER_DAY + (legacyRemaining ? MAX_LEGACY_PUBLISH_PER_DAY : 0);
+}
+
+/**
+ * Effective cap for TODAY: the +1 legacy slot only counts when a legacy draft
+ * is actually queued (automationBuffer !== false) or already went live today.
+ */
+export function resolveEffectiveDailyCap({
+  legacyRemaining = false,
+  legacyInQueue = false,
+  legacyToday = 0,
+} = {}) {
+  const extra =
+    legacyRemaining && (legacyInQueue || legacyToday > 0)
+      ? MAX_LEGACY_PUBLISH_PER_DAY
+      : 0;
+  return MAX_PUBLISH_PER_DAY + extra;
+}
+
+/** Cap stored on state by publish-draft/run (falls back to 4/day). */
+export function getDailyPublishCap(state) {
+  const stored = Number(state?.dailyPublishCap);
+  if (Number.isFinite(stored) && stored >= 1) return stored;
+  return MAX_PUBLISH_PER_DAY;
+}
+
 export function randomPublishGapMs() {
-  const min = MIN_PUBLISH_GAP_HOURS * 60 * 60 * 1000;
-  const max = MAX_PUBLISH_GAP_HOURS * 60 * 60 * 1000;
+  const min = MIN_PUBLISH_GAP_MINUTES * 60 * 1000;
+  const max = MAX_PUBLISH_GAP_MINUTES * 60 * 1000;
   return min + Math.floor(Math.random() * (max - min + 1));
 }
 
-/** Random 4–6 hours in whole-minute steps from the 06:00 KST anchor. */
+/** Random 52–180 minutes in whole-minute steps from the 06:00 KST anchor. */
 export function randomFirstSlotOffsetMs() {
-  const minMinutes = MIN_PUBLISH_GAP_HOURS * 60;
-  const maxMinutes = MAX_PUBLISH_GAP_HOURS * 60;
+  const minMinutes = MIN_PUBLISH_GAP_MINUTES;
+  const maxMinutes = MAX_PUBLISH_GAP_MINUTES;
   const minutes =
     minMinutes + Math.floor(Math.random() * (maxMinutes - minMinutes + 1));
   return minutes * 60 * 1000;
@@ -89,13 +139,9 @@ export function isDeepseekDiscountUtc(date = new Date()) {
   return isDeepseekDiscountKst(date);
 }
 
-/** 주6일 — 일요일만 휴무 (토요일 포함). */
-export function isAipickPublishCalendarDay(date = new Date()) {
-  const weekday = new Intl.DateTimeFormat("en-US", {
-    timeZone: "Asia/Seoul",
-    weekday: "short",
-  }).format(date);
-  return weekday !== "Sun";
+/** 매일 발행 — 일요일 휴무 제거 (2026-12-20). Kept for callers that still ask. */
+export function isAipickPublishCalendarDay(_date = new Date()) {
+  return true;
 }
 
 function nextPublishDayAnchor(from = new Date(), includeToday = false) {
@@ -121,7 +167,7 @@ export function scheduleNextDayFirstPublish(state, from = new Date()) {
   const offsetMs = randomFirstSlotOffsetMs();
   const tomorrowAnchor = nextPublishDayAnchor(from, false);
 
-  state.scheduledGapHours = Math.round((offsetMs / 3_600_000) * 100) / 100;
+  state.scheduledGapHours = roundHours(offsetMs);
   state.nextPublishAt = new Date(tomorrowAnchor.getTime() + offsetMs).toISOString();
 }
 
@@ -142,7 +188,7 @@ export function scheduleFirstPublishOfDay(state, from = new Date()) {
   const anchor = kstDayAnchorUtc(todayKst, KST_DAY_START_HOUR);
   const target = anchor.getTime() + offsetMs;
 
-  state.scheduledGapHours = Math.round((offsetMs / 3_600_000) * 100) / 100;
+  state.scheduledGapHours = roundHours(offsetMs);
 
   if (target <= from.getTime()) {
     // Morning window already passed — publish on the next cron check, not tomorrow.
@@ -154,22 +200,24 @@ export function scheduleFirstPublishOfDay(state, from = new Date()) {
   state.nextPublishAt = new Date(target).toISOString();
 }
 
-export function scheduleNextPublishAfterSuccess(state) {
-  if (state.publishCountToday >= MAX_PUBLISH_PER_DAY) {
+export function scheduleNextPublishAfterSuccess(state, options = {}) {
+  const cap = options.dailyCap ?? getDailyPublishCap(state);
+  if ((state.publishCountToday ?? 0) >= cap) {
     scheduleNextDayFirstPublish(state);
     return;
   }
 
   const gapMs = randomPublishGapMs();
-  state.scheduledGapHours = Math.round((gapMs / 3_600_000) * 100) / 100;
+  state.scheduledGapHours = roundHours(gapMs);
   state.nextPublishAt = new Date(Date.now() + gapMs).toISOString();
 }
 
 /** Fix stale slots that still point to today after the daily cap is reached. */
 export function reconcilePublishSchedule(state, from = new Date()) {
   let changed = false;
+  const cap = getDailyPublishCap(state);
 
-  if (state.publishCountToday >= MAX_PUBLISH_PER_DAY && state.nextPublishAt) {
+  if ((state.publishCountToday ?? 0) >= cap && state.nextPublishAt) {
     const nextKstDate = kstDateString(new Date(state.nextPublishAt));
     const todayKst = kstDateString(from);
     if (nextKstDate === todayKst) {
@@ -179,14 +227,13 @@ export function reconcilePublishSchedule(state, from = new Date()) {
   }
 
   if (
-    state.publishCountToday < MAX_PUBLISH_PER_DAY &&
+    (state.publishCountToday ?? 0) < cap &&
     state.nextPublishAt
   ) {
     const nextKst = kstDateString(new Date(state.nextPublishAt));
     const todayKst = kstDateString(from);
-    // Pull a future slot back only on a real publish day.
-    // Sunday ticks used to re-roll Monday 10–12h every cron.
-    if (nextKst > todayKst && isAipickPublishCalendarDay(from)) {
+    // Pull a future slot back when today still has publish capacity left.
+    if (nextKst > todayKst) {
       scheduleFirstPublishOfDay(state, from);
       changed = true;
     }
@@ -196,10 +243,13 @@ export function reconcilePublishSchedule(state, from = new Date()) {
 }
 
 /**
- * If today's first slot window passed but nothing published yet, publish on next cron.
+ * If today's FIRST slot window passed but nothing published yet, publish on next cron.
+ * Later slots of a multi-post day are left alone — their gap is already scheduled.
  */
 export function reconcileOverduePublishSlot(state, from = new Date()) {
-  if (state.publishCountToday >= MAX_PUBLISH_PER_DAY) return false;
+  const cap = getDailyPublishCap(state);
+  if ((state.publishCountToday ?? 0) >= cap) return false;
+  if ((state.publishCountToday ?? 0) > 0) return false;
 
   const todayKst = kstDateString(from);
   if (state.publishDateKst !== todayKst) return false;
@@ -210,7 +260,7 @@ export function reconcileOverduePublishSlot(state, from = new Date()) {
   if (nextMs <= now) return false;
 
   const anchor = kstDayAnchorUtc(todayKst, KST_DAY_START_HOUR);
-  const staleAfterMs = anchor.getTime() + MAX_PUBLISH_GAP_HOURS * 60 * 60 * 1000;
+  const staleAfterMs = anchor.getTime() + MAX_PUBLISH_GAP_MINUTES * 60 * 1000;
 
   if (now >= staleAfterMs) {
     state.scheduledGapHours = 0;
@@ -221,15 +271,16 @@ export function reconcileOverduePublishSlot(state, from = new Date()) {
   return false;
 }
 
-/** Repair catch-up slots that were saved without a real 4–6h gap after publish. */
+/** Repair catch-up slots saved without a real ≥52min gap after the last publish. */
 export function reconcileStaleCatchUpSlot(state, from = new Date()) {
-  if (state.publishCountToday >= MAX_PUBLISH_PER_DAY) return false;
+  const cap = getDailyPublishCap(state);
+  if ((state.publishCountToday ?? 0) >= cap) return false;
   if (!state.lastPublishAt || !state.nextPublishAt) return false;
 
   const now = from.getTime();
   const lastMs = new Date(state.lastPublishAt).getTime();
   const nextMs = new Date(state.nextPublishAt).getTime();
-  const minGapMs = MIN_PUBLISH_GAP_HOURS * 60 * 60 * 1000;
+  const minGapMs = MIN_PUBLISH_GAP_MINUTES * 60 * 1000;
 
   // Slot already due — never push it forward; publish should run on this cron.
   if (nextMs <= now) return false;
@@ -242,7 +293,7 @@ export function reconcileStaleCatchUpSlot(state, from = new Date()) {
       ? state.scheduledGapHours * 3_600_000
       : null;
   const gapMs = storedGapMs ?? randomPublishGapMs();
-  state.scheduledGapHours = Math.round((gapMs / 3_600_000) * 100) / 100;
+  state.scheduledGapHours = roundHours(gapMs);
   const candidate = lastMs + gapMs;
   state.nextPublishAt = new Date(
     candidate > now ? candidate : now,
@@ -259,7 +310,7 @@ export function ensureNextPublishAt(state) {
   if (state.nextPublishAt) return;
 
   if (state.lastPublishAt) {
-    if (state.publishCountToday >= MAX_PUBLISH_PER_DAY) {
+    if ((state.publishCountToday ?? 0) >= getDailyPublishCap(state)) {
       scheduleNextDayFirstPublish(state);
       return;
     }
@@ -271,7 +322,7 @@ export function ensureNextPublishAt(state) {
     state.nextPublishAt = (
       candidate.getTime() > Date.now() ? candidate : new Date()
     ).toISOString();
-    state.scheduledGapHours = Math.round((gapMs / 3_600_000) * 100) / 100;
+    state.scheduledGapHours = roundHours(gapMs);
     return;
   }
 
@@ -292,10 +343,10 @@ export function formatKst(isoString) {
 
 /** Earliest time allowed for the next publish (slot AND min gap after last publish). */
 export function minGapPublishAt(state) {
-  if (!state.lastPublishAt || !(state.publishCountToday > 0)) return null;
+  if (!state.lastPublishAt || !((state.publishCountToday ?? 0) > 0)) return null;
   return new Date(
     new Date(state.lastPublishAt).getTime() +
-      MIN_PUBLISH_GAP_HOURS * 60 * 60 * 1000,
+      MIN_PUBLISH_GAP_MINUTES * 60 * 1000,
   );
 }
 
@@ -309,7 +360,7 @@ export function getPublishReadyAt(state, from = new Date()) {
   return new Date(Math.max(...candidates));
 }
 
-/** Keep nextPublishAt aligned with the 4h gap — never push an already-due slot. */
+/** Keep nextPublishAt aligned with the 52min gap — never push an already-due slot. */
 export function reconcilePublishSlotWithGap(state, from = new Date()) {
   if (!state.nextPublishAt) return false;
 

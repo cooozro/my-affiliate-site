@@ -12,6 +12,7 @@ tags:
   - 4K webcam
   - streaming camera
 draft: true
+legacyDraft: true
 contentProfile: model-deep-dive
 topicId: webcams
 topicCluster: peripherals
@@ -30,6 +31,7 @@ modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.lgnewsroom.com/'
 updatedAt: '2026-11-25T02:35:41.502Z'
+automationBuffer: false
 ---
 <div class="editorial-disclosure" style="border-left: 3px solid #64748b; padding: 12px 16px; margin-bottom: 24px; background-color: rgba(100, 116, 139, 0.08); font-size: 0.9rem;">
   <strong>Editorial Methodology Note:</strong> This buying analysis cross-checks Elgato's official engineering datasheets, retail pricing trends, and verified long-term owner reports rather than relying on short-term hands-on loaner impressions.

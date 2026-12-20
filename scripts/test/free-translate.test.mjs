@@ -27,6 +27,8 @@ function textResponse(text, status = 200) {
 }
 
 process.env.GEMINI_API_KEY = "test-gemini";
+delete process.env.GEMINI_FALLBACK_API_KEY;
+delete process.env.GEMINI_MODEL;
 delete process.env.GOOGLE_TRANSLATE_API_KEY;
 delete process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
 
@@ -189,8 +191,72 @@ assert.equal(ko.provider, "gemini");
 assert.equal(ko.titleKo, "영문 리뷰 한글화");
 assert.match(ko.bodyKo, /본문/);
 
+// 3b) Preferred model gemini-3.5-flash-lite + primary 429 → GEMINI_FALLBACK_API_KEY
+calls.length = 0;
+process.env.GEMINI_FALLBACK_API_KEY = "test-gemini-fallback";
+installFetch(async ({ url, init }) => {
+  if (!url.includes("generativelanguage.googleapis.com")) {
+    return textResponse("unexpected", 500);
+  }
+  if (url.includes("key=test-gemini&") || url.endsWith("key=test-gemini")) {
+    return textResponse("quota exceeded", 429);
+  }
+  const body = JSON.parse(String(init.body));
+  const wantsJson = body?.generationConfig?.responseMimeType === "application/json";
+  if (wantsJson) {
+    return jsonResponse({
+      candidates: [
+        {
+          content: {
+            parts: [
+              {
+                text: JSON.stringify({
+                  titleEn: "Fallback Title",
+                  descriptionEn: "Fallback description text for the article.",
+                  tagsEn: ["a", "b", "c"],
+                }),
+              },
+            ],
+          },
+          finishReason: "STOP",
+        },
+      ],
+    });
+  }
+  return jsonResponse({
+    candidates: [
+      {
+        content: { parts: [{ text: "<p>fallback body</p>" }] },
+        finishReason: "STOP",
+      },
+    ],
+  });
+});
+
+const fallback = await translatePostFields({
+  direction: "ko-to-en",
+  title: "대체 키 제목",
+  description: "설명",
+  body: "<p>본문</p>",
+  tags: ["태그"],
+});
+assert.equal(fallback.provider, "gemini");
+assert.equal(fallback.titleEn, "Fallback Title");
+assert.ok(
+  calls.some((c) => c.url.includes("/models/gemini-3.5-flash-lite:generateContent")),
+  "preferred model gemini-3.5-flash-lite must be tried first",
+);
+assert.ok(calls.some((c) => c.url.includes("key=test-gemini-fallback")));
+assert.ok(calls.every((c) => !c.url.includes("/models/gemini-2.5-flash:")), "retired model removed");
+assert.ok(
+  calls[0].url.endsWith("key=test-gemini") && !calls[0].url.includes("fallback"),
+  "primary key tried first",
+);
+delete process.env.GEMINI_FALLBACK_API_KEY;
+
 // 4) No keys
 delete process.env.GEMINI_API_KEY;
+delete process.env.GEMINI_FALLBACK_API_KEY;
 delete process.env.GOOGLE_TRANSLATE_API_KEY;
 delete process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
 const fresh = await import(`../automation/free-translate.mjs?reload=${Date.now()}`);

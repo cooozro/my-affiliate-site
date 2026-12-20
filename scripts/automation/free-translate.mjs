@@ -8,14 +8,13 @@
  */
 
 import { createSign } from "crypto";
+import {
+  extractJsonObject,
+  geminiGenerate,
+  hasGeminiApiKey,
+} from "./gemini-client.mjs";
 
-const GEMINI_MODELS = [
-  process.env.GEMINI_MODEL?.trim(),
-  "gemini-2.5-flash",
-  "gemini-2.5-flash-lite",
-  "gemini-3.1-flash-lite",
-  "gemini-3.6-flash",
-].filter(Boolean);
+export { extractJsonObject };
 
 const TRANSLATE_SCOPE = "https://www.googleapis.com/auth/cloud-translation";
 const BODY_CHUNK_MAX = 3500;
@@ -28,71 +27,8 @@ function base64url(input) {
     .replace(/\//g, "_");
 }
 
-/** Extract first balanced JSON object; ignore trailing prose after it. */
-export function extractJsonObject(text) {
-  const trimmed = String(text ?? "").trim();
-  try {
-    return JSON.parse(trimmed);
-  } catch {
-    /* continue */
-  }
-
-  const fenced = trimmed.match(/```(?:json)?\s*([\s\S]*?)```/i);
-  if (fenced?.[1]) {
-    try {
-      return JSON.parse(fenced[1].trim());
-    } catch {
-      /* continue */
-    }
-  }
-
-  const start = trimmed.indexOf("{");
-  if (start < 0) {
-    throw new Error("Model response was not valid JSON (no object found)");
-  }
-
-  let depth = 0;
-  let inString = false;
-  let escape = false;
-  for (let i = start; i < trimmed.length; i += 1) {
-    const ch = trimmed[i];
-    if (inString) {
-      if (escape) {
-        escape = false;
-      } else if (ch === "\\") {
-        escape = true;
-      } else if (ch === '"') {
-        inString = false;
-      }
-      continue;
-    }
-    if (ch === '"') {
-      inString = true;
-      continue;
-    }
-    if (ch === "{") depth += 1;
-    if (ch === "}") {
-      depth -= 1;
-      if (depth === 0) {
-        const slice = trimmed.slice(start, i + 1);
-        try {
-          return JSON.parse(slice);
-        } catch (error) {
-          const detail =
-            error instanceof Error ? error.message : String(error);
-          throw new Error(`Model response was not valid JSON (${detail})`);
-        }
-      }
-    }
-  }
-
-  throw new Error(
-    "Model response was not valid JSON (truncated or unbalanced object)",
-  );
-}
-
 export function hasGeminiTranslateKey() {
-  return Boolean(process.env.GEMINI_API_KEY?.trim());
+  return hasGeminiApiKey();
 }
 
 export function hasGoogleTranslateConfig() {
@@ -159,67 +95,6 @@ function normalizeResult(parsed, direction) {
     bodyKo: body,
     tagsKo: tags,
   };
-}
-
-async function geminiGenerate({ system, user, json = false }) {
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!apiKey) {
-    throw new Error("GEMINI_API_KEY not set");
-  }
-
-  let lastError = null;
-  for (const model of GEMINI_MODELS) {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-    const generationConfig = {
-      temperature: 0.2,
-      maxOutputTokens: 8192,
-    };
-    if (json) {
-      generationConfig.responseMimeType = "application/json";
-    }
-
-    const response = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: system }] },
-        contents: [{ role: "user", parts: [{ text: user }] }],
-        generationConfig,
-      }),
-    });
-    const raw = await response.text();
-    if (!response.ok) {
-      lastError = new Error(
-        `Gemini ${model} ${response.status}: ${raw.slice(0, 240)}`,
-      );
-      continue;
-    }
-    let data;
-    try {
-      data = JSON.parse(raw);
-    } catch {
-      lastError = new Error(`Gemini ${model} returned non-JSON envelope`);
-      continue;
-    }
-    const finish = data?.candidates?.[0]?.finishReason;
-    const text = (data?.candidates ?? [])
-      .flatMap((c) => c?.content?.parts ?? [])
-      .map((p) => p?.text ?? "")
-      .join("")
-      .trim();
-    if (!text) {
-      lastError = new Error(
-        `Gemini ${model} empty candidates (finish=${finish ?? "n/a"})`,
-      );
-      continue;
-    }
-    if (finish === "MAX_TOKENS" && json) {
-      lastError = new Error(`Gemini ${model} truncated JSON (MAX_TOKENS)`);
-      continue;
-    }
-    return { text, model, finish };
-  }
-  throw lastError ?? new Error("Gemini translation failed");
 }
 
 async function geminiGenerateJson({ system, user }) {
@@ -529,7 +404,7 @@ export async function translatePostFields(input) {
   }
   if (!hasFreeTranslateConfig()) {
     throw new Error(
-      "No free translate key set. Add GEMINI_API_KEY (preferred) or GOOGLE_TRANSLATE_API_KEY / GOOGLE_SERVICE_ACCOUNT_JSON.",
+      "No free translate key set. Add GEMINI_API_KEY (or GEMINI_FALLBACK_API_KEY) or GOOGLE_TRANSLATE_API_KEY / GOOGLE_SERVICE_ACCOUNT_JSON.",
     );
   }
 

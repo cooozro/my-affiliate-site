@@ -33,6 +33,8 @@ import { FORMULAIC_TITLE_PATTERNS } from "./editorial-standards.mjs";
 import { CONTENT_PROFILES } from "../content-profiles.mjs";
 import { inferPostTopic } from "../infer-post-topic.mjs";
 import { getTopicById } from "../../automation/topics.mjs";
+import { auditPostLocaleCompletion } from "../post-completion.mjs";
+import { evaluateGeminiReviewGate } from "../gemini-review-cache.mjs";
 import { getCurrentSeason, isTopicInSeason, SEASONAL_ONLY_TOPIC_IDS } from "../season-topics.mjs";
 import { validateReplenishTopicUnique } from "./automation-guard.mjs";
 import { wouldViolateTopicDiversity } from "../topic-diversity.mjs";
@@ -694,6 +696,7 @@ export function verifyPostIntegrity(root, slug, options = {}) {
   const phase = options.phase ?? "publish";
   const state = options.state ?? null;
   const priorRepairs = options.repairs ?? [];
+  const skipGeminiReview = options.skipGeminiReview === true;
 
   const enPeek = readLocaleFile(root, slug, "en");
   const koPeek = readLocaleFile(root, slug, "ko");
@@ -762,6 +765,22 @@ export function verifyPostIntegrity(root, slug, options = {}) {
     auditStructural(root, slug, locale, file.data, file.content, phase, bucket);
   }
 
+  // Publish candidates (still draft) must have BOTH editions finished (no stub
+  // / "edition in preparation") and a current passing Gemini review.
+  if (phase === "publish" && peekData?.draft === true) {
+    for (const message of auditPostLocaleCompletion(root, slug)) {
+      addError(bucket, message);
+    }
+    if (!skipGeminiReview) {
+      const reviewGate = evaluateGeminiReviewGate(root, slug);
+      if (!reviewGate.ok) {
+        for (const message of reviewGate.issues) {
+          addError(bucket, message);
+        }
+      }
+    }
+  }
+
   const qualityIssues = auditPostForPublish(root, slug);
   for (const message of qualityIssues) {
     addError(bucket, message);
@@ -780,9 +799,15 @@ export function runPublishIntegrityGate(root, slug, options = {}) {
   const phase = options.phase ?? "publish";
   const applyRepair = options.applyRepair !== false;
   const state = options.state ?? null;
+  const skipGeminiReview = options.skipGeminiReview === true;
 
   const repairs = applyRepair ? repairPost(root, slug) : [];
-  const result = verifyPostIntegrity(root, slug, { phase, state, repairs });
+  const result = verifyPostIntegrity(root, slug, {
+    phase,
+    state,
+    repairs,
+    skipGeminiReview,
+  });
 
   if (!result.ok) {
     console.error(`❌ publish blocked — integrity gate (${phase}): ${slug}`);

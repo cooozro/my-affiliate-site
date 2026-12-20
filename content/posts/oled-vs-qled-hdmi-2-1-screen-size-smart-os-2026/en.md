@@ -11,6 +11,7 @@ tags:
   - screen size distance
   - smart TV OS
 draft: true
+legacyDraft: true
 contentProfile: head-to-head
 topicId: television
 topicCluster: large-appliances
@@ -24,6 +25,7 @@ coverImageAltKo: OLED TV living room
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-09-08T18:25:14.501Z'
+automationBuffer: false
 ---
 ## Why this TV decision is harder than it looks
 

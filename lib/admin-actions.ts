@@ -31,8 +31,8 @@ import {
 import fs from "fs";
 import path from "path";
 import {
-  MAX_PUBLISH_PER_DAY,
   previewPublishSchedule,
+  resolveDailyCap,
   TARGET_DRAFT_COUNT,
 } from "@/lib/publish-schedule";
 import {
@@ -181,7 +181,7 @@ async function buildOperationsBrief(
     formatDeckRemaining,
     uniqueTopicCount,
     scheduler: {
-      maxPublishPerDay: MAX_PUBLISH_PER_DAY,
+      maxPublishPerDay: resolveDailyCap(state),
       targetDraftCount: TARGET_DRAFT_COUNT,
       nextPublishAtKst: schedulerPaused
         ? "중단됨"
@@ -475,7 +475,7 @@ export async function getAutomationStatus(): Promise<AutomationStatus> {
     gapLabel: schedulerPaused ? "—" : schedule.gapLabel,
     slotOverdue: schedulerPaused ? false : schedule.slotOverdue,
     publishCountToday: schedule.publishCountToday,
-    maxPublishPerDay: MAX_PUBLISH_PER_DAY,
+    maxPublishPerDay: schedule.dailyCap,
     lastPublishAt:
       typeof state.lastPublishAt === "string" ? state.lastPublishAt : null,
     stateSource,

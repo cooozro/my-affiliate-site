@@ -11,6 +11,7 @@ tags:
   - 4K 웹캠
   - 스트리밍 카메라
 draft: true
+legacyDraft: true
 contentProfile: model-deep-dive
 topicId: webcams
 topicCluster: peripherals
@@ -26,6 +27,7 @@ modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.lgnewsroom.com/'
 updatedAt: '2026-09-09T01:06:19.003Z'
+automationBuffer: false
 ---
 ## 미러리스 카메라를 대체하려는 웹캠
 

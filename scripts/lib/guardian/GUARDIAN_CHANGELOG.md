@@ -4,6 +4,18 @@ All changes under `scripts/lib/guardian/` require owner approval before commit.
 
 Record **impact on other modules** when proposing a change.
 
+## 2026-12-20 — Both-locale completion gate + Gemini pre-publish review gate (owner-approved)
+
+**Approved:** 형님 승인 2026-12-20 11:16 KST (aipick 자동발행 파이프라인: 하루 4편 + 옛 초안 1편, 52–180분 랜덤 텀, 제미나이 검수).
+
+**Added (publish phase, drafts only — `data.draft === true`):**
+
+- `auditPostLocaleCompletion` (`scripts/lib/post-completion.mjs`): blocks publish candidates whose `en.md` or `ko.md` is still a stub / "edition in preparation" / has too few sections or too-short body.
+- `evaluateGeminiReviewGate` (`scripts/lib/gemini-review-cache.mjs`): requires a passing Gemini review cached at `data/automation/gemini-review/<slug>.json` whose SHA-256 content hash (en+ko title/description/body + prompt version) matches the current files.
+- `skipGeminiReview` option on `runPublishIntegrityGate` / `verifyPostIntegrity` lets `publish-draft.mjs` run repairs first, then request the review, then run the final strict verify.
+
+**Impact:** `scripts/automation/publish-draft.mjs` (calls the review before the final gate), `scripts/automation/posts-fs.mjs` (passes `skipGeminiReview`), admin manual publish (`lib/admin-actions.ts` → `runPublishIntegrityGate` publish phase now requires a passing review for drafts). Published posts (`draft: false`) and draft-phase audits (`check-integrity --draft`) are unaffected. No API breaks — existing exports keep their signatures.
+
 ## 2026-08-11 — Description trim must write frontmatter
 
 **Root cause:** `repairPostLocale` trimmed long SEO descriptions in memory and logged a repair, but only assigned `data[key]` when a typo fix also changed the string — so length gates still failed.

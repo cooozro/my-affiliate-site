@@ -1,10 +1,14 @@
 /** Read-only publish schedule helpers for Next.js admin (no filesystem writes). */
 
-export const MAX_PUBLISH_PER_DAY = 1;
+/** 4 new posts per KST day + up to 1 legacy draft/day while legacy drafts remain. */
+export const MAX_PUBLISH_PER_DAY = 4;
+export const MAX_LEGACY_PUBLISH_PER_DAY = 1;
 export const TARGET_DRAFT_COUNT = 1;
 export const KST_DAY_START_HOUR = 6;
-export const MIN_PUBLISH_GAP_HOURS = 4;
-export const MAX_PUBLISH_GAP_HOURS = 6;
+export const MIN_PUBLISH_GAP_MINUTES = 52;
+export const MAX_PUBLISH_GAP_MINUTES = 180;
+export const MIN_PUBLISH_GAP_HOURS = MIN_PUBLISH_GAP_MINUTES / 60;
+export const MAX_PUBLISH_GAP_HOURS = MAX_PUBLISH_GAP_MINUTES / 60;
 
 export type PublishSchedulePreview = {
   publishCountToday: number;
@@ -15,7 +19,16 @@ export type PublishSchedulePreview = {
   gapLabel: string;
   slotOverdue: boolean;
   dailyCapReached: boolean;
+  dailyCap: number;
 };
+
+/** Effective cap stored on state by the automation (falls back to 4/day). */
+export function resolveDailyCap(rawState: Record<string, unknown>): number {
+  const stored = rawState.dailyPublishCap;
+  return typeof stored === "number" && stored >= 1
+    ? stored
+    : MAX_PUBLISH_PER_DAY;
+}
 
 function kstDateString(date = new Date()) {
   return new Intl.DateTimeFormat("en-CA", {
@@ -30,10 +43,11 @@ function formatGapLabel(
   gapHours: number | null,
   dailyCapReached: boolean,
 ): string {
-  if (dailyCapReached) return "내일 06:00 + 4–6h";
+  if (dailyCapReached) return "내일 06:00 + 52–180분";
   if (gapHours === null) return "—";
   if (gapHours === 0) return "즉시 (catch-up)";
-  return `${gapHours}h (4–6h 랜덤)`;
+  const minutes = Math.round(gapHours * 60);
+  return `${minutes}분 (52–180분 랜덤)`;
 }
 
 /**
@@ -54,7 +68,8 @@ export function previewPublishSchedule(
 
   const publishCountToday =
     storedDateKst === todayKst ? storedCount : 0;
-  const dailyCapReached = publishCountToday >= MAX_PUBLISH_PER_DAY;
+  const dailyCap = resolveDailyCap(rawState);
+  const dailyCapReached = publishCountToday >= dailyCap;
 
   const nextPublishAt =
     typeof rawState.nextPublishAt === "string" ? rawState.nextPublishAt : null;
@@ -83,6 +98,7 @@ export function previewPublishSchedule(
     gapLabel: formatGapLabel(scheduledGapHours, dailyCapReached),
     slotOverdue,
     dailyCapReached,
+    dailyCap,
   };
 }
 

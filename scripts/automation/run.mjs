@@ -13,10 +13,12 @@
  */
 
 import { generateOneDraft, maintainDraftBuffer } from "./generate-draft.mjs";
-import { publishOneDraft } from "./publish-draft.mjs";
+import { publishOneDraft, refreshPublishQuota } from "./publish-draft.mjs";
 import { countDrafts, listDrafts } from "./posts-fs.mjs";
 import {
   formatKst,
+  getDailyPublishCap,
+  MAX_LEGACY_PUBLISH_PER_DAY,
   MAX_PUBLISH_PER_DAY,
   TARGET_DRAFT_COUNT,
 } from "../lib/publish-schedule.mjs";
@@ -122,8 +124,9 @@ async function main() {
 
     case "status": {
       const state = loadState();
-      resetDailyCounters(state);
       const drafts = listDrafts();
+      const quota = refreshPublishQuota(state, drafts);
+      resetDailyCounters(state);
       const health = runAutomationHealthCheck({ state, drafts });
       if (health.stateChanged) saveState(state);
 
@@ -131,8 +134,9 @@ async function main() {
       const nextMs = state.nextPublishAt
         ? new Date(state.nextPublishAt).getTime()
         : null;
+      const dailyCap = getDailyPublishCap(state);
       const overdueMinutes =
-        nextMs != null && nextMs <= nowMs && state.publishCountToday < MAX_PUBLISH_PER_DAY
+        nextMs != null && nextMs <= nowMs && state.publishCountToday < dailyCap
           ? Math.floor((nowMs - nextMs) / 60_000)
           : 0;
 
@@ -141,11 +145,20 @@ async function main() {
         mode: publishOnly ? "publish-only" : "full",
         draftCount: countDrafts(),
         targetDraftCount: TARGET_DRAFT_COUNT,
-        drafts: drafts.map((d) => ({ slug: d.slug, createdAt: d.createdAt })),
+        drafts: drafts.map((d) => ({
+          slug: d.slug,
+          createdAt: d.createdAt,
+          legacyDraft: Boolean(d.legacyDraft),
+        })),
         publishDateKst: state.publishDateKst,
         writeCountToday: state.writeCountToday,
         publishCountToday: state.publishCountToday,
-        maxPublishPerDay: MAX_PUBLISH_PER_DAY,
+        maxPublishPerDay: dailyCap,
+        maxNewPerDay: MAX_PUBLISH_PER_DAY,
+        maxLegacyPerDay: MAX_LEGACY_PUBLISH_PER_DAY,
+        legacyDraftsRemaining: quota.legacyRemaining,
+        legacyDraftsInQueue: quota.legacyInQueue,
+        legacyPublishedToday: quota.legacyToday,
         lastPublishAt: state.lastPublishAt,
         nextPublishAt: state.nextPublishAt,
         nextPublishAtKst: state.nextPublishAt ? formatKst(state.nextPublishAt) : null,

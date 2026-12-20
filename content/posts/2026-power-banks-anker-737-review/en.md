@@ -13,6 +13,7 @@ tags:
   - 140W GaN charger
   - travel power bank
 draft: true
+legacyDraft: true
 contentProfile: model-deep-dive
 topicId: power-banks
 topicCluster: accessories
@@ -33,7 +34,7 @@ modelPickName: 737 PowerBank (PowerCore 24K)
 pressKitGallery: >-
   https://www.google.com/search?q=Anker%20737%20PowerBank%20(PowerCore%2024K)%20press%20kit
 updatedAt: '2026-08-26T13:00:23.007Z'
-automationBuffer: true
+automationBuffer: false
 scheduledPublishAt: 2026-09-08T01:27:00.000Z
 publishAfter: 2026-09-08
 

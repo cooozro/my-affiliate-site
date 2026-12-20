@@ -11,6 +11,7 @@ tags:
   - 화면 크기 거리
   - 스마트 TV OS
 draft: true
+legacyDraft: true
 contentProfile: head-to-head
 topicId: television
 topicCluster: large-appliances
@@ -23,6 +24,7 @@ coverImageAlt: OLED TV living room
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-09-08T18:25:14.557Z'
+automationBuffer: false
 ---
 ## 이 TV 결정이 생각보다 어려운 이유
 

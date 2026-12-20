@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import {
-  MAX_PUBLISH_PER_DAY,
+  getDailyPublishCap,
   isAipickPublishCalendarDay,
   scheduleFirstPublishOfDay,
 } from "../lib/publish-schedule.mjs";
@@ -59,11 +59,12 @@ export function resetDailyCounters(state) {
   if (state.publishDateKst !== today) {
     const previousDay = state.publishDateKst;
     const yesterdayCount = state.publishCountToday ?? 0;
+    const dailyCap = getDailyPublishCap(state);
     state.publishDateKst = today;
     state.publishCountToday = 0;
     if (previousDay) {
       const missedSlot =
-        yesterdayCount < MAX_PUBLISH_PER_DAY &&
+        yesterdayCount < dailyCap &&
         state.nextPublishAt &&
         Date.now() >= new Date(state.nextPublishAt).getTime();
 

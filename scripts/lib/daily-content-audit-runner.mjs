@@ -18,7 +18,7 @@ import { repairAllRelatedGuides } from "./related-guides.mjs";
 import { repairAllShortEnglishBodies } from "./body-length-repair.mjs";
 import { repairAllFaqSectionsWithLlm } from "./faq-section-repair.mjs";
 import { isManualReviewNoiseIssue } from "./admin-alert-filter.mjs";
-import { MAX_PUBLISH_PER_DAY } from "./publish-schedule.mjs";
+import { getDailyPublishCap } from "./publish-schedule.mjs";
 
 const AUDIT_REPORT_PATH = path.join(
   process.cwd(),
@@ -43,7 +43,7 @@ export function shouldRunDailyContentAudit(state, now = new Date(), options = {}
 
   const publishToday =
     state.publishDateKst === today ? (state.publishCountToday ?? 0) : 0;
-  const dailyPublishComplete = publishToday >= MAX_PUBLISH_PER_DAY;
+  const dailyPublishComplete = publishToday >= getDailyPublishCap(state);
 
   const kstHour = Number(
     new Intl.DateTimeFormat("en-US", {

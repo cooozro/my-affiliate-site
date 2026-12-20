@@ -11,6 +11,7 @@ tags:
   - 140W GaN 충전기
   - 여행용 보조배터리
 draft: true
+legacyDraft: true
 contentProfile: model-deep-dive
 topicId: power-banks
 topicCluster: accessories
@@ -30,7 +31,7 @@ modelPickName: 737 PowerBank (PowerCore 24K)
 pressKitGallery: >-
   https://www.google.com/search?q=Anker%20737%20PowerBank%20(PowerCore%2024K)%20press%20kit
 updatedAt: '2026-09-09T01:00:34.461Z'
-automationBuffer: true
+automationBuffer: false
 scheduledPublishAt: 2026-09-08T01:27:00.000Z
 publishAfter: 2026-09-08T00:00:00.000Z
 ---

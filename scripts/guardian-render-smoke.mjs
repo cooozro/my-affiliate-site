@@ -10,10 +10,11 @@ import { fileURLToPath } from "url";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
+// Keep in sync with lib/guardian/publication-copy.ts (updated 2026-08-29 in 0e6c8f8b).
 const EXPECTED_TAGLINE_EN =
-  "AI Pick & Report is an independent tech review publication dedicated to data-backed buying guides.";
+  "AI Pick & Report is an independent buying-guide desk that cross-checks public specs — not a hands-on hardware lab.";
 const EXPECTED_TAGLINE_KO =
-  "AI Pick & Report는 데이터 기반 구매 가이드에 전념하는 독립 기술 리뷰 매체입니다.";
+  "AI Pick & Report는 공개 스펙을 교차 검증하는 독립 구매 가이드 편집부이며, 실물을 측정하는 하드웨어 랩이 아닙니다.";
 
 function run(label, cmd, args) {
   const result = spawnSync(cmd, args, {

@@ -11,6 +11,7 @@ tags:
   - Switch 2
   - 4K 게이밍
 draft: true
+legacyDraft: true
 contentProfile: buying-guide
 topicId: gaming-consoles
 topicCluster: gaming
@@ -23,7 +24,7 @@ coverImageAlt: gaming console controller setup
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Erik Mclean / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-08-28T06:53:41.632Z'
-automationBuffer: true
+automationBuffer: false
 scheduledPublishAt: 2026-09-08T17:38:00.000Z
 publishAfter: 2026-09-09
 

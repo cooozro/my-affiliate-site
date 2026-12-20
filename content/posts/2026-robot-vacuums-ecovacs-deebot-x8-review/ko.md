@@ -9,6 +9,7 @@ tags:
   - 자동 비움 로봇 청소기
   - 스마트 홈 바닥 청소
 draft: true
+legacyDraft: true
 contentProfile: model-deep-dive
 topicId: robot-vacuums
 topicCluster: floor-care
@@ -26,6 +27,7 @@ modelPickName: DEEBOT X8 PRO OMNI
 pressKitGallery: >-
   https://www.google.com/search?q=Ecovacs%20DEEBOT%20X8%20PRO%20OMNI%20press%20kit
 updatedAt: '2026-09-09T05:38:17.592Z'
+automationBuffer: false
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 
