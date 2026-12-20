@@ -1,8 +1,8 @@
 ---
-title: 'Midea MAD50C1ZWS 제습기 리뷰: 50파인트 용량, 소음, 그리고 실제 하루 전기요금'
+title: 'Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면'
 description: >-
-  Midea MAD50C1ZWS 50파인트 제습기의 스마트 물통 알림, 실제 소음, 하루 전기요금을 분석하고 습한 여름 방에 적합한지
-  판단합니다.
+  미국 시장용 Midea MAD50C1ZWS(50파인트)의 공개 스펙과 한계를 짚고, 2026년 12월 20일 쿠팡에서 살 수 있는 국내
+  제습기 5종·알리 4종과 비교합니다.
 date: '2026-08-20'
 tags:
   - Midea MAD50C1ZWS
@@ -13,14 +13,14 @@ tags:
 draft: false
 noindex: false
 contentProfile: model-deep-dive
-topicId: dehumidifiers
+topicId: meta-dehumidifiers
 topicCluster: home-appliances
 writingProvider: deepseek
 modelPickId: midea-mad50c1
 modelPickBrand: Midea
 modelPickName: MAD50C1ZWS
 pressKitGallery: 'https://www.google.com/search?q=Midea%20MAD50C1ZWS%20press%20kit'
-updatedAt: '2026-12-20T12:22:47.665Z'
+updatedAt: '2026-12-20T14:00:00.000Z'
 coverImageAlt: 실내 제습기 사용 환경 제품 컷
 coverImageAltKo: 실내 제습기 사용 환경 제품 컷
 coverImage: >-
@@ -30,153 +30,235 @@ coverImageAssetId: 3347540
 coverImageSourceUrl: 'https://images.pexels.com/photos/3347540/pexels-photo-3347540.jpeg'
 coverImageCredit: Photo by Ansel Lee / Pexels
 publishedAt: '2026-08-20T07:48:44.525Z'
+liveData: false
+automationBuffer: true
 ---
-## 편집부 개요
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제습 용량, 적용 면적, 물통, 전원 조건, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
-*이미지: 저작권 안전한 스톡 — 제품/라이프스타일 컷.*
+## Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면
 
-Midea MAD50C1ZWS는 습한 지하실, 세탁실, 여름철 높은 습도로 고민하는 주택 소유자와 임차인을 겨냥한 50파인트 제습기입니다. 이 리뷰는 일반적인 카테고리 모음집이 아니라 하나의 실제 판매 모델을 중심으로 제조사 공개 스펙, 공개 소유자 리뷰, 공시 판매가를 교차 검증합니다. 습한 여름에 가장 중요한 질문에 집중합니다. 실제로 하루에 얼마나 많은 습기를 제거하는지, 밤에 얼마나 시끄러운지, 하루 운전 비용은 얼마인지. **편집부 해석:** 스마트 물통 알림이 대표 기능이지만, 진짜 관건은 50파인트 용량과 실제 전력 소비량이 일반 가정의 설치 공간을 감수할 만한 가치가 있는지입니다.
+Midea MAD50C1ZWS는 미국 시장에서 팔리는 **50파인트(약 23.7L) 제습기**입니다. 미국 가정의 지하실·넓은 거실을 기준으로 만든 모델이라 한국의 20L 제습기와 용량 단위부터 다릅니다. 그래서 "Midea 제습기가 좋은가"보다 먼저 물어야 할 것은 **"한국에서 쓸 수 있는가, 한국 20L 제습기와 비교하면 어떤가"**입니다.
 
-## 소개
+이 글은 Midea MAD50C1ZWS의 공개 스펙과 한계를 정리하고, 2026년 12월 20일 쿠팡에서 판매 중인 국내 20L 제습기 5종(위닉스 뽀송 인버터 20L, LG 휘센 오브제컬렉션 20L, 롯데알미늄 20L, 캐리어 20L 1등급, 한경희 20L)과 같은 날 알리익스프레스에서 조회한 휴대용 제습기 4종을 비교합니다. 이 글은 실제 제품을 분해하거나 계측한 리뷰가 아니라 **공개 스펙과 판매 페이지 기준의 점검**입니다.
 
-여름 습도는 방을 온도계보다 더 덥게 느끼게 하며, 제습기는 눅눅한 지하실과 실제 생활 공간의 차이를 만들어 줍니다. Midea MAD50C1ZWS는 50파인트 용량, 와이파이 앱 제어, 물탱크가 넘치기 전에 휴대폰으로 알림을 주는 물통 가득 알림을 약속하며 등장했습니다. 이 모델은 2026년 신제품은 아니지만, 스마트 기능과 중간 가격대의 가성비 덕분에 작성 시점에도 가장 많이 검색되는 50파인트 제습기 중 하나입니다. 이 딥다이브에서는 목록형 글이 아니라 단일 제품 편집 리뷰로 평가합니다. 제조사 공개 스펙과 공개 리뷰를 교차 확인하고, 일반적인 미국 전기요금을 사용해 현실적인 하루 에너지 비용을 계산합니다.
+![미국식 압축기 제습기의 예시 (Wikimedia Commons, 퍼블릭 도메인 이미지)](/images/posts/2026-dehumidifiers-midea-mad50c1-review/body-1-publicdomain.jpg)
 
-## 이 수치를 어디서 확인했는지
+## 한눈에 보는 Midea MAD50C1ZWS 공개 스펙
 
-본 비교는 **제조사 공개 스펙·공식 판매가·공개 리뷰**를 교차 검증한 편집부 분석입니다. 자체 판매 API나 비공개 셀러 데이터베이스를 사용하지 않으며, 독자가 직접 확인할 수 있는 출처만 포함합니다.
-
-| 항목 | 수집 출처 | 활용 목적 |
+| 항목 | 공개 스펙(제조사·판매 페이지 표기) | 구매 관점 |
 | --- | --- | --- |
-| 판매가 | 제조사·공식몰·주요 쇼핑몰 공시 가격 | 참고가 비교 |
-| 제품 스펙 | 제조사 스펙시트·인증 문서 | 정량 스펙 비교 |
-| 사용자 평점 | 공개 리뷰 플랫폼 평균 | 품질 신뢰도 참고 |
-| 시장 관심도 | 검색·리뷰 작성량 추이 | 수요 참고 |
-| 품질 리스크 | 공개 후기·불량 언급 비율 | 상대적 리스크 참고 |
-
-MAD50C1ZWS의 스펙시트를 사용자 매뉴얼과 공개 리뷰와 교차 확인했으며, 수분 제거 용량, 소음 범위, 전력 소비량, 스마트 기능 신뢰성에 집중했습니다. 비공개 데이터베이스 필드나 판매자 API는 사용하지 않았습니다.
-
-## 한눈에 보는 스펙
-
-| 규격 | Midea MAD50C1ZWS |
-| --- | --- |
-| 수분 제거 | 하루 50파인트(DOE/AHAM 기준) |
-| 권장 공간 | 최대 4,500제곱피트(제조사 기준) |
-| 물탱크 용량 | 1.6갤런(가득 차면 자동 정지) |
-| 크기(가로 x 세로 x 높이) | 약 14.4 x 11.5 x 23.5인치 |
-| 무게 | 40.8파운드 |
-| 소음도 | 팬 속도에 따라 약 47–53dB |
-| 소비 전력 | 강풍 약 650W, 약풍 약 500W(공개 스펙) |
-| 스마트 기능 | 와이파이 앱, 음성 비서 호환, 물통 가득 알림 |
-| 배수 방식 | 전면 물통 또는 중력식 연속 배수 호스 |
-| 필터 | 세척 가능한 재사용 필터 |
-| 보증 | 부품 및 공임 1년 제한 보증 |
-
-이 수치는 제조사 공개 스펙시트에서 가져온 것으로 공개 사용자 매뉴얼과 일치합니다. 소음과 전력 소비는 생산 배치와 주변 조건에 따라 약간 달라질 수 있습니다.
-
-## 디자인과 실사용
-
-MAD50C1ZWS는 위쪽 조작부, 쉽게 꺼내지는 전면 물통, 방 사이를 이동하기 위한 바퀴 4개를 갖춘 단순한 직사각형 디자인입니다. 전면 물통은 1.6갤런을 담으므로, 습도가 아주 높은 지하실에서는 6–10시간마다 물통이 찰 수 있습니다. 물통이 가득 차면 자동 정지되어 넘침을 방지하고, 스마트 알림이 물통이 가득 찼을 때 휴대폰 알림을 보냅니다. 외출 중이거나 밤에 작동할 때 중요한 기능입니다. 중력식 배수를 위한 연속 배수 호스 연결부가 포함되어 있지만, 호스 배출구가 낮은 위치에 있어 바닥 배수구나 싱크대로 아래로 내려가야 하며 물을 위로 밀어 올리는 내장 펌프는 없습니다. 대부분의 사용자는 물통을 직접 비우거나 기기를 배수구 근처에 두어야 합니다.
-
-조작 패널에는 디지털 습도 표시, 팬 속도 버튼, 타이머, 필터 알림이 있습니다. 번들 앱은 쓸 수 있지만 필수는 아니며, 핵심 조작은 패널에서 가능합니다. 일상 사용에서 위쪽 디스플레이는 허리를 굽히지 않고 읽기 쉽고, 계단으로 옮길 때 옆 손잡이가 도움이 됩니다.
-
-## 핵심 성능
-
-대표 수치는 하루 50파인트로, 넓은 지하실, 1,200–1,500제곱피트의 습한 아파트, 지속적으로 습기가 생기는 세탁실에 충분합니다. 공개 사용자 리뷰와 소유자 보고에 따르면, 70°F(약 21°C) 방의 상대습도 60% 환경에서 몇 시간 안에 습도를 45–50%까지 낮춥니다. 압축기 방식이라 65°F(약 18°C) 이상에서 가장 잘 작동하며, 서늘한 지하실에서는 자동 제상 기능이 코일 동결을 막아주지만 효율은 떨어집니다.
-
-소음은 중간 정도입니다. 약풍에서는 약 47–50dB로 조용한 냉장고와 비슷합니다. 강풍에서는 53–55dB까지 올라가는데, 창문형 에어컨만큼 시끄럽지는 않지만 눈에 띕니다. 침실에서 쓰는 사용자는 보통 밤에 약풍으로 예약 설정합니다.
-
-**하루 에너지 비용:** 강풍에서 보수적으로 650W를 사용하고 미국 평균 전기요금 kWh당 $0.16을 적용하면 하루 10시간 가동 시 약 $1.04가 듭니다. 약풍과 간헐 운전에서는 하루 $0.60약 $0.80까지 떨어질 수 있습니다. 3개월 여름 시즌 동안 평균 사용 시 전기요금으로 $90–$120가 추가됩니다. 이 제품은 필터가 세척 가능해 월별 필터 교체가 필요 없지만, 필터가 손상되면 교체 비용이 약 $15–$25입니다. **3년 총 소유 비용**은 액세서리가 아닌 전기요금이 대부분을 차지합니다.
-
-**분석 요약:** MAD50C1ZWS는 넓은 공간에서 의미 있는 수분 제거를 제공하며, 에너지 비용은 다른 50파인트 압축기 제습기와 비슷합니다. 스마트 물통 알림은 넘침 위험을 줄이고 안심하고 사용할 수 있게 합니다.
+| 제습 능력 | 50파인트/일(미국 DOE 2019 기준, 2012 DOE 기준 70파인트에 해당) | 약 23.7L/일. 한국 20L급과 비슷하거나 약간 큼 |
+| 적용 면적 | 최대 4,500제곱피트(약 418㎡) | 미국식 지하실·넓은 거실 기준 |
+| 물통 | 약 1.56~1.6갤런(약 6L) | 연속 배수 호스를 연결하면 물통을 비울 필요 없음 |
+| 습도 설정 | 35~85% | 목표 습도 설정 가능 |
+| 전원 | 110V(미국 가정용) | 한국 220V에서 쓰려면 변압기 필요 |
+| 소비전력 | 판매처 표기 515W~690W로 엇갈림 | 실물 라벨 확인 필요 |
+| 소음 | 47~51dBA(판매처별 표기 차이) | 침실보다 지하실·거실용 |
+| 부가 기능 | 24시간 타이머, 자동 재시작, 자동 제상, 세척 가능 필터, 360도 바퀴, Wi-Fi·음성 호환 표기 | 무인 운전·관리 편의 |
+| 인증·보증 | 에너지스타(미국), 부품·공임 1년 보증 | 한국 정식 AS 아님 |
 
 ## 장점과 아쉬운 점
 
-### 장점
+**장점:**
+- **50파인트/일(약 23.7L/일)** 용량으로, 한국 20L 제습기보다 약간 큰 제습 능력을 표기합니다.
+- **약 6L 물통과 연속 배수**를 모두 지원해, 장시간 돌릴 때 호스로 자동 배수할 수 있습니다.
+- **타이머·자동 재시작·자동 제상·세척 가능 필터** 등 무인 운전에 필요한 기능을 갖췄습니다.
+- **360도 바퀴**와 4,500제곱피트 적용 면적 표기로 넓은 지하실을 옮겨 다니며 쓰기 위한 설계입니다.
 
-- **넓은 방을 위한 50파인트 용량** — 최대 4,500제곱피트 지하실에 충분해 눅눅한 냄새와 곰팡이 위험을 줄입니다.
-- **스마트 물통 가득 알림** — 물통이 넘치기 전에 휴대폰 알림이 오는 것은 단순한 경고음보다 실용적인 업그레이드입니다.
-- **세척 가능한 필터** — 반복 구매가 필요 없이 헹궈서 다시 장착하면 됩니다.
-- **자동 재시작 및 자동 제상** — 정전 후 자동으로 다시 작동하고 서늘한 지하실에서 코일 동결을 방지합니다.
-- **약풍에서는 비교적 조용함** — 47–50dB 범위는 약풍으로 설정하면 침실이나 사무실에서 쓸 만합니다.
-- **바퀴와 손잡이** — 40파운드 기기를 방 사이로 옮기기 좋습니다.
+**아쉬운 점:**
+- **110V 미국 전용 모델**입니다. 한국 220V 가정에서 쓰려면 1,000W 이상을 견디는 강압 변압기가 따로 필요하고, 변압기 손실·발열·안전 문제가 붙습니다.
+- **한국 정식 AS·전파인증이 없습니다.** 미국 1년 보증은 한국에서 사실상 무의미하고, 고장 시 수리 창구가 마땅치 않습니다.
+- **소비전력 표기가 515W~690W로 엇갈리고**, 소음도 47~51dBA로 침실용으로는 조용하지 않습니다.
+- **크기와 무게**: 폭 약 40cm, 높이 약 62cm, 깊이 약 29cm, 무게 15~21kg대로 원룸·작은 방에는 부담스럽습니다.
+- **한국 판매 페이지가 드뭅니다.** 2026년 12월 쿠팡에서는 이 모델 자체보다 국내 20L 제습기가 주로 검색됩니다.
 
-### 아쉬운 점 / 검토 시 우려
+## 이런 분께 추천 / 이런 분은 패스
 
-- **내장 펌프 없음** — 연속 배수는 아래로 내려가는 호스에서만 작동하며, 싱크대로 위로 배수해야 하면 외부 응축수 펌프를 별도로 구매해야 합니다.
-- **습도가 아주 높은 공간에서는 물통이 빨리 참** — 1.6갤런이면 충분하지만 습도가 높은 날에는 6–10시간마다 비워야 합니다.
-- **앱이 필수는 아님** — 와이파이 설정을 건너뛰면 경고음은 있어도 원격 모니터링은 안 됩니다.
-- **65°F 이하에서는 압축기 효율 저하** — 서늘한 계절에 난방이 안 된 지하실에는 최선이 아닙니다.
+**이런 분께 추천:**
+- 미국(또는 110V 지역)의 지하실·넓은 거실용 제습기를 찾는 분.
+- 이미 110V 강압 변압기와 수리·AS 창구를 갖춰 문제를 감당할 수 있는 분.
+- 한국 20L 제습기(아래 5종)와 용량·기능을 비교해 보려는 분.
 
-**편집부 해석:** 장점은 용량과 스마트 알림에 집중되어 있고, 단점은 주로 배수 유연성과 서늘한 방 한계입니다. 습한 여름에는 대부분 사용자에게 이 절충안이 허용됩니다.
+**이런 분은 패스:**
+- 한국 220V 가정에서 별도 변압기 없이 쓰려는 분. 국내 20L 제습기가 정답입니다.
+- 침실에서 조용히 돌리는 제습기가 필요한 분.
+- 국내 정식 AS·전파인증·에너지 효율 등급을 꼭 챙겨야 하는 분.
 
-## 이런 분에게 추천 / 이런 분은 패스
+## 쿠팡에서 실제로 판매 중인 국내 20L 제습기 5종 (2026년 12월 20일 조회)
 
-**추천 대상:** 습한 지하실이나 반지하 공간이 있는 주택 소유자, 습한 기후의 임차인, 실내에서 빨래를 말리는 사람, 원격 물통 알림을 원하는 스마트홈 사용자. 넓은 방에서 제습기를 돌리면서 물통을 언제 비워야 할지 알림 없이 지내는 데 지쳤다면 MAD50C1ZWS가 잘 맞습니다.
+### 1. 위닉스 뽀송 인버터 제습기 20L — 371,400원
 
-**패스 대상:** 건조한 기후에 살거나 300제곱피트 미만의 아주 작은 방에서 쓸 사람은 20–30파인트 제품이 더 저렴하고 조용합니다. 외부 펌프를 사지 않고 물을 위로 배수해야 한다면 피하세요. 65°F 이하의 서늘한 지하실 전용으로 필요한 경우에도 이 제품보다 다른 선택이 낫습니다.
+![위닉스 뽀송 인버터 제습기 20L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qgOgoAb_haufzCNoqqhhmnudGCv4PJYR0QIb5ZfsZBsk5bwrRd9PRalvWFCgAjeT_ASjApwfORbVOfqv8AuBFycnQqUcD4t5B3voQatrbphagHPavo2Xl2lYLIo_OA0OPUP1_SUT83HtPP7gtjsHeMCRUT3rR6mNW834WI2JE9vQsDKQBN9KRz-bYhxR00d9YHGxIPiI6XeK2p-SoMTR53dQRI-HStK3YVQRvGuViBhq2ISoijZ7m7Gg69OrCU7R6v6TF4mOeP71hOeIdmK0h2x7p4vi2LhG1Uv-Nf103YAVW8qhTB7pICDDaB7D_96w9-2DzgVNIesu08aRrtPq0nKAyXsLzUoSBHYRq43n4bi8Rr89CE_xoIiq_dz6DspPIPVjjcjEEk9ON49i2HaXxuVqnjRONL-LwHGkr0SxuYETDQNyYHAd5ZqjbKSvT7DRdZtOE9wwiYJqP5o_7TTYR7JO57R21Ossx0yq1NgAHSzuHtTo2OKRL92lYJEJqrgEVGQvvyy767LmaC4ffVz1pdXQ)
 
-## Frigidaire FFAP5033W1과 비교
+판매 제목에 **위닉스 뽀송, 인버터 제습기, 20L**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 371,400원이고 로켓배송 표시가 있습니다.
 
-Frigidaire FFAP5033W1은 비슷한 용량과 설치 공간을 가진 또 다른 50파인트 제습기입니다. 가장 큰 차이는 배수 방식입니다. Frigidaire 모델은 내장 펌프가 있어 응축수를 싱크대나 창문 밖으로 위로 밀어 올릴 수 있습니다. Midea MAD50C1ZWS는 중력 배수와 수동 물통 비우기에 의존하므로 구조는 더 단순하지만 유연성은 떨어집니다. Midea는 일반적으로 소매가에서 $30–$60 더 저렴하고 스마트 와이파이 알림을 추가한 반면, Frigidaire는 원격 알림이 없는 전통적인 조작 패널을 갖추고 있습니다. 둘 다 우수한 제습 능력을 갖추고 있습니다. 스마트 알림과 낮은 초기 비용을 원하면 Midea를, 바닥 배수구가 없는 공간에서 펌프 기반 연속 배수가 필요하면 Frigidaire를 선택하세요.
+**장점:** 국내 브랜드 위닉스의 20L 인버터 제습기로, 국내 정식 AS와 220V 전원을 그대로 쓸 수 있습니다.
 
-## 편집부가 선정한 대표 모델
+**한계:** 20L급은 본체가 크고 무겁고, 실제 소음·소비전력·물통 용량은 판매 페이지에서 확인해야 합니다.
 
-- **Midea MAD50C1ZWS** — **추천** · 내장 펌프 없이 물통 알림을 원하는 넓고 습한 공간과 스마트홈 사용자에게 적합.
-- **Frigidaire FFAP5033W1** — 위로 배수할 수 있는 내장 펌프를 갖춘 강력한 대안. 스마트 기능은 덜하지만 배관 유연성이 뛰어남.
-- **hOmeLabs HME020031N** — 예산을 중시하는 50파인트 선택. 조작 패널이 단순하고 와이파이가 없어 용량만 필요한 사용자에게 적합.
+**추천 시나리오:** 한국 가정에서 장마철·겨울 빨래 건조를 위해 정식 20L 제습기를 원하는 경우.
 
-셋 모두 공개 카탈로그에서 확인되는 실제 OEM 스타일 모델이며, 존재 여부와 기본 스펙을 교차 검증했습니다.
+<p><a href="https://link.coupang.com/a/jDzaoxYviC" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 위닉스 뽀송 인버터 20L 현재 가격 보기 →</strong></a></p>
+
+### 2. LG전자 휘센 오브제컬렉션 제습기 20L — 488,000원
+
+![LG전자 휘센 오브제컬렉션 제습기 20L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/NZGhBRNf7_nqTRz6NWo-X3RbT8L8UHWu-eV0rj4qd0MIVLyP80yyQ_tTPuK0hzjoDs-YfC9wCwoGpyESjSmNTvzTGVpXPXJ1cL4CyJN31N_Ua8uvg_D6qEVCWcIxxGjHCemSehF67Tz5W0PtP24g7lxkADRTrgXEzI1Ay9Cf14jIL9bEeoAextuAPxFQWk81XJSealQL8fKYuhXE6l9W5aDK8zxFW6lzvfQD5KBkNGBt-ZmHv83HvISwMbClkLf4s6nKmp8B70A7mDcf8y4vi4_uBoQgbNB486KwNIMOgP-AHKoD2sMM_gJ8iEODgt1xTrfaG5UyWnrG1ijNSWP_gvwVCMtxwce9gP-HK7PaaK7QcK1qV5uqP8ZuQGippxhMhkn3YNaeIFDu9K81ES0OBxtXitJ_LY0GZMlfoIOwO5hg2LfSRQelA-PuWpZOV3-34zrYaFGGPrmhXWYvNZvb-uabH8hQRUrTPIZrG3swM06T6KE4fCvPs6Z2dDwsJQwPmLiUIChoGch4ErBeS_t-Osro)
+
+판매 제목에 **LG전자, 휘센 오브제컬렉션, 제습기, 20L**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 488,000원이고 로켓배송 표시가 있습니다.
+
+**장점:** LG 브랜드의 20L 제습기로, 국내 서비스망과 220V 전원을 그대로 쓸 수 있습니다.
+
+**한계:** 이 비교에서 가장 비싸며(488,000원), 20L급 크기·소음과 필터 관리 비용을 확인해야 합니다.
+
+**추천 시나리오:** 브랜드 서비스와 디자인을 중시하고 예산이 50만 원 안팎인 경우.
+
+<p><a href="https://link.coupang.com/a/jDzaoCEJl7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 휘센 오브제컬렉션 20L 현재 가격 보기 →</strong></a></p>
+
+### 3. 롯데알미늄 제습기 20L — 183,200원
+
+![롯데알미늄 제습기 20L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/uTCqvwu0vrZJQqgouQ6FkF26eTdGSt-HvX6TXL_0Hu_vKet1cbyZXUsunW7qUN40RujTtyHRTPNqdqsH6UUiFdMSguCji5OgxJM25XQaS9fosM3icZNaTG2_DB20N28YRZz4QdJaI8AYkVoRXtk-R2imvlcGLWzvl94j48NQ7NV596cJJsbYILC90jcdjDUV8ZLJ5bu5-c8s33M3gT3DOwqnHzYLs4pXmLvhUYUGmpf1L7qaQFBQZIHizB27DkgCWQqGat_m1yRQZhxycOOdA-_0vmBHpaJKoGbmtKcFpCwUWy5BxlktBR9C_xlpdwSv4qlcYnQQb2HyYyGtEalZ8QD5PMa6s4ZFFK_N9Ip5Ik6FT86GieHpAjcoDBKSr2LTJ1wKFGr76F4sDPgbMTh9Xc9DoOEpoo9ZCerAqwKQTmQQ5QolAtUkDsoQCZNIbcRkrDpfq8khPhpqOBzz3WO4aX8Xn5tW_3tVop-k__PTlSr-XUIaL8zuYpB3NUXxMHRW_N4Y-3wvtqLd-JtioJMSzsVA)
+
+판매 제목에 **롯데알미늄, 제습기, 20L**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 183,200원이고 로켓배송 표시가 있습니다.
+
+**장점:** 20L 제습기 중 가장 낮은 가격(183,200원)으로, 대용량 제습을 최소 비용으로 시작할 수 있습니다.
+
+**한계:** 저가 모델이라 소음·소비전력·인버터 여부·물통 용량을 판매 페이지에서 꼼꼼히 확인해야 합니다.
+
+**추천 시나리오:** 예산을 20만 원 아래로 묶으면서 20L 대용량 제습을 원하는 경우.
+
+<p><a href="https://link.coupang.com/a/jDzaoIF6zJ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 롯데알미늄 20L 제습기 현재 가격 보기 →</strong></a></p>
+
+### 4. 캐리어 가정용 제습기 20L 1등급 CDHC-200AOLLOXH — 326,320원
+
+![캐리어 가정용 제습기 20L 1등급 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/vKVHS7k7n_SBR5qKvKER2blqVl2U5gZlUgrLqnECiHovpJjjMEJYbJz4BCtB-tBkqd0z1L7v2JS8udEpskx_e2estR8yBaoHx2wbMy35an3tVeWQy7Z9xaXsZ7dLXUKiP8cVt9gEEL9O46lGWdojFnVJ-rsmorevsEaQAw7KcsMiXzcfqS3sIy0fPaak-03mgPuK33gB3jEThzlnTH24GPpD-I3mI9_jjF-LMKNMem55r-6o-f5fmuL8_bLL1Dor2Kc-TFofC7W4N_lBUuqaT2g_sWr26p3GFCBzU4w9QWqgXhcGF0sG9ouxUexfNjWj1vTzd-XkaVxNM8awNdTVwa7D_NLAKP-okwsdBwkqFCLU2-oLJVQC0rPLIqxh1x53CXMHnFUuS3_hL-ZtQmogCQDiYGoJfchkgyKuTqlQOEdyJgJIvyXSSUulfM48n1zX0kCraG_m80Sq9Xx5IhM6AGiAr8OUunJhphR5Wee-7vZAfX5tSgeB5ndcb7xfAIHNwDX2CRasfjdUXoAoA5wqLs6jcKMK3sCksA==)
+
+판매 제목에 **캐리어, 가정용 제습기, 20L, 1등급, CDHC-200AOLLOXH**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 326,320원입니다.
+
+**장점:** 20L에 1등급 표기를 단 캐리어 제습기로, 전기요금 효율 등급을 기준으로 비교하기 좋습니다.
+
+**한계:** 로켓배송 표시가 없어 배송 기간을 확인해야 하고, 실제 소비전력·소음·물통은 판매 페이지 확인이 필요합니다.
+
+**추천 시나리오:** 1등급 효율 표기와 20L 용량을 함께 보면서 국내 브랜드를 찾는 경우.
+
+<p><a href="https://link.coupang.com/a/jDzaoOreQm" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 캐리어 20L 1등급 제습기 현재 가격 보기 →</strong></a></p>
+
+### 5. 한경희 20L 제습기 대용량 HE-D720W — 220,700원
+
+![한경희 20L 제습기 대용량 HE-D720W (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/52XzVkCwzQUZbxfO5_QPoHXiQHeijCKapcjdVloNxlxda71x7ymdw3gL8j5Dph8a9jiCcK93WwB1DBuAmDppbLc-weF-MdX9hb_WOrt5gmlVvyG0r5V7CtgeJVC8Pcu0eDoNoPJu8xWWR_OYYhCNgqklTRSWYJ1gd3UJXQryHlBZrNnYV8jro0S2OfRoxNUC-Ne_k3b8QLUx0x_Kcau_0H5vQ5wCas7LwcKruXoJX8dLgppZJpLGRIxJjmbAhKjW0NWeUeunzzDrlLhfm2WCDinctCe14BqJEEqnnXOokNfRwJ2g1s0IA9XR8KeZ7yTAaw25aoBuG1SlPLV_lcS_hOjZJd704lyHRgHEab4UVuDo0zypr-U5iqxc6QLcOJV6yihCX-cr1wQpkTQ2DZdHMCoaVm9YtJ7HyO2_gsjT0Pvx94rVKQq3uIxoIiH-4pdQAlhZV-4jAZvMWiEtC5Ayylasi78_cv-ZE2JG6JEmQfDBwr2X3lWMhv2eAU0tXDwPiaSGDTJsPHxnkYIEYfnyiHkGgsTO5t70oD4Dh9U0BSID3rwmUw==)
+
+판매 제목에 **한경희, 20L 제습기, 대용량, HE-D720W**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 220,700원이고 로켓배송 표시가 있습니다.
+
+**장점:** 220,700원에 20L 대용량 제습기를 로켓배송으로 구매할 수 있어 가격과 용량의 균형이 좋습니다.
+
+**한계:** 소음·소비전력·물통 용량·자동습도조절 기능은 판매 페이지에서 확인해야 합니다.
+
+**추천 시나리오:** 20만 원대에서 20L 대용량 제습기를 국내 브랜드로 찾는 경우.
+
+<p><a href="https://link.coupang.com/a/jDzaoSNOX6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 한경희 20L 제습기 HE-D720W 현재 가격 보기 →</strong></a></p>
+
+## 알리익스프레스에서 고르는 휴대용·미니 제습기 4종 (2026년 12월 20일 조회)
+
+알리익스프레스에는 대형 압축기 제습기보다 **1~2L 휴대용 미니 제습기**가 많습니다. 아래 4종은 달러 표시 가격이며, 전원 플러그(미국/유럽/한국)와 실제 제습량을 주문 전에 확인하세요.
+
+### 1. Air Dehumidifier Portable Mute (가정용·침실·주방, EU/US 플러그) — $175.06
+
+![Air Dehumidifier Portable Mute (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfa6096cc2dc47df805178cc2ce33c03Y.png)
+
+판매 제목에 **Air Dehumidifier Portable Mute Moisture Absorbers Machine Air Dryer For Home Bedroom Office Kitchen Deodorizer Dryer EU/US plug**라고 적힌 리스팅입니다. 표시 정가 $187.14에서 6% 할인된 $175.06으로 조회됐고, 최근 주문 수 1,426건, 평점 93.1%입니다.
+
+**장점:** 1,426건 주문의 휴대용 저소음 제습기로, 플러그 옵션을 고를 수 있습니다.
+
+**한계:** 휴대용 미니 제습기는 압축기식 20L 모델보다 제습량이 훨씬 적어 한 방 전체에는 부족하고, 국내 플러그·인증 확인이 필요합니다.
+
+**추천 시나리오:** 옷장·욕실·침실 한쪽의 습기만 보조로 줄이려는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c41j4JVb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 휴대용 제습기 현재 가격 보기 →</strong></a></p>
+
+### 2. Portable Mini Dehumidifier 2.2L 수조 (거실·침실) — $209.12
+
+![Portable Mini Dehumidifier 2.2L (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S01620cd9355542ca800ffde9e896fceai.jpg)
+
+판매 제목에 **Portable Mini Dehumidifier 2.2L Water Tank for Living Room Bedroom Indoor Home Use - Efficient Air Moisture Absorber**라고 적힌 리스팅입니다. 표시 가격 $209.12(할인 1%, 최근 주문 수 119건, 평점 90.8%)로 조회됐습니다.
+
+**장점:** 2.2L 물통을 표기한 휴대용 제습기로, 실내 방 한쪽에 둘 수 있습니다.
+
+**한계:** $209.12로 미니 제습기 치고 비싸고 주문 수가 119건으로 적으며, 압축기식인지 펠티어식인지·실제 제습량을 확인해야 합니다.
+
+**추천 시나리오:** 2L대 물통이 있는 휴대용 제습기를 찾는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4MKRDv7" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 2.2L 미니 제습기 현재 가격 보기 →</strong></a></p>
+
+### 3. 1000ml 휴대용 제습기 (가정·사무실·RV) — $161.00
+
+![1000ml 휴대용 제습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
+
+판매 제목에 **1pc 1000ml Portable Dehumidifier for Home Office and RV Eliminate Damp Mold and Moisture Easy to Use and Energy Efficient**라고 적힌 리스팅입니다. 표시 정가 $487.88에서 67% 할인된 $161.00으로 조회됐고, 최근 주문 수 1,226건, 평점 92.3%입니다.
+
+**장점:** 1,226건 주문·92.3% 평점의 1000ml 휴대용 제습기로, 67% 할인가입니다.
+
+**한계:** 1000ml 물통은 하루 제습량이 적어 넓은 방에는 부족하고, 할인 전 정가($487.88)는 과장된 기준가일 수 있습니다.
+
+**추천 시나리오:** 옷장·캠핑카·작은 방 모서리의 습기 제거 보조.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4MEeFPX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 1000ml 제습기 현재 가격 보기 →</strong></a></p>
+
+### 4. 2026 New Silent Dehumidifier (EU 플러그) — $138.09
+
+![2026 New Silent Dehumidifier (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Se016e6ff79454137b539473cf1ac843f3.jpg)
+
+판매 제목에 **2026 New Silent Dehumidifier EU Plug Air Dryer Moisture Absorber Deodorizer for Home Office Bedroom Kitchen**이라고 적힌 리스팅입니다. 표시 정가 $276.18에서 50% 할인된 $138.09로 조회됐고, 최근 주문 수 248건, 평점 98.0%입니다.
+
+**장점:** 평점 98.0%의 저소음 표기 제습기로, 50% 할인가입니다.
+
+**한계:** EU 플러그 표기라 한국 220V 콘센트에 바로 꽂지 못할 수 있어 플러그 어댑터·접지 확인이 필요합니다.
+
+**추천 시나리오:** 침실·사무실용 저소음 미니 제습기를 저렴하게 시도하려는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3vtjnbJ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 저소음 제습기 현재 가격 보기 →</strong></a></p>
+
+## Midea MAD50C1ZWS vs 한국 20L 제습기: 무엇이 다른가
+
+Midea MAD50C1ZWS의 50파인트/일은 미국 DOE 2019 기준으로 약 23.7L/일이라, 한국 20L 제습기보다 약간 큰 용량입니다. 하지만 한국 가정에서 중요한 것은 용량 숫자보다 **전원(110V vs 220V), AS, 전파인증**입니다. 한국 20L 제습기는 위닉스 371,400원, LG 488,000원, 롯데알미늄 183,200원, 캐리어 326,320원, 한경희 220,700원에 판매되고 있고, 별도 변압기 없이 바로 꽂아 쓸 수 있습니다. Midea 모델은 미국 지하실용으로만 권합니다.
 
 ## 자주 묻는 질문
 
-### Midea MAD50C1ZWS는 물통이 가득 차면 실제로 휴대폰 알림을 보내나요?
+### Midea MAD50C1ZWS를 한국 220V 가정에서 쓸 수 있나요?
 
-네, 와이파이를 설정하면 Midea 앱이 물통이 가득 찼을 때 푸시 알림을 보냅니다. 기기는 백업으로 경고음을 내고 자동으로 꺼집니다. 와이파이에 연결하지 않으면 로컬 경고음만 나고 원격 알림은 없습니다. 앱을 한 번만 설정한 뒤 일상 조작은 물리 버튼을 사용하는 것을 권장합니다.
+전압이 110V라 한국 220V 콘센트에 바로 꽂으면 고장 나거나 위험합니다. 1,000W 이상을 견디는 강압 변압기를 따로 연결해야 하고, 변압기 발열·전력 손실·국내 AS 부재를 감당해야 합니다. 특별한 이유가 없다면 한국 20L 제습기(위닉스·LG·롯데알미늄·캐리어·한경희)를 권합니다.
 
-### 하루에 몇 파인트를 제거하며, 지하실에 충분한가요?
+### 50파인트는 한국 20L 제습기보다 얼마나 큰가요?
 
-DOE/AHAM 기준으로 하루 50파인트를 제거하므로 최대 약 4,500제곱피트 지하실에 적절합니다. 습도가 높은 일반적인 1,000–1,500제곱피트 지하실에서는 계속 작동하기보다 켜졌다 꺼졌다를 반복합니다. 작은 옷방이나 욕실에는 20파인트 제품이 더 효율적이고 조용합니다.
+미국 50파인트는 약 23.7L로, 한국 20L보다 약 3~4L 큰 용량입니다. 다만 제습량 표기는 측정 온도·습도 기준(미국 DOE 2019 vs 한국 표기)이 달라 단순 숫자 비교는 주의가 필요합니다. 실제 체감 차이는 방 크기·문 닫힘·외부 습도에 더 크게 좌우됩니다.
 
-### 약풍과 강풍에서 소음이 얼마나 되나요?
+### Midea MAD50C1ZWS는 물통을 얼마나 자주 비워야 하나요?
 
-약풍에서는 소유자 리뷰와 스펙시트상 약 47–50dB로 조용한 냉장고와 비슷합니다. 강풍에서는 약 53–55dB로 올라가며 눈에 띄지만 창문형 에어컨보다는 낮습니다. 침실에서 쓸 계획이라면 약풍으로 두거나 낮 시간에 작동하도록 예약하세요.
+물통이 약 1.56~1.6갤런(약 6L)이라 습도가 높은 날에는 하루 여러 번 비울 수 있습니다. 물통을 비우지 않으려면 지름 0.75인치 정원 호스(별매)를 연결해 연속 배수로 쓰는 편이 편합니다. 물통이 차면 자동으로 꺼지고, 비우면 다시 켜지는 기능을 표기합니다.
 
-### 하루 운영 비용은 얼마인가요?
+### 제습기 소비전력이 515W~690W로 표기가 다른데 하루 전기요금은 얼마인가요?
 
-제조사가 공개한 강풍 소비전력 약 650W와 미국 평균 전기요금 kWh당 $0.16을 적용하면 10시간 연속 가동 시 약 $1.04가 듭니다. 약풍이나 간헐 운전에서는 하루 $0.60약 $0.80로 떨어질 수 있습니다. 습한 여름 3개월 동안 평균 사용 시 전기요금으로 $90–$120를 예상하세요.
+전기요금은 소비전력(kW) × 사용 시간 × 단가로 계산합니다. 515W면 10시간에 약 5.15kWh, 690W면 약 6.9kWh입니다. 정확한 소비전력은 실물 라벨이나 판매 페이지에서 확인하고, 인버터·에너지 효율 등급(캐리어 1등급 등)이 있는 한국 모델을 비교하세요.
 
-### 필터나 다른 액세서리를 따로 사야 하나요?
+### 한국에서 미니 휴대용 제습기(알리 $13~$209)로 방 전체를 제습할 수 있나요?
 
-월별 필터 구매는 필요 없습니다. Midea MAD50C1ZWS는 세척 후 재사용하는 필터를 사용합니다. 필터가 손상되면 교체 비용은 약 $15–$25입니다. 유일한 선택 액세서리는 물을 싱크대로 위로 배수해야 할 때 필요한 응축수 펌프이며, 별도로 약 $40–$80입니다.
+어렵습니다. 1000ml~2.2L 물통의 휴대용 제습기는 옷장·욕실·캠핑카 같은 좁은 공간용 보조 기기입니다. 원룸·거실 전체의 습기나 빨래 건조가 목적이면 한국 20L 제습기(롯데알미늄 183,200원, 한경희 220,700원, 위닉스 371,400원 등)를 쓰세요.
 
 ## 관련 가이드
 
-- [바이오 비데 BB- 블리스 리뷰: 수압, 건조, 그리고 설치 적합성](/ko/blog/2026-bidets-bio-bidet-bb-2000-review) — 바이오 비데 BB-2000 블리스를 자세히 살펴봅니다: 진동 노즐, 온풍 건조, 온열 시트, 설치 적합성. 2026년에도 구매할 가치가 있을까요?
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 폭염·냉방 시즌 원룸·지하실용 제습기 5종을 DOE 제습량, 수면 소음(dB), 배수 방식, 하루 예상 전기료 기준으로 비교한 2026년 여름 구매 가이드입니다.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 용량별 제습기 선택 기준을 비교합니다.
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 제습기와 반대 역할인 가습기 관리입니다.
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 제습기와 함께 쓰는 공기청정기입니다.
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 제습기 활용 조합입니다.
+- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist) — 습기·냉방을 함께 준비하는 설치 체크리스트입니다.
+
 ## 최종 평가
 
-Midea MAD50C1ZWS는 습한 여름에 넓은 방을 사용할 때 대부분의 사람에게 **구매**를 권합니다. 50파인트 용량, 스마트 물통 알림, 세척 가능한 필터, 강풍에서 하루 약 $1.00의 예측 가능한 에너지 비용은 실용적이고 독자 중심적인 선택입니다. 가장 큰 절충점은 내장 펌프가 없다는 점이므로, 유일한 배수 옵션이 위로 이동하는 방식이라면 Frigidaire FFAP5033W1을 선택하거나 외부 펌프를 추가하세요. 그 외의 대부분 사용자에게는 습한 지하실과 세탁실에 추천하는 대표 모델 명단에 오를 만한 믿을 수 있는 제습기입니다.
-
-## 실무에서 확인할 점
-
-공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
-
-## 주의·한계: 공개 리스팅이 증명하지 않는 것
-
-가격·번들 SKU·펌웨어는 수시로 바뀝니다. Limits listed on the official page still own the decision.
-
-## 제조사·규제 기관 페이지
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| 확인 항목 | 어디서 검증 | 왜 필요한가 |
+| 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| 표기 스펙 | 제조사 데이터시트 | 이 글의 숫자는 실시간 호가가 아님 |
-| 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
+| Midea MAD50C1ZWS (미국 50파인트) | 미국·110V 지하실에서 50파인트 제습기를 찾는다 | 한국 220V 가정에서 변압기 없이 쓰거나 국내 AS가 필요하다 |
+| 위닉스 뽀송 인버터 20L (371,400원) | 국내 브랜드 인버터 20L를 원한다 | 20만 원대 예산이거나 본체 크기가 부담스럽다 |
+| LG 휘센 오브제컬렉션 20L (488,000원) | LG 서비스·디자인을 중시한다 | 가격이 50만 원대라 부담스럽다 |
+| 롯데알미늄 20L (183,200원) | 최저가로 20L 제습을 시작한다 | 소음·효율·인버터 여부를 확인하지 않았다 |
+| 캐리어 20L 1등급 (326,320원) | 1등급 효율 표기와 20L를 함께 본다 | 로켓배송·배송 기간을 중요하게 본다 |
+| 한경희 20L HE-D720W (220,700원) | 20만 원대 대용량을 로켓배송으로 받는다 | 소음·물통 용량을 확인하지 않았다 |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+Midea MAD50C1ZWS는 **미국·110V 환경의 지하실용 50파인트 제습기**로, 스펙만 보면 한국 20L 제습기보다 약간 큽니다. 그러나 한국 220V 가정에서는 변압기·AS·인증 문제로 추천하기 어렵습니다. 국내에서는 **롯데알미늄 183,200원(최저가), 한경희 220,700원(가성비), 위닉스 371,400원(LG 488,000원)** 중 예산과 서비스 조건에 맞춰 고르는 편이 현실적입니다.

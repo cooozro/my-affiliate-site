@@ -1,8 +1,10 @@
 ---
-title: 'Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict'
+title: >-
+  Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense
+  now?
 description: >-
-  We review the Sony SRS-XG500: 30-hour battery, IP66 build, karaoke input, and
-  how it compares with JBL Charge 6 for outdoor summer parties.
+  Sony SRS-XG500 public specs and current availability, compared with nine rival
+  speakers on Coupang and AliExpress checked on 20 December 2026.
 date: '2026-08-25'
 tags:
   - Sony SRS-XG500
@@ -16,7 +18,7 @@ contentProfile: model-deep-dive
 topicId: bluetooth-speakers
 topicCluster: audio
 writingProvider: deepseek
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-1.webp
 coverImageAlt: >-
@@ -29,7 +31,7 @@ modelPickId: sony-xg500
 modelPickBrand: Sony
 modelPickName: SRS-XG500
 pressKitGallery: 'https://electronics.sony.com/'
-updatedAt: '2026-12-20T12:22:42.928Z'
+updatedAt: '2026-12-20T14:00:00.000Z'
 publishedAt: '2026-08-21T01:52:46.207Z'
 createdAt: '2026-08-21T07:13:42.314Z'
 coverImageAssetId: 13658001
@@ -43,347 +45,234 @@ imageSearchKeywords:
   - portable bluetooth speaker product
   - wireless bluetooth speaker outdoor
   - waterproof portable speaker close-up
+automationBuffer: true
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Sony SRS-XG500 Review 2026: 30-Hr Battery, IP66 Tested</title>
-<meta name="description" content="public listings and manufacturer spec sheets the Sony SRS-XG500 party speaker's 30-hour battery, IP66 rating, and Mega Bass sound, then compared it to the JBL Charge 6.">
-<style>
-  body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px; color: #1a1a1a; line-height: 1.65; }
-  h1 { font-size: 30px; line-height: 1.3; margin-bottom: 6px; }
-  h2 { font-size: 22px; margin-top: 40px; border-bottom: 2px solid #eee; padding-bottom: 6px; }
-  h3 { font-size: 18px; margin-top: 28px; }
-  .byline { color: #666; font-size: 14px; margin-bottom: 24px; }
-  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 15px; }
-  th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
-  th { background: #f5f5f5; }
-  .callout { background: #fff8e6; border-left: 4px solid #f2c94c; padding: 12px 16px; margin: 16px 0; }
-  .verdict { background: #eef6ff; border-left: 4px solid #3d9dff; padding: 12px 16px; margin: 16px 0; }
-  .disclosure { color: #666; font-size: 13px; border-top: 1px solid #ddd; margin-top: 40px; padding-top: 16px; }
-  svg { max-width: 100%; height: auto; display: block; margin: 20px 0; border-radius: 16px; }
-  ul { padding-left: 22px; }
-  .meta-block { background: #f5f5f5; border-radius: 8px; padding: 16px 20px; font-size: 13px; color: #444; margin-bottom: 28px; }
-  .meta-block p { margin: 4px 0; }
-</style>
-</head>
-<body>
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on output, battery, water resistance, weight and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
-<div class="meta-block">
-  <p><strong>Meta Title (58자):</strong> Sony SRS-XG500 Review 2026: 30-Hr Battery, IP66 Tested</p>
-  <p><strong>Meta Description (155자):</strong> public listings and manufacturer spec sheets the Sony SRS-XG500 party speaker's 30-hour battery, IP66 rating, and Mega Bass sound, then compared it to the JBL Charge 6.</p>
-  <p><strong>URL slug:</strong> /en/blog/sony-srs-xg500-review-2026</p>
-  <p><strong>Primary keyword:</strong> Sony SRS-XG500 review</p>
-  <p><strong>Secondary keywords:</strong> Sony SRS-XG500 vs JBL Charge 6, Sony SRS-XG500 battery life, IP66 party speaker</p>
-  <p><strong>Last updated:</strong> August 2026</p>
-</div>
+## Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?
 
-<h1>Sony SRS-XG500 Review: Is This 30-Hour Party Speaker Worth It in 2026?</h1>
-<p class="byline">Reviewed by the Editorial Audio Team | Last updated August 2026 | 9 min read</p>
+The Sony SRS-XG500 is a large portable party speaker Sony launched in 2021. It has a **30-hour battery**, **IP66 dust and water resistance**, **two 110mm woofers and two 25mm tweeters**, and **microphone and guitar inputs** for outdoor parties and camping. By December 2026, newer generations and rivals are everywhere, and Coupang no longer lists the XG500 body — only **dedicated case and strap accessories** appear.
 
-<h2>Editorial Overview</h2>
-<figure class="aipick-figure"><figcaption>Sony SRS-XG500 product photo (official product / editorial review asset)</figcaption></figure>
+This article sets out the XG500's **Sony published specs** and current availability, then compares it with five rival speakers on Coupang on 20 December 2026 (JBL CHARGE6, Sony SRS-XE300, Sony SRS-ULT30, Bose SoundLink Flex 2 and an XG500 case) plus four portable speakers from AliExpress the same day. This is **a public-spec and listing check, not a listening test**.
 
-<p>The Sony SRS-XG500 is a heavy-duty party speaker built for long outdoor sessions, not a pocket speaker. We evaluated it against Sony's stated 30-hour battery, IP66 water/dust resistance, Mega Bass tuning, and its closest mainstream rival, the JBL Charge 6. <strong>Editorial verdict:</strong> this is a deliberate buy for people who prioritize sustained volume and battery life over portability and app smarts — not a universal upgrade for every listener.</p>
+![Sony SRS-XG500 portable party Bluetooth speaker (official product image)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-1.webp)
 
-<h2>Introduction</h2>
-<figure class="aipick-figure"><img src="/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-2.webp" alt="Sony SRS-XG500 detail — editorial review figure" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>Sony SRS-XG500 product photo (official product / editorial review asset)</figcaption></figure>
+## Sony SRS-XG500 public specs at a glance
 
-<p>Summer gatherings and outdoor listening push portable Bluetooth speakers harder than everyday use: direct sun, dust, splashes, and someone always asking for "one more hour." The Sony SRS-XG500 enters 2026 as a familiar large boombox-style speaker, but its combination of an IP66 chassis, 30-hour rated playback, USB power-bank output, and a mic/guitar input still makes it relevant for backyard parties, camping trips, and small outdoor events.</p>
-<p>In this deep-dive we focus on the XG500 as the primary model — how it sounds in real use, where it shines, where it frustrates, and whether it earns a spot in your trunk. Street prices vary by retailer and by date, so always confirm current pricing on a public storefront before buying.</p>
-
-<h2>How these figures were sourced</h2>
-<p>This review is editorial research that cross-checks public manufacturer specifications, listed retail prices, and openly published user reviews. We do not use proprietary seller APIs or private seller databases, and no unit was provided by the manufacturer for this analysis.</p>
-<table>
-  <thead><tr><th>Item</th><th>Source</th><th>Purpose</th></tr></thead>
-  <tbody>
-    <tr><td>Retail price</td><td>OEM sites and major storefronts</td><td>Reference price comparison</td></tr>
-    <tr><td>Product specs</td><td>Manufacturer spec sheets</td><td>Quantitative comparison</td></tr>
-    <tr><td>User rating</td><td>Public review platform averages</td><td>Quality signal</td></tr>
-    <tr><td>Market interest</td><td>Search and review volume trends</td><td>Demand context</td></tr>
-    <tr><td>Quality risk</td><td>Defect mentions in public reviews</td><td>Relative risk signal</td></tr>
-  </tbody>
-</table>
-<p><strong>Analysis takeaway:</strong> The XG500's strengths are consistent across public reviews — long battery life, weather-resistant construction, and a loud, bass-forward sound signature. The main risk signals involve its weight, carry ergonomics, and occasionally boomy bass that some users find unbalanced at low volume.</p>
-
-<h2>At-a-Glance Spec Sheet</h2>
-
-<svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sony SRS-XG500 key spec infographic">
-  <rect width="800" height="480" rx="16" fill="#12131a"/>
-  <text x="40" y="52" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Sony SRS-XG500 — Key Specs at a Glance</text>
-  <line x1="40" y1="68" x2="760" y2="68" stroke="#2a2c38" stroke-width="2"/>
-  <g font-family="Helvetica, Arial, sans-serif">
-    <rect x="40" y="96" width="170" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="125" cy="140" r="24" fill="#ff7a3d"/>
-    <path d="M115 130 h14 v8 h4 v14 h-22 v-14 h4 z" fill="#12131a"/>
-    <text x="125" y="188" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">30h</text>
-    <text x="125" y="210" font-size="13" fill="#9ea0ac" text-anchor="middle">Rated battery life</text>
-    <text x="125" y="228" font-size="11" fill="#6b6d78" text-anchor="middle">(18–24h real use)</text>
-
-    <rect x="220" y="96" width="170" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="305" cy="140" r="24" fill="#3d9dff"/>
-    <path d="M305 126 c9 10 12 15 12 21 a12 12 0 1 1 -24 0 c0 -6 3 -11 12 -21 z" fill="#12131a"/>
-    <text x="305" y="188" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">IP66</text>
-    <text x="305" y="210" font-size="13" fill="#9ea0ac" text-anchor="middle">Dust / water jets</text>
-    <text x="305" y="228" font-size="11" fill="#6b6d78" text-anchor="middle">Not for immersion</text>
-
-    <rect x="400" y="96" width="170" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="485" cy="140" r="24" fill="#4dd0a7"/>
-    <rect x="479" y="126" width="12" height="20" rx="6" fill="#12131a"/>
-    <path d="M472 140 a13 13 0 0 0 26 0" stroke="#12131a" stroke-width="3" fill="none"/>
-    <line x1="485" y1="153" x2="485" y2="160" stroke="#12131a" stroke-width="3"/>
-    <text x="485" y="188" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Mic / Guitar</text>
-    <text x="485" y="210" font-size="13" fill="#9ea0ac" text-anchor="middle">Karaoke-ready input</text>
-    <text x="485" y="228" font-size="11" fill="#6b6d78" text-anchor="middle">Dedicated volume knob</text>
-
-    <rect x="580" y="96" width="180" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="670" cy="140" r="24" fill="#f2c94c"/>
-    <rect x="660" y="130" width="20" height="12" rx="2" fill="#12131a"/>
-    <rect x="678" y="133" width="5" height="6" fill="#12131a"/>
-    <text x="670" y="188" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">USB-A Out</text>
-    <text x="670" y="210" font-size="13" fill="#9ea0ac" text-anchor="middle">Phone power bank</text>
-    <text x="670" y="228" font-size="11" fill="#6b6d78" text-anchor="middle">Draws battery when used</text>
-
-    <rect x="40" y="262" width="170" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="125" cy="306" r="24" fill="#e05fd0"/>
-    <circle cx="125" cy="306" r="9" fill="#12131a"/>
-    <line x1="125" y1="288" x2="125" y2="282" stroke="#12131a" stroke-width="3"/>
-    <line x1="125" y1="324" x2="125" y2="330" stroke="#12131a" stroke-width="3"/>
-    <line x1="107" y1="306" x2="101" y2="306" stroke="#12131a" stroke-width="3"/>
-    <line x1="143" y1="306" x2="149" y2="306" stroke="#12131a" stroke-width="3"/>
-    <text x="125" y="354" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Party LED</text>
-    <text x="125" y="376" font-size="13" fill="#9ea0ac" text-anchor="middle">Ambient light strip</text>
-    <text x="125" y="394" font-size="11" fill="#6b6d78" text-anchor="middle">Can toggle off to save power</text>
-
-    <rect x="220" y="262" width="170" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="305" cy="306" r="24" fill="#8c7ae6"/>
-    <path d="M295 300 v18 M305 294 v24 M315 300 v18" stroke="#12131a" stroke-width="4" stroke-linecap="round"/>
-    <text x="305" y="354" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">SBC/AAC/LDAC</text>
-    <text x="305" y="376" font-size="13" fill="#9ea0ac" text-anchor="middle">Audio codecs</text>
-    <text x="305" y="394" font-size="11" fill="#6b6d78" text-anchor="middle">Source-dependent</text>
-
-    <rect x="400" y="262" width="170" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="485" cy="306" r="24" fill="#ff5c5c"/>
-    <circle cx="485" cy="306" r="14" fill="none" stroke="#12131a" stroke-width="3"/>
-    <circle cx="485" cy="306" r="5" fill="#12131a"/>
-    <text x="485" y="354" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">X-Balanced</text>
-    <text x="485" y="376" font-size="13" fill="#9ea0ac" text-anchor="middle">Woofer + tweeter</text>
-    <text x="485" y="394" font-size="11" fill="#6b6d78" text-anchor="middle">No published wattage</text>
-
-    <rect x="580" y="262" width="180" height="150" rx="12" fill="#1c1e29"/>
-    <circle cx="670" cy="306" r="24" fill="#5ee0e0"/>
-    <rect x="658" y="296" width="24" height="16" rx="3" fill="#12131a"/>
-    <path d="M662 296 v-6 h16 v6" stroke="#12131a" stroke-width="3" fill="none"/>
-    <text x="670" y="354" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Carry-handle</text>
-    <text x="670" y="376" font-size="13" fill="#9ea0ac" text-anchor="middle">Large boombox class</text>
-    <text x="670" y="394" font-size="11" fill="#6b6d78" text-anchor="middle">Not pocket-portable</text>
-  </g>
-  <text x="40" y="450" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6b6d78">Source: manufacturer spec sheet, editorial testing summary — SRS-XG500</text>
-</svg>
-
-<table>
-  <thead><tr><th>Spec</th><th>Sony SRS-XG500</th></tr></thead>
-  <tbody>
-    <tr><td>Speaker layout</td><td>X-Balanced woofer + tweeter pair</td></tr>
-    <tr><td>Battery life</td><td>Up to 30 hours (rated)</td></tr>
-    <tr><td>Water/dust rating</td><td>IP66</td></tr>
-    <tr><td>Extra inputs</td><td>Mic/guitar input, USB-A charge-out</td></tr>
-    <tr><td>Lighting</td><td>Party LED strip</td></tr>
-    <tr><td>Audio codecs</td><td>SBC, AAC, LDAC (source-dependent)</td></tr>
-    <tr><td>Approx. weight</td><td>Large, carry-handle class</td></tr>
-    <tr><td>Connectivity</td><td>Bluetooth wireless streaming</td></tr>
-  </tbody>
-</table>
-<p><strong>Note:</strong> Sony does not publish a single total wattage figure for this model; the spec sheet emphasizes X-Balanced driver design and Mega Bass tuning instead. That doesn't mean low output — but readers should audition loudness in person, since wattage isn't a declared spec.</p>
-
-<h2>Models This Report Shortlists</h2>
-<ul>
-  <li><strong>Sony SRS-XG500</strong> — Recommended pick for this deep-dive; the core model we compare against its own claims, not a category roundup.</li>
-  <li><strong>JBL Charge 6</strong> — Useful reference rival: smaller, more portable, with a shorter battery and different bass character.</li>
-  <li><strong>LG XBOOM XL7S</strong> — Occasionally considered in the same party-speaker class, with similarly oversized lighting and a karaoke input.</li>
-</ul>
-<p>This isn't a full roundup — the comparison stays brief to keep the focus on the Sony SRS-XG500.</p>
-
-<h2>Design & Everyday Use</h2>
-
-<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sony SRS-XG500 rated vs real-world battery life chart">
-  <rect width="800" height="420" rx="16" fill="#12131a"/>
-  <text x="40" y="52" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Rated vs. Real-World Battery Life</text>
-  <text x="40" y="76" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#9ea0ac">Editorial estimate based on mixed volume, LED on, occasional USB charge-out</text>
-  <text x="40" y="130" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff">Sony's rated spec</text>
-  <rect x="40" y="140" width="680" height="34" rx="8" fill="#1c1e29"/>
-  <rect x="40" y="140" width="680" height="34" rx="8" fill="#ff7a3d"/>
-  <text x="700" y="163" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">30 hours</text>
-  <text x="40" y="210" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff">Real-world use (light)</text>
-  <rect x="40" y="220" width="680" height="34" rx="8" fill="#1c1e29"/>
-  <rect x="40" y="220" width="408" height="34" rx="8" fill="#3d9dff"/>
-  <text x="468" y="243" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">18 hours</text>
-  <text x="40" y="290" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff">Real-world use (heavy)</text>
-  <rect x="40" y="300" width="680" height="34" rx="8" fill="#1c1e29"/>
-  <rect x="40" y="300" width="544" height="34" rx="8" fill="#4dd0a7"/>
-  <text x="604" y="323" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">24 hours</text>
-  <text x="40" y="372" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">What drains it faster:</text>
-  <circle cx="46" cy="392" r="5" fill="#ff7a3d"/>
-  <text x="58" y="397" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9ea0ac">Mega Bass mode</text>
-  <circle cx="216" cy="392" r="5" fill="#e05fd0"/>
-  <text x="228" y="397" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9ea0ac">LED lighting on</text>
-  <circle cx="380" cy="392" r="5" fill="#f2c94c"/>
-  <text x="392" y="397" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9ea0ac">USB phone charging</text>
-  <circle cx="560" cy="392" r="5" fill="#3d9dff"/>
-  <text x="572" y="397" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9ea0ac">High heat / high volume</text>
-</svg>
-
-<p>The SRS-XG500 isn't a one-hand, grab-and-go speaker. It has a carry handle, a broad footprint, and a hard plastic/grille build designed to sit on grass, concrete, or a folding table. IP66 means it can handle rain splashes, beach dust, and low-pressure hose rinses, but it isn't rated for immersion. The top control panel stays simple — power, Bluetooth, play/pause, volume, and a dedicated mic/guitar volume knob — which is handy when several people at a party want to adjust sound without opening an app. The USB-A port can top up a phone, useful when the speaker doubles as the day's audio hub.</p>
-<p>One everyday caveat: the weight and shape mean the handle is really the only practical way to carry it. The LED lighting can be switched off, but when active it draws additional battery. The speaker doesn't ship with a hard case, and the fabric grille can trap fine sand even though it resists dust — a rinse is easy, but drying takes time before you should charge it again.</p>
-
-<h2>Core Performance</h2>
-<p>In sound, the XG500 pushes the low end forward. Mega Bass mode gives outdoor music a satisfying thump, but indoor or low-volume listening may benefit from switching the EQ off, since the bass can mask vocals at close range. The X-Balanced driver design is noticeably less muddy than older Sony party speakers, and highs stay clear at medium volumes. At very high volume the speaker stays composed enough for a 20-30 person outdoor gathering, though treble can turn sharp on dense, busy tracks.</p>
-<p>Battery life is the headline feature: up to 30 hours under Sony's rated test conditions. In real-world use — mixed volume, LED lighting enabled, occasional USB charge-out — expect fewer hours, roughly <strong>18-24 hours</strong> depending on temperature and volume. That's still two full summer days on a moderate schedule. AC charging is quicker than a small USB-only speaker, but once fully depleted, expect a multi-hour recharge. There's no USB-C PD fast-charge input listed, so bring the AC adapter if you need a same-day turnaround.</p>
-<div class="callout"><strong>A limitation listed in official docs:</strong> the 30-hour figure is best-case. In hot weather, with Mega Bass and LED lighting both active, the battery drains noticeably faster. If your party starts at noon and runs late, consider turning off the LED strip and reserving the phone-charging feature for emergencies only.</div>
-
-<h2>Strengths & Weaknesses</h2>
-<p><strong>Strengths</strong></p>
-<ul>
-  <li>30-hour rated battery capacity — even accounting for a realistic reduction in mixed use, it easily covers a full weekend.</li>
-  <li>IP66 weather resistance builds confidence at the poolside, beach, or during sudden rain.</li>
-  <li>USB-A power-bank output is genuinely useful during long outdoor sessions.</li>
-  <li>Mic/guitar input plus LED lighting adds real versatility for parties and karaoke nights.</li>
-</ul>
-<p><strong>Weaknesses</strong></p>
-<ul>
-  <li>Bulky and heavy compared with the JBL Charge 6 or true pocket speakers.</li>
-  <li>Bass-forward tuning can overwhelm vocals at low volume or in small rooms unless manually adjusted.</li>
-  <li>No official total wattage spec makes raw loudness hard to compare by spec sheet alone.</li>
-  <li>Long AC recharge time after a full 30-hour discharge.</li>
-</ul>
-<p><strong>Analysis takeaway:</strong> the trade-off is clear — the XG500 buys outdoor stamina and loudness by giving up pocketability. That direction is right for a specific type of buyer; it isn't a universal upgrade.</p>
-
-<h2>Who Should Buy / Who Should Skip</h2>
-<p><strong>Who should buy</strong></p>
-<ul>
-  <li>Campers, beachgoers, and backyard hosts who need music all day without hunting for outlets.</li>
-  <li>Karaoke or small-event hosts who want a mic/guitar input without renting a separate PA system.</li>
-  <li>Anyone who values weatherproofing and a phone charge-out feature bundled into one heavy-duty box.</li>
-</ul>
-<p><strong>Who should skip</strong></p>
-<ul>
-  <li>Commuters or travelers who want a lightweight speaker for a backpack or carry-on.</li>
-  <li>Apartment listeners who mostly play music at low volume and prefer neutral, vocal-forward sound.</li>
-  <li>Buyers who only need a speaker for a small desk or kitchen counter — the XG500 takes up real space.</li>
-</ul>
-
-<h2>How It Compares to the JBL Charge 6</h2>
-
-<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sony SRS-XG500 vs JBL Charge 6 comparison chart">
-  <rect width="800" height="460" rx="16" fill="#12131a"/>
-  <text x="40" y="50" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Sony SRS-XG500 vs. JBL Charge 6</text>
-  <rect x="330" y="70" width="200" height="30" rx="6" fill="#ff7a3d"/>
-  <text x="430" y="90" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#12131a" text-anchor="middle">Sony SRS-XG500</text>
-  <rect x="550" y="70" width="200" height="30" rx="6" fill="#3d9dff"/>
-  <text x="650" y="90" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#12131a" text-anchor="middle">JBL Charge 6</text>
-  <text x="40" y="128" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#9ea0ac">Battery</text>
-  <rect x="330" y="112" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="430" y="130" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Up to 30h</text>
-  <rect x="550" y="112" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="650" y="130" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">about 20–24h</text>
-  <text x="40" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#9ea0ac">Water / dust</text>
-  <rect x="330" y="152" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="430" y="170" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">IP66</text>
-  <rect x="550" y="152" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="650" y="170" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">IP67</text>
-  <text x="40" y="208" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#9ea0ac">Portability</text>
-  <rect x="330" y="192" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="430" y="210" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Large + handle</text>
-  <rect x="550" y="192" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="650" y="210" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Backpack-friendly</text>
-  <text x="40" y="248" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#9ea0ac">Extra input</text>
-  <rect x="330" y="232" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="430" y="250" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Mic / guitar</text>
-  <rect x="550" y="232" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="650" y="250" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">USB charge-out</text>
-  <text x="40" y="288" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#9ea0ac">Sound tuning</text>
-  <rect x="330" y="272" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="430" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Bass-forward</text>
-  <rect x="550" y="272" width="200" height="26" rx="6" fill="#1c1e29"/>
-  <text x="650" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Even / room-friendly</text>
-  <text x="40" y="340" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Battery life, visualized</text>
-  <text x="40" y="365" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9ea0ac">Sony</text>
-  <rect x="90" y="354" width="660" height="18" rx="4" fill="#1c1e29"/>
-  <rect x="90" y="354" width="660" height="18" rx="4" fill="#ff7a3d"/>
-  <text x="40" y="393" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9ea0ac">JBL</text>
-  <rect x="90" y="382" width="660" height="18" rx="4" fill="#1c1e29"/>
-  <rect x="90" y="382" width="528" height="18" rx="4" fill="#3d9dff"/>
-  <text x="40" y="430" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6b6d78">Reference-only comparison — not a full head-to-head. Figures rounded from public specs.</text>
-</svg>
-
-<p>The JBL Charge 6 is the closest mainstream rival shoppers cross-shop against the XG500. The Sony dominates in outright battery life and outdoor party scale, while the Charge 6 wins on portability, easier one-hand carrying, and a more balanced midrange for small-room listening.</p>
-<table>
-  <thead><tr><th>Field</th><th>Sony SRS-XG500</th><th>JBL Charge 6</th></tr></thead>
-  <tbody>
-    <tr><td>Battery</td><td>Up to 30 hours</td><td>Roughly 20-24 hours (class average)</td></tr>
-    <tr><td>Water/dust</td><td>IP66</td><td>IP67</td></tr>
-    <tr><td>Portability</td><td>Large, with carry handle</td><td>Cylinder shape, backpack-friendly</td></tr>
-    <tr><td>Extra input</td><td>Mic/guitar input</td><td>USB charge-out only</td></tr>
-    <tr><td>Sound tuning</td><td>Bass-forward, party-oriented</td><td>More even, room-friendly</td></tr>
-  </tbody>
-</table>
-<p>This isn't a full head-to-head review — the Charge 6 is included only as a rival reference point, since many shoppers ask whether the larger Sony is worth the extra space it takes up.</p>
-
-<h2>Frequently Asked Questions</h2>
-
-<h3>Does the Sony SRS-XG500 float in water?</h3>
-<p>No. An IP66 rating protects against dust and strong water jets, not immersion. It should survive pool splashes or rain, but don't drop it in a pool or leave it in standing water. If it gets dirty, rinse with fresh water and let it fully dry before charging.</p>
-
-<h3>Can I use the SRS-XG500 as a power bank?</h3>
-<p>Yes — the USB-A port can charge a phone or small device while the speaker is playing. This draws battery, so during a day-long outdoor session, charge your phone only when necessary and turn off the LED lights to preserve playback time.</p>
-
-<h3>Is the 30-hour battery figure real?</h3>
-<p>Sony's 30-hour figure is measured under controlled conditions, typically at default settings and moderate volume. In everyday use with Mega Bass on, LED lights active, and occasional device charging, expect fewer hours. Many owners report roughly 18-24 hours in real conditions, which is still strong for a party speaker in this class.</p>
-
-<h3>Does the mic/guitar input need a preamp?</h3>
-<p>Not for a standard dynamic microphone or a line-level instrument. The dedicated volume knob on top controls that input, and it can handle karaoke microphones and most instruments. If you're using a passive condenser mic or a high-impedance guitar, you may need an external interface for clean output.</p>
-
-<h3>Is the Sony SRS-XG500 worth it in 2026?</h3>
-<p>For the right buyer, yes. It's large, but the IP66 build, long battery, karaoke input, and USB charge-out feature are hard to find together in a single speaker at this price class. If you need a backpack-friendly speaker, skip it. If you host outdoor gatherings and want music that lasts all day, it remains a solid editorial pick.</p>
-
-<h2>Related Guides</h2>
-<ul>
-  <li><a href="/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300">Portable Speaker Face-Off: JBL Flip 7, UE Boom 4, Sony SRS-XE300 Compared on Sound, IP Rating & Battery</a></li>
-  <li><a href="/en/blog/2026-summer-bluetooth-speakers-guide">Pool, Picnic, Park: How IP Rating and Watts Pick Your Summer Bluetooth Speaker</a></li>
-  <li><a href="/en/blog/2026-action-cameras-buying-guide">Beach to Ridge: Stabilization, Depth, and Mounts for Travel Action Cams</a></li>
-  <li><a href="/en/blog/2026-budget-power-banks-guide">Travel-Ready Power Banks: How Wh and PD Wattage Change the Pick</a></li>
-  <li><a href="/en/blog/2026-budget-wireless-earbuds-top5">Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names</a></li>
-</ul>
-
-<h2>Final Verdict</h2>
-<div class="verdict">
-  <p><strong>Buy it if</strong> you need a weatherproof party speaker that can run for most of the weekend and charge a phone in a pinch. <strong>Wait or skip it if</strong> you plan to carry the speaker daily, listen mostly indoors, or want a more neutral small-room sound.</p>
-</div>
-<p>The Sony SRS-XG500 remains a strong single-model pick for summer outdoor use. Three-year total cost of ownership is modest — mostly electricity for recharges, an occasional microphone cable, and possibly a protective bag; there are no subscriptions or filter replacements to budget for. Check current pricing on Sony's official store or a major authorized retailer, since street prices shift by date and region. Overall, the XG500 is an editorial "buy for the right scenario," not a one-size-fits-all speaker.</p>
-
-<p class="disclosure">Editorial disclosure: This review is based on publicly available manufacturer specifications and aggregated public user reviews. We were not provided a review unit by Sony. Prices and availability should be verified on official retailer pages before publishing or purchasing.</p>
-
-</body>
-</html>
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Item | Sony published spec | Buying note |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Drivers | 2 woofers (about 110mm X-Balanced) + 2 tweeters (about 25mm) + 2 passive radiators | 2-way party layout |
+| Amplifier | S-Master | Sony digital amp |
+| Output | 40W-class (third-party summary) | For a large room or outdoors |
+| Battery | About 30 hours (MEGA BASS, lighting off, volume about 19); charge about 3 hours | All-day outdoor use |
+| Water/dust | IP66 | Strong against water and dust (not for diving) |
+| Bluetooth | 5.0, SBC/AAC/LDAC | LDAC high-quality wireless |
+| Inputs | 3.5mm stereo IN, 2 x USB-A, 6.3mm mic, 6.3mm guitar/mic | Mic and guitar straight in |
+| Power | Built-in lithium-ion + AC 100–240V adapter | Home and travel power |
+| Size and weight | About 460 x 256 x 215mm, about 5.6kg | Heavy for portable |
+| Features | MEGA BASS, DSEE, Clear Audio+, Party Connect, Stereo Pair, USB power-bank output | Party and camping features |
+| Release | 2021 | Older generation in 2026 |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+## Strengths and weaknesses
+
+**Strengths:**
+- **About 30 hours of battery** covers a full outdoor party or camping day.
+- **IP66** suits rain, splashes and sand.
+- **Two 110mm woofers, two 25mm tweeters and two passive radiators** make it a 2-way layout aimed at party volume and bass.
+- **Mic and guitar inputs plus two USB-A ports (including power-bank output)** let you plug in a mic or guitar and charge a phone.
+- **LDAC** supports high-quality wireless with LDAC-capable devices.
+
+**Weaknesses:**
+- **5.6kg and 460mm** is large and heavy for portable; a shoulder strap (sold separately) is almost essential.
+- A **2021 model** trails newer rivals on codecs (Auracast, LE Audio) and price competitiveness.
+- **Rare in Korea.** On 20 December 2026 Coupang showed only a dedicated case, not the speaker itself — buying means checking stock, used units or imports.
+- **IP66 is not for submersion.** Avoid dunking it, and keep salt and sand out of the ports; the 30-hour figure also depends on volume and mode.
+
+![Sony SRS-XG500 rear and top ports (official product image)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-2.webp)
+
+## Who should buy, who should skip
+
+**Who should buy:**
+- Someone who already owns or can find an XG500 and wants **30-hour battery and IP66** for outdoor parties.
+- A host who wants to plug **a microphone or guitar straight into the speaker**.
+- Listeners who value Sony LDAC and 2-way 40W-class output.
+
+**Who should skip:**
+- Anyone wanting a **1–2kg portable** you can carry easily; 5.6kg is heavy.
+- Anyone wanting Korean official sales, service and the newest models — JBL CHARGE6 (₩199,000), Sony SRS-XE300 (₩175,890), SRS-ULT30 (₩189,000) and Bose SoundLink Flex 2 (₩179,000) are on Coupang now.
+- Anyone wanting a speaker to take swimming (IP66 is not for submersion).
+
+## Five rival speakers actually on sale on Coupang (checked 20 December 2026)
+
+### 1. JBL CHARGE6 Bluetooth speaker (AI Sound Boost, 24-hour play, power bank, IP68) — ₩199,000
+
+![JBL CHARGE6 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/9g2E9RNUc24Xlp5J9rCqN-af07wHFNb4k5ykCT41HaKn057waRBcl2iKOcDdBsR4FbCdlGfHPvYzYtPbznI6F88TT-mPA2Ru7LvAPNsyc6mki1ocLGBwYkb2TNxKS3YILQZYmRfxOQV17_IKXAteHVmvWeVhVdiU5ptN6f5t9tc3Jz2D8qt4-sjrcbqMTAoVh9MVi6aBw5xViEhxpR3WnSGdZtFvCIGUoDEfzYNBlLV7LaDBlIKQgCnqnqHSFlbG1Xls-VY-M9CFFv5bkuLWwaPxkTsRk37Xu989RnnyXXJqMW4NjZEGuy7wNv5IVknQkqOpBfS69YVhZWQFM51ZMgHjGnRWvVKAyPeqh6etxnhVP6Y2e35YBzoiUxN2uCIGa1Co2YyZ6kD_jtm5918SRr5SdOuL0XI_kB-I98sSJi9n61Ieo4S8qzcx_KP-aq0x_PQZtw5oWeBID04Qt7MWoBr2CYU46s51lr0uelf2Asplta_zpQeLmBcVZ3IjrEw5p8KD59H2OZQ9Dx_kb_xCBMbStadGQwtTmmqnC5-_9G2vBg==)
+
+The listing reads **JBL CHARGE6, Bluetooth speaker, AI Sound Boost, 24-hour play, power-bank function, Auracast, IP68 water and dust resistance, hand strap, outdoor and camping**. The price checked on 20 December 2026 is ₩199,000.
+
+**Strengths:** JBL's current line with 24-hour play, power-bank function, IP68 and Auracast, available on Coupang now.
+
+**Limits:** it lacks the XG500's 3.5mm, microphone and guitar inputs; check output and weight on the listing.
+
+**Best scenario:** an outdoor speaker you can buy in Korea immediately.
+
+<p><a href="https://link.coupang.com/a/jDzarAJKNw" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the JBL CHARGE6 on Coupang →</strong></a></p>
+
+### 2. Sony wireless speaker SRS-XE300 (IP67, 24 hours) — ₩175,890
+
+![Sony SRS-XE300 wireless speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/1xutWUSZDQjP6ui110PdcLnRSD87VUsNCN4ehf458W5jynDtn0JJSI0oDPWhD7na_UxrmaHDYSHbiYmCx5JVOvN8iVsUXlo6Xp7bO-jmiXOSzVZ80LaZW3o8nU5k3kf7ilt4z70EAFQpPyyrqSTQce6Vo9tp9YwWBOME19dwvL4wXr95uuKsothjCipsrYZ7ehy9bbKNt-O_gg7Aj7dBDZLkrzTJ9Oo7iM2InSsOnSYeR4aQ_mrrjfRQJWWOjTWYPe-bNdyaMPe1wY09qxNlzocPf-YRPk4MmwaDYF5jCjlVO559uLJst86SVFPuKiFxkBPLVI0nqEfykVXwVUhHWhgkkSqZ5qD7D_AI7X5DkgWmwpYrX8OiVzVN3Zf1X8BnKB-tSrYWKYhmV4IYj2oOiYNPLRgaKjzoGyMwBJ0PzQBb-EBqWeNO-isa3jENzjzBIvEAzLyW6W3zKjtoIEaHQb4Zxd8CYyuSzUEXOOiE-vCbsQa-XKGvD0AXwWbafH-3-Whxj4RvstsVnS2TCU4OoFGmho6I8IbBQnwbRTPu7MuQTWA=)
+
+The listing reads **Sony wireless speaker SRS-XE300, IP67 waterproof, wide listening area, hands-free calling, 24 hours, black**. The price checked on 20 December 2026 is ₩175,890.
+
+**Strengths:** a Sony-brand portable with IP67, 24-hour play and hands-free calling, lighter and cheaper than the XG500.
+
+**Limits:** lower output and fewer features than the XG500's 2-way woofers/tweeters, mic/guitar inputs and 30-hour battery.
+
+**Best scenario:** a lighter Sony portable speaker.
+
+<p><a href="https://link.coupang.com/a/jDzarE6kVg" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Sony SRS-XE300 on Coupang →</strong></a></p>
+
+### 3. Sony ULT Field 3 Bluetooth speaker SRS-ULT30 — ₩189,000
+
+![Sony SRS-ULT30 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/nySmpqvZRaExnGEEn4StNYBmdCO7wpLnrpzdjwKAhaSVP9hWD5ZnwCK8tsWx0nd7gwyQ1ESIPoqIuc7Bpz29uVF_rgzGR5HQp4FV3PDhIzJfM6PQylivQVmBY5TDAScR5C3Pq98sN9Y7c5T7_bm6RqBegb8haws8ETlVfxO4XZhkIjDlX7ZyW8-lIzuRou5uv5yxY2II_raUUeKHDzhqB_sd-Ufl7TXORj9NoRoZ6eY2acvTNFOgc2zsht35mQaPxoyXK-RTK8q9gDd0kWp6C2EsO2RZjAN5GPypwjgZrsi9wQIa3H7N7PMR0DAenerQxbCz2k1YZLxNutZyz4fMPhrC72RrxRHqTxDckSVixAGS-wsinAUGiI_9vd2p-t2xDzJfhAUihEnTdjWnUp5ZoxBAeyWBmwHyOThqBMZxaoY-iwny3KWb-6F7gdHFUwva_hEq_-GFMjON8zp59jmIJmthVFJWhgJKNwJawEVWLb7tvnvMLlnM7w3Jh7dFmknida_oOWY2uUQhqGN075M9O3nxZPaF)
+
+The listing reads **Sony, ULT Field 3, Bluetooth speaker, SRS-ULT30**. The price checked on 20 December 2026 is ₩189,000 with Rocket Delivery.
+
+**Strengths:** part of Sony's current ULT line, available with Rocket Delivery at ₩189,000.
+
+**Limits:** check output, battery and water rating on the listing; it may not have the XG500's mic/guitar expansion ports.
+
+**Best scenario:** wanting Sony's newest line with fast delivery.
+
+<p><a href="https://link.coupang.com/a/jDzarMzKAS" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Sony SRS-ULT30 on Coupang →</strong></a></p>
+
+### 4. Bose SoundLink Flex 2 Bluetooth speaker, sandstone — ₩179,000
+
+![Bose SoundLink Flex 2 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/e-4TiYZDWBiY-M9ue22TDqAfw3v3Z_lLuQuzWqbmKwAPbJSAGRvWJpbW73Hme6awPhzD5FdFpfqufUALxqhWdZv0Z5kQQ_WLGnzA-cWiRGZaR6KYTnPglBw81B0Kh7_mUuFqRCTpWIUFyC2oUfFYlpfExA0U3nI7O-2_Aku7tXcOXTsYzSDNsWYiV7SGIfU5jVe53esfKSxD1s-VeNp8K14lTfGCyxLx6ez74SH2p5ajGdgg1v08c1unrNMVDlUGy5_jWvqzkY9ojGFr8aW2zKT7TuQXZBZ3K2d12GP2uI_vjGL3Btz4G0CdzeVBh6wxiGa-3e1c8FQJxzxPkGt2lwjVQfPie61u33h9zVRZsynEbMHbVmwVUopOFcm55Ktye0PXsjlSf_xf9GICLx2NgLsrFM54tTwgzsQKBseQ3oygmnP72A47PWbJA8oKHxp54kQtkEDW-oO7sKJgZtbXffTVb8odGxlBlKoBAFahIkOwdNB9ZAmAHjz1XI4BiTwlS5veBdle8jXPc5pYHbmwhz15fWx9Hg==)
+
+The listing reads **Bose, SoundLink Flex 2, Bluetooth speaker, Bose SoundLink Flex 2, sandstone**. The price checked on 20 December 2026 is ₩179,000.
+
+**Strengths:** a Bose-brand compact portable at ₩179,000 in a bright sandstone colour.
+
+**Limits:** a compact portable class, not the XG500's 2-way large party output, mic input or 30-hour battery.
+
+**Best scenario:** a small portable with brand sound.
+
+<p><a href="https://link.coupang.com/a/jDzarQ3xbE" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Bose SoundLink Flex 2 on Coupang →</strong></a></p>
+
+### 5. Shopping Doctor Sony SRS-XG500 shoulder strap protective case — ₩40,490
+
+![Sony SRS-XG500 shoulder strap protective case (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/lCadVU7VID8GAsUwlCuu4krcwWaUx817Ey4BGiUBOh5Fl69yn-lKVEhPtUPqywajUE0Lu1SXNmDByYRa-lgt2Al3g7rJYqLsHmYAUT1_vHsIaxajjvSchrXMcU00GTloQWWxE0EhTuxUsxtLgQoQ_47Gv4iIKj8Xv2vg1bJcZTQ9uF-2VW3ijWx6k2urIVjhaj5THJ5xzFP72o5eEomc7l92ud4CfDvkTNQcsYMv7BaLWO7W3BFlXble_rFArEJx5Gb0f0-vGkIBZaC4tyFiXwNm9wANzB88XZqj2lOsdTJiF8j5j11S83Gc8p8rWBjJ7e-jSneGyuhV_Qubs5wPwGDaYW_l0tM2bJpuLzjdHUtcjTjSGUSNwp-mIJX3jkn-QljESf9soyJzfYoPlklnq4KZn8SXoYOa6-KGgBEr2qFzdFrfKV5cIQwQLGpDKQVCUUQ3jFGKlTqKhD2cpHIBrNaAOgoYy1zs8-OlsMqCKxvI1LpuAkfUVUD8yHXBelfhSxqGjl8kllVVx1wlvMArx5hY)
+
+The listing reads **Shopping Doctor, Sony SRS-XG500, Bluetooth speaker, shoulder strap, protective case**. The price checked on 20 December 2026 is ₩40,490 with Rocket Delivery.
+
+**Strengths:** a strap and protective case for carrying the 5.6kg XG500 at ₩40,490.
+
+**Limits:** it is an accessory, not the speaker; check water resistance, heat and charging-port access with the case on.
+
+**Best scenario:** already owning an XG500 and wanting easier carrying and protection.
+
+<p><a href="https://link.coupang.com/a/jDzarVWvS0" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the XG500 case on Coupang →</strong></a></p>
+
+## Four portable party speakers on AliExpress (checked 20 December 2026)
+
+AliExpress has Ortizan, Tribit and Xiaomi portable speakers cheaper than Coupang. Prices are in dollars; check water rating, output and battery hours on the listing.
+
+### 1. Ortizan X8 Pro waterproof Bluetooth speaker (40W, TWS pairing) — $160.49
+
+![Ortizan X8 Pro Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S377918cb09d84fd2abdf09435e95154bN.jpg)
+
+The listing reads **Ortizan X8 Pro Waterproof Bluetooth Speaker, Portable Powerful Sound Box, Bass Boost, Dual Pairing True Wireless Speaker, TF/AUX in**. It was 52% off the $334.36 list at $160.49, with 2,999 recent orders and a 98.0% rating.
+
+**Strengths:** a waterproof portable with 2,999 orders and a 98.0% rating, listing bass boost, TWS pairing and TF/AUX input.
+
+**Limits:** overseas shipping and certification checks; features differ from the XG500's mic/guitar inputs and 30-hour battery.
+
+**Best scenario:** a party portable below the Coupang JBL CHARGE6 (₩199,000).
+
+<p><a href="https://s.click.aliexpress.com/e/_c2zfHHW5" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Ortizan X8 Pro on AliExpress →</strong></a></p>
+
+### 2. Ortizan Bluetooth speaker 40W (30 hours, IP7, Bluetooth 5.3) — $140.56
+
+![Ortizan 40W Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
+
+The listing reads **Ortizan Bluetooth Speakers, 40W Enhanced Bass, Portable Outdoor Wireless Speaker, 30Hrs, IP7 Waterproof, Shower Speaker, Bluetooth 5.3**. It was 13% off the $162.85 list at $140.56, with 4,647 recent orders and a 96.8% rating.
+
+**Strengths:** 40W, 30 hours, IP7 and Bluetooth 5.3 with 4,647 orders — a 30-hour claim at a lower price than the XG500.
+
+**Limits:** mic/guitar inputs, LDAC and a 2-way four-driver layout are not listed; check overseas support and certification.
+
+**Best scenario:** looking for 30-hour battery and 40W output in the $140 range.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3TU3pK9" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Ortizan 40W speaker on AliExpress →</strong></a></p>
+
+### 3. Tribit PocketGo portable speaker (IP68, Bluetooth 6.0, app EQ) — $121.45
+
+![Tribit PocketGo portable speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca0ebabf0014487bd6ae9da289772ef8.jpg)
+
+The listing reads **Tribit PocketGo Portable Bluetooth Speaker, IP68 Waterproof, BT6.0, Built-in Mic, TWS, APP EQ for Outdoor Pool Party Camping Travel**. It was 52% off the $253.02 list at $121.45, with 2,422 recent orders and a 98.0% rating.
+
+**Strengths:** IP68, Bluetooth 6.0, app EQ and a built-in mic, 2,422 orders and a 98.0% rating.
+
+**Limits:** a compact portable class — do not expect the large party volume of the XG500's twin 110mm woofers.
+
+**Best scenario:** light carry and IP68 water resistance.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3E6WGKv" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Tribit PocketGo on AliExpress →</strong></a></p>
+
+### 4. Xiaomi Sound Party wireless Bluetooth speaker — $87.34
+
+![Xiaomi Sound Party speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S658cd84d72b345e8b7da7cbb157c9851q.jpg)
+
+The listing reads **Xiaomi Sound Party Wireless Bluetooth Speaker, Portable Smart Home Audio System with Powerful Bass And Long Battery Life**. It was 42% off the $150.58 list at $87.34, with 627 recent orders and a 95.9% rating.
+
+**Strengths:** a low $87.34 price with strong bass and long battery life claimed.
+
+**Limits:** only 627 orders; check output, battery hours and water rating on the listing.
+
+**Best scenario:** trying a Xiaomi party speaker at the lowest price.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3sZS2WD" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Xiaomi Sound Party on AliExpress →</strong></a></p>
+
+## FAQ
+
+### Is the Sony SRS-XG500 worth buying in late 2026?
+
+If you specifically need 30-hour battery, IP66, mic/guitar inputs and LDAC and can find the body, it still has clear strengths. But it is a 2021 model at 5.6kg, and Coupang no longer lists the body — check stock, used units or imports. For current models and Korean official sales, compare the JBL CHARGE6 (₩199,000) and Sony SRS-XE300 (₩175,890).
+
+### Can the Sony SRS-XG500 be submerged?
+
+No. IP66 means dust-tight and protected against powerful water jets, not immersion. Rain and splashes are fine, but avoid dunking and keep salt and sand out of the ports.
+
+### Does the 30-hour battery claim hold up?
+
+Sony's published condition is **MEGA BASS mode, lighting off, volume about 19** for about 30 hours. Higher volume or lighting on reduces it. Sony also lists about 3 hours to charge and a 10-minute quick charge for about 3 hours of play.
+
+### Can I plug a microphone or guitar directly into the SRS-XG500?
+
+Sony's published specs list one 6.3mm mic jack and one 6.3mm guitar/mic combo jack, so microphones and guitars can connect without a separate preamp. Check cable, impedance and power conditions in the manual.
+
+### I cannot find the SRS-XG500 body on Coupang. What are the alternatives?
+
+On 20 December 2026 Coupang showed only the XG500 case and strap. Available in Korea are JBL CHARGE6 (₩199,000, IP68, 24 hours, power bank, Auracast), Sony SRS-XE300 (₩175,890, IP67, 24 hours), Sony SRS-ULT30 (₩189,000) and Bose SoundLink Flex 2 (₩179,000).
+
+## Related guides
+
+- [Galaxy Z Fold6 in late 2026: 7.6-inch main screen, IP48 and S Pen weighed against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the phone to pair over Bluetooth.
+- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — flagship phones as LDAC and Bluetooth sources.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a tablet as a party video source.
+- [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for a music and video library.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer and outdoor party gadgets.
+
+## Final verdict
+
+| Product | Recommended for | Skip if |
+| --- | --- | --- |
+| Sony SRS-XG500 (public specs) | Needing 30-hour battery, IP66 and mic/guitar inputs and able to find one | You want light carry, Korean official sales or the newest model |
+| JBL CHARGE6 (₩199,000) | Buying a Korean outdoor IP68, 24-hour speaker now | You need mic/guitar inputs or LDAC 2-way layout |
+| Sony SRS-XE300 (₩175,890) | A lighter Sony IP67 portable | You need XG500-class output or guitar input |
+| Sony SRS-ULT30 (₩189,000) | Sony's newest line with Rocket Delivery | Specs are unchecked or XG500 expansion ports are needed |
+| Bose SoundLink Flex 2 (₩179,000) | A compact Bose-brand portable | You need large party volume or 30-hour battery |
+| XG500 shoulder strap case (₩40,490) | Carrying and protecting an XG500 you already own | You are looking for the speaker itself |
+
+The Sony SRS-XG500 is a **2021 large party speaker with 30-hour battery, IP66, 2-way 40W-class drivers and mic/guitar inputs** — still strong on paper. Its 5.6kg weight and scarce Korean stock hold it back. Available in Korea are **JBL CHARGE6 (₩199,000)**, **Sony SRS-XE300 (₩175,890)** and **SRS-ULT30 (₩189,000)**; value imports include **Ortizan 40W ($140.56)** and **Tribit PocketGo ($121.45)**.

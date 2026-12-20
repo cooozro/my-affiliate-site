@@ -1,10 +1,8 @@
 ---
-title: >-
-  Flagship Phones Now: Galaxy S26 Ultra vs iPhone 17 Pro vs Pixel 10 Pro — Which
-  Upgrade Actually Makes Sense?
+title: 'Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?'
 description: >-
-  We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on
-  camera, battery, and longevity to help you decide if upgrading is worth it.
+  Checked 20 December 2026: Korean market prices and options for Galaxy S26
+  Ultra, iPhone 17 Pro and Pixel 10 Pro, plus cases and power banks.
 date: '2026-08-18'
 tags:
   - flagship smartphones
@@ -18,201 +16,228 @@ contentProfile: buying-guide
 topicId: flagship-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
-liveData: true
+liveData: false
 coverImage: /images/posts/2026-flagship-smartphone-deep-dive/press-cover-45e5e9ce0c.jpg
 coverImageAlt: flagship smartphone on a desk for editorial comparison
 coverImageAltKo: 편집부 비교용 책상 위 플래그십 스마트폰
 coverImageCredit: Official press image courtesy of Apple (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-12-20T12:22:48.826Z'
+updatedAt: '2026-12-20T14:00:00.000Z'
 publishedAt: '2026-08-18T02:09:25.841Z'
+automationBuffer: true
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on price, storage options, warranty and origin terms, and total accessory cost — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
-A flagship phone used to mean a one-year lease on the best hardware a brand could ship. In mid-2026 the math has changed again: phones hold performance longer, camera upgrades stay incremental, and a $1,000+ device can still last four years if you pick the right strengths. This guide compares three **current-generation** flagships buyers are actually cross-shopping right now: the **Samsung Galaxy S26 Ultra** (launched March 2026), the **Apple iPhone 17 Pro** (September 2025), and the **Google Pixel 10 Pro** (August 2025).
+## Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?
 
-We treat last year’s **Galaxy S25 Ultra / iPhone 16 Pro / Pixel 9 Pro** as discount alternatives — not as “current” flagships. Calling those previous-gen phones the 2026 shortlist would misrepresent the market.
+The real question when changing a flagship phone is not "how much faster is it" but "**is it worth the money now**". On Coupang on 20 December 2026, the unlocked Galaxy S26 Ultra was **from ₩1,713,300**, the unlocked iPhone 17 Pro **from ₩1,536,390**, and a US-version unlocked Google Pixel 10 Pro **from ₩1,434,000**. All three sit between ₩1.4 million and ₩2.3 million, so what separates them is **what conditions you pay for at what price**.
 
-This is an editorial deep-dive, not a spec dump. We cross-checked public manufacturer specs, listed retail prices, and open review patterns. No sponsored placements, no private seller data, and no “best phone ever” claims. At the time of writing ({{today}}), these three models are the clearest premium buying decisions.
+This guide takes a different angle from the Fold6 review: it compares the three bar flagships on **price, options, import conditions and total accessory cost**. Notes use only listing titles and Coupang data; chipset, camera and battery numbers not in the titles are left to the manufacturers' published specs rather than invented. It includes three phones and two cases from Coupang plus four accessories from AliExpress, all checked the same day.
 
-## Introduction
+1. **Read both "from" and "up to".** The same listing varies by tens of thousands of won across storage options.
+2. **An imported (US) unit is cheapest but needs carrier-band, eSIM, warranty and certification checks.** The Pixel 10 Pro is the example.
+3. **An unlocked phone has no carrier contract, but resale and trade-in value need separate math.**
+4. **Compare total cost including case, film, charger and power bank.** Even ₩30,000 accessories add up over three years.
+5. **Decide "now or next generation" by battery health, security-update end date and camera need.**
 
-Most people do not need to upgrade every year. If you already own a recent Ultra or Pro from the last two cycles, a battery replacement may beat a new $1,200 purchase. But if you are coming from a four-year-old device, a broken screen, or a midrange phone that struggles with camera and multitasking, this comparison helps you avoid paying for zoom lenses and silicon you will never notice.
+| Model | Coupang price, 20 December 2026 | Sales form | Option price range | Check before buying |
+| --- | --- | --- | --- | --- |
+| Samsung Galaxy S26 Ultra unlocked SM-S948N | from ₩1,713,300 | Unlocked (Rocket Delivery) | up to about ₩1,936,000 | Storage prices, stock |
+| Apple iPhone 17 Pro unlocked | from ₩1,536,390 | Unlocked (Rocket Delivery) | up to about ₩2,285,500 | Storage prices, colour, stock |
+| Google Pixel 10 Pro US unlocked | from ₩1,434,000 | US unlocked unit | up to about ₩1,625,000 | Bands, eSIM, warranty, certification |
 
-We focus on chipset longevity, camera stack flexibility, and mixed-load battery endurance — plus a total cost of ownership note, because chargers, cases, and three years of wear matter as much as the list price.
+## What the price tags say
 
-## How these figures were sourced
+**Galaxy S26 Ultra unlocked (SM-S948N)** has the highest starting point (₩1,713,300), but it is a Korean official unlocked model with Rocket Delivery for fast shipping and returns. The model number is stated, making accessory and film compatibility easy to find.
 
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do **not** use proprietary seller APIs or private seller databases.
+**iPhone 17 Pro unlocked** starts about ₩170,000 below the S26 Ultra at ₩1,536,390, but its top storage option climbs to around ₩2.28 million, the highest ceiling here. Where you stop on storage changes the total a lot.
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets | Quantitative comparison |
-| User rating | Public review platform averages | Quality signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Relative risk signal |
+**Google Pixel 10 Pro US unlocked** is the lowest starting price at ₩1,434,000, but it is a **US import**. Check Korean LTE/5G band support, eSIM/SIM use, local repair options and certification marks on the listing and in buyer reviews. A lower price comes with higher risk.
 
-## Models this report shortlists
+## Three criteria for upgrading now
 
-- **Recommended pick:** **Samsung Galaxy S26 Ultra** — the most complete Android toolkit for buyers who want a large display, an S Pen, dual optical telephoto, and the newest Snapdragon silicon.
-- **Strong alternative:** **Apple iPhone 17 Pro** — the most consistent iOS video and continuity experience, with a full 48MP triple Fusion stack and A19 Pro performance.
-- **Strong alternative:** **Google Pixel 10 Pro** — the cleanest Android software and the most reliable computational photography, especially night and portrait work.
+**First, battery and update horizon.** If your current phone's maximum battery capacity is below 80% and security updates have ended, an upgrade has real value. If the battery is healthy and patches are current, one more year is the cheapest upgrade.
 
-We also keep **Galaxy S25 Ultra** and **iPhone 16 Pro** in the table as previous-gen value lanes when carrier or open-box discounts close the gap.
+**Second, real-use differences in camera, screen and performance.** All three are flagships, so for messaging, web and video the gap is small. If you shoot night photos, zoom or video or play games often, compare public specs (sensor size, telephoto zoom, chipset, battery) on the makers' pages. This article does not invent figures the listings do not state.
 
-## TOP 5 comparison table
+**Third, total cost.** Add a case (₩10,000–40,000), film (₩2,000–20,000), charger (₩10,000–30,000) and power bank (₩20,000–60,000). The accessory picks below give a rough budget.
 
-| Model | Chipset | Main camera | Battery | US list price | Best for |
-| --- | --- | --- | --- | --- | --- |
-| Samsung Galaxy S26 Ultra | Snapdragon 8 Elite Gen 5 | 200MP main + 50MP ultrawide + 10MP 3x + 50MP 5x | 5,000 mAh | $1,299 | All-round Android power users |
-| Apple i Phone 17 Pro | A19 Pro | 48MP Fusion main + 48MP ultrawide + 48MP 4x tetraprism | about 3,998 mAh | $1,099 | iOS video and ecosystem |
-| Google Pixel 10 Pro | Tensor G5 | 50MP main + 48MP ultrawide + 48MP 5x telephoto | 4,870 mAh | $999 | Computational photography and clean Android |
-| Samsung Galaxy S25 Ultra | Snapdragon 8 Elite for Galaxy | 200MP main + 50MP ultrawide + 10MP 3x + 50MP 5x | 5,000 mAh | often discounted | Previous Ultra on a deal |
-| Apple i Phone 16 Pro | A18 Pro | 48MP Fusion main + 48MP ultrawide + 12MP 5x | about 3,582 mAh | often discounted | iOS buyers chasing price |
+## Five flagship phones and accessories actually on sale on Coupang (checked 20 December 2026)
 
-Prices are list references and shift with carrier promos and trade-in. Treat them as a baseline for value, not a locked quote. Battery figures for iPhone vary slightly by Nano-SIM vs eSIM-only SKUs.
+### 1. Samsung Galaxy S26 Ultra unlocked SM-S948N — from ₩1,713,300
 
-## 1. Samsung Galaxy S26 Ultra
+![Samsung Galaxy S26 Ultra unlocked SM-S948N (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/llLbczTOw1vGl8l8ljplRqs2k-7b6AeIQ-lCE0Id8GNE1ZGOsakRRgMnrinievgcIDHsq5sW6EioYk1J-Yobz6vrXI40l1PSDphDCBrKabX5UrvH54_iSajgGPQBn_9FkSu9SXIdXFanpSGvjNxFO4UiIEaH96KMVv8PIzXiZumGtjNbJc_IuEg1oqbR2rdkOodT53u43nT3pYJ1fbvpxUgEAVmY5TPR8_UQWopp0jDNTwJ29_3V97nFOMhCTekM7gn97tLYXMOWwUuVbQvzNiQRwLrjzUFSqVvBGeJ5gPmSdAcfaXmo750Bv7aYVzXXnbEOWS_BH_Hy9TtAtv4ZkY_is_EEhKJVCH_5AnKUK-6CnlSLulxzr34jOcjQFBdr7QZCHUkRVy08DxcZ85PN2R9li3QnWDH2Oc03p5eNlNbpiBOcQTMuk3_xjoqvdCZiy6SfseLZ63XEGDUNjxlzbPLQvYjdZpOmmqjP5K0FrO8K6UHowOA_D_mB_3i0jx2oylLOC6xaWoOXy0kxVVlvKzC6NAIRQnxj4tGT07RIryKbXE-q83-OXvk08mNn2_99c4GWfQTLitiLpxTnvD8=)
 
-**Strengths:**
-- Most complete camera system in this group: 200MP main, dual telephoto (3x and 5x), and a 50MP ultrawide that stays competitive in low light.
-- S Pen still unique among mainstream flagships for notes, signing, and precise edits.
-- 5,000 mAh cell with Snapdragon 8 Elite Gen 5 typically covers a full heavy day; wired charging rises to **60W** on this generation (charger sold separately).
+The listing reads **Samsung Galaxy S26 Ultra unlocked SM-S948N**. On 20 December 2026 it was **from ₩1,713,300** (options up to about ₩1,936,000) with Rocket Delivery.
 
-**Weaknesses:**
-- Physically large and heavier than the iPhone 17 Pro and Pixel 10 Pro; one-handed use is unrealistic for most people.
-- One UI still ships with duplicate apps and some carrier clutter.
-- Street prices can sit below list after promotions, but the Ultra remains the most expensive entry in this trio when bought new at MSRP.
+**Strengths:** a Korean official unlocked model with the model number stated (SM-S948N), easy accessory and film compatibility and fast Rocket Delivery.
 
-**Analysis takeaway:** Choose the Galaxy S26 Ultra if you want one device that replaces a small travel camera kit, covers distant subjects without guesswork, and keeps the S Pen. It is overkill if you mostly shoot wide indoors and never use a stylus.
+**Limits:** the highest starting price of the three (₩1,713,300); check storage and colour option prices before paying.
 
-**Editorial read:** The jump from S25 Ultra is incremental on sensors but meaningful on silicon, charging, and software longevity (Android 16 with a multi-year OS promise). Treat S25 Ultra as a discount twin when the deal is strong — not as the 2026 headline Ultra.
+**Best scenario:** a buyer who wants a Korean official unlocked flagship with S Pen and a large screen plus fast delivery.
 
-**A limitation listed in official docs:** Public reviews still note that full 200MP mode is memory-hungry and can slow bursts. For action, leave the main camera in a binned 50MP / 12MP mode.
+<p><a href="https://link.coupang.com/a/jDzam2R4Ds" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Galaxy S26 Ultra unlocked on Coupang →</strong></a></p>
 
-## 2. Apple iPhone 17 Pro
+### 2. Apple iPhone 17 Pro unlocked — from ₩1,536,390
 
-**Strengths:**
-- A19 Pro delivers class-leading sustained performance and the most polished gaming / ProRes video path.
-- Full **48MP Fusion** main, ultrawide, and **4x tetraprism** telephoto — optical-quality 8x is available without jumping to Pro Max.
-- Compact 6.3-inch body remains the easiest one-hand Pro in this set, with MagSafe and continuity still unmatched for Apple households.
+![Apple iPhone 17 Pro unlocked (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/nfVL6UwkSdoQuvGYnfMKjTmfgG4lHBhHWNQQhO8S9j5wfnvzFr6Ua73I6JmIi3BodnfoouR_dL5s1zADr_y09Gn634VFmqDNo9GNzcLjuOtHJ_oCqgFlisM42hgWgDMuPNICqEIpp8obsf31J9qKcb_jckten6rRCsbGIYS8ISl7wLVRNtbtKoofXYj-av-WXuOszsnNqWu7e82CGKx7P8YmaxDKbGVcLuX5gqS3f0TX_mf_wTyp0O_XXMwFQkWYxQKECAxdyv73L2YiFvYFRhSEzMgx2YPCDY4Fgk_J28GLQFKT3F_HUbeGBlZ9wktlzNu5DCFbf2WaVotyZWPvTO6hAAKcw3MwSNlQXiEKGUroyKQ9ch5z_06Ev_ofmkqcshr7tU9gTsslZAQF3akKTIiGTlt0TNbG9vbdhktWVk5fDldk4MTsZpIhse5qODGxXLDaAs0xN0erYr_WZ8i6OoIzjQHKv0x9e8R6uIK5NMGwXi8cKJFZ3o3p0_vS58vbYrT5d3pEDPtsH1GYfTbNlBJmJg==)
 
-**Weaknesses:**
-- Battery (about 3,998 mAh on Nano-SIM units) is still the smallest cell; heavy camera and 5G days can push you to MagSafe earlier than Pixel or Galaxy.
-- No fingerprint sensor; Face ID is excellent upright but awkward on a desk or car mount.
-- List price starts higher than Pixel; charger still sold separately.
+The listing reads **Apple iPhone 17 Pro unlocked**. On 20 December 2026 it was **from ₩1,536,390** (options around ₩1,985,500–2,285,500) with Rocket Delivery.
 
-**Analysis takeaway:** Best upgrade if you already live in iMessage, AirPods, Apple Watch, and Mac continuity. Video remains the most production-ready phone experience. If two-day endurance is non-negotiable, look at Pixel or the Ultra instead.
+**Strengths:** about ₩170,000 below the S26 Ultra to start, while keeping the iOS ecosystem, and available unlocked.
 
-**Editorial read:** Moving the 48MP tetraprism onto the smaller Pro (not only Max) removes the old “buy Max for zoom” tax. Battery efficiency is excellent for the cell size, but capacity still trails Android rivals on long outdoor days.
+**Limits:** top storage options reach around ₩2.3 million, and a charger or case may not be included, so budget accessories separately.
 
-**A limitation listed in official docs:** Telephoto apertures remain slower than the main lens — indoor sports and dim stages still favor the main camera or a lighted environment.
+**Best scenario:** staying in the iOS ecosystem (iPhone, Apple Watch, AirPods) while changing only the phone.
 
-## 3. Google Pixel 10 Pro
+<p><a href="https://link.coupang.com/a/jDzam673Aq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the iPhone 17 Pro unlocked on Coupang →</strong></a></p>
 
-**Strengths:**
-- Tensor G5 plus Google’s computational pipeline still produces the most consistent point-and-shoot stills, especially Night Sight and skin tones.
-- Clean Android with a long OS / security commitment — still the software longevity story in this trio.
-- 4,870 mAh battery regularly outlasts the iPhone in mixed-use reports despite softer synthetic benchmarks.
+### 3. Google Pixel 10 Pro US unlocked unit — from ₩1,434,000
 
-**Weaknesses:**
-- Raw GPU / export performance trails A19 Pro and Snapdragon 8 Elite Gen 5 for sustained gaming and heavy 4K edits.
-- No dual-telephoto Ultra stack; 5x optical is strong, but far crops lean on computational zoom.
-- Peak wired charging is still slower than Samsung’s 60W Ultra path even if day-to-day endurance is excellent.
+![Google Pixel 10 Pro US unlocked (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/EHJl7LM7-1wC7cJOEEscLtzvyE8sCvO5NNcOa7qRMitiUQTGZGbc4DaINDVG769PHINgwkaPBYSiVhe4kVb-lqbbKaptkGTjzx4F4zgnrvby4qoRF2bArOExS2s77D1O3hNK1ZhbtQGtfdSfT8Oa8mvNp_lh0Aq6BsAFl4U4_FhE5OlhaE-rx9fo4K4QO-ERvvafmDTzeWUNp5g9gc5jGQ0ihMpcckduSuKWseJ7qX5_CpFxOZ8QkU9Qab3v_FWl0OtpRabWEgWepwuS0CyaABpD7QZ00rMRH-z_Roh3ebothifZeoalgsDyO2VgkFWCPjdyxNvMGHiLxXNh8Uai95nfmPz-KpULnU3YrYGG01yctjJGwYwx5FYkXwnNqB3YIgY57wZX7QaXpzlBK1xvpi9xIEsiKwe_5fnSdx1X3UY1puzB5JBV6MSYX928GI3KArbfY3jktP1EI5WSL_CGISXRy4Min2LQDMDrxKnBmRSyHLcgjRVwAC4xoaryrQd8-VOsE3OWnHWg7vn9N_WRchd21Fk2Jzf9ufXnBSYpwWY_Wg==)
 
-**Analysis takeaway:** Best for photographers who want great stills without fiddling, and for Android users who want bloat-free software. Not the first pick for competitive mobile gaming or daily 4K timelines on-device.
+The listing reads **Google Pixel 10 Pro, smartphone, US version, unlocked unit**. On 20 December 2026 it was **from ₩1,434,000** (options around ₩1,625,000) with no Rocket Delivery badge.
 
-**Editorial read:** Google keeps winning on photo consistency rather than benchmark charts. For buyers who just want a reliable shutter and seven years of updates, Pixel remains the easiest recommendation — and the only one here that often starts under $1,000.
+**Strengths:** the lowest starting price of the three (₩1,434,000) for an unlocked unit.
 
-**A limitation listed in official docs:** Hotspot, navigation, and 5G streaming days still drain faster than idle specs imply. Travelers should budget a slim power bank.
+**Limits:** a US import — check Korean carrier bands, eSIM/SIM, local repair options and certification marks; with no Rocket Delivery, shipping and returns may be slower.
 
-## Scenario matrix
+**Best scenario:** a buyer who can check carrier and warranty terms and wants the Pixel camera and software at the lowest price.
 
-| Scenario | Best choice | Why |
-| --- | --- | --- |
-| Travel photography with zoom | Galaxy S26 Ultra | Dual 3x / 5x telephoto + 200MP crop flexibility |
-| Indoor video and vlogging | iPhone 17 Pro | Best stabilization, color, and external mic / ProRes path |
-| Night photos without editing | Pixel 10 Pro | Night Sight and Real Tone still lead casual low light |
-| Long software support | Pixel 10 Pro | Longest clear multi-year OS / security promise |
-| Heavy gaming and multitasking | Galaxy S26 Ultra | Newest Snapdragon Elite Gen 5 + large vapor chamber |
-| Ecosystem lock-in | iPhone 17 Pro | AirPods, Watch, Mac continuity |
-| Compact one-hand use | iPhone 17 Pro | Smallest Pro body without giving up a 4x Fusion tele |
-| Battery endurance under mixed use | Pixel 10 Pro | 4,870 mAh + adaptive display often outlasts the iPhone |
+<p><a href="https://link.coupang.com/a/jDzancntT2" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pixel 10 Pro US unit on Coupang →</strong></a></p>
 
-### Total cost of ownership note
+### 4. Asspuxk Pixel 10 Pro XL compatible magnetic ring stand case + film set — ₩13,900
 
-A three-year flagship purchase is rarely just the phone. With the Galaxy S26 Ultra near {{krw:1299}} list, add a 60W-class charger ($30–$50), a sturdy case ($20–$60), and optional S Pen tips. The iPhone 17 Pro near {{krw:1099}} still needs a USB-C / MagSafe charger and usually a MagSafe case. The Pixel 10 Pro near {{krw:999}} is cheapest to outfit, but travel days may still push you toward a power bank. Over three years, including one battery service if needed, the realistic spread between the cheapest and most expensive setup is about $400–$600 — enough to matter on a strict budget. Previous-gen S25 Ultra / iPhone 16 Pro deals can shrink that gap further if you do not need the newest silicon.
+![Pixel 10 Pro XL compatible magnetic case set (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/IihTnUlvht7ad-UjIvOZggsHGzNFK2E_HuTlf-UCa1BXkkfb36RiD0TOKkdMSIc7dfX7MR3uFShUjkQHmq8ncQ_F6aP_PjC3d8uorclpQyxpBqj9yXtrQLVCpPXLeMc1IKQKN0B9pp9CJRUFsbljWGA7wYYtkz6BFs_oFiC8wU7Dd59nYbQVQhAs82BwrfUDgoUT8abpw41UVFZxoOzTqO-hKx0gMh9vw04gDZS1jSQxNpfZSIW0aFsqVtgg4-n2o_osryZf7WMg1o_1ZiCWMZnjx2AR55o6oCdw7M4-5P4-Gk0AyPYD8wuk2RA2sqIptP08aYhk7oF_UTqfNWzbDLRfQ7T_D0UKMgCUF8N-EiEoj_AycED-X1W1g1snU7D65hsjp4DIRt8fl-3qA-7hFNVjLh6weNykEryMMj-MqDhHVmmJHIRK7hJ8wpgwJ2J3_6nio1yArnc_-AbfbWW-1r5ipdXvHgbflnVb3PfcIS7G7Uw0W3WdtKfLIiPXghM23V2CLt91R_LfzAnqMyHAv5Vop0Mv9Pg=)
+
+The listing reads **Asspuxk, Pixel 10 Pro XL compatible, magnetic ring stand, translucent matte case, strap, screen protector film, camera protector film set**. The price checked on 20 December 2026 is ₩13,900 with Rocket Delivery.
+
+**Strengths:** case, magnetic ring, strap, screen film and camera film in one ₩13,900 set.
+
+**Limits:** it is for the Pixel 10 Pro **XL**, so it may not fit the smaller Pixel 10 Pro — confirm the model or buy a separate case.
+
+**Best scenario:** finishing case, film and camera protection for a Pixel 10 Pro XL for about ₩14,000.
+
+<p><a href="https://link.coupang.com/a/jDzanioQ7E" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pixel 10 Pro XL case set on Coupang →</strong></a></p>
+
+### 5. Flat iPhone 17 clear magnetic case — ₩26,600
+
+![Flat iPhone 17 clear magnetic case (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/HCX9-V_b_AWGN-cVHJ2ff02491BowkpHEJ_n8rqPeh7JrT9mZYHMOJxJh1ydKdvWQ9dGj-rDxlSdu3q8mK3UsQ3XuJb6EcDsiQmSCRoi7hvGDj3zxXN7ZsYeKvC8HLPfm7njMjCLmW02x3QYNWrX2tq-kAK42ViOZr8laHCyNQ7zvSUXdA9VNHLMgWI2w6kTEeAR-kq2WRjNmALAFOSfChe6QN05lYidf2U7FXEANf0QJTi3V4vy-lpZLcN_YWIX0YARLd9C83d77k91AZoO5ZqaDUG1mWpzuK0e0O7eCMQ_RKfKduGyuiWGd2XoIQFjNf4a8U1-H9hpqJ0wMVKXlHy8WScqQ52YzteFeBHGW2P-cR8lhJvZWV5ggydWDIDrWwjB_LRhT8YLDAr6yH82yOoUTFdQiiQihHqsRMQD06KSSHAwZ5dvALxGzbkKc0bf5HXieoSRn6ip5pnguFSjpyJmz5n5veCmbPDLU9aMep2Q-02kyntvMtIZ2o8u2lSguysDIBj5OqzKzcwqzpPa4GZ9vJz2ic0=)
+
+The listing reads **Flat, iPhone 17, clear, magnetic case**. The price checked on 20 December 2026 is ₩26,600 with no Rocket Delivery badge.
+
+**Strengths:** a clear case with a magnetic ring, showing the iPhone 17 colour while supporting MagSafe stands and wireless charging.
+
+**Limits:** ₩26,600 is not cheap, and it may be for the base iPhone 17 rather than the 17 Pro — check compatibility.
+
+**Best scenario:** showing an iPhone 17's colour while using MagSafe accessories.
+
+<p><a href="https://link.coupang.com/a/jDzannSoge" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the iPhone 17 clear magnetic case on Coupang →</strong></a></p>
+
+## Four flagship accessories on AliExpress (checked 20 December 2026)
+
+AliExpress has cases and MagSafe power banks for all three cheaper than Coupang. Prices are in dollars; select the exact model option and check delivery time.
+
+### 1. Galaxy S26 Ultra compatible transparent electroplated magnetic stand case — $16.06
+
+![Galaxy S26 Ultra compatible magnetic stand case (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sba6cbb335af6423790b5d19e546029f3X.jpg)
+
+The listing reads **Transparent Electroplated Magnetic Stand Case Cover For Samsung Galaxy S26 S25 S24 S23 S22 S21 Ultra Plus FE**. It was $16.06 (0% off, 6,828 recent orders, 88.8% rating).
+
+**Strengths:** a MagSafe stand clear case with 6,828 orders for $16.06.
+
+**Limits:** a multi-generation listing — select the S26 Ultra option carefully — and the 88.8% rating is middling.
+
+**Best scenario:** adding a MagSafe stand and wireless-charging case to a Galaxy S26 Ultra cheaply.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3K3i29J" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the S26 Ultra case on AliExpress →</strong></a></p>
+
+### 2. iPhone 17 Pro compatible luxury matte magnetic case — $13.03
+
+![iPhone 17 Pro compatible matte magnetic case (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sfc0976145db44623ba095eeb595fb025o.jpg)
+
+The listing reads **Luxury Magnetic Matte Soft Phone Case For iPhone 17 Pro Max Air 16E 15 14 13 12 11 17 Shockproof MagSafe Wireless Charging Cover**. It was 54% off the $28.32 list at $13.03, with 5,387 recent orders and a 90.7% rating.
+
+**Strengths:** a MagSafe-compatible matte case with 5,387 orders at $13.03.
+
+**Limits:** a multi-model listing — choose the iPhone 17 Pro option at checkout.
+
+**Best scenario:** a fingerprint-resistant matte case with MagSafe for an iPhone 17 Pro.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3VmTpSN" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the iPhone 17 Pro case on AliExpress →</strong></a></p>
+
+### 3. Pixel 10 Pro XL compatible MagSafe metal lens-frame case — $40.96
+
+![Pixel 10 Pro XL compatible MagSafe case (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S19c8fef1b2384b87bbae777b721f42dc3.jpg)
+
+The listing reads **Case For Google Pixel 10 Pro XL 11 Pixel11 For MagSafe Magnetic Cooling Honeycomb Mesh Protective Cover Metal Lens Frame Shell**. It was $40.96 (0% off, 879 recent orders, 94.1% rating).
+
+**Strengths:** a MagSafe, honeycomb-cooling, metal lens-frame case for the Pixel 10 Pro XL with a 94.1% rating.
+
+**Limits:** at $40.96 it costs more than the ₩13,900 Coupang set, and it is XL-only.
+
+**Best scenario:** a Pixel 10 Pro XL wanting MagSafe and metal lens protection together.
+
+<p><a href="https://s.click.aliexpress.com/e/_c35VrjnP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pixel 10 Pro XL case on AliExpress →</strong></a></p>
+
+### 4. UGREEN Magflow Air magnetic power bank 5000mAh (Qi2 15W, 20W) — $42.10
+
+![UGREEN Magflow Air magnetic power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S209837b8fdf04a718a68245cbf669ff4O.jpg)
+
+The listing reads **UGREEN Ultra Slim 20W Qi2 15W Magnetic Power Bank 5000mAh Magflow Air PowerBank for Magsafe Wireless Charging for iPhone 17 Pro**. It was $42.10 (0% off, 2,991 recent orders).
+
+**Strengths:** a slim MagSafe power bank with 2,991 orders, listing Qi2 15W wireless and 20W wired charging.
+
+**Limits:** 5000mAh is about one phone charge, short for a full day; wireless charging depends on case thickness and alignment.
+
+**Best scenario:** a light top-up for a flagship phone still in its case.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3c3shY1" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the UGREEN Magflow Air on AliExpress →</strong></a></p>
 
 ## FAQ
 
-### Do I really need a flagship phone, or is a midrange enough?
-For most people, a recent midrange with a solid main camera and a 5,000 mAh-class battery handles daily tasks. Flagships matter if you shoot a lot of video, need optical zoom for travel or family events, play demanding games, or plan to keep the phone four-plus years. If none of those apply, a current Galaxy A, Pixel A, or last-gen Pro on discount will feel nearly as fast.
+### Among the Galaxy S26 Ultra, iPhone 17 Pro and Pixel 10 Pro, which is the most sensible buy now?
 
-### What is the biggest battery difference among the Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro?
-The Galaxy S26 Ultra’s 5,000 mAh cell plus 60W wired charging is the safest full-day heavy-use combo. The Pixel 10 Pro’s 4,870 mAh pack often matches or beats the iPhone in mixed use thanks to adaptive refresh. The iPhone 17 Pro’s about 3,998 mAh cell is the smallest; A19 efficiency is excellent, but long camera / 5G days still send many owners to MagSafe by evening.
+For a Korean official unlocked phone with fast delivery, the Galaxy S26 Ultra (from ₩1,713,300) or iPhone 17 Pro (from ₩1,536,390) is safer. The lowest price is the Pixel 10 Pro US import (from ₩1,434,000), but only if you can verify the import's carrier, warranty and certification terms.
 
-### Which phone has the best camera for night photos without editing?
-The Google Pixel 10 Pro remains the most reliable tap-and-share night phone. Night Sight and Real Tone keep indoor faces natural without the heavy HDR look some rivals add. The iPhone 17 Pro is closer for night video, and the Galaxy S26 Ultra can pull more detail with its 200MP main sensor, but Pixel still leads when you refuse to edit.
+### Can I use a US-version Pixel 10 Pro unlocked in Korea?
 
-### Should I buy now or wait for the next release?
-If your current phone is broken or outside a good trade-in window, buy the **current** generation now — S26 Ultra, iPhone 17 Pro, or Pixel 10 Pro. Waiting only helps if you can hold for a specific event (for example a fall Apple cycle) and your device still works. Do not buy last year’s Ultra/Pro labeled as “current 2026 flagship” unless the discount clearly beats the newer silicon and charging path.
+Check the listing and reviews for carrier bands, eSIM and certification marks. A US unit may lack some Korean carrier bands or handle eSIM differently, and local official repair may not be available. Only if you accept those terms does the price advantage mean anything.
 
-### How much should I budget for accessories and chargers?
-Plan $50–$100 beyond the phone for a fast charger, case, and screen protector. None of these three include a charger in the box. Avoid no-name cables that can stress the battery.
+### Should I upgrade now or wait for the next generation?
+
+If your battery capacity is below 80% or security updates have ended, upgrade now. If the phone is healthy and patched, waiting for the next launch to lower current prices is also reasonable.
+
+### Is an unlocked phone or a carrier contract better?
+
+Unlocked means paying the phone upfront with no contract or early-termination fee and switching carriers freely. A carrier contract spreads the cost but adds plan and term conditions. Compare the Coupang prices (from ₩1,713,300, ₩1,536,390 and ₩1,434,000) with carrier subsidies and 24-month plan differences.
+
+### How much should I budget for accessories?
+
+Case, film and power bank together run roughly ₩30,000–100,000. For example: the Pixel 10 Pro XL Coupang case set at ₩13,900, the iPhone 17 Pro matte MagSafe case at $13.03 plus the UGREEN power bank at $42.10, and the Galaxy S26 Ultra magnetic stand case at $16.06.
+
+## Who should buy and who should skip
+
+**Who should buy:** a buyer whose current phone battery is below 80% or out of security updates and who wants a Korean official unlocked flagship — the Galaxy S26 Ultra for the S Pen and large screen, or the iPhone 17 Pro to stay on iOS — or an experienced importer ready to verify carrier and warranty terms for the cheapest Pixel 10 Pro.
+
+**Who should skip:** a buyer whose current phone is healthy and still patched, anyone who cannot check US-import carrier, eSIM and warranty terms for the Pixel, or anyone expecting a large performance jump from one generation at these prices.
 
 ## Related guides
 
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [What Should You Actually Buy in a Budget Phone? Three Real-Life Scenarios](/en/blog/2026-budget-smartphones-scenario-guide) — We break down budget smartphones by real use cases: gaming, camera, and battery life. See…
-- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Logitech Brio 505 vs Razer Kiyo Pro Ultra vs Insta360 Link: Which Webcam Survives a Summer of Video Calls?](/en/blog/2026-webcams-remote-work-head-to-head) — We compare the Logitech Brio 505, Razer Kiyo Pro Ultra, and Insta360 Link for remote work…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-## Five checks before you buy
+- [Galaxy Z Fold6 in late 2026: 7.6-inch main screen, IP48 and S Pen weighed against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the foldable comparison review.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a big-screen companion to a flagship phone.
+- [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a Bluetooth speaker for the phone.
+- [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for phone photos and videos.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — indoor gadgets for summer.
 
-1. **Check your current battery health.** If the phone is two years old and health is above 85%, a sub-$80 battery service may buy another two years.
-2. **Decide which focal length you actually use.** Look at your last 50 photos. If they are all wide / 1x, do not pay Ultra dual-tele money for lenses you will ignore.
-3. **Compare trade-in values across stores.** The same phone can swing $150+ between carrier, OEM, and third-party offers.
-4. **Factor in charger and case costs.** None include a charger; the Ultra’s size needs a sturdy case.
-5. **Confirm update support for your region.** Pixel’s multi-year promise is clear; carrier locks can still delay monthly patches. Verify the exact SKU.
+## Final verdict
 
-## Final Verdict
-
-### Who should buy
-
-| Model | Buy if |
-| --- | --- |
-| Samsung Galaxy S26 Ultra | You want real zoom, an S Pen, 60W charging, and a no-compromise Android toolkit |
-| Apple i Phone 17 Pro | You are deep in Apple’s ecosystem and value video, compact Pro size, and A19 Pro consistency |
-| Google Pixel 10 Pro | You want the best point-and-shoot night stills, clean Android, and the longest software runway |
-
-### Who should skip
-
-| Model | Skip if |
-| --- | --- |
-| Samsung Galaxy S26 Ultra | You rarely use zoom or the S Pen and prefer a lighter, cheaper phone |
-| Apple i Phone 17 Pro | Battery endurance is your top priority or you refuse MagSafe accessories |
-| Google Pixel 10 Pro | You play graphics-heavy games or edit 4K video on-device every day |
-
-All three are excellent **current** flagships; the right choice is which trade-offs you can live with for three years. If you are still unsure, try each in a store for ten minutes at night and in portrait mode — the effortless shutter is usually the one to buy. Previous-gen S25 Ultra / iPhone 16 Pro only make sense when the discount is large enough to outweigh newer silicon and charging.
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Recommended for | Skip if |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Galaxy S26 Ultra unlocked (from ₩1,713,300) | Korean official unlocked with fast delivery | The ₩1.7 million start is too much or you want a lighter phone |
+| iPhone 17 Pro unlocked (from ₩1,536,390) | Staying on iOS with an unlocked phone | Top storage around ₩2.3 million is hard to justify |
+| Pixel 10 Pro US unlocked (from ₩1,434,000) | You can check carrier and warranty terms for the lowest price | You need local service, certification and Rocket Delivery |
+| Pixel 10 Pro XL case set (₩13,900) | Case, film and camera cover for the XL in one buy | You have a base Pixel 10 Pro or another model |
+| iPhone 17 clear magnetic case (₩26,600) | Showing the iPhone 17 colour with MagSafe | You are looking for an iPhone 17 Pro case |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+On body price alone **the Pixel 10 Pro (from ₩1,434,000) is cheapest, while the safer Korean unlocked picks are the iPhone 17 Pro (from ₩1,536,390) and Galaxy S26 Ultra (from ₩1,713,300)**. But the Pixel needs US-import checks, and once you add larger storage and accessories the total gap narrows. If your current phone still has healthy battery and security updates, there is little reason to rush.

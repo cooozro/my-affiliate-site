@@ -1,8 +1,11 @@
 ---
-title: 'Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat'
+title: >-
+  Window or wall air conditioner: a 7-step pre-purchase checklist on area,
+  frame, power and install cost
 description: >-
-  Check BTU for room size, window/wall install limits, and efficiency labels
-  before buying a window or wall AC this summer.
+  Checked 20 December 2026: a seven-step check before buying a window or wall
+  air conditioner, with nine Coupang and AliExpress products and install
+  conditions.
 date: '2026-08-28'
 tags:
   - window air conditioner
@@ -11,165 +14,231 @@ tags:
   - efficiency label
   - summer cooling
 draft: false
-publishAfter: '2026-08-28'
 contentProfile: checklist
-topicId: window-ac
+topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-window-wall-ac-checklist/window-air-conditioner-unit-window-air-condition-cover.jpg
 coverImageAlt: window air conditioner in a summer bedroom
 coverImageAltKo: 여름 침실의 창문형 에어컨
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by FOX ^.ᆽ.^= ∫ / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:57.609Z'
+updatedAt: '2026-12-20T14:00:00.000Z'
 publishedAt: '2026-08-28T06:53:41.458Z'
 noindex: false
+automationBuffer: true
 ---
-> **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on coverage area, installation type, efficiency and power, and installation cost — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
-## Do these in order, not all at once
+## Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost
 
-Shopping for a window or wall air conditioner in the middle of a heat wave is the worst time to make a decision. The pressure to buy something — anything — that blows cold air leads to the two most common regrets we hear from readers: the unit is too weak for the room, or it doesn't fit the window frame at all. This checklist walks you through the decisions in the order they actually matter, so you don't waste money on the wrong size or an install that falls through.
+The most common mistake before buying a summer air conditioner is **picking the cheapest-looking model without calculating room size**. A window unit is easier to install but differs by coverage, noise and price; a wall unit adds an outdoor unit, pipework and installation cost. Skip the order and you end up with a unit that will not cool, an installation bill as big as the appliance, or an AC you cannot take when you move.
 
-Start with the room, not the machine. Measure the floor area in square feet (or meters), note the ceiling height, and think about how much direct sun the room gets. Then check your window or wall opening dimensions. Only after you know those two numbers should you start comparing BTU ratings and efficiency labels. If you reverse that order, you'll end up with a great deal on a unit that's either too big (short-cycling, high humidity) or too small (running nonstop, never reaching the set temperature).
+The seven steps below are the order to check before choosing between a window and a wall air conditioner. It also covers three window units found on Coupang on 20 December 2026 (LG Whisen Objet Edge 16.5 m², Samsung BESPOKE Wind-Free Window-fit 19.2 m² and Cuckoo Inspure 19.3 m²) and two wall units (LG Whisen 6-pyeong and Carries inverter 6-pyeong), plus four AliExpress window-kit and exhaust parts the same day.
 
-We cross-checked public spec sheets from LG, Frigidaire, Midea, and GE, plus listed retail prices and owner reviews, to build the thresholds below. This is a spec-and-review cross-check, not a hands-on lab test — but the sizing rules are well established by the DOE and AHAM, and they haven't changed much in years.
+![A window air conditioner installed in a summer bedroom (illustrative image)](/images/posts/2026-window-wall-ac-checklist/window-air-conditioner-unit-window-air-condition-cover.jpg)
 
-## Pre-purchase checks
+## The seven-step pre-purchase checklist
 
-1. **Measure the room and calculate the BTU you actually need**
+1. **Calculate the room area (m²) and cooling capacity first.**
+   **Why it matters:** an undersized unit never cools the room, runs at high output constantly and raises power bills and noise. Compare the coverage in the listing (LG window 16.5 m², Samsung Window-fit 19.2 m², Cuckoo 19.3 m², wall 6-pyeong 18.7 m²) with the real floor area. This comes first of the seven steps.
+2. **For a window unit, measure frame width, window type and opening height.**
+   **Why it matters:** window units need the right sliding or casement type and frame width, or installation fails or extra kits are needed. Samsung's Window-fit reuses the existing window opening; other window units have their own frame conditions. Measure width and height and compare with the listing.
+3. **For a wall unit, get a quote for the outdoor-unit spot, pipe route and installation.**
+   **Why it matters:** a wall AC adds installation, piping, bracket and vacuum costs on top of the body price, and the outdoor unit may need building-management approval. Listings say "Seoul-area install", "basic install included" or "install extra" — confirm before paying.
+4. **Check power (220V outlet and breaker) and rated power draw.**
+   **Why it matters:** air conditioners draw more than ordinary appliances. Window and wall units may need a dedicated outlet or breaker, and older studios may have weak circuits. Check rated cooling capacity, power draw and inverter (e.g. the Carries wall unit's Grade 1 label), and budget for electrical work if needed.
+5. **Compare three-year power cost by efficiency grade and inverter.**
+   **Why it matters:** two 6-pyeong units with different inverter or Grade 1 ratings can differ by tens of thousands of won over a summer. Higher-efficiency units cost more upfront, so compare the body-price difference with three-year power savings.
+6. **Check noise, sleep mode and remote or app control.**
+   **Why it matters:** a bedroom unit runs all night and noise decides sleep quality. Window units combine indoor and outdoor parts in one chassis and can be noisier than wall units; sleep mode, quiet mode and app support vary by model. Check the listing and reviews.
+7. **Check moving, removal, reinstallation and recovery terms.**
+   **Why it matters:** removing a window unit is relatively simple but may need frame fixing and insulation kits; removing and reinstalling a wall unit means piping and outdoor-unit work. Renters should confirm restoration terms and whether the unit can be taken when moving.
 
-The single most important number is the cooling load, measured in British Thermal Units per hour (BTU/h). A common rule of thumb is about 20 BTU per square foot of living space, but that assumes average ceiling height and moderate sun. For a 200 sq ft bedroom, that's 4,000 BTU; for a 400 sq ft living room, 8,000 BTU.
+## Window vs wall: what differs
 
-**Why it matters:** An undersized unit runs constantly, drives up your electric bill, and struggles to dehumidify. An oversized unit cools the air quickly but shuts off before removing enough moisture, leaving the room feeling clammy.
+| Item | Window air conditioner | Wall air conditioner |
+| --- | --- | --- |
+| Installation | Fits into the window frame (some with visit install or self-install) | Wall-mounted indoor unit + outdoor unit + piping |
+| Coverage examples | 16.5–19.3 m² (checked listings) | 18.7 m² (6-pyeong) stated |
+| Pros | Little outdoor-unit or piping burden; simpler install | Efficient for larger rooms; quieter indoors |
+| Cons | Window-frame constraints; integrated unit noise and price | Outdoor-unit space, install, removal and reinstall costs |
+| Price examples (20 December 2026) | LG ₩1,155,000 · Samsung ₩707,870 · Cuckoo ₩560,000 | LG ₩305,000 (Seoul-area install) · Carries ₩408,380 |
+| Best for | Studios, officetels, rentals where an outdoor unit is not allowed | Owner-occupied homes and apartments with outdoor-unit space |
 
-**Red flag:** If a sales page or review says "one size fits all" or gives a huge range like "covers up to 450 sq ft" for a 5,000 BTU unit, treat it with suspicion. Always check the AHAM-certified coverage area on the spec sheet.
+## Five window and wall air conditioners actually on sale on Coupang (checked 20 December 2026)
 
-2. **Check your window or wall opening dimensions before you fall in love**
+### 1. LG 16.5 m² Whisen Objet Collection Edge window air conditioner with visit install — ₩1,155,000
 
-Window ACs come in standard widths — 23–25 inches is typical for 5,000–8,000 BTU units, while larger units (10,000 BTU and up) may need 26–30 inches. Measure the width, height, and depth of your window opening, and check whether it's a single-hung, double-hung, or sliding window. Wall sleeves have their own dimensions, usually 24–26 inches wide and 15–16 inches high.
+![LG Whisen Objet Collection Edge window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/v8Tl3jqOQZOpJyqlvxGHPXFfBS-qJ_q_OpR81VdOkjNB8SMg-Pg8VwxfsteLiLsBHIVAjL-KVxiypdoADJhUTyWy3XxbeZUoTmCpMB8WZfdPkppzeq7Fns7Hf7lGyTcjd1zLKfZtuqXtdUWYcptOEwk9A6nduZKUToTxF6yRV-nZT7CLdHLHmzBTMdROyxK46n_r5wXZZqVLyRd7n8KZwqyVpH63VrUi12JSlukNPIsnj-weSnHbQcdVxxk_HHonwnO6xhyxCthXzfVISI3kTENAWQgmIVRkOn0a5un5P3f7p8QdWnr1X23iipRM6kEC3S7E6FceQMgtyxV9gU4i8bl8yJUvFN5te3oQYY5RXQlrfbggRyyFxrbVCydytSrrPEvh7HuBTFBDYy_cHfg25a12VA5DlLIF-iMERMJbE6KHx-TGOuxtjLCWunnbxfBiKpPrKyq85nH_kqoGcEeP48agcEI185Gnzfa4a7hF1LxSmn_m_mQ0tgl5EQDl79yLcZpSDzWk3nMlppUBfLwEETU=)
 
-**Why it matters:** A unit that's too wide won't fit; one that's too narrow leaves gaps that let hot air and insects in. The mounting kit must match your window type — a sliding window needs a different bracket than a double-hung.
+The listing reads **LG, 16.5 m², Whisen Objet Collection Edge, window air conditioner, visit install**. The price checked on 20 December 2026 is ₩1,155,000 with Rocket Delivery.
 
-**Red flag:** If the product page doesn't list the minimum and maximum window opening dimensions, or if the unit is heavy (over 70 lbs) and you plan to install it alone, that's a warning. Many retailers offer free installation, but verify the service area first.
+**Strengths:** an LG-brand window unit with visit installation, a stated 16.5 m² coverage and LG service.
 
-3. **Understand the efficiency label: EER, CEER, and the Energy Star mark**
+**Limits:** the most expensive here (₩1,155,000), and 16.5 m² is smaller coverage than the other two window units (19.2–19.3 m²).
 
-In the U.S., window ACs are rated by Combined Energy Efficiency Ratio (CEER), which replaced the older EER for most units. Higher CEER means better efficiency — look for 12 or above for a 5,000–8,000 BTU unit, and 11 or above for larger units. The Energy Star mark means the unit meets the EPA's stricter efficiency criteria, which can save you 10–15% on cooling costs.
+**Best scenario:** a room up to 16.5 m² where LG service and visit installation matter.
 
-**Why it matters:** Efficiency directly affects your monthly electric bill. A CEER of 12 vs. 10 can save roughly $30–50 per season for a typical bedroom unit, depending on your local electricity rates.
+<p><a href="https://link.coupang.com/a/jDzauBV3uu" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the LG Whisen window AC on Coupang →</strong></a></p>
 
-**Red flag:** If the spec sheet lists only EER and not CEER, check the model year — the DOE updated the test procedure in 2023, and older ratings are not directly comparable. Also, be wary of units that claim "high efficiency" without a specific number.
+### 2. Samsung 19.2 m² (5.8-pyeong) BESPOKE Wind-Free Window-fit air conditioner AW06C7155TWAZ with visit install — ₩707,870
 
-4. **Look at the real-world noise level, not just the spec sheet**
+![Samsung BESPOKE Wind-Free Window-fit air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw)
 
-Noise is measured in decibels (dB). A unit rated at 50 dB is quiet enough for a bedroom; 60 dB is noticeable but acceptable for a living room; 70 dB is loud enough to interfere with conversation. Owner reviews often report that "low" mode is much quieter than "high," so check the range, not just the max.
+The listing reads **Samsung, 19.2 m² (5.8 pyeong), BESPOKE Wind-Free, Window-fit air conditioner, AW06C7155TWAZ, visit install**. The price checked on 20 December 2026 is ₩707,870 with Rocket Delivery.
 
-**Why it matters:** A noisy AC can disrupt sleep and make the room unusable for work or study. The compressor and fan noise are the two main sources, and some units have better insulation than others.
+**Strengths:** 19.2 m² coverage with Samsung Wind-Free cooling and Window-fit (uses the existing window opening) — no outdoor unit.
 
-**Red flag:** If the spec sheet lists a single dB number without a mode, or if reviews consistently mention a rattling or buzzing sound that isn't in the marketing material, factor that in.
+**Limits:** around ₩700,000 and Window-fit feasibility depends on your window structure, so a visit consultation is needed.
 
-5. **Check the electrical requirements: 115V vs. 230V, and dedicated circuits**
+**Best scenario:** cooling a room around 19 m² without an outdoor unit using Wind-Free airflow.
 
-Most small window ACs (up to 8,000 BTU) run on a standard 115V/15-amp household circuit. Larger units (12,000 BTU and up) often need a 230V outlet and a dedicated circuit. Wall-mounted units may have similar requirements. Check your breaker panel and outlet type before buying.
+<p><a href="https://link.coupang.com/a/jDzauHFPz2" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung Wind-Free Window-fit on Coupang →</strong></a></p>
 
-**Why it matters:** If you buy a 230V unit but only have a 115V outlet, you'll need an electrician to run a new circuit — a significant extra cost. Conversely, plugging a high-wattage unit into a shared circuit can trip breakers.
+### 3. Cuckoo 19.3 m² (5.86-pyeong) Inspure Premium slim window air conditioner with visit install — ₩560,000
 
-**Red flag:** If the product page doesn't clearly state the voltage and amperage, or if the plug type is unusual (e.g., a 20-amp plug), verify compatibility with your home's wiring.
+![Cuckoo Inspure Premium slim window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/TMY5w_Ow5Wn1cXS-TEgMznADVDzIdL7KakT9DZr1fPacroPRwuUjZ9mM5pAum7cooooNTpskLbS_PqaBva19cRSNCiYXFuYgAdSeDuKepBf68-BTZXkIp5gils9JO1D2oT4U_ZPbGha1wUXyqYY6H0jsf6m7qp_GQcKixxDkHHamB3sbEp92xtxtXfL46swFvEmjGtNDb4LvI7c4cMI77_U4v783bMmboliEbp3rGcYJ755-cEkUlbcu7kxmaoH-nAmV36q7YRn7pxNU97vRHCw8yCawFFQ1i49O8GX-UzkSnCYvH5yLcDGTxMzDyeiETHWYGiHsldhUhiBy4XOHUcbpIME4qnbTYT_g2VHOG6Yj6xw7uPLcS3IqdDQXrbMo6EQLzOx0BOAg8fhpJ89P3Pk307krbXSTpWmyf_ufx7l4cyue31r6_byWPrW9wFtA9sHAZQe7QpGzwc6s_GcitGG8S2bb1a2ZF27KgGsU4KR9Z4JVbYfQA49rov-ot0vu3caGjnQsi11pB-uG8z5bwOsGdg==)
 
-6. **Consider the filter and maintenance routine**
+The listing reads **Cuckoo, 19.3 m² (5.86 pyeong), Inspure, Premium, window air conditioner, slim, visit install**. The price checked on 20 December 2026 is ₩560,000 with Rocket Delivery.
 
-All window and wall ACs have a washable air filter that should be cleaned every two weeks during heavy use. Some models have a filter-check indicator light. The filter is usually a foam or mesh panel that slides out from the front.
+**Strengths:** 19.3 m² coverage, slim window type and visit installation at the lowest price among the three window units (₩560,000).
 
-**Why it matters:** A dirty filter restricts airflow, reducing cooling capacity and efficiency. It also makes the unit work harder, which can lead to ice buildup on the coils.
+**Limits:** still needs window-frame width and type checks; check noise, efficiency grade and what installation includes.
 
-**Red flag:** If the filter is difficult to access or requires tools to remove, you're less likely to clean it regularly. Also, check if the unit has a permanent filter (washable) or a disposable one that needs replacement.
+**Best scenario:** a 19 m² room wanting a value window unit with visit installation.
 
-7. **Think about installation and support before you commit**
+<p><a href="https://link.coupang.com/a/jDzauMAasu" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Cuckoo Inspure window AC on Coupang →</strong></a></p>
 
-Window AC installation can be a DIY job if you have a standard window and a friend to help lift. But if you live in an apartment with restrictions on window units, or if your window is an unusual size or on a high floor, professional installation is safer. Wall units require cutting a hole in the wall, which is a bigger project.
+### 4. LG inverter latest wall air conditioner 6-pyeong SQ06EZ1WBS (Seoul-area install) — ₩305,000
 
-**Why it matters:** Improper installation can void the warranty, cause leaks, and even create a fall hazard. Also, check the warranty length and whether it covers the compressor (usually 5 years) and parts/labor (often 1 year).
+![LG inverter 6-pyeong wall air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0HJ2k2u1oW_D0etQ0Ie0eS5ay3yizaWS0MXMu0P2CoKmiLm6a7Ptq2NTTx3TuJhjNNFvvUTS6Br5iD8MFK7EnyWz0MKT6cH-KX-QiMSIf16PUCDfeSGLuZNSZE3JsclYZq6FI5XVjwK77Q2Sca85jlYtWf4qSl1OLvfOuINxu9Cs88AXkH9e4PkxhlMYy3QCg2k_IGud-DgMWmiGROR83yFEIIjv4uq5csFduM1_f0MOzsb5g28Hg6isube8GNdUeJtfrqs7_905EW4LtRKjcOySf6qvI9snWC21BYXUF3QkZoPn5Msfn6v6183BjSvk5KIsxKDyXvid2Q53XtDBMVzx6UwYsfmZ_x6yfFNVfOtYXD33M1HBmkDdoehtfVdEweZL517HxgwClue2zdysrU4oe7Wzl_CAkw9iwNL_BOhILPDjKpSjFHUHXS4iD5ayTqgfwgzQdQp67GFJi1mGFrhWawzZr-8iKMusS1TFOLnaoqwwmXBOH_A2WZtdsiW_RQxYP4D0KJFOK5CPyLRo-5TNhIrMzM_F1jI5Ll3h-uGDaIVhCoJYNdwmWsCVRNwymJaA6-0ykRVd)
 
-**Red flag:** If the retailer charges extra for removal of your old unit, or if the warranty doesn't cover the refrigerant charge, factor that into the total cost.
+The listing reads **LG, inverter, latest, wall air conditioner, home, 6-pyeong, fast install, Seoul-area install, SQ06EZ1WBS, standard piping**. The price checked on 20 December 2026 is ₩305,000.
 
-## Consumables and three-year cost
+**Strengths:** the lowest price in this comparison (₩305,000), LG inverter, 6-pyeong and fast Seoul-area installation listed.
 
-Beyond the purchase price, plan for these recurring costs over three years:
+**Limits:** no Rocket Delivery badge, Seoul-area condition, and outdoor unit, piping and basic install must be checked or extra costs appear.
 
-- **Electricity:** A typical 8,000 BTU window AC uses about 600–800 kWh per season, which at $0.15/kWh is $90–120 per year. A more efficient unit (CEER 12+) saves about $30–50 per year.
-- **Filters:** Most have washable filters, so the only consumable is cleaning supplies (about $10 per year). Some models use disposable filters that cost $10–20 each, replaced twice a year.
-- **Maintenance:** Annual cleaning of the coils and fins (DIY or professional) costs $50–150 if you hire a pro.
-- **Repairs:** A compressor failure within the first 5 years is covered by warranty, but after that, repairs can cost $200–400. Consider an extended warranty if you plan to keep the unit long-term.
+**Best scenario:** a Seoul-area home or apartment with outdoor-unit space cooling a 6-pyeong room.
 
-**Total cost of ownership example:** For a $400 window AC with a CEER of 12, over three years you might spend $400 (unit) + $300 (electricity savings vs. a less efficient unit) + $30 (cleaning supplies) + $150 (professional cleaning once) = about $880. A less efficient unit (CEER 10) could cost $400 (unit) + $450 (electricity) + $30 + $150 = $1,030. The efficient unit saves roughly $150 over three years, not counting the environmental benefit.
+<p><a href="https://link.coupang.com/a/jDzauRelIi" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the LG 6-pyeong wall AC on Coupang →</strong></a></p>
+
+### 5. Carries inverter 18.7 m² (6-pyeong) wall air conditioner with visit install — ₩408,380
+
+![Carries inverter 6-pyeong wall air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0-KnqWdbtcxnMSqc01zb8RP4-7uYOrf6pXiH6tRyBlThTkZbCQK6p8HhQfUWX0o65s3DnuNsDyOFdrwSSPdfJFM9Gz4Fci_ilRXjZe8JgSB8PnJ-dVN7ACsG3ITI_gNIyaVUr43b1IOMtgjWbHqa4A34z1nYYDOLABU4kyUM_iab5TMQph75i1SEISCJ-pwJ8eEHP5hncxpIEFrtkUSCX85Zzjv1YQZEU5XB9xRUjva2lg_VIRHBPbhzkc1sIH9BaTuLGc-oxYBWEBvJCTT4l_RI7ex6AolxJTEHcle8J7HkkQPm47YPFp7YxVUjVo4sIYR6IhT-FzV9z-1YfO7r257Q9YUpOSEqaenHTJdzH9RvL_WOMsSS50Pbh7nnGrsTC0eoMDwLcUAFmr_F9HrX2HMh7wsuZIJnXoOJWqSTmuwNpKtYXi2zP-kop1DtyygkghMNIq2acbqtn9ulMMtZS7d8Tn8WnNM6d9YJ-h10A5YVqQGXIW3a3dw-bvGu9bg01a1PPBRcGcASENLekyjjpQVt)
+
+The listing reads **Carries, inverter, 18.7 m² (6-pyeong), wall air conditioner, visit install**. The price checked on 20 December 2026 is ₩408,380 with Rocket Delivery.
+
+**Strengths:** an 18.7 m² (6-pyeong) inverter wall unit with visit installation and Rocket Delivery.
+
+**Limits:** about ₩100,000 more than the LG wall unit (₩305,000); check whether the outdoor unit and basic installation are included.
+
+**Best scenario:** a 6-pyeong room wanting a wall inverter with visit install and Rocket Delivery.
+
+<p><a href="https://link.coupang.com/a/jDzauXvzno" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Carries 6-pyeong wall AC on Coupang →</strong></a></p>
+
+## Four window kits and exhaust parts on AliExpress (checked 20 December 2026)
+
+AliExpress has mostly **portable-AC window kits, seals and exhaust ducts** rather than complete window air conditioners. Prices are in dollars; check compatibility with Korean window frames and exhaust-port diameters before ordering.
+
+### 1. Portable Window Kit Slide Plate (adjustable window adapter and hose connector) — $18.73
+
+![Portable Window Kit Slide Plate (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf38d4d3ecdbe40e8a6cea19f7c0d45ee5.jpg)
+
+The listing reads **Newest Portable Window Kit Slide Plate Adjustable Adaptor Wind Shield Exhaust Hose Tube Connector Air Conditioner Accessories**. It was 52% off the $39.03 list at $18.73, with 1,699 recent orders and a 98.0% rating.
+
+**Strengths:** an adjustable window kit with 1,699 orders and a 98.0% rating for connecting a portable AC exhaust hose to a window.
+
+**Limits:** check hose diameter and window height compatibility, and whether it fits Korean sliding windows.
+
+**Best scenario:** a cheap window kit for exhausting a portable air conditioner.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3wJF79L" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the window kit on AliExpress →</strong></a></p>
+
+### 2. AirLock window seal (portable AC, 400cm, zip and adhesive) — $8.57
+
+![AirLock window seal (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/H1046ced27075460cb162456b90f8e9b82.jpg)
+
+The listing reads **Promotion! AirLock Window Seal for Portable Air Conditioner, 400 Cm Flexible Cloth Sealing Plate Window Seal with Zip and Adhesive**. It was $8.57 (0% off, 901 recent orders, 75.0% rating).
+
+**Strengths:** a 400cm cloth window seal for $8.57 to close the gap around a portable AC exhaust hose.
+
+**Limits:** a 75.0% rating is low; check whether the adhesive and zip suit Korean window frames.
+
+**Best scenario:** a low-cost temporary seal around a portable AC hose.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3vyt5Pr" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the AirLock window seal on AliExpress →</strong></a></p>
+
+### 3. 2/3PCS Portable AC Window Kit Slide Plate (adjustable) — $19.61
+
+![2/3PCS Portable AC Window Kit Slide Plate (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6584d9cbaea846edac43cffa6f637f0al.jpg)
+
+The listing reads **2/3PCS Portable Air Conditioner Window Kit Slide Plate Adjustable Adaptor Wind Shield Exhaust Hose Tube Connector Accessories**. It was 66% off the $58.74 list at $19.61, with 1,635 recent orders and a 92.5% rating.
+
+**Strengths:** a two/three-piece window kit with hose connector for 1,635-order demand at 66% off.
+
+**Limits:** check hose diameter and frame compatibility; may need cutting or filling for Korean frames.
+
+**Best scenario:** a portable AC window kit with spares.
+
+<p><a href="https://s.click.aliexpress.com/e/_c2JsXijx" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 2/3PCS window kit on AliExpress →</strong></a></p>
+
+### 4. 15CM Flat Mouth Joint Exhaust Duct (portable AC exhaust duct) — $38.14
+
+![15CM Flat Mouth Joint Exhaust Duct (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S30a9ca461bd14c30bac80e8df2e63bd2b.jpg)
+
+The listing reads **15CM Flat Mouth Joint Exhaust Duct Portable Mobile Air Conditioner Window Duct Pipe Hose Interface Connector Flat Nozzle**. It was 53% off the $81.15 list at $38.14, with 2,793 recent orders and a 93.8% rating.
+
+**Strengths:** a 15cm flat-mouth exhaust duct and connector with 2,793 orders for extending portable AC exhaust.
+
+**Limits:** check whether the 15cm spec fits your unit's port, and length, material and heat resistance.
+
+**Best scenario:** extending a portable AC hose or adding a flat window connector.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4VzFoXx" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 15CM exhaust duct on AliExpress →</strong></a></p>
+
+## FAQ
+
+### How do I calculate the cooling capacity needed for my room?
+
+Start with floor area (m²), adjusted for sun, insulation, floor and occupants. Use the coverage in the listing (LG window 16.5 m², Samsung Window-fit 19.2 m², Cuckoo 19.3 m², wall 6-pyeong 18.7 m²) and go one size up for strong west sun or poor insulation. Confirm exact capacity (kW/BTU) in the listing and at installation consultation.
+
+### Can a window air conditioner be installed in a sliding window?
+
+Some models can, depending on frame width, opening height and fixing kit. Samsung BESPOKE Wind-Free Window-fit reuses the existing window opening, and LG and Cuckoo window units have their own frame conditions. Measure the inner frame width and height and confirm with the listing and installer.
+
+### Which uses less electricity, a window or wall unit?
+
+With the same capacity and efficiency, inverter and usage hours matter more than type. Wall units separate the outdoor unit and often offer efficient models; window units can be less efficient. Compare the energy grade and power draw in the listings, and weigh the body-price difference against three-year power savings.
+
+### Is wall air conditioner installation an extra cost?
+
+It varies. The LG wall unit (₩305,000) lists "Seoul-area install" and the Carries wall unit (₩408,380) lists "visit install". Basic installation beyond the included piping length, brackets or outdoor-unit location adds cost, so confirm what is included before paying.
+
+### Do AliExpress window kits ($18–38) fit Korean window or portable ACs?
+
+Window kits and ducts need matching hose diameter and frame size. The 15cm flat-mouth duct ($38.14) and adjustable window kit ($18.73) are widely used with portable ACs, but check the dimensions on the listing against Korean sliding windows and your unit's port.
 
 ## Related guides
 
-- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — Scenario picks for window and through-wall air conditioners by room size, install limits,…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-## FAQ
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — a purifier to use alongside summer cooling.
+- [Dehumidifiers: 1L mini vs 12L compressor for winter condensation and laundry](/en/blog/2026-dehumidifiers-guide) — a dehumidifier that helps cooling in humid summer air.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — a window AC, dehumidifier and fan stack.
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — winter dryness care alongside cooling.
+- [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — a detailed dehumidifier comparison to pair with cooling.
 
-### How do I calculate the BTU needed for my room?
+## Final verdict
 
-Multiply the square footage of the room by 20, then adjust for ceiling height (add 10% if the ceiling is over 8 feet) and sun exposure (add 10% if the room faces south or west). For example, a 300 sq ft bedroom with average sun would need about 6,000 BTU. If you're not sure, use the AHAM's online sizing calculator or consult the manufacturer's coverage chart.
-
-### Can I install a window AC in a sliding window?
-
-Yes, but you need a mounting kit designed for sliding windows. These kits use a bracket that fits into the window track and secures the unit vertically. Some units come with such a kit included, but others require a separate purchase. Measure the window's width and height carefully, and check the product description for "sliding window compatible."
-
-### What's the difference between EER and CEER?
-
-EER (Energy Efficiency Ratio) measures cooling output divided by electrical input under a steady-state condition. CEER (Combined Energy Efficiency Ratio) includes standby power and is measured under a more realistic test procedure that the DOE adopted in 2023. CEER is generally lower than EER for the same unit, so don't compare them directly. Look for CEER on the EnergyGuide label for new units.
-
-### How often should I clean the filter?
-
-During heavy use (daily running), clean the filter every two weeks. A simple vacuum or rinse with water is enough. If you have pets or live in a dusty area, clean it weekly. A dirty filter can reduce efficiency by up to 15% and cause the unit to freeze up.
-
-### Is it worth paying more for an Energy Star certified window AC?
-
-Yes, if you plan to use the unit for more than a few weeks a year. Energy Star models are about 10–15% more efficient than standard models, which can save $30–50 per season on electricity. Over a 5-year lifespan, that's $150–250 in savings, often offsetting the higher upfront cost. Plus, some utilities offer rebates for Energy Star purchases.
-
-## What to decide today
-
-The most urgent decision is not which brand to buy — it's whether a window AC or a wall-mounted unit fits your space and your electrical setup. Measure your window or wall opening, calculate the BTU you need, and check the voltage requirements. If you're in a rental, confirm that window units are allowed. Once you have those three numbers, you can narrow down to a shortlist of models that actually fit.
-
-For most single rooms up to 400 sq ft, a 5,000–8,000 BTU window AC with a CEER of 12 or higher is the sweet spot. If you have a permanent wall opening or want a cleaner look, a wall-mounted unit is worth the higher install cost. Avoid buying the cheapest unit without checking the efficiency label — the savings on your electric bill will pay for a better model within a season.
-
-**Related guides:**
-
-- [2026 Heatwave Blackout Home Readiness Checklist](/en/blog/2026-heatwave-blackout-home-readiness-checklist)
-- 2026 Portable vs Window AC Head-to-Head
-- 2026 Electric Fans Buying Guide
-- 2026 Dehumidifiers Buying Guide
-- 2026 Family 3–5 Summer Load Scenario Guide
-
-## Final Verdict
-
-Buy / wait / skip: decide from the specs and scenarios in this report, not from a marketing slogan.
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Recommended for | Skip if |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| LG Whisen window 16.5 m² (₩1,155,000) | Valuing LG visit install and service for a room up to 16.5 m² | You want to save ₩200,000–550,000 or the room is over 19 m² |
+| Samsung BESPOKE Wind-Free Window-fit 19.2 m² (₩707,870) | Cooling a 19 m² room without an outdoor unit | Window-fit does not suit your window or ₩700,000 is too much |
+| Cuckoo Inspure window 19.3 m² (₩560,000) | The best-value 19 m² window unit with visit install | You have not checked frame width and window type |
+| LG inverter wall 6-pyeong (₩305,000) | A Seoul-area home with outdoor-unit space cooling 6 pyeong | There is no outdoor-unit spot or you are outside Seoul |
+| Carries inverter wall 6-pyeong (₩408,380) | A 6-pyeong wall inverter with Rocket Delivery and visit install | Basic installation scope and extra costs are unchecked |
+| AliExpress window kit ($18.73) | A cheap window kit for a portable AC exhaust | Korean frame and port compatibility are unchecked |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+Choose by **area → window or outdoor-unit space → installation cost → power and noise**. With outdoor-unit space in a Seoul-area home, compare **LG wall 6-pyeong (₩305,000) and Carries wall 6-pyeong (₩408,380)**; without an outdoor unit in a studio, compare **Cuckoo Inspure 19.3 m² (₩560,000), Samsung Wind-Free Window-fit 19.2 m² (₩707,870) and LG Whisen 16.5 m² (₩1,155,000)**. Window kits and exhaust parts on AliExpress ($8.57–$38.14) cover the extras.
