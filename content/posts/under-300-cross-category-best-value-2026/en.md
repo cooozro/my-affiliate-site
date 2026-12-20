@@ -10,10 +10,10 @@ tags:
   - value picks
   - summer tech
   - buying guide
-draft: false
+draft: true
 noindex: false
 contentProfile: explainer
-topicId: meta-under-300-cross-category
+topicId: archived-under-300-best-value
 topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
@@ -28,6 +28,7 @@ coverImageAssetId: 3184292
 coverImageSourceUrl: 'https://www.pexels.com/photo/3184292/'
 coverImageCredit: Pexels
 publishedAt: '2026-07-28T05:24:50.271Z'
+automationBuffer: false
 ---
 ## Editorial Overview
 

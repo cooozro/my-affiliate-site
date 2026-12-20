@@ -17,7 +17,7 @@ contentAngle: solo-apartment-essentials
 topicId: meta-solo-apartment-essentials
 topicCluster: household-solo
 writingMode: benchmark
-draft: false
+draft: true
 noindex: false
 liveData: true
 coverImage: >-
@@ -36,6 +36,7 @@ coverImageAssetId: 10024297
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/10024297/pexels-photo-10024297.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 publishedAt: '2026-07-13T12:13:57.000Z'
+automationBuffer: false
 ---
 ## Editorial Overview
 

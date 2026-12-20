@@ -15,7 +15,7 @@ contentAngle: under-300-cross-category
 topicId: meta-under-300-cross-category
 writingMode: benchmark
 toneVariant: scenario-first
-draft: false
+draft: true
 liveData: true
 imageSearchKeywords:
   - budget home tech desk
@@ -33,6 +33,7 @@ coverImageSourceUrl: >-
 updatedAt: '2026-08-26T09:45:03.397Z'
 publishedAt: '2026-07-20T00:05:21.473Z'
 noindex: false
+automationBuffer: false
 ---
 ## Editorial Overview
 

@@ -12,11 +12,11 @@ tags:
   - total cost of ownership
 contentProfile: scenario-guide
 contentAngle: family-3-5-person
-topicId: meta-family-3-5-person
+topicId: archived-family-3-5-load
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: case-study
-draft: false
+draft: true
 noindex: false
 liveData: false
 imageSearchKeywords:
@@ -35,6 +35,7 @@ coverImageAssetId: '1571468'
 coverImageSourceUrl: 'https://images.pexels.com/photos/1571468/pexels-photo-1571468.jpeg'
 updatedAt: '2026-08-26T14:14:08.677Z'
 publishedAt: '2026-07-22T09:17:40.568Z'
+automationBuffer: false
 ---
 ## Editorial Overview
 

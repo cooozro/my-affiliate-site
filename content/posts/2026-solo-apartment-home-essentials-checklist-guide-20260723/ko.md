@@ -14,7 +14,7 @@ topicId: meta-solo-apartment-essentials
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: case-study
-draft: false
+draft: true
 liveData: true
 imageSearchKeywords:
   - solo apartment summer living
@@ -34,6 +34,7 @@ coverImageSourceUrl: 'https://images.pexels.com/photos/1457842/pexels-photo-1457
 updatedAt: '2026-09-09T01:00:35.908Z'
 publishedAt: '2026-07-24T07:56:24.703Z'
 noindex: false
+automationBuffer: false
 ---
 ## 편집부 개요
 

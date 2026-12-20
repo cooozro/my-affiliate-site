@@ -18,7 +18,7 @@ topicId: meta-solo-apartment-essentials
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: data-driven
-draft: false
+draft: true
 noindex: false
 liveData: true
 imageSearchKeywords:
@@ -36,6 +36,7 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1280
 updatedAt: '2026-08-26T14:14:08.776Z'
 publishedAt: '2026-07-21T02:01:11.150Z'
+automationBuffer: false
 ---
 ## Editorial Overview
 
