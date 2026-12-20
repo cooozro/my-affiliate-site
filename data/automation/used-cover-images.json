@@ -2440,6 +2440,23 @@
       "contentHash": "933507cbbed5c5ba6046d4d71ede7c7252ea8b240a0a34a0681a7951e87fb1b7",
       "provider": "pixabay",
       "registeredAt": "2026-12-20T02:55:12.651Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-explainer",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-20T08:05:51.143Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-explainer",
+      "url": "https://images.pexels.com/photos/17136616/pexels-photo-17136616.jpeg",
+      "assetKey": "pexels:17136616",
+      "hash": "b28e2cd2679daf39b84a83bf7ab0950ff67021ca38ab9fff38d3fd326efdf77d",
+      "contentHash": "b28e2cd2679daf39b84a83bf7ab0950ff67021ca38ab9fff38d3fd326efdf77d",
+      "provider": "pexels",
+      "registeredAt": "2026-12-20T08:06:08.542Z"
     }
   ]
 }
