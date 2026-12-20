@@ -1,10 +1,6 @@
 ---
-title: >-
-  Countertop Ice Makers for Small Kitchens: Nugget vs Bullet, Output, and 3-Year
-  Cost
-description: >-
-  Summer apartment ice makers compared — nugget vs bullet ice, lbs per day, tank
-  vs continuous fill, noise, cleaning, and three-year ownership cost.
+title: 'Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost'
+description: 'Checked 20 December 2026: Cuckoo, Duplex, Shinil, Airrex and Magic Chef ice makers plus AliExpress options compared on ice shape, output, cleaning and cost.'
 date: '2026-07-20'
 tags:
   - countertop ice maker
@@ -17,7 +13,7 @@ topicId: ice-makers
 topicCluster: kitchen-appliances
 draft: false
 noindex: false
-liveData: true
+liveData: false
 imageSearchKeywords:
   - countertop ice maker kitchen
   - ice cubes cold drink
@@ -33,264 +29,188 @@ coverImageProvider: pexels
 coverImageAssetId: '11931271'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11931271/pexels-photo-11931271.jpeg?auto=compress&cs=tinysrgb&w=1280
-updatedAt: '2026-08-26T14:14:08.652Z'
+updatedAt: '2026-12-20T11:41:17.000Z'
+automationBuffer: true
 publishedAt: '2026-07-20T08:28:51.349Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on ice shape (bullet, square, or nugget), daily output, tank versus direct-water connection, cleaning convenience, and three-year running cost — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, AI Pick & Report compares countertop ice makers using public manufacturer production claims (lbs/24h), ice-type labels, listed retail prices, and open owner reports — not seller scripts. During summer heat, vacation hosting, and school-break weeks when apartments and small kitchens need cold drinks without a built-in fridge dispenser, **honest daily output under warm ambient air, bullet vs chewable nugget ice, water-tank vs continuous-fill logistics, noise at the counter, cleaning cadence, and three-year electricity plus descaling cost** predict satisfaction more reliably than “restaurant ice at home” marketing.
+## Countertop ice makers: nugget vs bullet ice, daily output, and three-year cost
 
-## Introduction: ice demand spikes when the heat does
+Winter holiday gatherings and a home café habit suddenly raise ice demand. If you make highballs, cocktails, or fizzy drinks at home, buying bags of ice from a convenience store gets tiresome and freezer trays run out fast. A countertop ice maker solves that on the counter, but price and effort vary widely with **whether it makes nugget (pellet) ice or bullet/square ice**, **how many kg it produces per day**, **whether it uses a water tank or a direct-water connection**, and **whether it self-cleans**.
 
-On a heatwave afternoon public listings and manufacturer spec sheets in a compact galley kitchen, the freezer tray could not keep up — kids home for school break, iced coffee after outdoor hours, and guests expecting drinks that stay cold past the first sip. From the public spec sheet: fridge ice makers in mid-size apartments are often slow, noisy, and shared with frozen food volume; a **dedicated countertop unit** answers volume, but only if you match ice type and refill habit to how you actually entertain.
+This guide compares five countertop ice makers sold on Coupang on 20 December 2026 (Cuckoo portable, Duplex 12kg, Shinil three-level stainless, Airrex 17kg, and Magic Chef nugget 17kg) and lists three compact ice makers and a silicone ice tray found on AliExpress the same day as alternatives. Prices are snapshots from that date and can vary by stock and option.
 
-This buying guide answers one question: **for a summer apartment or small kitchen without a plumbed ice line, which countertop ice maker earns its counter space over three years of electricity, vinegar or descaler, and optional filters?** The reference models below span chewable nugget, portable bullet, budget compact, higher-output bullet, and self-cleaning / continuous-fill oriented designs:
+1. **Choose the ice shape first.** Highballs and fizzy drinks suit hard bullet or square ice that melts slowly; if you like chewing ice or want a fast chill, nugget (pellet) ice fits. Nugget machines usually cost far more.
+2. **Convert daily output to people.** Two adults drinking cold drinks all day may need roughly 1–2 kg of ice daily. Read the kg/24h figure in the title and check hourly production and storage bin capacity too.
+3. **Decide tank or direct water.** Next to a sink, a direct-water connection removes refills but needs drain and plumbing. In a studio, office, or camping setup, a removable tank fits.
+4. **Check cleaning and drainage.** Ice makers grow scale and mould easily, so self-cleaning or easy dismantling and the drain plug matter for three-year satisfaction.
+5. **Calculate three-year cost.** Add filters, cleaning solution, electricity, and freezing time to the purchase price. A costly nugget machine pays off if you use a lot of ice.
 
-1. **GE Profile Opal 2.0 Ultra** — chewable nugget class with side tank and scale-inhibiting filter
-2. **Frigidaire EFIC117** — portable bullet ice workhorse
-3. **Igloo ICEB26** — compact budget bullet
-4. **hOmeLabs Portable Countertop Ice Maker** — higher-output bullet class for party load
-5. **Silonn Countertop Ice Maker (self-cleaning)** — self-clean oriented bullet value
+## Five countertop ice makers side by side (Coupang, 20 December 2026)
 
-Prices are mid-2026 public list figures in USD (about {{krw:449}}–{{krw:119}} depending on model). Confirm counter depth, rear airflow clearance, and return windows before you buy. Figures below use {{today_locale}} as the editorial snapshot date; live FX uses {{usd_krw_rate}}.
+| Model | Coupang price | Output and features shown in the listing title | Ice type | Best suited to |
+| --- | --- | --- | --- | --- |
+| Cuckoo portable ice maker | ₩119,860 | Portable ice maker | Small bullet/cube class | Weekend home café and camping |
+| Duplex DP-IM1200 | ₩129,000 | 12kg, self-cleaning, mini | Bullet/cube class | One- or two-person homes, studio kitchens |
+| Shinil SIM-R120BH | ₩188,000 | Three-level ice size, stainless steel | Bullet/cube class | Buyers who care about scale care and stainless finish |
+| Airrex AJ-1717H | ₩294,000 | 17kg, full stainless, auto-clean, direct-water ready | Bullet/cube class | Frequent guests and small offices |
+| Magic Chef nugget 17kg | ₩699,800 | Nugget, smart, self-cleaning, low noise, 17kg | Nugget (pellet) | Home café, cocktails, chewable ice fans |
 
-### The summer / vacation load
+Prices are Coupang listings from 20 December 2026 and vary by option, coupon, and delivery. Output figures shown are those on the listing titles; actual output can drop with water temperature, room temperature, and ice-size settings.
 
-Heat waves raise drink volume; vacation weeks and school-break schedules keep the kitchen occupied midday. A unit rated “26 lb/day” at lab ambient often slows when the counter sits next to a sunny window at 30 °C+. Treat published lbs/24h as a **ceiling**, not a guarantee for your hottest week.
+## Five countertop ice makers actually on sale on Coupang
 
-### The small-kitchen constraint
+### 1. Cuckoo portable ice maker — ₩119,860
 
-Counter depth, rear exhaust clearance (often 10–15 cm), and a water tank you can lift to the sink matter as much as ice type. Continuous-fill side tanks reduce refill trips; they also add footprint and another vessel to clean.
+![Cuckoo portable ice maker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/LQ4KZpBIrvuNToumLRYhtD_VtecRYlmaotiT8EE6CgU96F0RqqtYqqljyjJmzY6vBhYacAnR1nShlXjjGheV8RpGrD0WPoK2uYTNH8aXDdQlkZUfTYPE-ZXzf5kmw9lH3x_1LMv7PE3kwfhBidpwdJhXDTsEize56TBwRnKmWK7UOidDLAwxMS4J7KJBPdndW1S700js_W73-daauzk7zZhnsmGQCkEkvF7MzmLY7SNAaj5ylvr3ZUbC1lvFhbJXIOFN7Nk1yMvulNpdaMle9w9tVwegI0VMtQDhtmkwV4m_z-mnwfV_x77ArBQAZ0tRsZRiQSiiCaTo4EcmS_3fWIU-qFXuOrcDBVLy_NMhisB7TGJZL4aiijm7iJ1L3kC3gcqI6QV07f1EbkAWMjKZLRd5ZXNbzBrYnzPSqCnqsGK6v6vmUP3dJfzkiMu-oaaCDNG-XkxV9v7i5hKsDHlgjBpLJSkfd1oFIgkAz7ni5KLL7H7EM0dT1Ubz2je3aDeLYrGirl6MGEBKyLlkwjtoHQY=)
 
----
+The Coupang listing names the Cuckoo portable ice maker — a portable model. At ₩119,860 with a Rocket Delivery label it is the cheapest of the five here. Portable ice makers fill from a removable water tank, so they sit on a counter, dining table, or camping table without sink plumbing. That makes it a good fit for weekend home cafés or only taking it out when guests come. The title does not state daily output (kg/24h) or self-cleaning, so check the detail page; a small tank also means more frequent refills.
 
-## How these figures were sourced
+**Strengths:** Lowest price among the five, with brand service and Rocket Delivery. Tank design makes moving and storage simple.
 
-Every number below came from **manufacturer spec sheets, listed retail prices, and open reviews** — the same sources you could pull up before checkout. No proprietary seller APIs, no private dealer feeds. We cross-check claimed lbs/day against owner reports that mention warm-kitchen slowdown, and we treat filter and descaler spend as part of ownership — not as optional footnotes.
+**Limits:** Output can be slower than high-capacity models, and self-cleaning or direct-water support needs checking on the listing. On busy days you may have to wait for ice.
 
-| Signal | Why a summer renter feels it |
-| --- | --- |
-| Ice type | Nugget (chewable) vs bullet (harder, melts slower in some drinks) |
-| Claimed lbs / 24h | Party and school-break volume vs solo iced coffee |
-| Water system | Removable tank vs side tank / continuous-style refill |
-| Noise | Counter hum during afternoon naps or WFH calls |
-| Cleaning / descaling | Hard-water scale and off-taste after a few weeks |
-| 3-year TCO | Electricity for summer months + descaler + filters if any |
+**Recommended scenario:** A one- or two-person home wanting an affordable portable ice maker for weekend home cafés and camping.
 
-The **Summer Ice Index (SII)** weights usable daily output under apartment heat, ice-type fit for drinks, refill convenience, counter noise, cleaning burden, and three-year running cost. It is not a feature checklist — a machine can claim 38 lb/day and still score poorly if it needs constant tank babysitting or filter spend you did not budget.
+<p><a href="https://link.coupang.com/a/jDtjFEhfj2" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cuckoo portable ice maker price on Coupang →</strong></a></p>
 
-### How we estimate three-year ownership cost
+### 2. Duplex mini home ice maker, self-cleaning, 12kg, DP-IM1200 — ₩129,000
 
-| Cost line | Method |
-| --- | --- |
-| Electricity | Nameplate band about 100–180 W while cycling; heavy summer use about 4–6 h active production/day × about 90 hot days × 3 summers at $0.15/kWh |
-| Descaling supplies | Vinegar or OEM descaler every 2–4 weeks in hard-water areas — roughly $20–45 over three years |
-| Filters (if any) | Scale-inhibiting or taste filters on premium nugget units — often tens of dollars per year; confirm OEM schedule |
-| Warranty | Prefer 1-year+ limited coverage on compressor / ice mechanism; keep proof of purchase through the first heat season |
+![Duplex mini home ice maker, self-cleaning, 12kg, DP-IM1200 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0vBQrRpNspoIzu7V0iMlKUToM8SLP1lcoOCSQA6xy726bum_QThwLcYDzRtFT62949SnSHByFwPjblLrTtdpMydA6-5WaR0MZMpY8qeyquZp3xLXrfh2GlXyJu9Jjl7fziAG-XW36vjZLEXHY4mgOh1Ow-4gx1SXqtEZfmPrMqF2p49ze-OhYPM880SkZi0c7SMxlCkJARTa8MiGARdqqFIV_b_brH-_kjim1x_lkzK65kl2TONwOaujdyG1_K4cLZZmi2Uq7pfIXMbCCATR10WTYt6_fzd62JnAQJ73t7no8zNQeKEDf-mdvgYqjq4Nt6g4pm5o7B_DimZ79bPWD-_dM1O_i05WDmqeEmfx_bwML3cXofuvem6NzEnwrQq3xmiEVsSAS8AuACIBCmvgIBlzDk7pCMb9axt0750fSFeWzyBoybhtfXCv7ONGwM92kf0b8_M6NP-sqegi3YJrVgHnt-aaHRSTnY2Xl-flg-QTAV05pgXKnIwfzh9BAyoAKq3rSDSSDj9vE36fhKZ3tMkXWjcx9nxxkPms-m11rjFyfg==)
 
-Cross-check note: published “first ice in 6–10 minutes” claims are useful for impatience, not for daily tonnage. Bin capacity (often 1.5–3 lb) is the real bottleneck between scoops — production rate fills the bin; storage does not equal daily output.
+The Coupang listing names the Duplex mini home ice maker, self-cleaning, 12kg of ice, model DP-IM1200. At ₩129,000 with a free-shipping label. The 12kg-per-day figure gives a two-adult household room to drink cold beverages all day. Self-cleaning is listed, making scale care easier. Note that 12kg is under standard conditions; output drops in hot weather or with warm water. Check tank and storage-bin capacity and noise on the detail page.
 
----
+**Strengths:** 12kg output and self-cleaning for around ₩130,000. A good size for a studio or one- or two-person kitchen.
 
-## TOP 5 comparison table
+**Limits:** It appears to be a tank model rather than direct-water, so refills are needed; check noise and bin capacity on the listing.
 
-Reference prices as listed on manufacturer and major US storefronts around {{today}}. Daily production figures are manufacturer claims at stated lab ambient — expect slower output in a hot kitchen. Est. 3-yr summer electricity assumes heavy seasonal use only (not 365-day continuous run).
+**Recommended scenario:** One- or two-person homes using ice daily who want less cleaning work.
 
-| Rank | Model | List price (USD) | Ice type | Claimed lbs/24h | Water system | Self-clean | Est. 3-yr summer power | SII |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **GE Profile Opal 2.0 Ultra** | about $449–$499 | Nugget / chewable | up to 38 | Side tank (about 0.75 gal) + filter | Advanced clean + scale filter | about $35–55 | **9.1** |
-| 2 | **Frigidaire EFIC117** | about $119–$149 | Bullet | up to about 26 | Removable tank | Cycle on many retail configs | about $25–40 | **8.7** |
-| 3 | **Igloo ICEB26** | about $89–$119 | Bullet | up to about 26 | Removable tank | Self-clean on ICEB26 line | about $25–40 | **8.4** |
-| 4 | **h Ome Labs Portable Ice Maker** | about $110–$140 | Bullet | up to about 26 class | Removable tank | Manual / cycle varies by SKU | about $25–45 | **8.2** |
-| 5 | **Silonn self-cleaning countertop** | about $90–$130 | Bullet | about 26 class | Removable tank | Dedicated self-clean cycle | about $25–40 | **8.0** |
+<p><a href="https://link.coupang.com/a/jDtjFK7Ffg" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Duplex DP-IM1200 price on Coupang →</strong></a></p>
 
----
+### 3. Shinil three-level ice-size stainless ice maker SIM-R120BH — ₩188,000
 
-## 1. GE Profile Opal 2.0 Ultra — chewable nugget class
+![Shinil three-level ice-size stainless ice maker SIM-R120BH (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/AWWuseu3XGurFqrhATZ5Q8vWG03MMcKli3spFWM2m8Z6azVu2ECMHiJiDc94B1oVs83zzspc64JkO8hdYkkRPa2iWlKSG1pVQILaciwDQreWnQK8sS9in-NFyEo0agq8YtpDhiRuyKm48t7GouN8uWAJ06LuxNutUr67SuL8dRw0RnCq7fCDAk3RPDJwWAbxPOE4sF6Ir61TKoib17Q9J56LyGIWB8wiEOOQB5LdckOu6n3zYhpfknp6LMcW4tYQc-nrkCl7vi32soNBiSpU-dbLdfKJY2P2tEZbFU6lMZFjVpBb730q_mMlAbLM0KGqJjADC0znF-XRaP6kpObLbhJrutmHnQvcmiIEyrBgEkpqgZ9KqcCMISqE46yKEP0evvudeX0nOHhBa2a0oMAwUNT15NZJBmJpjjdCp-2FGnNyZk-RLuJpNUXm_Mm_a1X8gLwjP2mRfhiXct9LJX8W2UB7VRfbMHq2qSoJEww676INwgGprhG8RvFaMdjj7EjMgbUE_28iNLdUUiAyw19iuQELYYjybio=)
 
-**Strengths:** Soft, chewable nugget (“pellet”) ice that soft drinks and iced coffee absorb well; manufacturer claims first batch in about 10 minutes and up to **38 lb/day** at favorable lab conditions (lower at hotter ambient per DOE notes); **side tank** extends runtime between refills; scale-inhibiting filter plus advanced cleaning reduce hard-water drama; Wi-Fi on many configs for status.
+The Coupang listing names the Shinil three-level ice-size stainless steel ice maker, model SIM-R120BH. At ₩188,000 with a Rocket Delivery label. It offers three ice-size settings and a stainless steel finish, which suits homes that want to change ice size by drink or prefer a finish where scale shows less. The model code includes R120, but confirm the exact daily output and tank capacity on the listing page. Stainless still needs periodic cleaning and draining.
 
-**Weaknesses:** Highest upfront cost in this set; heavier footprint (about 13.4 × 17.5 × 16.5 in class) and weight that fights a cramped galley; filter replacements add recurring cost; nugget ice melts faster in some outdoor cups than dense bullet ice; compressor noise is still present during production.
+**Strengths:** Three-level ice size, stainless finish, and Korean brand service. Rocket Delivery helps with early defects.
 
-**Editorial read:** This is the model where **ice type is the product**. At about $449–$499 plus filter spend, three-year summer electricity in our heavy-use model lands near **$35–55**, while filters and descaling can add **tens of dollars per year**. Cross-checking manufacturer ambient derating (roughly 32 lb/day at hotter water/air) matters more than the headline 38 — vacation hosting still benefits, but a sunny counter will not match brochure days.
+**Limits:** Pricier than ₩120,000–130,000 models, and self-cleaning or direct-water support needs checking. Check noise and bin capacity too.
 
-**A limitation listed in official docs:** Side-tank convenience fails if you never clean the extra vessel; scale filter marketing does not cancel a monthly descaling habit in hard-water apartments. Before the return window closes, run a full weekend of party-volume scoops and confirm bin melt-and-refreeze behavior matches how you serve drinks.
+**Recommended scenario:** Homes that want adjustable ice size, stainless construction, and Korean brand service.
 
-**Analysis takeaway:** Buy it if chewable ice is the reason you want a countertop unit and you will budget filters; skip it if you only need hard bullet ice for cooler bags at the lowest sticker price.
+<p><a href="https://link.coupang.com/a/jDtjFPI2Oy" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shinil SIM-R120BH price on Coupang →</strong></a></p>
 
-**Verdict:** Best **nugget / chewable ice** pick when counter space and budget stretch to premium.
+### 4. Airrex 17kg full-stainless ice maker AJ-1717H (auto-clean, direct-water ready) — ₩294,000
 
----
+![Airrex 17kg full-stainless ice maker AJ-1717H (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/1Nb2hSZ9_VNLfZAn1Im2fy2IKnmhE8iOH2_TwcT3SsjA0z390EGjAd5vZeLL1HAEG8AnpWH95p7knNzt1M2X__3-KSyD25_HTVbvd3vDgTYFxpDqz76B1ZqXLjjySkH7eZQvw9FsN22pBEuDbU7cV3xSHwRd-Is2Dw2X3fmXZBbIj-1QS-g_5gOlqkMAzoZyw-rlwUtnaAdNK7gn4SQejSy-5s4xm822WQ3pPT8fC5aR9AeMN2TZMYNz7-WGbquGGzfzqkepK1p_Qga8e_Drqh2MCpXkyDG2lhlKuZFKtV6Kykuvt9DVSwehZcTswcpqTPQqIJ1z1XAaa0TqYIlXkTcLa_s4VZf0WaPji6u8crd98qQezIcFN11wCqsJE6MyM_xVuKnOkS2ye7RX0Zy60BamfMyqd4Iwvute1cDtI98FU_wN1OjsUr1I3DrTwBygXZa_cm3GgzugBZEIKLxKcyKK83P1S5WqHGTpiJsIQwOEwBfRSk8S4p10uK9-ffWlqCU0dOvGZJ3Fsat1EVSQNBCVlIcExaTBPQ==)
 
-## 2. Frigidaire EFIC117 — portable bullet workhorse
+The Coupang listing names the Airrex 17kg ice maker, full stainless ice rods, auto-clean function, free A/S, direct-water ready, model AJ-1717H. At ₩294,000 with a Rocket Delivery label. The 17kg-per-day figure suits homes with frequent guests, households of three to five, or small office kitchens. Direct-water connection is listed as available, which cuts tank refills, though you must first check water supply position, hose, and drain conditions. Full stainless ice components and auto-clean help hygiene.
 
-**Strengths:** Widely available bullet-ice portable with roughly **26 lb/day** class claims and first ice often advertised under 10 minutes; removable tank suits renters who cannot plumb; compact enough for many apartment counters; mature retail presence makes parts and return logistics easier during heat-season stock crunches.
+**Strengths:** 17kg output, direct-water option, auto-clean, and a free A/S label for around ₩300,000. Good headroom for busy homes.
 
-**Weaknesses:** Bullet ice is harder and less “drink shop” than nugget; tank refills interrupt when kids empty the bin mid-afternoon; plastic bin and exterior feel utilitarian; noise during harvest cycles can bother open-plan studios.
+**Limits:** Installation prep differs between tank use and direct-water plumbing, and the body may be larger and noisier. Check the free A/S period on the listing.
 
-**Editorial read:** On a cost-effectiveness basis, the EFIC117-class Frigidaire remains the **default summer portable**. At about $119–$149 with no mandatory filter subscription, three-year ownership is mostly **purchase + about $25–40 summer electricity + vinegar descaling**. public listings and manufacturer spec sheets after cross-checking owner reports: production claims hold better when you keep the unit away from oven heat and give rear clearance.
+**Recommended scenario:** Homes with frequent guests or small offices that want plenty of ice all day and may plumb in direct water.
 
-**A limitation listed in official docs:** “Self-cleaning” labels vary by exact retail SKU — verify the cycle exists on the carton you buy. Also verify voltage and plug type if ordering internationally; this guide uses common US retail naming.
+<p><a href="https://link.coupang.com/a/jDtjGFbA1A" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Airrex AJ-1717H price on Coupang →</strong></a></p>
 
-**Analysis takeaway:** Buy it if you want dependable bullet ice for everyday drinks without nugget pricing; skip it if soft chewable ice is non-negotiable.
+### 5. Magic Chef nugget smart self-cleaning ice maker 17kg — ₩699,800
 
-**Verdict:** Best **balanced portable bullet** for apartment heat season.
+![Magic Chef nugget smart self-cleaning low-noise fast ice maker 17kg (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/-SDDaujCUz1BamJl-RjCfNS6vkXLG-2u6sDrQGN0AOZL7ryXUjr-A8anwf2nPA2fOr7fHFsDxxb-q-U7ZarvmmKcTE4soaSRpZhJ63IbIb352zKWsOswOPYfTG1SY7r0WQYfPJg_10H0yBXqJVfD6aoclV8qkE84KSMgldAZthoNr4jlQ8CeSBsLXcDwzzT6HpTx5skDcLd1g7_Jjkadd-N2Rph6YSOPPqohlek7a8Zw0GSsWiG7iLQqejwqCNJq7Rnk_jaSvMef7lU1U96r7LBU1OgwLRUhMmUTbdhKhyneNYtIyvsHy6JTe1aYp_5ejIfuK6rhtGMbbEDYLj9bJBuMfhRjJHLIy53Xi9eAZRg637kB14YuWkPlcylMEqrEKBkO4dlyRseFUBSuapEh73q7_8M6jc3-SN2RRKuqpEuNGNLjC6qwkVTXhdN9hiLxQuGFLU4X36OSDgrdMnYFyc8tKNbMcqDtixqB76YyI2kUAQ02B3mikb6g5hzDZj62eOrlN1nNV9xI-w7HtPQvrsyRlTdqnca__iW8M_usgKE00Q==)
 
----
+The Coupang listing names the Magic Chef nugget smart self-cleaning low-noise fast ice maker 17kg — a premium model. At ₩699,800 with a free-shipping label. Rather than bullet or square ice, it makes **nugget (pellet) ice**, valued for its chewable texture and quick mixing in drinks, popular for highballs, cocktails, and home cafés. It lists self-cleaning, smart features, low noise, and 17kg per day. The price is two to six times the other models, and nugget machines can be fussier about noise and care than bullet-ice machines. If you will not use nugget ice often, the price gap is hard to justify.
 
-## 3. Igloo ICEB26 — compact budget bullet
+**Strengths:** Large volumes of nugget ice at home with self-cleaning and smart features. Satisfying for homes that regularly make highballs and cocktails.
 
-**Strengths:** Lowest entry price band here; ICEB26-class units commonly claim about 26 lb/day and include a **self-cleaning** cycle on current retail lines; small footprint for dorms and studio galleys; easy to store after summer if you do not want year-round counter clutter.
+**Limits:** Price approaches ₩700,000, far above the others, and nugget ice melts faster than bullet ice. Check noise, drainage, and cleaning interval on the listing.
 
-**Weaknesses:** Build and finish trail premium brands; ice shape and clarity vary with water quality; smaller perceived bin convenience on busy school-break afternoons; louder plastic resonance on some owner reports at max production.
+**Recommended scenario:** Homes that frequently make highballs, cocktails, or home café drinks and can spend around ₩700,000 for chewable nugget ice.
 
-**Editorial read:** For renters testing whether a countertop ice maker is worth the space, Igloo’s budget bullet line is the **lowest-regret experiment**. Three-year TCO stays near the sticker plus about $25–40 electricity and cheap descaler — no filter line item. Cross-check: buy it for **volume of cubes**, not for café-style nugget texture.
+<p><a href="https://link.coupang.com/a/jDtjGKddHo" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Magic Chef nugget ice maker price on Coupang →</strong></a></p>
 
-**A limitation listed in official docs:** Budget compressors show up in public reviews as early failure outliers more often than premium brands — keep packaging through the first heat wave and use the warranty. Confirm self-clean instructions; skipping them in hard water produces cloudy ice and scale odor.
+## Four ice-maker and ice accessories on AliExpress (20 December 2026)
 
-**Analysis takeaway:** Buy it if budget and compact size dominate; skip it if you want quieter premium construction or chewable nugget ice.
+### 1. Mini portable countertop ice maker (home, dorm, office, camping; automatic square ice) — $81.36
 
-**Verdict:** Best **budget / compact** starter for summer trial use.
+![Mini portable countertop ice maker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Se4552a48f2fd454897e406099a0f031fh.jpg)
 
----
+This compact ice maker showed $81.36, 52% off a $169.50 list price, with 32 recent orders. The title lists home, dorm, office, camping, and car use and automatic square ice. It is cheaper than Korean-brand machines on Coupang, but check Korean 220V power and plug type, Korean manual, and A/S availability on the listing; also account for overseas shipping time and return costs. Consider it only as a cheap secondary option.
 
-## 4. hOmeLabs Portable Countertop Ice Maker — higher-output bullet class
+### 2. Mini ice maker (home, dorm, student; compact countertop) — $126.73
 
-**Strengths:** Competes in the same about 26 lb/day portable bullet tier with frequent retail promotions; multiple ice-size selections on many SKUs help mixed drink vs cooler use; straightforward controls; common “party weekend” pick when fridge ice cannot refill fast enough.
+![Mini ice maker for home, dorm, and students (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S8156e807a537425b9b6f40684f48cb62A.png)
 
-**Weaknesses:** Brand SKU sprawl means specs drift — confirm the exact model’s lbs/day and tank size on the listing; finish quality is mid-tier; not a nugget machine; continuous production still waits on tank water and bin melt cycles.
+This compact ice maker showed $126.73, 10% off a $140.81 list price, with 6 recent orders. The title lists home, dorm, and student use in a compact countertop design. Compared with Coupang Korean-brand models (Cuckoo, Duplex) at a similar price, it loses on delivery, A/S, and warranty; unless there is a special reason for an overseas model, Coupang is safer. Listed here for price reference only.
 
-**Editorial read:** We place hOmeLabs here as the **higher-output bullet crowd-pleaser** when vacation guests spike demand: same ownership math as other portables (about $25–45 summer power over three years) with slightly more SKU flexibility on ice size. Analysis takeaway from cross-checking listings: treat “26 lb” as the class ceiling and prioritize **bin access and scoop habit** over a few claimed pounds of difference between bullet peers.
+### 3. Nugget countertop pebble ice maker (15kg/24H, self-cleaning, 3.4L tank) — $220.40
 
-**A limitation listed in official docs:** Some listings bundle “self-cleaning” vaguely — read the manual PDF before assuming a one-button descale. If your municipal water is hard, schedule vinegar cycles regardless of marketing badges.
+![Nugget countertop pebble ice maker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S529f0d417c1d459e8a8d37bfea5ade41S.jpg)
 
-**Analysis takeaway:** Buy it if you want a widely stocked bullet maker with size options for hosting; skip it if you prefer a single well-documented OEM like Frigidaire for simpler support.
+This nugget ice maker showed $220.40, 10% off a $244.89 list price, with 2 recent orders. The title lists 15kg/24H, self-cleaning, and a 3.4L tank. It is far cheaper than the Magic Chef nugget machine on Coupang (₩699,800), but two recent orders is very low and overseas power and warranty issues apply. Mentioned only as a comparison point; for a main ice maker, choose a Coupang model with Korean service.
 
-**Verdict:** Sensible **party-load bullet** when fridge ice cannot keep up.
+### 4. LMETJMA silicone ice tray, set of 2 (64 nuggets, storage bin included) — $8.29
 
----
+![LMETJMA silicone ice tray set of 2, 64 nuggets (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S75b8e0c92bd44ae696e82d994af8ec21w.jpg)
 
-## 5. Silonn Countertop Ice Maker (self-cleaning) — clean-cycle oriented bullet
+This silicone ice tray showed $8.29, 11% off a $9.41 list price, with 272 recent orders. The title lists two stackable trays, 64 nuggets, and a storage bin. It can make a batch of small ice in the freezer without a machine or top up the ice maker when it runs low. Silicone releases ice easily, but wash it well first so no odor carries over, and check the bin seal.
 
-**Strengths:** Positioned around an explicit **self-cleaning cycle** at a value price; bullet ice for everyday sodas and coolers; light enough to move between kitchen and patio table during vacation weeks; competitive about 26 lb/day class claims on common configurations.
+<p><a href="https://s.click.aliexpress.com/e/_c3hWdAJ7" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current mini ice maker price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3pUOeVn" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current compact ice maker price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3dZMJAz" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current nugget ice maker price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3dU9FS9" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current silicone ice tray price on AliExpress →</strong></a></p>
 
-**Weaknesses:** Less brand equity than Frigidaire/GE for long-term parts familiarity; ice quality still depends on water and cleaning discipline; continuous-fill plumbing is usually **not** included — “continuous” here means frequent tank top-ups plus clean cycles, not a fridge water line; noise similar to other compact bullets.
+## Three-year cost and usage habits
 
-**Editorial read:** This slot exists because summer ownership fails on **hygiene**, not on first-batch speed. At about $90–$130, three-year TCO mirrors other budget bullets if you actually run the clean cycle. Editorial read after cross-checking owner complaints: the machines that taste “off” by August usually skipped descaling, not the wrong brand.
+For a countertop ice maker, usage matters more than the purchase price. If you buy about three 2kg bags of convenience-store ice a week, that adds up to hundreds of thousands of won over three years. Using 1–2kg daily makes a 12–17kg model easy to pay off. If you only make ice at weekends, a ₩120,000-class Cuckoo or Duplex is enough. For nugget ice fans, the Magic Chef nugget model fits, but paying back ₩700,000 means highballs, cocktails, or iced drinks almost daily. Estimate electricity by multiplying rated power by daily hours, and add self-cleaning, cleaning solution, and filter costs (for direct-water) over three years.
 
-**A limitation listed in official docs:** Self-clean is not optional theater — mineral scale shortens compressor life. If you refuse monthly maintenance, do not expect any bullet maker in this price band to stay fresh. For true continuous water supply, look at plumbed undercounter commercial units outside this countertop set — or the Opal’s large side tank as the nearest consumer compromise.
+## Pre-purchase checklist
 
-**Analysis takeaway:** Buy it if you want a dedicated clean-cycle reminder at a low sticker; skip it if brand support longevity or nugget texture matters more.
-
-**Verdict:** Best **self-clean value** bullet when maintenance habit is the weak link.
-
----
-
-## Scenario matrix
-
-| Situation | Priority order | Why |
-| --- | --- | --- |
-| Chewable ice for sodas / iced coffee | Opal 2.0 Ultra → (else skip bullet peers) | Ice type dominates satisfaction |
-| Everyday apartment drinks, balanced price | Frigidaire EFIC117 → hOmeLabs → Igloo | Bullet reliability without nugget cost |
-| Tight budget / dorm / trial summer | Igloo ICEB26 → Silonn → Frigidaire | Lowest entry, accept louder plastic |
-| Vacation hosting / school-break volume | hOmeLabs → Frigidaire → Opal (if nugget) | Bin refill rhythm + claimed lbs/day |
-| Hard water / hates scrubbing | Opal (filter + clean) → Silonn → Igloo | Clean cycles and scale control |
-| Minimal counter depth | Igloo / Silonn → Frigidaire → avoid large side-tank setups | Footprint and tank lift matter |
-| Lowest 3-year filter spend | Frigidaire / Igloo / Silonn / hOmeLabs | No mandatory scale filter line |
-
----
+1. **Check daily output and storage.** The kg/24h figure is under standard conditions, so also read the ice-bin capacity.
+2. **Choose tank or direct water.** Direct water needs supply and drain positions; a tank needs refilling often.
+3. **Check self-cleaning or easy dismantling.** Ice makers grow scale and mould easily, so an easy-clean design lasts longer.
+4. **Check noise and size.** Check counter depth and height and the noise figure (dB) on the listing; measure the counter spot first.
+5. **Check warranty and service.** Korean brands are easy to service; overseas purchases may have no free warranty.
 
 ## FAQ
 
-### How many pounds of ice per day do two adults and school-break kids actually need?
+### Nugget ice or bullet ice — which is better?
 
-Most small households overestimate. A family making frequent cold drinks might scoop 5–12 lb across a hot day, not 26–38. The higher manufacturer numbers matter when guests arrive or when the bin sits open and ice melts back into the reservoir. Buy for **peak hosting**, then accept that solo weekday use will cycle less — which also lowers electricity.
+Bullet and square ice are hard and melt slowly, which suits fizzy drinks, iced coffee, and general beverages. Nugget (pellet) ice is soft and chewy and mixes quickly, but it melts faster than bullet ice and its machines cost more. If you make highballs or cocktails often, choose nugget; for general home use, bullet or square is sensible.
 
-### Nugget vs bullet ice — which melts slower and which tastes better in sodas?
+### How many kg of ice does a household actually need per day?
 
-Nugget (chewable pellet) ice has more surface area, absorbs beverage flavor, and is what many drink shops serve; it often melts faster in warm outdoor cups. Bullet ice is denser and harder, better for coolers and some cocktails that need slow dilution. Neither is universally “better” — match texture to drinks you make most in summer.
+Two adults drinking cold beverages all day may need roughly 1–2 kg of ice. More with guests or lots of iced drinks. The 12kg or 17kg on a listing is a maximum output claim; actual output can drop with water and room temperature.
 
-### Does a removable water tank use more electricity than continuous fill?
+### Is a tank or direct-water connection more convenient?
 
-Electricity is driven by compressor duty cycle and ambient heat, not primarily by tank vs side tank. Continuous-style side tanks mainly reduce **your refill labor**. They can slightly change how often the unit restarts after water-low pauses. Plumbed continuous fill (rare on true countertop consumer units) is a different install class.
+Next to a sink where plumbing is possible, direct water removes refilling. In a studio, office, or camping setup where the machine moves or plumbing is hard, a tank is realistic. Direct water also needs drain conditions and hose length checked.
 
-### How loud are countertop ice makers during a WFH call?
+### How do I handle scale buildup inside the ice maker?
 
-Expect intermittent compressor and harvest noise — often compared to a compact fridge cycling — not silence. Nugget units like the Opal family advertise mid-40s dB in some materials; bullet portables vary and can sound sharper when dropping ice. Place the unit away from the desk mic and avoid running max production during calls.
+Even with self-cleaning, drain and rinse the interior about once a week. Run a cleaning cycle with dedicated cleaner or a little citric acid solution, then rinse and open the drain plug to empty fully. Wipe stainless ice components with a soft cloth rather than a scrubbing pad.
 
-### What does three-year ownership really cost beyond the sticker price?
+### What should I check when storing it after winter use?
 
-For bullet portables in this guide, summer-heavy electricity often lands roughly **$25–45 over three hot seasons** at $0.15/kWh under our assumptions, plus **$20–45** in vinegar or descaler. Premium nugget units add **filter replacements** that can exceed the electricity line. Warranty claims only help if you kept proof of purchase and followed cleaning guidance.
-
-### Can I run a countertop ice maker all summer without descaling?
-
-Not wisely in hard-water regions. Scale reduces efficiency, clouds ice, and shortens mechanism life. Even with self-clean cycles, follow the manual’s descaling interval — monthly is a common hard-water starting point. Distilled or filtered fill water reduces frequency but does not erase maintenance.
-
----
+Drain all water, dry the interior, and cover it to keep dust out. Before the next season, discard the first one or two batches of ice and rinse with fresh water for hygiene.
 
 ## Related guides
 
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
-- [Portable vs Built-In Induction: Five Cooktops for Cooler Summer Kitchens](/en/blog/2026-induction-cooktops-buying-guide) — Portable and built-in induction cooktops compared on watt zones, pan fit, safety locks, a…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-## Five checks before you buy
-
-1. **Measure counter depth and rear clearance** — Many units need several inches behind for exhaust; a flush wall placement throttles output and raises noise.
-2. **Choose ice type on purpose** — Nugget for chewable fountain-style drinks; bullet for coolers, harder cubes, and lower sticker prices.
-3. **Map your refill habit** — Removable tanks need sink access; side tanks cut trips but add another vessel to wash. If you will not refill midday, you do not need a 38 lb claim.
-4. **Budget descaling and filters** — Hard water turns “set and forget” into a monthly chore; premium filters are a real three-year cost line.
-5. **Plan noise and melt** — Open bins melt and recycle water; production noise hits open-plan studios. Test placement before the return window ends.
-6. **Verify the exact SKU** — Self-clean, Wi-Fi, and side tanks vary within brand families. Match the carton model number to the spec sheet you used for comparison.
-
----
+- [Capsule vs Semi-Auto vs Fully Automatic: Summer Kitchen Heat and Milk Systems](/en/blog/2026-coffee-machines-head-to-head) — coffee machines to pair with a home café counter.
+- [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — coffee machine types and common myths explained.
+- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — water and filter criteria that go with an ice maker.
+- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — how summer heat raises ice demand at home.
 
 ## Final Verdict
 
-### Who should buy
-
-| Model | Buy if you… |
-| --- | --- |
-| **GE Profile Opal 2.0 Ultra** | Want chewable nugget ice, will use a side tank, and accept filter + premium price |
-| **Frigidaire EFIC117** | Need a proven portable bullet maker for everyday summer drinks |
-| **Igloo ICEB26** | Want the cheapest compact trial unit with a self-clean cycle |
-| **h Ome Labs portable** | Host often and want bullet ice size options in the mid-budget tier |
-| **Silonn self-cleaning** | Care most about an explicit clean cycle at a value price |
-
-### Who should skip
-
-| Model | Skip if you… |
-| --- | --- |
-| **Opal 2.0 Ultra** | Only need hard bullet ice or refuse filter/descaling spend |
-| **Frigidaire EFIC117** | Require soft nugget texture for sodas |
-| **Igloo ICEB26** | Need premium quiet build and long brand-parts familiarity |
-| **h Ome Labs portable** | Want a single unambiguous OEM SKU without listing sprawl |
-| **Silonn self-cleaning** | Prefer Frigidaire/GE support channels over value-brand retail |
-
-**Judged by real purchase criteria**, most summer apartments should pick a **bullet portable in the Frigidaire / Igloo / hOmeLabs class** unless chewable ice is the entire point — in which case the **Opal 2.0 Ultra** earns its counter space. Count **electricity for hot months, descaling supplies, and any filters**, not just lbs/day on the box, and confirm tank lifts and rear clearance fit your galley before heat-season return windows close.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Cuckoo portable ice maker (₩119,860) | Weekend home cafés and camping on a budget | Buyers who need high output and self-cleaning for sure |
+| Duplex DP-IM1200 (₩129,000) | One- or two-person homes wanting 12kg output and self-cleaning near ₩130,000 | Direct-water plumbing is a must, or a large family needs high output |
+| Shinil SIM-R120BH (₩188,000) | Buyers wanting three-level ice size, stainless finish, and Korean service | A ₩120,000-class price is the priority, or output was not checked |
+| Airrex AJ-1717H (₩294,000) | Busy homes or small offices wanting 17kg output and direct-water option | Counter space is tight, or noise is a concern |
+| Magic Chef nugget 17kg (₩699,800) | Daily highball and cocktail makers with a ₩700,000 budget | General beverage use, or nugget ice is only occasional |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Countertop ice makers narrow down in the order **ice shape → daily output → tank or direct water**. For weekend home cafés, the Cuckoo portable; for roughly 12kg daily, the Duplex DP-IM1200; for adjustable ice size and stainless, the Shinil SIM-R120BH; for frequent guests, the Airrex AJ-1717H; for daily nugget ice, the Magic Chef nugget 17kg. AliExpress models are cheaper but consider power, warranty, and shipping — treat them as secondary. Prices are snapshots from 20 December 2026; recheck the final price and option on the listing page before checkout.

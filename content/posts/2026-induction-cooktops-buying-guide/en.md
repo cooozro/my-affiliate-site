@@ -1,8 +1,6 @@
 ---
-title: 'Portable vs Built-In Induction: Five Cooktops for Cooler Summer Kitchens'
-description: >-
-  Portable and built-in induction cooktops compared on watt zones, pan fit,
-  safety locks, and summer kitchen heat — public specs only.
+title: 'Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit'
+description: 'Checked 20 December 2026: Shinil and Happycall portable burners, Navien and Cuchen three-zone built-in cooktops, and four AliExpress accessories compared.'
 date: '2026-07-16'
 tags:
   - induction cooktop
@@ -15,12 +13,12 @@ topicId: induction-cooktops
 writingMode: stable
 draft: false
 noindex: false
-liveData: true
+liveData: false
 imageSearchKeywords:
   - induction cooktop kitchen
   - portable induction burner
   - modern kitchen stove
-updatedAt: '2026-08-26T14:14:08.696Z'
+updatedAt: '2026-12-20T11:41:17.000Z'
 coverImage: >-
   /images/posts/2026-induction-cooktops-buying-guide/induction-cooktop-kitchen-portable-induction-bur-cover.jpg
 coverImageAlt: induction cooktop kitchen in a home interior
@@ -30,219 +28,189 @@ coverImageProvider: pexels
 coverImageAssetId: 8093961
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8093961/pexels-photo-8093961.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+automationBuffer: true
 publishedAt: '2026-07-16T02:44:53.000Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on installation type (portable or built-in), wattage and electrical circuit, cookware compatibility, and kitchen size — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we compare induction cooktops using public watt ratings, pan-compatibility notes, and safety documentation — not seller slogans. In {{today}} heat waves when the kitchen already shares air with a running AC, **precise power delivery, residual heat, and circuit limits** matter more than a “restaurant grade” badge.
+## Portable vs built-in induction cooktops: wattage, circuits, and pan fit
 
-## Introduction: why induction matters in a sealed summer kitchen
+Induction heats the base of a pot directly with a magnetic field instead of a flame, so it warms the surrounding air less than gas and adjusts heat quickly. In a small studio kitchen or a winter home where windows stay shut, it also helps cut odors and smoke. Choosing by a "high power" phrase in the spec sheet, however, is an easy way to go wrong. First confirm **whether it is a portable one- or two-burner unit or a built-in three-burner cooktop**, **whether a 2,000W load can share the circuit with other appliances**, and **whether the base of your cookware is magnetic**.
 
-Last Saturday I boiled pasta on gas and, after the burner clicked off, **kitchen heat still reached the sofa**. AC was already running, yet residual range heat kept fighting the cool air. From the public spec sheet: in summer, ask whether the cooktop **heats the pan, not the room**.
+This guide compares three portable induction cooktops sold on Coupang on 20 December 2026 (Shinil two-burner, Shinil one-burner, and Happycall one-burner) with two built-in three-burner models (Navien Magic and Cuchen), and reviews a portable cooker, a silicone protector mat, and a frying pan found on AliExpress the same day. Prices are snapshots from that date and can differ by option and installation cost.
 
-Gas and coil ranges dump heat into the room long after the burner clicks off. Induction couples energy into the pan, so the glass stays cooler and summer AC fights less kitchen load. Renters often start with a **portable single burner**; renovators choose **30-inch built-ins** with multiple zones. Marketing loves a “restaurant grade” badge, but that claim means little if a 15 A circuit or magnetic pans do not match the home.
+1. **Decide portable or built-in first.** Rented studios and secondary kitchens suit portable units; new or renovated kitchens suit built-in three-burner cooktops, which need a cut-out and delivery installation.
+2. **Read wattage together with circuit capacity.** A 2,000W unit draws about 9.1A at 220V. Sharing a 16A circuit with another high-wattage appliance can trip the breaker.
+3. **Check the cookware base.** Induction responds only to magnetic bases (cast iron, magnetic stainless steel, and similar). Aluminium, copper, glass, and ceramic pots will not work unless explicitly marked induction-compatible.
+4. **Fit your largest and smallest pots.** On a one-burner portable, a pot much smaller or larger than the coil can trigger overheat protection or weaken output.
+5. **Check installation, wiring, and warranty.** Built-in three-burner models need delivery install and existing counter cut-out dimensions; portable units need plug and outlet ratings checked.
 
-This guide ranks **five 2026 induction options** spanning portable and built-in. Dollar prices convert at ~{{usd_krw_rate}} KRW (example ~{{krw:99}}). Specs below come from manufacturer sheets unless noted. Small tip: stick a fridge magnet on the pan base before checkout — if it fails, most pure aluminum and copper stacks need an induction plate.
+## Five induction cooktops side by side (Coupang, 20 December 2026)
 
-**Cross-checked takeaway:** Best portable value → **Duxtop 9600LS**; travel / dorm second burner → **Empava EMPV-IDC12**; mid built-in balance → **GE PHP9030SJSS**; smart zone flexibility → **Samsung NZ30K7880UG**; premium quiet / bridge zone → **Bosch NITP669SUC**.
+| Model | Coupang price | Type | Features shown in the listing title | Best suited to |
+| --- | --- | --- | --- | --- |
+| Shinil SHL-DB228BK | ₩127,900 | Portable 2-burner, free-standing | Premium two-burner, black | Small kitchens cooking two dishes at once |
+| Shinil SHL-M2000WT | ₩62,900 | Portable 1-burner, free-standing | Premium one-burner, white | First induction cooker for a studio |
+| Happycall slim 1-burner | ₩54,900 | Portable 1-burner | Slim, low-noise, high-power | Narrow counters and easy storage |
+| Navien Magic ERI-3603AF | ₩295,000 | Built-in 3-burner | Magic induction, three zones | Kitchen renovations and new apartments |
+| Cuchen IH BLACK 3400 | ₩265,050 | Built-in 3-burner, delivery install | IH BLACK 3400, three zones | Value replacement of a built-in three-burner cooktop |
 
----
+Prices are Coupang listings from 20 December 2026 and vary by option, coupon, and installation. For models whose listing title does not state wattage directly, each product section explains where to check it.
 
-## How these figures were sourced
+## Five induction cooktops actually on sale on Coupang
 
-Editorial cross-check of OEM watt tables, cookware compatibility guides, and listed MSRP. No proprietary seller APIs.
+### 1. Shinil Premium Induction Cooktop 2-burner SHL-DB228BK — ₩127,900
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Power (W) | Nameplate / OEM sheet | Circuit and boil speed |
-| Zones | Spec diagrams | Family vs solo cooking |
-| Safety | Lock / auto-off manuals | Kids and rentals |
-| Price | OEM and major retailers | Budget band |
-| Reviews | Public platforms | Fan noise, pan detect errors |
+![Shinil Premium Induction Cooktop 2-burner SHL-DB228BK (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/NbX_7ZOe_EdLSKQsNd2uESlOYjRoNYydF-ZORIizluUutt3hkMNTvb9NDzaG1umCC0UM4RFabP2haOmA0NmfOWuDjcqmnKE_iZldW23CL_RZdJm8gEHMGC4G0tG9vTCmbw1MxUKhIz69nMLaD81POm0GjgrfcDK6YniMvn9MVgBFaEHHKLhdrKDEFNx26syV0GIL22cRbbCJ00ZPJkNQc5OzGuBqKigyD1lWH2POUYGuYSerYCDqzTj5bkaeJJv9fPV7y85JAExR2zGtqG4HMdFE_GwghJzLMOzp1-_Xmuyut-wZVb-PSiOGj2zHDIxd51tqKjVXU6ZntrpBYMiKa-la51dLaISTknJD8iArpU5Zvf_V5gfxRCzcGU3IDYVyOnpyOz-r4SBewqOA726JPnQGjSkOR9jY3qe33EUunfpVxHIJEGM5Lp2Yhhj2RyK65BpZJ9EiW_FACqSl5ZNzfOniO6qeovOzosJomMBGuO2FoQ_MB91cnS0Hdm2Bno1bRc2AW1Q1u7n2cNRYLP4ncuCTQHIuUZ4X)
 
----
+The Coupang listing names the Shinil Premium Induction Cooktop two-burner, free-standing, model SHL-DB228BK — a portable two-burner unit. It needs a wider counter than a single burner, but you can keep soup and a pan going at the same time, which is useful in a one- or two-person kitchen. It carries a Rocket Delivery label and at ₩127,900 is the priciest portable model here. Running both burners at full power draws a lot, so avoid sharing the circuit with a microwave, air fryer, or electric kettle. Check the exact wattage per zone, cord length, and stability of the free-standing base on the listing page.
 
-## TOP 5 comparison table
+**Strengths:** Two zones let you cook a side dish and soup simultaneously, saving time. Being free-standing, it needs no cut-out and moves with you when you relocate.
 
-| Rank | Model | Form | Price (USD) | Peak power | Zones | Summer note |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Duxtop 9600LS** | Portable | about $99 | 1,800 W | 1 | Lowest heat spill for renters |
-| 2 | **Empava EMPV-IDC12** | Portable | about $79 | 1,800 W | 1 | Compact second burner |
-| 3 | **GE PHP9030SJSS** | Built-in 30" | about $1,299 | Multi-zone | 4+ | Mid-kitchen remodel |
-| 4 | **Samsung NZ30K7880UG** | Built-in 30" | about $1,499 | Multi-zone | 4 | Flex zones + Wi-Fi |
-| 5 | **Bosch NITP669SUC** | Built-in 30" | about $2,199 | Multi-zone | 5 | Quietest premium cook |
+**Limits:** It takes up more counter depth than a single burner, and using both zones at once can conflict with other appliances on the same circuit. The title does not state per-zone wattage, so check the rated power on the detail page.
 
----
+**Recommended scenario:** A one- or two-person or officetel kitchen with a counter at least 60 cm wide that needs to cook two dishes at once.
 
-## 1. Duxtop 9600LS
+<p><a href="https://link.coupang.com/a/jDtjldxj52" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shinil SHL-DB228BK price on Coupang →</strong></a></p>
 
-**Strengths:** 1,800 W portable on a standard 15 A circuit in most US kitchens; 20 power levels; sensor cookware detect; light enough to store after dinner so the counter stays clear for AC airflow.
+### 2. Shinil Premium Induction Cooktop 1-burner SHL-M2000WT — ₩62,900
 
-**Weaknesses:** Single zone — no simultaneous pasta and sauce; coil whine audible on high; requires magnetic-base pans (cast iron, many stainless stacks).
+![Shinil Premium Induction Cooktop 1-burner SHL-M2000WT in white (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/cMl7gQZonZz3Xf8ecEFMNE9oOiLz4C54cwp80FDPvFTQD1ICuQgC02sfsd0oy8QSbjOUkeZvKNCnx9EfXprxDkd7y1GA0ZDn3MDnYyYU16cFmWBLwCwFXVQso7QaCTVRKNjAaKA4Awux7oyIxD5OA9_2V0vXe-N3KO8FC5BC5Vf9HOlvVE2ikYsKMpQbN6SlhBY6z-lZE_gZTMxZdNXQwzbx9aFBb4b4hKqrhrQ3lHg5md3YSxMoBKBwF77V0t0VxZbnZqSK5DEdaYuyReiiJuN6LAkWlVNPIjw6lEDF2g-av1gQw5q-WP4WjCLEZQvTsQM8YTn-TLa7Rk5iexpJEhimAi683SWGYBETI4KvU9zqa7iG5P628bqd3THbHORvNVtRNCPJwKgfh5RvmywB0ZuLUIIXtiSRxuhDIrN4XVLuCUPwJjDWIiB16Oh6J3kLp66kchU05SGc7FrXoJDQXLnUPwyxKgEVaJFBM1emr81bKgfjalhmdWYzxCxpO2RMJF8yS8rnXHzZZcGsJ3DECscleTJhxIk=)
 
-**Editorial read:** 1,800 W at ~{{krw:99}} on a 15 A circuit cuts **residual heat and AC load** versus gas, and storing the unit after dinner returns counter space to airflow. One zone adds **5–10 minutes** when pasta and sauce must boil in sequence.
+The Coupang listing names the Shinil Premium Induction Cooktop one-burner, free-standing, model SHL-M2000WT, white. The model code includes M2000, but the exact rated power should be confirmed in the detail table on the listing page. At ₩62,900 with a Rocket Delivery label, it fits a studio using its first induction cooker or a kitchen replacing a gas range and keeping just one zone. A single-burner unit holds one pot, so move to a two-burner model if you need soup and a side dish at once.
 
-**A limitation listed in official docs:** Incompatible pans force **induction plates or cookware swaps** that can exceed the burner price; high-watt whine competes with conversation in studio layouts.
+**Strengths:** A reasonable price among single-burner units, and the white finish sits lightly in a small kitchen. Free-standing, so no installation work is needed.
 
-**Analysis takeaway:** Closer to **boiling water without heating the whole studio** the way a coil hot plate does on a 95°F afternoon.
+**Limits:** Only one dish at a time, and a pot much larger or smaller than the coil can lose power. Check rated wattage and cord length on the listing page.
 
-**Verdict:** Default **renter portable** when you need one reliable induction burner under about $100.
+**Recommended scenario:** A studio cooking simple soups, stir-fries, and noodles without any installation.
 
----
+<p><a href="https://link.coupang.com/a/jDtjliJf6y" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shinil SHL-M2000WT price on Coupang →</strong></a></p>
 
-## 2. Empava EMPV-IDC12
+### 3. Happycall slim, low-noise, high-power induction 1-burner — ₩54,900
 
-**Strengths:** Lower street price, 1,800 W class, slim footprint for dorms and travel kitchens, child lock on many firmware revisions, easy wipe glass.
+![Happycall slim, low-noise, high-power induction 1-burner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/3XiBeEgscXGeOEih3TXTCnipMvjB_PKPKcfl-S2KzkZ5f1CgF_AyB9wypWmjx18GMwQ66gpQN7UvWoY5gKK3yZRqrMJYSvfEcAK5-xt7QisBwe8kWLTHPORxkrmjt7VQBgzDXhXuBVAUotdEtae4sM8LMONlEbUrzI_-hwApIs9RC0SAYhUi2PiIQ_ybdDV4Zk-KCmHiyQqInT1pCO-QoGIb4pcS8I9EY_3SsXWaaL-juQCUxJcrvMdTrnv_-gc7ro_280vrV9mB8c4bBGbRfYVoibdN_yUk0KQmhI8zIPJR5ob0i4gsF_d9E8Y3bKCIBz0DLCleAMTpVvdvCX99r450NpCoVa1h5TND0HFJrX2rgPGHFg_ll54bjamILZ5mtR4qKziPlvmoxtC4tTHaWPVEJSVyyVqFGceMm-hWFj8yGJ-FNB60-UNZTKsxT7lcce8i_boLE3DMJlQwuKe-hXwejwgtQsLPL_fJD5CUDn9xIZocxiFJQIguy0Wh8hp3JaAA6qHyaSLII2eO7MRQS9Xc8g==)
 
-**Weaknesses:** Build feel is lighter than Duxtop; fewer fine power steps on some revisions; not a full range replacement.
+The Coupang listing names the Happycall Induction Cooktop, slim, low-noise, high-power, single burner. At ₩54,900 it is the cheapest of the five models here, with a Rocket Delivery label. Being slim, it slides into a narrow gap for storage and is easy to move off the counter when not in use. "High power" is a seller phrase, so confirm the exact wattage and fan noise on the listing page. Check first that your cookware base is magnetic and induction-ready.
 
-**Editorial read:** ~{{krw:79}} and a slim footprint fit **sub-30 cm counters** in dorms and travel kitchens—a spare burner shortens main-range runtime and **summer heat exposure**. Coarser power steps mean more trial time for simmer and fry temps.
+**Strengths:** Lowest price and a slim body that also works as a secondary or camping cooker. Claims low noise for tight spaces.
 
-**A limitation listed in official docs:** Lighter chassis draws more **glass-top crack reports** than Duxtop in public reviews when moved or stored often.
+**Limits:** A single burner means no simultaneous cooking, and the title does not give a specific wattage for "high power." Slim models may wobble with a large pot.
 
-**Analysis takeaway:** Sensible as a **weekend cabin or spare burner** when the main electric range is already warming the open plan.
+**Recommended scenario:** A household adding a secondary induction cooker in the ₩50,000 range or wanting a storage-friendly single burner in a small studio.
 
-**Verdict:** Best **budget second portable** for temporary summer setups.
+<p><a href="https://link.coupang.com/a/jDtjlmOe6e" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Happycall slim induction price on Coupang →</strong></a></p>
 
----
+### 4. Navien Magic Induction 3-burner ERI-3603AF (built-in) — ₩295,000
 
-## 3. GE PHP9030SJSS
+![Navien Magic Induction 3-burner ERI-3603AF built-in (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/4DCEEyXTEqhk21GP4FHE5CaW5kiN4ZG-jun3hplS2qi0IU-inlJPZoOuk7zyS0KkSX_PxAkQspWY8oz1TcMAqlxzYrtk6GDmjXhnYG0WJ3Bhha89l-qgW1hckfjxZF9lFd7UdWqTC2GIJ8RgNZDVoqvBv4v_xYcJCzs1G2k-ljNxwi7gRpgglxqyvVecKPlUPy_noc_H8aS7KwX1aqi9OjfSKSlvtK3ealMflhXQNfzWGCy-JSX2APKL0PQ9-h8h0kbIhnJ-JUQxfFN8pq_K63Ck302FAzyjwYM2LA_UjowlXgX12285UX2xTcSxFk6f56YSfeh2ebvOBBICv4YesG3Ycp_ir2jaI-8jPr7NOHokIDtfN3fvbQmdGIVsmMYPfpCgbVE3sAXBP6tViTQNgzBqMLr9mF5Ja-_KWnyts87phYx9Dh2kt6iCqFHEhFVwWh1ZRVdJZTZcagKYR6tzk5Hvtct3Egtka_gForqvHKyN_EsCbLtYgW-P44NpURYliaCx0qE31g==)
 
-**Strengths:** Full 30-inch built-in footprint with multiple elements; syncs with common GE kitchen aesthetics; power-boil zones for pasta water; residual heat indicators reduce burn risk after kids’ snack cooking.
+The Coupang listing names the Navien Magic Induction three-burner, model ERI-3603AF, built-in. At ₩295,000 with a Rocket Delivery label, it suits a kitchen replacing an old gas range or highlight cooktop with a three-zone induction top. Built-in means cutting an opening in the counter to recess the unit, so the existing cut-out dimensions (width and depth) must match the model, and the delivery installer handles wiring and fixing. Running three zones at once raises peak power, so check the dedicated circuit (usually 16A or more) and breaker capacity in advance, and ask the service center about installation cost and cut-out compatibility.
 
-**Weaknesses:** Needs a dedicated range circuit and cutout — not renter-friendly; higher install cost than any portable; induction learning curve for first-time magnetic pans.
+**Strengths:** Three zones cook soup, side dishes, and grilled meat at once, and the flat surface is easy to wipe down. Around ₩300,000 is a modest price.
 
-**Editorial read:** A 30-inch multi-zone top boils pasta and sauce **at once**, saving time versus a single portable and easing nightly **AC vs residual heat** fights after gas replacement. Budget **$350–700+ install** and amortize over five-plus years of ownership.
+**Limits:** Installation can be delayed if cut-out size, circuit, or delivery schedule are not checked, and installation cost may be extra. The title does not state per-zone wattage; check the rated power on the detail page.
 
-**A limitation listed in official docs:** Renters rarely recover install cost; missing magnetic pans trigger a **full cookware swap** before first use.
+**Recommended scenario:** A kitchen renovation or old-range replacement bringing in a built-in three-burner induction cooktop around ₩300,000.
 
-**Analysis takeaway:** Fits remodelers who want to **replace gas before summer** so AC is not fighting open-flame kitchen heat nightly.
+<p><a href="https://link.coupang.com/a/jDtjlswgvc" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Navien Magic ERI-3603AF price on Coupang →</strong></a></p>
 
-**Verdict:** Sensible **mid-tier built-in** for renovations already opening the counter.
+### 5. Cuchen IH BLACK 3400 3-burner induction (delivery install) — ₩265,050
 
----
+![Cuchen IH BLACK 3400 3-burner induction with delivery install (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/H3QRGTtlvTBz5nXoH_6iM8c_RcIXjPwgLelT4n7mN8C0dAjqrDWa9cbrNZ8yyNs9v-ADEpFQssLxSLxc9bCIguDv8y4B4YzGNAdijdEzkVx3o89_dEEtkWZbSiXssz5dD7VrF1chFmKRYhZB1MhbsktGeYLLF_BHzDayzb7NyVrFKW7HPZC_VTBI3SfdvH_lTQU1MXXHnf0F3PwY8xXwSeMDahpNJ7cbU0b4Ydwpxksg3Og1LXzetjfajduMvvsdzLpZLCzaFaJ7FCxIxtp8zueCrReELX3uPvZq4CEBwWCmTmh7s-lgPSQm2TKHhTZeGQhkutoTOXl8Q1xdhbK19riAMwC0X4_DoF7fYQSmVxE-tltSW0g1pybaCOytAgqcm59MLevcOY_C1pF9vlhc5kGTBipg1aRo7HWKuCM_ixeDaeBXUOmJEXxDyZerb3uOEfFJ4mg6UJJiPW9AUVludsmLRFXkdspoqxvVncIqjmMr77oxEk5hn_4jk-r2uQdrPOEW51gmbe3HHorRWPvimAUA)
 
-## 4. Samsung NZ30K7880UG
+The Coupang listing names the Cuchen IH BLACK 3400 three-burner induction cooktop with delivery installation — a built-in model. The model name includes 3400, which typically relates to total or maximum output, so confirm per-zone wattage on the listing page. At ₩265,050 it is the cheapest built-in three-burner here, with Rocket Delivery and free-shipping labels. It fits homes replacing an existing Cuchen range or entering built-in induction on a value budget. Note that Cuchen IH BLACK 3400 search results show different price bands by option (around ₩265,050 to ₩340,000 on the check date), so confirm the exact model name and price of the selected option before checkout, and ask about installation cost and cut-out dimensions too.
 
-**Strengths:** Flexible zones for odd pan shapes; Wi-Fi monitoring on supported firmware; strong mid-to-high power elements for wok-style and stockpot summer meal prep; fingerprint-resistant glass options on the line.
+**Strengths:** Lowest price among brand built-in three-burner models, with delivery installation and free shipping shown. A black glass surface keeps the kitchen looking tidy.
 
-**Weaknesses:** Premium price vs GE; app features are optional for most cooks; complex UI can slow a babysitter making boxed mac.
+**Limits:** Model name and price vary by option, and installation cost, dedicated circuit, and cut-out fit need checking. Using three zones at once draws high current, so avoid sharing a circuit with other large appliances.
 
-**Editorial read:** Flex zones fit odd pans and woks **without adapters**, and Wi-Fi monitoring trims check time during **two-zone school-break meal prep**. The ~{{krw:1499}} tier runs roughly **$150 more than GE** for smart flexibility.
+**Recommended scenario:** Replacing an existing range with a built-in three-burner induction cooktop around ₩300,000 with delivery installation.
 
-**A limitation listed in official docs:** Families new to flex UI need **2–3 weeks of setup and teaching**; a busy panel raises mistake risk on simple meals.
+<p><a href="https://link.coupang.com/a/jDtjlwP2Wq" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cuchen IH BLACK 3400 price on Coupang →</strong></a></p>
 
-**Analysis takeaway:** Helps when you **batch-cook school-break lunches** on two zones without reheating the whole range deck.
+## Four induction accessories on AliExpress (20 December 2026)
 
-**Verdict:** Best **smart / flex-zone built-in** when the remodel budget already clears $1,400.
+### 1. Xiaomi Mijia smart ultra-slim induction cooker (2100W, app control, 99 levels) — $84.84
 
----
+![Xiaomi Mijia smart ultra-slim induction cooker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbb0a9d77a6604270a21b67353cbc2b0fS.jpg)
 
-## 5. Bosch NITP669SUC
+The listing describes a Xiaomi Mijia smart ultra-slim induction cooker with app control, 99 power levels, 2100W, and a 23 mm body. It was $84.84 with 23 recent orders. The 23 mm body is easy to store, and app control handles power and timer. Check on the listing that it works with Korean 220V/60Hz and check the plug type (Chinese standard or not); there is no Korean brand warranty. If smart features are not needed, a Korean-brand one-burner on Coupang is the simpler choice.
 
-**Strengths:** Among the quieter induction fans in premium 30-inch class; bridge elements for griddles; precise low simmer for sauces while AC keeps the room cool; strong brand service network.
+### 2. PESKOE 5000W concave induction cooker — $43.78
 
-**Weaknesses:** Highest MSRP here; overkill for singles who only boil water; installation still needs pro electrical work.
+![PESKOE 5000W concave induction cooker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5a36503082ea424fb1ac837efc5c8478o.png)
 
-**Editorial read:** Quiet fans and bridge elements keep cooking **below conversation level** in open plans, and precise simmer cuts sauce babysitting while AC runs. ~{{krw:2199}} plus pro install only pencils out over **five-plus years** of ownership.
+This PESKOE 5000W round (concave) induction cooker showed $43.78, 50% off an $87.57 list price. The title describes it for commercial and home hot-pot use. At 5000W it is a high load for a normal 16A household circuit even by itself; have an electrician check a dedicated circuit and breaker capacity first. For one- or two-person home cooking, a Coupang model around 2,000W is safer and comes with warranty support.
 
-**A limitation listed in official docs:** Boil-water-only singles pay **20×+ versus a ~{{krw:99}} portable**, and electrical work can slip **2–4 weeks** past move-in.
+### 3. Induction silicone protector mat (22 cm round, 4 pieces) — $3.27
 
-**Analysis takeaway:** Matches open plans where the cooktop sits near the sofa and you want **kitchen noise below conversation level**.
+![Induction silicone protector mat 22 cm round, 4 pieces (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S897c0cd06e3e439bb39d3d45bf33ae41e.jpg)
 
-**Verdict:** Premium **quiet built-in** when budget and remodel timing align.
+This silicone protector mat showed $3.27, 50% off a $6.54 list price, with 1,498 recent orders. It sits between the glass top and the pot to reduce scratches and stains, in a set of four 22 cm rounds. Useful if you worry about scratching the glass or pot marks. The mat's thickness can slow pot detection on some cooktops, so compare the usable thickness and your glass size on the listing page.
 
----
+### 4. LMETJMA stainless steel honeycomb frying pan (induction-compatible, with lid) — $17.84
 
-## Scenario matrix
+![LMETJMA stainless steel honeycomb frying pan (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S582dcbe800cc459ea80c2768c1930843Z.jpg)
 
-| Use case | First pick | Second pick |
-| --- | --- | --- |
-| Rental studio, one burner | Duxtop 9600LS | Empava EMPV-IDC12 |
-| Dorm / travel spare | Empava EMPV-IDC12 | Duxtop 9600LS |
-| Mid remodel, 30" cutout | GE PHP9030SJSS | Samsung NZ30K7880UG |
-| Flex pans + app monitoring | Samsung NZ30K7880UG | Bosch NITP669SUC |
-| Quiet open-plan kitchen | Bosch NITP669SUC | GE PHP9030SJSS |
-| Cut summer kitchen heat vs gas | Any induction here | Prefer built-in if staying 5+ years |
+This frying pan showed $17.84, 59% off a $43.73 list price, with 724 recent orders. The title lists a stainless steel honeycomb coating and compatibility with induction, ceramic, electric, and gas. It is a low-cost first pan when moving to induction makes your aluminium pans unusable. Honeycomb coating quality varies by brand, so check the coating condition and handle fixing after delivery rather than trusting the seller's claim alone.
 
----
+<p><a href="https://s.click.aliexpress.com/e/_c45nH4hJ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Xiaomi Mijia induction price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4cS5J93" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current PESKOE induction price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3TmhgoH" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current induction protector mat price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4lKWAoV" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LMETJMA frying pan price on AliExpress →</strong></a></p>
+
+## Picking by kitchen situation
+
+**Studio with a narrow counter:** Happycall slim 1-burner (₩54,900) or Shinil SHL-M2000WT (₩62,900). No installation; store it when not in use.
+
+**One- or two-person household cooking at once:** Shinil SHL-DB228BK 2-burner (₩127,900). Soup and a side dish at the same time, but check counter width and other appliances on the circuit.
+
+**New or renovated kitchen:** Navien Magic ERI-3603AF (₩295,000) or Cuchen IH BLACK 3400 (₩265,050). Confirm delivery install, cut-out size, and a dedicated circuit first.
+
+**Secondary or portable:** The AliExpress Xiaomi Mijia 2100W slim cooker ($84.84) if you want app control; if Korean service matters, choose a Korean-brand one-burner on Coupang.
+
+## Five checks before you buy
+
+1. **Check outlet and breaker capacity.** A 2,000W unit draws about 9.1A at 220V. Do not run it on the same 16A circuit as an air fryer, microwave, or electric kettle.
+2. **Check whether the cookware base is magnetic.** Test with a magnet that sticks to the base, or read the induction compatibility note on the listing.
+3. **For built-in, ask about cut-out size and installation cost.** The old counter opening must be removed and each model has its own cut-out dimensions.
+4. **Check rated power.** If the title has no wattage, read the rated power and electrical rating on the detail page.
+5. **Check warranty and service channel.** Korean brands are easier to service; overseas purchases may have no free warranty.
 
 ## FAQ
 
-### Will induction lower my AC bill in July?
+### Does induction raise winter electricity bills more than gas?
 
-It reduces **kitchen radiant and residual heat** versus gas or coil, so the AC often short-cycles less after cooking. It does not replace room cooling — pair with exhaust or a short fan burst when boiling pasta.
+Induction makes heat with electricity, so long cooking sessions can raise the power bill. It warms the surrounding air less than gas and heats pots efficiently, which helps a winter kitchen where ventilation is limited. To compare monthly use, multiply each appliance's rated wattage by daily hours to estimate kWh.
 
-### Do I need all-new cookware?
+### Can I keep using my existing frying pans?
 
-You need **magnetic bases**. A fridge-magnet stick test works for many stainless and cast-iron pans; pure aluminum and copper usually fail unless they have an induction plate.
+The base must be magnetic for induction to work. Some stainless steel is only weakly magnetic, and aluminium, copper, glass, and ceramic will not work unless made with an induction base. Test with a magnet and read the induction compatibility note on the listing.
 
-### Can two portable 1,800 W units share one kitchen circuit?
+### Can I plug two portable 2,000W units into the same circuit?
 
-Often no — two high draws can trip a 15–20 A shared circuit. Use separate circuits or stagger boils; built-ins are designed for dedicated range wiring.
+Not recommended. Running both at full power draws over 18A and can trip a 16A breaker, and multi-taps risk overheating. Plug a portable induction cooker directly into a wall outlet and secure a dedicated circuit if you use multiple zones at once.
 
----
+### Can I install a built-in induction cooktop myself?
+
+It needs electrical wiring and counter fixing, so delivery installation is generally recommended. Three-zone built-in units in particular draw high power, so check a dedicated circuit and grounding. If the existing cut-out differs from the new model, extra work may be required — ask before ordering.
 
 ## Related guides
 
-- [Countertop Ice Makers for Small Kitchens: Nugget vs Bullet, Output, and 3-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — Summer apartment ice makers compared — nugget vs bullet ice, lbs per day, tank vs continu…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — multi-burner household demand
-## Five checks before you buy
-
-1. Verify **magnetic pan** compatibility before returning the box.
-2. Confirm **circuit amperage** — portables on 15 A, built-ins on dedicated range circuits.
-3. Measure **cutout depth** for built-ins; do not force a 30" into a 24" slot.
-4. Prefer **child lock / auto-off** if kids cook snacks during school break.
-5. Plan **exhaust or short fan assist** even with induction — steam still raises humidity.
+- [Fuzzy Logic vs Induction: What Actually Changes Rice Cooker Results](/en/blog/2026-rice-cookers-explainer) — what IH heating changes in a rice cooker.
+- [Air Fryer Checklist: Capacity, Wattage, and Cleanup Before Summer Kitchen Heat](/en/blog/2026-air-fryers-checklist) — air fryer power limits to check before sharing a circuit with induction.
+- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — kitchen power and space checks that apply to water purifiers too.
+- [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — choosing another counter appliance for a small kitchen.
 
 ## Final Verdict
 
-After cross-checking the public specs, induction earns its place in heat-wave kitchens by **heating the pan, not the room**. Marketing “restaurant grade” badges fade next to **circuit limits, magnetic pans, and residual heat**. Renters should start with **Duxtop 9600LS**; remodelers mid-budget with **GE PHP9030SJSS**; premium quiet open plans with **Bosch NITP669SUC**. **On a cost-effectiveness basis,** this report would run the magnet test and confirm outlet or dedicated circuit first, then narrow the table.
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| Duxtop 9600LS | Rent and need one 1,800 W burner under about $100 |
-| Empava EMPV-IDC12 | Want the cheapest portable spare |
-| GE PHP9030SJSS | Remodel a 30" slot on a mid budget |
-| Samsung NZ30K7880UG | Want flex zones and smart monitoring |
-| Bosch NITP669SUC | Prioritize quiet premium cooking |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| Duxtop 9600LS | Need two pots at full power simultaneously |
-| Empava EMPV-IDC12 | Want denser power steps and heavier build |
-| GE PHP9030SJSS | Cannot open the counter or pull a range circuit |
-| Samsung NZ30K7880UG | Hate apps and want the lowest built-in price |
-| Bosch NITP669SUC | Budget caps under about $1,500 all-in |
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Shinil SHL-DB228BK (2-burner) | Households cooking soup and a side dish at once and wanting a portable unit that moves with them | Counters under 60 cm wide, or circuits already loaded with high-power appliances |
+| Shinil SHL-M2000WT (1-burner) | Studios wanting a first induction cooker with no installation | Cooking two dishes at once, or without checking exact wattage first |
+| Happycall slim 1-burner | Budgets around ₩50,000 and narrow storage space | Frequent large pots, or without confirming the high-power wattage |
+| Navien Magic ERI-3603AF (built-in 3-burner) | Kitchen renovations bringing in a three-burner built-in around ₩300,000 | Without checking cut-out size, dedicated circuit, and delivery install schedule |
+| Cuchen IH BLACK 3400 (built-in 3-burner) | Buyers wanting a brand built-in three-burner at the lowest price with delivery install | Without checking option-specific model names, price differences, and installation cost |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Induction narrows down in the order **installation type → circuit capacity → cookware fit**. For a studio, the Happycall slim 1-burner or Shinil SHL-M2000WT; for simultaneous cooking, the Shinil SHL-DB228BK 2-burner; for built-in three-burner, compare the Navien Magic ERI-3603AF and Cuchen IH BLACK 3400 on cut-out size and installation cost. AliExpress protector mats and pans work as cheap accessories, but a main induction cooktop is safer on Coupang where Korean power and warranty can be checked. Prices are snapshots from 20 December 2026 — recheck the final price and option on the listing page before checkout.

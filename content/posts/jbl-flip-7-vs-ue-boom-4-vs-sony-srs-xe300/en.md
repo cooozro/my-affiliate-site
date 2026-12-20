@@ -1,11 +1,6 @@
 ---
-title: >-
-  Portable Speaker Face-Off: JBL Flip 7, UE Boom 4, Sony SRS-XE300 Compared on
-  Sound, IP Rating & Battery
-description: >-
-  We compare JBL Flip 7, UE Boom 4, and Sony SRS-XE300 on sound quality, water
-  resistance, and battery life to help you pick the best portable speaker for
-  summer.
+title: 'JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: Which Portable Speaker Wins?'
+description: 'Checked 20 December 2026: JBL Flip 7, UE Boom 4, Sony SRS-XE300, JBL Charge 6 and Bose SoundLink Flex 2 compared on output, water resistance, battery and price.'
 date: '2026-08-17'
 tags:
   - portable bluetooth speakers
@@ -19,7 +14,7 @@ contentProfile: head-to-head
 topicId: bluetooth-speakers
 topicCluster: audio
 writingProvider: deepseek
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/press-cover-8aa5d58b1d.jpg
 coverImageAlt: JBL Flip 7 official press kit portable speaker photo
@@ -29,196 +24,182 @@ coverImageProvider: press-kit
 coverImageAssetId: 8aa5d58b1d
 coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
-updatedAt: '2026-08-26T14:14:08.819Z'
+updatedAt: '2026-12-20T11:41:17.000Z'
+automationBuffer: true
 publishedAt: '2026-08-17T03:04:42.008Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on output and tuning, water and dust ratings, battery life, weight, and price — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-Summer is here, and a portable Bluetooth speaker is the unofficial accessory for beach days, pool parties, and backyard hangs. This head-to-head compares three of the most popular mid-size portable speakers available in North America and Korea: the **JBL Flip 7**, **Ultimate Ears Boom 4**, and **Sony SRS-XE300**. Each retails in the $120–$180 range, so the decision often comes down to sound signature, durability, and how long the battery actually lasts when you’re away from an outlet.
+## JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: which portable speaker wins indoors and out?
 
-We based this comparison entirely on public manufacturer spec sheets, listed retail prices from major storefronts, and aggregated user reviews from public platforms. No proprietary seller data or hidden APIs were used. The goal is to help you understand which speaker matches your typical summer scenario—whether that’s lounging by the pool, camping, or just filling a small room with music.
+In winter people play more music indoors and hold year-end gatherings at home or outside. When choosing a portable Bluetooth speaker, the first split is not by brand but by **output (W), water rating, battery life, and weight**. This head-to-head puts the JBL Flip 7, Ultimate Ears Boom 4, and Sony SRS-XE300 sold on Coupang on 20 December 2026 at the center, then adds the JBL Charge 6 and Bose SoundLink Flex 2 that buyers also weigh in the same price band. We also added Flip 7 marketplace listings, a silicone case, and a budget 40W speaker found on AliExpress the same day as secondary options.
 
-**Editorial read:** These three models represent the sweet spot where portability meets loudness and battery endurance. None of them is a mini puck, and none is a heavy party box. If you need deeper bass or stereo pairing, the same brands offer larger siblings, but for most people, one of these three will be the right pick.
-
-## Introduction
-
-Choosing a portable speaker used to be simple: buy the one with the biggest battery number and the highest IP rating. But in 2026, nearly every speaker in this class is waterproof and lasts at least 12 hours. The real differences come down to **sound tuning, 360° dispersion, codec support, and the quality of the companion app**.
-
-We picked the JBL Flip 7, UE Boom 4, and Sony SRS-XE300 because they are direct competitors in the 2025–2026 portable speaker market. All three are cylindrical or near-cylindrical, weigh under 1.5 kg, and support Bluetooth 5.3 or later. They are also frequently discounted to similar price points, making the choice less about budget and more about preference.
-
-The table below summarizes the key specs.
-
-## How these figures were sourced
-
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do **not** use proprietary seller APIs or private seller databases.
-
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets | Quantitative comparison |
-| User rating | Public review platform averages | Quality signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Relative risk signal |
-
-We also considered long-term factors like battery degradation, the likelihood of firmware updates, and the cost of replacement accessories over three years. None of the manufacturers provided review units; all findings are based on publicly available information.
-
-## At-a-glance comparison table
-
-| Model | Output Power | Battery Life (advertised) | IP Rating | Weight | Bluetooth Codec | Approx. Price (USD) |
+| Model | Output (public spec) | Battery (public spec) | Water/dust | Weight | Codecs | Coupang price (20 Dec 2026) |
 | --- | --- | --- | --- | --- | --- | --- |
-| JBL Flip 7 | 20W RMS | 16 hours | IP67 | 0.64 kg | SBC, AAC | $129.95 ({{krw:129.95}}) |
-| UE Boom 4 | 18W RMS | 15 hours | IP67 | 0.76 kg | SBC, AAC | $149.99 ({{krw:149.99}}) |
-| Sony SRS-XE300 | 36W RMS | 24 hours | IP67 | 1.30 kg | SBC, AAC, LDAC | $179.99 ({{krw:179.99}}) |
+| JBL Flip 7 | 20W RMS | up to 16h | IP67 | about 0.64 kg | SBC, AAC | ₩149,900 |
+| UE Boom 4 | 18W RMS | up to 15h | IP67 | about 0.76 kg | SBC, AAC | ₩272,800 |
+| Sony SRS-XE300 | 36W RMS | up to 24h | IP67 | about 1.30 kg | SBC, AAC, LDAC | ₩175,890 |
+| JBL Charge 6 | check listing | up to 24h | IP68 | check listing | check listing | ₩199,000 |
+| Bose SoundLink Flex 2 | check listing | check listing | check listing | check listing | check listing | ₩179,000 |
 
-*Prices are manufacturer suggested retail prices as of {{today}}. Street prices may vary.*
+Output, battery, water rating, and weight for the first three come from manufacturer public specs and prior editorial research. For the Charge 6 and SoundLink Flex 2, the listing titles show only some figures, so unconfirmed values are left blank; check the listing page before buying. Prices are Coupang listings from 20 December 2026.
 
-## Models this report shortlists
+## 1. JBL Flip 7 — ₩149,900
 
-- **JBL Flip 7** — Recommended pick for balanced sound and best value
-- **UE Boom 4** — Recommended pick for 360° sound and bass presence
-- **Sony SRS-XE300** — Recommended pick for battery endurance and loudness
+![Samsung official partner JBL FLIP7 portable wireless Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0QRBPlYQJ5To4Whq0RVvpFL9NU1j-LqskjJZY24pugPPb9OtpwE15TV_MY12qEcx5-uB9xGDfokFuachYMJgQIomazK1d_RrlZXlcVo7n12TIu9YOf-oFEAurahoVvSa4iGHas9MNcolEAeIsfForh_iV1Mj6Xm-feOsqiSO_va1I5FyaCuTzHa5qVEowde8tiSgiNE8xSAGP0cnMMwqgkFC66OWJWbth9_-ZiHIOH90je2Rz83FKgQv2zc4VZDE0PMt6o8WRVwCDpsCELMlakOzk-WZN4cGws2x-kzZDjqIdV2ZkDAxg8WYa2j5_IlveHfyIVKLk6c-WQTjAKy_4bxG3miMw2k4kNmUuEHx6pLFBXM9ka6TLmTXb6DVp2JZDXNYlydDV-EDMD-rXDofTs7dNGBVs5IFkXohSN3EgaN1yL7tXfn8oIgmXuw5VjTGPUa6QrXJZsMYCIOCZrMqoi1VP5dUpXM1eSAInVhjw4OJf8quT8o7pFnHynM5ob1vQ1tC0rQlr_IM9fXc8ebDoLW_DCAxQwRU6Pk8b48H8HMQngObJq-peZ9iH3umsHWpZBX915h8f4JXXsl_BaYKc-cY3mEoR371eju3Gg==)
 
-Each model is evaluated in detail below.
+The Coupang listing names the Samsung official partner JBL FLIP7, a portable camping and picnic wireless Bluetooth speaker. The quoted price is ₩149,900, the lowest of the five here, with a free-shipping label. With 20W RMS output, IP67 water and dust protection, up to 16 hours of battery, and about 0.64 kg, it is a balanced speaker to carry in one hand indoors or out. Bass quantity is modest next to ₩50,000-class budget speakers, and treble-leaning tuning divides listeners. Battery drains faster at maximum volume, so look one tier up if you want loud outdoor parties.
 
-## 1. JBL Flip 7
+**Strengths:** Lightest and cheapest of the five, with IP67 protection and 16-hour battery balancing portability and durability. Domestic official distribution (Samsung official partner) gives a clear service channel.
 
-### Strengths
+**Limits:** 20W is not enough for loud outdoor listening in a wide space, and bass depth is shallower than higher models.
 
-- **Balanced, punchy sound** with a slight emphasis on upper bass that works well for pop, rock, and podcasts.
-- **IP67 dust and water resistance** — fully submersible in fresh water for 30 minutes at 1 meter depth. Survives sand, rain, and accidental drops in the pool.
-- **PartyBoost** pairing — connect multiple JBL PartyBoost-compatible speakers for stereo or amplified sound.
-- Lighter and more compact than the other two, making it the easiest to toss into a beach bag or backpack.
+**Recommended scenario:** Commutes, camping, bathrooms, and kitchens where you carry the speaker in a bag, with a budget near ₩150,000 and water resistance plus portability first.
 
-### Weaknesses
+<p><a href="https://link.coupang.com/a/jDtjZ912k0" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current JBL Flip 7 price on Coupang →</strong></a></p>
 
-- Battery life (16 hours) is good but not class-leading; at higher volume (80%+), real-world runtime often drops to 10–11 hours.
-- No LDAC or aptX support; audio over Bluetooth is limited to SBC and AAC, which may disappoint audiophiles with high-resolution files.
-- The charging port is USB-C, but the speaker does not include a power adapter in all regions — you’ll need your own USB-C charger.
+## 2. Ultimate Ears Boom 4 — ₩272,800
 
-**Analysis takeaway:** The Flip 7 continues JBL’s tradition of delivering a well-rounded speaker at a fair price. Its sound signature is the most neutral of the three, which means it handles vocals and acoustic tracks without sounding muddy. The lack of LDAC is not a dealbreaker for casual listening, and the IP67 rating is enough for any realistic outdoor use.
+![Ultimate Ears Boom 4 portable waterproof Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/IPGIBpPPzXLBERNGIK3mbOndLxWvt7f4kRN37RcGHF4ZkHLKzM0GjZD527HB54wy-wROFn-grpR53ywCR_rTNKq1o4y13x2yTZD-oN7LkbWmfVE5zuWwkpkgb4QUAhZFTYj7dbModMcZgLWmDEnjscGHthpS1kisGIJl-7Ub5dHb-cruE7XRDlWMnbnaAYOAcUbgGi9A0SzH7kJV93_ESy0z7uzWcOCXchmdDjtFQzbI3QE2EgJC8Ji1pxmfpH8oHH2kStts5A3nc-kp6Pp23bb4JEpiuu5X4cK82cf6DgB8r98Ps7MYa7Zf7L_8cld8zIIqec3_ZP48YCPtP2cnczs22w1BUVcx6uvRCZpVd0mvMTeM4HbhjLZ6npS065IGPEmn-QZEFd9ZkVnqItP0ZYdmaXOrH0y3cakklqlmMwzs3aApmC9LRs8qnlPuc4bLjZLzzojMCeOSbh6FPDpbB1vXKKi34DsIivxXupsNGWqQf54mSF44IulYXI0ECmOrheAYZzmSH1EAnefkOlFGfrLHMe_O1qjmLfFcEoAeu6naBXo=)
 
-**Verdict:** Best all-rounder for people who want a grab-and-go speaker that sounds good everywhere without breaking the bank.
+The Coupang listing names the Ultimate Ears Boom 4, a portable waterproof Bluetooth speaker with 360-degree immersive sound, outdoor floating design, 15-hour battery, 147-foot (about 45 m) range, black. The quoted price is ₩272,800, the highest of the five. 360-degree sound, a floating body, and long Bluetooth range are strengths outdoors, at pools, and on camping trips. At 18W RMS, however, output is half the Sony SRS-XE300's (36W) at a higher price — you are paying for 360-degree dispersion and floating. For directional indoor listening, value drops.
 
-## 2. UE Boom 4
+**Strengths:** 360-degree sound and floating design suit outdoor and waterside use, and the long range helps in large spaces. IP67 water/dust protection and 15-hour battery.
 
-### Strengths
+**Limits:** Highest price of the five and lower output than the Sony. Check the listing for domestic official service and warranty period.
 
-- **True 360° sound dispersion** — the cylindrical design projects audio evenly in all directions, so the sweet spot is larger when you place the speaker in the middle of a group.
-- **Deep, resonant bass** for its size, thanks to passive radiators at both ends. Hip-hop, EDM, and movie soundtracks benefit noticeably.
-- **Durable fabric mesh** and rubberized end caps withstand drops, bumps, and rough handling.
-- **Simple onboard controls** — large plus/minus buttons for volume and a dedicated magic button for one-touch playlists (requires app).
+**Recommended scenario:** Outdoor fans around pools, rivers, and campsites who want 360-degree sound.
 
-### Weaknesses
+<p><a href="https://link.coupang.com/a/jDtj0eEL5o" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current UE Boom 4 price on Coupang →</strong></a></p>
 
-- 15-hour battery life is the shortest of the trio, and at maximum volume, expect about 9 hours. Frequent recharging is necessary for all-day outings.
-- **No speakerphone function** — the Boom 4 does not include a microphone, so you cannot take calls or use voice assistants through it.
-- The companion app (UE | BOOM) has fewer EQ customization options than JBL or Sony apps; only a few presets are available.
+## 3. Sony SRS-XE300 — ₩175,890
 
-**Analysis takeaway:** The Boom 4’s main selling point is its omnidirectional sound. If you often place the speaker in the center of a picnic table or on the grass while friends sit around it, the Boom 4 delivers the most consistent listening experience. However, the lack of a mic and shorter battery life may frustrate users who want a speaker for calls or long camping trips.
+![Sony wireless speaker SRS-XE300 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/1zC7hVOTzNJ_w9bW17i-lt1BRfps0NKmjC0xpfHwAk2WqTBPoToAjkxl2_r6ORRn7BT8YaSNZFKM4u1Ba4UNTvh_Za8RN3G_WGYQwwGPfwWG-Abh-8G2QH5guT5apDbuE5YdkeZxX5yeJN1uijhwnfL7E45yUgpmdkFu1w_wwz_MuFIBiMWeBiOIBrG-W81mAgoljGzgVFMcuLJpcb-UJP6MBtaOThltUXjq0fNpGYd593kgGDQjMeLPgPotC3NjcpFMRQmbi51dL69oQQQgHCALPYujzCpmlJbID27Mi3yI4IDh8MORLdp8RRRclBRDfrH0g1BT8pUZ3RRKZUM4JY6_T8Xunl0APGxF_A01FktC8moXvjHkXxga3HX3E3f3KvdEYOzWy_1D_ZTKA-t2OmfTPJ0kpOItUQYR1DoM4Xspl8gNLcfRvpRX2mpALpym3cVOaauk0qMWKizVR5l2tO7pNqHEQI8VTlYzI1ehgde6Wx_9NzzQg0dLjbv48Xc33_zPQKwHOJ2Dr4m1XKZ4eTZInWVK6Qr2hlhXW4zw0lGYWaEx)
 
-**Verdict:** Ideal for social gatherings where everyone sits around the speaker, and bass is a priority.
+The Coupang listing names the Sony wireless speaker SRS-XE300, IP67 waterproof, wide listening area, hands-free calling, long 24 hours, SRS-XE300 BC black. The quoted price is ₩175,890 with a free-shipping label. It features 36W RMS output, 24-hour battery, IP67 rating, and LDAC codec support. Of the three core models, it has the highest output and longest battery, and its wide listening area (line sound) suits a group sitting around a living room or campsite. At about 1.30 kg, more than twice the Flip 7, it fits staying at home, in a car, or at a campsite rather than a daily bag.
 
-## 3. Sony SRS-XE300
+**Strengths:** 36W output and 24-hour battery make it the loudest and longest-running of the three core models. LDAC, IP67, and hands-free calling.
 
-### Strengths
+**Limits:** At 1.30 kg it is heavy and bulky for a bag. Even with IP67, avoid prolonged submersion; read the water conditions on the listing.
 
-- **Class-leading battery life** — up to 24 hours at moderate volume, and even at 70–80% volume, you can expect 16–18 hours. This is the speaker to bring on a weekend camping trip without a power bank.
-- **Loudest output** among the three (36W RMS), enough to fill a small backyard or a large room without distortion.
-- **LDAC codec support** for near-lossless Bluetooth streaming when paired with compatible Android devices.
-- **Built-in microphone** with echo cancellation for clear hands-free calls, plus support for Google Assistant and Alexa.
-- **IP67 rating** and saltwater resistance (though Sony recommends rinsing after exposure).
+**Recommended scenario:** Living room, balcony, or campsite listening for several people, where battery life and output come first.
 
-### Weaknesses
+<p><a href="https://link.coupang.com/a/jDtj0jAytg" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Sony SRS-XE300 price on Coupang →</strong></a></p>
 
-- Heaviest and bulkiest — at 1.30 kg and roughly twice the volume of the Flip 7, it is less convenient to carry in a backpack pocket.
-- Sound signature is bass-forward but can sound slightly boomy or less detailed in the midrange compared to the Flip 7.
-- The price is the highest of the trio; street discounts are common, but the MSRP places it near larger, more powerful party speakers.
+## 4. JBL Charge 6 — ₩199,000
 
-**Analysis takeaway:** Sony prioritized battery endurance and loudness with the SRS-XE300, and it shows. The LDAC support is a genuine advantage for Android users with high-resolution audio files. The extra weight is a trade-off many will accept for not having to recharge every night. However, if you value portability over battery, the other two are better choices.
+![Samsung official partner JBL CHARGE6 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0sA-DuLacb-kXrSD0kyN_yMvbMAtpp24e0sYESFFHkJaxXTiWS--1jn2sT571YUDgPUlDUOicP4vAPqe2H6hxZ67bnQA16pXLpLqaoJwr1UrjyLT7y1B6jWdkH02MRe3Ghpmq81MCHXCbWZFvGPHfsHpwYWldDbkvIypjLOENwubDvxhoXU8U_0HUfOWVVpDKBjDOihjb4amFRL2PkMy6OS7Qky-NzNPa9vLTQab7J-KcZ9m1T6HeXo5c1rk_tLWoDx6u2CKIph-L8uY4dwt4PtIZZGbm4S9k-gEnbhS5K406X-eMro2OVMjiH2EVUQhVXnkkKVl6q0SeTIjN6UKdF-Ydph4izdcw4krLhglhN9cxJ5ANREgW388eDPjcUqozr-Dk1aAriyf4Hwcj2f49FdTZzKs7b7uYIF6J93TlL0JSthmuqArpg8dXPCFbpq8Ysfo-ZoVGUln8OuN7KhghVdQ_bDvdvy0wc7Ozt6PxMutxiCIvuSfN6sbORydSVVNmhWRiEn-Me7jzSXCpmWLnRHhwS7gsfDmdBaQixftIjxjf9A=)
 
-**Verdict:** The go-to for long trips, outdoor work, or anyone who forgets to charge electronics often.
+The Coupang listing names the Samsung official partner JBL CHARGE6 with AI Sound Boost, 24-hour playback, power-bank function, Auracast, IP68 water and dust protection, hand strap, and outdoor/camping wireless speaker. The quoted price is ₩199,000 with a free-shipping label. It is a step above the Flip 7, and the title lists 24-hour playback, IP68, and a power-bank function to charge a phone. Auracast links multiple compatible speakers at once. Output and weight are not in the listing title, so check the detail page.
+
+**Strengths:** 24-hour playback, IP68, and power-bank function make it good for long outdoor use. Same JBL family as the Flip 7, so app and button controls are familiar.
+
+**Limits:** Larger and heavier than the Flip 7, and charging a phone drains the speaker battery faster. Confirm exact output and weight on the listing.
+
+**Recommended scenario:** Campers who want speaker and phone power bank in one and want IP68 protection.
+
+<p><a href="https://link.coupang.com/a/jDtj0oablY" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current JBL Charge 6 price on Coupang →</strong></a></p>
+
+## 5. Bose SoundLink Flex 2 — ₩179,000
+
+![Bose SoundLink Flex 2 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/NAQnmvSEtHxmQg-_NKIIcEFAwMWQ364rkJ7gMH-0jCta4QR9pznGaeC2tzkFeqs_DVS8vJPbMajUrpqVp9uRZoCS0zyoc99KXFfyaUky0pcU1DljhChceItOYuMLUhZsON5QiIg3M8_VW43y3J2UReboQRofZGu-G3-VJgtL7Gv3oT1rGivlIi5srR_gCq_n6ioUX5ID8EpKZXMcbUxPjD5noBbYe_f1LR7j6TncmJP0IFbILKGja3dD1o26uYf488f8S7AyhIsv-OYFNVZUriJST0Nj1LB4AC1LDqb8NvsljN2K1eT1ZwojdJ3E55K8jqxs0yQ6TtRNUjkS7w3dzFbaZbT08yNizu3fGAlM7LwUxdRq1RcRQTFdwOp2e1dG93my0j8TWwzNz0aCezbSZtoNX3VfigTr_3UiRQ2SgAHiYmXUU-5SViufxryc_Tv6bbLVRUDm2Uq4pRLqUUq1cwXyLBr8H3kYj4qhOxMMk1BXCz_yaT0UIuZ4mubXKxk33anc8Fed_B1epahKEtg9wdauki4QwQ==)
+
+The Coupang listing names the Bose SoundLink Flex 2, sandsto. The quoted price is ₩179,000. It is the second-generation model of Bose's portable line known for bass and natural voicing, but this listing title gives no output, battery, or water rating, so the table leaves them blank. Another colour (black) also showed ₩179,000 in search results, so compare colours. Before buying, check the water/dust rating and battery life on the listing, and prioritise IP rating for outdoor use.
+
+**Strengths:** Bose voicing and finish for around ₩180,000. Solid for indoor living-room or desk listening.
+
+**Limits:** With no water, battery, or output figures in the title, it is hard to call it an outdoor speaker, and it costs more than the Flip 7.
+
+**Recommended scenario:** Indoor listeners who value bass and tone and want a Bose portable speaker.
+
+<p><a href="https://link.coupang.com/a/jDtj0s8jIG" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Bose SoundLink Flex 2 price on Coupang →</strong></a></p>
+
+## Four secondary options on AliExpress (20 December 2026)
+
+### 1. JBL Flip 7 waterproof speaker listing (IP68 claim) — $42.13
+
+![JBL Flip 7 waterproof speaker marketplace listing (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5e53ac51e4924a5c86364580ee8b34ddV.jpg)
+
+This JBL Flip 7 listing showed $42.13, 52% off an $87.78 list price, with 361 recent orders. The title claims IP68 water and dust protection and sound boost. It is about a third of the Coupang official price (₩149,900), but this AliExpress listing may be a parallel import or stock clearance unit with no official warranty or service. Check authenticity and warranty on the listing; for a main speaker you keep for years, choose the official Coupang unit.
+
+### 2. JBL Flip 7 portable Bluetooth speaker listing (IP67 claim) — $38.21
+
+![JBL Flip 7 portable Bluetooth speaker listing (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S174f7d34869741c0a2f2c2d58a575e3eQ.jpg)
+
+This second Flip 7 listing showed $38.21, 52% off a $79.61 list price, with 117 recent orders. The title claims IP67 waterproof, while the Coupang official listing and manufacturer public spec are IP67, so the IP68 claim on the first listing differs. Do not take seller claims as identical to the genuine product; check the model name and warranty on the detail page and do not assume a cheap unit is the same as official stock.
+
+### 3. SIKAI silicone protective case for JBL Flip 7 (shock and scratch protection) — $6.14
+
+![SIKAI JBL Flip 7 silicone protective case (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbe428a3c255e43fd8b1757eabe272830c.jpg)
+
+This silicone case showed $6.14, 50% off a $12.29 list price, with 489 recent orders. The title lists JBL Flip 7 compatibility and shock, scratch, and drop protection. A useful accessory to reduce scratches on a table, in a car, or at a campsite if you bought the official Flip 7. A case can make buttons and the charging port slightly less convenient.
+
+### 4. Ortizan 40W Bluetooth speaker (30 hours, IP7 waterproof, Bluetooth 5.3) — $21.05
+
+![Ortizan 40W Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
+
+This budget speaker showed $21.05, 13% off a $24.39 list price, with 4,647 recent orders. The title claims 40W output, 30-hour playback, IP7 waterproofing, and Bluetooth 5.3. It is far cheaper than official Coupang speakers, but output and battery are seller claims, and sound and durability can differ from brand products. Unless it is a secondary, gift, or cheap test speaker, choose an official Coupang unit as the main speaker.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3aV2Ks5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Flip 7 listing 1 price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3HEYFZj" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Flip 7 listing 2 price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c45d7wxb" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current SIKAI case price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4D8MOhJ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Ortizan speaker price on AliExpress →</strong></a></p>
 
 ## Scenario winners
 
-| Scenario | Winner | Why |
+| Situation | Winner | Why |
 | --- | --- | --- |
-| Poolside or beach party | JBL Flip 7 | Lightest, fully waterproof, and easy to rinse off; sound is bright enough to cut through ambient noise. |
-| Group picnic or lawn hangout | UE Boom 4 | 360° sound and deep bass keep everyone happy, no matter where they sit. |
-| Weekend camping trip | Sony SRS-XE300 | 24-hour battery means no need to carry a backup speaker or power bank. |
-| Hands-free calls and voice control | Sony SRS-XE300 | Only model with a mic; echo cancellation works well for conference calls. |
-| Bass-heavy music (EDM, hip-hop) | UE Boom 4 | Passive radiators deliver punchy low end that the others can’t match at the same price. |
-| Background music while cooking or working | JBL Flip 7 | Neutral tuning doesn’t overpower conversations; compact footprint fits on a counter. |
+| Carrying daily for bathroom, kitchen, commute | JBL Flip 7 | 0.64 kg, 20W, IP67, 16 hours at ₩149,900 — the best balance |
+| 360-degree listening outdoors or by water | UE Boom 4 | 360-degree sound, floating body, 45 m range |
+| Several people listening loud in a living room or campsite | Sony SRS-XE300 | 36W, 24 hours, LDAC — highest output among the three core models |
+| Camping with a power bank built in | JBL Charge 6 | 24 hours, IP68, power bank, Auracast |
+| Indoor bass and tone | Bose SoundLink Flex 2 | Bose voicing and finish at ₩179,000 |
+
+## Pre-purchase checklist
+
+1. **Decide where you will use it most.** Bathroom, kitchen, or outdoors means IP67 or higher; an indoor living room means tone and output first.
+2. **Check weight and size.** Under 0.7 kg for a daily bag; 1.3 kg is fine if it stays home.
+3. **Consider battery life at high volume.** Public battery figures are usually at moderate volume; leave headroom for loud listening.
+4. **Check codecs and pairing features.** LDAC, Auracast, and TWS pairing differ by model.
+5. **Confirm official warranty.** Cheap AliExpress listings may be parallel or clearance stock; check domestic official distribution and service for your main speaker.
 
 ## FAQ
 
-### Q1: Which speaker has the best sound quality for outdoor use?
-The answer depends on what you value. The JBL Flip 7 offers the most balanced sound, making vocals and acoustic music clear even outdoors. The UE Boom 4 projects sound in all directions and has stronger bass, which is great for parties. The Sony SRS-XE300 is the loudest and can fill a larger area, but its bass-forward tuning may sound a bit boomy at close range. For general outdoor use, we lean toward the Flip 7 for clarity.
+### Which speaker has the best outdoor sound?
 
-### Q2: Can I pair two speakers for stereo sound?
-Yes, but the feature works differently across brands. JBL Flip 7 uses PartyBoost, which allows pairing multiple JBL PartyBoost speakers for stereo or party mode. UE Boom 4 uses PartyUp in the UE app to connect up to 150 Boom speakers (though that’s overkill for most). Sony SRS-XE300 supports Party Connect to pair with other compatible Sony speakers. None of these systems are cross-compatible, so you must stick with the same brand.
+For a group in an open outdoor space, the Sony SRS-XE300 with 36W output and 24-hour battery has the advantage. For 360-degree sound and a floating body, the UE Boom 4 fits; for portability, the JBL Flip 7. Sound depends on taste and placement, so listen in a store if you can.
 
-### Q3: Is IP67 waterproof enough for the pool?
-IP67 means the speaker can be submerged in fresh water up to 1 meter for 30 minutes. It will survive an accidental drop into the pool, but it is not designed for continuous underwater use. After exposure to pool water (chlorine) or salt water, rinse the speaker with fresh water and let it dry before charging. All three speakers in this comparison carry IP67, so they are equally protected.
+### Can I pair two speakers for stereo sound?
 
-### Q4: How long does the battery really last at high volume?
-Advertised battery life is measured at 50% volume. At 80–100% volume, expect roughly 60–70% of the claimed runtime. The JBL Flip 7 lasts about 10–11 hours, the UE Boom 4 about 9–10 hours, and the Sony SRS-XE300 about 16–18 hours. If you frequently play music at maximum volume, the Sony is the only one that will get you through a full day.
+Pairing features differ by model. JBL has Auracast or PartyBoost, and Sony has pairing with compatible models; check the listing for two-unit pairing. Also confirm whether you need two identical models or just the same brand family.
 
-### Q5: Are these speakers good for phone calls?
-Only the Sony SRS-XE300 has a built-in microphone, so it can be used as a speakerphone. The JBL Flip 7 and UE Boom 4 do not have microphones, meaning they cannot handle calls or voice assistants. If you want a portable speaker that doubles as a conference call device, go with the Sony.
+### Is IP67 enough for a swimming pool?
+
+IP67 means dust hardly enters and the device survives temporary immersion. It is enough for splashes or an accidental drop beside a pool, but avoid long submersion or repeated chlorine or saltwater exposure. Rinse with fresh water and dry fully after use.
+
+### How long does the battery really last at high volume?
+
+Public figures (16 or 24 hours) are usually at moderate volume. At maximum volume, battery life drops significantly. For all-day outdoor use, choose the JBL Charge 6 with its power-bank function or a model with extra capacity.
+
+### Are these speakers good for phone calls?
+
+The Sony SRS-XE300 lists hands-free calling in its title. Other models often have built-in microphones, but call quality and microphone performance vary; check the listing. If calls matter, compare microphone performance separately.
 
 ## Related guides
 
-- [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — We review the Sony SRS-XG500: 30-hour battery, IP66 build, karaoke input, and how it comp…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Budget Wireless Earbuds: Battery, Codec, and ANC Specs Compared Across Three Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — We compare real battery, codec, and ANC data across Soundcore, EarFun, and Samsung budget…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
+- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — the basics of choosing by water rating and output.
+- [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a review of Sony's larger party speaker.
+- [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — wireless earbuds to pair with outdoor listening.
+- [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — alternatives for commuting and trips.
+
 ## Final Verdict
 
-After comparing sound, durability, battery life, and real-world usability, the **JBL Flip 7** is our overall recommendation for most people. It offers the best balance of sound quality, portability, and price. The **UE Boom 4** is the choice if you prioritize 360° sound and deep bass for group settings. The **Sony SRS-XE300** wins when battery endurance and loudness are non-negotiable, and it is the only one that works as a speakerphone.
-
-**Who should buy**
-
-| Profile | Recommended model |
-| --- | --- |
-| You want a compact, all-purpose speaker | JBL Flip 7 |
-| You often host small outdoor gatherings | UE Boom 4 |
-| You need maximum battery life and voice calls | Sony SRS-XE300 |
-| You listen to bass-heavy music | UE Boom 4 |
-| You use an Android phone with LDAC | Sony SRS-XE300 |
-
-**Who should skip**
-
-| Profile | Model to avoid | Why |
+| Model | Recommended situation | Review concern |
 | --- | --- | --- |
-| You rarely play music above moderate volume | Sony SRS-XE300 | Extra weight and cost are unnecessary. |
-| You need a speaker for hands-free calls | JBL Flip 7 or UE Boom 4 | Neither has a microphone. |
-| You want the longest battery in a small body | UE Boom 4 | Battery life is the shortest, and it lacks a mic. |
-| You prefer a neutral, detailed sound | Sony SRS-XE300 | Bass emphasis may overpower midrange. |
+| JBL Flip 7 (₩149,900) | Want a light, waterproof portable around ₩150,000 | 20W may be short for loud outdoor listening in a wide space |
+| UE Boom 4 (₩272,800) | Want 360-degree sound and floating design outdoors or by a pool | Highest price here and lower output than the Sony |
+| Sony SRS-XE300 (₩175,890) | Several people listening loud and long in a living room or campsite | At 1.30 kg, heavy for daily carrying |
+| JBL Charge 6 (₩199,000) | Campers wanting a power bank function and IP68 | Large and heavy; confirm exact output and weight on the listing |
+| Bose SoundLink Flex 2 (₩179,000) | Indoor listeners prioritising Bose voicing and finish | No water or battery figures in the title; hard to call it an outdoor pick |
 
-**Total cost of ownership (3-year):** All three models have non-removable batteries, so the three-year cost is essentially the purchase price plus a USB-C cable or two. Expected battery lifespan is 3–5 years with normal use. The JBL Flip 7’s lower price and widespread availability of replacement parts give it a slight edge in long-term value. The Sony SRS-XE300 may justify its higher upfront cost if you avoid buying a separate power bank for weekend trips. None of these speakers requires paid subscriptions or proprietary accessories.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
-| --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
-
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+In short, **the lightest balanced choice is the JBL Flip 7**, **the loudest and longest-running is the Sony SRS-XE300**, **360-degree floating design is the UE Boom 4**, **power-bank camping is the JBL Charge 6**, and **indoor tone is the Bose SoundLink Flex 2**. Treat cheap AliExpress Flip 7 listings as uncertain on official warranty and use them only for secondary units or cases. Prices are snapshots from 20 December 2026 — recheck the final price and specs on the listing page before checkout.

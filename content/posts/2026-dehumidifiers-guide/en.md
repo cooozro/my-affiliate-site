@@ -1,8 +1,6 @@
 ---
-title: 'Humid Summer Rooms: Pint Capacity, dB, and Daily kWh Before You Buy'
-description: >-
-  Five dehumidifiers for humid summers — DOE pint ratings, sleep noise, drain
-  options, and daily electricity cost for apartments and basements.
+title: 'Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor'
+description: 'Checked 20 December 2026: three mini dehumidifiers, two 11–12L compressor units and four AliExpress portables compared on tank size, noise, drainage and cost.'
 date: '2026-07-01'
 tags:
   - dehumidifier
@@ -13,7 +11,7 @@ tags:
 contentProfile: buying-guide
 draft: false
 noindex: false
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-dehumidifiers-guide/home-dehumidifier-room-dehumidifier-appliance-cover.jpg
 coverImageAlt: home dehumidifier in a humid room
@@ -23,237 +21,192 @@ imageSearchKeywords:
   - home dehumidifier
   - room dehumidifier appliance
 coverImageAltKo: 습한 실내의 제습기
-updatedAt: '2026-08-26T14:14:08.654Z'
+updatedAt: '2026-12-20T11:41:17.000Z'
+topicId: meta-dehumidifiers
+topicCluster: air-quality
+automationBuffer: true
 publishedAt: '2026-07-01T01:41:46.782Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on dehumidifying type (Peltier or compressor), tank size and coverage, noise, drain method, and running cost — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we compare dehumidifiers using public DOE pint ratings, manufacturer wattage claims, and listed retail prices. During humid summer months when AC runs and windows stay closed, **pint capacity matched to room size, honest noise at low fan, and daily kWh math** predict satisfaction more reliably than vague “covers 4,500 sq ft” marketing.
+## Dehumidifiers in winter: when a 1L Peltier mini beats a 12L compressor
 
-## Introduction: why dehumidifiers spike when AC season locks the windows
+A dehumidifier is easy to think of as summer gear, but winter has places for it too: **condensation** on windows, **laundry dried indoors**, damp closets, bathrooms, and dressing rooms, and moisture in basements or balconies. Not all dehumidifiers work alike, though. A **Peltier (thermoelectric) mini dehumidifier** and a **compressor dehumidifier** differ completely in structure and where they work. Small-tank (1–3L) minis are secondary units for closets, bathrooms, and desk sides; 11–12L compressor units are the main machine for a room's humidity.
 
-After a rainy weekend I opened the basement utility door and **the musty bedding smell hit first** — AC was on, yet the room still felt clammy. From the public spec sheet: many homes chase temperature and **miss humidity**.
+This guide compares five dehumidifiers sold on Coupang on 20 December 2026 (three Peltier minis and two 11–12L compressor units) and lists portable dehumidifiers and a Mijia 13L smart model found on AliExpress the same day as alternatives. Prices are snapshots from that date.
 
-Heat-season habits — closed windows, continuous cooling, school-break traffic — push indoor RH past comfort in basements, laundry rooms, and first-floor apartments. Undersized or short-cycling AC leaves clammy air at 65–70°F; mold, musty closets, and damp bedding are the real complaints.
+1. **Decide where it will go.** Closets, bathrooms, and desk sides take 1–3L minis; whole bedrooms, living rooms, and basements take 10L-plus compressor units.
+2. **Understand type and season.** Peltier minis are simple and quiet but have low extraction and lose more performance as temperature drops. Compressors extract more but lose performance in cold spaces and are heavier. In winter rooms kept at 15–25°C by heating, a compressor is relatively stable.
+3. **Check tank size and drain method.** Small tanks need emptying several times a day. A continuous drain hose can remove that chore in a basement or balcony.
+4. **Check noise (dB) and auto shutoff.** For a bedroom, choose a model with a noise figure and check whether it stops when the tank is full.
+5. **Calculate daily electricity cost.** Multiply rated power (W) by daily hours for kWh, then apply your residential electricity rate.
 
-Since 2024, U.S. labels use **DOE** figures — a former “50 pint” box may read **35 pint (DOE)** with similar real loads. Compare DOE capacity, tank, drain path, and watts — not legacy marketing pints. I cross-checked five value units on those public numbers for **pint capacity, sleep noise, drain flexibility, and daily kWh**.
+## Five dehumidifiers side by side (Coupang, 20 December 2026)
 
-**Cross-checked takeaway:** pump basement → Frigidaire Gallery FFAP5033W1; lowest upfront with hose → hOmeLabs 4,500 sq ft class; app scheduling → Midea MAD50S1QWT.
+| Model | Coupang price | Type and capacity | Features shown in the listing title | Best suited to |
+| --- | --- | --- | --- | --- |
+| Peltier mini DB-DH7 | ₩43,900 | Mini 1.8L | Latest Peltier, generous 1.8L | Closets, desk sides, small spaces |
+| LANGDOO D1C | ₩103,100 | Mini 1.7L | Low noise 30dB, auto power-off, 7-colour mood light | Bedroom, bathroom, closet |
+| EXTEDRG D9 | ₩116,900 | 2.8L | Strong dehumidifying, four-season use, studio/bedroom/bathroom | Bedroom or studio secondary |
+| Duplex 11L | ₩118,000 | Compressor 11L | Home dehumidifier | Studio or bedroom main unit |
+| Triaina 12L | ₩146,010 | Compressor 12L | Low-noise large capacity, auto dry | Living room, basement, larger rooms |
 
----
+Prices are Coupang listings from 20 December 2026 and vary by option and coupon. Phrases like "four-season use" are seller wording; each section explains the practical limits of the use environment.
 
-## How these figures were sourced
+## Five dehumidifiers actually on sale on Coupang
 
-Every number below came from **manufacturer spec sheets, listed retail prices, and open reviews** — the same sources you could pull up before checkout. No proprietary seller APIs, no private dealer feeds.
+### 1. Latest Peltier mini dehumidifier DB-DH7 (1.8L) — ₩43,900
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets and DOE labels | Pint capacity, tank, drain, wattage |
-| User rating | Public review platform averages | Quality signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Compressor noise, pump failures, leaks |
-| Running cost | Rated wattage + typical runtime assumptions | Estimated daily kWh and cost |
+![Latest Peltier 1.8L mini dehumidifier DB-DH7 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/egBWN8X_SGbRwp7zehTMZDaP__rgFiGIIraBwmw4MC0MbaNUc8yUDEMAM1mXgj0jMVvWoqLwJBR1hTLLCwV2BRwjBPjN8kyo00F1HK4stKzxIxw0HsfofVYdCamQS4jaUz_uRn0FJty8KRyOujpAPdjUjjmu2RY3hcoTzSDCNJlNtx8XJMlqd5eUpwKC_ZCUKEKhmLCJExBNXQCfxuLEX5VSwFwyDO7ESZr-705dY7NkgZOz-oOHz_xeHOaz2_i4pPs4s980gIUDDNO0vIowpWhq-UTmjDAD9BYpvqX4ARY6MYzI3ZqOBce5jJei-gu2VslFu9D12CIaGr51dGjzUDouFeM_zUOSKcmi6-0pXun5fwKVyOrupW540DDk9UdPOfVWrVRXGSAvXwC68iwK4Yr2gEqcmqBlNOZl78-B-7Oer9Y4E7337e6DLjojArIgAaARu058LocN7tuY5PMTkgZ4evb6qC42HSiiBMoDzGBBW2KF4VXB905w7c8P4RJoE-ySAiRZvza8JYEHNBFOHs7w534KbnIIT68rxyA-n3SxGV1O)
 
-The **Summer Humidity Index (SHI)** in the table weights what actually fixes clammy rooms: DOE pint capacity matched to spaces under 1,500 sq ft, sleep-mode noise, flexible continuous drain, and lower estimated daily electricity. Daily kWh uses **8 hours of active compressor time** at rated wattage and **$0.15/kWh** — plug in your rate and local humidity.
+The Coupang listing names the latest Peltier-type, generous 1.8L capacity, mini dehumidifier DB-DH7. At ₩43,900 with a Rocket Delivery label, it is the cheapest of the five here. With a 1.8L tank, this Peltier mini fits moisture removal in a closet, beside a desk, or a small bathroom. Peltier extractors pull less moisture than compressors and lose much of their ability in cold spaces (around 10°C). Treat it as a small-space secondary rather than a main room unit, and check tank size and auto shutoff on the listing.
 
-### Pint capacity and energy — read before the comparison table
+**Strengths:** Lowest price in the ₩40,000 band and a small body that fits closets, under desks, and bathrooms. Simple Peltier structure, usually quieter than a compressor.
 
-| Term | What it means | Summer note |
-| --- | --- | --- |
-| **DOE pint rating** | Moisture removed per day under standard test | Primary number for 2024+ labels; ignore legacy “70 pint” claims without DOE context |
-| **Tank capacity (L)** | Internal bucket before auto-shutoff | Larger tanks mean fewer midnight dumps; continuous drain is better for basements |
-| **Continuous drain / pump** | Hose gravity drain or built-in pump to sink | Essential for vacation weeks and unfinished basements |
-| **Rated wattage (W)** | Nameplate draw when compressor runs | 500–700 W typical; multiply by runtime hours for daily kWh |
-| **Sleep / low fan dB** | Manufacturer noise at lowest setting | Under about 48 dB suits bedroom adjacency; above about 52 dB feels like a window AC on low |
+**Limits:** Low extraction, too small for a large room, weaker in cold. The tank may need emptying often.
 
----
+**Recommended scenario:** One-person homes wanting a ₩40,000 unit for closets, shoe cabinets, small bathrooms, or desk sides.
 
-## TOP 5 comparison table
+<p><a href="https://link.coupang.com/a/jDtlhi4TzE" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current DB-DH7 mini dehumidifier price on Coupang →</strong></a></p>
 
-Reference prices as listed on manufacturer and major US storefronts in June 2026. Daily cost = (wattage ÷ 1000) × 8 h × $0.15/kWh.
+### 2. LANGDOO dehumidifier 1.7L low-noise 30dB D1C (7-colour mood light) — ₩103,100
 
-| Rank | Model | Price (USD) | DOE pints/day | Tank | Drain | Rated W | Low fan dB | Daily cost (est.) | Review | SHI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Frigidaire Gallery FFAP5033W1** | $279 | 35 | 16 pt (7.6 L) | Pump + hose | 530 | 47 | about $0.64 | 4.6 | **9.1** |
-| 2 | **Midea MAD50S1QWT** | $249 | 35 | 16 pt (7.6 L) | Hose + pump opt. | 510 | 46 | about $0.61 | 4.5 | **9.0** |
-| 3 | **h Ome Labs HME020031N** | $199 | 35 | 14 pt (6.6 L) | Hose | 520 | 50 | about $0.62 | 4.4 | **8.7** |
-| 4 | **Honeywell TP50WKN** | $229 | 32 | 14 pt (6.6 L) | Hose | 540 | 51 | about $0.65 | 4.3 | **8.4** |
-| 5 | **Govee Life Smart 50 Pint** | $219 | 34 | 15 pt (7.1 L) | Hose | 500 | 48 | about $0.60 | 4.2 | **8.3** |
+![LANGDOO 1.7L low-noise 30dB mini dehumidifier D1C (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Oj4vs0N_9L_PWMmfOnF4qg7JLZJhkzyARTlu3GiO99dC9zfy7jh4N_I_79j-5yFoOxhjZQHdjfjSmmiCcd8bJk8KxKXb8a-ptAq_ZNK9OtT9zNRBziu5BCMEi_V5yI67MHzANVE-CgQH6hnYaVG59IF0RGbnPuNZx0bt1YQ9tJqcwEM2p8AUeIlZS6-kYzB5sb8tNedn3XH7cr4IFmwRNIY4YpNb75v2dU4-mJOjqOFm7p9vCVjI6cliMOMSRIBnt6oclpdx99K6ws6N0-LFq1MRxfUq4rWl8U7rmOKZODYFGxIIGDbjG0gI6SOyCRZxKy7zqJ3DndqFVypj2LL0kHvdkyo7kj7coMbSBJp6T20UL49_1xOnuAdwTmT2QmekpzpsObSFP18iJxGmfKrQzKqCjBOYqyBYUDhUTTDgwPFszjLpyG0b1saOmFRxXPVyuwsI3pS118KVnXUQNm6CWn_yOLVKorOOUIdcxX10dn10ZmxJVYE-qFMZ5qS8q041vwj_PPqUxPr6V23bbR1SJ9o-dbYY184xZ8ATTQ6sOw==)
 
----
+The Coupang listing names the LANGDOO dehumidifier 1.7L, low noise 30dB, home, studio/bathroom/closet/dressing room, auto power-off, 7-colour mood light mini dehumidifier, model D1C. At ₩103,100 with a Rocket Delivery label. The 30dB low-noise figure makes it a candidate for a bedroom or a home with a baby, and it lists automatic shutoff when the tank is full. The 1.7L tank is small, so in a humid bedroom you may need to empty it often, and as a Peltier mini it is not enough as a main unit for a large room. Check actual noise and hourly extraction on the listing.
 
-## 1. Frigidaire Gallery FFAP5033W1
+**Strengths:** 30dB low-noise claim, automatic shutoff, and mood light suit bedrooms, closets, and bathrooms.
 
-**Strengths:** Built-in pump lifts condensate to a sink or window sill, Wi-Fi scheduling for vacation mode, 35 DOE pints handles a damp 800–1,200 sq ft zone, Energy Star certified, 47 dB low setting is among the quietest here.
+**Limits:** A 1.7L tank needs frequent emptying, and extraction is smaller than an 11–12L compressor. Performance drops in cold.
 
-**Weaknesses:** Highest upfront price in the list; app pairing required for full scheduling; pump filter needs occasional cleaning in dusty basements.
+**Recommended scenario:** Small-space bedroom, closet, or bathroom use where quiet matters more than tank convenience.
 
-**Editorial read:** At 530 W and eight hours, about **$0.64/day** at our reference rate—cheaper than bucket duty on a two-week trip. Built-in pump lift to a laundry sink is the **largest three-year TCO win** when the basement runs while AC cools upstairs.
+<p><a href="https://link.coupang.com/a/jDtlhnrtHo" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LANGDOO D1C price on Coupang →</strong></a></p>
 
-**A limitation listed in official docs:** Clogged pump filters and pump faults surface during school-break absences—run a drain test and confirm a dedicated outlet before you leave.
+### 3. EXTEDRG dehumidifier 2.8L strong dehumidifying D9 (four-season) — ₩116,900
 
-**Analysis takeaway:** Two-week trip with AC upstairs and a damp basement below? Built-in pump lift means **condensate reaches the laundry sink without bucket babysitting** — that is set-and-forget basement duty in practice.
+![EXTEDRG 2.8L strong dehumidifying dehumidifier D9 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/BUliHM4EMsQz2-Y1BX4jJcPzQzzHeAiApGW-E2Ivf76b307qKmx3xpeK2ILeM0maPOJKjUGF-qjBRNFDhzdlFx1iSPBn49S5zJBJ5pWWB0R475nmhWF_5zz6s7z1IiDScWw4ofa_d2-X_wDw1gMHHe16_aqD-wctd_xx89vEl9AgQ92-A_s4d8XcKBRMr9voa_7RsK9xaN5mpfyLmCDECe3npMBMjdMXxk2EQD25uB7Knq5vqUWe7d_Kl4hIMf6Aub9Wav-gSdYFs49uW6s3GPOQxenpy9wz5UuPA1E4neU9w5cgXaOoPHBJhM8xURihyXIoBFtlGYIwUbvEspFgMFxKqcL7rl6i5ZsLkCOW7gthuzsTFaZaR2XZfD8o9ABSsM2RQSaU4wSlxO9KcrS4UFCWt1hHxAVAVP7pi7ODpS2TikPjGgmW4opxu9tZARBuzfeLEMnG89ZKX24t0ZCaOv1KzX9JghilBS77XYM18HF12GnFbqdZTvt7fCj6PxBUAVe7wihlt_SsQ1gg5s0OPXRXtGmWmYRQ)
 
-**Verdict:** Best **pump-and-drain basement and laundry room** pick when hose gravity alone is not an option.
+The Coupang listing names the EXTEDRG dehumidifier 2.8L, strong dehumidifying, home, low noise, studio/bedroom/bathroom/mini, four-season use, model D9. At ₩116,900 with a Rocket Delivery label. At 2.8L it has the largest tank among the minis here, cutting how often you empty it. Despite the "four-season" phrase, minis in this price band are mostly Peltier, so performance can drop in a cold space with heating off. Treat it as a bedroom or studio secondary, or for bathrooms and dressing rooms; for a whole living room or basement, compare an 11–12L compressor model.
 
----
+**Strengths:** Largest mini tank at 2.8L for less fuss, with Rocket Delivery.
 
-## 2. Midea MAD50S1QWT
+**Limits:** Mid-₩100,000 price is high among minis, and extraction is short for large spaces. Check low-temperature performance on the listing.
 
-**Strengths:** Energy Star 35 DOE pint class, smart app with humidity targets and fan curves, optional pump kit compatibility, 46 dB low fan, competitive wattage for the capacity tier.
+**Recommended scenario:** Studio, bedroom, or bathroom buyers wanting a larger mini tank and partial rather than whole-room dehumidifying.
 
-**Weaknesses:** Pump often sold separately; app firmware updates vary by region; tank is heavy when full — two-hand carry recommended.
+<p><a href="https://link.coupang.com/a/jDtlhsmvcq" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current EXTEDRG D9 price on Coupang →</strong></a></p>
 
-**Editorial read:** **46 dB** low speed and RH near 50% fit **July nights beside a bedroom wall**; 510 W lands near **$0.61/day**. Budget **+$40–60** for a pump kit in three-year TCO if your drain is above floor level.
+### 4. Duplex dehumidifier 11L — ₩118,000
 
-**A limitation listed in official docs:** Hose-only setups fail when the drain is high or backs up in monsoon weeks—firmware resets have wiped schedules in public reviews.
+![Duplex dehumidifier 11L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/MJBoGzy5CYSxoFBYMOXI948EWsIj161_EOavhHvaT7WgfV8H_Li0kcgK5J0uANB8UpgrqdhwWG3OgpbuCznZ-qPQVuBGdxzw8pCWB7DvkKjdFU77_oMEnM3NsmW-hsccEvfHwyUsMY1ZZv_KDFEwrk5PeJ4KdApxTREycyOfITMcYtUFnXPOp3XOZ1tQ576zrpPyKIUJizlEfEC-kga1pFzD_YssVbb6EdgXE_8NZzPJ6sQbFMOAc_ywRXlxPebfs7F3BfhuLLUxsASKkeVnErig6KFSPQY-6OKCTgsXT45MUwD5lhZg1ntp8EmQYYQckBjUBV_hXsZPV2eJ9H1ZYwTQBRWAGD9Nf4d5cvYe8XByr_rMGeluHrO67EQFUFQgQ5wu3tOWJCXUo5B1g4WsoaH9jfmSW5WDXNE0UjD-YgCjLPsOlMIU4Xt6lJ3OIBQY7uBn2NB9Socm9NuixPQUeopmyYPn2zh7gnAgFZUQB_WfQqaZJ5LR48wDp7nw6XEEwmos8vVzNLdcOcvq2lVNvPVT52jyAFID249F5BYV8VjLQhPN)
 
-**Analysis takeaway:** Humid July nights near a bedroom wall? **Lower fan speeds overnight while RH stays near 50%** — that is where Midea’s app curves earn their keep, not the Wi-Fi badge alone.
+The Coupang listing names the Duplex dehumidifier 11L — a compressor unit. At ₩118,000 with a Rocket Delivery label. An 11L-class compressor is a main unit that lowers a whole room's humidity, unlike a mini, fitting bedrooms, studios, and indoor laundry drying. It costs about the same as the 2.8L mini (₩116,900) but differs completely in type and capacity, so it is the match if whole-room humidity is the goal. Compressors are heavier and can be louder than minis; check tank size, continuous drain support, noise (dB), and auto-dry on the listing.
 
-**Verdict:** Top pick for **app-controlled whole-apartment humidity** on a mid-range budget.
+**Strengths:** An 11L-class compressor in the ₩110,000 band gives strong extraction for the price. Good for bedrooms, studios, and laundry drying.
 
----
+**Limits:** The title does not list noise, tank size, or auto-dry, so check the detail page; heavier and possibly louder than a mini.
 
-## 3. hOmeLabs HME020031N (4,500 sq ft / 50 Pint class)
+**Recommended scenario:** Managing a whole bedroom or studio's humidity around ₩120,000, including indoor laundry drying.
 
-**Strengths:** Lowest price for 35 DOE pint tier, continuous drain hose included, simple rotary controls (no app required), widely stocked filters and tanks, strong value SHI.
+<p><a href="https://link.coupang.com/a/jDtlhxgP4S" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Duplex 11L dehumidifier price on Coupang →</strong></a></p>
 
-**Weaknesses:** 50 dB low fan is audible in a studio where bed and kitchen share one space; no built-in pump; plastic feel vs Frigidaire/Honeywell.
+### 5. Triaina home dehumidifier 12L (low noise, large capacity, auto dry) — ₩146,010
 
-**Editorial read:** ~{{krw:199}} and a gravity hose beat **six-hour bucket rounds in August**—520 W at eight hours is about **$0.62/day**. Short-lease math favors low upfront over premium pump hardware over three summers.
+![Triaina home dehumidifier 12L low noise large capacity auto dry (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/DfF_ohOB_qyRWgGoDZBztVpBTX0kwVZzmFfu6opubNhEfATzs_Ke-jFietU-P3Bh45ghhHLig3uC3tEPJMLAlMTEKyakmj1Fs51poXUm34cc4gbjPSQp3GdjboAteqNUF5O5jq7OOeXuOlzzQ6n8ntCL3DckUxM6rt9ziyAaGd-EPstckfCMh8ZPPRs8D63u-HNscDuBgcZZyz0xhFTH4l4MDH8G8LCLzCGUXlFql7ap2Z4oHf7QQ1Hh-IeuyKMKWntcx1PkTMCZjlzudrAXNTn3NMXqd9giha1ZW6ilGku1n_Ik9tCq4_ojVUPNJpq3DxKnJiQlvm68R7hEQWXd02rqQz04exomHmFPsMw1V6iekrCLjpqa_uoUbt8jEVy4KJWu-dzwHhlH_2lITUbg0nFMBtlo25tFWArQhyM1EIpBKGonPQ_ig2AHDFbHEqv96UlQ0mchpMXWCYqmwMWzjcliSjPDlw1LhENV4cSsuP09Bwis5cQvQm8LvVL9ppJNQuerdxQ0U2JyTjl2p9pe1r0g5eLMi4sJSZDe7Qq7dqJKGQ==)
 
-**A limitation listed in official docs:** No floor drain means hose backflow is common; **50 dB** plus window AC low fan can annoy open-studio sleepers.
+The Coupang listing names the Triaina home dehumidifier 12L, low noise, large capacity, auto dry — a compressor unit. At ₩146,010 with a Rocket Delivery label. With 12L capacity and auto dry, it suits buyers who want slightly more than the Duplex 11L and auto-dry. It has headroom for living rooms, basements, and larger rooms, and can help dry laundry. The title gives no noise (dB), tank size, or continuous drain support, so check the detail page, and remember compressor performance drops in a cold balcony or basement.
 
-**Analysis takeaway:** Rental basement with a floor drain nearby? **Gravity hose beats emptying a bucket every six hours in August** — hOmeLabs is the first-dehumidifier math, not premium polish.
+**Strengths:** 12L capacity and auto dry in the ₩140,000 band, covering living rooms, basements, and laundry drying.
 
-**Verdict:** Default **budget hose-drain** option for renters and first-time buyers.
+**Limits:** Pricier and heavier than a mini; check noise, tank size, and continuous drain on the listing.
 
----
+**Recommended scenario:** Households managing a living room, basement, or large room with auto-dry.
 
-## 4. Honeywell TP50WKN
+<p><a href="https://link.coupang.com/a/jDtlhCcCsK" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Triaina 12L dehumidifier price on Coupang →</strong></a></p>
 
-**Strengths:** Trusted HVAC brand, 32 DOE pints sized for 1,000–1,500 sq ft claims, washable mesh pre-filter, clear LED humidity display, dependable continuous drain thread.
+## Four portable dehumidifiers on AliExpress (20 December 2026)
 
-**Weaknesses:** Slightly lower pint rating than 35 DOE peers; 51 dB low speed; fewer smart features for the price; heavier chassis.
+### 1. Portable mute dehumidifier (home, bedroom, office, kitchen) — $26.23
 
-**Editorial read:** Dial and LED humidity suit **parents without an app**; 540 W runs about **$0.65/day**. A 32-pint class targets **1,000–1,500 sq ft** claims—less overkill kWh than running a 50-pint unit in a modest playroom.
+![Portable mute dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfa6096cc2dc47df805178cc2ce33c03Y.png)
 
-**A limitation listed in official docs:** A large solo basement may never hit RH 50% quickly—expect **longer full-speed hours** and higher summer kWh. Measure doorways before delivery; the chassis is heavy.
+This portable dehumidifier showed $26.23, 6% off a $28.03 list price, with 1,426 recent orders. The title lists home, bedroom, office, kitchen, portable, mute, dehumidifier, dryer, and deodorizer. A small unit for closets, bathrooms, and desk sides, similar in position to Coupang minis. Check Korean 220V power and plug type, actual tank capacity, and domestic A/S on the listing.
 
-**Analysis takeaway:** I’d call this **mechanical simplicity in a finished basement playroom** — parents read humidity at a glance without opening an app, and “smart” badges don’t empty the bucket for you.
+### 2. 1000ml portable dehumidifier (home, office, RV) — $24.11
 
-**Verdict:** Sensible when **brand familiarity and dial controls** beat Wi-Fi extras.
+![1000ml portable dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
 
----
+This 1000ml portable dehumidifier showed $24.11, 67% off a $73.08 list price, with 1,226 recent orders. The title lists home, office, and RV use, removing damp and mould, and energy efficiency. A 1L-class small tank suits closets, campers, and small-room backup. The discount looks large, but list prices are seller-set; check real capacity, power draw, and electrical specs.
 
-## 5. GoveeLife Smart 50 Pint
+### 3. TINSOL 1300ml smart negative-ion dehumidifier (timer, air dryer) — $23.49
 
-**Strengths:** Lowest estimated daily kWh in the group (500 W rated), Govee app integrates with humidity sensors elsewhere in the home, 34 DOE pints, compact footprint for closets and utility niches.
+![TINSOL 1300ml smart negative-ion dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S1db90e88bb044d36935641a93321fb9fZ.jpg)
 
-**Weaknesses:** Newer track record vs Frigidaire/Honeywell; hose-only drain (no built-in pump); app required for advanced schedules; customer service response times vary in public reviews.
+This 1300ml dehumidifier showed $23.49, 53% off a $49.99 list price, with 166 recent orders. The title lists smart negative ion, moisture and mould removal, energy-saving timer, and air drying. A mini with a 1.3L tank and timer for bedroom or closet backup. Treat "negative ion" as an extra feature separate from dehumidifying performance, and check extraction, noise, and electrical specs on the listing.
 
-**Editorial read:** **500 W** is the lowest rated draw here—pair a Govee hygrometer and run only above RH threshold for **about $25–35/summer** partial duty. Three-year kWh savings beat buying continuous “always on” marketing.
+### 4. Xiaomi Mijia smart home dehumidifier 13L (low noise, 3L tank, app control) — $153.58
 
-**A limitation listed in official docs:** Basements that need pump lift are the wrong buy with hose-only drain—confirm app noise and Wi-Fi standby heat beside a sleep room.
+![Xiaomi Mijia smart home dehumidifier 13L (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sd5ca99bf22e44580b0306876d142edffu.jpg)
 
-**Analysis takeaway:** I’d call this **a utility-closet unit plus a Govee hygrometer in the bedroom** — fan ramps only when RH crosses a threshold, saving kWh on mild days instead of running on marketing “continuous” mode.
+This 13L-class dehumidifier showed $153.58 at the same price as its list, with 264 recent orders. The title lists low noise, 3L tank, app control, and smart home dehumidifier. It is an overseas option if you want a 13L compressor with app control, but check Korean power and plug type, Korean app/manual support, and domestic A/S. Compare with Coupang's Korean-brand 11–12L models (₩110,000–140,000) and weigh shipping and warranty before deciding.
 
-**Verdict:** Best **sensor-linked efficiency** if you already use Govee home monitors.
+<p><a href="https://s.click.aliexpress.com/e/_c3Lo70Y5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current portable dehumidifier price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3c8UMQv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 1000ml dehumidifier price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3CLqNgv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current TINSOL dehumidifier price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c2y3QP3J" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Mijia 13L dehumidifier price on AliExpress →</strong></a></p>
 
----
+## Daily electricity and use environment
 
-## Scenario matrix
+Dehumidifier electricity is rated power (W) times daily hours. For example, a 200W unit run 8 hours a day uses 1.6kWh, or 48kWh over 30 days. Multiply by your residential electricity rate (which varies by contract and tier) for an approximate monthly cost. An 11–12L compressor draws more than a mini, but reaches a target humidity faster, so actual use depends on room size and humidity. Check rated power on the listing, and use a humidity target (for example 50–60%) and a timer to avoid overrunning.
 
-| Use case | First pick | Second pick |
-| --- | --- | --- |
-| Damp basement, no floor drain | Frigidaire FFAP5033W1 | Midea MAD50S1QWT (+ pump kit) |
-| Rental with gravity drain nearby | hOmeLabs HME020031N | Honeywell TP50WKN |
-| Bedroom-adjacent studio (noise-sensitive) | Midea MAD50S1QWT | Frigidaire FFAP5033W1 |
-| Vacation / school-break empty home | Frigidaire FFAP5033W1 | Midea MAD50S1QWT |
-| Lowest daily electricity estimate | GoveeLife Smart 50 Pint | Midea MAD50S1QWT |
-| No smartphone / no app | Honeywell TP50WKN | hOmeLabs HME020031N |
+**Winter tips:** When drying laundry indoors, place the dehumidifier near the laundry with the door closed. In a room with window condensation, run the dehumidifier without letting the heating temperature drop sharply. Cold balconies and basements reduce even compressor performance, so check the operating temperature range on the listing before use.
 
----
+## Pre-purchase checklist
+
+1. **Set the purpose.** Closets, bathrooms, and desk sides: 1–3L mini. Bedrooms, living rooms, basements: 11–12L compressor.
+2. **Check tank and drain.** Small tanks need frequent emptying; check continuous drain hose support.
+3. **Check noise (dB) and auto shutoff.** For a bedroom, choose a model with a noise figure and full-tank shutoff.
+4. **Check rated power and operating temperature.** Check daily electricity cost and cold-environment limits on the listing.
+5. **Check warranty and service.** Korean brands are easy to service; overseas purchases may have no free warranty.
 
 ## FAQ
 
-### Why does my room still feel damp when the AC runs all summer?
+### Do I really need a dehumidifier in winter?
 
-Air conditioners drop temperature, but sealed rooms often stay above 60% RH — cool yet sticky is the tell. A dedicated dehumidifier targets absolute moisture that AC alone may not remove, especially in basements and ground-floor studios. School-break weeks add laundry and showers, which pushes humidity higher even when cooling feels fine. Upsizing AC rarely fixes damp closets or musty storage; a 35 DOE pint class unit paired with cooling usually balances comfort and power better.
+Heating dries indoor air, but window condensation, bathrooms, closets, and indoor laundry stay locally damp even in winter. A dehumidifier helps reduce mould and dampness there. If the whole home gets too dry, balance it with a humidifier and check with a hygrometer, aiming for 40–60%.
 
-### Basement with no floor drain: is emptying the tank every day realistic?
+### Mini or compressor dehumidifier?
 
-In a wet basement pulling liters per day, manual tank dumps become a chore within the first week. Without a lower drain path, a built-in pump model like Frigidaire FFAP5033W1 lifts condensate to a sink or window sill and saves daily trips. Midea MAD50S1QWT can reach similar setups with an optional pump kit. hOmeLabs shines when a gravity hose can reach a lower outlet — if the drain sits above the unit, clogs and backflow become your weekend hobby. Decide where water goes before unboxing; that one planning step prevents most summer returns.
+Closets, bathrooms, and desk sides suit a mini; lowering whole-room humidity in a bedroom, living room, or basement takes an 11–12L compressor. Minis lose performance in cold, so consider a compressor for a cold balcony or basement too.
 
-### Bedroom dehumidifier at 47 dB — what does that sound like in practice?
+### Are compressor dehumidifiers loud?
 
-Manufacturer low-speed dB ratings usually describe the fan, not the compressor kick-in, which can feel 5–8 dB louder in practice. Forty-six to forty-seven dB is quieter than conversation but can still disturb sleep in an open studio with the bed within a meter. Midea and Frigidaire lead this list on low-fan specs; hOmeLabs around 50 dB is harder to ignore in the same room. During the return window, run it at night from three meters away and listen for compressor cycles. Setting RH targets near 50% often keeps the fan-only phase longer, which cuts both noise and daily kWh.
+They have compressor noise that can bother light sleepers more than a mini. Choose a model with a dB figure and, at night, open the door or use a timer. If you want a low-noise model, check the dB figure on the listing.
+
+### What if I don't want to empty the tank often?
+
+Choose a model that supports a continuous drain hose, letting water run to a drain or out the window. Check drain position and hose length first, and install without kinks.
+
+### Can I use an AliExpress dehumidifier in Korea?
+
+Check Korean power (220V/60Hz), plug type, Korean manual and app support, and domestic A/S. Portable minis are fine as secondary units, but for a main dehumidifier a Korean-brand Coupang model with local service is safer.
 
 ## Related guides
 
-- [Midea MAD50C1ZWS Dehumidifier Review: Pint Capacity, Noise, and Real Daily Energy Cost](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — We break down the Midea MAD50C1ZWS 50-pint dehumidifier: smart bucket alerts, real noise…
-- [Small-Room Air Purifiers: CADR, Filter Math, Noise, and Running Costs](/en/blog/2026-air-purifiers-guide) — Five compact air purifiers compared for bedrooms and dorms — CADR fit, HEPA filter types,…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — outdoor gear storage needs dry closets; pair with basement dehumidifying
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-## Five checks before you buy
-
-1. **Match DOE pints to space and leak source** — A 35 DOE pint unit suits many 800–1,200 sq ft zones; unfinished basements with active seepage may need pro waterproofing, not just a bigger bucket.
-2. **Plan drain path before unboxing** — Gravity hose needs a lower outlet; without one, budget for a pump model or Midea pump kit. Never route condensate into a sump that lacks a trap — odor backflow happens.
-3. **Decode dB at low fan** — Manufacturer specs above 50 dB at low speed often disturb sleep in open-plan studios. Measure placement 3 m from the bed if possible during the return window.
-4. **Estimate daily kWh honestly** — Multiply rated wattage by expected compressor hours, not 24 h. Humid coastal summers may run 10–12 h; dry inland weeks may run 4 h. At $0.15/kWh, 530 W × 8 h ≈ $0.64/day — scale for your rate.
-5. **Check tank shutoff and filter access** — Full-bucket auto-off prevents floods but stops dehumidifying; clogged coils raise wattage. Leave 30 cm clearance on intake and exhaust sides.
-
----
+- [Midea MAD50C1ZWS Dehumidifier Review: Pint Capacity, Noise, and Real Daily Energy Cost](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — capacity, noise, and daily electricity for a large dehumidifier.
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — air purifiers to manage winter indoor air alongside humidity.
+- [Three Compact Air Purifiers for Small Rooms: Which One Actually Cleans the Air?](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared.
+- [Summer Washing Machines: Humid Laundry, Sports Loads, Vacation Prep, and Quiet AC Apartments](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor-drying context that pairs with a dehumidifier.
 
 ## Final Verdict
 
-After cross-checking the public specs, summer dehumidifier value still means matching **DOE pint capacity, drain path, sleep noise, and daily kWh** to basement storage, closed-window AC weeks, or a school-break empty home — not the biggest legacy “50 pint” sticker. **On a cost-effectiveness basis,** this report would verify the drain path first, then trust the DOE label over marketing capacity. The five picks split between pump basements, budget hose drains, and app-scheduled apartments.
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| **Frigidaire FFAP5033W1** | Need a built-in pump and Wi-Fi scheduling for a basement without a floor drain |
-| **Midea MAD50S1QWT** | Want app humidity targets and the quietest low-fan experience near a bedroom |
-| **h Ome Labs HME020031N** | Have a gravity drain nearby and want the lowest upfront cost in the 35 DOE class |
-| **Honeywell TP50WKN** | Prefer mechanical controls and a familiar HVAC brand for a finished basement |
-| **Govee Life Smart 50 Pint** | Already use Govee sensors and want the lowest rated wattage with smart triggers |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| **Frigidaire FFAP5033W1** | Have a simple floor drain and do not need pump lift — you pay for unused hardware |
-| **Midea MAD50S1QWT** | Refuse app setup or need a built-in pump in the box without accessories |
-| **h Ome Labs HME020031N** | Sleep in the same open room and need sub-48 dB — 50 dB low fan may annoy light sleepers |
-| **Honeywell TP50WKN** | Need maximum DOE pints per dollar or smart scheduling at the same price tier |
-| **Govee Life Smart 50 Pint** | Require a built-in pump or want a decade-long service track record before trusting a newer brand |
-
-Before checkout, confirm hose and pump kit compatibility with your drain height, verify return policy if low-fan noise exceeds tolerance, and recheck room measurements — an undersized unit running on high all summer adds kWh and compressor wear without reaching 50% RH.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Peltier mini DB-DH7 (₩43,900) | Managing closet, small bathroom, or desk-side damp for around ₩40,000 | Need a main unit for a large room or cold-space dehumidifying |
+| LANGDOO D1C (₩103,100) | Want a 30dB low-noise mini for a bedroom or closet | Dislike frequent tank emptying, or need whole-room extraction |
+| EXTEDRG D9 (₩116,900) | Want a larger 2.8L mini tank for partial dehumidifying | Budget is under ₩100,000, or the goal is a whole living room or basement |
+| Duplex 11L (₩118,000) | Manage a whole bedroom or studio and dry laundry around ₩120,000 | Have not checked noise or tank size, or need a low-noise mini |
+| Triaina 12L (₩146,010) | Want 12L capacity and auto dry for a living room, basement, or large room | Budget is under ₩120,000, or listing noise and drain were not checked |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Dehumidifiers narrow down in the order **where you will use it → type (Peltier or compressor) → tank and drain → noise**. For closets, bathrooms, and desk sides, the ₩40,000 DB-DH7; for a quiet bedroom mini, the LANGDOO D1C; for a larger mini tank, the EXTEDRG D9; for a whole bedroom or studio, the Duplex 11L; for a living room or basement, the Triaina 12L. Weigh power, warranty, and shipping before buying AliExpress models — treat them as secondary. Prices are snapshots from 20 December 2026; recheck the final price and option on the listing page before checkout.

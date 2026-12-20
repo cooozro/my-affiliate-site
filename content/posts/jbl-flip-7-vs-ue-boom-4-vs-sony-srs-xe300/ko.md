@@ -1,8 +1,6 @@
 ---
-title: '여름용 휴대용 스피커, 무엇을 고를까? JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300'
-description: >-
-  사운드, 방수, 배터리로 비교한 JBL Flip 7, UE Boom 4, Sony SRS-XE300. 여름 휴대용 스피커 선택에 도움을
-  드립니다.
+title: 'JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나'
+description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. JBL Flip 7, UE Boom 4, Sony SRS-XE300에 JBL Charge 6와 Bose SoundLink Flex 2를 더해 음량·방수·배터리·가격을 비교합니다.'
 date: '2026-08-17'
 tags:
   - 휴대용 블루투스 스피커
@@ -16,210 +14,191 @@ contentProfile: head-to-head
 topicId: bluetooth-speakers
 topicCluster: audio
 writingProvider: deepseek
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/press-cover-8aa5d58b1d.jpg
 coverImageAlt: JBL Flip 7 휴대용 스피커 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of JBL (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-08-26T14:14:08.819Z'
+updatedAt: '2026-12-20T11:41:17.000Z'
 coverImageAssetId: 8aa5d58b1d
 coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
+automationBuffer: true
 publishedAt: '2026-08-17T03:04:42.008Z'
 ---
-## 편집부 개요
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 출력과 음색, 방수·방진 등급, 배터리 시간, 무게와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
-여름이 왔습니다. 해변, 수영장 파티, 뒤뜰에서의 휴식에 휴대용 블루투스 스피커는 비공식 필수품입니다. 이 비교 기사에서는 북미와 한국에서 가장 인기 있는 중형 휴대용 스피커 세 가지, **JBL Flip 7**, **Ultimate Ears Boom 4**, **Sony SRS-XE300**을 비교합니다. 각 모델은 120–180달러 범위에 판매되므로, 구매 결정은 주로 사운드 성향, 내구성, 그리고 콘센트에서 멀리 떨어져 있을 때 실제 배터리 지속 시간에 달려 있습니다.
+## JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나
 
-이 비교는 전적으로 공개된 제조사 스펙시트, 주요 쇼핑몰의 공시 가격, 공개 플랫폼의 사용자 리뷰를 바탕으로 작성되었습니다. 독점 판매자 데이터나 숨겨진 API는 사용하지 않았습니다. 목표는 독자가 자신의 전형적인 여름 시나리오(수영장 옆 휴식, 캠핑, 작은 방에서 음악 재생 등)에 어떤 스피커가 가장 잘 맞는지 이해하도록 돕는 것입니다.
+겨울에는 실내에서 음악을 틀거나 연말 모임을 집·야외에서 여는 일이 늘어납니다. 휴대용 블루투스 스피커를 고를 때 가장 먼저 갈리는 것은 브랜드가 아니라 **출력(W)과 방수 등급, 배터리 시간, 무게**입니다. 이 글은 2026년 12월 20일 쿠팡에서 판매 중인 JBL Flip 7, Ultimate Ears Boom 4, Sony SRS-XE300을 기본 비교 대상으로 두고, 같은 가격대에서 함께 고민할 JBL Charge 6와 Bose SoundLink Flex 2를 더해 다섯 모델을 맞대결시켰습니다. 같은 날 알리익스프레스에서 조회한 Flip 7 병행 리스팅과 실리콘 케이스, 저가 40W 스피커도 보조 옵션으로 붙였습니다.
 
-**편집부 해석:** 이 세 모델은 휴대성, 음량, 배터리 지속 시간이 만나는 최적의 지점을 대표합니다. 그중 어느 것도 초소형 '퍽'이 아니며, 무거운 파티 박스도 아닙니다. 더 깊은 저음이나 스테레오 페어링이 필요하다면 같은 브랜드의 더 큰 모델을 고려할 수 있지만, 대부분의 사람에게는 이 세 가지 중 하나가 올바른 선택이 될 것입니다.
-
-## 서론
-
-과거에는 휴대용 스피커 선택이 단순했습니다. 배터리 숫자가 가장 크고 IP 등급이 가장 높은 제품을 사면 됐습니다. 하지만 2026년 현재 이 등급의 거의 모든 스피커는 방수 기능을 갖추고 최소 12시간 이상 재생됩니다. 실제 차이는 **사운드 튜닝, 360° 음향 분산, 코덱 지원, 동반 앱의 품질**로 좁혀집니다.
-
-JBL Flip 7, UE Boom 4, Sony SRS-XE300을 선택한 이유는 2025–2026년 휴대용 스피커 시장에서 직접적인 경쟁 제품이기 때문입니다. 세 모델 모두 원통형이거나 원통형에 가깝고, 무게는 1.5kg 미만이며, 블루투스 5.3 이상을 지원합니다. 또한 자주 비슷한 가격대로 할인되어 선택은 예산보다는 선호도에 달려 있습니다.
-
-아래 표는 핵심 사양을 요약합니다.
-
-## 이 수치를 어디서 확인했는지
-
-본 비교는 **제조사 공개 스펙·공식 판매가·공개 리뷰**를 교차 검증한 편집부 분석입니다. 자체 판매 API나 비공개 셀러 데이터베이스를 사용하지 않으며, 독자가 직접 확인할 수 있는 출처만 포함합니다.
-
-| 항목 | 수집 출처 | 활용 목적 |
-| --- | --- | --- |
-| 판매가 | 제조사·공식몰·주요 쇼핑몰 공시 가격 | 참고가 비교 |
-| 제품 스펙 | 제조사 스펙시트·인증 문서 | 정량 스펙 비교 |
-| 사용자 평점 | 공개 리뷰 플랫폼 평균 | 품질 신뢰도 참고 |
-| 시장 관심도 | 검색·리뷰 작성량 추이 | 수요 참고 |
-| 품질 리스크 | 공개 후기·불량 언급 비율 | 상대적 리스크 참고 |
-
-또한 배터리 성능 저하, 펌웨어 업데이트 가능성, 3년간 교체 액세서리 비용과 같은 장기 요인도 고려했습니다. 제조사에서 리뷰용 제품을 제공한 곳은 없으며, 모든 조사 결과는 공개적으로 이용 가능한 정보에 기반합니다.
-
-## 한눈에 보는 비교표
-
-| 모델 | 출력 | 배터리 수명(공식) | IP 등급 | 무게 | 블루투스 코덱 | 대략적 가격(USD) |
+| 모델 | 출력(공개 스펙) | 배터리(공개 스펙) | 방수·방진 | 무게 | 블루투스 코덱 | 쿠팡 가격(2026-12-20) |
 | --- | --- | --- | --- | --- | --- | --- |
-| JBL Flip 7 | 20W RMS | 16시간 | IP67 | 0.64 kg | SBC, AAC | $129.95 ({{krw:129.95}}) |
-| UE Boom 4 | 18W RMS | 15시간 | IP67 | 0.76 kg | SBC, AAC | $149.99 ({{krw:149.99}}) |
-| Sony SRS-XE300 | 36W RMS | 24시간 | IP67 | 1.30 kg | SBC, AAC, LDAC | $179.99 ({{krw:179.99}}) |
+| JBL Flip 7 | 20W RMS | 최대 16시간 | IP67 | 약 0.64kg | SBC, AAC | 149,900원 |
+| UE Boom 4 | 18W RMS | 최대 15시간 | IP67 | 약 0.76kg | SBC, AAC | 272,800원 |
+| Sony SRS-XE300 | 36W RMS | 최대 24시간 | IP67 | 약 1.30kg | SBC, AAC, LDAC | 175,890원 |
+| JBL Charge 6 | 판매 페이지 확인 | 최대 24시간 | IP68 | 판매 페이지 확인 | 판매 페이지 확인 | 199,000원 |
+| Bose SoundLink Flex 2 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 179,000원 |
 
-*가격은 {{today}} 기준 제조사 권장 소비자가입니다. 실제 판매가는 다를 수 있습니다.*
+표의 출력·배터리·방수·무게는 각 제조사 공개 스펙과 기존 편집부 조사 자료를 기준으로 정리했습니다. Charge 6와 SoundLink Flex 2는 판매 제목에 일부 수치만 적혀 있어 확인되지 않은 값은 비워 두었고, 구매 전 판매 페이지에서 확인하시길 권합니다. 가격은 2026년 12월 20일 쿠팡 조회 시점의 판매가입니다.
 
-## 편집부가 선정한 대표 모델
+## 1. JBL Flip 7 — 149,900원
 
-- **JBL Flip 7** — 밸런스 잡힌 사운드와 가성비를 위한 추천
-- **UE Boom 4** — 360° 사운드와 저음 존재감을 위한 추천
-- **Sony SRS-XE300** — 배터리 지속 시간과 최대 음량을 위한 추천
+![삼성공식파트너 JBL FLIP7 휴대용 무선 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/0QRBPlYQJ5To4Whq0RVvpFL9NU1j-LqskjJZY24pugPPb9OtpwE15TV_MY12qEcx5-uB9xGDfokFuachYMJgQIomazK1d_RrlZXlcVo7n12TIu9YOf-oFEAurahoVvSa4iGHas9MNcolEAeIsfForh_iV1Mj6Xm-feOsqiSO_va1I5FyaCuTzHa5qVEowde8tiSgiNE8xSAGP0cnMMwqgkFC66OWJWbth9_-ZiHIOH90je2Rz83FKgQv2zc4VZDE0PMt6o8WRVwCDpsCELMlakOzk-WZN4cGws2x-kzZDjqIdV2ZkDAxg8WYa2j5_IlveHfyIVKLk6c-WQTjAKy_4bxG3miMw2k4kNmUuEHx6pLFBXM9ka6TLmTXb6DVp2JZDXNYlydDV-EDMD-rXDofTs7dNGBVs5IFkXohSN3EgaN1yL7tXfn8oIgmXuw5VjTGPUa6QrXJZsMYCIOCZrMqoi1VP5dUpXM1eSAInVhjw4OJf8quT8o7pFnHynM5ob1vQ1tC0rQlr_IM9fXc8ebDoLW_DCAxQwRU6Pk8b48H8HMQngObJq-peZ9iH3umsHWpZBX915h8f4JXXsl_BaYKc-cY3mEoR371eju3Gg==)
 
-각 모델은 아래에서 자세히 평가합니다.
+쿠팡 판매 제목에 삼성공식파트너 JBL FLIP7, 휴대용 캠핑·피크닉 무선 블루투스 스피커라고 적힌 모델입니다. 조회 가격은 149,900원으로 이 글의 다섯 모델 중 가장 저렴하고 무료배송 표시가 있습니다. 20W RMS 출력에 IP67 방수·방진, 최대 16시간 배터리, 약 0.64kg 무게로, 한 손에 들고 다니며 실내외 어디서나 쓰기 좋은 균형형입니다. 다만 5만 원대 저가 스피커와 비교하면 저음의 양감은 크지 않으며, 고음 위주의 튜닝을 좋아하는지에 따라 호불호가 갈립니다. 최대 음량에서 배터리가 빨리 줄 수 있으므로 야외 파티용 대음량을 원한다면 한 단계 위 모델을 보세요.
 
-## 1. JBL Flip 7
+**장점:** 다섯 모델 중 가장 가볍고 저렴하며, IP67 방수·방진과 16시간 배터리로 휴대와 내구성의 균형이 좋습니다. 국내 정식 유통(삼성공식파트너)이라 A/S 창구가 분명합니다.
 
-### 장점
+**단점:** 20W 출력은 넓은 야외에서 대음량을 내기에는 부족할 수 있고, 저음의 깊이는 상위 모델보다 얕습니다.
 
-- **균형 잡히고 펀치감 있는 사운드**로, 팝, 록, 팟캐스트에 잘 어울리는 약간의 상향 저음 강조가 있습니다.
-- **IP67 방진·방수 등급** — 담수 1m 깊이에서 30분간 완전 방수가 가능하며, 모래, 비, 수영장에 빠뜨려도 견딥니다.
-- **PartyBoost 페어링** — 여러 JBL PartyBoost 호환 스피커를 연결하여 스테레오 또는 증폭 사운드를 구현합니다.
-- 다른 두 모델보다 가볍고 컴팩트하여 해변 가방이나 배낭에 넣기 가장 쉽습니다.
+**추천 시나리오:** 가방에 넣어 출퇴근·캠핑·욕실·주방에서 쓰고, 15만 원 안팎의 예산으로 방수와 휴대성을 우선하는 사람.
 
-### 단점
+<p><a href="https://link.coupang.com/a/jDtjZ912k0" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 JBL Flip 7 현재 가격 보기 →</strong></a></p>
 
-- 배터리 수명(16시간)은 좋지만 동급 최고는 아닙니다. 높은 볼륨(80% 이상)에서는 실제 재생 시간이 10–11시간으로 떨어지는 경우가 많습니다.
-- LDAC 또는 aptX를 지원하지 않아 블루투스 오디오는 SBC와 AAC로 제한되며, 고해상도 음원을 가진 오디오파일에게는 아쉬울 수 있습니다.
-- 충전 포트는 USB-C이지만 일부 지역에서는 전원 어댑터가 포함되지 않으므로 별도의 USB-C 충전기가 필요합니다.
+## 2. Ultimate Ears Boom 4 — 272,800원
 
-**분석 요약:** Flip 7은 합리적인 가격에 균형 잡힌 스피커를 제공하는 JBL의 전통을 이어갑니다. 사운드 성향은 세 모델 중 가장 중립적이어서 보컬과 어쿠스틱 트랙이 뭉개지지 않고 또렷하게 들립니다. LDAC 부재는 일반 청취자에게는 결정적인 단점이 아니며, IP67 등급은 현실적인 야외 사용에 충분합니다.
+![Ultimate Ears Boom 4 휴대용 방수 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/IPGIBpPPzXLBERNGIK3mbOndLxWvt7f4kRN37RcGHF4ZkHLKzM0GjZD527HB54wy-wROFn-grpR53ywCR_rTNKq1o4y13x2yTZD-oN7LkbWmfVE5zuWwkpkgb4QUAhZFTYj7dbModMcZgLWmDEnjscGHthpS1kisGIJl-7Ub5dHb-cruE7XRDlWMnbnaAYOAcUbgGi9A0SzH7kJV93_ESy0z7uzWcOCXchmdDjtFQzbI3QE2EgJC8Ji1pxmfpH8oHH2kStts5A3nc-kp6Pp23bb4JEpiuu5X4cK82cf6DgB8r98Ps7MYa7Zf7L_8cld8zIIqec3_ZP48YCPtP2cnczs22w1BUVcx6uvRCZpVd0mvMTeM4HbhjLZ6npS065IGPEmn-QZEFd9ZkVnqItP0ZYdmaXOrH0y3cakklqlmMwzs3aApmC9LRs8qnlPuc4bLjZLzzojMCeOSbh6FPDpbB1vXKKi34DsIivxXupsNGWqQf54mSF44IulYXI0ECmOrheAYZzmSH1EAnefkOlFGfrLHMe_O1qjmLfFcEoAeu6naBXo=)
 
-**결론:** 어디서든 좋은 소리를 내면서도 가격 부담이 없는, 집어 들고 나가기 좋은 스피커를 원하는 사람을 위한 최고의 만능 제품입니다.
+쿠팡 판매 제목에 Ultimate Ears Boom 4, 휴대용 방수 블루투스 스피커, 360도 몰입형 사운드, 야외용 플로팅 스피커, 15시간 배터리, 147피트(약 45m) 범위, 블랙이라고 적힌 모델입니다. 조회 가격은 272,800원으로 다섯 모델 중 가장 비쌉니다. 360도 사운드와 물에 떠오르는 설계, 긴 블루투스 연결 거리는 야외·수영장·캠핑에서 강점입니다. 다만 18W RMS 출력은 Sony SRS-XE300(36W)의 절반 수준이고 가격은 더 높아, "360도 방향성과 플로팅"이라는 특수 기능에 값을 매기는 제품입니다. 실내에서 한 방향으로 듣는다면 가격 대비 매력이 떨어질 수 있습니다.
 
-## 2. UE Boom 4
+**장점:** 360도 사운드와 플로팅 설계로 야외·물가에서 쓰기 좋고, 연결 거리가 길어 넓은 공간에서 편합니다. IP67 방수·방진과 15시간 배터리를 갖췄습니다.
 
-### 장점
+**단점:** 다섯 모델 중 가격이 가장 높고, 출력은 Sony보다 낮습니다. 국내 정식 A/S 여부와 보증 기간은 판매 페이지에서 확인해야 합니다.
 
-- **진정한 360° 사운드 분산** — 원통형 디자인이 사운드를 모든 방향으로 고르게 투사하여 스피커를 그룹 중앙에 놓을 때 최적 청취 지점이 넓어집니다.
-- **크기 대비 깊고 울림 있는 저음** — 양쪽 끝의 패시브 라디에이터 덕분에 힙합, EDM, 영화 사운드트랙에서 확실한 효과를 봅니다.
-- **내구성 있는 패브릭 메시**와 고무 처리된 엔드 캡이 낙하, 충격, 거친 취급을 견딥니다.
-- **간단한 온보드 컨트롤** — 대형 볼륨 +/− 버튼과 원터치 재생목록을 위한 전용 매직 버튼(앱 필요)이 있습니다.
+**추천 시나리오:** 수영장·강가·캠핑처럼 물과 넓은 공간이 있는 야외 활동을 즐기고, 360도 사운드를 원하는 사람.
 
-### 단점
+<p><a href="https://link.coupang.com/a/jDtj0eEL5o" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 UE Boom 4 현재 가격 보기 →</strong></a></p>
 
-- 15시간 배터리 수명은 세 제품 중 가장 짧으며, 최대 볼륨에서는 약 9시간으로 줄어듭니다. 하루 종일 사용하려면 자주 충전해야 합니다.
-- **스피커폰 기능 없음** — Boom 4에는 마이크가 없어 통화하거나 음성 비서를 사용할 수 없습니다.
-- 동반 앱(UE | BOOM)의 EQ 커스터마이징 옵션이 JBL이나 Sony 앱보다 적습니다. 몇 가지 프리셋만 제공됩니다.
+## 3. Sony SRS-XE300 — 175,890원
 
-**분석 요약:** Boom 4의 핵심 판매 포인트는 무지향성 사운드입니다. 피크닉 테이블 중앙이나 잔디 위에 스피커를 놓고 친구들이 둘러앉는 경우가 많다면 Boom 4가 가장 일관된 청취 경험을 제공합니다. 다만 마이크가 없고 배터리 수명이 짧아 통화나 장기 캠핑 여행용 스피커를 원하는 사용자에게는 실망스러울 수 있습니다.
+![소니 무선 스피커 SRS-XE300 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/1zC7hVOTzNJ_w9bW17i-lt1BRfps0NKmjC0xpfHwAk2WqTBPoToAjkxl2_r6ORRn7BT8YaSNZFKM4u1Ba4UNTvh_Za8RN3G_WGYQwwGPfwWG-Abh-8G2QH5guT5apDbuE5YdkeZxX5yeJN1uijhwnfL7E45yUgpmdkFu1w_wwz_MuFIBiMWeBiOIBrG-W81mAgoljGzgVFMcuLJpcb-UJP6MBtaOThltUXjq0fNpGYd593kgGDQjMeLPgPotC3NjcpFMRQmbi51dL69oQQQgHCALPYujzCpmlJbID27Mi3yI4IDh8MORLdp8RRRclBRDfrH0g1BT8pUZ3RRKZUM4JY6_T8Xunl0APGxF_A01FktC8moXvjHkXxga3HX3E3f3KvdEYOzWy_1D_ZTKA-t2OmfTPJ0kpOItUQYR1DoM4Xspl8gNLcfRvpRX2mpALpym3cVOaauk0qMWKizVR5l2tO7pNqHEQI8VTlYzI1ehgde6Wx_9NzzQg0dLjbv48Xc33_zPQKwHOJ2Dr4m1XKZ4eTZInWVK6Qr2hlhXW4zw0lGYWaEx)
 
-**결론:** 모두가 스피커 주위에 둘러앉는 사교 모임에 이상적이며, 저음이 우선이라면 좋은 선택입니다.
+쿠팡 판매 제목에 소니 무선 스피커 SRS-XE300, 방수 IP67, 넓은 청취 영역, 핸즈프리 통화, 롱 24시간, SRS-XE300 BC 블랙이라고 적힌 모델입니다. 조회 가격은 175,890원으로 무료배송 표시가 있습니다. 36W RMS 출력과 24시간 배터리, IP67 방수·방진, LDAC 코덱 지원이 특징입니다. 이 글의 세 기본 모델 중 출력과 배터리 시간이 가장 크며, 넓은 청취 영역(라인 사운드)을 강조하는 구조라 거실·야외에서 여러 명이 둘러앉아 듣기 좋습니다. 무게가 약 1.30kg으로 Flip 7의 두 배가 넘으므로, 매일 가방에 넣고 다니기보다는 집·차량·캠핑 사이트에 두고 쓰는 용도에 맞습니다.
 
-## 3. Sony SRS-XE300
+**장점:** 36W 출력과 24시간 배터리로 다섯 기본 모델 중 가장 오래, 크게 들을 수 있습니다. LDAC와 IP67, 핸즈프리 통화를 지원합니다.
 
-### 장점
+**단점:** 무게가 1.30kg으로 무겁고, 크기 때문에 휴대용 가방에는 부담이 됩니다. IP67이어도 수중에 완전히 담그는 장시간 사용은 피하고, 판매 페이지의 방수 조건을 확인하세요.
 
-- **동급 최고의 배터리 수명** — 중간 볼륨에서 최대 24시간, 70–80% 볼륨에서도 16–18시간을 기대할 수 있습니다. 보조 배터리 없이 주말 캠핑을 떠날 수 있는 스피커입니다.
-- **세 모델 중 가장 큰 출력**(36W RMS)으로 작은 뒤뜰이나 큰 방을 왜곡 없이 채울 수 있습니다.
-- **LDAC 코덱 지원** — 호환되는 Android 기기와 페어링 시 거의 무손실에 가까운 블루투스 스트리밍이 가능합니다.
-- **에코 캔슬레이션이 적용된 내장 마이크**로 선명한 핸즈프리 통화가 가능하며, Google Assistant와 Alexa를 지원합니다.
-- **IP67 등급**과 염수 저항성(노출 후 세척 권장).
+**추천 시나리오:** 거실·베란다·캠핑 사이트에 두고 여러 명이 함께 음악을 듣고, 배터리 시간과 출력을 우선하는 사람.
 
-### 단점
+<p><a href="https://link.coupang.com/a/jDtj0jAytg" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Sony SRS-XE300 현재 가격 보기 →</strong></a></p>
 
-- 가장 무겁고 부피가 큽니다. 무게 1.30kg, 부피는 Flip 7의 약 두 배로 배낭 주머니에 휴대하기 불편합니다.
-- 사운드 성향은 저음이 강조되지만 Flip 7에 비해 중역이 다소 부밍하거나 디테일이 떨어질 수 있습니다.
-- 세 제품 중 가격이 가장 높습니다. 실판매가 할인은 흔하지만 정가는 더 크고 강력한 파티 스피커와 비슷한 수준입니다.
+## 4. JBL Charge 6 — 199,000원
 
-**분석 요약:** Sony는 SRS-XE300에서 배터리 지속 시간과 최대 음량을 최우선으로 삼았고, 그것이 확실히 드러납니다. LDAC 지원은 고해상도 음원을 가진 Android 사용자에게 실질적인 이점입니다. 매일 밤 충전하지 않아도 된다는 점 때문에 추가 무게를 기꺼이 감수하는 사람이 많을 것입니다. 하지만 휴대성을 배터리보다 우선시한다면 다른 두 모델이 더 나은 선택입니다.
+![삼성공식파트너 JBL CHARGE6 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/0sA-DuLacb-kXrSD0kyN_yMvbMAtpp24e0sYESFFHkJaxXTiWS--1jn2sT571YUDgPUlDUOicP4vAPqe2H6hxZ67bnQA16pXLpLqaoJwr1UrjyLT7y1B6jWdkH02MRe3Ghpmq81MCHXCbWZFvGPHfsHpwYWldDbkvIypjLOENwubDvxhoXU8U_0HUfOWVVpDKBjDOihjb4amFRL2PkMy6OS7Qky-NzNPa9vLTQab7J-KcZ9m1T6HeXo5c1rk_tLWoDx6u2CKIph-L8uY4dwt4PtIZZGbm4S9k-gEnbhS5K406X-eMro2OVMjiH2EVUQhVXnkkKVl6q0SeTIjN6UKdF-Ydph4izdcw4krLhglhN9cxJ5ANREgW388eDPjcUqozr-Dk1aAriyf4Hwcj2f49FdTZzKs7b7uYIF6J93TlL0JSthmuqArpg8dXPCFbpq8Ysfo-ZoVGUln8OuN7KhghVdQ_bDvdvy0wc7Ozt6PxMutxiCIvuSfN6sbORydSVVNmhWRiEn-Me7jzSXCpmWLnRHhwS7gsfDmdBaQixftIjxjf9A=)
 
-**결론:** 장거리 여행, 야외 작업, 전자기기 충전을 자주 잊는 사람에게 최적입니다.
+쿠팡 판매 제목에 삼성공식파트너 JBL CHARGE6, AI 사운드부스트, 24시간 재생, 보조배터리 기능, Auracast, IP68 방수방진, 핸드스트랩, 야외·캠핑 무선 스피커라고 적힌 모델입니다. 조회 가격은 199,000원으로 무료배송 표시가 있습니다. Flip 7보다 한 단계 위 모델로, 판매 제목 기준 24시간 재생과 IP68 방수방진, 스마트폰을 충전할 수 있는 보조배터리 기능을 갖췄습니다. Auracast는 여러 대의 호환 스피커를 동시에 연결하는 기능입니다. 출력(W)과 무게는 판매 제목에 적혀 있지 않아 상세 페이지에서 확인해야 합니다.
+
+**장점:** 24시간 재생, IP68, 보조배터리 기능으로 야외에서 오래 쓰기 좋습니다. Flip 7과 같은 JBL 계열이라 앱·버튼 조작이 익숙합니다.
+
+**단점:** Flip 7보다 크고 무거우며, 충전을 겸하면 스피커 배터리가 더 빨리 줄어듭니다. 정확한 출력과 무게는 판매 페이지 확인이 필요합니다.
+
+**추천 시나리오:** 캠핑·차박에서 스피커와 스마트폰 보조배터리를 하나로 해결하고, IP68 방수방진을 원하는 사람.
+
+<p><a href="https://link.coupang.com/a/jDtj0oablY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 JBL Charge 6 현재 가격 보기 →</strong></a></p>
+
+## 5. Bose SoundLink Flex 2 — 179,000원
+
+![보스 사운드링크 플렉스 2 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/NAQnmvSEtHxmQg-_NKIIcEFAwMWQ364rkJ7gMH-0jCta4QR9pznGaeC2tzkFeqs_DVS8vJPbMajUrpqVp9uRZoCS0zyoc99KXFfyaUky0pcU1DljhChceItOYuMLUhZsON5QiIg3M8_VW43y3J2UReboQRofZGu-G3-VJgtL7Gv3oT1rGivlIi5srR_gCq_n6ioUX5ID8EpKZXMcbUxPjD5noBbYe_f1LR7j6TncmJP0IFbILKGja3dD1o26uYf488f8S7AyhIsv-OYFNVZUriJST0Nj1LB4AC1LDqb8NvsljN2K1eT1ZwojdJ3E55K8jqxs0yQ6TtRNUjkS7w3dzFbaZbT08yNizu3fGAlM7LwUxdRq1RcRQTFdwOp2e1dG93my0j8TWwzNz0aCezbSZtoNX3VfigTr_3UiRQ2SgAHiYmXUU-5SViufxryc_Tv6bbLVRUDm2Uq4pRLqUUq1cwXyLBr8H3kYj4qhOxMMk1BXCz_yaT0UIuZ4mubXKxk33anc8Fed_B1epahKEtg9wdauki4QwQ==)
+
+쿠팡 판매 제목에 보스 사운드링크 플렉스 2, Bose SoundLink Flex 2, 샌드스톤이라고 적힌 모델입니다. 조회 가격은 179,000원입니다. 보스 특유의 저음과 자연스러운 음색으로 알려진 휴대용 스피커 라인의 2세대 모델이지만, 이 리스팅 제목에는 출력·배터리·방수 등급이 적혀 있지 않아 표에 수치를 비워 두었습니다. 같은 제품의 다른 색상(블랙)도 검색 결과에서 179,000원으로 보였으므로 색상별 가격 비교가 가능합니다. 구매 전에 판매 페이지에서 방수·방진 등급과 배터리 시간을 확인하고, 야외용이라면 IP 등급을 우선하세요.
+
+**장점:** 보스 브랜드의 음색과 마감을 18만 원 안팎에 살 수 있습니다. 실내 거실·책상 위에서 음악 감상용으로 무난합니다.
+
+**단점:** 판매 제목 기준으로 방수·배터리·출력 수치가 확인되지 않아 야외용으로 단정하기 어렵고, 가격이 Flip 7보다 높습니다.
+
+**추천 시나리오:** 실내에서 저음과 음색을 중시하고, 보스 브랜드 제품을 휴대용으로 하나 두고 싶은 사람.
+
+<p><a href="https://link.coupang.com/a/jDtj0s8jIG" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Bose SoundLink Flex 2 현재 가격 보기 →</strong></a></p>
+
+## 알리익스프레스에서 고르는 보조 옵션 4종 (2026년 12월 20일 조회)
+
+### 1. JBL Flip 7 방수 스피커 리스팅 (IP68 표기) — $42.13
+
+![JBL Flip 7 방수 스피커 병행 리스팅 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5e53ac51e4924a5c86364580ee8b34ddV.jpg)
+
+표시 정가 $87.78에서 52% 할인된 $42.13, 최근 주문 수 361건으로 조회된 JBL Flip 7 리스팅입니다. 판매 제목에 IP68 방수·방진과 사운드 부스트가 적혀 있습니다. 쿠팡 정식 유통가(149,900원)의 3분의 1 수준이지만, 알리익스프레스의 이 리스팅은 병행·재고 상품일 가능성이 높아 정품 보증과 A/S를 받기 어려울 수 있습니다. 정품 여부·보증은 판매 페이지에서 확인하고, 메인 스피커를 정식으로 오래 쓸 생각이라면 쿠팡 정품을 권합니다.
+
+### 2. JBL Flip 7 포터블 블루투스 스피커 리스팅 (IP67 표기) — $38.21
+
+![JBL Flip 7 포터블 블루투스 스피커 리스팅 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S174f7d34869741c0a2f2c2d58a575e3eQ.jpg)
+
+표시 정가 $79.61에서 52% 할인된 $38.21, 최근 주문 수 117건으로 조회된 또 다른 Flip 7 리스팅입니다. 판매 제목에 IP67 방수라고 적혀 있지만 쿠팡 정품 리스팅·제조사 공개 스펙은 IP67 기준이므로, IP68 표기와 차이가 납니다. 판매자 표기를 그대로 믿기보다 상세 페이지의 모델명과 보증을 확인하고, 저렴한 가격만 보고 정품과 동일하다고 단정하지 마세요.
+
+### 3. SIKAI 실리콘 보호 케이스 (JBL Flip 7용, 충격·스크래치 방지) — $6.14
+
+![SIKAI JBL Flip 7 실리콘 보호 케이스 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbe428a3c255e43fd8b1757eabe272830c.jpg)
+
+표시 정가 $12.29에서 50% 할인된 $6.14, 최근 주문 수 489건으로 조회된 실리콘 케이스입니다. 판매 제목에 JBL Flip 7용, 충격·스크래치·낙하 방지라고 적혀 있습니다. 캠핑·차량·테이블 위에서 스피커가 긁히는 것을 줄이는 보조 액세서리로, 정품 Flip 7을 샀다면 함께 사기 좋습니다. 다만 케이스를 씌우면 버튼 조작과 충전 포트 접근이 조금 불편해질 수 있습니다.
+
+### 4. Ortizan 40W 블루투스 스피커 (30시간, IP7 방수, 블루투스 5.3) — $21.05
+
+![Ortizan 40W 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
+
+표시 정가 $24.39에서 13% 할인된 $21.05, 최근 주문 수 4,647건으로 조회된 저가 스피커입니다. 판매 제목에 40W 출력, 30시간 재생, IP7 방수, 블루투스 5.3이 적혀 있습니다. 쿠팡 정품 스피커보다 훨씬 저렴하지만, 출력·배터리 표기는 판매자 주장이며 음질·내구성은 브랜드 제품과 차이가 있을 수 있습니다. 보조용·선물용·저가 테스트 목적이 아니면 메인 스피커는 쿠팡 정품을 권합니다.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3aV2Ks5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Flip 7 리스팅 1 현재 가격 보기 →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3HEYFZj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Flip 7 리스팅 2 현재 가격 보기 →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c45d7wxb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 SIKAI 케이스 현재 가격 보기 →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4D8MOhJ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Ortizan 스피커 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오별 승자
 
-| 시나리오 | 승자 | 이유 |
+| 상황 | 승자 | 이유 |
 | --- | --- | --- |
-| 수영장 옆 또는 해변 파티 | JBL Flip 7 | 가장 가볍고 완전 방수이며 헹구기 쉽습니다. 주변 소음을 뚫을 만큼 사운드가 밝습니다. |
-| 그룹 피크닉 또는 잔디 모임 | UE Boom 4 | 360° 사운드와 깊은 저음으로 어디에 앉든 모두가 만족합니다. |
-| 주말 캠핑 여행 | Sony SRS-XE300 | 24시간 배터리로 보조 스피커나 보조 배터리를 가져갈 필요가 없습니다. |
-| 핸즈프리 통화 및 음성 제어 | Sony SRS-XE300 | 마이크가 있는 유일한 모델이며, 에코 캔슬레이션이 회의 통화에 잘 작동합니다. |
-| 저음이 강한 음악(EDM, 힙합) | UE Boom 4 | 패시브 라디에이터가 같은 가격대의 다른 제품이 따라잡을 수 없는 펀치감 있는 저음을 제공합니다. |
-| 요리나 작업 중 배경 음악 | JBL Flip 7 | 중립적인 튜닝으로 대화를 방해하지 않으며, 컴팩트한 크기로 카운터 위에 잘 어울립니다. |
+| 가볍게 들고 다니며 욕실·주방·출퇴근 | JBL Flip 7 | 0.64kg·20W·IP67·16시간, 149,900원으로 가장 균형 잡힘 |
+| 야외·물가에서 360도로 둘러 앉기 | UE Boom 4 | 360도 사운드와 플로팅 설계, 45m 연결 거리 |
+| 거실·캠핑에서 여러 명이 크게 듣기 | Sony SRS-XE300 | 36W·24시간·LDAC, 다섯 기본 모델 중 최대 출력 |
+| 캠핑·차박에서 보조배터리까지 | JBL Charge 6 | 24시간·IP68·보조배터리·Auracast |
+| 실내에서 저음·음색 중심 | Bose SoundLink Flex 2 | 보스 음색과 마감, 179,000원 |
+
+## 구매 전 체크리스트
+
+1. **주 사용 환경을 정한다.** 욕실·주방·야외라면 IP67 이상, 실내 거실이라면 음색과 출력을 먼저 봅니다.
+2. **무게와 크기를 확인한다.** 매일 가방에 넣을 거라면 0.7kg 이하, 집에 둘 거라면 1.3kg도 괜찮습니다.
+3. **최대 음량에서의 배터리 시간을 본다.** 공개 스펙의 배터리 시간은 보통 중간 음량 기준입니다. 큰 소리로 오래 들을 계획이면 여유를 두세요.
+4. **코덱과 연결 기능을 확인한다.** LDAC·Auracast·TWS 페어링 등 필요한 기능이 모델마다 다릅니다.
+5. **정품 보증을 확인한다.** 알리익스프레스 저가 리스팅은 병행·재고 상품일 수 있으므로, 메인 스피커는 국내 정식 유통과 A/S를 확인하세요.
 
 ## 자주 묻는 질문
 
-### Q1. 야외 사용에 가장 좋은 음질을 가진 스피커는 무엇인가요?
+### 야외에서 가장 좋은 음질을 가진 스피커는 무엇인가요?
 
-답은 무엇을 중요하게 여기는지에 따라 다릅니다. JBL Flip 7은 가장 균형 잡힌 사운드를 제공하여 야외에서도 보컬과 어쿠스틱 음악이 또렷하게 들립니다. UE Boom 4는 사운드를 모든 방향으로 투사하고 저음이 더 강해 파티에 좋습니다. Sony SRS-XE300은 가장 크고 넓은 공간을 채울 수 있지만, 저음 강조 튜닝 때문에 근거리에서는 다소 부밍하게 들릴 수 있습니다. 일반적인 야외 사용에는 명료성 측면에서 Flip 7을 추천합니다.
+넓은 야외에서 여러 명이 듣는다면 36W 출력과 24시간 배터리의 Sony SRS-XE300이 유리합니다. 360도 사운드와 물에 뜨는 설계를 우선한다면 UE Boom 4가 맞고, 휴대성을 우선하면 JBL Flip 7이 낫습니다. 음질은 음악 취향과 배치 환경에 따라 달라지므로, 가능하면 매장에서 직접 들어 보세요.
 
-### Q2. 스테레오 사운드를 위해 스피커 두 대를 페어링할 수 있나요?
+### 스테레오 사운드를 위해 스피커 두 대를 페어링할 수 있나요?
 
-네, 하지만 브랜드마다 방식이 다릅니다. JBL Flip 7은 PartyBoost를 사용하여 여러 JBL PartyBoost 스피커를 스테레오 또는 파티 모드로 연결할 수 있습니다. UE Boom 4는 UE 앱에서 PartyUp을 사용해 최대 150개의 Boom 스피커를 연결할 수 있습니다(대부분에게는 과하지만요). Sony SRS-XE300은 Party Connect를 지원하여 다른 호환 Sony 스피커와 페어링할 수 있습니다. 이 시스템들은 서로 호환되지 않으므로 같은 브랜드 제품을 사용해야 합니다.
+모델마다 페어링 기능이 다릅니다. JBL 계열은 Auracast나 파티 부스트, Sony는 호환 모델과의 페어링 등 브랜드별 방식이 있으므로 판매 페이지에서 두 대 연결 가능 여부를 확인하세요. 같은 모델 두 대가 필요한지, 같은 브랜드 계열이면 되는지도 확인해야 합니다.
 
-### Q3. IP67 방수는 수영장에서 충분한가요?
+### IP67 방수는 수영장에서 충분한가요?
 
-IP67은 스피커를 담수 1m 깊이에서 30분간 담글 수 있다는 뜻입니다. 실수로 수영장에 빠뜨려도 견디지만, 지속적인 수중 사용을 위한 설계는 아닙니다. 수영장 물(염소)이나 바닷물에 노출된 후에는 담수로 헹구고 충전 전에 완전히 말리세요. 이 비교의 세 스피커 모두 IP67 등급이므로 동일하게 보호됩니다.
+IP67은 먼지가 거의 들어가지 않고 일정 시간 물에 잠겨도 견디는 등급입니다. 수영장 옆에서 튀는 물이나 일시적으로 물에 빠지는 상황에는 충분하지만, 장시간 물속에 담그거나 염소·바닷물에 반복 노출되는 것은 피하세요. 사용 후에는 담수로 헹구고 완전히 말리는 것이 좋습니다.
 
-### Q4. 높은 볼륨에서 배터리는 실제로 얼마나 오래 가나요?
+### 높은 볼륨에서 배터리는 실제로 얼마나 오래 가나요?
 
-공식 배터리 수명은 볼륨 50% 기준으로 측정됩니다. 볼륨 80–100%에서는 공식 수치의 약 60–70%를 기대하세요. JBL Flip 7은 약 10–11시간, UE Boom 4는 약 9–10시간, Sony SRS-XE300은 약 16–18시간 지속됩니다. 최대 볼륨으로 자주 음악을 재생한다면 하루 종일 사용할 수 있는 제품은 Sony뿐입니다.
+공개 스펙의 배터리 시간(16·24시간 등)은 보통 중간 음량 기준입니다. 최대 음량으로 계속 틀면 배터리 시간이 크게 줄어듭니다. 야외에서 하루 종일 쓸 계획이라면 보조배터리 기능이 있는 JBL Charge 6나 여유 있는 용량의 모델을 고르세요.
 
-### Q5. 이 스피커들은 전화 통화에 적합한가요?
+### 이 스피커들은 전화 통화에 적합한가요?
 
-Sony SRS-XE300만 내장 마이크가 있어 스피커폰으로 사용할 수 있습니다. JBL Flip 7과 UE Boom 4에는 마이크가 없어 통화나 음성 비서를 처리할 수 없습니다. 회의 통화 기능을 겸하는 휴대용 스피커를 원한다면 Sony를 선택하세요.
+Sony SRS-XE300은 판매 제목에 핸즈프리 통화 기능이 명시돼 있습니다. 다른 모델도 내장 마이크가 있는 경우가 많지만 통화 품질과 마이크 성능은 모델마다 다르므로 판매 페이지에서 확인하세요. 통화가 중요하다면 마이크 성능을 별도로 비교하는 것이 좋습니다.
 
 ## 관련 가이드
 
-- [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 소니 SRS-XG500 리뷰: 30시간 배터리, IP66 방진방수, 마이크 입력. 야외 여름 파티용으로 JBL Charge 6와 비교한 솔직한 평가.
-- [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
-- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 세 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — Soundcore, EarFun, 삼성 저가형 이어버드의 실제 배터리·코덱·ANC 수치를 비교해 돈이 어디로 가는지 보여드립니다.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 방수 등급과 출력 기준으로 스피커를 고르는 기본 가이드입니다.
+- [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 소니의 더 큰 파티용 스피커를 리뷰했습니다.
+- [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 야외에서 함께 쓰는 무선 이어폰 비교입니다.
+- [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 통근·출장용 오디오 대안을 비교했습니다.
+
 ## 최종 평가
 
-사운드, 내구성, 배터리 수명, 실제 사용 편의성을 비교한 결과, 대부분의 사람에게는 **JBL Flip 7**을 최종 추천합니다. 음질, 휴대성, 가격의 균형이 가장 뛰어납니다. 그룹 환경에서 360° 사운드와 깊은 저음을 우선시한다면 **UE Boom 4**가 좋은 선택입니다. 배터리 지속 시간과 최대 음량이 필수라면 **Sony SRS-XE300**이 승리하며, 스피커폰 기능도 유일하게 지원합니다.
-
-**이런 분께 추천**
-
-| 프로필 | 추천 모델 |
-| --- | --- |
-| 컴팩트하고 다목적 스피커를 원한다 | JBL Flip 7 |
-| 소규모 야외 모임을 자주 연다 | UE Boom 4 |
-| 최대 배터리 수명과 음성 통화가 필요하다 | Sony SRS-XE300 |
-| 저음이 강한 음악을 듣는다 | UE Boom 4 |
-| LDAC 지원 Android 폰을 사용한다 | Sony SRS-XE300 |
-
-**이런 분께는 비추천**
-
-| 프로필 | 피해야 할 모델 | 이유 |
+| 모델 | 추천 상황 | 검토 시 우려 |
 | --- | --- | --- |
-| 중간 볼륨 이상으로 음악을 거의 재생하지 않는다 | Sony SRS-XE300 | 추가 무게와 비용이 불필요합니다. |
-| 핸즈프리 통화용 스피커가 필요하다 | JBL Flip 7 또는 UE Boom 4 | 둘 다 마이크가 없습니다. |
-| 작은 몸체에 가장 긴 배터리를 원한다 | UE Boom 4 | 배터리 수명이 가장 짧고 마이크도 없습니다. |
-| 중립적이고 디테일한 사운드를 선호한다 | Sony SRS-XE300 | 저음 강조로 중역이 가려질 수 있습니다. |
+| JBL Flip 7 (149,900원) | 가볍고 방수되는 휴대용을 15만 원 안팎에 원한다 | 20W 출력은 넓은 야외에서 대음량에 부족할 수 있다 |
+| UE Boom 4 (272,800원) | 야외·수영장에서 360도 사운드와 플로팅을 원한다 | 가격이 가장 높고 출력은 Sony보다 낮다 |
+| Sony SRS-XE300 (175,890원) | 거실·캠핑에서 여러 명이 크게 오래 듣는다 | 1.30kg으로 무거워 매일 휴대하기 부담이다 |
+| JBL Charge 6 (199,000원) | 캠핑에서 보조배터리 겸용과 IP68을 원한다 | 크고 무거우며 정확한 출력·무게는 판매 페이지 확인이 필요하다 |
+| Bose SoundLink Flex 2 (179,000원) | 실내에서 보스 음색과 마감을 우선한다 | 판매 제목에 방수·배터리 수치가 없어 야외용으로 단정하기 어렵다 |
 
-**총 소유 비용(3년):** 세 모델 모두 배터리 교체가 불가능하므로 3년간 비용은 사실상 구매 가격에 USB-C 케이블 한두 개를 더한 수준입니다. 정상적인 사용 시 배터리 수명은 3–5년으로 예상됩니다. JBL Flip 7은 낮은 가격과 교체 부품의 광범위한 유통으로 장기적 가치에서 약간 우위에 있습니다. Sony SRS-XE300은 주말 여행용 보조 배터리를 별도로 구매하지 않아도 된다면 높은 초기 비용이 정당화될 수 있습니다. 이 스피커들 중 유료 구독이나 전용 액세서리가 필요한 제품은 없습니다.
-
-<!-- aipick-approval-modules:v1 -->
-
-## 실무에서 확인할 점
-
-공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
-
-## 주의·한계: 공개 리스팅이 증명하지 않는 것
-
-가격·번들 SKU·펌웨어는 수시로 바뀝니다. Limits listed on the official page still own the decision.
-
-## 제조사·규제 기관 페이지
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| 확인 항목 | 어디서 검증 | 왜 필요한가 |
-| --- | --- | --- |
-| 표기 스펙 | 제조사 데이터시트 | 이 글의 숫자는 실시간 호가가 아님 |
-| 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
-
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+결론적으로 **가장 가볍고 균형 잡힌 선택은 JBL Flip 7**, **가장 크게 오래 듣는 선택은 Sony SRS-XE300**, **360도·플로팅은 UE Boom 4**, **보조배터리 겸용은 JBL Charge 6**, **실내 음색은 Bose SoundLink Flex 2**입니다. 알리익스프레스의 Flip 7 저가 리스팅은 정품 보증이 불확실하므로 보조·케이스용으로만 보고, 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 스펙을 다시 확인하시길 권합니다.

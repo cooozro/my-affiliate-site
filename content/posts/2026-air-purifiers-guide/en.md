@@ -1,9 +1,6 @@
 ---
-title: 'Small-Room Air Purifiers: CADR, Filter Math, Noise, and Running Costs'
-description: >-
-  Five compact air purifiers compared for bedrooms and dorms — CADR fit, HEPA
-  filter types, sleep-mode noise, and annual running cost during summer AC
-  season.
+title: 'Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost'
+description: 'Checked 20 December 2026: OA, SureHome, Winix, Samsung BlueSky and LG PuriCare purifiers plus AliExpress minis compared on coverage, noise and filter cost.'
 date: '2026-06-30'
 tags:
   - air purifier
@@ -14,247 +11,207 @@ tags:
 contentProfile: buying-guide
 draft: false
 noindex: false
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-air-purifiers-guide/hepa-air-purifier-room-air-cleaner-device-cover.jpg
 coverImageAlt: HEPA air purifier in a small bedroom
 coverImageAltKo: 작은 침실의 HEPA 공기청정기
 coverImageCredit: Uploaded via admin
 coverImageProvider: admin-upload
-updatedAt: '2026-08-26T14:14:08.602Z'
+updatedAt: '2026-12-20T11:41:17.000Z'
+automationBuffer: true
 publishedAt: '2026-06-30T13:06:30.000Z'
 imageSearchKeywords:
   - HEPA air purifier
   - room air cleaner device
   - indoor air purifier
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on coverage (CADR), filter type and replacement cost, sleep noise, and running and upkeep costs — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we compare compact air purifiers using public CADR ratings, filter specifications, and listed retail prices. For small bedrooms and dorm rooms during summer cooling season, **CADR matched to room size and honest filter replacement cost** predict satisfaction more reliably than marketing claims about “medical grade” air.
+## Small air purifiers for winter heating season: CADR, filters, and running cost
 
-## Introduction: why small-room purifiers matter when AC runs all summer
+In winter, windows stay shut and heating runs for hours. Dry indoor air lets dust float instead of settling, and when ventilation is rare, cooking odours, fine dust, and pet smells linger. Choosing by a "HEPA so it's good" phrase is an easy way to go wrong. Read **coverage (m²) and CADR**, **filter replacement interval and first-year filter cost**, **sleep-mode noise**, and **upkeep relative to purchase price** together.
 
-Last Saturday morning I opened the bedroom door and **the AC was humming fine — yet the air still felt stuffy**. Windows sealed overnight, cool air on top of dust and pet smell. From the public spec sheet: many homes nail temperature and **miss particles**.
+This guide compares five air purifiers sold on Coupang on 20 December 2026 (OA Pure OA-AP005, SureHome 4th-gen compact, Winix Tower Edge Compact, Samsung BlueSky 3100, and LG PuriCare 360 Hit 50 m²) by coverage and price band, and lists three mini purifiers and a Xiaomi filter found on AliExpress the same day as secondary options. Prices are snapshots from that date.
 
-In the first half of 2026, heat-season habits push more people to **seal windows and run air conditioning for hours**. Closed-room cooling improves comfort but reduces natural ventilation — dust, pet dander, cooking residue, and outdoor pollen that enters when you briefly open a window can linger longer indoors. A purifier sized for a **small room (roughly 100–180 sq ft / 9–17 m²)** can lower particle load without fighting your AC for airflow. From a marketing eye, “medical grade” copy sells less well than **CADR matched to room size plus honest annual filter cost**.
+1. **Match room area to rated coverage.** Rated coverage is under standard conditions. If the room is larger or the kitchen and living room are open, step one model up. A 10–15 m² bedroom suits around 20 m²; a living room over 30 m² suits 40–60 m².
+2. **Check CADR and filter layout.** CADR shows how much clean air the unit delivers per minute. Check the HEPA grade (H13, H12, and so on) and whether activated carbon is included.
+3. **Calculate the first-year filter cost.** A cheap body with frequent filter changes can cost more over three years. Check dedicated filter price and replacement interval on the listing.
+4. **Check sleep noise and airflow.** For a bedroom, sleep-mode noise (dB) matters. Higher airflow means more noise, so nighttime low-noise mode is realistic.
+5. **Check power draw and sensor features.** Multiply rated power by daily hours, and check dust/odour sensors and auto mode.
 
-public listings and manufacturer spec sheets **five value-focused compact purifiers** for bedrooms, dorms, and desk nooks — public manufacturer specs, OEM filter prices, and open reviews, not seller scripts. Focus stays on **verifiable CADR, filter type, sleep-speed noise, and annual running cost**. Small tip: check replacement-filter stock before peak season so you are not stuck waiting mid-summer.
+## Five small air purifiers side by side (Coupang, 20 December 2026)
 
-**Key takeaway:** For tight budgets, IKEA FÖRNUFTIG covers a desk nook; for smart-app control and quiet sleep mode, Levoit Core 300S leads; for the lowest long-term filter spend in a small bedroom, Winix 5500-2’s washable pre-filter and carbon layer pay off if you accept a larger footprint.
+| Model | Coupang price | Coverage and features | Price band | Best suited to |
+| --- | --- | --- | --- | --- |
+| OA Pure OA-AP005 | ₩34,800 | OA-AP005, white | ₩30,000 entry | Desk-side or small-room secondary purifier |
+| SureHome 4th-gen compact | ₩126,800 | Small air purifier, 4th generation | ₩100,000 compact | Bedroom or studio main purifier |
+| Winix Tower Edge Compact | ₩116,100 | 19.8 m² | ₩100,000 compact | Bedroom or study around 20 m² |
+| Samsung BlueSky 3100 | ₩199,000 | 33.1 m² | Around ₩200,000 | Studio or living room around 33 m² |
+| LG PuriCare 360 Hit | ₩244,960 | 50 m² | Around ₩250,000 | Large living room or whole studio (50 m²) |
 
----
+Prices are Coupang listings from 20 December 2026 and vary by option, coupon, and delivery. For models whose title does not state coverage, each section explains where to check it.
 
-## How these figures were sourced
+## Five air purifiers actually on sale on Coupang
 
-This comparison is **editorial research** — I cross-check public manufacturer specs, listed retail prices, and open reviews. We do **not** use proprietary seller APIs or private seller databases.
+### 1. OA Pure air purifier OA-AP005 (white) — ₩34,800
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets and AHAM listings | CADR, room-size claims, filter type |
-| User rating | Public review platform averages | Quality signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Motor noise, sensor drift, seal gaps |
-| Running cost | OEM replacement filter MSRP + rated wattage | Annual ownership estimate |
+![OA Pure air purifier OA-AP005 in white (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ROoFH5phEE5EI5ahRN-0zYyXMrWKUgTBznIJChnhNdk9BxdIJuRr2BUnYx7bmUeGoywht4VMhXWRt5OlSOxzltmCKBoPmN9o_NNQTip9_Y_SH6TpK1P5tlaSAK_sdzZsDw9leaN-HJU3KWaRWf9n4INtM3bvBNgla4wF6viutkvfCMP9xYo08STdlWK4NPO2COFAufEZQ5ac6uXBzYEZLYqfQtEgwGDwdxmiw9qdMlGkbLEQrQFN_Jxe4sYoZvSKvGtJPQrpu81TU0ejAdoBb5w-JGu8jsp5en2keN5LPu9kDjEnZAiKjU9-4iGSLsciDuz39VM_EWytjHTjFBbZ04enJsGw3-rwoLsJ_kSOghVJV_sdKRSY5Pj1aiScTucJsgVspmuapXQzhjsQm_Iu4TFwzTyzrZNyEUbEnIUyxKNwXf4gq3PpWNo2jB8evCN_W45zLMaAejp-4IsABt7um7N9NJp0EMGcpyyk17gPZNJ5941BCwmPvVtHkkfJJxhR6EaF_y3Dqmg5dB6RnngrfqRGc271)
 
-We compute a **Small-Room Air Index (SRAI)** per model: appropriate CADR for rooms under 180 sq ft, lower sleep-mode noise, and lower estimated annual filter plus electricity cost raise the score. Room-size fit uses AHAM’s 4.8× CADR rule (minimum CADR in cfm ≈ room sq ft ÷ 4.8).
+The Coupang listing names the OA Pure air purifier, model OA-AP005, white — a compact model. At ₩34,800 with a Rocket Delivery label, it is the cheapest of the five here. It fits a desk-side or small-room secondary purifier or odour control near a studio kitchenette. The title gives no coverage or filter grade, so check the detail page; a small body has limits on strong airflow and large areas. Check filter replacement interval and price to estimate three-year cost.
 
-### CADR and filter types — read before the comparison table
+**Strengths:** Rocket Delivery in the ₩30,000 range makes entry or secondary use easy. A size that fits small spaces.
 
-| Term | What it means | Small-room note |
-| --- | --- | --- |
-| **CADR (smoke/pollen/dust)** | Clean-air delivery rate in cfm — higher moves air faster | Match smoke CADR to room size; oversized units can run on low and stay quieter |
-| **True HEPA (H13/H14)** | Captures ≥99.97% of 0.3 µm particles | Baseline for allergy-sensitive bedrooms |
-| **Carbon / activated charcoal** | Adsorbs odors and VOCs | Helpful near kitchens; replace on schedule, not “forever” |
-| **Washable pre-filter** | Traps large dust before HEPA | Cuts HEPA spend if you rinse monthly |
-| **Sleep / low fan dB** | Manufacturer noise at lowest speed | Under about 27 dB is bedroom-friendly; above about 50 dB competes with conversation |
+**Limits:** No coverage or CADR in the title, so it may be short as a main purifier for a large room; check filter interval and price.
 
----
+**Recommended scenario:** A one-person home wanting a ₩30,000 secondary purifier beside a desk, in a small room, or near the kitchen.
 
-## TOP 5 comparison table
+<p><a href="https://link.coupang.com/a/jDtkXBLx2O" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current OA Pure OA-AP005 price on Coupang →</strong></a></p>
 
-Reference prices as listed on manufacturer and major US storefronts in June 2026. Electricity estimate assumes 8 h/day on medium fan at $0.15/kWh.
+### 2. SureHome 4th-generation compact home air purifier (white) — ₩126,800
 
-| Rank | Model | Price (USD) | Smoke CADR | Room claim | Filter type | Sleep noise | Filter $/yr (est.) | Review | SRAI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Levoit Core 300S** | $99 | 141 cfm | 219 sq ft | H13 HEPA + carbon | 24 dB | about $45 | 4.7 | **9.0** |
-| 2 | **Winix 5500-2** | $160 | 246 cfm | 360 sq ft | Washable pre + HEPA + washable carbon | 27 dB | about $35 | 4.6 | **8.9** |
-| 3 | **Blueair Blue Pure 511** | $99 | 125 cfm | 180 sq ft | Particle + carbon mesh | 41 dB | about $80 | 4.5 | **8.5** |
-| 4 | **Honeywell HPA100** | $120 | 100 cfm | 155 sq ft | True HEPA | 50 dB | about $50 | 4.4 | **8.2** |
-| 5 | **IKEA FÖRNUFTIG** | $55 | — | about 107 sq ft | Particle (+ optional carbon) | 39 dB | about $20 | 4.3 | **8.0** |
+![SureHome 4th-generation compact home air purifier in white (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/z-bUUs7o0puOTXlizwaRzKuchPJiPQf8DkrmNhrZJ1SyseRo7QUilHbUJqrVJocGznNBhXRYWXA_N8fqCKY6RfBmF-2N-ylZUCKQhb0ekJNOVlpAfwa1hux0YmwiCah5KZ8Y0nrjubt7lqRpqpebmso5BHnDHYLsk4mdDijVAlJP6llQwGac9J3tFz-lNhr13XZ7BYQzsCs9ggvVafXmAUFcH6tqEooXj_kfm7alagDHXISupfjDP8jyAD-VPv3RayWocQlN7gWHTGlgWE9JfM0pVlkRAwASgEOWuv5ZSdDzn2JQBYOkkb4qqkfqr0DMJGXnusyhaCXKH3VqVjjPeBxYyyBLETIwmXkRecEaepjHP8zUWHK9hyw56mOxhdGY9W3c8LmISbTKR-AgvzQc9z2zhYyY_pYlm97qwL5OS1gWs6PbyfLPhlv7kbzOg_gMRFFoW7FHUiiR6qAwd-Df0FHJ9mYxHF8YL_BOW6kGiQ5nInwRI28HtXiy_l3yizZMUf6YPtdLqTS-PMEjmkKG4zuY8ZuVJ8U=)
 
----
+The Coupang listing names the SureHome 4th-generation compact home air purifier, white, 4th-gen compact air purifier. At ₩126,800 with a Rocket Delivery label. It is a compact purifier sized for bedrooms and studios, positioned as a 4th-generation model in the mid-₩100,000 band. The title does not give coverage (m²), CADR, or filter grade, so checking the detail page is essential, and the "4th generation" label alone does not settle performance. Check coverage, dedicated filter price, and sleep noise, then compare with the 33.1 m² Samsung BlueSky 3100 (₩199,000).
 
-## 1. Levoit Core 300S
+**Strengths:** A compact 4th-gen model in the ₩120,000–130,000 range with fast Rocket Delivery support. Sized well for a bedroom or studio.
 
-**Strengths:** Strong smoke CADR for the price (141 cfm), H13 True HEPA with carbon pre-layer, 24 dB Sleep Mode, app scheduling and filter-life tracking, compact 8.7″ footprint fits nightstands.
+**Limits:** Coverage, CADR, and filter grade are not in the title; a larger room needs a higher model.
 
-**Weaknesses:** Replacement filter bundles add up if you run 24/7 through pollen season; auto mode can ramp fan when cooking odors spike; not ideal for open-plan spaces.
+**Recommended scenario:** Bedroom or studio buyers seeking a compact purifier in the mid-₩100,000 band who can check specs on the detail page.
 
-**Editorial read:** ~{{krw:99}} plus about $45/year filters land near **$234 three-year TCO** (unit, filters, power) for a sealed 15 m² bedroom; 24 dB sleep mode stays tolerable beside running AC. 141 cfm is thin for open-plan living.
+<p><a href="https://link.coupang.com/a/jDtkXIkmPY" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current SureHome 4th-gen compact price on Coupang →</strong></a></p>
 
-**A limitation listed in official docs:** 24/7 pollen-season runs stack **$45+ yearly filters**, and auto mode can **spike fan noise** when cooking odors hit at night.
+### 3. Winix Tower Edge Compact air purifier 19.8 m² — ₩116,100
 
-**Analysis takeaway:** From the public spec sheet: this is **quiet overnight filtration in a 10–15 m² bedroom** while AC recirculates cooled air — smart controls without a floor-standing tower.
+![Winix Tower Edge Compact air purifier 19.8 m² (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/AmL6cw4WZ57w6swJAmqIYExM2UXRXMmrEsn2BRVnFdb-rCmRHr3Ab7XEEsjheUXt0lo_K6p_nhN47i5fm7Fe2ZXqUb97_vNXXap7cgbpBh18rwctaJiYQHqZngMxXJVIdU1hRpSaFLeqSc4e2DIr2LFGz3m5vT-nnmUIHn3WCzhKbM1yn7HXZM_qMXLtg1vuUPZ3DOUGtyAUk0WdfweZhY4y5S14SuYkgiXUStolb2aYDkJNEcxZItgabfUcSS5odEEncYd6o0WhcynXyRJMoJUKcouZzU81xOk_tRLhRHUy3stoFEVCi11ZCbcqrWnNOVm6aRDXp6sPuC-_gxRD9ssSsAxY7u1NCwoPJo2ucOMWOC26Dgcv2MY7jGLUyMjIAtTgWeW3s_cU_S30gPthbkA3FhpA8rcriYXmNDdlc3R5PTjF_BogFkyZfCfz_S6wSWJmLcd7JIyb2RTQyjswEtUf0qsZBKm-bmlgKwul5rqO0AdtMpdg6KkfhmbjgFfmeHZqTqJXepqFWrWhHVuvVcg=)
 
-**Verdict:** Best **smart small-bedroom balance** of CADR, noise, and price.
+The Coupang listing names the Winix Tower Edge Compact air purifier 19.8 m². At ₩116,100 with a Rocket Delivery label. The numeric 19.8 m² coverage makes it easy to match a bedroom or study around 20 m². The tower shape is tall and narrow, easy to stand in a corner. Remember 19.8 m² is under standard conditions, so an open kitchen or living room may exceed it; check filter replacement interval, dedicated filter price, and noise on the listing.
 
----
+**Strengths:** Clear 19.8 m² coverage makes room matching easy, with Korean brand Winix service. Low ₩110,000 price.
 
-## 2. Winix 5500-2
+**Limits:** Built for rooms around 20 m² and short for a large living room; check filter cost and noise on the listing.
 
-**Strengths:** Highest smoke CADR in the group (246 cfm) so it can run on low in small rooms, washable pre-filter and washable AOC carbon sheet, PlasmaWave ionizer (can be disabled), proven long-term track record.
+**Recommended scenario:** A bedroom or small study around 20 m² on a low-₩100,000 budget.
 
-**Weaknesses:** Larger chassis than Core 300S; overkill CADR if you always run high fan; PlasmaWave is polarizing for ozone-sensitive buyers despite low emission claims.
+<p><a href="https://link.coupang.com/a/jDtkXM0T4C" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Winix Tower Edge Compact price on Coupang →</strong></a></p>
 
-**Editorial read:** ~{{krw:160}} plus about $35/year filters and washable pre-filters reach **about $265 three-year TCO**—strong long-run math; 246 cfm clears small rooms on **speeds 1–2**. The larger footprint needs **about 30 cm² floor space** beside a nightstand.
+### 4. Samsung BlueSky 3100 air purifier 33.1 m² — ₩199,000
 
-**A limitation listed in official docs:** Ozone-sensitive buyers should **disable PlasmaWave**; always-high fan wastes **power and noise** in sealed AC rooms.
+![Samsung BlueSky 3100 air purifier 33.1 m² (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/V-VkkXXxYFAXjs3iV6tT8U-QAnG9ah8-6BZUXws6Ln0eVxZeiI4YAka8MX3B3ypdMQjzC6P7dEP-MzWh-P8_JmernXSMcZjTXq5ThKtpOmcR-c8qxWaTz6kQYP1tdAHIZEPFHpPQMjn0e7utyGZANNkMUUtNRUmTd4RJeMgJS6ufr_wnjAY5zaKzMgjUWPy2AFnELgUBCavG0VuvUFQB_GQBB9C4zYo1Ua4R13OO_QiJG8rI7ymkZPAR-u2WCIcol5vfww_k_68U_8kW0Wz91Jq7AjTIQ4O6oTYMY63GKRFwmOH1DZ-sDR7VJr5heAJNN_jMpa3bgJFoffaFiBSkiXH7BPT33t6PsHhHZwnQ98eyZmpTeuEftUTC2QcvvomBr5u1za70sKqV8fsfEke98BHJspnVbDZGSJrB0xSOpaOdVMkWEHhClVG0X2KsWlgik3yLwGCl2xCcbqtbZFH4W72b9wjfHiek85yOtHxfRMRTGRHrbNYVrll52BJGheXIUgYJee5JXY45eVJe_KveeIYh)
 
-**Analysis takeaway:** In practice this means **set-and-forget low-speed cleaning** in a sealed, AC-cooled room — the unit cycles air quickly without sleep-mode whine.
+The Coupang listing names the Samsung BlueSky 3100 air purifier 33.1 m². At ₩199,000 with a Rocket Delivery label. The 33.1 m² coverage handles a studio, mid-size bedroom, or part of a living room, with Samsung's national service network behind it. Check SmartThings app connection, air-quality display, auto mode, and filter replacement alerts, and compare dedicated filter prices. Around ₩200,000 is nearly twice the compact SureHome or Winix models, but coverage and brand service make it a solid main purifier for mid-size rooms.
 
-**Verdict:** Top pick when **lowest filter spend over 3+ years** matters more than minimal size.
+**Strengths:** 33.1 m² coverage and Samsung brand service with smart features around ₩200,000. Enough headroom for a studio or living room.
 
----
+**Limits:** Pricier than compact models and short for an open living room over 33.1 m². Check dedicated filter price and noise.
 
-## 3. Blueair Blue Pure 511
+**Recommended scenario:** A main purifier for a studio, mid-size bedroom, or part of a living room around ₩200,000 with brand service.
 
-**Strengths:** One-button simplicity, compact cylinder design, particle + carbon in a single replaceable fabric pre-filter, energy-efficient at low watts, fits IKEA-heavy dorm aesthetics.
+<p><a href="https://link.coupang.com/a/jDtkXSPwEm" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Samsung BlueSky 3100 price on Coupang →</strong></a></p>
 
-**Weaknesses:** Lowest smoke CADR here (125 cfm) — borderline for 15 m² if you cook nearby; fabric pre-filters cost more per year than HEPA-only rivals; 41 dB low speed is audible for light sleepers.
+### 5. LG PuriCare 360 air purifier Hit 50 m² — ₩244,960
 
-**Editorial read:** ~{{krw:99}} plus about $80/year fabric filters hit **about $339 three-year TCO**—higher than Winix but the cylinder and one-button UI cut **roommate setting fights**. 125 cfm struggles when a kitchen shares air with a 15 m² room.
+![LG PuriCare 360 air purifier Hit 50 m² (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Molh8VPLsXTVGqftMua-GiyUxmK0I-n-AVF-5ZaQtHMNK7DAi0QKFl5gCVHmL1cOXoe61-op6fGwALc5feX7HJTiFrqAkOaSyBWGpbX3uGyfHWDHSRmEXw65GMij-Emp-0Njy49RIRyopkQAYWGr71h8O-RMFgMz88ElBAvHTKJs9lsknoLUSYm70r-WcIgd_SUI46Bnhs0iJ8J6MIP0z2IzuWDv-ObV3fbbVfAaagqtUnMNl--usoEYtK_8FGGkMu8bBKAhQxvH2UYw-EvxKDUEd6bjg_af8lobNmLn8C-F8xLIhAUzjaFj2dqFvlNGb-SCClXhPVyTSkKiEdVJxovHCTRm4Lw6GTqQobNBHJW_JHttX2wrY0Jd1te_-MT5-5l1KvyoMgY9LbCEEdNsVgFsjrUqU-AxClqRt0d3EpbbwYBIYqKQz_281zlLP8QhfbFmRcWnkR1qDWHp_oulvUG2EPWQX9irBF4tlgD-5oLymQDsf2Lp_YTLF5J6BWeEx_Vz-54zGdS8uMjD8JWkrG9NiplF)
 
-**A limitation listed in official docs:** about $80/year filters add **$70+ versus Levoit/Winix over three years**; 41 dB low speed blocks **overnight bedroom use** for light sleepers.
+The Coupang listing names the LG PuriCare 360 air purifier Hit 50 m². At ₩244,960 with a Rocket Delivery label. The 50 m² coverage is the widest of the five here, fitting a studio with an open living room and kitchen or a large living room. As the PuriCare 360 name suggests, it sends air out all around and circulates in every direction from the middle of the room or against a wall. Check the near-₩250,000 price and the 360-degree filter layout (multiple filter replacement cost); 50 m² is under standard conditions, so high ceilings or duplex layouts may exceed it.
 
-**Analysis takeaway:** Think **desk-adjacent purifier for a single-occupant room** where looks and simplicity beat app features.
+**Strengths:** Widest 50 m² coverage here, with LG service and the PuriCare brand around ₩250,000.
 
-**Verdict:** Strong **dorm and studio nook** pick if you accept higher filter turnover.
+**Limits:** Highest price; check replacement interval and cost of the 360-degree filters, and body footprint. Duplex or high-ceiling spaces may exceed coverage.
 
----
+**Recommended scenario:** A large living room or open studio covered by one purifier, with brand service in mind.
 
-## 4. Honeywell HPA100
+<p><a href="https://link.coupang.com/a/jDtkXXZ6tM" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LG PuriCare 360 Hit price on Coupang →</strong></a></p>
 
-**Strengths:** Widely available filters, true HEPA with documented CADR breakdown (100 smoke / 106 dust / 100 pollen), mechanical controls — no app required, trusted brand for rental units.
+## Four mini air purifiers and filters on AliExpress (20 December 2026)
 
-**Weaknesses:** 50 dB on lowest setting is the loudest here for sleep; lower CADR per dollar vs Levoit; bulky relative to room size; no carbon layer in standard config.
+### 1. Smart air purifier (negative ion, H12 HEPA filter, desktop) — $10.14
 
-**Editorial read:** ~{{krw:120}} plus about $50/year widely stocked filters reach **about $270 three-year TCO**; mechanical dials need **zero Wi-Fi setup** in flaky-rental offices. Fifty-decibel low speed pushes a **daytime-only timer** pattern.
+![Smart air purifier with negative ion and H12 HEPA, desktop type (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S29301e3050f049b387225aa6f8087595L.jpg)
 
-**A limitation listed in official docs:** Lower CADR per dollar means **longer clean times** at the same room size; no carbon layer adds **odor/VOC filter spend** if cooking smells matter.
+This desktop purifier showed $10.14, 65% off a $29.25 list price, with 715 recent orders. The title lists negative ions, an H12 HEPA filter, and smart desktop design. A secondary purifier for a desk top or small corner; coverage and airflow are small, so it cannot replace a main room purifier. Check Korean plug and power specs and whether replacement filters are available.
 
-**Analysis takeaway:** Better as **daytime office or living-den use** than a whisper-quiet bedroom — fine if you turn it off at night.
+### 2. Air purifier (smoke and odour removal, negative ion, aromatherapy, HEPA) — $27.35
 
-**Verdict:** Sensible when **retail availability and simple HEPA** beat smart features.
+![Air purifier for smoke and odour with negative ion and HEPA (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa9a092c1c84c4946816b36bfdcf656cdI.jpg)
 
----
+This air purifier showed $27.35, 50% off a $54.70 list price, with 511 recent orders. The title lists smoke and odour removal, negative ions, aromatherapy, HEPA filter, and home use. Usable as a secondary unit in a small space with tobacco or cooking odour, but aromatherapy is a separate scented-oil feature, so treat odour removal and scent separately. Check power specs and filter availability.
 
-## 5. IKEA FÖRNUFTIG
+### 3. HTMCK intelligent desktop air purifier (negative ion, HEPA filter) — $7.25
 
-**Strengths:** Lowest upfront price, wall-mount or floor stand, particle filter replacements around $6.50, optional carbon filter add-on for light odors, easy to fit small rental rooms.
+![HTMCK intelligent desktop air purifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S997d8a3cb6ed41b89daad6f9a4b59c7e7.png)
 
-**Weaknesses:** No published AHAM CADR on US listing — airflow is modest; build feels utilitarian; not enough throughput for combined bedroom + kitchen open space.
+This desktop purifier showed $7.25, 50% off a $14.49 list price, with 444 recent orders. The title lists negative ions, a high-grade HEPA filter, and home, office, and bedroom use. An ultra-cheap mini purifier around ₩10,000 for a desk-top area. Check whether it is USB or 220V plug powered and whether filters can be bought separately.
 
-**Editorial read:** ~{{krw:55}} plus about $6.5 particle filters land near **$75 three-year TCO**—lowest entry and running cost; wall mount frees **floor path** in a 6 m² room. Missing AHAM CADR leaves little headroom beside an open kitchen.
+### 4. Xiaomi Smart Air Purifier 4 Compact replacement filter (PM2.5, carbon included) — $13.89
 
-**A limitation listed in official docs:** Conservative airflow often triggers an **early upgrade** in open plans or pet homes; regional IKEA filter stock can **delay replacements**.
+![Xiaomi Air Purifier 4 Compact replacement filter (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S08e76edfe1b2463e90a6b88c0f510dd8i.jpg)
 
-**Analysis takeaway:** A sensible **first purifier for a student desk corner or guest room** without a triple-digit commitment — pair with closed doors when AC runs.
+This replacement filter showed $13.89, 50% off a $27.78 list price, with 813 recent orders. The title lists PM2.5 and activated carbon for the Xiaomi Air Purifier 4 Compact. If you already own that model, it lowers filter cost, but it does not fit the Coupang purifiers here (OA, SureHome, Winix, Samsung, LG). Filtration and odour removal may differ from official filters, so match your model code before ordering.
 
-**Verdict:** Default **budget entry** for smallest spaces and short leases.
+<p><a href="https://s.click.aliexpress.com/e/_c3oJE9qV" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current H12 HEPA desktop purifier price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3U0YwEv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HEPA air purifier price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4Pl9IIt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HTMCK desktop purifier price on AliExpress →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4UwqsnL" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Xiaomi 4 Compact filter price on AliExpress →</strong></a></p>
 
----
+## Picking by room size and budget
 
-## Scenario matrix
+**Desk-side or small-room secondary (₩30,000 band):** OA Pure OA-AP005 (₩34,800). Short as a main purifier for a large room; use it as a secondary.
 
-| Use case | First pick | Second pick |
-| --- | --- | --- |
-| Bedroom with AC running nightly | Levoit Core 300S | Winix 5500-2 (low fan) |
-| Dorm / rental under $100 | IKEA FÖRNUFTIG | Blueair Blue Pure 511 |
-| Allergy season, pet in small room | Winix 5500-2 | Levoit Core 300S |
-| No smartphone / no app | Honeywell HPA100 | IKEA FÖRNUFTIG |
-| Lowest 3-year ownership cost | Winix 5500-2 | IKEA FÖRNUFTIG |
+**Bedroom or study around 20 m² (₩100,000 band):** Winix Tower Edge Compact (₩116,100) has clear 19.8 m² coverage; SureHome 4th-gen compact (₩126,800) is a candidate if the detail page specs check out.
 
----
+**Studio or part of a living room around 33 m² (₩200,000):** Samsung BlueSky 3100 (₩199,000), with brand service and smart features.
+
+**Large living room or open studio 50 m² (₩250,000):** LG PuriCare 360 Hit (₩244,960), circulating in all directions from the middle of the room.
+
+**Ultra-cheap secondary:** AliExpress H12 HEPA desktop purifier ($10.14) or HTMCK ($7.25). Secondary only, not a main purifier.
+
+## Five checks before you buy
+
+1. **Match coverage to room size.** Rated coverage should exceed the real room, and open layouts should step one level up.
+2. **Check filter type and interval.** Check HEPA grade, activated carbon, dedicated filter price, and replacement interval on the listing.
+3. **Check sleep-mode noise.** For a bedroom, check the low-noise dB figure and fan steps.
+4. **Check power draw and sensor features.** Check rated power, auto mode, dust and gas sensors, and smart app connection.
+5. **Check body size and filter availability.** Check floor space and whether filters are easy to buy domestically.
 
 ## FAQ
 
-### My AC runs all night — do I still need an air purifier in a small bedroom?
+### With windows shut and heating on in winter, do I really need an air purifier?
 
-Yes — during summer cooling season, the two often work as a pair. Sealed windows keep heat out but also trap dust, pet dander, cooking smells, and pollen that drifts in when you briefly ventilate. AC filters usually catch larger particles; a HEPA purifier handles finer allergens more reliably. In a 10–15 m² bedroom, a quiet model like the Levoit Core 300S on a nightstand can run overnight without fighting the AC for airflow. A quick five-to-ten-minute vent, then close up and switch the purifier on, often feels noticeably fresher within an hour.
+Dry heated air lets dust float, and rare ventilation lets odours and fine dust build. An air purifier does not remove settled floor dust, but it helps cut airborne dust and odour. Ventilate briefly now and then and use a humidifier to adjust humidity alongside it.
 
-### CADR numbers confuse me — what's a simple way to size one for my room?
+### How do I read CADR?
 
-CADR tells you how much clean air a unit pushes per minute — higher numbers move air faster through the filter. A simple rule: divide your room’s square footage by 4.8 to estimate a minimum smoke CADR in cfm. A 120 sq ft bedroom needs roughly 25+ cfm; every pick in this guide clears that bar with headroom. You do not need to memorize the math — just confirm the model’s smoke CADR fits your room size. If you cook in the same space or live in an open studio, pair CADR with a carbon filter stage, not HEPA alone.
+CADR shows how much clean air the unit delivers per minute. In the same room, higher CADR cleans faster, but higher airflow means more noise. If the listing has no CADR, compare by coverage (m²) and filter layout, and choose a model with headroom over the room area.
 
-### I'm a light sleeper — how quiet does a bedroom purifier need to be?
+### What noise level is acceptable in a bedroom?
 
-Look for sleep-mode ratings around 27 dB or lower if the unit will run all night next to a bed. The Levoit Core 300S lists 24 dB; the Winix 5500-2 sits near 27 dB on low — both are common bedroom picks. Models like the Honeywell HPA100 at 50 dB on low are better as daytime desk units you switch off at bedtime. Place the purifier at foot level or on a nightstand rather than inches from your pillow, and run low speed for the first few nights while you adjust. If you are a light sleeper, favor lower dB over flashy app features.
+Around 30dB in sleep mode is quiet; above 40dB can bother light sleepers. Check the noise figure and fan steps on the listing, use auto or low-noise mode at night, and place the unit a little away from the bed.
+
+### How often should filters be replaced?
+
+Depending on environment and filter type, replacement is usually recommended every six to 12 months. More often with heavy fine dust or pets. Follow the filter alert if the model has one, and cleaning the pre-filter monthly extends the main filter life.
+
+### Can an AliExpress mini purifier be my main purifier?
+
+Mini purifiers in the ₩10,000–30,000 range have small coverage and airflow, so they cannot be a main purifier for a room. Treat them as desk-top or small-space secondary units; for a bedroom or living room main, choose a Coupang model with stated coverage and Korean service.
 
 ## Related guides
 
-- [Three Compact Air Purifiers for Small Rooms: Which One Actually Cleans the Air?](/en/blog/2026-small-room-air-purifiers-head-to-head) — We compare three compact air purifiers for small rooms — CADR, filter types, noise, and r…
-- [Humid Summer Rooms: Pint Capacity, dB, and Daily kWh Before You Buy](/en/blog/2026-dehumidifiers-guide) — Five dehumidifiers for humid summers — DOE pint ratings, sleep noise, drain options, and…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-## Five checks before you buy
-
-1. **Size CADR to the room** — Divide square footage by 4.8 for a minimum smoke CADR target. A 120 sq ft bedroom needs roughly 25+ cfm minimum; all picks here except bare-minimum HPA100 exceed that with headroom.
-2. **Count filter types** — True HEPA handles particles; carbon handles odors. If you cook in the same space, skip HEPA-only models without a carbon stage.
-3. **Check sleep-mode dB** — Manufacturer specs above 45 dB at low fan often feel intrusive next to a bed. Prefer ≤27 dB if the unit runs overnight with AC.
-4. **Estimate annual cost** — Add filter MSRP × expected changes per year plus about $15–25 electricity for 8 h/day medium fan. A cheap unit with $80/year filters can cost more than a $160 Winix over three years.
-5. **Plan placement with AC** — Do not block return vents or sit the purifier behind curtains. Leave 30 cm clearance on intake sides for steady CADR.
-
----
+- [Three Compact Air Purifiers for Small Rooms: Which One Actually Cleans the Air?](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared on CADR, filters, and noise.
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing winter indoor humidity and condensation.
+- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidifier types to use alongside an air purifier.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — where an air purifier fits in a studio shopping order.
 
 ## Final Verdict
 
-After cross-checking the public specs, honest 2026 value for small-room air purifiers still means matching **CADR, filter replacement math, and sleep noise** to sealed, AC-cooled spaces — not buying the highest CADR number for a 6 m² desk nook. Marketing “medical grade” lines sell less well than **annual filter cost and low-speed dB**. The five picks split cleanly between budget entry, smart quiet bedrooms, and long-term filter economy.
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| **Levoit Core 300S** | Want app control, 24 dB sleep mode, and strong CADR under $100 for a bedroom |
-| **Winix 5500-2** | Prefer washable pre-filters and can run a larger unit on low in a small room |
-| **Blueair Blue Pure 511** | Need a simple, compact cylinder for a dorm or single-occupant studio |
-| **Honeywell HPA100** | Want mechanical controls and easy-to-find HEPA replacements |
-| **IKEA FÖRNUFTIG** | Need the lowest upfront cost for a desk nook or guest room |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| **Levoit Core 300S** | Refuse app pairing or need living-room-scale CADR on high fan |
-| **Winix 5500-2** | Have zero floor space or worry about ionizer technology |
-| **Blueair Blue Pure 511** | Are a light sleeper sensitive to 40+ dB or need maximum CADR per dollar |
-| **Honeywell HPA100** | Plan overnight bedside use — low fan is too loud compared with Levoit |
-| **IKEA FÖRNUFTIG** | Must have published AHAM CADR or heavy pollen load in a larger room |
-
-Before checkout, confirm replacement filter availability in your region, verify return policy if sleep noise exceeds your tolerance, and recheck room measurements. **On a cost-effectiveness basis,** this report would measure the room first, then pick on sleep noise and three-year filter spend — not the loudest marketing CADR.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| OA Pure OA-AP005 (₩34,800) | Want a ₩30,000 desk-side or small-room secondary purifier | Need a main purifier for a large room, or have not checked coverage |
+| SureHome 4th-gen compact (₩126,800) | Want a ₩100,000 compact purifier for a bedroom or studio and can check specs | Have not checked coverage or CADR, or the room is over 30 m² |
+| Winix Tower Edge Compact (₩116,100) | Have a bedroom or study around 20 m² | Need to cover a large living room or open kitchen |
+| Samsung BlueSky 3100 (₩199,000) | Cover a 33 m² studio or living room with brand service and smart features | The space is over 33 m², or filter cost was not checked |
+| LG PuriCare 360 Hit (₩244,960) | Want one unit for a 50 m² living room or open studio | Budget is under ₩200,000, or the home is duplex or high-ceiling |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Air purifiers narrow down in the order **room area → filter cost → sleep noise**. For a small-room secondary, the OA Pure; for a 20 m² bedroom, the Winix Tower Edge Compact; for 33 m², the Samsung BlueSky 3100; for a 50 m² living room, the LG PuriCare 360 Hit. Treat AliExpress mini purifiers as secondary only. Prices are snapshots from 20 December 2026 — recheck the final price and option on the listing page before checkout.
