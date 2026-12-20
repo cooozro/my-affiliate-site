@@ -85,7 +85,7 @@ export function resolveLivePlaceholders(
 ): string {
   const now = options?.now ?? new Date();
   let result = String(content || "");
-  result = result.replace(/\{\{\s*today\s*\}\}/gi, formatToday("en", now));
+  result = result.replace(/\{\{\s*today\s*\}\}/gi, formatToday(locale, now));
   result = result.replace(/\{\{\s*today_ko\s*\}\}/gi, formatToday("ko", now));
   result = result.replace(/\{\{\s*today_locale\s*\}\}/gi, formatToday(locale, now));
 
