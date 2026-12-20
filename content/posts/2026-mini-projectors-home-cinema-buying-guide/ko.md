@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: '14971920'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
-updatedAt: '2026-12-20T09:09:55.372Z'
+updatedAt: '2026-12-20T10:12:14.169Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙(네이티브 해상도·밝기 단위·투사비), 스마트 기능, 판매가입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -263,7 +263,7 @@ Android 14, Wi-Fi 6, 블루투스 5.0, 화면 미러링을 갖춘 미니 프로�
 
 ## 관련 가이드
 
-- [3~5인 가구 용량 우선 구매 가이드: 냉장고·세탁기·TV·공기청정·스틱](/ko/blog/2026-family-3-5-home-essentials-buying-guide) — 3~5인 가정용 용량 기준 — 냉장 식품실, 세탁 드럼, TV 시청거리, 침실 CADR, 스틱 런타임을 방학·폭염 부하에 맞춰 고릅니다.
+- [3~5인 가구 용량 우선 구매 가이드: 냉장고·세탁기·TV·공기청정·스틱](/ko/blog/2026-family-3-5-home-essentials-buying-guide) — 3–5인 가정용 용량 기준 — 냉장 식품실, 세탁 드럼, TV 시청거리, 침실 CADR, 스틱 런타임을 방학·폭염 부하에 맞춰 고릅니다.
 - [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전에 쓰는 파워스테이션을 용량 우선으로 비교합니다.
 - [창문 닫고 시원하게: 여름 스포츠·스트리밍·HDMI 2.1 게이밍 TV 5선](/ko/blog/2026-television-buying-guide) — 여름 스포츠 눈부심, HDMI 2.1 게이밍, 에어컨 켠 HDR 시청 기준 TV 5종 비교.
 - [여름·방학 실내 게임 — 저장·독점·4K에 맞는 콘솔 시나리오 가이드](/ko/blog/2026-gaming-consoles-scenario-guide) — 거실·침실 게임 시나리오별 콘솔 추천과 4K 출력 비교.

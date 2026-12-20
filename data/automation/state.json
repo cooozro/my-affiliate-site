@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-20T08:02:08.791Z",
-  "nextPublishAt": "2026-12-20T10:05:05.976Z",
-  "scheduledGapHours": 2.05,
-  "publishCountToday": 3,
+  "lastPublishAt": "2026-12-20T10:12:19.147Z",
+  "nextPublishAt": "2026-12-20T12:07:21.035Z",
+  "scheduledGapHours": 1.92,
+  "publishCountToday": 4,
   "publishDateKst": "2026-12-20",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-20",
@@ -393,16 +393,24 @@
         "https://www.aipick.shop/en/blog/2026-winter-heating-mats-guide",
         "https://www.aipick.shop/ko/blog/2026-winter-heating-mats-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-massage-guns-year-end-gift-buying-guide",
+      "topic": {
+        "id": "massage-guns",
+        "cluster": "wellness"
+      },
+      "at": "2026-12-20T10:12:19.147Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-massage-guns-year-end-gift-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-massage-guns-year-end-gift-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "air-purifiers",
-      "cluster": "home-appliances",
-      "at": "2026-08-15T10:58:23.801Z"
-    },
     {
       "id": "bluetooth-speakers",
       "cluster": "audio",
@@ -555,6 +563,11 @@
       "id": "heating-mats",
       "cluster": "home-appliances",
       "at": "2026-12-20T08:02:08.798Z"
+    },
+    {
+      "id": "massage-guns",
+      "cluster": "wellness",
+      "at": "2026-12-20T10:12:19.154Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-09-09",
@@ -659,18 +672,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-20T09:09:54.052Z",
-    "issueCount": 1,
+    "at": "2026-12-20T10:12:13.296Z",
+    "issueCount": 3,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (7min past slot, KST 2026-12-20)",
+        "severity": "warning"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "8 draft(s) have publish gate issues",
         "severity": "warning"
+      },
+      {
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
       }
     ],
     "repairs": [
-      "2026-winter-heating-mats-guide/en.md: publishedAt 2026-12-20T17:02:07.000Z → 2026-12-20T08:02:08.791Z",
-      "2026-winter-heating-mats-guide/ko.md: publishedAt 2026-12-20T17:02:07.000Z → 2026-12-20T08:02:08.791Z"
+      "marked-slot-catch-up"
     ]
   }
 }
