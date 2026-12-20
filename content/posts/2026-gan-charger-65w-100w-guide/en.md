@@ -1,14 +1,18 @@
 ---
-title: 'GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy'
-description: 'Compare four GaN USB-C chargers from Baseus, UGREEN, and Anker on AliExpress by price, ports, buyer rating, and USB PD cable rules.'
-date: '2026-12-19'
+title: >-
+  GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports
+  Are Busy
+description: >-
+  Compare four GaN USB-C chargers from Baseus, UGREEN, and Anker on AliExpress
+  by price, ports, buyer rating, and USB PD cable rules.
+date: '2026-12-20'
 tags:
   - gan charger
   - usb-c charger
   - usb pd
   - travel tech
   - charging guide
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -17,19 +21,16 @@ topicId: usb-c-chargers
 topicCluster: power-accessories
 writingProvider: picklebunny
 liveData: false
-coverImage: >-
-  /images/posts/2026-gan-charger-65w-100w-guide/usb-c-chargers-cables-cover.jpg
+coverImage: /images/posts/2026-gan-charger-65w-100w-guide/usb-c-chargers-cables-cover.jpg
 coverImageAlt: USB chargers and charging cables laid out on a pale table
 coverImageAltKo: 밝은 테이블 위에 놓인 USB 충전기와 충전 케이블
 coverImageCredit: Photo by kaboompics / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '5208826'
-coverImageSourceUrl: >-
-  https://www.pexels.com/photo/top-view-of-cables-and-chargers-on-table-5208826/
-publishedAt: '2026-12-19T10:35:00.000Z'
-updatedAt: '2026-12-20T02:25:00.000Z'
+coverImageSourceUrl: 'https://www.pexels.com/photo/top-view-of-cables-and-chargers-on-table-5208826/'
+publishedAt: '2026-12-20T11:52:10.000Z'
+updatedAt: '2026-12-20T11:52:10.000Z'
 ---
-
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 19 December 2026, and they change often. Product order and comparison criteria are based on listed output, port layout, price, and buyer signals — not on commission rates.
 
 ## The wattage on the box is a one-cable number
@@ -185,10 +186,11 @@ It will get warm; that is normal at high load. Heat is handled by the charger's 
 
 ## Related guides
 
-- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Travel](/en/blog/2026-usb-c-hubs-buying-guide)
-- [Travel-Ready Power Banks: How Wh and PD Wattage Change the Pick](/en/blog/2026-budget-power-banks-guide)
-- [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-laptops-buying-guide)
-
+- [Beach to Ridge: Stabilization, Depth, and Mounts for Travel Action Cams](/en/blog/2026-action-cameras-buying-guide) — Five action cameras compared for summer travel—electronic stabilization, native waterproo…
+- [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — Find the best budget monitor for work, gaming, or dual use. Panel, resolution, refresh ra…
+- [Dorm Heat, Long Lectures: Budget Laptop Specs Students Should Actually Weigh](/en/blog/2026-laptops-buying-guide) — Five budget student laptops on CPU tier, RAM upgrades, display nits, and battery for summ…
+- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide) — Five USB-C hubs for laptop travel and summer WFH: PD pass-through watts, 4K HDMI, port mi…
+- [Travel-Ready Power Banks: How Wh and PD Wattage Change the Pick](/en/blog/2026-budget-power-banks-guide) — Five budget power banks compared by capacity, USB-C PD, weight, certifications, and retur…
 ## Final Verdict
 
 | Charger | Buy if | Skip if |

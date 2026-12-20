@@ -1,0 +1,38 @@
+{
+  "slug": "2026-gan-charger-65w-100w-guide",
+  "hash": "e8e575847c3374e2a0a6a998dc1e5fc55722646741a7b80d34a33dc16f14f573",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The GaN charger comparison article is substantive, well-structured, original, and adheres to AdSense and E-E-A-T guidelines across both English and Korean editions. Affiliate disclosures are present, claims are realistic, and locale parity is fully maintained.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited topics, deceptive tactics, or doorway-style padding. Clear, honest reviews of actual AliExpress hardware specs."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "Features concrete pricing, exact order counts, buyer ratings, specific wattage scenarios, and detailed charging rules."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear and prominent affiliate disclosure included at the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Accurately represents seller-stated claims versus independent lab tests, with realistic expectations around multi-port power sharing and cable limitations."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions are complete, structurally identical, and free of draft markers or stubs."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "fallback",
+  "reviewedAt": "2026-12-20T02:52:10.544Z"
+}

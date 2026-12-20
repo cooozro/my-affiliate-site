@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": null,
-  "nextPublishAt": null,
-  "scheduledGapHours": null,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-20T02:52:13.178Z",
+  "nextPublishAt": "2026-12-20T05:23:45.937Z",
+  "scheduledGapHours": 2.53,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-20",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-20",
@@ -354,16 +354,24 @@
         "https://www.aipick.shop/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review",
         "https://www.aipick.shop/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-gan-charger-65w-100w-guide",
+      "topic": {
+        "id": "usb-c-chargers",
+        "cluster": "power-accessories"
+      },
+      "at": "2026-12-20T02:52:13.178Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-gan-charger-65w-100w-guide",
+        "https://www.aipick.shop/ko/blog/2026-gan-charger-65w-100w-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "meta-compact-footprint-appliances",
-      "cluster": "cross-cutting",
-      "at": "2026-08-14T01:37:15.091Z"
-    },
     {
       "id": "robot-vacuums",
       "category": "smart-home",
@@ -519,6 +527,11 @@
       "id": "mechanical-keyboards",
       "cluster": "peripherals",
       "at": "2026-09-09T00:57:59.856Z"
+    },
+    {
+      "id": "usb-c-chargers",
+      "cluster": "power-accessories",
+      "at": "2026-12-20T02:52:13.190Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-09-09",
@@ -609,5 +622,34 @@
       "at": "2026-08-26T13:20:01.213Z"
     }
   ],
-  "dailyPublishCap": 4
+  "dailyPublishCap": 4,
+  "lastHealthCheck": {
+    "at": "2026-12-20T02:52:06.680Z",
+    "issueCount": 4,
+    "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-20)",
+        "severity": "warning"
+      },
+      {
+        "code": "draft-integrity-issues",
+        "message": "2 draft(s) have publish gate issues",
+        "severity": "warning"
+      },
+      {
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 2/6",
+        "severity": "info"
+      },
+      {
+        "code": "homepage-featured-mismatch",
+        "message": "Home featured is aipick-editorial-review-tozo-nc9-pro-ldac, expected latest 2026-mechanical-keyboards-keychron-q1-pro-review",
+        "severity": "warning"
+      }
+    ],
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
+  }
 }

@@ -1,6 +1,8 @@
 ---
 title: 'Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide'
-description: 'Compare hot-water, carbon, and electric mats by running cost, KC safety marks, and wash care. Four Coupang models priced 19 December 2026.'
+description: >-
+  Compare hot-water, carbon, and electric mats by running cost, KC safety marks,
+  and wash care. Four Coupang models priced 19 December 2026.
 date: '2026-12-19'
 tags:
   - heated mattress pad
@@ -17,19 +19,16 @@ topicId: heating-mats
 topicCluster: home-appliances
 writingProvider: picklebunny
 liveData: false
-coverImage: >-
-  /images/posts/2026-winter-heating-mats-guide/cozy-bed-blanket-winter-cover.jpg
+coverImage: /images/posts/2026-winter-heating-mats-guide/cozy-bed-blanket-winter-cover.jpg
 coverImageAlt: A patterned blanket draped over a wooden bed in a winter bedroom
 coverImageAltKo: 겨울 침실 나무 침대 위에 걸쳐 놓은 무늬 담요와 침구
 coverImageCredit: Photo by Pavel Danilyuk / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7055750'
-coverImageSourceUrl: >-
-  https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/
+coverImageSourceUrl: 'https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/'
 publishedAt: '2026-12-19T10:30:00.000Z'
-updatedAt: '2026-12-20T02:41:47.000Z'
+updatedAt: '2026-12-20T02:52:06.943Z'
 ---
-
 > **Coupang Partners disclosure:** This post is part of the Coupang Partners program and earns a small commission on qualifying purchases. Products and comparison criteria are based on published specifications, safety certification, and the practical care each type needs — not on commission rates. Prices were checked on Coupang on 19 December 2026 and change often.
 
 ## Winter heating mats: three things to check before warmth
@@ -219,10 +218,11 @@ It varies, but the manufacturer's stated free warranty ranges from one year (Bot
 
 ## Related guides
 
-- [Electric Blanket Safety, Timers, and Wash Care: What the Labels Really Mean](/en/blog/electric-blanket-safety-timers-wash-care-2026)
-- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)
-- [Cooling Mattress Pads & Toppers Buying Guide: Active vs Passive for Heatwave Sleep](/en/blog/2026-cooling-mattress-pads-buying-guide)
-
+- [Electric Blanket Safety, Timers, and Wash Care: What the Labels Really Mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — Understand electric blanket safety certifications, timer features, and washing rules. Edi…
+- [Bio Bidet BB- Bliss Review: Water Pressure, Drying, and Fit for](/en/blog/2026-bidets-bio-bidet-bb-2000-review) — Hands-on look at the Bio Bidet BB-2000 Bliss: oscillating nozzle, warm air dryer, heated…
+- [Midea MAD50C1ZWS Dehumidifier Review: Pint Capacity, Noise, and Real Daily Energy Cost](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — We break down the Midea MAD50C1ZWS 50-pint dehumidifier: smart bucket alerts, real noise…
+- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — Discover the key differences between ultrasonic and evaporative humidifiers, optimal tank…
+- [Cooling Mattress Pads & Toppers Buying Guide: Active vs Passive for Heatwave Sleep](/en/blog/2026-cooling-mattress-pads-buying-guide) — Active water, forced-air, and passive cooling toppers compared for heatwave nights — with…
 ## Final verdict
 
 | Model | Best for | Skip if |
