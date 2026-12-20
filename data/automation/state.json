@@ -685,7 +685,7 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-20T15:17:07.346Z",
+    "at": "2026-12-20T19:30:36.369Z",
     "issueCount": 1,
     "issues": [
       {
@@ -694,9 +694,6 @@
         "severity": "warning"
       }
     ],
-    "repairs": [
-      "2026-bedding-uv-mite-vacuum-cleaners-buying-guide/en.md: publishedAt 2026-12-20T21:22:38.000Z → 2026-12-20T12:22:39.827Z",
-      "2026-bedding-uv-mite-vacuum-cleaners-buying-guide/ko.md: publishedAt 2026-12-20T21:22:38.000Z → 2026-12-20T12:22:39.827Z"
-    ]
+    "repairs": []
   }
 }
