@@ -1,0 +1,38 @@
+{
+  "slug": "2026-gaming-consoles-buying-guide",
+  "hash": "ec2cf66c321328e49a51c0ab277ee91f1eed60e739b5f2c0bd03af7e5c24dee0",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides an in-depth, realistic 2026 gaming console buying guide across both English and Korean editions. It fully complies with AdSense guidelines, includes proper disclosures, concrete pricing, market context, and complete locale parity.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, doorway tactics, or low-value boilerplate. Clear editorial commentary on market reality."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "Rich with specific 2026 pricing data, multi-year cost breakdowns, specific game titles/release dates, and actionable shopping advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosures present prominently near the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are carefully framed around specific dates (December 2026), API data, and actual retailer pricing discrepancies."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both EN and KO editions are fully complete, well-translated, and structurally aligned with matching tables, FAQs, and recommendations."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-20T23:48:27.683Z"
+}

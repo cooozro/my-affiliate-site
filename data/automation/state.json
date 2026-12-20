@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-20T12:22:39.827Z",
-  "nextPublishAt": "2026-12-20T23:37:00.000Z",
-  "scheduledGapHours": 2.62,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-20T23:48:29.465Z",
+  "nextPublishAt": "2026-12-21T01:39:55.891Z",
+  "scheduledGapHours": 1.86,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-21",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-21",
@@ -419,17 +419,24 @@
         "https://www.aipick.shop/en/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-gaming-consoles-buying-guide",
+      "topic": {
+        "id": "gaming-consoles",
+        "cluster": "gaming"
+      },
+      "at": "2026-12-20T23:48:29.465Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-gaming-consoles-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-gaming-consoles-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "budget-monitors",
-      "category": "displays",
-      "taxonomyGroup": "IT/PC",
-      "at": "2026-08-17T03:12:00.381Z"
-    },
     {
       "id": "flagship-smartphones",
       "category": "smartphones",
@@ -581,6 +588,11 @@
       "id": "bedding-vacuums",
       "cluster": "home-cleaning",
       "at": "2026-12-20T12:22:39.839Z"
+    },
+    {
+      "id": "gaming-consoles",
+      "cluster": "gaming",
+      "at": "2026-12-20T23:48:29.471Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-20",
@@ -685,15 +697,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-20T22:45:55.825Z",
-    "issueCount": 1,
+    "at": "2026-12-20T23:48:23.171Z",
+    "issueCount": 3,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-21)",
+        "severity": "error"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "10 draft(s) have publish gate issues",
         "severity": "warning"
+      },
+      {
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   }
 }

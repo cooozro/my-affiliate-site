@@ -3,28 +3,28 @@ title: '콘솔 구매 가이드: 가격이 오른 지금, PS5·Xbox 시리즈 X�
 description: >-
   PS5·Xbox 시리즈 X·닌텐도 스위치 2를 2026년 12월 국내외 가격, 독점작, 구독료, 저장 공간, 4K 출력으로 비교했습니다.
   지금 사기·기다리기·건너뛰기 기준까지 정리합니다.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - 게임 콘솔
   - PS5
   - Xbox 시리즈 X
   - 스위치 2
   - 4K 게이밍
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: buying-guide
 topicId: gaming-consoles
 topicCluster: gaming
 writingProvider: picklebunny
-createdAt: '2026-08-26T13:10:00.761Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-gaming-consoles-buying-guide/gaming-console-controller-setup-cover.jpg
 coverImageAlt: '연출된 카테고리 예시 이미지: 게임 콘솔과 컨트롤러가 놓인 책상 (실제 제품 사진 아님)'
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Erik Mclean / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T15:17:07.439Z'
+updatedAt: '2026-12-21T08:48:27.000Z'
 automationBuffer: true
+publishedAt: '2026-12-21T08:48:27.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 제조사 가격 발표, 판매처 조회 가격입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 

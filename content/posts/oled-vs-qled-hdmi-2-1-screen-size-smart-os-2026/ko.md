@@ -25,7 +25,7 @@ coverImage: >-
 coverImageAlt: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T22:45:56.511Z'
+updatedAt: '2026-12-20T23:48:23.610Z'
 automationBuffer: true
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제조사 공개 스펙, RTINGS·TechRadar·Tom's Guide·PCMag·Expert Reviews의 공개 리뷰와 실측, 2026년 12월 20일 쿠팡·국내 판매처 가격입니다. TV와 주변기기 가격은 판매처와 옵션에 따라 수시로 바뀝니다.

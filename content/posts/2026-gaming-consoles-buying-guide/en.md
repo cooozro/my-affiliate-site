@@ -3,20 +3,19 @@ title: 'Console Buying Guide: PS5 vs Xbox Series X vs Switch 2 After the Price H
 description: >-
   PS5 Slim, PS5 Pro, Xbox Series X and Switch 2 compared on December 2026
   prices, exclusives, subscriptions, storage and 4K output — buy, wait or skip.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - gaming consoles
   - PS5
   - Xbox Series X
   - Switch 2
   - 4K gaming
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: buying-guide
 topicId: gaming-consoles
 topicCluster: gaming
 writingProvider: picklebunny
-createdAt: '2026-08-26T13:10:00.761Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-gaming-consoles-buying-guide/gaming-console-controller-setup-cover.jpg
@@ -28,8 +27,9 @@ coverImageCredit: >-
   Staged category example image (not a photo of the actual product) Photo by
   Erik Mclean / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T15:17:07.399Z'
+updatedAt: '2026-12-21T08:48:27.000Z'
 automationBuffer: true
+publishedAt: '2026-12-21T08:48:27.000Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for console storage, accessories and one third-party console bundle. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. On 20 December 2026 the AliExpress Affiliate API did not return first-party or official-store listings for the PS5 Slim, PS5 Pro, Xbox Series X or Switch 2 consoles themselves — searches returned mostly parts, cases and repair items — so this guide links only the verified storage cards, accessories and one clearly labelled third-party Switch 2 bundle that were actually listed, and does not invent console listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, manufacturer announcements and retailer listings — not on commission rates.
 
