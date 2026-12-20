@@ -10,7 +10,7 @@ tags:
   - charging guide
 draft: true
 manualOrigin: true
-automationBuffer: false
+automationBuffer: true
 noindex: false
 contentProfile: buying-guide
 topicId: usb-c-chargers
@@ -27,7 +27,7 @@ coverImageAssetId: '5208826'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/top-view-of-cables-and-chargers-on-table-5208826/
 publishedAt: '2026-12-19T10:35:00.000Z'
-updatedAt: '2026-12-19T14:50:00.000Z'
+updatedAt: '2026-12-20T02:25:00.000Z'
 ---
 
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 19 December 2026, and they change often. Product order and comparison criteria are based on listed output, port layout, price, and buyer signals — not on commission rates.
