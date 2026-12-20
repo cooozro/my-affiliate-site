@@ -26,7 +26,7 @@ coverImageCredit: Photo by Pavel Danilyuk / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7055750'
 coverImageSourceUrl: 'https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/'
-publishedAt: '2026-12-20T17:02:07.000Z'
+publishedAt: '2026-12-20T08:02:08.791Z'
 updatedAt: '2026-12-20T17:02:07.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 안전 인증, 실제 사용 환경의 관리 난이도입니다. 가격은 2026년 12월 19일 쿠팡 조회 기준이며 수시로 바뀝니다.

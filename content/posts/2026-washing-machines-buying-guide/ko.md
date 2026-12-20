@@ -24,7 +24,7 @@ coverImage: >-
 coverImageAlt: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T08:02:03.034Z'
+updatedAt: '2026-12-20T09:09:54.390Z'
 automationBuffer: true
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제조사 공개 스펙, 한국에너지공단 효율 신고값, 2026년 12월 20일 쿠팡·제조사 공식 판매가입니다. 세탁기 본품 가격은 판매처와 옵션에 따라 수시로 바뀝니다.

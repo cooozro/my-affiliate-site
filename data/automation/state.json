@@ -659,29 +659,18 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-20T08:02:02.822Z",
-    "issueCount": 3,
+    "at": "2026-12-20T09:09:54.052Z",
+    "issueCount": 1,
     "issues": [
       {
-        "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (5min past slot, KST 2026-12-20)",
-        "severity": "warning"
-      },
-      {
         "code": "draft-integrity-issues",
-        "message": "6 draft(s) have publish gate issues",
+        "message": "8 draft(s) have publish gate issues",
         "severity": "warning"
-      },
-      {
-        "code": "all-drafts-blocked-at-slot",
-        "message": "Every queued draft failed publish gates — repair drafts or replenish",
-        "severity": "error"
       }
     ],
     "repairs": [
-      "marked-slot-catch-up",
-      "2026-power-banks-anker-737-review/en.md: publishedAt 2026-12-20T14:32:28.000Z → 2026-12-20T05:32:30.169Z",
-      "2026-power-banks-anker-737-review/ko.md: publishedAt 2026-12-20T14:32:28.000Z → 2026-12-20T05:32:30.169Z"
+      "2026-winter-heating-mats-guide/en.md: publishedAt 2026-12-20T17:02:07.000Z → 2026-12-20T08:02:08.791Z",
+      "2026-winter-heating-mats-guide/ko.md: publishedAt 2026-12-20T17:02:07.000Z → 2026-12-20T08:02:08.791Z"
     ]
   }
 }

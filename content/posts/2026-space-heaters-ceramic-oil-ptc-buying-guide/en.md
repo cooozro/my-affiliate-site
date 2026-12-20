@@ -1,7 +1,10 @@
 ---
-title: 'Ceramic, PTC, or Oil-Filled Heater? Picking a Winter Space Heater by Wattage, Safety Switches, and Room Size'
+title: >-
+  Ceramic, PTC, or Oil-Filled Heater? Picking a Winter Space Heater by Wattage,
+  Safety Switches, and Room Size
 description: >-
-  PTC fan heaters, a wall-mounted bathroom heater, and oil radiators compared on December 2026 Coupang and AliExpress prices, wattage, and safety.
+  PTC fan heaters, a wall-mounted bathroom heater, and oil radiators compared on
+  December 2026 Coupang and AliExpress prices, wattage, and safety.
 date: '2026-12-20'
 tags:
   - space heater
@@ -18,14 +21,15 @@ topicId: space-heaters
 topicCluster: home-heating
 writingProvider: picklebunny
 liveData: false
-coverImage: /images/posts/2026-space-heaters-ceramic-oil-ptc-buying-guide/sunlit-radiator-cozy-home-cover.jpg
+coverImage: >-
+  /images/posts/2026-space-heaters-ceramic-oil-ptc-buying-guide/sunlit-radiator-cozy-home-cover.jpg
 coverImageAlt: A white radiator warming a sunlit wall in a cozy home interior
 coverImageAltKo: 햇살이 드는 아늑한 집 안 벽에 설치된 흰색 라디에이터
 coverImageCredit: Photo by Daniel Wells / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '36864512'
 coverImageSourceUrl: 'https://www.pexels.com/photo/sunlit-radiator-in-a-cozy-home-interior-36864512/'
-updatedAt: '2026-12-20T08:15:00.000Z'
+updatedAt: '2026-12-20T09:09:55.530Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs, safety-certification data, and running-cost math — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -107,7 +111,7 @@ The four models below were selected from live Coupang listings. Prices are selli
 | Hanil PTC Mini Fan Heater HEF-1000UE | PTC fan | 1,000W | Tabletop, 1.2kg, carry handle | Tip-over cutoff, overheat protection, safety grille, timer | Safety confirmation HU071504-25024 / conformity R-R-CeT-NSA-10 | 79,900 won |
 | Cuore Ceramic PTC Bathroom Heater CH-B21W | PTC fan, wall-mounted | 1,500W (L1) · 2,100W (L2) · fan 35–55W | Wall-mounted, 280×121×379mm, 2.5kg | Splash-resistant, overheat protection, auto shutoff, safety grille, timer | Safety confirmation SU071500-24001 / conformity R-R-YY5-DF-HT5112PK1 | 118,000 won |
 | Niko Mini Oil Radiator WH-M09 | Oil-filled radiator, 9 fins | 900W | 375×135×395mm, detachable feet | Auto thermostat, safety grille, overheat protection (no timer) | Safety confirmation SU071110-10001 | 38,400 won |
-| HanKyungHee Graphene PTC Fan Heater PTC-2280AY | PTC tower | 1,200W (L1) · 2,000W (L2) | Tower 198×212×607mm, remote | Tip-over cutoff, safety grille, timer, 32dB stated noise | Safety confirmation HU072876-23020A | 129,000 won |
+| Han Kyung Hee Graphene PTC Fan Heater PTC-2280AY | PTC tower | 1,200W (L1) · 2,000W (L2) | Tower 198×212×607mm, remote | Tip-over cutoff, safety grille, timer, 32dB stated noise | Safety confirmation HU072876-23020A | 129,000 won |
 
 ### 1. Hanil PTC Mini Fan Heater HEF-1000UE — 79,900 won
 
@@ -296,11 +300,11 @@ No. In Korea's 2021–2025 fire data, leaving flammable material too close accou
 
 ## Related guides
 
-- [Electric Blanket Safety, Timers, and Wash Care: What the Labels Really Mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — Understand electric-blanket safety certifications, timer features, and washing rules before you buy heated bedding.
-- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — How ultrasonic and evaporative humidifiers work, tank sizing, and mold prevention.
+- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — Compare hot-water, carbon, and electric mats by running cost, KC safety marks, and wash c…
 - [Small-Room Air Purifiers: CADR, Filter Math, Noise, and Running Costs](/en/blog/2026-air-purifiers-guide) — Five compact air purifiers compared by CADR fit, filter type, sleep noise, and annual running cost.
 - [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks for camping and outages, with LiFePO4 cycle life and recharge time compared.
-
+- [Electric Blanket Safety, Timers, and Wash Care: What the Labels Really Mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — Understand electric-blanket safety certifications, timer features, and washing rules before you buy heated bedding.
+- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — How ultrasonic and evaporative humidifiers work, tank sizing, and mold prevention.
 ## Final Verdict
 
 | Listing | Buy if | Skip if |

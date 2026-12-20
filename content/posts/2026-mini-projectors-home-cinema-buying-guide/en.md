@@ -1,5 +1,7 @@
 ---
-title: 'Mini Projectors: Native Resolution, ISO Lumens, and Throw Distance Matter More Than 4K Support'
+title: >-
+  Mini Projectors: Native Resolution, ISO Lumens, and Throw Distance Matter More
+  Than 4K Support
 description: >-
   Mini projectors compared by native resolution, ISO lumens, throw distance,
   Netflix certification, and December 2026 Coupang and AliExpress prices.
@@ -19,14 +21,16 @@ topicId: portable-projectors
 topicCluster: home-entertainment
 writingProvider: picklebunny
 liveData: false
-coverImage: /images/posts/2026-mini-projectors-home-cinema-buying-guide/projector-movie-night-wall-cover.jpg
+coverImage: >-
+  /images/posts/2026-mini-projectors-home-cinema-buying-guide/projector-movie-night-wall-cover.jpg
 coverImageAlt: A couple watching a movie projected on a wall next to a Christmas tree
 coverImageAltKo: 크리스마스트리 옆 벽에 비친 영화를 함께 보고 있는 커플
 coverImageCredit: Photo by Игорь Лушницкий / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '14971920'
-coverImageSourceUrl: 'https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/'
-updatedAt: '2026-12-20T08:15:00.000Z'
+coverImageSourceUrl: >-
+  https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
+updatedAt: '2026-12-20T09:09:55.332Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs (native resolution, brightness standard, throw ratio), smart features, and listing prices — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -71,9 +75,9 @@ The five models below were selected from live Coupang listings. Prices are selli
 | Model | Native resolution | Brightness claim | Throw ratio | Smart features | Coupang price (20 Dec 2026) |
 | --- | --- | --- | --- | --- | --- |
 | DS HY300 | 1280×720 (HY300-family published spec) | 120–150 ANSI (family spec) | 1.37:1 (family) | 180° stand, Android, screen mirroring | 44,900 won |
-| AutoKeystone Mini Projector Q7 | Not listed in the notice ("4K UHD supported" only) | Not listed in the notice | Not listed in the notice (OEM sheet: 1.36:1) | Android 13, angle adjustment, auto keystone | 148,500 won |
+| Auto Keystone Mini Projector Q7 | Not listed in the notice ("4K UHD supported" only) | Not listed in the notice | Not listed in the notice (OEM sheet: 1.36:1) | Android 13, angle adjustment, auto keystone | 148,500 won |
 | OBE Oray Go | 1920×1080 | 400 ISO lumens | 1.2:1 | VIDAA, Netflix built-in and certified, 120° gimbal | 299,800 won |
-| XGIMI MoGo 4 | 1920×1080 | 450 ISO lumens | 1.2:1 | Google TV (licensed Netflix), built-in battery | 717,990 won |
+| XGIMI Mo Go 4 | 1920×1080 | 450 ISO lumens | 1.2:1 | Google TV (licensed Netflix), built-in battery | 717,990 won |
 | XGIMI Horizon 20 Max | 3840×2160 | 5,700 ISO lumens | 1.2–1.5:1 | Google TV, RGB triple laser, optical zoom and lens shift | 3,831,000 won |
 
 ### 1. DS HY300 Projector — 44,900 won
@@ -261,11 +265,11 @@ Screen size is set by distance. A 1.2:1 projector needs 2.66 m to the wall for 1
 
 ## Related guides
 
+- [Family of 3–5: Capacity-First Buying Guide for Fridge, Washer, TV, Purifier, Stick Vacuum](/en/blog/2026-family-3-5-home-essentials-buying-guide) — Capacity-first picks for 3–5 person homes — fridge cu ft, washer drum, TV size, bedroom C…
+- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks with LiFePO4 cycle life and recharge time compared.
 - [Closed Windows, Bright Rooms: Five TVs for Summer Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide) — Five TVs compared for sports glare, HDMI 2.1 gaming, and HDR brightness.
 - [School-Break Couch Gaming: Which Console Fits Storage, Exclusives, and 4K Output?](/en/blog/2026-gaming-consoles-scenario-guide) — Scenario picks for indoor gaming: storage, exclusives, subscriptions, and 4K output.
-- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks with LiFePO4 cycle life and recharge time compared.
 - [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — Sony's SRS-XG500 reviewed against the JBL Charge 6 for outdoor listening.
-
 ## Final Verdict
 
 | Listing | Buy if | Skip if |
@@ -273,8 +277,8 @@ Screen size is set by distance. A 1.2:1 projector needs 2.66 m to the wall for 1
 | DS HY300 (44,900 won) | You want a cheap dark-room ceiling projector with mirroring and a 180° stand | You want to watch with lights on or expect a certified Netflix app |
 | AutoKeystone Q7 (148,500 won) | You want Android 13 built in and angle adjustment around 150,000 won | You will not buy without a stated native resolution and brightness |
 | OBE Oray Go (299,800 won) | You want the official Netflix app with native 1080p in an evening living room or bedroom | You want a TV replacement in a lit daytime living room |
-| XGIMI MoGo 4 (717,990 won) | You often project at a campsite, balcony, or ceiling with battery power and Google TV | The ~718,000-won price is too much, or you need 4K |
-| XGIMI Horizon 20 Max (3,831,000 won) | You want a 100–300-inch 4K home cinema in a lit living room | The ~3.83-million-won price is too much, or you need portability |
+| XGIMI MoGo 4 (717,990 won) | You often project at a campsite, balcony, or ceiling with battery power and Google TV | The about 718,000-won price is too much, or you need 4K |
+| XGIMI Horizon 20 Max (3,831,000 won) | You want a 100–300-inch 4K home cinema in a lit living room | The about 3.83-million-won price is too much, or you need portability |
 | XGODY Gimbal 3 Pro ($41.77) | You want the cheapest dark-room 720p smart projector with the largest order history | You need native 1080p sharpness at 100 inches or a brand store |
 | Magcubic HY300 Pro ($52.99) | You want the brand store, a published spec sheet, and 180° ceiling viewing | You want to trust the headline brightness, a battery, or a bright-room picture |
 | P30PRO ($50.09) | You want Android 14 and Wi-Fi 6 at the lowest price and will read recent reviews | A 90.2% buyer rating or a missing brightness figure worries you |
