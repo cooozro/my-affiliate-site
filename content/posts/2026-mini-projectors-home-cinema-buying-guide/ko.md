@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: '14971920'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
-updatedAt: '2026-12-20T12:22:31.715Z'
+updatedAt: '2026-12-20T15:17:08.578Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙(네이티브 해상도·밝기 단위·투사비), 스마트 기능, 판매가입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -264,10 +264,10 @@ Android 14, Wi-Fi 6, 블루투스 5.0, 화면 미러링을 갖춘 미니 프로�
 ## 관련 가이드
 
 - [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide) — 연말 선물용 마사지건을 진폭, 스톨포스, 무게, 소음, 배터리, KC 인증과 2026년 12월 쿠팡·알리익스프레스 판매가로 비교했습니다. 사용해도 되는 부위와…
-- [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전에 쓰는 파워스테이션을 용량 우선으로 비교합니다.
+- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전에 쓰는 파워스테이션을 용량 우선으로 비교합니다.
 - [65인치 TV, 겨울 스포츠·스트리밍·게이밍에 맞게 고르는 다섯 가지](/ko/blog/2026-television-buying-guide) — 여름 스포츠 눈부심, HDMI 2.1 게이밍, 에어컨 켠 HDR 시청 기준 TV 5종 비교.
 - [겨울방학 실내 게임, PS5·Xbox·스위치·라이트를 언제 고르나](/ko/blog/2026-gaming-consoles-scenario-guide) — 거실·침실 게임 시나리오별 콘솔 추천과 4K 출력 비교.
-- [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 야외 여름 파티용으로 JBL Charge 6와 비교한 소니 SRS-XG500 리뷰.
+- [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 야외 여름 파티용으로 JBL Charge 6와 비교한 소니 SRS-XG500 리뷰.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

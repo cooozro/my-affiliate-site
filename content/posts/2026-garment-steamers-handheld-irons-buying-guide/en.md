@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: '10558201'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/man-steam-ironing-shirt-hanging-from-clothing-rack-10558201/
-updatedAt: '2026-12-20T12:22:31.465Z'
+updatedAt: '2026-12-20T15:17:08.386Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, safety-certification information, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -280,8 +280,8 @@ Hanging a knit and steaming it can stretch it under its own weight, so lay it fl
 
 ## Related guides
 
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
-- [Heat Pump vs Vented Dryers: Five Picks for Humid Summer Indoor Laundry](/en/blog/2026-clothes-dryers-buying-guide) — Two dryer types compared for indoor laundry.
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
+- [Clothes dryers from 4 kg mini to 10 kg heat pump: five models by capacity and install type](/en/blog/2026-clothes-dryers-buying-guide) — Two dryer types compared for indoor laundry.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family appliances picked scenario by scenario.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — Solo studio appliances picked in one scenario guide.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — Washing-machine picks by use scenario.

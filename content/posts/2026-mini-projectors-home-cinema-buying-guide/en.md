@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: '14971920'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
-updatedAt: '2026-12-20T12:22:31.673Z'
+updatedAt: '2026-12-20T15:17:08.545Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs (native resolution, brightness standard, throw ratio), smart features, and listing prices — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -266,10 +266,10 @@ Screen size is set by distance. A 1.2:1 projector needs 2.66 m to the wall for 1
 ## Related guides
 
 - [Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift](/en/blog/2026-massage-guns-year-end-gift-buying-guide) — Massage guns compared by amplitude, stall force, weight, noise, battery, and December 202…
-- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks with LiFePO4 cycle life and recharge time compared.
+- [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks with LiFePO4 cycle life and recharge time compared.
 - [Sixty-Five-Inch TVs for Winter Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide) — Five TVs compared for sports glare, HDMI 2.1 gaming, and HDR brightness.
 - [Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?](/en/blog/2026-gaming-consoles-scenario-guide) — Scenario picks for indoor gaming: storage, exclusives, subscriptions, and 4K output.
-- [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — Sony's SRS-XG500 reviewed against the JBL Charge 6 for outdoor listening.
+- [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — Sony's SRS-XG500 reviewed against the JBL Charge 6 for outdoor listening.
 ## Final Verdict
 
 | Listing | Buy if | Skip if |

@@ -29,7 +29,7 @@ coverImageCredit: Photo by Daniel Wells / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '36864512'
 coverImageSourceUrl: 'https://www.pexels.com/photo/sunlit-radiator-in-a-cozy-home-interior-36864512/'
-updatedAt: '2026-12-20T12:22:32.089Z'
+updatedAt: '2026-12-20T15:17:08.864Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs, safety-certification data, and running-cost math — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -301,10 +301,10 @@ No. In Korea's 2021–2025 fire data, leaving flammable material too close accou
 ## Related guides
 
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — Compare hot-water, carbon, and electric mats by running cost, KC safety marks, and wash c…
+- [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks for camping and outages, with LiFePO4 cycle life and recharge time compared.
 - [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — Five compact air purifiers compared by CADR fit, filter type, sleep noise, and annual running cost.
-- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks for camping and outages, with LiFePO4 cycle life and recharge time compared.
-- [Electric Blanket Safety, Timers, and Wash Care: What the Labels Really Mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — Understand electric-blanket safety certifications, timer features, and washing rules before you buy heated bedding.
-- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — How ultrasonic and evaporative humidifiers work, tank sizing, and mold prevention.
+- [Electric blanket safety marks, timers and wash care: what the labels really mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — Understand electric-blanket safety certifications, timer features, and washing rules before you buy heated bedding.
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — How ultrasonic and evaporative humidifiers work, tank sizing, and mold prevention.
 ## Final Verdict
 
 | Listing | Buy if | Skip if |

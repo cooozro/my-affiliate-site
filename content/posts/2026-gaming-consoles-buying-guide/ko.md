@@ -23,7 +23,7 @@ coverImage: >-
 coverImageAlt: '연출된 카테고리 예시 이미지: 게임 콘솔과 컨트롤러가 놓인 책상 (실제 제품 사진 아님)'
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Erik Mclean / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:30.045Z'
+updatedAt: '2026-12-20T15:17:07.439Z'
 automationBuffer: true
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 제조사 가격 발표, 판매처 조회 가격입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
@@ -153,9 +153,9 @@ automationBuffer: true
 ## 관련 가이드
 
 - [겨울방학 실내 게임, PS5·Xbox·스위치·라이트를 언제 고르나](/ko/blog/2026-gaming-consoles-scenario-guide) — 폭염·방학 시즌 거실·침실 게임 시나리오별 추천. SSD 저장공간, 플랫폼 독점작, Game Pass·PS Plus 구독, 4K 출력까지 공개 스펙 기준 편집부…
-- [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 여름 캠핑·로드트립·장마철 정전용 파워스테이션을 용량 우선으로 비교합니다 — 인산철 수명, 충전 시간, 3년 사이클당 비용까지 따집니다.
+- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 여름 캠핑·로드트립·장마철 정전용 파워스테이션을 용량 우선으로 비교합니다 — 인산철 수명, 충전 시간, 3년 사이클당 비용까지 따집니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 2026년 학생용 노트북 두 모델을 CPU, RAM 업그레이드, 화면 밝기, 배터리 수명 기준으로 비교합니다. 수업, 예산, 3년 사용 계획에 맞는 제품을 찾아…
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 2026년 학생용 노트북 두 모델을 CPU, RAM 업그레이드, 화면 밝기, 배터리 수명 기준으로 비교합니다. 수업, 예산, 3년 사용 계획에 맞는 제품을 찾아…
 - [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…
 ## 최종 평가
 
