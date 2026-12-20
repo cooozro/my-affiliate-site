@@ -1,0 +1,38 @@
+{
+  "slug": "2026-winter-heating-mats-guide",
+  "hash": "a5d2d2aa9a83b0c7cdc89762e0056167c3cf128dd34738a6769e600bd06c9c77",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article is comprehensive, highly practical, and maintains excellent parity between the English and Korean editions. It features concrete pricing, electricity cost formulas, safety certification checks, and transparent affiliate disclosures.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No policy violations, restricted topics, or deceptive practices. Provides genuine, useful consumer guidance."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "High E-E-A-T value with specific calculation formulas, KC safety numbers, model comparisons, and practical scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear Coupang Partners disclosures are present at the very beginning of both the EN and KO editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims regarding power consumption, safety standards, and KEPCO tiered pricing are mathematically sound and well-contextualized."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions are complete, structurally identical, and maintain full content parity."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-20T08:02:07.173Z"
+}

@@ -3,14 +3,14 @@ title: 'Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide'
 description: >-
   Compare hot-water, carbon, and electric mats by running cost, KC safety marks,
   and wash care. Four Coupang models priced 19 December 2026.
-date: '2026-12-19'
+date: '2026-12-20'
 tags:
   - heated mattress pad
   - hot water mat
   - carbon mat
   - electric blanket
   - winter heating
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -26,8 +26,8 @@ coverImageCredit: Photo by Pavel Danilyuk / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7055750'
 coverImageSourceUrl: 'https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/'
-publishedAt: '2026-12-19T10:30:00.000Z'
-updatedAt: '2026-12-20T02:52:06.943Z'
+publishedAt: '2026-12-20T17:02:07.000Z'
+updatedAt: '2026-12-20T17:02:07.000Z'
 ---
 > **Coupang Partners disclosure:** This post is part of the Coupang Partners program and earns a small commission on qualifying purchases. Products and comparison criteria are based on published specifications, safety certification, and the practical care each type needs — not on commission rates. Prices were checked on Coupang on 19 December 2026 and change often.
 

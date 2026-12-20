@@ -24,7 +24,7 @@ coverImage: >-
 coverImageAlt: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T05:32:25.070Z'
+updatedAt: '2026-12-20T08:02:03.034Z'
 automationBuffer: true
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제조사 공개 스펙, 한국에너지공단 효율 신고값, 2026년 12월 20일 쿠팡·제조사 공식 판매가입니다. 세탁기 본품 가격은 판매처와 옵션에 따라 수시로 바뀝니다.
@@ -180,7 +180,7 @@ LG·삼성 21kg 드럼보다 30만 원 이상 싸면서 1등급 효율을 받을
 
 - [여름 세탁기: 습한 실내 건조, 방학 운동복, 휴가 전 세탁, 냉방 실내 소음](/ko/blog/2026-washing-machines-scenario-guide) — 여름 세탁기 시나리오 — 습한 실내 건조, 방학 운동복·흙얼룩, 휴가 전 일괄 세탁, 에어컨 실내 소음을 공개 스펙 기준으로 비교합니다.
 - [여름 주방·오픈형 평면, 1~4인 가구 냉장고는 용량·kWh·소음으로 고른다](/ko/blog/2026-refrigerators-buying-guide) — LG·삼성·GE·Frigidaire·Haier 프렌치 도어 5종 — 가구당 용량, kWh, 오픈 주방 소음을 비교한 2026 여름 구매 가이드.
-- [3~5인 가구 용량 우선 구매 가이드: 냉장고·세탁기·TV·공기청정·스틱](/ko/blog/2026-family-3-5-home-essentials-buying-guide) — 3~5인 가정용 용량 기준 — 냉장 식품실, 세탁 드럼, TV 시청거리, 침실 CADR, 스틱 런타임을 방학·폭염 부하에 맞춰 고릅니다.
+- [3~5인 가구 용량 우선 구매 가이드: 냉장고·세탁기·TV·공기청정·스틱](/ko/blog/2026-family-3-5-home-essentials-buying-guide) — 3–5인 가정용 용량 기준 — 냉장 식품실, 세탁 드럼, TV 시청거리, 침실 CADR, 스틱 런타임을 방학·폭염 부하에 맞춰 고릅니다.
 - [히트펌프 vs 배기형 건조기: 습한 여름 실내 빨래를 위한 5가지](/ko/blog/2026-clothes-dryers-buying-guide) — 습한 여름 실내 건조에 맞춘 히트펌프·배기형 의류건조기 비교 — 전력, 용량, 센서 건조, 설치 제약을 공개 스펙으로 정리합니다.
 - [소형 공간 대결: COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 깊이·폭·실사용 용량 대결: 좁은 원룸 옷장을 위한 COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기.
 ## 최종 평가

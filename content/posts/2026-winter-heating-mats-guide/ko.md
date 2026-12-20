@@ -3,14 +3,14 @@ title: '온수매트·카본매트·전기요, 겨울 난방매트는 전기요�
 description: >-
   온수매트, 카본매트, 전기요를 소비전력과 누진 전기요금, KC 안전인증, 세탁 조건으로 비교합니다. 2026년 12월 쿠팡 판매가 기준 네
   모델의 강점과 한계를 정리했습니다.
-date: '2026-12-19'
+date: '2026-12-20'
 tags:
   - 온수매트
   - 카본매트
   - 전기요
   - 전기장판
   - 겨울 난방
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -26,8 +26,8 @@ coverImageCredit: Photo by Pavel Danilyuk / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7055750'
 coverImageSourceUrl: 'https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/'
-publishedAt: '2026-12-19T10:30:00.000Z'
-updatedAt: '2026-12-20T02:52:06.982Z'
+publishedAt: '2026-12-20T17:02:07.000Z'
+updatedAt: '2026-12-20T17:02:07.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 안전 인증, 실제 사용 환경의 관리 난이도입니다. 가격은 2026년 12월 19일 쿠팡 조회 기준이며 수시로 바뀝니다.
 

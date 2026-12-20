@@ -34,7 +34,7 @@ pressKitGallery: >-
   https://www.google.com/search?q=Anker%20737%20PowerBank%20(PowerCore%2024K)%20press%20kit
 updatedAt: '2026-12-20T14:32:28.000Z'
 automationBuffer: true
-publishedAt: '2026-12-20T14:32:28.000Z'
+publishedAt: '2026-12-20T05:32:30.169Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product order and comparison criteria are based on published specs, flight rules, and independent test data — not on commission rates.
 
