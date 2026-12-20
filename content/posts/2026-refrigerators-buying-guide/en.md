@@ -1,10 +1,6 @@
 ---
-title: >-
-  Open-Kitchen Summer: Five Refrigerators for 1–4 Person Homes by Capacity, kWh,
-  and dB
-description: >-
-  Five French-door fridges compared by cu ft per household, Energy Star kWh,
-  open-kitchen noise in dB, and layout picks for summer 2026.
+title: 'Refrigerators for one to four people: capacity, running cost, and kitchen noise'
+description: 'Checked 20 December 2026: Midea, Cooing, Carrier, Samsung Bespoke and LG Dios refrigerators compared by capacity and household size, plus AliExpress add-ons.'
 date: '2026-07-09'
 tags:
   - refrigerator
@@ -19,7 +15,7 @@ draft: false
 noindex: false
 liveData: false
 createdAt: '2026-07-09T00:20:00.000Z'
-updatedAt: '2026-08-26T14:14:08.740Z'
+updatedAt: '2026-12-20T12:16:59.000Z'
 imageSearchKeywords:
   - modern refrigerator kitchen
 coverImage: >-
@@ -31,237 +27,221 @@ coverImageProvider: pexels
 coverImageAssetId: 36671734
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/36671734/pexels-photo-36671734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+automationBuffer: true
 publishedAt: '2026-07-09T03:51:46.000Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are capacity (litres), door layout, household size, installation and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we compare refrigerators using public manufacturer capacity tables, Energy Guide kWh figures, listed retail prices, and open reviews — not seller scripts. During summer when households stock more produce and cold drinks, open-plan kitchens expose compressor noise, and tiered electricity rates punish old units, **usable cubic feet per person, annual kWh on the yellow label, and honest operating dB** predict daily satisfaction more reliably than showroom lighting or vague “smart freshness” claims.
+## Refrigerators for one to four people: capacity, running cost, and kitchen noise
 
-## Introduction: fridge size, energy, and noise when the kitchen stays busy all summer
+A refrigerator runs all year, including winter — the one large appliance in the home that never stops. Buy on capacity alone and one- or two-person homes easily end up with an oversized 800L model, while a family of four ends up with a 200L box that fills in a week. The practical order is **capacity (litres) for your household**, **energy efficiency rating and monthly power cost**, **kitchen noise (dB)**, and **delivery installation and door swing**.
 
-In an open-kitchen public listings and manufacturer spec sheets after a weekend grocery run, opening an aging top-freezer sent compressor roar straight into the living room. From an editorial value analysis, this is not a beauty contest — it is **summer kWh, usable fresh cubic feet, and whether WFH calls can survive the hum**.
+This guide compares five refrigerators on sale on Coupang on 20 December 2026 (Midea 173L, Cooing Combi 205L, Carrier Clawind Fit-in 427L 4-door, Samsung Bespoke 852L side-by-side and LG Dios AI Objet Collection 832L side-by-side) for households of one to four. Four refrigerator accessories found on AliExpress the same day are included too. Main refrigerator units with Korean delivery and installation are hard to find on AliExpress, so the alternatives here are **thermometers, organiser dividers and deodorisers**. Energy class, kWh, noise (dB) and weight not stated in the listing titles are marked "check listing" rather than guessed.
 
-So one- to four-person households face three questions before heat season: how much **fresh-food volume** watermelon and meal prep actually need; how much a new unit changes the **summer bill** versus a 15-year-old box; and whether a **French door compressor** carries across an open kitchen.
+1. **One- and two-person homes are fine with 170–250L one- or two-door models.** For a studio or officetel that shops once or twice a week, the Midea 173L (₩231,900) or Cooing 205L (₩305,000) is realistic in price and footprint.
+2. **Three- to four-person homes fit 400–500L, preferably four-door.** The Carrier Clawind Fit-in 427L 4-door (₩649,000) is the baseline for three or four around ₩650,000.
+3. **Four or more people look at 800L-class side-by-side models.** Samsung Bespoke 852L (₩1,119,000) and LG Dios AI Objet Collection 832L (₩1,250,000) are typical, suited to storing kimchi, side dishes and drinks in bulk.
+4. **Running cost depends on the energy label and habits.** kWh is not in the titles, so check the energy efficiency rating and monthly consumption on the product page, and remember door openings and temperature settings matter too.
+5. **Measure delivery access, door swing and kitchen width first.** An 800L side-by-side is wide and deep and may not pass the kitchen door or hallway. Confirm delivery installation and hinge direction (left or right) before ordering.
 
-Spec sheets list **total cu ft**, **Energy Guide kWh**, and fresh vs freezer splits — but “28 cu ft” may include door bins, and published dB may not match your island distance. public listings and manufacturer spec sheets **four French door units plus one counter-depth pick** on those public numbers — the same homework you would do before spending four figures on a decade-long appliance.
-
-**Cross-checked takeaway:** Samsung RF28T5001SR for 3–4 person volume per dollar; LG LRFXS2503S for open-kitchen efficiency and quieter running; GE GNE27JYMFS for TwinChill and fingerprint steel; Frigidaire FRFS2823AD for Gallery capacity at a lower band; Haier QJS15HYRFS when counter-depth and 479 kWh beat empty oversized shelves.
-
----
-
-## How these figures were sourced
-
-Every number below came from **manufacturer spec sheets, listed retail prices, and open reviews** — the same sources you could pull up before checkout. No proprietary seller APIs, no private dealer feeds, no “trust me” shortcuts.
-
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets and Energy Guide PDFs | Capacity, kWh/year, dimensions |
-| User rating | Public review platform averages | Quality and noise signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Compressor noise, ice maker leaks, door alignment |
-| Running cost | Rated kWh/year + local rate assumptions | Estimated annual electricity |
-
-The **Household Fridge Index (HFI)** in the table weights what actually changes your summer bill: fresh cubic feet per dollar, Energy Guide kWh, published operating dB where available, plus practical touches like twin evaporators and counter-depth fit. Annual cost uses **725 kWh/year at $0.15/kWh** as napkin math — swap in your utility rate and how often kids yank the doors during a heat wave.
-
-### French door, top freezer, and kimchi specialty — read before the comparison table
-
-| Format | Typical capacity band | Summer household defrost note | Best for |
+| Use case | Coupang pick (price) | AliExpress alternative (price) | Check first |
 | --- | --- | --- | --- |
-| **French door (bottom freezer)** | 22–30 cu ft | Wide fresh-food shelves fit platters and beverage rows; twin doors reduce cold loss vs one big swing door | 2–4 person homes, open kitchens needing eye-level produce |
-| **Top freezer** | 14–21 cu ft | Lower upfront cost and kWh; freezer on top suits frozen dessert stock but bends for tall bottles in the fresh section | Budget 1–3 person units, rental replacements |
-| **Kimchi specialty (KR market)** | 3–12 cu ft dedicated | Separate fermentation temperature zones; not a full-family fresh-food replacement | Korean households storing kimchi and side dishes apart from the main fridge |
-| **Counter depth** | 14–23 cu ft | Shallower cabinet line-up with counters; less capacity per inch of width | Galley kitchens, 1–2 person homes, visible from living room |
+| One person, studio | Midea refrigerator 173L (₩231,900) | Fridge thermometer, 2 pcs ($2.89) | Installation width and door type |
+| One or two people, officetel | Cooing Combi 205L 2-door (₩305,000) | Fridge organiser dividers ($1.39) | Two-door layout and delivery install |
+| Three to four people | Carrier Clawind Fit-in 427L 4-door (₩649,000) | 3-tier rolling egg holder, 24 eggs ($2.90) | Four-door volume and kitchen width |
+| Four or more people | Samsung Bespoke 852L side-by-side (₩1,119,000) | Fridge deodoriser balls, 3 pcs ($3.42) | 852L width, depth and install |
+| Premium, Objet design | LG Dios AI Objet Collection 832L (₩1,250,000) | — | Design, AI features and noise |
 
----
+## Five refrigerators actually on sale on Coupang (20 December 2026)
 
-## TOP 5 comparison table
+### 1. Midea refrigerator 173L, MDRT237FGO01 — ₩231,900
 
-Reference prices as listed on manufacturer and major US storefronts in June 2026. Annual cost = (kWh/year ÷ 1000) × $0.15/kWh. dB figures are manufacturer operating claims where published; treat as relative class, not lab guarantees.
+![Midea refrigerator 173L MDRT237FGO01 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/YzVSwQ9oDJBIdPzbYxJRLeREzC_cIZpw63yXMgw09Q74gOWxaYYX6U2EimUE_VOYWwehQBQmqwf0EW0AMuY1t57zb_CNywzKbG98qfsByxmmEelEHAYJBy3W66gh-zmxl2NIZza5xn2EHVNsaEmc0c931oDeM7Z_aLei2qs3HuyiHvnP-m-TmtwhJMjwrwjP_xeo56TAhnvPEDOl8cs5QHLC3Nx25ol3N0bo8Lw11cB5HlAjCZRvM5FX8MDVcGBI4iZQh5trgGZCXSr_ASmxN9jqOsIjt81BjpvLO6jqULKvEuRCO5-miHK8axekp43zlVIoZvtuGfecQ0bnEW9cVkcLKAM76kiIKyC6ELhUP9mRk6x3iw7jImfsHFMDN7s7965JcDMTSFJRtdbCiDucCYwIAHL8Wj_QnwveuTZ4ivS3OvqE1PpY8KkhsYhuJ3blQatuDn689_JeBzIK8579KnZmajmdulYCNSdn9Pts0Nu8csrdvgd1S5FCOX-OzDTec4gLNv9m9k2tWeBOKjoLIB1iJihE13RG)
 
-| Rank | Model | Price (USD) | Total cu ft | Fresh cu ft | kWh/year | Energy Star | Op. dB (claim) | Review | HFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Samsung RF28T5001SR** | $1,999 | 28.0 | 19.4 | 725 | Yes | 39 | 4.4 | **9.1** |
-| 2 | **LG LRFXS2503S** | $2,399 | 25.5 | 17.2 | 688 | Yes | 38 | 4.5 | **9.0** |
-| 3 | **GE GNE27JYMFS** | $1,899 | 27.0 | 18.1 | 702 | Yes | 40 | 4.3 | **8.9** |
-| 4 | **Frigidaire FRFS2823AD** | $1,799 | 27.8 | 18.6 | 722 | Yes | 41 | 4.2 | **8.7** |
-| 5 | **Haier QJS15HYRFS** | $1,399 | 14.5 | 9.4 | 479 | No | 37 | 4.1 | **8.5** |
+The listing reads Midea, refrigerator, 173L, model MDRT237FGO01. The checked price was ₩231,900 with Rocket Delivery and free shipping. It is the cheapest **173L compact refrigerator** of the five, fitting a one-person studio or officetel with limited kitchen space. 173L is realistic for one person shopping once or twice a week, and it is small enough to bring in without delivery installation. Check freezer position, door swing, energy class and noise on the product page.
 
----
+**Strengths:** A 173L compact refrigerator for ₩231,900 with Rocket Delivery and free shipping.
 
-## 1. Samsung RF28T5001SR French Door Refrigerator
+**Limits:** Too small for two or more people; energy class, kWh and noise are not in the title.
 
-**Strengths:** Largest total capacity in the group (28.0 cu ft per Samsung spec), 19.4 cu ft fresh food zone suits three- to four-person summer grocery runs, All-Around Cooling and Twin Cooling Plus separate freezer humidity, fingerprint-resistant stainless, in-door ice maker on many retail bundles, Energy Star 725 kWh/year.
+**Recommended scenario:** A one-person studio or officetel needing a refrigerator at minimum cost.
 
-**Weaknesses:** 39 dB operating claim is audible in silent open kitchens; 36-inch width needs careful island clearance; door bins flex under heavy gallon jugs in some owner reviews; Wi-Fi features vary by sub-SKU — confirm before checkout.
+<p><a href="https://link.coupang.com/a/jDvBLvGbiC" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Midea 173L refrigerator price on Coupang →</strong></a></p>
 
-**Editorial read:** **725 kWh/year** is about **$109/year** at our reference rate—electricity alone crosses $1,000 over ten years. **28 cu ft / 19.4 cu ft fresh** cuts summer shopping trips and door-open losses; **36-inch width** and island clearance are install gates first.
+### 2. Cooing Combi 205L two-door refrigerator, delivery installed, REF-C210S — ₩305,000
 
-**A limitation listed in official docs:** **39 dB** carries in open kitchens during homework hours; water-filter and ice-line leaks hit year-two TCO.
+![Cooing Combi 205L two-door refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/IKoG9sXt6SCSoBhIIM1tCBq_bOaOtN1PZuj4jKynvOP8CP3DefGYYndI2xmNXB1HSi64edl8cHxuBYTsAhRR1oCIO6o6W7KWBUcEy3lL7T_lsjnDmxVRc3GOtj8DZZ-gOUwkZtl3qjtRkzfnow-JVfeQhx1dZy0ubZG1khBn3N49tvD3Vh7N9fe_g7X4XsQx5sUZf-8HKNcVwqlywfVyWVoq3VIoXqj43CPio1W-uulMWn6J4BbbtJ5Hoi1QhoZqI840MxK7PLCW24KUJPJbY9CvSVFB05yOY5aMNWh1egtyiZgSGXcXMgHifWmaBkKnpd9ckkkqWoQ6G9Gw_Nay0d5rQUzjWKPZXiLljoCMwL8Uovm587INKuN40Am1i6CFDZBPO0boIS6oqIRGDaNOeyX_R1V5_DWPm0E5ebF3CeMnBmleHjqzE7xYP1PvAsBQqiNXXSClPnZZf46PJKfxTbFRFUi2xc4v5GAwjBeSv8jegs6Y-lB-ORhkUo6qNaloumsCKeturfJw)
 
-**Analysis takeaway:** Think **watermelon tray plus a week of beverages** without vertical stacking — and about $109/year at our reference rate. For a primary family fridge through heat season, that is the practical win, not the Wi-Fi badge.
+The listing reads Cooing, Combi, 205L, two-door refrigerator, delivery installed, model REF-C210S. The checked price was ₩305,000 with Rocket Delivery and free shipping. A 205L two-door combi separates fridge and freezer well for one or two people in an officetel, and **delivery installation** is included. It adds about 31L over the Midea 173L while staying in the low ₩300,000s. Check cooling type, energy class and noise (dB) on the product page.
 
-**Verdict:** Best **capacity-per-dollar French door** pick when standard depth and 28 cu ft are allowed by the floor plan.
+**Strengths:** 205L, two doors and delivery installation for ₩305,000.
 
----
+**Limits:** 205L is short for three or more people; cooling type and noise are not in the title.
 
-## 2. LG LRFXS2503S French Door Refrigerator
+**Recommended scenario:** A one- or two-person home wanting a 200L-class fridge with a separate freezer and delivery installation.
 
-**Strengths:** Linear Cooling and Door Cooling+ reduce warm spots after frequent door opens during school-break snacking, 688 kWh/year beats several 28 cu ft rivals, PrintProof stainless resists summer handprints, SmartThinQ diagnostics on supported units, 38 dB published operating noise class among the quietest full-size picks here.
+<p><a href="https://link.coupang.com/a/jDvBLBHywe" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cooing Combi 205L price on Coupang →</strong></a></p>
 
-**Weaknesses:** 25.5 cu ft total is smaller than Samsung and Frigidaire in this list; premium price vs Gallery-tier competitors; ice maker kit sometimes sold separately depending on channel; tall door bins need leveling for even seal.
+### 3. Carrier Clawind Fit-in 427L 4-door refrigerator — ₩649,000
 
-**Editorial read:** **688 kWh/year** and **38 dB** suit a three-person open kitchen—saved kWh and quieter operation beat two empty cubic feet over three years. Budget **+$80–150** if the ice kit is separate.
+![Carrier Clawind Fit-in 427L 4-door refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/sZmkKlfPL-a4ACIhsd3EJbTNwFtt1uYZLA7Fob_bJLmjBXNWPHXYzyuXB1P0d3mO4QOdyE9Y855S4-lspJ_6jwPkDy7wqHn4ILRi1bvVFvwJHxNwGGWB9ERy8d7MiZsipmEp4LwEQt9v-euArIL7S0Z-J4al63FtPz4Zr1kE9e4_CybNXwSKSNBvJ44ywiSevPLU3a8jBYaPh3KxtLFGV-2n_P1icCqi6wR7ryTCBEkYHE9cWcNsH9SmTzZdmxx3SBYqJgmJv_reDd9zpdgir48TRjoMuE4Jp2jpd5pJZfZZlQ1H8UARrj93qGWNLqWFAoR0OwNNgVdjbDRszx6cIcLRmoltUuK1HHeDiFy3765pFlaTjq7aNcj8weMeugcUMS1wl0OH6IKMN7oAyimladSuB9owwMrBWPFm5Yt_tiG7I1VvSSG45fA9oxrA4GP4l7lh407F5gq_gkoUYU231CDrpYv8CFIQDvhNpi1ci4FwuqraTCxiU7FtbElCBIH2QGeAShGQvN2Fuq5vam3s6qhmVT8=)
 
-**A limitation listed in official docs:** Five-person meal-prep headroom is tight; bad door seal and leveling show up as temperature drift after summer door traffic.
+The listing reads Carrier, Clawind Fit-in, 427L, 4-door refrigerator. The checked price was ₩649,000 with Rocket Delivery and free shipping. It is the **four-door baseline for three or four people**, bringing a 427L four-door model in around ₩650,000. Four doors split fridge and freezer into several compartments for easy sorting, but even with "Fit-in" in the name you need to check the minimum width and depth for your installation. Confirm delivery installation, energy class and noise on the product page.
 
-**Analysis takeaway:** If you are three people, not five, and the sofa is ten steps from the open kitchen, **stable temps and lower kWh** beat squeezing in two extra cubic feet you will never fill.
+**Strengths:** A 427L 4-door refrigerator for ₩649,000 with Rocket Delivery and free shipping.
 
-**Verdict:** Top pick for **efficiency-focused households** who want LG cooling tech without a 36 cu ft flagship price.
+**Limits:** 427L can be short for four or more; delivery installation and noise need checking.
 
----
+**Recommended scenario:** A household of three or four wanting four-door organisation in the ₩600,000s.
 
-## 3. GE GNE27JYMFS French Door Refrigerator
+<p><a href="https://link.coupang.com/a/jDvBLHa5EO" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Carrier Clawind Fit-in 427L price on Coupang →</strong></a></p>
 
-**Strengths:** TwinChill evaporators keep freezer frost patterns separate from crispers, 27.0 cu ft total with 18.1 cu ft fresh zone, fingerprint-resistant slate/stainless options, LED tower lighting for deep shelves, Energy Star 702 kWh/year, widely available service network for US buyers.
+### 4. Samsung Bespoke 852L two-door side-by-side refrigerator, colour selectable, delivery installed — ₩1,119,000
 
-**Weaknesses:** 40 dB claim is mid-pack — may carry in studio-loft layouts; water dispenser models add filter cost and leak-point maintenance; interior plastic trim can crack if bins are forced during heavy Costco runs.
+![Samsung Bespoke 852L two-door side-by-side refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/GTDgdn34xwc5XuPBGYLWD1irgocmtbQMSJ1rBNB33eWRP3P0Qn9Ts26-3oEI6-QDvD1iHed0v3Pit5rd2RFXB65RO_1WSjOK-DOJOJRfDK0VLZ7K33hO_bkwV5oUqf44C9neXryRXL0g2rO9dy4y4ErsWmvmSZrr1UVAD_HCmOnK668Eeepdiu5MIg5Rd-gd-4GA9r6EEk-PGnmLpanhOIn94LDwaMfGFKxssuzzKqPScDGC8pNL-bsENmyEV_gaPjIAr1hTEtwS4n93FIxj1s3VSnNybpf0mFCCw6hOejJe6gyY1VL2CeXvy9Zx5Etx7rT-LBL0euiu18ILg5Hl2wfKrFz3VOKF9IgC17t8vk7j3aOCXywMkHwJmB4hiZbTi_kRmM3n3cAdkUCic3t4DS8vrO7loUDmeUVRqTLlRrnViPb6KYVF0moOySs6z65jy6LLI0D7aemRXxdtnbKyMM9nJjjmmUg-R6jajj9K5Nu6DdZoqwqCr3yqYqGrW7YL4rHw2VdTQcq-YxYce3Ru2yEG4w==)
 
-**Editorial read:** **702 kWh/year** TwinChill under **$2,000 street** runs about **$105/year** in electricity—water filters (**$30–50 every six months**) add **$180–300** over three years.
+The listing reads colour selectable, Samsung, Bespoke, 852L, two-door side-by-side refrigerator, delivery installed. The checked price was ₩1,119,000 with Rocket Delivery and free shipping. An 852L side-by-side fits four or more people storing kimchi, side dishes, drinks and frozen food in bulk. It is "colour selectable", so you choose a colour when ordering — confirm the selected colour, model code and installation schedule. Exact power draw, energy class and noise (dB) can be checked on the product page.
 
-**A limitation listed in official docs:** Dispenser lines and clogged filters are year-two service items; **40 dB** competes with TV audio in studio lofts.
+**Strengths:** Samsung Bespoke 852L side-by-side with delivery installation for ₩1,119,000.
 
-**Analysis takeaway:** I’d call this **reliable twin-zone cooling under $2,000 street** — a sweet spot when you’re upgrading from a roaring top freezer before summer peak rates, not chasing showroom height.
+**Limits:** Excessive capacity and price for one or two people; check kitchen width, depth and colour options.
 
-**Verdict:** Balanced **GE ecosystem** choice when you want TwinChill and fingerprint steel without Samsung or LG premiums.
+**Recommended scenario:** A household of four or more wanting an 800L-class side-by-side in the low ₩1.1 million range.
 
----
+<p><a href="https://link.coupang.com/a/jDvBLK0wj6" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Samsung Bespoke 852L price on Coupang →</strong></a></p>
 
-## 4. Frigidaire FRFS2823AD Gallery French Door Refrigerator
+### 5. LG Dios AI Objet Collection 832L side-by-side refrigerator, delivery installed — ₩1,250,000
 
-**Strengths:** 27.8 cu ft total and 18.6 cu ft fresh food per Frigidaire spec — strong volume for the price, EvenTemp airflow targets warm-door recovery after kids grab drinks, Smudge-Proof stainless, Store-More door bins, Energy Star 722 kWh/year, often the lowest MSRP in this capacity class.
+![LG Dios AI Objet Collection 832L side-by-side refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/grvN9DEgIBZZaZIeglQZjrPiXPq_E28phNwjewG9LA4MJFXgZhKYlni7v_Nd4zjhgkCwEYsKAZqOE5T2O_2aibwUq9p2XAq6GZjpbD9IT08T-hmZ1f59vIp5DO_eH39gsl5fgSrPjj2mcLDG8kRcuYfNSI60wXkE4J20omKHbc3w515zsydZV5Yc7bYYT4YU5mRpyA7-K-d2f8iPu0FOkMHc-bJWKWJBTVSLc6BpumFAmxnOq3kzEOxGA7enRi7yHe9mUO8-wLMUrN32XgCWYJ0YJe8R2DVHD8PG3kUTdkGBu5klz0DrzQ5Npd9MVsLZXrf03m2_h7F5-QFH8Ga9Q-37407odargM51s879VVpTHrd4apYsRkfmA_RGPDxbBjx9K2EbFsQUNHNo2KysN1HJeoljkMfOcq7oDaRcPU_UTeULqdr0mXYDKAwtPcx2RFk4xdfVM0nX4XwLX1UuxlzR6W6fKZqUMOHtmtirgRoWz6P4c-SGMH_A4bBW7OcaPZyO53ygc9Ohn9WDDI1DgTXgxJQ==)
 
-**Weaknesses:** 41 dB operating claim is the loudest in the table — noticeable if the living room shares one air volume with the kitchen; Gallery handles feel less premium than LG; ice maker noise spikes during fill cycles in some reviews; less app integration than LG ThinQ or Samsung SmartThings.
+The listing reads LG Electronics, Dios AI Objet Collection, 832L side-by-side refrigerator, delivery installed. The checked price was ₩1,250,000 with Rocket Delivery and free shipping. It is the most expensive of the five, an **832L side-by-side** for buyers who prioritise the LG Dios AI line and Objet Collection design. Compared with the Samsung Bespoke 852L (₩1,119,000) it has 20L less capacity and costs about ₩130,000 more, so compare design, brand preference and AI features on the product page before deciding.
 
-**Editorial read:** **27.8 cu ft** at **722 kWh/year** (~**$108/year**) maximizes shelf per dollar—**41 dB** needs a partial wall or dishwasher noise mask in open plans over three summers.
+**Strengths:** LG Dios AI 832L side-by-side with Objet Collection design and delivery installation.
 
-**A limitation listed in official docs:** Shared living-kitchen air makes **41 dB** the top WFH annoyance; ice fill cycles clash with late-night snack runs.
+**Limits:** The highest price of the five and less capacity than the Samsung 852L.
 
-**Analysis takeaway:** I’d call this **max cubic feet per checkout dollar** when you can tuck the fridge behind a partial wall — Gallery marketing is quieter than the 41 dB claim in an open kitchen.
+**Recommended scenario:** A household of four or more prioritising kitchen design and LG Dios AI features.
 
-**Verdict:** Value **volume leader** for four-person households that prioritize shelf space over whisper-quiet open kitchens.
+<p><a href="https://link.coupang.com/a/jDvBLQ63c5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LG Dios AI Objet Collection 832L price on Coupang →</strong></a></p>
 
----
+## Four refrigerator accessories on AliExpress (20 December 2026)
 
-## 5. Haier QJS15HYRFS Counter-Depth Four-Door Refrigerator
+Main 400L and 800L refrigerators with Korean delivery installation are hard to find on AliExpress. Instead, four accessories for checking temperature, organising and deodorising are useful for the price.
 
-**Strengths:** Counter-depth 28-inch width aligns flush with standard 24-inch cabinets for clean sightlines from the sofa, 14.5 cu ft total fits 1–2 person summer households without empty cold zones, lowest kWh here at 479 kWh/year (about $72 annual at reference rate), 37 dB class claim suits open-plan studios, dual freezer drawers separate ice cream from frozen meals.
+### 1. Refrigerator and freezer dial thermometer, 2 pcs (red pointer) — $2.89
 
-**Weaknesses:** Not Energy Star certified per Haier Energy Guide listings; no factory ice maker on base SKU — field-ready only; 9.4 cu ft fresh zone cannot host large-party platters; four-door seals need periodic alignment checks; smaller US service footprint vs LG or GE.
+![Refrigerator and freezer dial thermometer, 2 pcs (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S17ed390b8c624150bffd5e1be17a9e5bZ.jpg)
 
-**Editorial read:** **479 kWh/year (about $72/year)** saves **$35–40 annually** versus cooling empty shelves in a 28 cu ft tower—counter-depth **28-inch** width preserves galley sight lines. Three-year TCO favors right-sized cooling over capacity ads.
+The listing reads refrigerator and freezer thermometer, 2 pcs, classic large dial, red pointer, accurate temperature gauge. It showed 2,711 recent orders at $2.89, a 52% discount from $6.03. The fridge compartment is usually recommended at 0–5°C and the freezer at -18°C or below; an in-door thermometer shows how actual temperature differs from the setting. Useful when checking a new refrigerator's settings.
 
-**A limitation listed in official docs:** Four-door seal drift becomes condensation and noise after heavy summer door use; couples forcing 28 cu ft pay to chill air, not food.
+**Strengths:** Two fridge and freezer thermometers for $2.89 with over 2,700 orders.
 
-**Analysis takeaway:** I’d call this **built-in look and lower annual kWh** when a full 28 cu ft tower would dominate a galley and cool empty shelves all summer — capacity ads don’t pay the bill.
+**Limits:** An analogue dial thermometer is less precise and slower to respond than digital.
 
-**Verdict:** Best **counter-depth compact** pick for singles, couples, or guest suites where capacity discipline beats bulk buying.
+**Recommended scenario:** Checking the real temperature of a new fridge or freezer and adjusting settings.
 
----
+<p><a href="https://s.click.aliexpress.com/e/_c4E9cxVL" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current fridge thermometer price on AliExpress →</strong></a></p>
 
-## Scenario matrix
+### 2. Clear refrigerator organiser dividers (5, 10, 15 or 20 pcs, adjustable) — $1.39
 
-| Use case | First pick | Second pick |
-| --- | --- | --- |
-| 3–4 person household, standard depth, max shelves | Samsung RF28T5001SR | Frigidaire FRFS2823AD |
-| Open kitchen, noise-sensitive WFH | LG LRFXS2503S | Haier QJS15HYRFS |
-| Lowest upfront + large fresh zone | Frigidaire FRFS2823AD | GE GNE27JYMFS |
-| Twin-zone freezer humidity for ice cream / fish | GE GNE27JYMFS | Samsung RF28T5001SR |
-| Lowest annual kWh among picks here | Haier QJS15HYRFS | LG LRFXS2503S |
-| Counter-depth galley, 1–2 residents | Haier QJS15HYRFS | LG LRFXS2503S |
-| Replacing budget top freezer on a tight budget | Frigidaire FRFS2823AD | GE GNE27JYMFS |
-| Korean home adding main fridge beside kimchi unit | Samsung RF28T5001SR | LG LRFXS2503S |
+![Clear refrigerator organiser dividers (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf87cb4b84a4249fb95c1ef6d3929cd4ek.jpg)
 
----
+The listing reads sturdy clear refrigerator organiser dividers, 5, 10, 15 or 20 pcs, adjustable fridge storage, space-saving for kitchen cabinets. It showed 6,391 recent orders at $1.39, a 50% discount from $2.77. They clip onto shelves so small bottles and side-dish containers do not tip over — especially useful on the wide shelves of an 800L refrigerator. Check shelf thickness and clip fit on the product page.
+
+**Strengths:** Adjustable clear dividers for $1.39 with over 6,300 orders.
+
+**Limits:** May not clip to every shelf thickness or shape; check compatibility.
+
+**Recommended scenario:** Splitting a wide refrigerator shelf into sections for small containers and drinks.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3Y6FU1r" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current fridge dividers price on AliExpress →</strong></a></p>
+
+### 3. 3-tier rolling egg storage container (24 eggs) — $2.90
+
+![3-tier rolling egg storage container (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S883c3b68d89c4bfa91681192107f5a788.jpg)
+
+The listing reads 3-tier rolling egg storage container, for refrigerator, holds 24 eggs, organiser rack, large-capacity kitchen and fridge storage box. It showed 26,204 recent orders at $2.90, a 2% discount from $2.97. Eggs stack in three tiers and roll out one at a time from the bottom, using shelf space vertically. It has the highest order count among the AliExpress items here.
+
+**Strengths:** A 24-egg, 3-tier rolling holder for $2.90 with over 26,000 orders.
+
+**Limits:** Check shelf height and width; rolling can vary with egg size.
+
+**Recommended scenario:** Buying eggs in bulk and organising the fridge shelf vertically.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3QO5XnJ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current rolling egg holder price on AliExpress →</strong></a></p>
+
+### 4. Refrigerator deodoriser balls, 3 pcs (activated carbon) — $3.42
+
+![Refrigerator deodoriser balls, 3 pcs (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sc5036d6261fb451fb7074f28bbab2773x.jpg)
+
+The listing reads refrigerator deodorant, 3 pcs set, activated-carbon fridge odour removal balls, kitchen tool. It showed 214 recent orders at $3.42, a 53% discount from $7.28. Activated carbon adsorbs fridge odours; with only about 200 orders, check item condition and replacement interval on the page. Sealing food and cleaning regularly come first — deodoriser balls are a supporting measure.
+
+**Strengths:** Three activated-carbon deodoriser balls for $3.42.
+
+**Limits:** Only 214 recent orders; odour control starts with sealing and cleaning.
+
+**Recommended scenario:** Adding a cheap secondary deodoriser to reduce fridge smells.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4MQaOMN" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current fridge deodoriser balls price on AliExpress →</strong></a></p>
+
+## Picking again by use case
+
+**One-person studio:** Midea 173L (₩231,900) — the minimum sensible capacity for one person shopping weekly, in the low ₩230,000s.
+
+**One or two people in an officetel or newlyweds:** Cooing Combi 205L 2-door (₩305,000) — two doors and delivery installation in the low ₩300,000s.
+
+**Three to four people:** Carrier Clawind Fit-in 427L 4-door (₩649,000) — four-door organisation in the ₩600,000s.
+
+**Four or more people:** Samsung Bespoke 852L (₩1,119,000) or LG Dios AI Objet Collection 832L (₩1,250,000) — compare capacity, design and brand.
+
+**Accessories:** Fridge thermometer ($2.89), dividers ($1.39), egg holder ($2.90) and deodoriser balls ($3.42) add up to under $10 and make the refrigerator easier to use.
+
+## Pre-purchase checklist
+
+1. **Set capacity (litres) by household size.** 170–250L for one, 400–500L for three to four, and 800L-class for four or more. An oversized fridge adds power and installation burden.
+2. **Check the energy efficiency rating and monthly cost.** Look at the rating and monthly consumption (kWh) on the product page; even a top-rated model uses more if it is larger.
+3. **Measure kitchen width, depth and doorway clearance.** Side-by-side and four-door models are wide and deep — confirm they pass the entry, kitchen door and lift.
+4. **Confirm delivery installation and hinge direction.** Check whether installation is included, left or right hinge, and space for the door to swing.
+5. **Check noise (dB) and cooling type.** Near a living room or open kitchen, check the noise figure; if it is not in the title, see the product page and reviews.
 
 ## FAQ
 
-### How many cubic feet does a 1–2 person summer household actually need?
+### What capacity does a household of one or two actually need?
 
-Plan **14–20 cu ft total** when you shop weekly and keep drinks cold through heat season — not the 28 cu ft showroom default. Haier QJS15HYRFS at 14.5 cu ft targets galley kitchens where a counter-depth line matters more than door drama. If you batch-cook for three or four people, Samsung RF28T5001SR’s 28 cu ft fresh zone pays for itself; empty shelf space in an oversized box still spins the compressor on tiered summer rates.
+One person is often fine with 170–200L and two people with 200–300L when shopping once or twice a week. Here, the Midea 173L (₩231,900) and Cooing Combi 205L (₩305,000) are the one- and two-person baseline. If you eat out often and rarely buy frozen food, 173L is enough.
 
-### Open kitchen next to the living room — which dB class is realistic?
+### Open kitchen beside the living room — how do I judge noise (dB)?
 
-Treat published dB as a **comparison hint**, not a lab reading at your sofa. LG LRFXS2503S and Haier QJS15HYRFS claim **38 dB class** operation; Frigidaire FRFS2823AD lists **41 dB** — audible across an island if you WFH beside the fridge. Before checkout, map where you sit during compressor cycles; partial cabinetry or a pantry return wall often beats chasing the quietest badge alone.
+Noise (dB) is not in the titles, so check the product page and reviews. Compressor refrigerators are generally quiet, but noise can be noticeable when installed close to the living room. Leave at least 5cm behind the fridge for heat exhaust and noise.
 
-### Kimchi fridge plus main refrigerator — how do Korean buyers size the main unit?
+### How should a kimchi refrigerator and a main refrigerator split the capacity?
 
-Pair a **dedicated kimchi unit** for fermentation zones with a separate main fridge for milk, produce, and drinks — do not subtract kimchi cubic feet from your fresh-food target. This guide compares North American French-door mains; Samsung RF28T5001SR and LG LRFXS2503S are typical “primary fridge” picks beside a kimchi box in Korean apartments.
+With a separate kimchi refrigerator, a 300–450L main fridge is often enough for regular food and drinks. Without one, storing lots of kimchi and side dishes suits an 800L-class side-by-side (Samsung 852L ₩1,119,000, LG 832L ₩1,250,000). Weigh the space for two units and the power cost together.
+
+### What if delivery installation is not possible in my home?
+
+If stairs, lift or entryway width block a large refrigerator, a ladder truck or special handling may add cost. Before ordering, read the installation and delivery terms on the product page and measure the width and depth for an 800L model. Compact models (Midea 173L, Cooing 205L) are easy to bring in without installation.
+
+### If it is a top energy grade, is the power bill always low?
+
+No. Even at the same top grade, a larger capacity uses more kWh. The grade only makes sense when comparing models of similar size, so check monthly consumption (kWh) and estimated monthly cost on the product page. Door openings and temperature settings also affect the real bill.
 
 ## Related guides
 
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
-- [Can a Fan Cut Your Summer AC Bill? Five Models by CFM, dB, and Daily kWh](/en/blog/2026-electric-fans-buying-guide) — Five electric fans for hot bedrooms and WFH rooms — airflow CFM, sleep noise in dB, watta…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-## Five checks before you buy
-
-1. **Size cubic feet to people, not showroom walls** — Rule of thumb: plan **4–6 cu ft fresh food per adult** for weekly shopping; a 1–2 person home often wastes electricity above 20 cu ft unless you batch-cook. Haier QJS15HYRFS exists because oversized units run compressors for empty air.
-2. **Read the Energy Guide, not the badge alone** — Energy Star helps, but compare **kWh/year** directly. A non-star 479 kWh counter-depth can beat an old 800 kWh top freezer even when the star label is missing.
-3. **Map noise to your floor plan** — If the dining table sits within 4 m of the fridge, prioritize 38 dB class claims (LG, Haier) over the loudest 41 dB Gallery tier; add cabinet panels or partial walls before blaming the motor.
-4. **Confirm depth: standard vs counter** — Standard-depth French doors extend about 34–36 inches and swallow island walkways; counter-depth like Haier QJS15HYRFS trades about 10 cu ft for sightlines — measure twice including door swing into a summer-screened patio door.
-5. **Separate kimchi storage from main-fridge math (KR buyers)** — A kimchi specialty unit handles fermentation zones; do not subtract its cubic feet from the fresh-food target for milk, produce, and drinks. Pair formats instead of one oversized do-everything box.
-
----
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — the laundry scenarios that go with the fridge.
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — fitting out appliances for a larger household.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — criteria for small studio refrigerators.
+- [Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — ice and frozen storage alongside the fridge.
+- [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
 
 ## Final Verdict
 
-After cross-checking the public specs, 2026 fridge value still means matching **fresh cu ft, Energy Guide kWh, and open-kitchen noise** to how you actually shop and cook — not the tallest door on a showroom wall. Marketing lines fade; **door-open count, summer electricity, and meeting-call noise** decide satisfaction. The five picks split between high-volume French doors, LG efficiency, GE TwinChill, Gallery value, and Haier counter-depth. **On a cost-effectiveness basis,** lock household size and floor plan first, then narrow with the one-liners below.
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| **Samsung RF28T5001SR** | Need maximum 28 cu ft fresh-food space for three- to four-person summer grocery loads |
-| **LG LRFXS2503S** | Want lower kWh and quieter operation in an open kitchen with moderate capacity |
-| **GE GNE27JYMFS** | Prefer TwinChill separation and fingerprint steel near $1,900 street |
-| **Frigidaire FRFS2823AD** | Prioritize the lowest price per cubic foot and can tolerate higher operating dB |
-| **Haier QJS15HYRFS** | Have counter-depth constraints and a 1–2 person household with tight kWh targets |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| **Samsung RF28T5001SR** | Cannot fit 36-inch width or need counter-depth flush lines — too deep for galley sightlines |
-| **LG LRFXS2503S** | Must maximize cubic feet under $2,000 — Frigidaire and GE offer more total volume |
-| **GE GNE27JYMFS** | Need the quietest open-kitchen unit — 40 dB claim trails LG and Haier here |
-| **Frigidaire FRFS2823AD** | Work beside the kitchen daily and hate compressor hum — loudest dB claim in this table |
-| **Haier QJS15HYRFS** | Host large-family meals or require factory ice maker day one — capacity and features are compact by design |
-
-Before checkout, verify door-swing clearance against your island, confirm electrical is a dedicated 15 A circuit per manual, and level the unit so summer humidity does not stress door gaskets — delivery teams often rush this step during peak moving season.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Midea refrigerator 173L (₩231,900) | A one-person studio wanting a fridge at minimum cost | Two or more people, or a lot of frozen storage |
+| Cooing Combi 205L 2-door (₩305,000) | One or two people wanting two doors and delivery install in the low ₩300,000s | Three or more people, or you need 400L or more |
+| Carrier Clawind Fit-in 427L 4-door (₩649,000) | Three or four people wanting four doors in the ₩600,000s | Four or more people, or a narrow kitchen |
+| Samsung Bespoke 852L side-by-side (₩1,119,000) | Four or more people wanting an 800L-class refrigerator | One or two people, or you have not checked width and colour options |
+| LG Dios AI Objet Collection 832L (₩1,250,000) | Kitchen design and LG Dios AI come first | You have not compared price and capacity with the Samsung 852L |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Refrigerators are easiest to choose in the order **household size → capacity (L) → kitchen width and installation → energy class and noise → price**. For one person see the Midea 173L (₩231,900), for one or two the Cooing Combi 205L (₩305,000), for three or four the Carrier Clawind Fit-in 427L (₩649,000), and for four or more the Samsung Bespoke 852L (₩1,119,000) or LG Dios AI 832L (₩1,250,000). Prices are as checked on 20 December 2026 — confirm the final price and installation terms on the product page before checkout.

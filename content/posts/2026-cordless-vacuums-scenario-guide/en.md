@@ -1,10 +1,6 @@
 ---
-title: >-
-  Cordless Stick Vacuums for Summer: AC-Sealed Rooms, Pet Hair, and School-Break
-  Messes
-description: >-
-  Summer stick vacuums by scenario — AC dust, travel resets, pet shedding, and
-  school-break crumbs from public specs only.
+title: 'Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets'
+description: 'Checked 20 December 2026: HanKyoungHee, Homea, Vibre, Chaison and Shark stick vacuums plus AliExpress parts compared by winter cleaning scenario.'
 date: '2026-07-09'
 tags:
   - cordless vacuum
@@ -20,230 +16,158 @@ liveData: false
 imageSearchKeywords:
   - cordless stick vacuum cleaner
   - cordless vacuum hardwood floor
-updatedAt: '2026-08-26T14:14:08.650Z'
+updatedAt: '2026-12-20T12:13:58.000Z'
 coverImage: >-
   /images/posts/2026-cordless-vacuums-scenario-guide/cordless-stick-vacuum-cleaner-cover.jpg
 coverImageAlt: cordless stick vacuum cleaning a home floor
 coverImageAltKo: 집 바닥을 청소하는 무선 스틱 청소기
 coverImageCredit: Photo by eMotion Tech / Unsplash
 coverImageSourceUrl: 'https://unsplash.com/photos/tmw-sC48Rb8'
+automationBuffer: true
 publishedAt: '2026-07-09T05:23:27.620Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are weight and suction claims, dust-emptying method, included tools, consumable compatibility and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we match cordless stick vacuums to **real summer household routines** using public manufacturer specs, listed retail prices, and open reviews — not seller scripts or proprietary databases. In July heat season, when windows stay closed for air conditioning, families travel before vacation, and school break keeps kids home longer, **runtime per charge, HEPA filtration, and bin emptying without dust clouds** matter more than headline watt figures alone.
+## Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets
 
-## Introduction: who this guide is for
+In winter the windows stay shut and the heating stays on, so floor dust does not settle — it floats through the room. Dry heated air and static electricity make hair, pet fur and fine dust cling to floors and carpets. Add a year-end cleaning before guests arrive, and how long and comfortably a cordless stick vacuum runs starts to decide the experience.
 
-In an AC-sealed living-room public listings and manufacturer spec sheets, open-floor cleaning still left **a gray dust line under the sofa**. The robot had done the open floor; stairs, upholstery, and shoe-entry sand needed a grab-and-go stick. From the public spec sheet: in summer, **runtime, HEPA, and how you empty the bin** beat a headline watt number.
+This guide sorts five cordless stick vacuums on sale on Coupang on 20 December 2026 (Homea 90D, HanKyoungHee Power Force, Vibre V25000, Chaison AI TOWER, Shark EvoPowerSystem Boost+ LC751KRLV) into winter cleaning scenarios. Four items found on AliExpress the same day are included as alternatives and compatible consumables. Suction (Pa), battery hours and weight not stated in the listing titles are marked "check listing" rather than guessed.
 
-This scenario guide is for **renters and homeowners** who rely on a cordless stick vacuum as the primary grab-and-go cleaner — not a robot or plug-in canister replacement. Summer shifts the workload: AC recirculates indoor dust instead of fresh air, pets shed heavily in heat, sand and pollen ride in on shoes after beach trips, and school break means snack crumbs and craft debris appear at noon instead of after work. Marketing shouts “max suction,” but if the battery lab condition does not match your square footage, you still stop mid-pass to recharge.
+| Scenario | Coupang pick (price) | AliExpress alternative (price) | Check first |
+| --- | --- | --- | --- |
+| Daily quick clean in a studio | Homea wireless vacuum 90D (₩109,800) | Uwant V500 Ultra auto dust-empty ($129.47) | Light weight and docking |
+| Heated winter living room, bedding dust | HanKyoungHee Power Force (₩90,780) | Dyson V7/V8 compatible filter kit ($3.29) | Tool set and filter care |
+| Pet shedding season | Vibre stick vacuum V25000 (₩168,000) | HTMCK V7–V15 compatible head ($20.39) | Brush heads and tools |
+| Holiday-guest deep clean | Chaison AI TOWER auto dust-empty (₩190,000) | Dyson V10/SV12 compatible HEPA filter ($3.59) | Auto empty dock and run time |
+| Large home, stairs, carpets | Shark EvoPowerSystem Boost+ LC751KRLV (₩666,950) | — | Weight, battery and consumables |
 
-We compare five mainstream 2026 cordless models across four summer scenarios. Reference prices reflect OEM and major US storefront listings in mid-2026; confirm current promos before checkout. All suction, runtime, and filter claims below come from manufacturer documentation unless noted. Small tip: rinse or replace filters on OEM summer intervals — clogged HEPA drops suction quietly before the battery fails.
+## Scenario: a studio or small flat, ten minutes every day
 
-**Cross-checked takeaway:** Dyson V15 Detect fits AC-sealed apartments that need laser-guided fine dust pickup; Bissell ICONpet targets summer shedding on mixed floors; Samsung Jet 60 balances power and weight; Shark Stratos covers whole-home weekend cleans on one charge; Tineco A10 Hero is the lightweight pick for quick school-break spot runs.
+**Recommended pick: Homea wireless vacuum 90D (₩109,800)**
 
----
+![Homea wireless vacuum 90D (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/YbFDkSrtuExW1UpYYahHVEFW_U67P-y4rbqv0LgX7ONiURc9BrxqMhRxajUMSTov-58z9SGLClYX-zenOvAysoFf6YNxbFOL_rMJurb5x7Tad_LifDhhiIs01v6c4w4fOyD9UO_5aqRms9CSc5Zu9L0d34fVeWjtGSQCcNcdN06HT8TIDVcqeVAdxNdY_y5KZi6M-gAN2Bld2oTX8hRNvpvQJNMterWXPgglW-RsboJn31DWu8xDJpyOHF6pAbdZoGd-8jqT7Hrzoys5NaVUc9XXfaNE8XEYYjppIsFyYxIjCfZgA0ZeKJS_wNA7EE9UiEkZdb_OuisidsJ0-1SAJm1Tv_ST9i1x6JSntiJ0ASuRCbJeohqvQ_o-KA-NwD9aW8UPOfs2zYLe5os0IUbFebe5Ut-jDz9KsCx-FPgN2IcUaikMT1_RuEYlCGg1bD90nDhizo2BNI0d1FvaaGuDFDjUF8Tkzi4Y2Po0XHVhTfLLsoBhFm_YMpsDpJ9mWlJ9jYB57xoyh6j66WnkEeCFi1Qc_0DPAWk=)
 
-## How these figures were sourced
+The listing reads Homea wireless vacuum, model 90D. The checked price on 20 December 2026 was ₩109,800 with Rocket Delivery. For sweeping the floor once every evening in a studio or two-room flat, **lifting it out, docking it and using it easily** matters more than a huge body or a long battery. The Homea 90D is a cordless vacuum in the low ₩100,000s with little price burden for daily use in a small home. Suction, battery time, weight and bin capacity are not in the title — confirm them on the product page.
 
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do **not** use proprietary seller APIs or private seller databases.
+**AliExpress alternative:** Uwant V500 Ultra auto dust-emptying cordless vacuum, 28,000Pa, UV-C, 100° green-light dust visualisation ($129.47)
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets | Suction, runtime, filtration, weight |
-| User rating | Public review platform averages | Quality signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Battery fade, clogging, filter cost |
-| Maintenance | OEM filter and brush replacement intervals | Summer ownership cost |
+![Uwant V500 Ultra cordless vacuum (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5a5975667bb34ad4b1fcc547863e52ebz.jpg)
 
----
+The listing reads Uwant V500 Ultra, automatic dust emptying, pet cleaner, UV-C sanitising lamp, 28,000Pa, 100° green-light dust visualisation, compact wireless handheld. It showed 1,997 recent orders at $129.47, a 10% discount from $144.89. At a similar price to the Homea 90D (about ₩180,000 equivalent) it lists an auto-empty dock, UV-C and green light — more convenience features for the money. Weigh overseas shipping, plug type (220V) and no warranty; for fast delivery and local service, the Homea 90D is safer.
 
-## Scenario: AC-sealed apartment with recirculated dust
+<p><a href="https://link.coupang.com/a/jDvBsnNTlk" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homea 90D cordless vacuum price on Coupang →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3BZ1mjj" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Uwant V500 Ultra price on AliExpress →</strong></a></p>
 
-**What matters here**
+## Scenario: a heated winter living room, static dust and bedding
 
-- **Whole-machine HEPA filtration** — closed windows mean the same particles cycle through AC and the vacuum exhaust.
-- **Fine-particle detection** — summer indoor dust includes skin flakes, textile fibers, and outdoor pollen that settled before you shut the windows.
-- **Sealed bin emptying** — dumping a dry bin indoors without a puff of dust defeats the purpose on allergy-heavy weeks.
+**Recommended pick: HanKyoungHee Power Force cordless vacuum (₩90,780)**
 
-**Recommended pick: Dyson V15 Detect** (about $749 MSRP, often discounted)
+![HanKyoungHee Power Force cordless vacuum (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/gGJOtW72nkBI8J5hgKqrOWTI5mxuJrqUOuOhu5Dn3a67Uxcj2K_taOW2waFCipaOGs7h3TqnmcnOx7H4xWYYrA50PpPmWk9fJHs7DAgGMUc3F0CWH6EUZh2AF_qy0URTmiPuutzTgLWVPNZhtQp8rnklpy9-L9xwR8lw8Ri5f27cNQAI4u4jJQj7N5RjbghsId03Udj47WG0Nlbtg7xz3DwrPF54DKxipVaZLbgthAId-IKWKEgNjQNtJdAJQQ2w958avUGFnntwN9GIh0qzktz7TXZYvOU3k42EsLzemuJPT9J7pmt71IGABReoBDk80Q0IrW4MFPgkIDKPOy0Hgrjy2qDUsaIOjnT67vB9gJ8Cyre7AjI4swtzvFgx-tI64pLtR4Gb98iNRrXgoTi3cP_ySWG4HdNEbVsazsXZCUbfy3dEebkN5wmmOIZDAFVPQtui7YbM9SgR2RMEc0gVfzVXodSKtF8IlCIjulq3a7o8VxZ7se_LZ2P3_ChCEEtTIWWtw21NM9bEmoMCRsdtdz92ECELGTGA)
 
-Dyson documents **up to 240 AW suction** on the V15 Detect with a piezo sensor that counts and sizes particles, adjusting power automatically. From an editorial value lens, when AC runs eight-plus hours and never pulls outdoor air, whole-machine HEPA (99.99% of 0.3-micron particles per Dyson’s test) matters before the watt headline. The Laser Slim Fluffy cleaner head highlights dust on hard floors that overhead light misses in dim, cooled rooms.
+The listing reads HanKyoungHee, strong suction, Power Force cordless vacuum, 2026 latest, ultra-light. The checked price was ₩90,780 with Rocket Delivery. Dry heated winter air makes dust and hair cling to sofas, bedding and carpets with static. An ultra-light model around ₩90,000 fits daily light cleaning of the living-room floor and around bedding. Suction (Pa), battery time and weight are not in the title, so check the product page, and confirm whether a bedding brush is included.
 
-**Runner-up:** Samsung Jet 60 — strong suction and a lighter body, but no laser particle sizing; better if you prioritize weight over dust telemetry.
+**AliExpress alternative:** Dyson V7/V8 compatible pre-filter and HEPA post-filter kit ($3.29)
 
-**Editorial read:** $749 with 240 AW and whole-machine HEPA pays off in **AC-sealed rooms run eight-plus hours**, but budget **about $25–40/year in filters and brush wear** into three-year total cost.
+![Dyson V7/V8 compatible filter kit (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sfc91c5e7fb6f4abaab0b216480524b26B.jpg)
 
-**A limitation listed in official docs:** Without laser feedback, buyers who expected **visible fine-dust proof** sometimes regret the premium versus a mid-tier stick.
+The listing reads replacement pre-filter and post-filter for Dyson V7/V8 cordless vacuums (pre-filter and HEPA post-filter kit). It showed 1,957 recent orders at $3.29, a 50% discount from $6.58. If you already use a Dyson V7 or V8, this is a cheap consumable to replace a clogged filter during winter fine-dust and pet-hair season. It is a **compatible filter**, not a Dyson vacuum — confirm your model (V7/V8) before ordering.
 
-| Factor | Dyson V15 Detect | Samsung Jet 60 |
-| --- | --- | --- |
-| Rated suction | Up to 240 AW | Up to 210 W (Samsung spec) |
-| Filtration | Whole-machine HEPA | Multi-layer fine dust filter |
-| Dust feedback | LCD particle count | LED bar on select heads |
-| Weight (body) | about 3.1 kg / 6.8 lb | about 2.6 kg / 5.7 lb |
-| Summer note | Laser head shows AC-settled dust | Easier one-hand carry upstairs |
+<p><a href="https://link.coupang.com/a/jDvBsilInQ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HanKyoungHee Power Force price on Coupang →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c364zDjr" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Dyson V7/V8 filter kit price on AliExpress →</strong></a></p>
 
----
+## Scenario: pet shedding on bedding and carpets
 
-## Scenario: Pre- and post-vacation whole-home reset
+**Recommended pick: Vibre cordless stick vacuum BLDC V25000 with assorted tools (₩168,000)**
 
-**What matters here**
+![Vibre cordless stick vacuum V25000 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Y4QDFOeyFI7w5CYXYznrdqriFv1P4IflFleARWZO54yDhwDUbsScbH6XhNZxwfcqZ2Ii-5RAz-mwzZyyk6v-fJM7GLrWw4tNBN0OYqUa85KUVP0z7Ytw_u51EkAB_gLCWSDMDSlVZH_Fzs1Ekh0ttqYOwNsaYj8f9DXU0rtamFLdEiE_V3ufXUEzI-SvNTvBYse-Ro3uapRFCOq9HsloZBnF-1wzm6m8SwOZC1O2SZHdmfO7H3FdWtBKOIoNJ3o4Hj6l64XUUJ3Sg_02KwePlIp7lkgNIkuap39TSNG5pT5DApyTb9CQWnETSUUkUmeCbMiQyb9CpRIgmyoz_1Ywv6bN1wRJ1KJHS4R1_GR6o56NzHu_hCmv4AwJKPd65kgA9p8he05XuwbsxOvsFKOkY0H65ImtOb5fZ5R4-R6vzUU03AsoFKUPu4HVh8GUqOTguqLV5eW6E394ESr_SypALincS5NWXcFL1y0Sx5Swaqsi2bL7YDjpr--KjaKyatXWJ-fADaC9HqLPHKps80JTXAOvofFCQUY=)
 
-- **Runtime in Boost vs Eco** — you need one uninterrupted pass through living areas, entryways, and bedrooms before locking the door.
-- **Wall dock or stand** — a charged unit ready by the suitcase beats hunting for a plug after a long drive home.
-- **Crevice and mattress tools** — hotel sand in sofa seams and car seat crumbs should not require a second appliance.
+The listing reads latest Vibre cordless stick vacuum, BLDC, strong-suction vacuum cleaner, assorted tools, model V25000, white. The checked price was ₩168,000 with Rocket Delivery. Pet fur sticks not only to floors but to sofas, carpets and bedding where a plain nozzle cannot lift it. This model lists several included tools such as brushes and crevice nozzles; check ULPA or HEPA filter details and brush head types on the product page. Battery time and weight are not in the title.
 
-**Recommended pick: Shark Stratos** (about $499 MSRP)
+**AliExpress alternative:** HTMCK direct-drive replacement head (V7, V8, V10, V11, V15 compatible, LED dust display) ($20.39)
 
-Shark lists the Stratos cordless line with **up to 60 minutes runtime** in Eco mode on a single charge (per Shark battery spec under ideal conditions) and **PowerFins HairPro brush roll** designed for multi-surface pickup. On pre-trip nights when you finally pull furniture off the walls, Clean Sense IQ adjusting to debris load feels more practical than chasing max Boost for the whole house. Shark includes a flex wand and pet multi-tool in most bundles, covering baseboards and upholstery before you leave.
+![HTMCK direct-drive replacement head (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S4879a6d40e474e2f94d71237c3fe40df7.png)
 
-**Runner-up:** Dyson V15 Detect — stronger fine-dust tooling, but shorter max runtime in Boost; plan two charge cycles for large homes.
+The listing reads HTMCK direct-drive replacement cleaner head, LED dust display, compatible with Dyson V7, V8, V10, V11 and V15 cordless vacuums. It showed 1,788 recent orders at $20.39, a 50% discount from $40.78. For Dyson owners whose head is worn or who want to add a motorised head for pet hair, this is a **compatible replacement head**. Confirm the compatible model (V7–V15) and note it is not a genuine part.
 
-**Editorial read:** $499 Stratos with about 60-minute Eco runtime and a flex wand fits **pre-trip whole-home sweeps in 2–3 rooms on one charge**, but the 3.4 kg body needs **stairs and wall-dock space** planned first.
+<p><a href="https://link.coupang.com/a/jDvBst8dR6" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Vibre V25000 price on Coupang →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c4X51trn" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HTMCK replacement head price on AliExpress →</strong></a></p>
 
-**A limitation listed in official docs:** Boost-only cleaning in large homes means **15-minute dead batteries and 3–4 hours of charging** the night before you leave.
+## Scenario: holiday-guest deep clean with automatic dust emptying
 
-| Factor | Shark Stratos | Dyson V15 Detect |
-| --- | --- | --- |
-| Eco runtime (rated) | Up to 60 min | Up to 60 min (Eco) |
-| Brush roll | PowerFins HairPro | High Torque + Laser Fluffy heads |
-| Dock included | Freestanding / wall mount varies by SKU | Wall dock common |
-| Best vacation task | Whole-floor sweep | Fine dust on hard floors |
-| Weight | about 3.4 kg / 7.5 lb | about 3.1 kg / 6.8 lb |
+**Recommended pick: Chaison AI auto-charging, auto dust-emptying all-in-one smart tower cordless vacuum AI TOWER (₩190,000)**
 
----
+![Chaison AI TOWER cordless vacuum (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Dl55GfnGgfr7uj-TDoEXn0wQoTUWKYCS24KE0hptx5YyiAIMZZY21W86-HcvRxWdoBste5jS3YTlnXJya96Hum84UK80Lg3l2rsdqHLLjyNbf5PkWnRhy2LbSb0hX8g-rIYalNblQykarhqHdI8aIzmxv8hV6C4LN-EjuC_3XvHd3uKktgfVjLBpYzgxfcjbaRCOYAXnl0xiY4B5ntUAR5CbrwLh9cEcnX9lnNHRVjAYwfGqJVAMfTxLCIli9NXGBAEg-5NppF6WYoNrwU4-4ToDDSoRYJ2VNG3R7RreEkjQxP2CnO6j0zL1UU44CYWufgYLrY-0KZUHmuqzpRKYg06uinO_Zkt6bOhUeimDKlHV1EjdpBidjaPVNChZXtAXko6lRTpGmOp-eHvip0se0wclJfoHu1GtAC6YR836yWZN2kAjOPeTnEyWsKv1O4IujL5xEU6e8XJZpXE27gQm37Z2iB5W-FgViV3tNUUS-SqJFC7q9XUlWx71MydcRIct6TdqbXcf3wxi5I6OVQudikRbrxFMr8k=)
 
-## Scenario: Pet shedding spike during hot months
+The listing reads latest Chaison AI auto-charging dust-emptying all-in-one smart tower cordless vacuum, AI TOWER, white. The checked price was ₩190,000 with Rocket Delivery. A whole-home clean before year-end guests is easier with an **auto-empty dock** that removes the chore of emptying the bin. The AI TOWER lists auto-charging, auto dust emptying and an all-in-one tower; check dock size, power connection, run time and suction on the product page. The title describes the base vacuum configuration, and a mop kit option may be sold separately, so confirm the selected option.
 
-**What matters here**
+**AliExpress alternative:** Dyson V10/SV12 compatible HEPA filter ($3.59)
 
-- **Anti-tangle brush roll** — summer coat blows mean daily fur lines along baseboards and under sofas.
-- **Large bin or easy empty** — pet households fill 0.5 L bins mid-session without warning.
-- **Motorized mini brush** — upholstery and pet beds collect more hair when pets stay indoors to avoid midday heat.
+![Dyson V10/SV12 compatible HEPA filter (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S83efdaa5a8684f4ba8026055022958ces.jpg)
 
-**Recommended pick: Bissell ICONpet** (about $399 MSRP)
+The listing reads Dyson V10/SV12 filter HEPA accessory, washable filter, replacement cleaning part. It showed 1,953 recent orders at $3.59, a 3% discount from $3.71. For Dyson V10 and SV12 owners, it is a compatible HEPA filter to swap in or keep spare after a deep clean. Confirm V10/SV12 compatibility, and dry a washed filter completely before refitting.
 
-Bissell markets the ICONpet series with a **tangle-free brush roll** and **Hair Eraser motorized pet tool** for stairs and furniture. Bissell publishes **up to 50 minutes runtime** on standard mode and a 0.6 L dirt tank — larger than many budget sticks and helpful when a golden retriever blows coat in June. The sealed HEPA Allergen System is documented on Bissell spec sheets for trapping pet dander that AC vents recirculate.
+<p><a href="https://link.coupang.com/a/jDvBsyuNZQ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Chaison AI TOWER price on Coupang →</strong></a></p>
+<p><a href="https://s.click.aliexpress.com/e/_c3pTOKMN" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Dyson V10 HEPA filter price on AliExpress →</strong></a></p>
 
-**Runner-up:** Shark Stratos — excellent hair pickup on floors, but the ICONpet mini tool package is more pet-focused at a lower price tier.
+## For a large home, stairs and carpets: Shark EvoPowerSystem Boost+ LC751KRLV (₩666,950)
 
-**Editorial read:** $399 ICONpet with a 0.6 L bin and tangle-free roll cuts **daily summer-shed lines on hard floors**, but **HEPA and roll upkeep (about $15–30/year)** belongs in three-year ownership math.
+![Shark EvoPowerSystem Boost+ cordless stick vacuum LC751KRLV (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/PQ-vVdNjRSggHRCFPbJhzWy8zdDSyHDuPa9Bjmlv8Ryu4DqHsjB6ciQ0EZb_v8JnRisOdTP-usAstVxIaVb-nJZ4cgWwutVziU3eYrBJq0AZ3SfmaKL0GsFNQrBL1oi7t38qRAYF6e14METdkrWxHqkeGPAzuIgVUzTgmpEPDzg5Pem6X9QpjyCA-7b0D5JEfrGFnar5QaOAVSXEGP1K1oJ9R633E2JOh9mJwaxnmj00JLYHyQk224dXuI1bTIIqprN7dt0rtg1iUwpINAepi9Jgl0aseCwr_xu7GCa23NVsFLURhDYruCcZypl2p_IWDVztGAJb0clfYkFFhfo5t44iNwcTfYvn2i2kSfEzJb1SOcUd6p0Ob0MGZS6864nfkj9O4qRLOshUEmwR5n0u49cH2JyBMQJa4YmTPFSCmxkyA-W8yYonzbq0Hp0mhDcIt5tw8obsCJzfyqPAT-yY4cLdX3Gzod6G9jqRvPw0Vwf1J1_rSFhAOfqGA4TiZmKBhJqtCYSTQZmW8P4adlaG2k5er0aQRQM=)
 
-**A limitation listed in official docs:** Long hair on mixed carpet can still mean **weekly roll cleanups (about 10 minutes)** that shrink the rated 50-minute runtime feel.
+The listing reads Shark, EvoPowerSystem Boost+, cordless stick vacuum, light lavender, model LC751KRLV. The checked price was ₩666,950 with free shipping. It is a flagship option to consider for a large home with stairs and carpets where you want battery time, suction and a docking stand together. Exact weight, battery hours, bin capacity and consumable prices are not in the title — check the product page, and ask first whether you will use it often enough for the ₩660,000-plus price.
 
-| Factor | Bissell ICONpet | Shark Stratos |
-| --- | --- | --- |
-| Pet tooling | Hair Eraser motorized brush | Pet multi-tool |
-| Brush roll | Tangle-free roll | PowerFins HairPro |
-| Bin volume | 0.6 L | about 0.7 L (model dependent) |
-| Rated runtime | Up to 50 min | Up to 60 min |
-| Summer note | Daily fur lines on hard floors | Longer runtime for whole home |
+<p><a href="https://link.coupang.com/a/jDvBsE3CM1" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shark LC751KRLV price on Coupang →</strong></a></p>
 
----
+## Budget order: the vacuum first, consumables after matching the model
 
-## Scenario: School-break clutter and quick midday cleanups
+If your budget is around ₩100,000, start with the HanKyoungHee Power Force (₩90,780) or Homea 90D (₩109,800). For pet hair and more tools, see the Vibre V25000 (₩168,000); for automatic dust emptying, the Chaison AI TOWER (₩190,000); and for a large home with stairs, the Shark LC751KRLV (₩666,950). On AliExpress, **Dyson-compatible filters and heads ($3.29–$20.39)** are often better value than a main unit (Uwant V500 Ultra $129.47). Always match a consumable to your vacuum's model name (V7, V8, V10, V12 and so on) before ordering.
 
-**What matters here**
+## Pre-purchase checklist
 
-- **Lightweight body** — stairs to kids' rooms multiple times a day add up when the unit lives on a hook in the laundry closet.
-- **Quick bin release** — cereal and craft debris should not require a three-step disassembly between video calls.
-- **Acceptable noise** — nap-time cleanup while AC hums in the background needs under about 75 dB at arm's length.
-
-**Recommended pick: Tineco A10 Hero** (about $199 MSRP)
-
-Tineco lists the A10 Hero at **about 2.5 kg / 5.5 lb body weight** with **up to 25 minutes runtime** on max mode — shorter than premium sticks but enough for a 40 m² play zone sweep. The 0.6 L dustbin uses a one-button empty mechanism documented in Tineco manuals. At this price tier, you can keep the A10 Hero on a charger in the kitchen for crumbs while a heavier unit handles weekly deep passes.
-
-**Editorial read:** 2.5 kg and one-button bin dump save **school-break grab-and-go minutes** on stairs and storage, but twenty-five-minute max runtime needs two charges past about 40 m².
-
-**A limitation listed in official docs:** Suction and filter life trail premium rivals during heavy crumb and pet weeks, and about 72 dB limits use during toddler naps.
-
-**Runner-up:** Samsung Jet 60 — more power for whole-home work, but heavier for a child to avoid on stairs; assign midday duty to the lighter Tineco.
-
-**Editorial read:** $199 A10 Hero at about 2.5 kg and about 25-minute max runtime fits **school-break crumbs and three to four stair trips daily** with low carry fatigue, but weekly deep cleans still need a heavier unit.
-
-**A limitation listed in official docs:** A 40 m²+ play zone on max mode often means **mid-pass dead batteries and two charge cycles** between video calls.
-
-| Factor | Tineco A10 Hero | Samsung Jet 60 |
-| --- | --- | --- |
-| Body weight | about 2.5 kg / 5.5 lb | about 2.6 kg / 5.7 lb |
-| Max runtime (rated) | Up to 25 min | Up to 40 min |
-| Price tier | Budget | Mid-range |
-| Best clutter task | Quick hard-floor pickup | Mixed floor deep clean |
-| Noise (typical) | about 72 dB | about 74 dB |
-
----
-
-## Quick comparison table
-
-All recommended picks at a glance. Prices are reference MSRP listings; street prices vary by bundle and season.
-
-| Scenario | Recommended pick | Price (USD) | Rated runtime | Key summer strength | Weight (body) |
-| --- | --- | --- | --- | --- | --- |
-| AC-sealed dust | **Dyson V15 Detect** | about $749 | Up to 60 min Eco | HEPA + laser fine dust | about 3.1 kg |
-| Vacation reset | **Shark Stratos** | about $499 | Up to 60 min Eco | Long runtime, flex wand | about 3.4 kg |
-| Pet shedding | **Bissell ICONpet** | about $399 | Up to 50 min | Tangle-free roll + pet tool | about 3.2 kg |
-| School-break clutter | **Tineco A10 Hero** | about $199 | Up to 25 min max | Lightweight quick grabs | about 2.5 kg |
-
----
+1. **Check weight and run time.** Stairs and bedding cleaning tire you quickly with a heavy body. Check weight (kg) and maximum run time (minutes) on the product page.
+2. **Check the dust-emptying method.** An auto-empty dock is convenient, but adds dock size, an outlet and bag or bin costs.
+3. **Check brush heads and included tools.** Confirm whether carpet, pet-hair and bedding brushes are included or sold separately.
+4. **Check filter and consumable intervals and prices.** HEPA filters and brushes are consumables; knowing compatible part prices and sellers lowers running costs.
+5. **Check power, plug and service.** AliExpress main units need 220V, plug and overseas warranty checks; for local service, Coupang Rocket Delivery models are safer.
 
 ## FAQ
 
-### Does a cordless stick vacuum replace a robot when AC runs all summer?
+### Does a stick vacuum replace a robot vacuum in winter?
 
-No — they complement each other. A robot handles daily hard-floor dust while windows stay closed; a stick covers stairs, upholstery, car mats, and quick noon crumbs when school break keeps kids home. If you already run a robot on 90% of floors, keep the stick for the 10% robots cannot reach rather than buying a second full-size plug-in unit.
+It complements rather than replaces it. A robot vacuum handles daily floor dust automatically, but stairs, bedding, sofa gaps and deep carpet dust need a stick vacuum. In winter, heated air lifts dust and static makes it cling around bedding, so keeping a stick vacuum alongside a robot vacuum is practical.
 
-### How much runtime do I need for a pre-vacation whole-home reset?
+### How much run time do I need for a year-end deep clean?
 
-Plan **40–60 minutes of Eco or Auto runtime** across two battery swaps for a 2–3 bedroom apartment, or one long-runtime model like Shark Stratos on a single charge. Boost mode drains cells in under 15 minutes on most brands — reserve it for mats and entryways, not every hallway pass the night before you leave.
+Cleaning a whole 30-pyeong apartment in one pass usually needs 30–40 minutes or more of run time. If run time is not in the title, check the maximum minutes on the product page, and see whether a spare or swappable battery is supported. An auto-empty dock cuts the time spent emptying the bin.
 
-### Are HEPA stick vacuums worth it in sealed, air-conditioned rooms?
+### Do I need a HEPA stick vacuum in a sealed winter home?
 
-Yes when anyone in the household has pollen or dust sensitivity. Whole-machine HEPA exhaust matters more when outdoor air never refreshes the space. Rinse or replace filters on OEM summer intervals; clogged HEPA media drops suction quietly long before the battery fails.
+With windows shut and heating on, fine dust and pet fur stay indoors. A HEPA filter in a stick vacuum can catch fine dust in the exhaust, which helps in homes with allergies or pets. HEPA filters need periodic washing or replacement, so check the replacement interval and price.
+
+### How do Dyson-compatible filters and heads differ from genuine parts?
+
+Compatible parts cost less, but material, fit and durability can differ. The listing should state the compatible model (V7, V8, V10, V11, V15 and so on) — confirm it matches yours and choose a listing with many orders and reviews. If you want a genuine warranty, buy genuine parts.
+
+### Does the auto-empty dock use much electricity?
+
+The auto-empty dock spins its motor briefly only when the vacuum is docked, to pull dust out. Standby power differs by model, so check the rated and standby power on the product page. The dock is large and needs an outlet, so measure the space first.
 
 ## Related guides
 
-- [Small-Apartment Robot Vacuums: Which Mapping and Mop Setup Fits Your Floor Plan?](/en/blog/2026-robot-vacuums-scenario-guide) — Scenario picks for studio and one-bedroom apartments — suction power, LiDAR mapping, mop…
-- [Summer Washing Machines: Humid Laundry, Sports Loads, Vacation Prep, and Quiet AC Apartments](/en/blog/2026-washing-machines-scenario-guide) — Summer washing machines by scenario — humid indoor laundry, sports mud loads, vacation pr…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — pairing a robot vacuum with a stick vacuum.
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — robot vacuum comparison by dock and mop care.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — priorities for fitting out a studio including cleaning.
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how to split floor-care tools as a family grows.
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — winter indoor dust and filter care.
+
 ## Final Verdict
 
-After cross-checking the public specs, cordless sticks earn closet space in summer when **indoor air never refreshes** and mess frequency spikes. Marketing max-watt lines fade; **runtime, HEPA, and scenario fit** decide satisfaction. For sealed AC apartments with allergy sensitivity, **Dyson V15 Detect**; for whole-home travel resets, **Shark Stratos**; for heat-season shedding, **Bissell ICONpet**; for school-break midday crumbs, **Tineco A10 Hero**. **On a cost-effectiveness basis,** this report would lock one primary scenario first, then weigh body weight and filter upkeep.
-
-| Buy if… | Skip if… |
-| --- | --- |
-| You vacuum daily while windows stay shut for AC | Your home is mostly thick high-pile carpet end-to-end |
-| You need one charged pass before a week-long trip | You refuse to rinse filters monthly in peak dust season |
-| Pet hair lines appear every morning on hard floors | You already own a robot that covers 90% of floor area |
-| Kids home all day and you want a grab-and-go upstairs unit | You need 45+ minutes of Boost suction on every single run |
-
-Rinse or replace filters per OEM intervals during peak summer use — suction drops quietly when HEPA media clogs long before the battery fails. Store batteries at room temperature away from direct sun in garage or balcony closets; heat degrades lithium cells faster than winter storage.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Scenario | Recommended product | Review concern |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Daily clean in a studio | Homea 90D (₩109,800) | Suction, battery and weight are not in the title; check the listing |
+| Heated winter living room and bedding | HanKyoungHee Power Force (₩90,780) | Check suction, battery and whether a bedding brush is included |
+| Pet shedding | Vibre V25000 (₩168,000) | Check head set, filter type and battery time |
+| Holiday-guest deep clean | Chaison AI TOWER (₩190,000) | Check dock size, dust bag cost and run time |
+| Large home, stairs, carpets | Shark LC751KRLV (₩666,950) | High price; check weight and consumable costs |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Winter cordless vacuums are easiest to choose in the order **home size and flooring → pets and bedding → dust-emptying method → tools and consumables → price**. Around ₩100,000 see the HanKyoungHee Power Force (₩90,780) or Homea 90D (₩109,800); for pet fur the Vibre V25000 (₩168,000); for auto dust emptying the Chaison AI TOWER (₩190,000); and for a large home the Shark LC751KRLV (₩666,950). Prices are as checked on 20 December 2026 — confirm the final price and bundle on the product page before checkout.

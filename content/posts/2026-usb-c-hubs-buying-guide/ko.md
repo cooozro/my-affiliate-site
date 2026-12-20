@@ -1,6 +1,6 @@
 ---
-title: '여름 이동·방학 WFH, USB-C 허브는 PD 통과·포트 구성으로 고른다'
-description: '여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.'
+title: 'USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델'
+description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·베이직기어·유그린·벨킨 USB-C 허브 5종과 알리 4종을 PD 전력·HDMI 4K·10Gbps로 비교합니다.'
 date: '2026-07-06'
 tags:
   - USB-C 허브
@@ -27,244 +27,222 @@ coverImageProvider: pexels
 coverImageAssetId: 30708285
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/30708285/pexels-photo-30708285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-09-09T01:00:37.693Z'
+updatedAt: '2026-12-20T12:10:43.000Z'
+automationBuffer: true
 publishedAt: '2026-07-06T02:59:37.169Z'
 ---
-## 편집부 개요
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 PD 통과 전력, USB 데이터 속도(5Gbps·10Gbps), HDMI 해상도·주사율, 이더넷·카드 리더기 유무, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
-> AI Pick & Report는 공개 제조사 PD 등급·포트 맵·공식 판매가를 기준으로 USB-C 허브를 비교합니다. **여름 이동·방학 재택**처럼 노트북 포트 하나에 모니터·충전·웹캠을 동시에 물리는 주간에는, '12-in-1' 문구보다 **실제 PD 통과 와트와 HDMI가 4K60인지 4K30인지**가 만족도를 더 잘 예측합니다.
+## USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델
 
-## 서론: USB-C 포트 하나에 책상 전체를 실을 때
+노트북 포트가 USB-C 하나뿐인 모델이 늘면서 USB-C 허브는 책상의 필수품이 됐습니다. 하지만 "8in1", "12in1" 같은 포트 개수만 보고 사면 **충전이 느려지거나, 4K 모니터가 30Hz로만 나오거나, 외장 SSD가 400MB/s에서 멈추는** 일이 생깁니다. 허브를 고를 때 먼저 정할 것은 포트 개수가 아니라 **노트북에 실제로 전달되는 PD 전력**, **HDMI·USB 속도**, **이더넷·리더기 필요 여부**입니다.
 
-편집부 현장 검증에서 카페·재택 허브 사용을 점검한 결과, 상자는 **‘12-in-1’** 을 자랑해도 노트북 배터리가 회의 중간에 소진되는 사례가 확인됐습니다. 모니터는 살아 있고 플라스틱은 뜨거워지는 패턴이 관측됩니다. 공개 스펙과 발열·PD 통과를 교차 검증하면 허브 광고는 **포트 개수**를 팔고, 실사용은 **PD 통과 와트·HDMI 대역·충전+데이터 발열**에서 무너집니다.
+이 글은 2026년 12월 20일 쿠팡에서 판매 중인 USB-C 허브 다섯 모델(홈플래닛 HUB7C-L, 베이직기어 8in1, UGREEN Uno 6포트, UGREEN Revodok 12포트, 벨킨 connect 8in1)과 같은 날 알리익스프레스에서 조회한 4종을 비교합니다. 판매 제목에 없는 전력 분배·칩셋·발열 수치는 지어내지 않았습니다.
 
-2026년에도 얇은 노트북은 **USB-C 1–2개**인데, 여름은 숙소 모니터·웹캠·여행 SD·휴대폰까지 같은 케이블에 얹습니다. 숫자 팁: OEM 벽돌이 **96W**인데 허브 통과가 **65W**면, 탭 많이 띄운 채 4K HDMI를 물릴 때 충전이 느리거나 방전됩니다. ‘in-1’ 문구보다 통과 와트 한 줄을 먼저 보세요.
+1. **PD 통과 전력을 먼저 본다.** 허브에 100W를 넣어도 허브 자체가 쓰는 전력이 빠져 노트북에는 그보다 낮은 전력이 전달됩니다. 노트북 어댑터가 65W 이상이면 허브 표기에 PD 100W 이상이 있는지 확인하세요.
+2. **HDMI 해상도는 해상도·주사율을 함께 본다.** 4K 60Hz를 쓰려면 허브의 HDMI 2.0 이상과 노트북 USB-C의 DP Alt Mode(DisplayPort 1.4 등)가 모두 맞아야 합니다. 4K30으로 적혀 있으면 모니터는 30Hz로만 나옵니다.
+3. **USB 데이터 속도(5Gbps vs 10Gbps)를 구분한다.** USB 3.0(USB 3.2 Gen 1)은 5Gbps, USB 3.2 Gen 2는 10Gbps입니다. 외장 SSD·고속 카드 리더기를 쓴다면 10Gbps 표기를 확인하세요.
+4. **유선 이더넷이 필요한지 정한다.** 와이파이가 불안정한 기숙사·사무실이라면 기가비트(1Gbps) 또는 2.5Gbps 이더넷 포트가 있는 허브가 낫습니다.
+5. **가격대와 재질·발열을 본다.** 10Gbps·4K120·12포트 모델은 발열이 있고 가격이 높습니다. 필요한 포트만 골라 가는 것이 휴대와 가격 모두에 유리합니다.
 
-편집부가 공개 스펙·판매가로 **이동·기숙사·폭염 재택용 허브 5종(+도크급 1)** 을 맞춰 봤습니다. MacBook Air M 시리즈, Copilot+ PC, 저가 Chromebook은 전력 협상이 달라 **호환성**이 포트 수만큼 중요합니다.
+| 용도 | 쿠팡 추천 (가격) | 알리익스프레스 대안 (가격) | 먼저 볼 것 |
+| --- | --- | --- | --- |
+| 최저가·간단 확장 | 홈플래닛 7포트 HUB7C-L (11,990원) | HTMCK 5in1 4K HDMI PD100W ($4.47) | USB 3.0(5Gbps)와 4K 주사율 |
+| 10Gbps·8in1 입문 | 베이직기어 버티컬 8in1 10Gbps (32,300원) | USB C 8in1 HDMI·RJ45·SD ($2.90) | 10Gbps와 PD 전력 |
+| 6포트·PD100W·4K60 | UGREEN Uno 6포트 10Gbps 4K60 PD100W (35,900원) | 8 in 2 USB+C 허브 ($5.13) | HDMI 4K60와 PD100W |
+| 트리플 모니터·4K120 | UGREEN Revodok 12포트 4K120 10Gbps (77,900원) | UGREEN 12in1 2HDMI 4K120 ($23.22) | 4K120·2HDMI와 기가비트 |
+| 2.5G 이더넷·프리미엄 | 벨킨 connect 8in1 2.5Gbps (79,900원) | — | 2.5Gbps 이더넷과 100W PD |
 
-**공개 스펙 교차 검증 핵심:** 이동 균형 → Anker 555 8-in-1; MacBook 일상 → Satechi Multiport V2; 원케이블 데스크 → CalDigit TS4; 기숙사 예산 → Baseus 9-in-1; 5만 원대 포트 폭 → Ugreen Revodok Pro 209.
+## 쿠팡에서 실제로 판매 중인 USB-C 허브 5종 (2026년 12월 20일 조회)
 
----
+### 1. 홈플래닛 7포트 USB3.0 멀티허브 DeX 지원 4K 미러링 HUB7C-L — 11,990원
 
-## 이 수치를 어디서 확인했는지
+![홈플래닛 7포트 USB3.0 멀티허브 HUB7C-L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/CtKLhpFzt7Aj9BDXCj0mp_C9sSHlBpbNP8Q3gz69eDzw0fmrRepUJI2HnKjQe8op2bmmPpev9uOmb_ZeYR4jlU1k9glLe5LUli21eJN7SPFVuPgc4j-mIhAQFmXAbHOiAjdqyGZbz2gOpoAXDv5OySStubjNHBpR_Jmcmv3gCJ3sqQGt-2iztS_8gF_bIgLLSPM5q7Bggs1AA3jc-DFKlZy4jxSPkDcjzPDBeiz9Lg7txlhcpGBKAtNYF5i9-H5adpJp5RRDL7HB4bF_ISg_mML2DIbVbXI2IQ8sXWXwcUrp5cSp4IQhPPD2nRPeSoq_d7UezVHy9rq8H7McXuIZquxGgYjfWtKGKg4YM5NJsAXyJvgNT63sZfrzwSBreyhxaBmBtOAZ3K3c31fqnF-HTHgCOgjJJS341b8mnOl5LAI5MTAM1FiSvoBCxz0wmfGs2OwHVlYHWvGcVzduZZ5B4a_nUhJoLIn0vcEwlCZDWSPLF5YBB2sKeViEaD-CtvRJGomE67GLWtpOhraVem7njw8=)
 
-제조사 PD 등급·포트 맵·공식 판매가·공개 리뷰를 교차 확인합니다. 자체 판매 API나 비공개 셀러 DB는 쓰지 않습니다.
+판매 제목에 홈플래닛, 7포트, USB 3.0 멀티허브, DeX 지원, 4K 미러링, 모델명 HUB7C-L이라고 적힌 최저가 허브입니다. 조회 가격은 11,990원이고 로켓배송 표시가 있습니다. 삼성 갤럭시 스마트폰의 DeX 데스크톱 모드와 4K 미러링을 지원한다고 적혀 있어, 스마트폰·노트북의 포트를 저렴하게 늘리기 좋습니다. 다만 USB 3.0(5Gbps) 기준이고 제목에 4K 주사율·PD 충전 전력 표기는 없으므로, 4K 60Hz나 100W 노트북 충전을 기대하면 별도의 상위 모델이 맞습니다.
 
-| 항목 | 수집 출처 | 활용 목적 |
-| --- | --- | --- |
-| 판매가 | 제조사·공식몰·주요 쇼핑몰 공시 가격 | 참고가 비교 |
-| 제품 스펙 | 제조사 스펙시트·인증 문서 | PD 와트, 포트 맵, HDMI 세대 |
-| 사용자 평점 | 공개 리뷰 플랫폼 평균 | 품질 신뢰도 참고 |
-| 시장 관심도 | 검색·리뷰 작성량 추이 | 수요 참고 |
-| 품질 리스크 | 공개 후기·불량 언급 비율 | 발열·끊김·PD 실패 |
+**장점:** 12,000원 안쪽에 7포트와 DeX·4K 미러링을 챙긴 최저가 확장 허브입니다.
 
-모델별 **허브 호환 지수(HCI)** 는 같은 가격대에서 노트북에 전달되는 PD, 4K60 HDMI 안정성, 포트 배치, 불량 언급 비율을 가중합니다. **버스 전원 전용**과 **자체 전원 도크**를 구분해 표기했습니다 — 더운 책상에서 SSD·키보드가 배터리를 끌어가는지 여기서 갈립니다.
+**한계:** USB 3.0(5Gbps) 기준이고 4K 주사율·PD 전력은 제목에 없어 확인이 필요합니다.
 
----
+**추천 시나리오:** 예산이 1만 원대로, 스마트폰 DeX나 USB 메모리·마우스 연결만 필요한 경우.
 
-## TOP 5 비교표
+<p><a href="https://link.coupang.com/a/jDvAcMRLpc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈플래닛 HUB7C-L 현재 가격 보기 →</strong></a></p>
 
-2026년 7월 기준 참고가(할인 전 USD).
+### 2. 베이직기어 버티컬 8in1 C타입 10Gbps USB 멀티허브 — 32,300원
 
-| 순위 | 모델 | 가격(USD) | 노트북 PD | 영상 | USB-A | SD/microSD | HDMI | 리뷰 | HCI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Anker 555 8-in-1 (A8380)** | $49.99 | 85W 통과 | 4K60 HDMI | 2 | 둘 다 | 1× HDMI 2.0 | 4.6 | **9.0** |
-| 2 | **Satechi Multiport Adapter V2** | $79.99 | 100W 통과 | 4K60 HDMI | 1 | microSD | 1× HDMI 2.0 | 4.5 | **8.9** |
-| 3 | **Cal Digit TS4 Thunderbolt 4 Dock** | $399.95 | 98W | 듀얼 4K60 | 5 | UHS-II SD | 2× DP/HDMI | 4.4 | **8.8** |
-| 4 | **Ugreen Revodok Pro 209** | $44.99 | 100W 통과 | 4K60 HDMI | 3 | 둘 다 | 1× HDMI 2.0 | 4.4 | **8.6** |
-| 5 | **Baseus Metal Gleam 9-in-1** | $34.99 | 100W 통과 | 4K30 HDMI | 2 | 둘 다 | 1× HDMI 1.4 | 4.3 | **8.2** |
+![베이직기어 버티컬 8in1 C타입 10Gbps 멀티허브 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/iOKSswP9McawWVR4iN4DJ06-yBfDipQ-tLLnwu7Zt162PaJ30uqtrh_AXHGeZePeDEU6VavR_ltFYxZMWbff5TM_q2i7sWqBmOlqZKD0Lu4wHgf1NzqAL_kk57zNC1JaVdbgBaerOxaSuEND_Ds6s4rHrFCZaaCGohak5XDzavarJc20XHCeYguwWaIn0Nyju8C2qrWr5jcLhOOAuPA5Tjro9pNxLvf_uF-VtlXq5YZMMEKBWXSUPzVlNObh4f4S8iRSeftT_uZr6BiMHYLDAyG8FbiZAUZcW19PIuL9wKjshJboIxdxTu8zm_14UqOoR6Wi3kTDuRKy0cP0fI1XmQNtKY8Aq35JEUS4qcmrwAJtuj3VCa68I9C0__xOhLczKbj2RdX_JvlRGtLF6A6tnmqod4HKQWks6XmBetPstrDac4EFhoak8GwEwrlgDxktExW429hkVH8QIfI6760yhFLoN4gq8YdblZuv9CRNzKWQOqM3qCfa2aatdHus_fMCzmQxZulRl_TdoN5G63qsQdfe5Okd_44=)
 
----
+판매 제목에 베이직기어, 버티컬, 8in1, C타입, 10Gbps USB 멀티허브, 실버그레이라고 적힌 모델입니다. 조회 가격은 32,300원이고 로켓배송 표시가 있습니다. 10Gbps(USB 3.2 Gen 2)를 표기한 8in1 허브를 3만 원대 초반에 구매하는 것이 장점이며, 세로형(버티컬) 구조로 책상 위 차지하는 면적이 작습니다. 각 포트 구성(HDMI·PD·이더넷·리더기)과 PD 전력은 제목에 다 적혀 있지 않으므로 판매 페이지에서 확인하세요.
 
-## 1. Anker 555 USB-C Hub 8-in-1 (A8380)
+**장점:** 3만 원대 초반에 10Gbps·8in1 허브를 세로형으로 쓸 수 있습니다.
 
-**장점:** 85W PD 통과로 Air·13–14인치급에 여유, 4K60 HDMI, 듀얼 USB-A·SD·microSD로 여행 사진 백업, 브랜드 AS 이력.
+**한계:** HDMI 해상도·PD 전력·이더넷 유무 표기가 제목에 없어 판매 페이지 확인이 필요합니다.
 
-**단점:** 16인치 프로급 풀 와트 충전에는 부족할 수 있음, 이더넷 없음, HDMI 1개, PD+4K 동시 사용 시 여름철 발열.
+**추천 시나리오:** 책상 공간을 아끼면서 10Gbps 외장 SSD를 노트북에 연결하려는 경우.
 
-**편집부 해석:** 85W·4K60·SD는 **카페 하루 8시간** 세트에서 별도 어댑터·리더기 비용을 줄이지만, 16인치 프로급 풀 와트 충전에는 **보조 충전 시간**이 추가됩니다.
+<p><a href="https://link.coupang.com/a/jDvAcRelwW" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 베이직기어 8in1 허브 현재 가격 보기 →</strong></a></p>
 
-**공식 문서에 적힌 제한:** PD+4K 동시 부하는 여름철 본체 옆 발열·포트 리셋으로 이어질 수 있으며, 이더넷 없음은 호텔 유선 백업을 막습니다.
+### 3. UGREEN 유그린 Uno 6포트 USB 3.2 C타입 멀티 허브 (10Gbps, HDMI2.0 4K60Hz, PD100W) — 35,900원
 
-**분석 요약:** 기준으로는 **카페·호텔 하루 세트** — ‘12-in-1’ 광고보다 충전·60Hz·SD가 한 팩으로 되면 됩니다.
+![UGREEN Uno 6포트 USB 3.2 C타입 멀티 허브 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/TWSmkkhOaq8DEBzLTR0YwSUKexiIYEH_4Kor388BqbZl6gFmOTDRdCK5G34eMLu_p4lC-p39GkCwSjawgvoER0g5o_T36aTO4qp-NLQD4awLOaQNV-K8-QNkFm4rFwQ2hD9cRaot7WxQ5OlYLqixgWZdNwHhTxH4CglN5MNxtS8MVF2KTVz-yZx7WslbjWt8MIzteSZLojz8IVvASkTqqsCGrbWXKVYds-OGd2QRa6blAe_NWEvNodd7H01wfTSi5wbtJWdyuEQZIQXvXiMiGBwnnEV2NQDHscAHGa4lhwEgopGleLvCt1qg_XeiLAXhXVM2lUerHYP1SZhX5gZy0_rq-sLJRgaCXOECzCqpSSMglAbO9R2JtWTyCiO3p3I8AYz0iWdWeWrgg0s0ORBA-JD0oucyb6g214bLwwArJUKq8INli9cZ-dyIeWFP-4xiBvaZb8kYKRJ39KSpLw-BznGAy8iR1uYz6Kj356AlIG5JLMumbM4tx6RjFHf42ktlHOYzy9IJbZF9BKSN10ztEyLv3eDon-mNJOJYDwNdeAbJsTv13YLaLQWBmKjOpFdK4l_b69YCL_uNoGg=)
 
-**평가:** **이동·기내용** 4K60·SD 슬롯이 필요할 때 1순위.
+판매 제목에 UGREEN Uno, 6포트, USB 3.2 C타입, 10Gbps, HDMI2.0 4K60Hz, PD100W, 스마트 상태 이모티콘 표시라고 적힌 모델입니다. 조회 가격은 35,900원이고 로켓배송 표시가 있습니다. **10Gbps·HDMI 4K60Hz·PD100W를 제목에 모두 명시**한 6포트 허브로, 이 글의 다섯 모델 중 가격과 스펙 표기가 가장 명확한 모델입니다. 6포트 구성이라 USB-A·HDMI·PD를 쓰고도 포트가 남습니다.
 
----
+**장점:** 35,900원에 10Gbps·HDMI 4K60Hz·PD100W를 모두 제목에 표기한 유그린 6포트 허브입니다.
 
-## 2. Satechi USB-C Multiport Adapter V2
+**한계:** 6포트라 유선 이더넷·SD 리더기까지 원하면 상위 모델이 필요합니다.
 
-**장점:** 100W PD 통과, 4K60 HDMI, 알루미늄 슬림 MacBook 톤, PD-in 포트 표기 명확, microSD.
+**추천 시나리오:** 노트북에 4K 60Hz 모니터 하나와 충전기를 꽂고, USB-A 포트를 몇 개 더 쓰려는 학생·재택 근무자.
 
-**단점:** USB-A 1개, 풀 SD 없음, Anker·Ugreen 대비 가격, 이더넷·오디오 잭 없음.
+<p><a href="https://link.coupang.com/a/jDvAcWqX92" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 UGREEN Uno 6포트 허브 현재 가격 보기 →</strong></a></p>
 
-**편집부 해석:** 100W·슬림 알루미늄은 **방학 재택 미니 책상** 면적을 줄이지만, USB-A 1개는 마우스·스캐너 동시 연결 시 **USB 허브 추가**가 필요합니다.
+### 4. UGREEN 유그린 Revodok 12포트 USB3.2 C타입 멀티허브 (트리플 모니터, 4K120Hz, 10Gbps, SD 리더기, 기가비트, PD100W) — 77,900원
 
-**공식 문서에 적힌 제한:** 풀 SD 슬롯 없음은 카메라 SD 백업에 microSD 어댑터를 요구하며, Anker·Ugreen 대비 가격 프리미엄은 포트 수 대비 부담입니다.
+![UGREEN Revodok 12포트 USB3.2 C타입 멀티허브 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/X-zPLlBw2OrP--uYX_25rJOvNkazGZj5ZSa77NwmVwXh5brZMaLs1_TbeTPXrS7QVVDHDStPusR2U28J0ThHvV_Q2anb1sdgHMiJibLV_5AII-_GxfCjrNp4lEHnaLJix6CDNTqtXAvUeNZOO8GC-3sS9ZekuCAd3OB29N_w-YLiZTCtFzgVgHnkdwKeYxENla7z82N-J8eNyFODDd2Pb8ieNNuJQW7CoGjsvC63-b2FqIGPCVB7WM73upV0DuytKX2MQKF7SfeU4L7Ujituz2i_HPoK8paZv3zg_xNMsVarwcmqtcJdc3x68tIr45vdbE7fKDHUzk9pPxbg8F1lqGaX0ICWYd5cpO_0ox8QR3P-zNbUiNNLYUv6caD9jJxbkG6HjiN4BZmfqqwKclukRGmesuwgHz1cNXgj1cK9hbXv2lH5JmTzShR-20H1IsMGhr8F2wdIhJypatHoWlyw9EQ3jjW8BvqIfirZjIqfjNrkvz-mi-mF_825KNMzmBe-bNaemTEJSbUQG0yQ54acb_fajoSku3U=)
 
-**분석 요약:** **방학 재택 최소 책상** — 노트북에서 모니터·충전 한 케이블, USB-A 하나로 마우스 동글.
+판매 제목에 UGREEN Revodok, 12포트, USB3.2 C타입, 트리플 모니터 확장, 4K120Hz, 10Gbps, SD카드 리더기, 기가비트 이더넷, PD100W라고 적힌 도킹형 허브입니다. 조회 가격은 77,900원이고 로켓배송 표시가 있습니다. 12포트에 트리플 모니터, 4K120Hz, 기가비트 이더넷, SD 카드 리더기까지 담아 **책상을 도킹 스테이션처럼** 쓰기 좋습니다. 다만 트리플 모니터·4K120은 노트북의 USB-C/썬더볼트 출력이 그만큼 지원해야 동작하므로, 노트북 사양을 먼저 확인하세요.
 
-**평가:** **MacBook 일상 어댑터** — 100W·4K60·디자인을 우선할 때.
+**장점:** 77,900원에 12포트·트리플 모니터·4K120Hz·기가비트·SD 리더기를 모두 표기했습니다.
 
----
+**한계:** 노트북 그래픽·USB-C 출력이 트리플 모니터·4K120을 지원해야 하고, 12포트라 휴대에는 부담이 있습니다.
 
-## 3. CalDigit TS4 Thunderbolt 4 Dock
+**추천 시나리오:** 모니터 여러 대와 유선랜, SD 카드를 한 번에 연결하는 재택 근무·영상 편집 책상.
 
-**장점:** 98W 노트북 충전, **18포트**(2.5Gb 이더넷, 듀얼 디스플레이, UHS-II SD, 전면 USB-C), 진짜 원케이블 데스크.
+<p><a href="https://link.coupang.com/a/jDvAc1clSS" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 UGREEN Revodok 12포트 현재 가격 보기 →</strong></a></p>
 
-**단점:** 40만 원대, TB4 호스트에서 기능 극대화, 데스크 고정·대형 어댑터, 주말 이동엔 과함.
+### 5. 벨킨 connect 유니버셜 USB C 8in1 (2.5Gbps 이더넷, 10Gbps, 4K 60Hz HDMI, 100W PD) INC024fqBK — 79,900원
 
-**편집부 해석:** 98W·18포트는 **고정 재택 3년**에 케이블·허브 중복 구매를 줄이지만, 40만 원대 초기비와 데스크 점유는 **주말 이동형** 사용자에겐 과합니다.
+![벨킨 connect 유니버셜 USB C 8in1 허브 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/YAUwYRi7BN61h5-HYLaLtBUb3SuPP4DIgTkUJmUkuSvcZPgfaFmxVYq--aUSNo_zo9AGh8s0eXeGgid4-NHEpaf5JBqhHx9NM1Ve02qzI-Wwd9x9samMvefvQQLEP1VA3-xjkH4gJZvMSNmQjaizC5BtDh-cH5VXdprVIzU0YZnaoep27KzS_eAloejiPrDMsl8mK5tkwsb5in1gGeTmbwWgPGLgds4sskmZuv18-kpmoFfksUcgSAmzUbOFSBtXpy49-dh0GxxMAhIeQkkk3l6jYyrFqC2kiBf428D7t8tlGKshef0REPzgQj1iMd4_PcxwzNpeeaAK8pp2zzFxaSA0cN7U1XhggXhBT2whbsFF7WlOJwN4o7GsjBqRXy0a9nG_EpK34a0DvNnyPJfz1-0V0ZwCl4lImQjD_Vz430EHQynOEz-TFe17qXiiurdKEeXl_dlOMMvWhYulfRdD1_-d3grMHBcGpWeFpE8MWODQWxD2hBnr38JsvBU0msYpvDXT78mZuAq0)
 
-**공식 문서에 적힌 제한:** TB4 호스트가 아니면 일부 포트 이점이 사라지며, 대형 어댑터는 여름철 환기 나쁜 책상통에서 발열 불만으로 이어집니다.
+판매 제목에 벨킨 connect, 유니버셜 USB C 8in1, 2.5Gbps 이더넷, 10Gbps, 4K 60Hz HDMI, 100W PD, 모델명 INC024fqBK라고 적힌 모델입니다. 조회 가격은 79,900원이고 로켓배송 표시가 있습니다. 이 글의 다섯 모델 중 **2.5Gbps 이더넷**을 표기한 유일한 모델로, 기가비트를 넘는 유선 네트워크(2.5G 공유기·NAS)를 쓴다면 의미가 있습니다. 일반 가정·기숙사 와이파이 환경이라면 1Gbps 이더넷만으로도 충분하므로, 가격 차이를 따져 고르세요.
 
-**분석 요약:** **여행 후 고정 책상 복귀** — TB4 한 줄로 모니터·유선 LAN·카드 리더를 한 번에.
+**장점:** 8in1에 10Gbps·4K60Hz·100W PD와 2.5Gbps 이더넷을 함께 표기한 벨킨 허브입니다.
 
-**평가:** **듀얼 4K·이더넷** 고정 재택·크리에이터용.
+**한계:** 8만 원대 가격이고, 2.5Gbps 이더넷은 2.5G 공유기·회선이 없으면 이점이 제한됩니다.
 
----
+**추천 시나리오:** NAS·2.5G 유선 네트워크를 쓰는 집이나, 브랜드 허브의 안정성을 우선하는 사무실.
 
-## 4. Ugreen Revodok Pro 209 (10-in-1)
+<p><a href="https://link.coupang.com/a/jDvAc6yGyq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 벨킨 connect 8in1 허브 현재 가격 보기 →</strong></a></p>
 
-**장점:** 5만 원 미만 100W PD, USB-A 3개, 4K60 HDMI, SD·microSD, 짧은 케이블 동봉 경우 많음.
+## 알리익스프레스에서 고르는 USB-C 허브 4종 (2026년 12월 20일 조회)
 
-**단점:** Satechi 대비 플라스틱, 이더넷 없음, 포트 밀집 시 노트북 옆 포트 간섭, 배치별 펌웨어 편차 후기.
+### 1. USB C Hub 8in1 (4K HDMI, RJ45, SD/TF, PD) — $2.90
 
-**편집부 해석:** 5만 원 미만 100W·USB-A 3개는 **기숙사 2년**에 마우스·키보드·USB 메모리 동시 연결 비용을 낮추지만, 플라스틱 하우징은 **내구·발열** trade-off가 있습니다.
+![USB C Hub 8in1 4K HDMI RJ45 SD/TF (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5814bf47628f403ba4bc9fec9009426ar.png)
 
-**공식 문서에 적힌 제한:** 포트 밀집은 노트북 옆 물리 간섭을 키우고, 배치별 펌웨어 편차는 4K 끊김·PD 저하 후기로 이어질 수 있습니다.
+판매 제목에 USB C Hub 8in1(7in2·7in1), Type-C 3.1 to 4K HDMI 어댑터, RJ45, SD/TF 카드 리더기, PD 고속 충전이라고 적힌 리스팅입니다. 최근 주문 수 26,177건, 표시 정가 $3.14에서 7% 할인된 $2.90으로 조회됐습니다. 이 글에서 가장 주문 수가 많은 리스팅으로, HDMI·유선랜·카드 리더기·PD를 한 번에 표기했습니다. 다만 $2.90 가격대의 허브는 4K 주사율(30Hz 가능)·PD 전달 전력·발열이 제한적일 수 있으므로, 노트북 충전용으로 메인에 쓰기보다 서브로 쓰는 것이 안전합니다.
 
-**분석 요약:** **기숙사·게스트룸 가성비** — 키보드·동글·USB 메모리를 동시에 물리고, 플라스틱 허브를 TB 도크처럼 포장한 광고는 거르세요.
+**장점:** $2.90에 8in1·RJ45·SD/TF·PD를 표기하고 주문 수가 26,000건이 넘습니다.
 
-**평가:** **가성비** — USB-A 많이·100W PD가 필요할 때.
+**한계:** 4K 주사율·PD 전력·데이터 속도가 저가형이며, 노트북 메인 충전용으로는 부적합할 수 있습니다.
 
----
+**추천 시나리오:** USB 메모리·마우스·모니터를 저렴하게 연결하는 서브 허브가 필요한 경우.
 
-## 5. Baseus Metal Gleam Series 9-in-1
+<p><a href="https://s.click.aliexpress.com/e/_c3cKZiMd" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 USB C 8in1 허브 현재 가격 보기 →</strong></a></p>
 
-**장점:** 목록 최저가, 100W PD 표기, 메탈 하우징, 듀얼 카드 슬롯, USB-A 2개.
+### 2. 8 in 2 USB + Type-C 허브 도킹 스테이션 (3.5mm 오디오 잭, SD 리더기) — $5.13
 
-**단점:** 많은 listing **HDMI 4K30**, 복합 부하 시 실제 PD 저하 후기, 지역별 AS 편차.
+![8 in 2 USB + Type-C 허브 도킹 스테이션 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/See1847f1343c4b27afb678e3b2fd6664A.jpg)
 
-**편집부 해석:** 최저가·100W 표기는 **호텔 TV 30Hz 발표** 수준엔 초기 비용을 줄이지만, 4K30은 **빠른 스크롤·게임** 시간 낭비로 이어집니다.
+판매 제목에 8 in 2 USB+Type-C 허브 도킹 스테이션, 3.5mm 오디오 잭, 마이크로 SD 카드 리더기, 노트북·태블릿·폰용이라고 적힌 리스팅입니다. 최근 주문 수 19,405건, 표시 정가 $5.15에서 1% 할인된 $5.13으로 조회됐습니다. USB-A 포트를 여러 개 제공하면서 3.5mm 이어폰 잭과 카드 리더기를 더한 형태로, 이어폰 잭이 없는 최신 노트북·태블릿에 유용합니다.
 
-**공식 문서에 적힌 제한:** 복합 부하 시 실제 PD 저하는 공개 후기에 반복되며, 지역별 AS 편차는 고장 시 교체 대기 시간을 늘립니다.
+**장점:** $5.13에 USB-A 포트 다수·3.5mm 오디오 잭·카드 리더기를 한 번에 얻습니다.
 
-**분석 요약:** **호텔 TV 30Hz 발표·Netflix** 정도면 OK, 60Hz 게임·빠른 스크롤엔 답답.
+**한계:** HDMI·유선랜·PD 충전은 제목에 없어 별도 구성 확인이 필요합니다.
 
-**평가:** **입문 기숙사 허브** — 4K30 수용·PD 기대치 낮출 때.
+**추천 시나리오:** 이어폰 잭과 USB-A 포트가 함께 그리운 노트북·태블릿 사용자.
 
----
+<p><a href="https://s.click.aliexpress.com/e/_c34dAAjx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 8 in 2 허브 현재 가격 보기 →</strong></a></p>
 
-## 시나리오 매트릭스
+### 3. HTMCK 5 in 1 USB-C 허브 (4K HDMI, PD 100W) — $4.47
 
-| 사용 상황 | 1순위 | 2순위 |
-| --- | --- | --- |
-| 여름 기내·카페 | Anker 555 | Satechi Multiport V2 |
-| 방학 MacBook Air 재택 | Satechi Multiport V2 | Anker 555 |
-| 고정 데스크 듀얼 모니터+LAN | CalDigit TS4 | — |
-| 기숙사 마우스·키보드·USB | Ugreen Revodok Pro 209 | Baseus 9-in-1 |
-| 여행 카메라 SD 백업 | Anker 555 | Ugreen Revodok Pro 209 |
-| 16인치 고부하+충전 | CalDigit TS4 | Satechi Multiport V2 |
-| 호텔 TV 4K60 발표 | Anker 555 | Ugreen Revodok Pro 209 |
+![HTMCK 5 in 1 USB-C 허브 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S924309901c6846ceac5f99bdf267300eS.png)
 
----
+판매 제목에 HTMCK, 5 in 1 USB-C 허브, 4K HDMI, PD 100W, 멀티포트 도킹 스테이션, 노트북·폰·게임 콘솔이라고 적힌 리스팅입니다. 최근 주문 수 6,617건, 표시 정가 $9.32에서 52% 할인된 $4.47로 조회됐습니다. HDMI와 PD 100W를 포함한 5포트 구성으로, 모니터 하나와 충전기를 꽂는 최소 구성으로 적합합니다. HDMI 4K 주사율(30Hz·60Hz)과 USB 포트 속도는 판매 페이지에서 확인하세요.
 
-## 편집부가 선정한 대표 모델
+**장점:** $4.47에 HDMI 4K·PD 100W를 포함한 5in1 허브로 할인율이 큽니다.
 
-허브는 ‘포트 개수’ 광고가 과합니다. **PD 통과 와트·영상 출력·발열**이 본체입니다.
+**한계:** 4K 주사율·USB 속도와 해외 AS 부재를 확인해야 합니다.
 
-### Anker 555 USB-C Hub (A8254류)
+**추천 시나리오:** 노트북에 모니터 1대와 충전기만 꽂는 최소 구성이 필요한 경우.
 
-포트 균형·브랜드 신뢰가 있습니다. **편집부 한줄평:** ‘8-in-1’ 숫자보다 **노트북 충전 와트가 빠지는지** 보세요.
+<p><a href="https://s.click.aliexpress.com/e/_c2x1TPbP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HTMCK 5in1 허브 현재 가격 보기 →</strong></a></p>
 
-### Ugreen Revodok Pro 210
+### 4. UGREEN 12-in-1 USB HUB (2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W) — $23.22
 
-가성비 포트 구성이 좋습니다. **편집부 한줄평:** 저가 허브는 싸 보여도 **4K 끊김·발열**로 시간 비용을 냅니다.
+![UGREEN 12-in-1 USB HUB (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S60c3dbe0d1e443cfa7fd4d74d6b049cdd.jpg)
 
-### CalDigit TS4
+판매 제목에 UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W, 윈도우·델·HP 노트북용이라고 적힌 리스팅입니다. 최근 주문 수 4,371건, 표시 정가 $25.99에서 10% 할인된 $23.22로 조회됐습니다. 쿠팡의 UGREEN Revodok 12포트(77,900원)와 비슷한 12in1·2HDMI·4K120·10Gbps·RJ45·PD100W 구성을 약 $23에 표기한 리스팅으로, 가격 차이가 큰 편입니다. 다만 4K120·2HDMI 출력은 노트북의 USB-C·썬더볼트 출력 지원에 따라 달라지므로, 노트북 사양을 먼저 확인하세요.
 
-고전력·확장성 기준점입니다. **편집부 한줄평:** 비싸 보여도 **도킹을 매일 쓰는 사람**에겐 오히려 실리가 됩니다.
+**장점:** $23.22에 12in1·2HDMI 4K120·10Gbps·RJ45·PD100W 표기를 쿠팡 대비 낮은 가격에 얻습니다.
+
+**한계:** 노트북 출력 지원이 필요하고, 정격 전력·발열·해외 AS는 판매 페이지 확인이 필요합니다.
+
+**추천 시나리오:** 모니터 2대와 유선랜·SD 카드를 연결하는 도킹 스테이션을 알리 가격으로 구하려는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c41xjKRF" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN 12in1 허브 현재 가격 보기 →</strong></a></p>
+
+## 용도별로 다시 맞춰 보는 선택
+
+**1만 원대 최소 확장:** 홈플래닛 HUB7C-L(11,990원). DeX·4K 미러링·7포트를 저렴하게 쓰지만, USB 3.0(5Gbps) 기준이고 PD 전력 표기가 없습니다.
+
+**10Gbps·외장 SSD·책상 절약:** 베이직기어 버티컬 8in1(32,300원). 10Gbps 허브를 세로형으로 씁니다. HDMI 해상도·PD 전력은 판매 페이지에서 확인하세요.
+
+**4K 60Hz 모니터 + 100W PD를 명확하게:** UGREEN Uno 6포트(35,900원). 제목에 10Gbps·HDMI2.0 4K60Hz·PD100W가 모두 적혀 있어 초보자도 스펙 확인이 쉽습니다.
+
+**모니터 여러 대·유선랜·SD 리더기:** UGREEN Revodok 12포트(77,900원). 트리플 모니터·4K120·기가비트·SD를 한 번에 연결합니다.
+
+**2.5Gbps 유선 네트워크:** 벨킨 connect 8in1(79,900원). 2.5Gbps 이더넷이 필요할 때만 가격 차이를 지불하세요.
+
+**알리 저가 대안:** HTMCK 5in1($4.47)는 HDMI·PD 100W 최소 구성, USB C 8in1($2.90)은 RJ45·SD까지 포함한 서브 허브, UGREEN 12in1($23.22)은 2HDMI·4K120 도킹형입니다.
+
+## 구매 전 체크리스트
+
+1. **노트북 USB-C가 DisplayPort 출력을 지원하는지 확인한다.** 일부 저가 노트북 USB-C는 충전·데이터만 지원하고 화면 출력은 안 됩니다. 노트북 사양표에 DP Alt Mode·썬더볼트 표기가 있는지 봅니다.
+2. **PD 통과 전력을 확인한다.** 허브 표기 "PD 100W"는 입력 기준일 수 있어, 노트북에 실제 전달되는 전력은 허브 소비분을 뺀 값입니다. 65W 노트북이면 PD 100W급 허브를 권합니다.
+3. **HDMI 해상도와 주사율을 확인한다.** 4K 60Hz를 원하면 HDMI 2.0 이상·4K60Hz 표기가 있는지, 4K30만 표기된 저가 허브는 아닌지 봅니다.
+4. **USB 데이터 속도(5Gbps·10Gbps)를 확인한다.** 외장 SSD·고속 카드 리더기를 쓴다면 10Gbps(USB 3.2 Gen 2) 표기를 확인하세요.
+5. **이더넷·카드 리더기·오디오 잭 필요 여부를 정한다.** 포트가 많을수록 발열과 가격이 올라가므로, 실제로 쓰는 포트만 고릅니다.
 
 ## 자주 묻는 질문
-### 노트북 USB-C가 하나뿐인데, PD 통과는 얼마나 필요할까요?
 
-OEM 충전기 와트부터 맞추세요. 울트라북 45W, 14인치 프로 65W, 16인치 워크스테이션 96–140W. 허브는 **본체 회로·하위 포트 5–15W** 를 뺀 나머지를 노트북에 넘겨야 합니다. 45W급 Air는 Anker 85W로 충분한 경우가 많고, 96W MacBook Pro는 풀 부하 컴파일 때 100W급(Satechi V2, Ugreen 209)이나 CalDigit TS4가 안전합니다. 허브 경유 시 배터리가 줄면 통과 와트 부족이거나 **5A e-marker 케이블** 문제일 수 있습니다.
+### 노트북 USB-C가 하나뿐인데 PD 통과는 얼마나 필요할까요?
 
-### 여름에 허브가 뜨거워지는데, 문제일까요?
+노트북과 함께 사용하는 어댑터가 65W라면 허브에 PD 100W가 표기된 모델을 권합니다. 허브 자체가 쓰는 전력을 빼고 노트북에 전달되는 전력이 줄어들기 때문에, 표기상 65W 허브는 65W 노트북을 정상 속도로 충전하지 못할 수 있습니다. UGREEN Uno 6포트(35,900원)와 벨킨 connect 8in1(79,900원)은 제목에 각각 PD100W·100W PD를 표기하고 있습니다.
 
-PD·4K HDMI·USB-A 저장을 동시에 쓰면 PMIC 부하가 커지고, 실내 30°C 이상이면 **열축적**이 더합니다. 따뜻한 정도는 흔하지만 **만지기 어려울 정도**거나 화면이 끊기면 교체 검토하세요. 금속 쉘·와트 예산 표기 제품, 사용 안 하는 하위 포트 분리, 노트북 파우치 안에서 충전 금지. 허브 연결 시에만 스로틀이면 **허브 PD-in에 고와트 어댑터** 직결을 시험해 보세요.
+### 겨울에 허브가 뜨거워지는데 문제일까요?
+
+10Gbps·4K120·12포트 같은 고속·다포트 허브는 동작 중 열이 납니다. 따뜻한 정도는 정상 범위지만, 손을 대기 어려울 정도로 뜨겁거나 연결이 끊기면 전력·대역폭을 많이 쓰는 조합(4K120 모니터+외장 SSD+100W 충전 동시)을 줄이고 통풍이 되는 곳에 두세요. 알루미늄 재질 허브는 열 배출에 유리합니다.
 
 ### 아무 USB-C 허브나 4K 모니터 60Hz를 뽑을 수 있나요?
 
-아닙니다. **HDMI 2.0 또는 DP Alt Mode** 대역이 필요합니다. Anker 555·Satechi V2·Ugreen 209는 4K60, Baseus 9-in-1은 **4K30** 인 경우가 많습니다. '4K HDMI' 아이콘만 믿지 말고 스펙시트를 확인하세요. 듀얼 4K60은 CalDigit TS4 같은 TB 도크 쪽이 현실적입니다.
+아니요. 허브가 HDMI 2.0 이상과 4K 60Hz를 지원해야 하고, 노트북의 USB-C가 DisplayPort 1.4 이상 출력(DP Alt Mode)을 지원해야 합니다. 구형 노트북은 DP 1.2(4K 30Hz)까지만 지원하는 경우가 있으므로, 노트북 사양표를 먼저 확인하세요. 제목에 "4K60Hz"가 적힌 UGREEN Uno 6포트(35,900원)나 4K120을 표기한 UGREEN Revodok 12포트(77,900원)가 기준이 됩니다.
 
----
+### 10Gbps 허브와 5Gbps 허브는 체감이 다른가요?
+
+외장 SSD로 큰 파일을 옮길 때 차이가 납니다. 5Gbps(USB 3.0)는 이론 625MB/s, 10Gbps(USB 3.2 Gen 2)는 이론 1,250MB/s로, 10Gbps SSD를 5Gbps 허브에 연결하면 속도가 절반에 머무를 수 있습니다. 마우스·키보드·USB 메모리·4K30 모니터만 연결한다면 5Gbps 허브로 충분합니다.
+
+### 2.5Gbps 이더넷 허브는 꼭 필요한가요?
+
+공유기와 인터넷 회선이 2.5Gbps를 지원하고 NAS·대용량 파일 전송을 자주 한다면 의미가 있습니다. 일반 가정·기숙사 와이파이나 1Gbps 유선 회선이라면 기가비트 이더넷만으로 충분하므로, 벨킨 8in1(79,900원)보다 UGREEN Revodok 12포트(77,900원)나 베이직기어 8in1(32,300원)이 더 경제적일 수 있습니다.
 
 ## 관련 가이드
 
-- [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — CalDigit TS4 썬더볼트 4 독을 실제 작업 흐름에 적용해 보았습니다. 18개 포트, 98W 충전, 호환성까지. 사야 할 사람, 기다려야 할 사람, 건너…
-- [이동식 vs 빌트인 인덕션: 여름 주방을 덜 덥히는 5가지](/ko/blog/2026-induction-cooktops-buying-guide) — 이동식·빌트인 인덕션을 화력(W), 팬 호환, 잠금, 여름 주방 열기 기준으로 비교합니다. 공개 스펙만 사용합니다.
-- [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
-## 구매 전 다섯 가지 확인
-
-1. **PD 통과 = 충전기 와트** — OEM 벽돌 라벨 확인. 96W 노트북에 65W 통과는 고부하 시 방전.
-2. **HDMI 세대** — 4K60은 HDMI 2.0/DP Alt Mode; 4K30은 저렴하지만 스크롤·게임 답답.
-3. **버스 전원 주변기기** — 전원 없는 허브는 키보드·SSD가 노트북에서 전력을 끌어감. 많으면 powered dock.
-4. **호스트 호환** — CalDigit TS4는 TB4 호스트에서 극대화; USB-C 허브는 범용이나 디스플레이 수 제한.
-5. **케이블·e-marker** — 고와트 PD는 5A e-marker USB-C 케이블 필요; 동봉 케이블이 병목일 수 있음.
-
----
+- [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — 고급 썬더볼트 도킹 스테이션을 따로 리뷰한 글입니다.
+- [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — 허브를 연결할 노트북의 포트·스펙 기준입니다.
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 허브로 연결할 모니터를 고르는 기준입니다.
+- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — 10Gbps 허브와 함께 쓸 외장 SSD 이야기입니다.
+- [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — PD 충전기·케이블 선택 기준입니다.
 
 ## 최종 평가
 
-편집부가 PD·HDMI 숫자를 다시 맞춰보니, 2026년 허브 가성비는 여전히 **통과 와트·영상 대역·포트 배치**를 여름 이동·방학 재택에 맞추는 일입니다. ‘in-1’ 숫자 경쟁이 아닙니다. 광고는 포트를 팔고, 후회는 뜨거운 허브와 꺼지는 배터리에서 옵니다. 다섯 제품은 이동용·MacBook용·기숙사 예산·TB 도크로 나뉩니다. **실제 구매 기준으로 보면** OEM 벽돌 와트부터 맞추고, 아래 한 줄 평으로 좁히세요.
-
-### 이런 분께 추천
-
-| 모델 | 추천 대상 |
-| --- | --- |
-| **Anker 555** | 4K60·SD·85W PD를 이동용 크기로 |
-| **Satechi Multiport V2** | 100W·4K60 슬림 MacBook 일상 |
-| **Cal Digit TS4** | 듀얼 모니터·이더넷·원케이블 고정 데스크 |
-| **Ugreen Revodok Pro 209** | 5만 원대·USB-A 3개·100W PD |
-| **Baseus 9-in-1** | 4K30 수용·최저가 기숙사·게스트룸 |
-
-### 이런 분은 패스
-
-| 모델 | 패스 조건 |
-| --- | --- |
-| **Anker 555** | 16인치 풀 와트+듀얼 디스플레이 동시 |
-| **Satechi Multiport V2** | USB-A 여러 개·이더넷 필수 |
-| **Cal Digit TS4** | 백팩 이동만 — 가격·어댑터 부피 부담 |
-| **Ugreen Revodok Pro 209** | 알루미늄·QC를 포트 수보다 우선 |
-| **Baseus 9-in-1** | 4K60·고주사율 대형 모니터 필수 |
-
-결제 전 노트북 USB-C 세대(TB4 vs USB3), 모니터 케이블(HDMI vs USB-C DP)을 확인하고, 폭염철 허브 경유 충전이 느려질 때 **OEM 충전기 직결**을 대비하세요. 허브는 포트를 늘리는 도구이지, 여름 세트업의 최약 고리가 되면 안 됩니다.
-
-<!-- aipick-approval-modules:v1 -->
-
-## 실무에서 확인할 점
-
-공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
-
-## 주의·한계: 공개 리스팅이 증명하지 않는 것
-
-가격·번들 SKU·펌웨어는 수시로 바뀝니다. Limits listed on the official page still own the decision.
-
-## 제조사·규제 기관 페이지
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| 확인 항목 | 어디서 검증 | 왜 필요한가 |
+| 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| 표기 스펙 | 제조사 데이터시트 | 이 글의 숫자는 실시간 호가가 아님 |
-| 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
+| 홈플래닛 HUB7C-L (11,990원) | 1만 원대에 DeX·4K 미러링·7포트를 원한다 | 4K 60Hz·10Gbps·노트북 PD 충전이 필요하다 |
+| 베이직기어 버티컬 8in1 (32,300원) | 3만 원대에 10Gbps 허브와 세로형 구조를 원한다 | HDMI 해상도·PD 전력을 확인하지 않았다 |
+| UGREEN Uno 6포트 (35,900원) | 10Gbps·4K60Hz·PD100W를 명확한 표기로 3만 원대에 원한다 | 이더넷·SD 리더기까지 필요하다 |
+| UGREEN Revodok 12포트 (77,900원) | 트리플 모니터·4K120·기가비트·SD를 한 번에 연결한다 | 노트북 출력이 지원하지 않거나 휴대가 많다 |
+| 벨킨 connect 8in1 (79,900원) | 2.5Gbps 이더넷과 브랜드 안정성이 필요하다 | 일반 1Gbps 환경이라 가격 차이가 아깝다 |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+USB-C 허브는 **노트북 PD 요구 와트 → HDMI 해상도·주사율 → USB 속도 → 이더넷·리더기 → 가격** 순서로 고르면 실패가 적습니다. 최소 확장은 홈플래닛 HUB7C-L(11,990원), 4K60·PD100W 입문은 UGREEN Uno 6포트(35,900원), 멀티 모니터 도킹은 UGREEN Revodok 12포트(77,900원), 2.5G 유선은 벨킨 connect 8in1(79,900원)을 보세요. 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 구성을 다시 확인하시길 권합니다.
