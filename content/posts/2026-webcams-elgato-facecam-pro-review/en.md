@@ -1,6 +1,9 @@
 ---
 title: 'Elgato Facecam Pro Review: What a Discontinued 4K60 Webcam Is Still Worth'
-description: 'The Elgato Facecam Pro is discontinued. We check its variable focus, f/2.0 sensor, missing mic and HDR against the Facecam 4K and Brio 4K for December 2026.'
+description: >-
+  The Elgato Facecam Pro is discontinued. We check its variable focus, f/2.0
+  sensor, missing mic and HDR against the Facecam 4K and Brio 4K for December
+  2026.
 date: '2026-12-20'
 tags:
   - Elgato Facecam Pro
@@ -19,19 +22,18 @@ liveData: false
 coverImage: >-
   /images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-product-photo-elgato-facecam--cover.jpg
 coverImageAlt: >-
-  Elgato Facecam Pro webcam product cut for an editorial review (stock photo illustration, not the actual product) — 4K streaming camera
-coverImageAltKo: Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 제품 컷 (스톡 사진, 실제 제품 사진 아님)
-coverImageCredit: 'Photo by cuncon / Pixabay'
+  Elgato Facecam Pro webcam product cut for an editorial review (stock photo
+  illustration, not the actual product) — 4K streaming camera
+coverImageAltKo: 'Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 제품 컷 (스톡 사진, 실제 제품 사진 아님)'
+coverImageCredit: Photo by cuncon / Pixabay
 coverImageProvider: pixabay
 modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
-pressKitGallery: >-
-  https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit
-updatedAt: '2026-12-20T03:40:00.000Z'
+pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
+updatedAt: '2026-12-20T05:32:25.424Z'
 automationBuffer: true
 ---
-
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for 4K and 1080p webcam alternatives. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. On 20 December 2026 the AliExpress Affiliate API did not return the Elgato Facecam Pro, the Facecam 4K, or the Logitech Brio 4K themselves — searches returned only mounts, cases and unrelated accessories — so this guide links the verified webcams that were actually listed and does not invent listings for the Elgato or Logitech models. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, manufacturer documents, and independent reviews — not on commission rates.
 
 ## A 2023 4K60 webcam that Elgato discontinued in 2026
@@ -105,7 +107,7 @@ Seen from December 2026, the alternatives to the discontinued Facecam Pro fall i
 | Elgato Facecam 4K | $199.99 | 286,000 won (Rocket) | 1/1.8-inch STARVIS 2, f/4.0 | 4K60 (MJPEG) | Fixed focus | None |
 | Logitech Brio 4K | $149.99 | 205,240 won (Rocket) to 329,000 won | 13 MP | 4K30 | Autofocus | Dual (noise cancelling) |
 | Logitech MX Brio | $199.99 | from 196,610 won | 8.5 MP | 4K30 | Autofocus | Dual beamforming |
-| Insta360 Link 2 | $199.99 | from 283,930 won | 1/2-inch | 4K30 | Gimbal AI tracking | Dual AI |
+| Insta 360 Link 2 | $199.99 | from 283,930 won | 1/2-inch | 4K30 | Gimbal AI tracking | Dual AI |
 | AOC AC410 | Not verified | 101,380 won (Rocket) | 12 MP | 4K60 | PDAF autofocus | Built-in mic |
 
 ## Verified webcam alternatives on AliExpress (December 2026)
@@ -209,11 +211,11 @@ No. On Elgato's Facecam 4K versus Facecam Pro comparison table, HDR video is "Ye
 
 ## Related guides
 
-- [Logitech Brio 505 vs Razer Kiyo Pro Ultra vs Insta360 Link: Which Webcam Survives a Summer of Video Calls?](/en/blog/2026-webcams-remote-work-head-to-head)
-- [Webcam Checklist for Summer Remote Work: Resolution, Focus, and Mic Quality](/en/blog/2026-webcams-checklist)
-- [1080p vs 1440p on a Budget: Panel Type Decides More Than the Logo](/en/blog/2026-budget-monitors-buying-guide)
-- [First Mechanical Keyboard? Hot-Swap and Switch Type Beat the Hype](/en/blog/2026-budget-mechanical-keyboards-guide)
-
+- [Logitech Brio 505 vs Razer Kiyo Pro Ultra vs Insta360 Link: Which Webcam Survives a Summer of Video Calls?](/en/blog/2026-webcams-remote-work-head-to-head) — We compare the Logitech Brio 505, Razer Kiyo Pro Ultra, and Insta360 Link for remote work…
+- [Webcam Checklist for Summer Remote Work: Resolution, Focus, and Mic Quality](/en/blog/2026-webcams-checklist) — Seven checks for WFH webcams: native resolution, autofocus, mic quality, low light, field…
+- [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — We review the Keychron Q1 Pro in 2026: gasket mount, wireless, QMK/VIA support, and build…
+- [1080p vs 1440p on a Budget: Panel Type Decides More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Five budget monitors compared by panel type, resolution, refresh rate, and ergonomics. Wo…
+- [First Mechanical Keyboard? Hot-Swap and Switch Type Beat the Hype](/en/blog/2026-budget-mechanical-keyboards-guide) — Five entry mechanical keyboards compared by switch type, layout, hot-swap, and price. Sce…
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
@@ -221,7 +223,7 @@ No. On Elgato's Facecam 4K versus Facecam Pro comparison table, HDR video is "Ye
 | Elgato Facecam Pro | You need f/2.0 low-light image and manual control in a dim room, and can find used or clearance stock around 300,000 won with warranty checks | You are paying 442,000 won for new stock, or worry about service and parts for an end-of-life product |
 | Elgato Facecam 4K | You have good lighting and want 4K60 plus 49 mm filters for about 286,000 won | Your room is dark, or you need 4K60 in H.264 or a built-in mic |
 | Logitech Brio 4K | You want a mic, shutter, HDR and autofocus together for around 200,000 won on Coupang | You need 4K60 or large-sensor low-light quality |
-| Insta360 Link 2 | You present or teach while moving and want gimbal AI tracking | You need 4K60 |
+| Insta 360 Link 2 | You present or teach while moving and want gimbal AI tracking | You need 4K60 |
 | AOC AC410 | You want 4K60, PDAF autofocus and a mic for around 100,000 won | You expect premium low-light and color performance |
 
 ### Who should buy

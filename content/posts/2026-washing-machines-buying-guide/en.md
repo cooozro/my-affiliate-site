@@ -1,6 +1,11 @@
 ---
-title: 'Drum vs Top-Load Washer: Choosing by Price, Running Cost, and Laundry-Room Space'
-description: 'Drum vs top-load washers: December 20, 2026 Korean prices, energy labels and specs for LG Tromm 21kg, Samsung Bespoke AI 21kg, Tongbubble 19kg and Midea 15kg.'
+title: >-
+  Drum vs Top-Load Washer: Choosing by Price, Running Cost, and Laundry-Room
+  Space
+description: >-
+  Drum vs top-load washers: December 20, 2026 Korean prices, energy labels and
+  specs for LG Tromm 21kg, Samsung Bespoke AI 21kg, Tongbubble 19kg and Midea
+  15kg.
 date: '2026-12-20'
 tags:
   - washing machines
@@ -19,14 +24,15 @@ createdAt: '2026-08-26T13:29:22.318Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-washing-machines-buying-guide/washing-machine-laundry-room-cover.jpg
-coverImageAlt: 'Staged laundry-room illustration of a washing machine and laundry basket (not a photo of the actual product)'
-coverImageAltKo: '세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)'
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels'
+coverImageAlt: >-
+  Staged laundry-room illustration of a washing machine and laundry basket (not
+  a photo of the actual product)
+coverImageAltKo: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T04:10:00.000Z'
+updatedAt: '2026-12-20T05:32:25.044Z'
 automationBuffer: true
 ---
-
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for washing-machine care accessories. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The full-size LG, Samsung and Midea washers discussed here were not offered through the AliExpress affiliate API on 20 December 2026 — the API returned only parts and accessories — so this edition links the verified care items and states appliance prices from Korean retail listings rather than inventing washer listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, Korea Energy Agency efficiency filings, and December 2026 retail prices — not on commission rates.
 
 ## In December 2026, 21kg front-loaders fell below 1 million won
@@ -104,7 +110,7 @@ By price alone it is the cheapest machine here, with Powerwash, PowerMix, Deep S
 
 | Your home / laundry habit | Pick | Skip if |
 | --- | --- | --- |
-| Family of 3–4 with frequent duvets and towels | LG Tromm F21VDSKR or Samsung Bespoke AI Grande WF80H21BDW (21kg front-load) | The front door or stairwell is narrower than the cabinet width (~70cm) or the laundry-room door is under 70cm |
+| Family of 3–4 with frequent duvets and towels | LG Tromm F21VDSKR or Samsung Bespoke AI Grande WF80H21BDW (21kg front-load) | The front door or stairwell is narrower than the cabinet width (about 70cm) or the laundry-room door is under 70cm |
 | 1–2 people, mostly cold washes, want speed | Samsung AI Tongbubble 19kg (563,770 won) or Midea Powerwash 15kg (396,500 won) | You need hot-water or steam sanitation for baby clothes and underwear |
 | Wants a front-loader on a budget under 700,000 won | Midea Stormwash 15kg Grade 1 (695,000 won) | You need the major-brand service network and smart-app features |
 | Household of 4+, frequent bedding and curtains | LG Tromm Objet Collection 24kg (1,350,000 won) | You are 1–2 people (overkill) or cannot fit/stack the larger cabinet |
@@ -192,11 +198,11 @@ Possibly. On 20 December 2026, Enuri's lowest price for the LG Tromm F21VDSKR wa
 
 ## Related guides
 
-- [Summer Washing Machines: Humid Laundry, Sports Loads, Vacation Prep, and Quiet AC Apartments](/en/blog/2026-washing-machines-scenario-guide)
-- [Heat Pump vs Vented Dryers: Five Picks for Humid Summer Indoor Laundry](/en/blog/2026-clothes-dryers-buying-guide)
-- [Family of 3–5: Capacity-First Buying Guide for Fridge, Washer, TV, Purifier, Stick Vacuum](/en/blog/2026-family-3-5-home-essentials-buying-guide)
-- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer)
-
+- [Summer Washing Machines: Humid Laundry, Sports Loads, Vacation Prep, and Quiet AC Apartments](/en/blog/2026-washing-machines-scenario-guide) — Summer washing machines by scenario — humid indoor laundry, sports mud loads, vacation pr…
+- [Open-Kitchen Summer: Five Refrigerators for 1–4 Person Homes by Capacity, kWh, and dB](/en/blog/2026-refrigerators-buying-guide) — Five French-door fridges compared by cu ft per household, Energy Star kWh, open-kitchen n…
+- [Family of 3–5: Capacity-First Buying Guide for Fridge, Washer, TV, Purifier, Stick Vacuum](/en/blog/2026-family-3-5-home-essentials-buying-guide) — Capacity-first picks for 3–5 person homes — fridge cu ft, washer drum, TV size, bedroom C…
+- [Heat Pump vs Vented Dryers: Five Picks for Humid Summer Indoor Laundry](/en/blog/2026-clothes-dryers-buying-guide) — Compare heat-pump and vented clothes dryers for humid summer weeks — energy use, capacity…
+- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — Depth, width, and real capacity face-off: COMFEE countertop dishwasher vs. BLACK+DECKER p…
 ## Final verdict
 
 | Model | Buy if | Skip if |

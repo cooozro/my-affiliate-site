@@ -1,6 +1,8 @@
 ---
 title: 'OLED vs QLED, HDMI 2.1, Screen Size, and Smart OS: A TV Room Match Guide'
-description: 'December 2026: LG OLED evo C6 vs Samsung Neo QLED QN90H (Korea QNH80) on measured brightness, HDMI 2.1, viewing distance, smart OS and prices.'
+description: >-
+  December 2026: LG OLED evo C6 vs Samsung Neo QLED QN90H (Korea QNH80) on
+  measured brightness, HDMI 2.1, viewing distance, smart OS and prices.
 date: '2026-12-20'
 tags:
   - OLED vs QLED
@@ -20,14 +22,13 @@ createdAt: '2026-09-08T18:24:58.097Z'
 liveData: false
 coverImage: >-
   /images/posts/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026/oled-tv-living-room-comparison-cover.jpg
-coverImageAlt: 'Staged living-room TV illustration (not a photo of the actual product)'
-coverImageAltKo: '거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)'
-coverImageCredit: 'Photo by HONG SON / Pexels'
+coverImageAlt: Staged living-room TV illustration (not a photo of the actual product)
+coverImageAltKo: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
+coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T04:10:00.000Z'
+updatedAt: '2026-12-20T05:32:25.294Z'
 automationBuffer: true
 ---
-
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for HDMI 2.1 cables, a TV wall mount and a soundbar. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The 65-inch LG and Samsung TVs discussed here were not offered through the AliExpress affiliate API on 20 December 2026, so this edition links the verified accessories and quotes TV prices from Korean and US retail listings rather than inventing listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs and independent reviews — not on commission rates.
 
 ## Why this TV decision got harder in December 2026
@@ -208,11 +209,11 @@ On a 1.6 million-won budget, yes. On 20 December 2026 Coupang listed the LG 65C5
 
 ## Related guides
 
-- [Closed Windows, Bright Rooms: Five TVs for Summer Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide)
-- [1080p vs 1440p on a Budget: Panel Type Decides More Than the Logo](/en/blog/2026-budget-monitors-buying-guide)
-- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide)
-- [School-Break Couch Gaming: Which Console Fits Storage, Exclusives, and 4K Output?](/en/blog/2026-gaming-consoles-scenario-guide)
-
+- [Closed Windows, Bright Rooms: Five TVs for Summer Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide) — Five TVs compared for summer sports glare, HDMI 2.1 gaming, and HDR brightness with AC-on…
+- [Open-Kitchen Summer: Five Refrigerators for 1–4 Person Homes by Capacity, kWh, and dB](/en/blog/2026-refrigerators-buying-guide) — Five French-door fridges compared by cu ft per household, Energy Star kWh, open-kitchen n…
+- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide) — Five USB-C hubs for laptop travel and summer WFH: PD pass-through watts, 4K HDMI, port mi…
+- [School-Break Couch Gaming: Which Console Fits Storage, Exclusives, and 4K Output?](/en/blog/2026-gaming-consoles-scenario-guide) — Scenario picks for summer indoor gaming — SSD storage, platform exclusives, Game Pass vs…
+- [1080p vs 1440p on a Budget: Panel Type Decides More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Five budget monitors compared by panel type, resolution, refresh rate, and ergonomics. Wo…
 ## Final verdict
 
 | If you... | Choose | Skip if... |

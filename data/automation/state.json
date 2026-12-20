@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-20T02:52:13.178Z",
-  "nextPublishAt": "2026-12-20T05:23:45.937Z",
-  "scheduledGapHours": 2.53,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-20T05:32:30.169Z",
+  "nextPublishAt": "2026-12-20T07:56:54.410Z",
+  "scheduledGapHours": 2.41,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-20",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-20",
@@ -367,18 +367,24 @@
         "https://www.aipick.shop/en/blog/2026-gan-charger-65w-100w-guide",
         "https://www.aipick.shop/ko/blog/2026-gan-charger-65w-100w-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-power-banks-anker-737-review",
+      "topic": {
+        "id": "power-banks",
+        "cluster": "accessories"
+      },
+      "at": "2026-12-20T05:32:30.169Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-power-banks-anker-737-review",
+        "https://www.aipick.shop/ko/blog/2026-power-banks-anker-737-review"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "robot-vacuums",
-      "category": "smart-home",
-      "cluster": "floor-care",
-      "taxonomyGroup": "생활가전/청소",
-      "at": "2026-08-14T06:08:02.741Z"
-    },
     {
       "id": "air-purifiers",
       "category": "home-appliances",
@@ -532,6 +538,11 @@
       "id": "usb-c-chargers",
       "cluster": "power-accessories",
       "at": "2026-12-20T02:52:13.190Z"
+    },
+    {
+      "id": "power-banks",
+      "cluster": "accessories",
+      "at": "2026-12-20T05:32:30.176Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-09-09",
@@ -622,34 +633,36 @@
       "at": "2026-08-26T13:20:01.213Z"
     }
   ],
-  "dailyPublishCap": 4,
+  "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-20T02:52:06.680Z",
+    "at": "2026-12-20T05:32:24.729Z",
     "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-20)",
+        "message": "Publish ready but no post went live (8min past slot, KST 2026-12-20)",
         "severity": "warning"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "2 draft(s) have publish gate issues",
+        "message": "7 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
-        "code": "low-draft-buffer",
-        "message": "Draft buffer 2/6",
-        "severity": "info"
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
       },
       {
-        "code": "homepage-featured-mismatch",
-        "message": "Home featured is aipick-editorial-review-tozo-nc9-pro-ldac, expected latest 2026-mechanical-keyboards-keychron-q1-pro-review",
+        "code": "stale-cursor-replenish",
+        "message": "Cursor replenish pending 160min",
         "severity": "warning"
       }
     ],
     "repairs": [
-      "marked-slot-catch-up"
+      "marked-slot-catch-up",
+      "2026-gan-charger-65w-100w-guide/en.md: publishedAt 2026-12-20T11:52:10.000Z → 2026-12-20T02:52:13.178Z",
+      "2026-gan-charger-65w-100w-guide/ko.md: publishedAt 2026-12-20T11:52:10.000Z → 2026-12-20T02:52:13.178Z"
     ]
   }
 }

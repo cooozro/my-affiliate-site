@@ -1,0 +1,38 @@
+{
+  "slug": "2026-power-banks-anker-737-review",
+  "hash": "52c0499e72cff06e72f6a60b3af6387f532fdde0e59635d6eb32fd9689bc4b50",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, well-researched, feature valid affiliate disclosures at the top, maintain exact factual parity, and offer strong E-E-A-T value for 2026 tech consumers.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited topics, deceptive practices, or doorway-style spam. Content is substantive, honest, and policy-safe."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "Provides concrete specs, weights, flight rules (updated for 2025/2026 Korean carriers), prices across multiple regions, and specific comparative models."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear and prominent affiliate disclosures are placed right at the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are carefully qualified with dates, sources (TechRadar, Anker support, airline rules), and measured efficiencies."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions are complete, cover the same structured sections, and match in substance and tone."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-20T05:32:28.857Z"
+}

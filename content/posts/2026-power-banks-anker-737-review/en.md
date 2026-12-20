@@ -1,6 +1,10 @@
 ---
-title: 'Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?'
-description: 'Anker 737 Power Bank (PowerCore 24K) review: 140W output, 86.4Wh carry-on limit, measured efficiency, 2026 flight rules, and newer rivals compared.'
+title: >-
+  Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry
+  Weight?
+description: >-
+  Anker 737 Power Bank (PowerCore 24K) review: 140W output, 86.4Wh carry-on
+  limit, measured efficiency, 2026 flight rules, and newer rivals compared.
 date: '2026-12-20'
 tags:
   - Anker 737 review
@@ -8,30 +12,30 @@ tags:
   - USB-C PD 3.1
   - 140W power bank
   - travel power bank
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: model-deep-dive
 topicId: power-banks
 topicCluster: accessories
 writingProvider: picklebunny
-createdAt: '2026-08-26T12:20:12.633Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-power-banks-anker-737-review/anker-737-powerbank-powercore-24k-product-photo--cover.jpg
 coverImageAlt: >-
-  Anker 737 Power Bank (PowerCore 24K) product-cut illustration for an editorial review (stock photo, not the actual product)
+  Anker 737 Power Bank (PowerCore 24K) product-cut illustration for an editorial
+  review (stock photo, not the actual product)
 coverImageAltKo: 'Anker 737 파워뱅크(PowerCore 24K) 편집부 딥다이브용 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)'
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Egor Komarov / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Egor Komarov / Pexels
 coverImageProvider: pexels
 modelPickId: anker-737
 modelPickBrand: Anker
 modelPickName: 737 PowerBank (PowerCore 24K)
 pressKitGallery: >-
   https://www.google.com/search?q=Anker%20737%20PowerBank%20(PowerCore%2024K)%20press%20kit
-updatedAt: '2026-12-20T03:15:00.000Z'
+updatedAt: '2026-12-20T14:32:28.000Z'
 automationBuffer: true
+publishedAt: '2026-12-20T14:32:28.000Z'
 ---
-
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product order and comparison criteria are based on published specs, flight rules, and independent test data — not on commission rates.
 
 ## Why a 2022 power bank is still on the list in December 2026
@@ -174,16 +178,16 @@ Pass-through works only over USB-C, and the USB-A port does not output while the
 
 ## Related guides
 
-- [Travel-Ready Power Banks: How Wh and PD Wattage Change the Pick](/en/blog/2026-budget-power-banks-guide)
-- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide)
-- [Dorm Heat, Long Lectures: Budget Laptop Specs Students Should Actually Weigh](/en/blog/2026-laptops-buying-guide)
-- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide)
-
+- [Travel-Ready Power Banks: How Wh and PD Wattage Change the Pick](/en/blog/2026-budget-power-banks-guide) — Five budget power banks compared by capacity, USB-C PD, weight, certifications, and retur…
+- [Samsung T9 Portable SSD Review: Is 2,000 MB/s Worth It for Backup?](/en/blog/2026-portable-ssd-samsung-t9-review) — Hands-on look at the Samsung T9 Portable SSD: USB 3.2 Gen 2x2 speeds, TBW endurance, real…
+- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks for summer camping, road trips, and outages — LiFePO4 cycle life, re…
+- [Dorm Heat, Long Lectures: Budget Laptop Specs Students Should Actually Weigh](/en/blog/2026-laptops-buying-guide) — Five budget student laptops on CPU tier, RAM upgrades, display nits, and battery for summ…
+- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide) — Five USB-C hubs for laptop travel and summer WFH: PD pass-through watts, 4K HDMI, port mi…
 ## Final Verdict
 
 | Model | Buy if | Skip if |
 | --- | --- | --- |
-| Anker 737 PowerCore 24K | You carry one 140W PD 3.1 laptop and want it under 100Wh, with a colour display and a one-hour self-recharge | You want to charge in flight, do not need 140W, or find 630g too heavy |
+| Anker 737 Power Core 24K | You carry one 140W PD 3.1 laptop and want it under 100Wh, with a colour display and a one-hour self-recharge | You want to charge in flight, do not need 140W, or find 630g too heavy |
 | Anker Laptop Power Bank 25K 165W (A1695) | You want 90Wh, 595g and built-in cables around 100,000 won | You need a 140W single port (it tops out at 100W per port) |
 | Anker Prime 26K 300W (A110A) | You want a 140W single port with 99.75Wh and 300W total output for around 220,000 won | 600g and a 99.75Wh capacity close to the 100Wh line are too much |
 | Baseus Blade H1 100W | You want a 17.8mm slim, 445g pack for around 79,000 won | You need more than 100W for a 140W laptop |
