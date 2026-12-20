@@ -1,20 +1,20 @@
 ---
 title: >-
-  Compact Footprint Face-Off: Portable AC vs Dehumidifier vs Air Fryer vs Robot
-  Dock
+  Compact footprint face-off: portable AC, dehumidifier, air fryer, rice cooker
+  and robot vacuum dock
 description: >-
-  Small-apartment depth, width, and vent-clearance comparison across portable
-  AC, dehumidifier, air fryer, rice cooker, and robot dock for summer heat.
+  Checked 20 December 2026: five Coupang picks (Orum, Lotte Aluminum, OYEAH,
+  Cuckoo, Homea) and five AliExpress rivals compared on footprint and clearance.
 date: '2026-07-17'
 tags:
   - compact appliances
   - small apartment
   - footprint
-  - summer
+  - space saving
   - head-to-head
 contentProfile: head-to-head
-contentAngle: compact-footprint-appliances
-topicId: meta-compact-footprint-appliances
+contentAngle: compact-footprint-head-to-head
+topicId: meta-compact-footprint-head-to-head
 topicCluster: capacity-tier
 writingMode: benchmark
 toneVariant: question-led
@@ -34,266 +34,238 @@ coverImageProvider: pexels
 coverImageAssetId: '2724749'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:46.436Z'
+updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
----
-## Editorial Overview
-
-> As an independent tech review publication, AI Pick & Report compares **how much floor, counter, and clearance each compact appliance actually claims** — not marketing “space-saving” badges. In heat-season rentals, the decision is rarely one category alone: portable AC hose paths, dehumidifier tanks, air-fryer rear vents, rice-cooker lids, and robot docks compete for the same 25–40 m² footprint.
-
-## Introduction: which compact appliance steals the least usable space?
-
-Does a **10,000 BTU portable AC** leave more daily living space than a **35 DOE pint dehumidifier** — or does the hose kit erase both wins the moment you walk past it? Editorial field checks in summer studios keep showing the same pattern: buyers compare wattage and capacity first, then discover the real conflict is **depth × width × mandatory clearance**, not the headline liter or BTU number.
-
-This head-to-head answers a practical summer question for solo and couple rentals: **when counter depth and closet storage are the limiting factors, which compact category should claim floor or counter first?** We do not crown a single “best appliance.” We compare three footprint strategies with named reference models:
-
-1. **Cooling claim** — Midea MAP10S1TBL portable AC vs Midea MAD50S1QWT dehumidifier  
-2. **Cooking claim** — Cosori Pro LE 5.0-quart air fryer vs Instant Pot Duo Mini 3-quart  
-3. **Cleaning claim** — Roborock Q7 Max+ auto-empty dock vs Shark Stratos hang-and-store stick  
-
-Reference list prices are mid-2026 manufacturer and major-retailer public figures (USD). Always re-check dimensions and clearance diagrams before checkout.
-
+automationBuffer: true
 ---
 
-## How these figures were sourced
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The comparison criteria are the floor or worktop space taken up during use, required clearance, storage method and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
-### How we measure footprint fairly
+## Compact footprint face-off: portable AC, dehumidifier, air fryer, rice cooker and robot vacuum dock
 
-We treat footprint as **occupied rectangle + forced empty zone**, not the box alone:
+The first obstacle when choosing appliances for a studio or small officetel is **floor and worktop space**. A portable air conditioner needs room for its hose and window kit, a dehumidifier needs a path to pull out the tank, an air fryer needs space in front for the drawer, a rice cooker needs headroom for steam, and a robot vacuum needs clearance in front of its charging dock. The word "compact" on a listing does not show any of that.
 
-| Axis | What we measure | Why it matters in a studio |
-| --- | --- | --- |
-| Width × depth | Product base from OEM drawings | Blocks walking lanes and sofa pull-out |
-| Height + lid/hose arc | Max envelope in use | Hits upper cabinets and window kits |
-| Forced clearance | Rear vent, hose radius, dock approach | Marketing “compact” often ignores this |
-| Storage when idle | Closet / wall hook / under-bed | Weekend guests reclaim floor |
+This comparison pits five Coupang category picks checked on 20 December 2026 — Orum mini portable AC, Lotte Aluminum 12L dehumidifier, OYEAH 4.5L air fryer, Cuckoo Marshmallow 2-person rice cooker and Homea robot vacuum Clean Station — against five AliExpress models found the same day (12L ice air cooler, 1000ml mini dehumidifier, 6L air fryer, 1.2L mini rice cooker and ABIR K30 robot vacuum with auto-empty dock), category by category. Exact dimensions (width, depth, height in cm) the listings do not state are left as items to confirm on the product page drawing rather than invented.
 
-Public sources only: manufacturer spec sheets, Energy Guide / DOE labels where applicable, and open reviews. No seller APIs.
+1. **Clearance matters more than the footprint itself.** The real space taken is the body plus exhaust radius, hose bend, drawer travel and dock approach.
+2. **A portable AC takes as much room for its hose and window kit as for the body.** Even a 13 m² (4-pyeong) mini single-outlet model needs window panel and hose clearance.
+3. **A dehumidifier needs a route to move the tank.** Even a 12L unit needs space in front to lift the tank and a path for a continuous drain hose.
+4. **Cooking appliances live or die by front and top clearance.** Leave room for the air fryer drawer and the rice cooker's steam vent.
+5. **A robot vacuum dock permanently occupies one strip of wall.** Decide the approach space and power point in front of the charging dock first.
 
-### Depth vs width vs height
+| Category | Coupang pick (checked price) | AliExpress pick (checked price) | Check first | Smaller footprint |
+| --- | --- | --- | --- | --- |
+| Portable AC | Orum 13 m² mini single (₩178,450) | Ice Air Cooler 12L ($117.60) | Hose and window kit radius | Depends on use and window |
+| Dehumidifier | Lotte Aluminum 12L (₩179,000) | 1000ml mini dehumidifier ($24.11) | Tank lift and drain path | Ali mini for a small bedroom corner |
+| Air fryer | OYEAH 4.5L (₩36,800) | 6L air fryer ($16.84) | Drawer travel and rear exhaust | 4.5L Coupang model |
+| Rice cooker | Cuckoo Marshmallow 2-person (₩52,040) | 1.2L mini rice cooker ($15.43) | Steam clearance above | 1.2L Ali mini |
+| Robot vacuum | Homea Clean Station (₩289,820) | ABIR K30 auto-empty dock ($190.00) | 40 cm+ dock approach | Depends on whether a dock is included |
 
-A dehumidifier that is **narrow but deep** can block a hallway more than a wider, shallower portable AC parked under a window. Height matters when upper cabinets sit at 45–50 cm above the counter — air fryers that need rear exhaust often lose that fight before cooking volume does.
+## 1. Portable AC: Orum 13 m² mini single vs Ice Air Cooler 12L
 
-### Vent clearance rules
+**Coupang: Orum 13 m² (4-pyeong) mini portable air conditioner, single outlet, visit installation — ₩178,450**
 
-Portable AC kits need a **straight hose path** to a window or slider; bends raise noise and cut effective cooling. Air fryers typically want **5–10 cm rear clearance**. Robot docks need approach space in front plus wall outlet access. Editorial standard: if tape on the floor shows less than 40 cm of pass-through remaining, the model is oversized for that layout — regardless of capacity claims.
+![Orum 13 m² mini portable air conditioner (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A==)
 
----
+The listing reads **Orum, 13 m² (4-pyeong), mini portable air conditioner, single outlet, compact, visit installation**. The checked price was ₩178,450 with Rocket Delivery and free shipping badges. It targets a small room of about four pyeong (roughly 13 m²) and states visit installation.
 
-## At-a-glance comparison table
+**Strengths:** A mini portable AC sized for a four-pyeong room at ₩178,450 with visit installation and free shipping.
 
-| Category | Reference model | Approx. list | Core footprint signal | Forced clearance | Best when… |
-| --- | --- | --- | --- | --- | --- |
-| Portable AC | **Midea MAP10S1TBL** | about $379 | Floor rectangle + hose kit | Window kit + hose radius | Window AC banned; short sleep cooling |
-| Dehumidifier | **Midea MAD50S1QWT** | about $249 | Floor tower + tank path | Hose to drain or tank empties | Humidity first; AC already present |
-| Air fryer | **Cosori Pro LE 5.0 qt** | about $120 | Counter depth + drawer travel | 5–10 cm rear exhaust | Hot-snack cooking without oven heat |
-| Rice cooker | **Instant Pot Duo Mini 3 qt** | about $80 | Counter circle + lid swing | Steam vent upward | Daily rice / one-pot without fryer heat |
-| Robot dock | **Roborock Q7 Max+** | about $449 | Mid dock against wall | 40 cm+ approach | Hands-off floors in sealed AC rooms |
-| Stick storage | **Shark Stratos** | about $499 | Wall dock / closet hang | Hook height + wand length | Grab-and-go; no floor dock |
+**Limits:** Cooling efficiency, power draw, hose length and window-kit contents need checking on the product page, and it may be underpowered beyond 13 m².
 
----
+**Best for:** Cooling one studio or small room without a window AC.
 
-## 1. Compact cooling: portable AC hose path vs dehumidifier tank
+<p><a href="https://link.coupang.com/a/jDxoVXubf2" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Orum mini portable AC on Coupang →</strong></a></p>
 
-**Question this section answers:** If the room already feels sticky under closed-window AC, should the next floor claim go to a portable AC or a dehumidifier?
+**AliExpress: Ice Air Cooler 12L Portable Air Conditioner with Remote Control — $117.60**
 
-### Midea MAP10S1TBL (10,000 BTU single-hose portable)
+![Ice Air Cooler 12L portable air cooler (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sffee6700c72344f1b9ec6f8ae388ff91H.png)
 
-**Strengths:** No permanent window bracket like a sash AC; moves between rooms; listed for rooms that cannot install a window unit. Single-hose kits install faster than dual-hose towers for many renters.
+The listing title reads **Ice Air Cooler, 12L, Portable Air Conditioner, with Remote Control**. It showed 88 recent orders at $117.60 (discount 0%). It is a remote-controlled portable cooler with a 12L water tank — an evaporative air cooler, not a compressor air conditioner.
 
-**Weaknesses:** Single-hose designs pull makeup air and can lose efficiency if the exhaust seal is loose; the hose and window panel permanently tax one window; floor rectangle plus hose radius often exceeds the chassis alone.
+**Strengths:** 88 orders, a remote and a 12L tank in a portable cooler for $117.60.
 
-**Editorial read:** At about $379 and 10,000 BTU, the MAP10S1TBL buys **short-window sleep cooling** without landlord sash work, but three-summer ownership still carries higher kWh than a properly sealed window unit — and the hose permanently spends **one walk-lane corner**.
+**Limits:** Without a compressor, cooling feels weak on humid days; plug, voltage and local support need confirming.
 
-**A limitation listed in official docs:** On open studios over about 18–20 m² run all day, a loose exhaust kit can reintroduce hot outdoor air so the compressor runs longer than the BTU label implies.
+<p><a href="https://s.click.aliexpress.com/e/_c40Qyo3j" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
-**Analysis takeaway:** Choose portable AC when **temperature drop** is the bottleneck and window AC is forbidden — not when the only complaint is clammy bedding with a working AC already in place.
+**Winner:** For true compressor cooling with visit installation, the **Orum (₩178,450)**; for a cheap backup evaporative cooler with a water tank, the **Ice Air Cooler ($117.60)**.
 
-### Midea MAD50S1QWT (35 DOE pint dehumidifier)
+## 2. Dehumidifier: Lotte Aluminum 12L vs 1000ml mini dehumidifier
 
-**Strengths:** 35 DOE pint class for humid studios and basements; app RH targets and low-fan curves; hose continuous drain option; quieter low-speed class (about 46 dB in public listings) than many 50-pint marketing twins.
+**Coupang: Lotte Aluminum dehumidifier 12L — ₩179,000**
 
-**Weaknesses:** Does not replace AC cooling; tank empties or drain hose still claim a path to a sink; compressor heat adds a small room load.
+![Lotte Aluminum dehumidifier 12L (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/A5g0xp378qQUPHkeA7dRctvQ2EMgsBdlA_eSLf7bEA-E14hPw9frg_n5E7hRtpAunMBsuvx6bOBcqjbHQHsRCwCOehdWKA11OzG9WhGIfaxUGqGYFgGWNWaloWSqRK7AeE_trVaEUJURV2twtbbIxyVPtLsHjq-APHty1L4hopEo6kfRpkA6kRSHLsxI6j5ScwBiwbHvppj9NnCIcVmq49xxkQwotak65dYPyOw6M5F9CVUwe0IYolryChrkfwxznX5lil5gCiPGVTJLT8YnnTzAXRtPTfztQMkBODkTnlXcBIYxeHFxvrntOCflxxJPJjjuvylsbFB1OGrQMHzvcVIqfAMlZ8NAP2KustTSMDwlnj_YzyFtlPu2BJeACkilr2jIFvE9Iyuo-fFdndEgC_TvwImEMH0-5M942xAIEPNji9puWwUsMAdrbG2ILl2M8YzrCpnx6xKUO6cCrb4XiAzHzaiLy4sfbhoqN1-ydaknjp3e893ANjIs-DByRz34YW0q-EmP5WQxYqK7apL3oelL)
 
-**Editorial read:** At about $249, the MAD50S1QWT often wins **three-year summer comfort per dollar** when an AC already cools the room but RH stays above about 55% — tank volume (about 7.6 L) means fewer mid-day empties than compact 20-pint units if continuous drain is unavailable.
+The listing reads **Lotte Aluminum, dehumidifier, 12L**. The checked price was ₩179,000 with a Rocket Delivery badge. The 12L figure marks a dehumidifier for focused drying of one bedroom or living room; check on the product page whether 12L is daily extraction or tank capacity.
 
-**A limitation listed in official docs:** Without a lower drain point, gravity hose setups back up; relying on the tank alone during school-break laundry days forces 2–3 empties that owners forget until the unit shuts off.
+**Strengths:** A 12L-branded dehumidifier at ₩179,000 with Rocket Delivery, a relatively low entry price for a brand unit.
 
-**Analysis takeaway:** Prefer the dehumidifier when **moisture**, not absolute temperature, is what makes the studio feel unlivable with windows closed.
+**Limits:** Body size and tank-lift space are needed, and power draw, noise and continuous-drain support need checking on the product page.
 
-### Compact cooling sub-verdict
+**Best for:** Tackling rainy-season humidity in a studio or bedroom properly.
 
-| Need | Winner | Why |
-| --- | --- | --- |
-| No window AC allowed | **MAP10S1TBL** | Hose path is the cost of cooling |
-| AC present, muggy nights | **MAD50S1QWT** | Smaller daily friction than a second cooling chassis |
-| Narrow hallway only | **MAD50S1QWT** | Avoids long hose radius across the walk lane |
+<p><a href="https://link.coupang.com/a/jDxoV3ccE0" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Lotte Aluminum 12L dehumidifier on Coupang →</strong></a></p>
 
----
+**AliExpress: 1000ml portable mini dehumidifier — $24.11**
 
-## 2. Compact cooking: air fryer basket liters vs rice cooker pot diameter
+![1000ml portable mini dehumidifier (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
 
-**Question this section answers:** On a 50–60 cm deep counter shared with a kettle, which heat appliance deserves the permanent spot?
+The listing title reads **1pc 1000ml Portable Dehumidifier for Home Office and RV, Eliminate Damp Mold and Moisture**. It showed 1,226 recent orders, with a listed original price of $73.08 discounted 67% to $24.11. It is a small portable unit with a 1,000ml tank.
 
-### Cosori Pro LE (5.0-quart basket class)
+**Strengths:** Over 1,226 orders at $24.11 make this an easy way to try a mini dehumidifier in a closet, bathroom or beside a desk.
 
-**Strengths:** Basket volume suited to 1–2 person frozen snacks and small proteins without firing a full oven; typically lower ambient kitchen heat than long oven preheats in sealed AC apartments.
+**Limits:** A 1L tank fills quickly on damp days and cannot dry a whole bedroom; check power, plug and certification.
 
-**Weaknesses:** Rear exhaust needs clearance under cabinets; drawer travel often pushes total depth past 40 cm in use; nonstick baskets need gentle cleaning cycles that claim sink time.
+<p><a href="https://s.click.aliexpress.com/e/_c36CWTlF" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
-**Editorial read:** A about 5.0 qt Cosori class unit at about $120 reduces **oven preheat heat load** on July evenings, but three-year ownership still includes basket coating wear — and the rear vent rule means you cannot shove it flush under upper cabinets without cooking-performance risk.
+**Winner:** For a whole bedroom or living room, the **Lotte Aluminum 12L (₩179,000)**; for a closet, bathroom or desk corner, the **1000ml mini dehumidifier ($24.11)**.
 
-**A limitation listed in official docs:** “4–6 serving” marketing without published inner dimensions leads buyers to overcrowd the basket, extending cook time and spilling grease onto the same cramped counter.
+## 3. Air fryer: OYEAH 4.5L vs 6L air fryer
 
-**Analysis takeaway:** Keep the air fryer on the counter if **crispy reheat and snack volume** beat daily rice volume in your week.
+**Coupang: OYEAH low-noise air fryer 4.5L, AF-4501 — ₩36,800**
 
-### Instant Pot Duo Mini (3-quart)
+![OYEAH low-noise air fryer 4.5L (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/XEtAVcrPXdEEr8GGXFlLyd2V8kU-BhrkfdNqL3WRs0-ji96gdAGjsivtAqPBKJx6YzwSPSYSK_juSbTayBa7l6BJqdNDkUMPXB6kbPY1g5tzLLSykDyP-AvXi0Dmw4ZRtsbkWuCv7HsZxPsGmViifiUVBqxfposYzHqZsoP2KZayF-8EtmiMULBNbb9WGQtxu8fbU_NoNGV6IfDmQbA7iXO4zXgXRa0M0YlInW1oaEeI4DV8mVQ3AonsFLPo4SQtF3Tsr__rxDs1npMdkQyivD7JvtncTF7ChDAmLjyYrWshnYWSrJMllyz0__MiX6G0hPBX3kQkJ3r_Ij_k34NJF3xSEU3KwwvAwSaelx-PXJc9Fj37ODAydD1Bsg-WmpPE0aqQhGNaucHqmrBiFT_8oIhobnX_VJH-9GKh38BUE7Hn8UL88PCJfMwtx3fG7CIUU19a96lRt44jm_49vyqiP6MCEfEnh81GDenDP8EK1gzUolJ2SIp2cONgcYBa2OV8r3vp5n17oI-tCqiCyRAigqESvtWkPGro7NDM_blzRPhacn8L8uZ8uq1zOZo97oINtWlnPVRx6fQBJsgrdSx5jrkCfZm-SBJBOVegx58wHQ==)
 
-**Strengths:** Smaller footprint than 6–8 quart multi-cookers; rice, beans, and one-pots without a separate large cooker; lid stores more compactly than a wide air-fryer drawer when nested carefully.
+The listing reads **OYEAH, low-noise air fryer, 4.5L, home use, AF-4501, instant heating, easy clean**. The checked price was ₩36,800 with a Rocket Delivery badge. The 4.5L basket fits a one- or two-person household cooking snacks or a small piece of protein.
 
-**Weaknesses:** Not a crisp-fry replacement; steam vent needs upward clearance; 3-quart capacity frustrates batch meal prep for guests.
+**Strengths:** A 4.5L air fryer at ₩36,800 with Rocket Delivery, stating low noise, instant heating and easy cleaning.
 
-**Editorial read:** At about $80, Duo Mini wins **counter-circle efficiency** for daily grains and stews, keeping peak circuit load lower than simultaneous air fryer + toaster oven runs — useful on shared rental breakers beside a portable AC.
+**Limits:** Opening the drawer needs significant depth in front of the body, and rear exhaust space and exact dimensions need checking on the product page.
 
-**A limitation listed in official docs:** Steam directed under upper cabinets can stain finishes over a humid summer if the unit sits too far back under a shelf.
+**Best for:** A one- or two-person household cooking snacks often on a narrow worktop.
 
-**Analysis takeaway:** Prefer the mini multi-cooker when **rice and wet cooking** dominate and you already have a toaster oven or shared building oven for browning.
+<p><a href="https://link.coupang.com/a/jDxoV75bmm" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the OYEAH 4.5L air fryer on Coupang →</strong></a></p>
 
-### Compact cooking sub-verdict
+**AliExpress: 6L air fryer with touch screen — $16.84**
 
-| Need | Winner | Why |
-| --- | --- | --- |
-| School-break snacks, less oven heat | **Cosori 5.0 qt class** | Basket liters map to snack trays |
-| Daily rice / one-pot | **Duo Mini 3 qt** | Smaller idle footprint |
-| Both needed | Alternate storage | Park one in a cabinet; rotate by week |
+![6L air fryer with touch screen (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S14d336aebddb428a81840a907af03007H.jpg)
 
----
+The listing title reads **6L Air fryer, Multi-functional intelligent touch screen oven, Large capacity**. It showed 5 recent orders, with a listed original price of $28.07 discounted 40% to $16.84. It is a 6L air fryer with a touch screen.
 
-## 3. Compact cleaning: robot dock depth vs storage when not in use
+**Strengths:** A 6L touch-screen air fryer for $16.84, a lot of capacity for the price.
 
-**Question this section answers:** Should floor dust automation permanently occupy a wall — or should cleaning gear hang until needed?
+**Limits:** Only 5 orders, and a 6L body is larger than 4.5L, which can overwhelm a narrow worktop; plug and certification need checking.
 
-### Roborock Q7 Max+ (auto-empty dock)
+<p><a href="https://s.click.aliexpress.com/e/_c4MGr9ZT" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
-**Strengths:** LiDAR mapping suited to studio furniture; auto-empty bags stretch emptying intervals; mid-size dock is smaller than premium omni wash stations.
+**Winner:** For a narrow worktop and Rocket Delivery, the **OYEAH 4.5L (₩36,800)**; for more capacity at a low price, the **6L air fryer ($16.84)**.
 
-**Weaknesses:** Dock still needs wall power and ≥40 cm approach; bags and filters add annual consumables; thresholds and bathroom lips still trap robots.
+## 4. Mini rice cooker: Cuckoo Marshmallow 2-person vs 1.2L mini rice cooker
 
-**Editorial read:** At about $449 plus about $40–60/year bags and filters, Q7 Max+ can beat **daily stick time** over three years in sealed AC studios — but only if the dock does not erase the only remaining wall for a dehumidifier or AC hose.
+**Coupang: Cuckoo Marshmallow rice cooker 2-person — ₩52,040**
 
-**A limitation listed in official docs:** Placing the dock beside a bed in a one-wall studio often fails when the robot cannot approach without hitting nightstands — tape the dock outline before purchase.
+![Cuckoo Marshmallow rice cooker 2-person (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/_uaZbpe-Ax2wDA1c_pQucUof6kwEkR3JoMVnrJU3rFg66NmcNqt8kk-WuTeR-TDa1kgsfUD845twbvCrKmezpyuL20ucGfrquSlvci_Iff9tnn-6aUdf8cic_fTVmoVIGzPcq_VHS9uzf0aToks5hnAoZVJV4m6wpVEnS4GlODzqqq5Sg-mDVdAvHs0luw-AcIMSElUzp6EkLOgONS8cTzubiTBMIBkU1Ffq57zQEipijMi0OmGpb6SUy15zVXHvk3ZnxmSyNSGKEOk9-iIWFhzKOT37lokyNvAzjECqvvmq0p2mKXbPCCN3NOcy6VwBSqF_2dRP51ZawIGTTf-nQHvtA-5VnI6rLwS_PCIyW-CKYnrmJ-ujlrYK1q-xAtotwZkPU-L_GcioJIl5ekY1gd1Zo3daxcuJLrkg-0wsQa5TnSURNDKjv6Q0rlESjjDrWqdAQT1fA7sE9wjNgtNBD-YT74uU33irmOrGEAftu7J6dPAZdAQicwVgIkZCZnvXhDWtc0hypoeKVsWu63jfl0buOA==)
 
-**Analysis takeaway:** Buy the dock when **daily floor maintenance** is the pain and you still have a free wall that is not also the AC hose corner.
+The listing reads **Cuckoo, Marshmallow rice cooker, 2-person**. The checked price was ₩52,040 with a Rocket Delivery badge. It is a small cooker sized for one or two people, bringing a brand-name rice cooker into the ₩50,000 range.
 
-### Shark Stratos (hang-and-store cordless stick)
+**Strengths:** A Cuckoo 2-person rice cooker at ₩52,040 with Rocket Delivery, sized for a small daily portion.
 
-**Strengths:** Wall dock or closet hang returns floor to living space when idle; Eco runtime claims (about 60 minutes class) cover pre-trip resets; no permanent robot exclusion zones.
+**Limits:** Detailed specs such as IH, pressure or keep-warm performance, plus exact dimensions, need checking on the product page.
 
-**Weaknesses:** Manual sessions remain; about 3.4 kg body fatigue on stairs; no set-and-forget mapping.
+**Best for:** A one- or two-person household cooking a small amount of rice daily while avoiding pressure-cooker upkeep.
 
-**Editorial read:** At about $499, Stratos looks expensive next to budget sticks, but **zero floor dock** preserves the same square meters your portable AC and dehumidifier already tax — three-year TCO favors Stratos when you clean in short bursts rather than daily automation.
+<p><a href="https://link.coupang.com/a/jDxoWdyIuW" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Cuckoo Marshmallow 2-person cooker on Coupang →</strong></a></p>
 
-**A limitation listed in official docs:** Closet hooks that are too low leave the wand blocking hanging clothes; measure wand length against closet depth before assuming “storage is free.”
+**AliExpress: 1.2L mini electric rice cooker (1–2 people) — $15.43**
 
-**Analysis takeaway:** Prefer hang-and-store when **floor rectangles are already full** with cooling and moisture gear.
+![1.2L mini electric rice cooker (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S4e4c2efbf3db48f68d93efcb57e511b9W.jpeg)
 
-### Compact cleaning sub-verdict
+The listing title reads **Mini Rice Cooker, Automatic Household Kitchen Electric Cooking Machine, 1-2 People, Food Warmer, Steamer, 1.2L**. It showed 282 recent orders, with a listed original price of $32.14 discounted 52% to $15.43. It is a 1.2L mini electric rice cooker for one or two people.
 
-| Need | Winner | Why |
-| --- | --- | --- |
-| Hands-off daily dust | **Q7 Max+** | Dock pays for itself in time |
-| Floor already crowded | **Shark Stratos** | Storage leaves walking lanes |
-| Pet hair + humidity mopping | Consider omni docks carefully | Omni stations are the largest footprints |
+**Strengths:** A 1.2L mini rice cooker at $15.43 with 282 orders behind it.
 
----
+**Limits:** No heating or control method is stated, overseas support, plug and certification are on you, and keep-warm and steaming performance need checking on the product page.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3Y8aCPx" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
+
+**Winner:** For brand, Rocket Delivery and Korean power, **Cuckoo Marshmallow 2-person (₩52,040)**; for the cheapest mini cooker, the **1.2L mini rice cooker ($15.43)**.
+
+## 5. Robot vacuum: Homea Clean Station vs ABIR K30 auto-empty dock
+
+**Coupang: Homea robot vacuum with smart mop cleaning, auto-charging Clean Station — ₩289,820**
+
+![Homea robot vacuum Clean Station (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/M7Fhs09R2NQ9_50EM7CZgUViRa9neqqh28kefwIFyO5tSiLMj7Y9pVaEC4UfO4dG4AGT_gdnZbxd_umyw2YljlKkvBTsOL278pI7LIOJvn6GE_-w7HWNMLXJSUU4U4dk4LbX5vITEafqWDaz83o-fsPC8mV6jGPMayXxscTnxlpZPIh6b3S3LRF_GVh9d90tYwrXGFFhzGTKlgaRCvASCg4bkijGSGIa-j_15PUlArip4Q-mAisfHtD7aYiKAKuNkzRWqUpnREhQJ-3aaGGwgmZbleePdhhdLU8ZojlOp5pEduHIeaTZxtnIjqbN7I7KooD2V_HdbyFCVLlkvt_E_xkpyxxtSzPY7lsaHljAvgIfvz94eEIYWT3RJahu8NZ13w309OVV8_AADfc4-hAMULcQOK-maD6gH8e8mncQPwUxj6WiDdp-cLrwhQl7hVjKlsaMEoTWl3JPj9eosNcGYl7CvdVFI_t9wpIyMLBCMLctSul6BA0_2Nj3Davb6Z35Weih4GTip_FzzNIFR1taVLbbF6-BeP2l7Q==)
+
+The listing reads **Homea, robot vacuum, smart mop cleaning, strong suction, auto-charging, white, Clean Station**. The checked price was ₩289,820 with a Rocket Delivery badge. It lists a mop-capable robot vacuum together with an auto-charging dock (Clean Station).
+
+**Strengths:** A mop-capable robot vacuum and auto-charging dock for ₩289,820 with Rocket Delivery.
+
+**Limits:** Whether it has automatic dust emptying, the dock size, tank or mop washing method and dock approach clearance need checking on the product page.
+
+**Best for:** Automating daily floor cleaning in a small home.
+
+<p><a href="https://link.coupang.com/a/jDxoWhDHuC" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Homea Clean Station robot vacuum on Coupang →</strong></a></p>
+
+**AliExpress: ABIR K30 robot vacuum (auto-empty dock, 6500PA) — $190.00**
+
+![ABIR K30 robot vacuum (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Se2edfbb87038442dbaea8fdf9f389091O.jpg)
+
+The listing title reads **Robot Vacuum Cleaner ABIR K30 with Auto-empty Dock, 6500PA Suction, Multi-Floor Maping, Customized Wet Dry Room Cleaning**. It showed 71 recent orders, with a listed original price of $950.00 discounted 80% to $190.00. It is a mop-capable robot vacuum that states an auto-empty dock and 6500PA suction.
+
+**Strengths:** An auto-empty dock, 6500PA and wet/dry cleaning stated for $190.00.
+
+**Limits:** Only 71 orders, plus overseas support, plug and certification to consider, and you need to confirm on the product page that the dock is powered dust emptying and how big it is.
+
+<p><a href="https://s.click.aliexpress.com/e/_c2ysEy2p" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
+
+**Winner:** For local support and Rocket Delivery, the **Homea Clean Station (₩289,820)**; for an auto-empty dock at a lower price, the **ABIR K30 ($190.00)**.
 
 ## Scenario winners
 
-| Scenario | Winner | Why |
+| Daily situation | Winner | Why |
 | --- | --- | --- |
-| Landlord bans window AC; need sleep cooling | **Midea MAP10S1TBL** | Hose is the unavoidable footprint tax |
-| Working AC but muggy closed-window nights | **Midea MAD50S1QWT** | Moisture first; smaller walk-lane conflict than a second AC |
-| Counter only fits one heat appliance | **Instant Pot Duo Mini** or **Cosori** by diet | Match liters to weekly menus, not both permanently |
-| Free wall + hate emptying bins | **Roborock Q7 Max+** | Mid dock beats omni size for studios |
-| Hose + dehumidifier already own the walls | **Shark Stratos** | Hang storage; no third floor rectangle |
-| Guests every weekend | Prioritize **idle storage** | Park fryer/cooker; keep cooling/moisture on floor |
+| Cooling a four-pyeong studio bedroom | Orum mini portable AC (₩178,450) | Compressor cooling, visit installation, small-room size |
+| Rainy-season bedroom dehumidifying | Lotte Aluminum 12L (₩179,000) | A full dehumidifier rated at 12L |
+| Closet or bathroom mini dehumidifying | 1000ml mini dehumidifier ($24.11) | Small footprint and low $24.11 |
+| Snacks for one or two on a narrow worktop | OYEAH 4.5L air fryer (₩36,800) | Small 4.5L basket and Rocket Delivery |
+| A small daily pot of rice | Cuckoo Marshmallow 2-person (₩52,040) | Brand 2-person cooker in the ₩50,000s |
+| Daily cleaning with an auto-empty dock | ABIR K30 ($190.00) | Auto-empty dock and 6500PA stated |
+| Floor care with local support | Homea Clean Station (₩289,820) | Rocket Delivery, local support, mop-capable |
 
----
+## Frequently asked questions
 
-## FAQ
+### Is the space a portable AC takes just the body footprint?
 
-### If sleep cooling already runs eight hours, do I still add a 35-pint dehumidifier — or am I just stacking compressor heat?
+No. On top of the footprint you need **hose bend room and a window panel spot**. Even the Orum 13 m² mini model needs a window for the kit and space to bend the hose, so check the exact dimensions on the product page drawing.
 
-Often you still add the dehumidifier when RH stays sticky above about 55% with windows shut. Place units so exhaust and compressor faces are not 2 m apart. The dehumidifier removes moisture the AC cannot; it does not replace cooling. On older rental breakers, stagger starts — a kettle or air fryer kicking on with both compressors can trip the circuit.
+### How do a 12L dehumidifier and a 1000ml mini dehumidifier differ in use?
 
-### Under a 45 cm cabinet overhang, how far back can a 5-quart air fryer sit before the rear exhaust fails?
+The 12L unit dries one bedroom or living room properly; the 1000ml mini goes in a closet, bathroom or beside a desk. Tank-emptying frequency and noise also differ, so choose by how many times a day you can empty the tank.
 
-Most basket units need about **5–10 cm** behind the chassis. Flush placement under that overhang is a common failure: paint discoloration, thermal cutouts, weaker crisping. Measure drawer-open depth too — in-use depth often exceeds the brochure base, so the “compact” claim evaporates the moment the basket slides out.
+### For a narrow kitchen, is the 4.5L or 6L air fryer a better fit?
 
-### When the only free wall already hosts an AC hose kit, is a Q7-class auto-empty dock still worth the floor rectangle?
+The smaller 4.5L (OYEAH) wins on body size and drawer travel. The 6L (Ali) gives more capacity for the price but takes a bigger body, so you need front and rear room on the worktop. Both need rear exhaust clearance.
 
-Usually no. Docks permanently spend a walking-lane corner; sticks reclaim floor when hung. Omni wash stations are larger still. If that wall is already reserved for a hose or dehumidifier drain, hang-and-store gear (Stratos-class) preserves circulation better than forcing a mid dock beside the bed.
+### How much space should I leave in front of a robot vacuum dock?
 
-### Why can’t I treat air-fryer basket liters and dehumidifier DOE pints as one “capacity” score?
+The robot needs room to enter and leave the dock; **about 40 cm or more** of approach clearance is generally recommended. Check the dock size and power-cord position on the product page and compare with dockless charging models in a tight home.
 
-Because they measure different physics. Basket liters describe cooking volume; DOE pints describe lab moisture removal. Score each metric inside its category, then cross-compare only the **occupied rectangles** (width × depth × clearance). That geometry check is the entire point of this footprint guide.
+### What should I confirm for AliExpress items on Korean power and certification?
 
-### Before checkout, what single tape measurement predicts regret better than BTU or pint labels?
-
-Tape the **walking lane** left after the unit plus its forced clearance. If less than roughly 40 cm remains to the bathroom or exit, downsize the category — or choose hang/cabinet storage — instead of adding another floor tower. Capacity numbers only matter after that lane clears.
-
----
+Check on the product page for 220V support, plug shape, KC certification or equivalent, and whether grounding is needed. For products with compressors or heaters (cooler, air fryer, rice cooker), also check power draw and residual-current protection.
 
 ## Related guides
 
-- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
-- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — Depth, width, and real capacity face-off: COMFEE countertop dishwasher vs. BLACK+DECKER p…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — choosing compact appliances by life scenario.
+- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — a two-appliance face-off for small homes.
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — how to pick dehumidifier capacity.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — planning studio appliances in one pass.
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — robot vacuum docks and scenario picks.
+
 ## Final Verdict
 
-Compact summer living is a **geometry problem first** and a capacity problem second. Editorial standard: measure the rectangle you are willing to lose for three months of heat season, then assign it to the category that removes the biggest daily friction — temperature, humidity, cooking heat, or floor dust — not the loudest marketing badge.
-
-### Who should buy which footprint first
-
-| Situation | First footprint claim |
-| --- | --- |
-| No window AC; sleep is miserable | **Portable AC (MAP10S1TBL class)** |
-| AC works; bedding and closets stay damp | **Dehumidifier (MAD50S1QWT class)** |
-| Oven heat wrecks sealed-room comfort | **Air fryer (Cosori 5 qt class)** |
-| Daily rice, limited counter | **Mini multi-cooker (Duo Mini 3 qt)** |
-| Free wall; hate daily sweeping | **Robot dock (Q7 Max+ class)** |
-| Walls already taken | **Stick hang storage (Stratos class)** |
-
-### Who should skip
-
-| Skip | If… |
-| --- | --- |
-| Second cooling tower | Dehumidifier would fix muggy feel with less hose drama |
-| Omni robot station | Studio has only one free wall already reserved for AC hose |
-| 8-quart cooker + 5.8 qt fryer both permanent | Counter depth under 55 cm — rotate storage instead |
-| Any “compact” claim without a clearance diagram | You cannot tape a 40 cm walk lane after install |
-
-**On a cost-effectiveness basis**, most heat-season studios should fund **moisture or cooling** before another counter gadget, then choose **hang storage over a third floor dock** when walking lanes are already thin. Capacity numbers only matter after the footprint math clears.
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Orum 13 m² mini portable AC (₩178,450) | Cooling one four-pyeong studio room properly | The room is larger or there is no window or hose space |
+| Lotte Aluminum 12L dehumidifier (₩179,000) | Tackling rainy-season humidity in a bedroom or living room | There is no room to move the tank or you have not checked noise |
+| OYEAH 4.5L air fryer (₩36,800) | Cooking one- or two-person snacks on a narrow worktop | You have not counted drawer travel and rear exhaust space |
+| Cuckoo Marshmallow 2-person (₩52,040) | A one- or two-person household wanting a brand mini cooker | You have not checked IH, pressure or other detailed specs |
+| Homea robot vacuum Clean Station (₩289,820) | You prioritise local support and Rocket Delivery | You have not checked auto-empty and dock size |
+| Ice Air Cooler 12L ($117.60) | You want a cheap backup cooler | You expect compressor air-conditioning power |
+| 1000ml mini dehumidifier ($24.11) | Dehumidifying a closet or bathroom corner | You expect whole-bedroom drying or have not checked voltage and certification |
+| 6L air fryer ($16.84) | You want more capacity at a low price | The worktop is narrow or low order counts are a concern |
+| 1.2L mini rice cooker ($15.43) | You need the cheapest mini rice cooker | You want brand service and a Korean warranty |
+| ABIR K30 ($190.00) | You want an auto-empty dock at a low price | You cannot accept overseas support or have no dock space |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+Compare compact appliances in the order **real occupied space (body plus clearance) → daily frequency of use → local support and power → price**. For a studio's first cooling, the Orum (₩178,450); for rainy-season dehumidifying, the Lotte Aluminum 12L (₩179,000); for snacks, the OYEAH 4.5L (₩36,800); for rice, the Cuckoo Marshmallow 2-person (₩52,040); for floor care, the Homea (₩289,820) or ABIR K30 ($190.00).
