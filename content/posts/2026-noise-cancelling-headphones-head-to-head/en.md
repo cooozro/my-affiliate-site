@@ -1,20 +1,18 @@
 ---
-title: 'Summer Travel ANC: Sony WH-CH720N vs Soundcore Q45 vs JBL Tune 770NC'
-description: >-
-  Three budget over-ear ANC headphones compared on cancellation depth, LDAC
-  codec support, weight, and comfort for long flights and hot-season commutes.
+title: 'Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3'
+description: 'Coupang and AliExpress picks checked 20 December 2026: Sony WH-CH720N, Soundcore Q45, JBL Tune 770NC, WH-1000XM5, and QCY H3 compared on ANC and price.'
 date: '2026-07-03'
 tags:
   - noise cancelling headphones
   - travel audio
-  - summer
   - ANC
-  - budget audio
+  - value audio
+  - headphones
 contentProfile: head-to-head
 topicId: noise-cancelling-headphones
 draft: false
 noindex: false
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-noise-cancelling-headphones-head-to-head/noise-cancelling-headphones-travel-audio-cover.jpg
 coverImageAlt: Over-ear noise-cancelling headphones on a travel carry-on bag
@@ -29,185 +27,158 @@ coverImageProvider: pexels
 coverImageAssetId: 610945
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/610945/pexels-photo-610945.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-08-26T14:14:08.709Z'
+updatedAt: '2026-12-20T11:11:37.000Z'
 publishedAt: '2026-07-03T07:10:50.785Z'
+automationBuffer: true
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on comfort on long trips, ANC claims, battery hours, and price tier — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we compare budget over-ear ANC headphones using public manufacturer specs, listed retail prices, and open reviews. For summer travel, **ANC depth at engine and HVAC frequencies plus all-day clamp force** matter more than marketing claims about “studio” sound.
+## Long-trip ANC headphones split into four price tiers
 
-## Introduction: why these three models for summer travel
+Noise-cancelling headphones are a category where price changes what you feel. Looking only at Coupang on 20 December 2026, the gaps run wide: the ₩90,000s (Soundcore Q45), the ₩130,000s (Sony WH-CH720N), the ₩240,000s (JBL Tune 770NC), and the ₩370,000s (Sony WH-1000XM5). On AliExpress, 43–45dB ANC claims from QCY, Baseus, and Choice sell in the ₩30,000–40,000 range with ratings above 96% and more than 3,000 orders.
 
-On a return-flight public listings and manufacturer spec sheets, three hours of engine rumble made earbuds insufficient — **over-ears were the practical swap**. When vacation flights and heat-season commutes overlap in {{today}}, the practical question is rarely “ANC yes or no”—it is which budget model cuts low-frequency rumble without crushing your temples in humid weather.
+This guide compares **getting by with cheap ANC** against **buying one tier higher below list price**. Spec figures are taken from the listing titles (battery hours, dB, Bluetooth version); we did not invent numbers missing from the title.
 
-Heat and sealed-cabin weeks stretch subway HVAC hum, café AC hiss, and aircraft ventilation. Brand marketing leads with “studio sound” while burying weight, fold, codec, and multipoint. Buy on logo alone and you get mismatches like LDAC on Android copy paired with an iPhone. **Value** is cancellation and comfort on *your* trip—not driver-size ads.
+| Model | Coupang price | Listing title claim | Best for |
+| --- | --- | --- | --- |
+| Anker Soundcore Space Q45 | ₩93,900 | ANC, Bluetooth 5.3 | Entry ANC under ₩100,000 |
+| Sony WH-CH720N | ₩130,660 | Noise cancelling, 50 hours, multi-terminal | Light comfort and battery |
+| JBL Tune 770NC | ₩248,110 | Tune 770NC noise cancelling | Brand-name mid-tier ANC |
+| Sony WH-1000XM5 | ₩375,690 | Noise cancelling, 40 hours, platinum silver | Long-trip primary ANC |
 
-This head-to-head compares **Sony WH-CH720N, Anker Soundcore Space Q45, and JBL Tune 770NC** under roughly $170 on **cancellation depth, Bluetooth codec, weight, foldability, and multipoint**. Prices use listed USD MSRP at ~{{usd_krw_rate}} KRW per dollar (reference: ~{{krw:29.99}} accessory tier). Summer discounts are common; body MSRPs stay **pre-discount** for long-term comparison.
+## 1. Anker Soundcore Space Q45 — ₩93,900
 
----
+![Anker Soundcore Space Q45 ANC Bluetooth headphones (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/wK_rcaZ7sxifmNn7wCgIkYX4Anrq2RYH4BFpUlkX0LJ_JF1c36oe-Qexi_GS8dao5Z13aWEDb83apMb8k0yCrlX1mu1BcTXbZ5SgZ3ylBQn_3qRRj2cCHfBl3TdDMQERl2PaupgyW7lpYXS1zd4odpJht-7CfXUkDJkuwuj4GX-uKz8yom0DEl_ITywbI1L-jG_KGegZPcdz0Zzo6ixTPrk1QSBsJ6i6IbwfwUzCXlJnWlEjrNYjuPTQxJWr_Xos4eccYa9KLYTlo10CHDArG7XnvLPkL2iSmsdmpKMS0ESKT0dTRsnQVlqMp6pZzkgZknw6UcjcMytv3bVfY99cgx-jwAFUVWSDaXsoliA7MwQXNTgnI5NWbM34wi2F-j1iUyMu5bKuRaASkSO1ILmJHmZC2Rlo0RV3BtI4nrMhsUBTQeVXQ8AlrC5qkoCpnz1iKq75UXDQ3gjOWZ7xDQuD2Q0jWFAx9MqKAIoB9s3VHO6dYv5PgAMmS7L_sXrFH2wGN88zbcU7rKEPqO79PyUlGbTeLFwcL3hVsm71a-PGvn_vLgwg)
 
-## How these figures were sourced
+The listing title lists ANC and Bluetooth 5.3. At ₩93,900 it is the cheapest of the four Coupang picks here while claiming ANC — an accessible entry for trying noise cancelling under ₩100,000, or for reducing (not erasing) noise on a commute, in a library, or at a cafe.
 
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do **not** use proprietary seller APIs or private seller databases.
+**Strengths:** Sub-₩100,000 ANC headphones, Bluetooth 5.3 claim, domestic delivery.
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefront listings as of {{today_locale}} | Budget comparison |
-| ANC / battery claims | Manufacturer spec sheets | Travel endurance planning |
-| Codec support | Bluetooth profiles published by OEM | Android vs iPhone fit |
-| Weight & clamp | Published dimensions and community fit notes | Comfort in heat |
-| User reviews | Public review platform averages | Reliability signal |
+**Limits:** Low-frequency blocking such as airplane engines and finish quality fall below pricier ANC models. Check weight, fit, and call quality on the listing and in reviews.
 
----
+**Recommended scenario:** A first ANC headphone under ₩100,000 where domestic service and returns matter.
 
-## At-a-glance comparison
+<p><a href="https://link.coupang.com/a/jDrgdAKyVE" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Soundcore Space Q45 on Coupang →</strong></a></p>
 
-| Model | MSRP (USD / KRW) | Weight | Codecs | Battery (ANC on) | Foldable | Multipoint |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Sony WH-CH720N** | $149 / ~{{krw:149}} | 192 g | SBC, AAC, **LDAC** | up to 35 h | Swivel flat | 2 devices |
-| **Soundcore Space Q45** | $149 / ~{{krw:149}} | 295 g | SBC, AAC, **LDAC** | up to 50 h | Hinge fold | 2 devices |
-| **JBL Tune 770NC** | $129 / ~{{krw:129}} | 220 g | SBC, AAC | up to 55 h | Swivel flat | 1 device typical |
+## 2. Sony WH-CH720N — ₩130,660
 
----
+![Sony WH-CH720N noise-cancelling Bluetooth headphones (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/qTEsGc2bKKr4MrMIqYoeoYcRUIOmhzBlV0K08wjmhr6-mu59EULKt6Sv9dupmJaFh7SGldTlIL8LfRSWEXGa9f3nY_VrXev99SMsHuTFWL7Wdp7f1MYKJkeLfLnE9RUaIwfIiVvLUiwF_Yz6GAtUfLalsZRzij-ZzcZJVBNc9ibyXPBBFEXyUddpdF2-WEw-tK-moXHbC5vs1HlBRYjav8Tp6cZcjr5m2T2nFBEDKCOw7zOSa6w9lo7EOj4RNe_geu97akNU9ReAi88C2hJDjgknEPS0jHOVuxJ3FDiq7xj6BksnNZWLJSeBGeQ2ohuAou-_vtSsOdUmQz-_M8wNFSz6bqONcWMX87wgetjW2jqfKZ4u4UQ3pw0JTMTjw8dV6aJajKjVe0DgH1jEOltjE7PbMCMo2u6s_MY9IDfy1qWwmnRO9beJNvD2Jwbla4ns1TVQgTvJzYTUDj3biQyg36D33btnWiysZqQxaUHWODVwIPxrGjWftkuYDzsfr32Z5ZPcLYE3nIQEjzNBN_tQY2Pd4U4=)
 
-## 1. Sony WH-CH720N
+The listing title reads lightweight noise-cancelling headphones, 50 hours, multi-terminal. At ₩130,660 it sits between budget and mid-tier ANC, with Sony branding and a 50-hour battery claim as its strengths. The 50-hour figure is a seller claim, but for a trip where you do not want to worry about charging, it is a practical choice.
 
-**Strengths:** Lightest in this trio at 192 g — a real advantage when walking through hot airport terminals. Sony’s V1 processor delivers **predictable low-mid ANC** on airplane drone and bus HVAC without the “pressure” feel some heavier cups create. LDAC support helps Android users who already stream high-bitrate libraries. Quick Attention mode and speak-to-chat behaviors are mature for a sub-$150 Sony.
+**Strengths:** Sony brand, 50-hour battery claim, wired multi-terminal support claim.
 
-**Weaknesses:** Ear-cup padding is thinner than premium Sony flagships; long-haul users with larger ears may feel rim contact after four hours. ANC is **good but not class-leading** versus the Space Q45 on sustained engine bands. Plastic finish scuffs in loose carry-on pockets without a case.
+**Limits:** Do not expect flagship Sony ANC; isolation varies with surroundings and ear-pad seal.
 
-**Editorial read:** **192 g** at ~{{krw:149}} fits **40-minute commutes worn twice daily**—roughly **$0.35/day** over three years before pads and case. LDAC helps Android streaming friction; scuffed cups without a hard case are a real three-year cosmetic tax.
+**Recommended scenario:** Under ₩130,000 wanting Sony branding and long battery, with ANC as a helper rather than the main event.
 
-**A limitation listed in official docs:** Wrong ear-tip geometry collapses ANC before battery specs matter—wear 15+ minutes inside the return window on humid days.
+<p><a href="https://link.coupang.com/a/jDrgaTmnQW" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Sony WH-CH720N on Coupang →</strong></a></p>
 
-**Analysis takeaway:** For most buyers, the WH-CH720N is the **low-fatigue travel default** when you prioritize weight and Sony tuning over maximum cancellation depth. Pair with a hard case if you gate-check a soft bag.
+## 3. JBL Tune 770NC — ₩248,110
 
-**Verdict:** Best **lightweight LDAC travel** pick when ANC “good enough” beats “strongest possible.”
+![JBL Tune 770NC noise-cancelling Bluetooth headphones (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/VfdCTCaDnoYiQjOfVWWSa37vheaGO0uPhhn-gCX5Kb96sUWaAu5qV0iRzS7d9o_oQIU_VypBJWjK_NP1vc6xUnepiVeTU6BaRjGfq6oaAhPncob1jFEDmLI77tebrGWrRCGEjP8HfklWjGE_tt8iPHt1iST8gwgFxwbXjojekpTlSX1aYmarTaax3A_0aTfDIsi6g0-cfXkO2XVVxjRpOovnfDg4FTr1WZwTE-Sx2FjiZYgtMfQmdop1rHpPRmgkAMV32Sqpo7KfmX_vuRTcxoz_EJdt_4lcQxAOaAPcDRRiK1entTJr-1Wyfre7JocxTekfzq9kKS9lXiITJA_HsT-eliNXmF1fKX3LV6DZ9ugN5Y7bZ3n_yJg6D87Oz_V9dX7pKwJsArXsqLY3-sYKW6WEsOrFZg9oJ7x4QqAMYd8run4AT0FmUt4ckKykiQe8-h72bqTl3SI-g_rqSlTYZn46kSUsrDIABiGC1ikWYGXZ9OVKmD0BCSwqH2Ypvg07TzxKb235ux9Y88gB78RHfWYKV63wBzXgoEcREYQJNcv4QoM=)
 
----
+JBL's mid-tier ANC headphone, the Tune 770NC. At ₩248,110 it costs over ₩100,000 more than the Sony WH-CH720N and over ₩120,000 less than the Sony WH-1000XM5. The listing title names noise cancelling and Bluetooth headphones. A pick for buyers wanting JBL tuning and branding while avoiding flagship pricing.
 
-## 2. Anker Soundcore Space Q45
+**Strengths:** JBL-brand ANC headphones in the middle price tier.
 
-**Strengths:** Adaptive ANC and transparency modes are tuned aggressively for **engine and road rumble** — the frequencies that ruin nap time on redeye flights. Fold-flat hinge fits slim backpack compartments better than bulky cases. **50-hour ANC battery** reduces charging anxiety on multi-leg summer trips. LDAC plus customizable EQ in the Soundcore app gives Android listeners more headroom than JBL at a similar price.
+**Limits:** Comparing ANC alone at this price, a discounted higher-tier model from another brand deserves a look; ₩240,000 is not cheap in absolute terms.
 
-**Weaknesses:** At 295 g, clamp force and heat buildup show up sooner in {{today}}-style heat waves; lighter travelers notice neck strain on all-day wear. App-dependent features and firmware updates can feel fiddly compared with Sony’s simpler out-of-box behavior. Hinge durability is a recurring theme in public long-term reviews — treat the fold mechanism gently.
+**Recommended scenario:** Buyers who prefer JBL tuning and want mid-tier ANC in the ₩200,000s.
 
-**Editorial read:** ~{{krw:149}} buys **stronger low-frequency ANC and LDAC** on 8-hour flights—**50-hour** class battery cuts adapter anxiety over three years of trips. **295 g** is a neck-fatigue line item in hot-terminal walking, not just a spec row.
+<p><a href="https://link.coupang.com/a/jDrgeUYomq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the JBL Tune 770NC on Coupang →</strong></a></p>
 
-**A limitation listed in official docs:** Hinge complaints repeat in long-term reviews—test clamp heat for 15 minutes before {{today}} heat-season travel peaks.
+## 4. Sony WH-1000XM5 — ₩375,690
 
-**Analysis takeaway:** For most buyers who **need stronger cancellation than the Sony** and can tolerate extra weight, the Q45 is the value sweet spot — especially for Android LDAC users on noisy flights.
+![Sony WH-1000XM5 noise-cancelling Bluetooth headphones (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/SzAeCHuzdxEYT6FJS4uqubMPJ7VdFGl_4nOTxk5Rgr1mqFmuAdkxBorIEu3AA87Mrat9Ux6o21eJbpmHpHJldyPnTHRvhsir-JxCIE8vwwdsh5aBKoHTDtxul9xERonEOMkWD6wKyJlvj8TIfO9WtRZnsu1Py1PEbAfXGjw4aEieX4ffPqcWIolgXxRA87u5eRM6rkqUsREBUG3IUtia0LOXim_xI-ptwvvnpMcbLYU19LeZtfCCjPDWz9pV1ipa7Dv56ZS0Pzln7o9A81yPuZDR44utBdJCtZqlEsp7DW6g_vqFyUIokwAd8_lOanVfcIO8mkyQ8dWjn-i8ig3h01641zVgntQ2cu34yvTTWFDjTJgm6rx0fi8Zm9zfNHnjtEuNqf9mAFmC6zZOqALps7sSaHFOVefubGrewdmm7XyHEKiOuDyl9jpOtRMW8LWyBp7lNzrRF-RrqLugnlCZBzvqJP4z53AzTUbWXRCXrefcG7hFJHFFVOEWUnm0k7gdQsi5gZJHlzH6Axoi7n2Ot5WmjA==)
 
-**Verdict:** Best **ANC depth per dollar** when you accept heavier cups.
+The listing title lists noise cancelling, 40 hours, and multi-terminal. At ₩375,690 it is the most expensive here, but for someone who relies on ANC as a main feature on long flights and business trips, it is a buy-once, keep-longer option. The 40-hour battery claim reduces charging worry on long journeys.
 
----
+**Strengths:** Sony's flagship ANC and a 40-hour battery claim for long flights and trains.
 
-## 3. JBL Tune 770NC
+**Limits:** It costs more than ten times the AliExpress ANC headphones. Under a ₩100,000 budget, compare those first.
 
-**Strengths:** Lowest entry price at about $129 (~{{krw:129}}) with **55-hour battery claims** — useful when USB ports are scarce in economy cabins or summer buses. JBL’s tuning emphasizes forward vocals and punchy bass that masks dull transit noise for podcast listeners. Simple controls and fewer app dependencies appeal to iPhone users who live on AAC anyway.
+**Recommended scenario:** Frequent long-haul travelers who put absolute ANC performance and brand service first.
 
-**Weaknesses:** **No LDAC** — Android audiophiles lose high-bitrate streaming unless they accept SBC. ANC attenuation trails both rivals on sub-200 Hz content; expect to raise volume slightly on takeoff rolls. Multipoint is limited compared with Sony and Soundcore; switching laptop ↔ phone mid-flight is clunkier.
+<p><a href="https://link.coupang.com/a/jDrggrMpNY" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Sony WH-1000XM5 on Coupang →</strong></a></p>
 
-**Editorial read:** ~{{krw:129}} and **55-hour** ANC-on battery fit **USB-scarce buses and economy rows**—lowest three-year upfront here. Pad replacements (about $20) can absorb part of the about $20 gap versus LDAC rivals.
+## Three ANC headphones on AliExpress (20 December 2026)
 
-**A limitation listed in official docs:** Weak sub-200 Hz ANC pushes volume up on takeoff—if Android hi-res and long naps are goals, plan an upgrade path before buying twice.
+All three listings were pulled through the AliExpress affiliate API with ratings above 96% and more than 3,000 orders. dB figures are seller claims; real isolation depends on fit and ear-pad seal.
 
-**Analysis takeaway:** For most buyers on a **strict budget** who mainly watch movies and listen to spoken word, the Tune 770NC delivers acceptable travel quiet without codec extras — not the pick for noise-sensitive sleepers.
+### 1. QCY H3 ANC wireless headphones (43dB, 60 hours) — $34.45
 
-**Verdict:** Best **budget battery and simplicity** when LDAC and top-tier ANC are not priorities.
+![QCY H3 ANC wireless over-ear headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S93256dfd68ae43ee8d4d40f7ff2b76b5j.jpg)
 
----
+The QCY H3 carries a 98.3% rating and 3,462 orders. Its title lists 43dB ANC, hi-res audio, Bluetooth 5.4, and 60 hours of playback. Price was $34.45 against a listed $71.78. For under about ₩50,000, a 60-hour battery claim and Bluetooth 5.4 make it a strong-value secondary headphone for long trips. Domestic service is unavailable, and real ANC isolation may feel lower than the dB claim.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3EnATBP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the QCY H3 on AliExpress →</strong></a></p>
+
+### 2. Baseus EH10 NC ANC wireless headphones (45dB adaptive hybrid) — $37.79
+
+![Baseus EH10 NC ANC wireless headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S01068676843e49518bb8b060fc4b9d7bg.jpg)
+
+The Baseus EH10 NC carries a 96.4% rating and 3,430 orders. Its title lists 45dB ANC and adaptive hybrid noise cancelling. Price was $37.79 against a listed $69.98. It makes the highest dB claim of the three — check reviews for perceived isolation, since it is a seller figure.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4nVtZiH" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Baseus EH10 NC on AliExpress →</strong></a></p>
+
+### 3. Choice 43dB hybrid ANC LDAC headphones — $31.27
+
+![Choice 43dB hybrid ANC LDAC Bluetooth headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/See426388b9854395a2156500ecf92640C.jpg)
+
+Choice wireless headphones rated 96.6% with 3,258 orders. The title lists 43dB hybrid ANC, hi-res audio, and LDAC. Price was $31.27 against a listed $87.47. Worth a look if you want an LDAC hi-res codec claim under about ₩50,000. LDAC only works on supporting devices and can reduce battery hours.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3wStb0v" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Choice ANC headphones on AliExpress →</strong></a></p>
 
 ## Scenario winners
 
-| Scenario | Winner | Why |
+| Situation | Winner | Why |
 | --- | --- | --- |
-| 8+ hour flight, nap priority | **Soundcore Space Q45** | Strongest low-frequency ANC in this set |
-| Hot airport walks, minimal neck load | **Sony WH-CH720N** | 192 g and softer clamp profile |
-| iPhone + podcasts, tight budget | **JBL Tune 770NC** | AAC-focused tuning, lowest price |
-| Android + lossless streaming | **Sony WH-CH720N** or **Q45** | Both support LDAC; Sony wins on weight |
-| Backpack-only packing | **Soundcore Space Q45** | Hinge fold saves depth vs flat-swivel rivals |
-| Week-long trip, one charge | **JBL Tune 770NC** | Longest rated ANC runtime |
+| First ANC under ₩100,000 | Anker Soundcore Space Q45 (₩93,900) | Domestic delivery and exchange, ANC and Bluetooth 5.3 claims |
+| Under ₩130,000 with long battery and Sony branding | Sony WH-CH720N (₩130,660) | 50-hour battery and multi-terminal claims |
+| Long business trips where ANC is the main feature | Sony WH-1000XM5 (₩375,690) | Sony flagship ANC, 40-hour claim |
+| Secondary headphones in the ₩30,000–40,000 range | QCY H3 ($34.45) or Baseus EH10 NC ($37.79) | 43–45dB claims at a sub-₩50,000 price |
 
----
+## Pre-purchase checklist
 
-## Models this report shortlists
-
-On planes I trust **fit, app updates, battery** more than ANC number ads.
-
-### Sony WH-1000XM5
-
-ANC/app ecosystem baseline. **Editorial note:** “Best in class” loses to **cushions that match your head**.
-
-### Soundcore Space One
-
-Honest ANC per dollar. **Editorial note:** Skip logo tax—**about 30-hour real use** is the value.
-
-### Bose QuietComfort Ultra
-
-Comfort and isolation feel strong. **Editorial note:** Pricey—but **less flight fatigue** is thrift, not hype.
+1. **Check your device's Bluetooth codecs.** Hi-res codecs such as LDAC work only on supporting devices, and ANC cuts battery hours.
+2. **Check fit and weight.** On long flights, weight and ear-pad pressure decide fatigue more than ANC spec.
+3. **Confirm wired (multi-terminal) support.** Check whether you can plug in for in-flight audio or after the battery dies.
+4. **Remember dB figures are seller claims.** 43–45dB comes from the listing title; real isolation depends on seal and surroundings.
+5. **For imports, check service and return cost.** A ₩30,000–40,000 headphone that fails can cost nearly as much as a domestic model once return shipping is added.
 
 ## FAQ
-### Eight-hour flight: does the lighter Sony or heavier Q45 tire my neck more?
 
-Walking through hot airport terminals, the 192 g Sony WH-CH720N clearly wins on neck and ear fatigue. The Space Q45 cancels engine rumble more aggressively, but 295 g and stronger clamp force show up after a few hours. If you mostly wear them seated and take them off after landing, Q45's depth may be worth the weight for naps. For "terminal walks plus full cabin time," lighter usually means fewer regrets. Try both in a store for fifteen minutes — the difference is obvious fast.
+### Is a ₩30,000–40,000 ANC headphone usable on a plane?
 
-### iPhone only — am I wasting money buying LDAC headphones?
+What matters on a plane is low-frequency engine noise, and cheap ANC blocks far less of it than premium models. Still, as a way to reduce rather than remove noise, it can be enough. For frequent long flights choose the Sony WH-1000XM5 or WH-CH720N on Coupang; for occasional secondary use, QCY H3 or Baseus EH10 NC.
 
-iPhones connect over AAC, so LDAC and high-bitrate streaming advantages barely appear in daily use. Both Sony and Q45 support LDAC on paper, yet iOS-only buyers often do better with the simpler JBL Tune 770NC tuning. LDAC pairs matter when your phone and library actually use those codecs. Decide your primary device first and the scenario table notably collapses to one row quickly.
+### What is the difference between the Sony WH-CH720N and WH-1000XM5?
 
-### Scarce USB on summer buses: does the JBL beat Sony and Q45 on battery?
+The XM5 costs about three times as much and leads in ANC, finish, and sound. The CH720N's advantages are a 50-hour battery claim, light comfort, and a ₩130,000 price — enough when ANC is for commutes rather than all-day listening.
 
-With ANC on, JBL Tune 770NC claims the longest runtime in this trio — roughly 55 hours — which eases anxiety on economy buses and coaches with few outlets. You may still raise volume on takeoff-style low-frequency noise where JBL trails Sony and Q45. Pick JBL when battery is the top priority; pick Q45 when nap-quality cancellation matters more. A full charge before departure plus a small power bank covers most summer travel either way.
+### How much battery does ANC use?
+
+It varies by model, but switching ANC on noticeably shortens battery life. Check whether the title's battery figure is with ANC on or off, and charge fully before a long trip.
+
+### Can I wear ANC headphones with glasses?
+
+Glasses arms can break the ear-pad seal, weakening ANC and adding pressure. Pick soft ear pads, try them in a store if possible, or look for glasses-wearer remarks in reviews.
 
 ## Related guides
 
-- [Pool, Picnic, Park: How IP Rating and Watts Pick Your Summer Bluetooth Speaker](/en/blog/2026-summer-bluetooth-speakers-guide) — outdoor audio once you land at the beach or park
-- [Family Home Essentials: Five Scenarios for 3–5 Person Households From Fridge Capacity to Floor Care](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Under $300 Face-Off: Monitor vs Fan vs Power Bank vs Speaker vs Purifier](/en/blog/2026-under-300-cross-category-head-to-head-guide) — Cross-category head-to-head under $300 — which summer home-tech aisle buys the most daily…
-- [Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723) — Case-study checklist for one-person summer apartments — nine cross-category checks across…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
+- [ANC and codecs explained: understanding noise cancelling, LDAC, and AAC](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — how ANC works and how codecs differ.
+- [Wireless earbuds spec comparison: ANC, battery, and codecs in tables](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
+- [Camping, shower, picnic: pick a Bluetooth speaker by IP rating and watts](/en/blog/2026-summer-bluetooth-speakers-guide) — another audio choice for the road.
+- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
+
 ## Final Verdict
 
-After cross-checking the public specs, summer-travel headphone value still means **cancellation depth, weight, codec, and battery** against your flight and commute—not “studio” marketing. **On a cost-effectiveness basis,** this report would lock primary phone, wear hours, and in-flight sleep needs first. **Sony WH-CH720N** balances weight and LDAC for mixed weeks; **Soundcore Space Q45** is the cancellation specialist if you can handle heavier cups; **JBL Tune 770NC** stays relevant when price and battery trump codec depth.
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| **Sony WH-CH720N** | Want the lightest LDAC option for flights and humid walks |
-| **Soundcore Space Q45** | Need maximum ANC under $170 and pack a fold-flat case |
-| **JBL Tune 770NC** | Use an iPhone, listen mostly to speech, and want the lowest MSRP |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| **Sony WH-CH720N** | Require class-leading engine cancellation — Q45 is stronger |
-| **Soundcore Space Q45** | Dislike heavy headphones or sensitive ear-cup heat in summer |
-| **JBL Tune 770NC** | Stream lossless on Android or need reliable laptop+phone multipoint |
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Recommended situation | Review concern |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Anker Soundcore Space Q45 (₩93,900) | First ANC entry under ₩100,000 | Low-frequency blocking falls short of premium models |
+| Sony WH-CH720N (₩130,660) | Sony brand and 50-hour battery under ₩130,000 | Not flagship-level ANC |
+| JBL Tune 770NC (₩248,110) | JBL tuning with mid-tier ANC | At ₩240,000, compare ANC against rivals |
+| Sony WH-1000XM5 (₩375,690) | Primary ANC for long trips and flights | Over ten times the price of ₩30,000–40,000 AliExpress models |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+**Bottom line:** if ANC is the main feature on long trips, the Sony WH-1000XM5; for balance under ₩130,000, the Sony WH-CH720N; for a first ANC under ₩100,000, the Soundcore Space Q45. Pick the JBL Tune 770NC for JBL tuning, and compare QCY H3, Baseus EH10 NC, and Choice for secondary ANC under ₩50,000. Prices and options were checked on 20 December 2026 — confirm on the listing before checkout.

@@ -1,8 +1,6 @@
 ---
-title: 'Portable vs Window AC: Which Cools a Small Apartment Better in Summer?'
-description: >-
-  Midea portable, LG dual-hose portable, and Frigidaire window AC compared on
-  BTU, noise, install hassle, and daily energy cost for summer 2026.
+title: 'Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?'
+description: 'Coupang and AliExpress picks checked 20 December 2026: window units vs portable ACs compared on installation, coverage, sealing kits, and price.'
 date: '2026-06-27'
 tags:
   - air conditioner
@@ -11,16 +9,16 @@ tags:
   - summer
   - home appliances
 contentProfile: head-to-head
-topicId: portable-ac
+topicId: meta-portable-ac
 topicCluster: air-conditioning
 draft: false
 noindex: false
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-portable-vs-window-ac-head-to-head/portable-air-conditioner-window-air-conditioner--cover.jpg
 coverImageAlt: portable air conditioner in an apartment room
 coverImageCredit: Photo by Geri Tech / Pexels
-updatedAt: '2026-08-26T14:14:08.727Z'
+updatedAt: '2026-12-20T11:10:07.000Z'
 publishedAt: '2026-06-27T07:15:04.000Z'
 coverImageProvider: pexels
 coverImageAssetId: 32737485
@@ -30,169 +28,172 @@ imageSearchKeywords:
   - portable air conditioner
   - window air conditioner unit
 coverImageAltKo: 원룸의 이동식 에어컨
+automationBuffer: true
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on window structure, installation method, rated coverage, and sealing difficulty in small apartments — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we compare portable and window air conditioners using public BTU ratings, listed retail prices, and noise specs. In summer apartment tests, **window units deliver more cooling per watt** when installation is possible; dual-hose portables close the gap when it is not.
+## In Korea, portable and window units split on the price tag first
 
-## Introduction: the summer install trade-off
+International reviews treat portable air conditioners as the easy-to-install, less-efficient option. The Korean market looks a little different. Domestic **window air conditioners** are mostly one-piece units fitted into the window frame with no outdoor unit, while **portable air conditioners** are wheeled floor units connected to the window by an exhaust hose. Both are single-piece units without an outdoor unit, but fixing the unit in the window versus standing it on the floor changes installation effort and cooling efficiency.
 
-In a studio public listings and manufacturer spec sheets with a single-hose portable — cool-ish at noon, then **noise and the power bill climbed first** by evening. From the public spec sheet: the category marketed as "easy install" often disappoints when you **live in the room all day**, not just sleep in it for four hours.
+On Coupang on 20 December 2026, the window units were the Carrier JAWB-006 (6-pyeong, inverter grade 1) at ₩535,790 and the LG Whisen Objet Collection Edge window 16.5 m² with installation kit at ₩919,000. The portables were the Katuor Coolwin AiryGO at ₩414,860 and the Weltem WPC-1700 (4.5 pyeong) at ₩494,000. **On price alone, portable units look about ₩100,000 cheaper**, but how well a portable seals its exhaust hose at the window decides how cool it actually feels. This guide compares the four side by side and also covers five AliExpress sealing and hose accessories.
 
-When heat indexes climb in {{today}}, renters face the same fork: **portable for flexibility, or window for efficiency?** Single-hose units roll in easily but struggle above about 15 m²; window units need brackets and landlord approval, yet usually win on noise and kWh at the same BTU label.
+| Model | Type | Coupang price | What the listing title shows | Installation burden |
+| --- | --- | --- | --- | --- |
+| Carrier JAWB-006 | Window | ₩535,790 | Inverter grade 1, 6 pyeong (18.7 m²), self-install | Check window frame width and height |
+| LG Whisen Objet Edge 16.5 m² | Window (frame type) | ₩919,000 | 16.5 m² (4.9 pyeong), installation kit set, delivery install | Requires a compatible window frame |
+| Katuor Coolwin AiryGO | Portable | ₩414,860 | Low-noise one-piece, no outdoor unit, mobile | Hose and window sealing required |
+| Weltem WPC-1700 | Portable (mini) | ₩494,000 | 15 m² (4.5 pyeong), camping mini, customer self-install | Hose and window sealing required |
 
-From a marketing lens, storefronts splash **10,000 BTU and 14,000 BTU** headlines while **EER and exhaust seal quality** predict daily cost more honestly. The $130 gap between a $249 (~{{krw:249}}) window unit and a $379 (~{{krw:379}}) single-hose portable shrinks fast over one August bill. Small tip: wiggle the vent kit by hand — if it leaks, warm outdoor air recirculates regardless of the BTU sticker.
+## 1. Carrier JAWB-006 window AC (6 pyeong, inverter grade 1) — ₩535,790
 
-This head-to-head compares **one window unit and two portables (single-hose vs dual-hose)** on public specs so you can match hardware to lease and layout before peak summer demand.
+![Carrier JAWB-006 6-pyeong inverter grade 1 self-install window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ilP1NuaRTvN8cROSirb5ZXRWKtpyw8kjME4sio1dV2V71D9xVLl1XVzypSxAxTuTXRJfKA1pvu8HoA0zcCTj_fFEwD4VZeqqJxFYscpvREN3jnWpuQ9dm5gyYgwqzlvNKp9bGXh5wPKepuYRz2bJAhpS0VtJiMA7CqO_iPXDFXvFdZSluHprQi-Wt41NAT6rkkuAV-mWQh9QU8QtB7bBY2KJtnlgl65kO1hM4m2Pfd66O8AJaSJzOzArIDOO6aJ_K6Qrvi8oxGyHw3HCGBJHoljNvhNDn8od9D6kFNJU6rSyoXYB9w8g1eJEX8NSPDiZIHbOb2g2ksye4Us-vnYBkwsvnlcw79qvvcnY7GE8u-U9liUy6LY-xjlXlHCNCH4vlSjKE4MWrV2-6WUzWFT3o5Oi2_CpqNSQtZVDETngb2HHgTlE2IedqkbX-g5YT6TPFnt1726squc2z08O8QGHwyUmCFGEnx03RtCmb0_qSS24WiRW3ItV_oLqdtsijdb_q0uhTVg5tf2zs_TU1QGwZLhghYMgtPeHuIsiyvJ2ULUaHcOQnXfsB9RFbqxra3-E6OLcveYT8pUL_l0=)
 
----
+A window air conditioner whose Coupang title lists inverter grade 1, 6 pyeong (18.7 m²), and self-installation. At ₩535,790 it is the least expensive window unit here while claiming inverter grade 1 efficiency and 18.7 m² coverage. Because it is self-install, matching kit and window dimensions saves the delivery-installation fee. Self-install still means removing the window sash and fixing the kit in the frame, so read the standard installation range and safety notes if the window is large or the flat is high up. Measure whether your frame width falls in the listing's range (the title shows 85–140).
 
-## How these figures were sourced
+**Strengths:** Grade 1 inverter, 6-pyeong coverage, and the lowest window-unit price here. The first comparison candidate for a studio or small bedroom with a standard window.
 
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do not use proprietary seller APIs or private seller databases.
+**Limits:** Self-installation and frame compatibility need checking, and the unit blocks part of the window, reducing ventilation. Being one-piece, heat and noise exit right outside, so check building rules before installing.
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| BTU / cooling capacity | Manufacturer spec sheets | Room-size fit |
-| Retail price | OEM and major storefront listings as of {{today}} | Budget comparison |
-| Noise (dB) | Published sound-power levels | Sleep and WFH comfort |
-| Energy label / EER | Regulatory labels where available | Running cost estimate |
-| User reviews | Public review platform averages | Reliability signal |
+**Recommended scenario:** A standard frame window and an 18.7 m² or smaller studio or bedroom cooled by an inverter grade 1 window unit.
 
----
+<p><a href="https://link.coupang.com/a/jDrftxpH2q" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Carrier JAWB-006 on Coupang →</strong></a></p>
 
-## At-a-glance comparison
+## 2. LG Whisen Objet Collection Edge window-frame AC 16.5 m² (kit included) — ₩919,000
 
-| Model | Type | BTU | Price (USD / KRW) | Noise | Hose | Best for |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Frigidaire FHWW083WBE** | Window | 8,000 | $249 / ~{{krw:249}} | 52 dB | N/A | Permanent summer install |
-| **Midea MAP10S1TBL** | Portable (single-hose) | 10,000 | $379 / ~{{krw:379}} | 54 dB | Single | Quick setup, small rooms |
-| **LG LP1419IVSM** | Portable (dual-hose) | 14,000 | $549 / ~{{krw:549}} | 53 dB | Dual | Larger rooms, no window bracket |
+![LG Whisen Objet Collection Edge window-frame air conditioner 16.5 m² with installation kit (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA=)
 
----
+The Coupang title names a 16.5 m² (4.9 pyeong) window-frame air conditioner with an installation kit set and delivery installation. At ₩919,000 it is the most expensive here, but the installation kit and professional installation make window fitting and initial setup someone else's job. Window-frame models tidy up the exterior look and give access to LG's service network.
 
-## 1. Frigidaire FHWW083WBE (8,000 BTU window)
+**Strengths:** Delivery installation and kit reduce failure risk, with a 16.5 m² (4.9 pyeong) window-frame design and LG service.
 
-**Strengths:** Lowest noise in this trio, strong cooling per dollar, standard 8,000 BTU fits many 12–18 m² bedrooms, mechanical controls survive power blips.
+**Limits:** It costs roughly twice the portable option and needs site confirmation that the window frame can be adapted. Tenants should check restoration terms with the landlord or building office first.
 
-**Weaknesses:** Requires suitable window sill and install kit; not viable for floor-to-ceiling or casement windows without adapters; removal each autumn is awkward in high-rise units.
+**Recommended scenario:** A 4–5 pyeong studio or bedroom where self-install is unappealing and a dedicated window-frame job is possible.
 
-**Editorial read:** $249, 8,000 BTU, and CEER 12.1 typically beat single-hose portables on **daily kWh and 52 dB sleep noise** in a 12–18 m² room run eight hours—three summers of power often erase the about $130 upfront gap versus a $379 portable.
+<p><a href="https://link.coupang.com/a/jDrfuVy7BA" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the LG Whisen Objet Collection Edge on Coupang →</strong></a></p>
 
-**A limitation listed in official docs:** Sash or bracket mismatch triggers **return-shipping days and landlord restore fees (about $50–100)** before you ever save on electricity.
+## 3. Katuor Coolwin AiryGO low-noise one-piece portable AC — ₩414,860
 
-**Analysis takeaway:** With a **standard double-hung window**, this is the quietest sleep and the lowest estimated daily electricity use in our comparison — often the right pick when the lease allows window hardware.
+![Katuor Coolwin AiryGO one-piece portable air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/1c0Z_k_WVMMxWpWH1Xv04VO3T4AlZ5MkriJ1Thx56BE8dRzLG3S2LzAiH5o3fJ5m0cABa3SWwWMohRLIO4PwLiKAS50OT-inlmb3SvYUmpClpSsH3bJlAO3kI_Fged8gUU7Gf1p0qyJqxlAmRSLu_WtMEYN0mbb-rLdL4ZTux_-hQqh2EM7oyO7rPXz8UodX22tUzUdcFO3_BZVj1ce2Hfe2TSLag2ojGHreM1a2XJXBj1hDFa-n1FLt4Ntc3aRrmOBtYqq9h85aB3IGiBeeNxTCz17b6AB6IflwlhL4BQHyskI-5JakgzduVgtKNUimthGAjvLR62mYVoYGksmTG9hDS7Ib9fXHULy_ZzcA6REgNT3kcp3KsrrruQS7IEKgKvyAKsJGx1YlaCcEViuoAEUyGcjxHbAfE1eqY6NKVntubVfG6sioq8i2Ro2BU9a2kIe2qJ5zVOXQhqTdJV9SFF54YIQhL1KzQWuFMSa4VBh4m6yqm7LjyBSmOl5sugYyFndtmsmIMN7uHsI78e8P1CeYxY1-sAZiCu0u3xeDWlVWN3oCuJTO52bgIkhgvMmFQcA8xAMgmifW1Ps=)
 
-**Verdict:** Best **set-and-forget summer cooling** when installation is allowed.
+The Coupang title lists official sales, low-noise one-piece, and a portable air conditioner without an outdoor unit. At ₩414,860 it is the lowest price of the four and rolls from room to room. Because it sits on the floor and vents a hose through the window instead of fixing to the frame, it is easier on rental apartments.
 
----
+**Strengths:** Lowest price and room-to-room mobility. Viable where window frame work is not allowed or the window is an awkward size.
 
-## 2. Midea MAP10S1TBL (10,000 BTU single-hose portable)
+**Limits:** Cooling efficiency swings with how well you seal the gap around the exhaust hose at the window. Pair it with the AliExpress window-seal kit and hose connector below so loose hose or hot exhaust does not leak indoors. Compressor noise enters the room from the unit, so check noise figures for night use in a bedroom.
 
-**Strengths:** No window bracket; rolls between rooms; 10,000 BTU label suits studio corners; often on promotion in {{today}} seasonal sales.
+**Recommended scenario:** A rental studio that forbids frame work, cooling one small room under about 15 m² at the lowest cost.
 
-**Weaknesses:** Single-hose design pulls warm air from adjacent spaces, reducing efficiency; exhaust hose kits leak heat if seals are loose; louder effective operation in sustained 33 °C+ weeks.
+<p><a href="https://link.coupang.com/a/jDrfwgrZAq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Katuor Coolwin AiryGO on Coupang →</strong></a></p>
 
-**Editorial read:** $379 single-hose 10,000 BTU fits **≤15 m² and four-hour sleep blocks** with minimal install time, but all-day WFH in open studios can push **running cost 20–30% above window AC** when the vent seal leaks.
+## 4. Weltem WPC-1700 camping mini portable AC (4.5 pyeong) — ₩494,000
 
-**A limitation listed in official docs:** Loose hose kits pull **hot outdoor air back indoors**, forcing longer compressor runs at 54 dB+ regardless of the BTU sticker.
+![Weltem WPC-1700 mini portable air conditioner 4.5 pyeong (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/rV9J2rD_tRgGSkv0rThrs63rR3htftlCJFF4twRxHRybiMPvBgI45Ydlls5hLHwMy17ZPrgJHOmmzm75WcA788Xrs5ZTrIL8vjbpJb80Dol1ZpS_EyVFIqjoThJegZw-L48ePtHPJjOmzUa0xr_GKoqj38GVLN_2gzPIzs1ARmYnPUFPKD6FBpJ2edWxqJ3Sjr5jsvqReWTx7vNGAM0iALIos5gFQ4uHBkMsgbXdP5MBhPLl2F0JmBZFqLQ3J6CIwqB4L_hlsyaqcI8KYAfm7tmvfkd5laHGa_cHyJ9fmtmka5wGUQLz0E0LamDNpeg22vzNFUhZvqlyaNYL_o8wVDIq3soyiVh_9XUUvyICl48ZQAzHlaMhwr9Szq5YwgDOn0BiJi3uJI-ipphG6wVHZytTOZxYHn8ut6F4W5BgEOP_b3nixymuQ51Ad_LxsB4mWPyXbhSk-3SCpTCWOsjMtCGJ55MRYdn3xue8YZX5C2bw4YD0TTdjRcZYedKq34Bxs2PmJ42wnQ==)
 
-**Analysis takeaway:** A **temporary fix for one small room** — not a whole-apartment solution — especially when you cannot drill or block a window long term.
+The Coupang title lists 15 m² (4.5 pyeong), a camping mini portable air conditioner, and customer self-installation. At ₩494,000 it costs a little more than the Katuor, but its coverage is explicit. Aimed at camping and car sleeping, it suits tents and very small rooms.
 
-**Verdict:** Best **rental-friendly quick cool-down** for ≤15 m² if you accept higher running cost.
+**Strengths:** Clear 15 m² coverage and a clear job — portable cooling for camping and small spaces.
 
----
+**Limits:** Self-install means rigging the hose and window seal yourself, and 4.5 pyeong is too small to cover a studio's living and sleeping area together. Near ₩500,000 it deserves comparison with the Carrier JAWB-006 window unit.
 
-## 3. LG LP1419IVSM (14,000 BTU dual-hose portable)
+**Recommended scenario:** Camping or car-sleeping use combined with a room under 15 m².
 
-**Strengths:** Dual-hose layout reduces negative pressure and improves real-world BTU delivery; 14,000 BTU headroom for combined living/sleep areas; dehumidify mode helps humid summers.
+<p><a href="https://link.coupang.com/a/jDrfxAGvDM" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Weltem WPC-1700 on Coupang →</strong></a></p>
 
-**Weaknesses:** Highest upfront price; still bulkier and louder than window AC at equal comfort; two hoses complicate balcony-door sealing.
+## Five installation and sealing accessories on AliExpress (20 December 2026)
 
-**Editorial read:** $549 dual-hose 14,000 BTU is the portable sweet spot for **20–25 m² open studios when window hardware is banned**, but the about $300 premium only pays back over **three summers of all-day runtime** versus single-hose.
+A portable AC's felt cooling depends on sealing the hose and window gap. These five listings come from the AliExpress affiliate API. **Caution:** hose diameters (5.1–5.9 inches, etc.) and window types (sliding, casement, tilt) differ by product, so measure your hose diameter and window structure before ordering.
 
-**A limitation listed in official docs:** Failed balcony-door sealing on two hoses can **waste 1–2 hours of setup and leak heat**, shrinking the gap versus a cheaper single-hose Midea.
+### 1. Padded portable AC window seal kit (silver-coated, sliding window) — $16.91
 
-**Analysis takeaway:** When you **cannot install window units** but need more than a bedroom corner cooled, dual-hose portables are the efficiency sweet spot within the portable category.
+![Padded portable AC window seal kit, silver-coated (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5128af166ef14154884030d1db03b225Q.png)
 
-**Verdict:** Best **high-capacity portable** when window AC is off the table.
+A window seal kit rated 98.0% with 850 orders. Its title describes a padded silver-coated cloth that wraps the sliding window and exhaust hose area. At $16.91 against a listed $33.81, it suits fixing a hot exhaust hose into a sliding window. Confirm that your window is a sliding type before ordering.
 
----
+<p><a href="https://s.click.aliexpress.com/e/_c3kOODfX" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the padded window seal kit on AliExpress →</strong></a></p>
+
+### 2. Adjustable window slide plate with exhaust hose kit — $6.36
+
+![Adjustable portable AC window slide plate kit (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf38d4d3ecdbe40e8a6cea19f7c0d45ee5.jpg)
+
+A window kit rated 98.0% with 1,699 orders. The title lists an adjustable slide plate and an exhaust hose tube connector. At $6.36, the cheapest accessory in this article, it is a basic kit for fitting a mini portable AC's first window seal: open the window, insert the plate, connect the hose. Check the hose diameter and plate adjustment range against your window.
+
+<p><a href="https://s.click.aliexpress.com/e/_c42pDKUH" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the window slide plate kit on AliExpress →</strong></a></p>
+
+### 3. 15 cm flat-joint exhaust duct hose adapter — $11.54
+
+![15 cm flat-joint exhaust duct hose adapter (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S30a9ca461bd14c30bac80e8df2e63bd2b.jpg)
+
+An exhaust-hose connector rated 93.8% with 2,793 orders. Its title describes a 15 cm flat-mouth joint and a hose interface for portable mobile air conditioners. At $11.54 it works as an adapter when the hose and window plate diameters do not match, or when extending an exhaust hose.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3EkKxyv" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the 15 cm exhaust duct adapter on AliExpress →</strong></a></p>
+
+### 4. Portable AC hose connector (5.1–5.9 inch) — $8.15
+
+![Portable AC hose connector 5.1–5.9 inch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S9e334eb615fb4a929b6d8cb7e825023dy.png)
+
+A hose connector rated 98.0% with 5,029 orders. The title says it fits 5.1-inch and 5.9-inch diameter pipes. At $8.15 it joins hose to hose or hose to vent, and is handy when a used or open-box portable AC is missing accessories. Measure your hose outer diameter and pick the matching 5.1-inch (about 13 cm) or 5.9-inch (about 15 cm) size.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4MeuNFP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the hose connector on AliExpress →</strong></a></p>
+
+### 5. Waterproof window seal for tilt or sloping windows (3–4 m) — $16.60
+
+![Waterproof portable AC window seal for tilt and sloping windows (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S66322e960b054a269fff51b09f0f4c1en.jpg)
+
+A window seal rated 91.6% with 913 orders. Its title describes waterproof cloth for tilt and sloping windows with tension-rope fixing. At $16.60 it wraps the gap around an exhaust hose in windows that open vertically and leave a gap. Check the window type and 3–4 m seal length before installing.
+
+<p><a href="https://s.click.aliexpress.com/e/_c42gJ2uz" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the tilt-window seal on AliExpress →</strong></a></p>
 
 ## Scenario winners
 
-| Scenario | Winner | Why |
+| Situation | Winner | Why |
 | --- | --- | --- |
-| Bedroom ≤15 m², window allowed | **Frigidaire window** | Quietest, best efficiency per watt |
-| Rental with strict window rules | **Midea single-hose** | Lowest hassle; acceptable for short heat waves |
-| Open studio 20–25 m², no window kit | **LG dual-hose** | Higher effective BTU; less warm-air recirculation |
-| Need to move unit between rooms weekly | **Midea single-hose** | Lighter workflow than dual-hose sealing |
-| Humid coastal summer + cooling | **LG dual-hose** | Strong dehumidify + cooling combo |
+| Standard frame window, studio under 18.7 m² | Carrier JAWB-006 (window) | Grade 1 inverter, 6-pyeong rating, self-install balance |
+| Installation help needed, 4–5 pyeong bedroom | LG Whisen Objet Edge (frame type) | Kit and delivery install included, LG service |
+| Rental studio where frame work is banned | Katuor Coolwin AiryGO (portable) | Lowest price, rolls between rooms |
+| Camping and a room under 15 m² | Weltem WPC-1700 (mini portable) | Clear 4.5-pyeong coverage for mobile use |
 
----
+## Pre-installation checklist
+
+1. **Measure window type and frame width.** For a window unit, confirm the sash can be removed and the kit fixed; for a portable, confirm a gap for the exhaust hose. The Carrier JAWB-006 title shows an 85–140 width range — compare it with your frame.
+2. **Match rated coverage to the real room.** 6 pyeong (18.7 m²) and 4.5 pyeong (15 m²) are standard-condition figures. In an open living-and-kitchen studio, go one size up or close doors.
+3. **Check hose diameter and sealing.** Hot air leaking around a portable hose kills efficiency. Use the AliExpress seal kits and connectors, but measure diameter and window type first.
+4. **Check power and breaker capacity.** Air conditioners are high-draw appliances best on a dedicated circuit. Do not pile several high-draw devices onto one power strip.
+5. **For rentals, check restoration and noise rules.** Window units leave marks; portable outdoor noise and exhaust can affect neighbors.
 
 ## FAQ
 
-### My landlord allows window units — will a window AC really cost less to run than portable?
+### Which uses less electricity in a studio, a window or portable AC?
 
-At similar BTU ratings, window units exhaust heat directly outside with less indoor negative pressure and warm-air recirculation — so cooling often feels stronger per watt. The Frigidaire 8,000 BTU window model leads this comparison on noise and estimated daily power use. Single-hose portables struggle when the vent seal is loose, forcing the compressor to run longer. If installation is allowed, fixed window AC usually wins on summer running cost. Confirm bracket fit and window type before buying.
+For the same hours and set temperature, a window unit usually wins. Heat exchange happens at one window opening with little exhaust loss, while a portable whose hose leaks hot air warms the room and makes the compressor run longer. Inverter grade, rated coverage, and sealing still matter, so read the listing grade and check the window gap first.
 
-### Window install isn't an option — can a single-hose portable cool an all-day studio?
+### Do portable air conditioners really have no outdoor unit?
 
-For a small room under about 15 m² or short heat waves, the Midea single-hose can feel adequate for "get cool fast" sessions. Open-plan studios of 20 m² or more used all day often hit limits quickly because single-hose designs pull warm air back inside. A loose vent kit makes that worse. "Sleep four hours" and "work from home all day" are different BTU and comfort problems. All-day patterns point toward the LG dual-hose instead.
+Most portable units sold in Korea are one-piece units without an outdoor unit. Hot air leaves through the exhaust hose out the window, and condensate collects in a tank or evaporates. No outdoor piping work is needed, which helps in rentals, but poor hose and window sealing hurts cooling.
 
-### Dual-hose sealing looks fussy — is it a real substitute when window AC isn't allowed?
+### How much of a self-install window AC do I have to do myself?
 
-When window units are banned, the LG 14,000 BTU dual-hose typically delivers more effective cooling and dehumidifying than single-hose rivals in the same price tier. Seal both ducts properly at a balcony door or window gap and a 20–25 m² open studio becomes manageable. Sloppy sealing erases most of the efficiency advantage over window AC. Setup is harder than single-hose, but for living-in-all-day rooms the trade-off usually pays off. If window install later becomes possible, switch long term to save money.
+Remove the sash, fix the frame bracket and kit, arrange exhaust direction, and seal the window gaps. You may need tools and two people, and high-floor or large windows carry a fall risk — delivery installation is safer there. If the frame width does not fit the kit, the unit simply cannot be installed, so measuring first matters most.
+
+### Do AliExpress window seal kits fit every portable AC?
+
+No. Hose diameters (5.1 or 5.9 inches, etc.) and window types (sliding, tilt, casement) vary by product. The kits here split sliding-window and tilt-window versions, so measure your hose outer diameter and window structure, then check the compatibility note on the listing.
 
 ## Related guides
 
-- [Pool, Picnic, Park: How IP Rating and Watts Pick Your Summer Bluetooth Speaker](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723) — Case-study checklist for one-person summer apartments — nine cross-category checks across…
-- [Family Home Essentials: Five Scenarios for 3–5 Person Households From Fridge Capacity to Floor Care](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — smart-home apps for AC timers and energy tracking
+- [LG LW1217ERSM window AC review: does 12,000 BTU really cool a hot room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined by specs and limits.
+- [Window AC room scenario guide: from small bedrooms to living rooms](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
+- [Window and wall AC installation checklist](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
+- [Summer AC buying checklist: BTU and electricity cost math](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
+
 ## Final Verdict
 
-After cross-checking the public specs, window AC still wins on **noise and running cost** when you can install it. Among portables, **dual-hose beats single-hose** for rooms you actually live in all day — not just sleep in for four hours. **On a cost-effectiveness basis,** this report would confirm landlord approval first and would not pick a single-hose unit for all-day cooling in a 20 m²+ open plan just because the box says "easy setup".
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| **Frigidaire window** | Have landlord approval and a compatible window |
-| **Midea portable** | Need the cheapest rolling option for one small room |
-| **LG dual-hose** | Cannot use window AC but need real 20 m²+ coverage |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| **Frigidaire window** | Have casement windows or no exterior vent path |
-| **Midea portable** | Expect all-day cooling in 25 m²+ open plans |
-| **LG dual-hose** | Can install a window unit instead — save money long term |
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Recommended situation | Review concern |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Carrier JAWB-006 (window) | Studio under 18.7 m² with a standard frame window | Self-install difficulty and frame-width compatibility must be checked |
+| LG Whisen Objet Edge (frame type) | 4–5 pyeong bedroom wanting a brand window unit without self-install | Twice the price of a portable and requires frame work |
+| Katuor Coolwin AiryGO (portable) | Rental studio that forbids frame work, lowest price | Hose sealing and night noise need checking |
+| Weltem WPC-1700 (mini portable) | Camping and rooms under 15 m² | 4.5 pyeong falls short for a whole studio with living and sleeping areas |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+**Bottom line:** if window installation is possible, a window unit (Carrier JAWB-006, or the LG Whisen Edge for delivery installation) wins on efficiency and upkeep. If frame work is impossible or you only need one small room cooled, choose the Katuor AiryGO or Weltem WPC-1700 — and seal the exhaust hose gap with an AliExpress kit. Prices were checked on 20 December 2026; confirm the final price and option on the listing before checkout.

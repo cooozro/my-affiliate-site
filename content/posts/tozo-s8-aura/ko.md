@@ -180,3 +180,12 @@ tags:
 </article>
 </body>
 </html>
+
+
+## 관련 가이드
+
+- [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
+- [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 소니 WF-C700N, 갤럭시 버즈3 FE, 사운드코어 리버티 4 NC·5와 QCY·Baseus ANC…
+- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 세 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — Soundcore, EarFun, 삼성 저가형 이어버드의 실제 배터리·코덱·ANC 수치를 비교해 돈이 어디로 가는지 보여드립니다.
+- [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — Anker 737 파워뱅크(PowerCore 24K)를 2026년 12월 가격, 기내 반입 규정, 실측 효율, Anker A1695·A110A·Baseus Bl…
+- [여름용 예산 피트니스 밴드, 핏빗·샤오미·어메이즈핏 맞대결](/ko/blog/2026-budget-fitness-trackers-head-to-head) — 예산형 피트니스 트래커 3종을 심박 정확도·수면 단계·GPS 방식·앱 생태계 기준으로 비교. 여름 방학 운동·여행·폭염 시즌 루틴에 맞는 선택 가이드.

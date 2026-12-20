@@ -18,7 +18,6 @@ coverImageAltKo: 책상 위 노트북과 메모
 publishedAt: '2026-07-06T05:14:06.874Z'
 updatedAt: '2026-07-06T06:40:00.000Z'
 ---
-
 AI Pick & Report publishes in-depth guides for smartphones, audio gear, and consumer electronics. **This page is not a product review** — it is a quick look at how we choose topics, research specifications, and structure recommendations. If you skim this first, the rest of the site should feel easier to navigate.
 
 We are an independent publication. Our comparisons are built on verifiable manufacturer specifications, listed retail prices, and open reviews — not proprietary seller databases or marketing copy pasted from press releases.
@@ -73,3 +72,12 @@ We track **price trends**, firmware update notes, and recurring quality signals 
 New buying guides are published regularly as product cycles and reader needs evolve. Browse category comparisons — smartphones, audio, home tech, and more — on our [latest articles](/en) page. Bookmark this methodology page if you want a quick reminder of how those guides are researched and written.
 
 > **These review principles reflect our 2026 editorial standards and are updated regularly as technology and product lines evolve.**
+
+
+## Related guides
+
+- [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — Anker 737 Power Bank (PowerCore 24K) review: 140W output, 86.4Wh carry-on limit, measured…
+- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
+- [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — We review the Keychron Q1 Pro in 2026: gasket mount, wireless, QMK/VIA support, and build…
+- [Bio Bidet BB- Bliss Review: Water Pressure, Drying, and Fit for](/en/blog/2026-bidets-bio-bidet-bb-2000-review) — Hands-on look at the Bio Bidet BB-2000 Bliss: oscillating nozzle, warm air dryer, heated…
+- [Samsung T9 Portable SSD Review: Is 2,000 MB/s Worth It for Backup?](/en/blog/2026-portable-ssd-samsung-t9-review) — Hands-on look at the Samsung T9 Portable SSD: USB 3.2 Gen 2x2 speeds, TBW endurance, real…
