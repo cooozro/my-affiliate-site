@@ -1,6 +1,8 @@
 ---
 title: '연말 선물 전동 칫솔·구강세정기, 음파 vs 회전 방식과 분당 진동·수압으로 고른다'
-description: '연말 선물로 전동 칫솔과 구강세정기를 고를 때 음파·회전 방식, 분당 진동, 압력 센서, 수압과 물통, 배터리를 2026년 12월 쿠팡·알리익스프레스 가격으로 비교합니다.'
+description: >-
+  연말 선물로 전동 칫솔과 구강세정기를 고를 때 음파·회전 방식, 분당 진동, 압력 센서, 수압과 물통, 배터리를 2026년 12월
+  쿠팡·알리익스프레스 가격으로 비교합니다.
 date: '2026-12-20'
 tags:
   - 전동칫솔
@@ -19,13 +21,16 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-electric-toothbrush-water-flosser-gift-buying-guide/woman-brushing-teeth-bathroom-cover.jpg
-coverImageAlt: A woman in a white shirt rinsing a toothbrush at a bathroom sink in soft daylight
+coverImageAlt: >-
+  A woman in a white shirt rinsing a toothbrush at a bathroom sink in soft
+  daylight
 coverImageAltKo: 밝은 욕실 세면대에서 칫솔을 헹구는 흰 셔츠 차림의 여성
 coverImageCredit: Photo by Miriam Alonso / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7623578'
-coverImageSourceUrl: 'https://www.pexels.com/photo/woman-wearing-white-shirt-brushing-teeth-in-a-white-bathroom-7623578/'
-updatedAt: '2026-12-20T11:20:00.000Z'
+coverImageSourceUrl: >-
+  https://www.pexels.com/photo/woman-wearing-white-shirt-brushing-teeth-in-a-white-bathroom-7623578/
+updatedAt: '2026-12-20T12:22:31.299Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개된 제조사 스펙, 판매처 표기, 방수·안전 인증 정보와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -75,7 +80,7 @@ updatedAt: '2026-12-20T11:20:00.000Z'
 | 모델 | 유형 | 핵심 공개 스펙 | 가격(2026-12-20 조회) |
 | --- | --- | --- | --- |
 | 필립스 소닉케어 3100 시리즈 | 음파 전동칫솔 | 분당 31,000회, 압력 센서, 2분 타이머, 약 14일 배터리 | 54,900원 |
-| 오랄비 iO2 | 회전·미세진동 전동칫솔 | 3모드, 압력 센서(회전 감속), 2분 타이머, 최대 4주 배터리 | 87,220원 |
+| 오랄비 i O2 | 회전·미세진동 전동칫솔 | 3모드, 압력 센서(회전 감속), 2분 타이머, 최대 4주 배터리 | 87,220원 |
 | 필립스 소닉케어 다이아몬드클린 9000 스페셜 에디션 | 음파 전동칫솔 | 분당 62,000회, 4모드 × 3강도, 압력 센서, 앱 연동 | 209,000원 |
 | 필립스 소닉케어 무선 파워플로서 3000 | 무선 구강세정기 | 분당 1,400회, 250ml, 노즐 2개, 2모드 × 3강도, IPX7 | 114,900원 |
 | 오아 클린이워터B | 무선 구강세정기 | 분당 1,800회, 350ml, 5모드, IPX7, USB-C | 39,900원 |
@@ -284,10 +289,10 @@ Seago의 장기 배터리 음파 칫솔입니다. 제조사 공개 자료 기준
 ## 관련 가이드
 
 - [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide) — 연말 선물 마사지건을 진폭, 스톨포스, 무게, 소음으로 비교했습니다.
-- [여름용 예산 피트니스 밴드, 핏빗·샤오미·어메이즈핏 맞대결](/ko/blog/2026-budget-fitness-trackers-head-to-head) — 예산 피트니스 밴드 세 모델을 배터리와 센서로 맞대결했습니다.
+- [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 온수매트, 카본매트, 전기요를 소비전력과 누진 전기요금, KC 안전인증, 세탁 조건으로 비교합니다. 2026년 12월 쿠팡 판매가 기준 네 모델의 강점과 한계를…
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — 여러 기기를 동시에 꽂을 때 실제로 나오는 전력을 비교했습니다.
-- [비행기에 들고 탈 보조배터리, Wh·PD만 보면 선택이 쉬워진다](/ko/blog/2026-budget-power-banks-guide) — 휴대용 보조배터리를 용량과 PD 출력으로 고르는 기준입니다.
-
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 휴대용 보조배터리를 용량과 PD 출력으로 고르는 기준입니다.
+- [샤오미 밴드 11 vs 어메이즈핏 Bip 6 vs 핏빗, 겨울 운동에서 누가 이기나](/ko/blog/2026-budget-fitness-trackers-head-to-head) — 예산 피트니스 밴드 세 모델을 배터리와 센서로 맞대결했습니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

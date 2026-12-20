@@ -33,7 +33,7 @@ coverImageProvider: pexels
 coverImageAssetId: '8801681'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8801681/pexels-photo-8801681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-08-26T14:14:08.648Z'
+updatedAt: '2026-12-20T12:22:46.838Z'
 publishedAt: '2026-07-18T03:46:35.985Z'
 ---
 ## Editorial Overview
@@ -267,8 +267,6 @@ Often yes. A Cumulus-style PCM protector layered under a sensible AC and fan str
 
 **Judged by real purchase criteria**, most summer sleepers should start with a **passive PCM layer plus a smart AC and fan plan**, and only step up to an active water or air system if they truly overheat every night. When you do go active, choose air for a maintenance-free life or water for the deepest hold — and count the subscription, refills, and three-year running cost, not just the sticker, before you decide.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## Spec cross-check: what to verify before you shortlist
 
 Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
@@ -289,5 +287,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

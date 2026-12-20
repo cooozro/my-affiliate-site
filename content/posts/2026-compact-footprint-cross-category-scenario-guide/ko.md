@@ -29,7 +29,7 @@ coverImageCredit: Photo by Max Vakhtbovych / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '6980571'
 coverImageSourceUrl: 'https://images.pexels.com/photos/6980571/pexels-photo-6980571.jpeg'
-updatedAt: '2026-09-09T01:00:29.302Z'
+updatedAt: '2026-12-20T12:22:46.675Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 ---
 ## 편집부 개요
@@ -353,8 +353,6 @@ Roborock은 Q7 Max+ 계열에 LiDAR 지도, 금지 구역, 최대 5,500파스칼
 
 가장 분명한 구매 판단은 **가장 큰 쾌적 문제를 푸는 압축기 하나, 가장 자주 먹는 식사를 만드는 상판 가열 기기 하나, 제자리에서 관리할 수 있는 청소 체계 하나**입니다. 이 시험을 통과하지 못한 카테고리는 건너뜁니다. 작은 집에서 사용하지 않는 성능은 공짜가 아닙니다. 다음 폭염 일상이 필요로 할 상판, 콘센트, 벽을 먼저 차지합니다.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -375,5 +373,3 @@ Roborock은 Q7 Max+ 계열에 LiDAR 지도, 금지 구역, 최대 5,500파스칼
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

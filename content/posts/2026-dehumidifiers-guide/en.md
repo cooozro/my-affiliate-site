@@ -1,6 +1,9 @@
 ---
 title: 'Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor'
-description: 'Checked 20 December 2026: three mini dehumidifiers, two 11–12L compressor units and four AliExpress portables compared on tank size, noise, drainage and cost.'
+description: >-
+  Checked 20 December 2026: three mini dehumidifiers, two 11–12L compressor
+  units and four AliExpress portables compared on tank size, noise, drainage and
+  cost.
 date: '2026-07-01'
 tags:
   - dehumidifier
@@ -21,7 +24,7 @@ imageSearchKeywords:
   - home dehumidifier
   - room dehumidifier appliance
 coverImageAltKo: 습한 실내의 제습기
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.250Z'
 topicId: meta-dehumidifiers
 topicCluster: air-quality
 automationBuffer: true
@@ -194,11 +197,11 @@ Check Korean power (220V/60Hz), plug type, Korean manual and app support, and do
 
 ## Related guides
 
-- [Midea MAD50C1ZWS Dehumidifier Review: Pint Capacity, Noise, and Real Daily Energy Cost](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — capacity, noise, and daily electricity for a large dehumidifier.
 - [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — air purifiers to manage winter indoor air alongside humidity.
+- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor-drying context that pairs with a dehumidifier.
+- [Midea MAD50C1ZWS Dehumidifier Review: Pint Capacity, Noise, and Real Daily Energy Cost](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — capacity, noise, and daily electricity for a large dehumidifier.
 - [Three Compact Air Purifiers for Small Rooms: Which One Actually Cleans the Air?](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared.
-- [Summer Washing Machines: Humid Laundry, Sports Loads, Vacation Prep, and Quiet AC Apartments](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor-drying context that pairs with a dehumidifier.
-
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |

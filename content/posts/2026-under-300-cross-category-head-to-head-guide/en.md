@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: '3183150'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1280
-updatedAt: '2026-08-26T09:45:03.397Z'
+updatedAt: '2026-12-20T12:22:41.381Z'
 publishedAt: '2026-07-20T00:05:21.473Z'
 noindex: false
 automationBuffer: false
@@ -246,10 +246,10 @@ Reserve **15–20%** for the hidden kit: HDMI cable and VESA arm (monitor), extr
 
 ## Related guides
 
-- [Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723) — Case-study checklist for one-person summer apartments — nine cross-category checks across…
-- [Family Home Essentials: Five Scenarios for 3–5 Person Households From Fridge Capacity to Floor Care](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Pool, Picnic, Park: How IP Rating and Watts Pick Your Summer Bluetooth Speaker](/en/blog/2026-summer-bluetooth-speakers-guide) — portable audio scenarios
+- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — Coupang and AliExpress picks checked 20 December 2026: monitors, fans, power banks, speak…
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
+- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — portable audio scenarios
 - [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 ## Final Verdict
 

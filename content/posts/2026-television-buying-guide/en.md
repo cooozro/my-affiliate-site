@@ -1,6 +1,9 @@
 ---
 title: 'Sixty-Five-Inch TVs for Winter Sports, Streaming, and HDMI 2.1 Gaming'
-description: 'Checked 20 Dec 2026: LG OLED C4, Samsung QLED, LG QNED, Withlife 65-inch UHD and Samsung Crystal 65-inch TVs compared on brightness, refresh rate and price.'
+description: >-
+  Checked 20 Dec 2026: LG OLED C4, Samsung QLED, LG QNED, Withlife 65-inch UHD
+  and Samsung Crystal 65-inch TVs compared on brightness, refresh rate and
+  price.
 date: '2026-07-10'
 tags:
   - television
@@ -21,7 +24,7 @@ coverImage: /images/posts/2026-television-buying-guide/smart-tv-living-room-cove
 coverImageAlt: smart TV in a living room setup for summer sports and streaming
 coverImageAltKo: 여름 스포츠와 스트리밍을 위한 거실 스마트 TV
 coverImageCredit: Photo by Jens Kreuter / Unsplash
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.376Z'
 automationBuffer: true
 publishedAt: '2026-07-10T11:32:02.328Z'
 ---
@@ -194,11 +197,11 @@ Drywall may not hold a TV's weight, so check for plywood reinforcement or wall s
 
 ## Related guides
 
+- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
 - [Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?](/en/blog/2026-gaming-consoles-scenario-guide) — how to pick a console to pair with a 4K TV.
 - [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — how to prioritise TV, cooling, and air appliances together.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — choosing a family living-room TV alongside other appliances.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — where TV and audio fit in a studio budget.
-
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |

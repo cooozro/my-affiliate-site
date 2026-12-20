@@ -27,7 +27,7 @@ modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
-updatedAt: '2026-12-20T05:32:25.450Z'
+updatedAt: '2026-12-20T12:22:30.886Z'
 automationBuffer: true
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 제조사 기술 문서, 독립 리뷰입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
@@ -210,10 +210,10 @@ automationBuffer: true
 ## 관련 가이드
 
 - [로지텍 Brio 505 vs 레이저 Kiyo Pro Ultra vs 인스타360 Link: 화상 회의용 웹캠, 여름을 버틸 수 있는 것은?](/ko/blog/2026-webcams-remote-work-head-to-head) — 로지텍 Brio 505, 레이저 Kiyo Pro Ultra, 인스타360 Link를 원격 근무용으로 비교합니다: 해상도, 오토포커스, 마이크 품질, 가성비까지.…
-- [여름 재택·원격 근무, 웹캠은 해상도·오토포커스·마이크 7가지 체크](/ko/blog/2026-webcams-checklist) — 재택·원격 회의용 웹캠 구매 전 7항목 — 네이티브 해상도, 오토포커스, 내장 마이크, 저조도, 화각, 거치대 호환, USB 연결. 폭염·방학철 화상 회의 대비…
+- [웹캠 7가지 체크: 해상도·오토포커스·마이크·저조도·거치대까지](/ko/blog/2026-webcams-checklist) — 재택·원격 회의용 웹캠 구매 전 7항목 — 네이티브 해상도, 오토포커스, 내장 마이크, 저조도, 화각, 거치대 호환, USB 연결. 폭염·방학철 화상 회의 대비…
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 2026년 키크론 Q1 Pro를 리뷰합니다: 가스켓 마운트, 무선, QMK/VIA 지원, 빌드 품질. 스펙, 성능, 구매 추천 대상과 건너뛸 대상을 확인하세요.
-- [가성비 모니터, 1080p·1440p보다 패널 타입이 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
-- [첫 기계식 키보드, 핫스왑·적축 이거 하나만 체크해도 된다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 2026년 가성비 기계식 키보드 5종을 스위치 타입, 레이아웃, 핫스왑, 가격 데이터로 비교했습니다. 타이핑·게임별 입문 가이드.
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
+- [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 2026년 가성비 기계식 키보드 5종을 스위치 타입, 레이아웃, 핫스왑, 가격 데이터로 비교했습니다. 타이핑·게임별 입문 가이드.
 ## 최종 평가
 
 | 모델 | 이런 분께 추천 | 이런 분은 패스 |

@@ -1,6 +1,10 @@
 ---
-title: 'Bidet seat checklist: water pressure, drying, toilet fit, and IP rating in seven checks'
-description: 'Checked 20 December 2026: Homeplanet, Cuckoo, Blooming, Daelim Bath and American Standard bidets plus AliExpress models in a seven-point checklist.'
+title: >-
+  Bidet seat checklist: water pressure, drying, toilet fit, and IP rating in
+  seven checks
+description: >-
+  Checked 20 December 2026: Homeplanet, Cuckoo, Blooming, Daelim Bath and
+  American Standard bidets plus AliExpress models in a seven-point checklist.
 date: '2026-07-10'
 tags:
   - bidet
@@ -20,7 +24,7 @@ imageSearchKeywords:
   - bidet
   - toilet seat
   - bathroom
-updatedAt: '2026-12-20T12:16:59.000Z'
+updatedAt: '2026-12-20T12:22:41.181Z'
 liveData: false
 automationBuffer: true
 publishedAt: '2026-07-10T05:25:29.985Z'
@@ -208,11 +212,10 @@ Self-install means the product ships and you connect the T-valve and fix the sea
 ## Related guides
 
 - [Bio Bidet BB- Bliss Review: Water Pressure, Drying, and Fit for](/en/blog/2026-bidets-bio-bidet-bb-2000-review) — a deep review of one bidet model.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bathroom and indoor humidity criteria.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — fitting out studio bathroom and kitchen appliances together.
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — bathroom and electrical safety checks.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor humidity alongside the bidet.
-
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bathroom and indoor humidity criteria.
+- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — bathroom and electrical safety checks.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — fitting out studio bathroom and kitchen appliances together.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

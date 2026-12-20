@@ -30,7 +30,7 @@ coverImageCredit: Photo by Kindel Media / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '4506270'
 coverImageSourceUrl: 'https://images.pexels.com/photos/4506270/pexels-photo-4506270.jpeg'
-updatedAt: '2026-09-09T01:00:30.816Z'
+updatedAt: '2026-12-20T12:22:48.468Z'
 publishedAt: '2026-07-23T06:46:19.243Z'
 ---
 ## 편집부 개요
@@ -226,8 +226,8 @@ publishedAt: '2026-07-23T06:46:19.243Z'
 
 ## 관련 가이드
 
-- [이동식 vs 빌트인 인덕션: 여름 주방을 덜 덥히는 5가지](/ko/blog/2026-induction-cooktops-buying-guide) — 이동식·빌트인 인덕션을 화력(W), 팬 호환, 잠금, 여름 주방 열기 기준으로 비교합니다. 공개 스펙만 사용합니다.
-- [폭염·방학철 작은 방, 선풍기는 풍량·소음·전기료로 고른다](/ko/blog/2026-electric-fans-buying-guide) — 여름 침실·재택 공간용 전기 선풍기 5종을 풍량(CFM), 수면 소음(dB), 에어컨 대비 소비전력 기준으로 비교한 2026년 구매 가이드입니다.
+- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 여름 침실·재택 공간용 전기 선풍기 5종을 풍량(CFM), 수면 소음(dB), 에어컨 대비 소비전력 기준으로 비교한 2026년 구매 가이드입니다.
+- [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 이동식·빌트인 인덕션을 화력(W), 팬 호환, 잠금, 여름 주방 열기 기준으로 비교합니다. 공개 스펙만 사용합니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 - [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
@@ -267,8 +267,6 @@ publishedAt: '2026-07-23T06:46:19.243Z'
 
 결제 전 센서로 RH를 확인하고, 임대에 맞는 환기가 가능한지 다시 보세요. 습도가 이기면 기화 물리를 냉매 일에 억지로 맡기지 말고 이동식 vs 창문형 AC와 여름 에어컨 체크리스트로 넘어가세요.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -289,5 +287,3 @@ publishedAt: '2026-07-23T06:46:19.243Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

@@ -20,7 +20,7 @@ coverImage: >-
 coverImageAlt: 책상 위의 태블릿
 coverImageCredit: Photo by Ksenia Chernaya / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-09-09T01:00:27.884Z'
+updatedAt: '2026-12-20T12:22:45.100Z'
 publishedAt: '2026-08-22T02:33:09.027Z'
 ---
 ## 편집부 개요
@@ -145,7 +145,7 @@ publishedAt: '2026-08-22T02:33:09.027Z'
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무, 게임, 겸용에 맞는 예산 모니터를 찾아보세요. 패널, 해상도, 주사율을 실제 2026년 모델로 설명합니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
-- [30만 원대 폰 살 때 칩셋·업데이트 몇 년인지부터 보라](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
+- [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
 ## 최종 평가
 
 최고의 보급형 태블릿은 전적으로 사용 사례에 달려 있습니다. 독서와 오프라인 미디어에는 Amazon Fire HD 10이 150달러 미만에서 확실한 가성비 선택입니다. 동영상 스트리밍에는 Samsung Galaxy Tab A9+가 90Hz 디스플레이와 쿼드 스피커로 더 나은 올라운더입니다. S펜 필기에는 Samsung Galaxy Tab S6 Lite가 박스에 S펜이 포함되어 있어 여전히 단연 돋보입니다.
@@ -157,8 +157,6 @@ publishedAt: '2026-08-22T02:33:09.027Z'
 | 독서·오프라인 동영상용 Amazon Fire HD 10 | 동영상을 많이 다운로드한다면 microSD 없는 32GB 저장공간 |
 | 90Hz 스트리밍용 Samsung Galaxy Tab A9+ | 무거운 멀티태스커라면 4GB RAM 모델 |
 | S펜 포함 Samsung Galaxy Tab S6 Lite | S펜이 필수 아니라면 Lenovo Tab M11 + 스타일러스 번들 |
-
-<!-- aipick-approval-modules:v1 -->
 
 ## 실무에서 확인할 점
 
@@ -180,5 +178,3 @@ publishedAt: '2026-08-22T02:33:09.027Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

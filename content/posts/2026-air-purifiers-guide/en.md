@@ -1,6 +1,8 @@
 ---
 title: 'Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost'
-description: 'Checked 20 December 2026: OA, SureHome, Winix, Samsung BlueSky and LG PuriCare purifiers plus AliExpress minis compared on coverage, noise and filter cost.'
+description: >-
+  Checked 20 December 2026: OA, SureHome, Winix, Samsung BlueSky and LG PuriCare
+  purifiers plus AliExpress minis compared on coverage, noise and filter cost.
 date: '2026-06-30'
 tags:
   - air purifier
@@ -18,7 +20,7 @@ coverImageAlt: HEPA air purifier in a small bedroom
 coverImageAltKo: 작은 침실의 HEPA 공기청정기
 coverImageCredit: Uploaded via admin
 coverImageProvider: admin-upload
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.936Z'
 automationBuffer: true
 publishedAt: '2026-06-30T13:06:30.000Z'
 imageSearchKeywords:
@@ -45,10 +47,10 @@ This guide compares five air purifiers sold on Coupang on 20 December 2026 (OA P
 | Model | Coupang price | Coverage and features | Price band | Best suited to |
 | --- | --- | --- | --- | --- |
 | OA Pure OA-AP005 | ₩34,800 | OA-AP005, white | ₩30,000 entry | Desk-side or small-room secondary purifier |
-| SureHome 4th-gen compact | ₩126,800 | Small air purifier, 4th generation | ₩100,000 compact | Bedroom or studio main purifier |
+| Sure Home 4th-gen compact | ₩126,800 | Small air purifier, 4th generation | ₩100,000 compact | Bedroom or studio main purifier |
 | Winix Tower Edge Compact | ₩116,100 | 19.8 m² | ₩100,000 compact | Bedroom or study around 20 m² |
-| Samsung BlueSky 3100 | ₩199,000 | 33.1 m² | Around ₩200,000 | Studio or living room around 33 m² |
-| LG PuriCare 360 Hit | ₩244,960 | 50 m² | Around ₩250,000 | Large living room or whole studio (50 m²) |
+| Samsung Blue Sky 3100 | ₩199,000 | 33.1 m² | Around ₩200,000 | Studio or living room around 33 m² |
+| LG Puri Care 360 Hit | ₩244,960 | 50 m² | Around ₩250,000 | Large living room or whole studio (50 m²) |
 
 Prices are Coupang listings from 20 December 2026 and vary by option, coupon, and delivery. For models whose title does not state coverage, each section explains where to check it.
 
@@ -201,17 +203,17 @@ Mini purifiers in the ₩10,000–30,000 range have small coverage and airflow, 
 
 - [Three Compact Air Purifiers for Small Rooms: Which One Actually Cleans the Air?](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared on CADR, filters, and noise.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing winter indoor humidity and condensation.
+- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
 - [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidifier types to use alongside an air purifier.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — where an air purifier fits in a studio shopping order.
-
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
 | OA Pure OA-AP005 (₩34,800) | Want a ₩30,000 desk-side or small-room secondary purifier | Need a main purifier for a large room, or have not checked coverage |
-| SureHome 4th-gen compact (₩126,800) | Want a ₩100,000 compact purifier for a bedroom or studio and can check specs | Have not checked coverage or CADR, or the room is over 30 m² |
+| Sure Home 4th-gen compact (₩126,800) | Want a ₩100,000 compact purifier for a bedroom or studio and can check specs | Have not checked coverage or CADR, or the room is over 30 m² |
 | Winix Tower Edge Compact (₩116,100) | Have a bedroom or study around 20 m² | Need to cover a large living room or open kitchen |
-| Samsung BlueSky 3100 (₩199,000) | Cover a 33 m² studio or living room with brand service and smart features | The space is over 33 m², or filter cost was not checked |
-| LG PuriCare 360 Hit (₩244,960) | Want one unit for a 50 m² living room or open studio | Budget is under ₩200,000, or the home is duplex or high-ceiling |
+| Samsung Blue Sky 3100 (₩199,000) | Cover a 33 m² studio or living room with brand service and smart features | The space is over 33 m², or filter cost was not checked |
+| LG Puri Care 360 Hit (₩244,960) | Want one unit for a 50 m² living room or open studio | Budget is under ₩200,000, or the home is duplex or high-ceiling |
 
 Air purifiers narrow down in the order **room area → filter cost → sleep noise**. For a small-room secondary, the OA Pure; for a 20 m² bedroom, the Winix Tower Edge Compact; for 33 m², the Samsung BlueSky 3100; for a 50 m² living room, the LG PuriCare 360 Hit. Treat AliExpress mini purifiers as secondary only. Prices are snapshots from 20 December 2026 — recheck the final price and option on the listing page before checkout.

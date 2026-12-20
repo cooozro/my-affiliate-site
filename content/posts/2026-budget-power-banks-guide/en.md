@@ -1,6 +1,8 @@
 ---
 title: 'Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks'
-description: 'Checked 20 December 2026: five Coupang power banks and four AliExpress models compared on watt-hours, USB-C PD output and carry-on rules.'
+description: >-
+  Checked 20 December 2026: five Coupang power banks and four AliExpress models
+  compared on watt-hours, USB-C PD output and carry-on rules.
 date: '2026-06-25'
 tags:
   - power bank
@@ -16,7 +18,7 @@ coverImage: >-
   /images/posts/2026-budget-power-banks-guide/portable-power-bank-usb-c-power-bank-cover.jpg
 coverImageAlt: portable power bank on a travel desk
 coverImageCredit: Photo by ready made / Pexels
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.207Z'
 topicId: meta-power-banks
 topicCluster: power
 automationBuffer: true
@@ -246,11 +248,11 @@ Wireless charging loses energy to heat across the coils, so the same capacity gi
 
 ## Related guides
 
+- [Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65](/en/blog/2026-summer-budget-tablets-buying-guide) — Checked 20 December 2026 on Coupang and AliExpress. Galaxy Tab A9 and A9+, Lenovo Tab 10.…
 - [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — a deep review of a flagship high-output power bank.
-- [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — charger and cable rules to pair with a power bank.
-- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — larger watt-hour power for camping and blackouts.
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — the phones you will be charging.
-
+- [Portable Power Stations Buying Guide: Watt-Hours First for Camping, Trips, and Blackouts](/en/blog/2026-portable-power-stations-buying-guide) — larger watt-hour power for camping and blackouts.
+- [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — charger and cable rules to pair with a power bank.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

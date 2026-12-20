@@ -1,6 +1,8 @@
 ---
 title: 'Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts'
-description: 'Coupang and AliExpress picks checked 20 December 2026: Bose, JBL, Tronsmart, Tribit, and Ali waterproof speakers compared on IP rating, watts, and price.'
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: Bose, JBL, Tronsmart,
+  Tribit, and Ali waterproof speakers compared on IP rating, watts, and price.
 date: '2026-06-30'
 tags:
   - bluetooth speaker
@@ -19,7 +21,7 @@ coverImageProvider: pixabay
 coverImageAssetId: 1822629
 coverImageSourceUrl: >-
   https://pixabay.com/get/g81ffd1485e67d1e44ac2c1451e2b2e4ee4fceeac6e4d6c495cd661ecdbb866f84f12e6c7a374408a9af265c66ba1f0b26e1bc12a68b3bbeee212070c0d2f404e_1280.jpg
-updatedAt: '2026-12-20T11:10:54.000Z'
+updatedAt: '2026-12-20T12:22:54.432Z'
 publishedAt: '2026-06-30T08:14:30.000Z'
 coverImageAltKo: 여름 야외의 블루투스 스피커
 noindex: false
@@ -170,18 +172,18 @@ For a daily main speaker, a Coupang product with domestic service and fast deliv
 
 ## Related guides
 
-- [Sony SRS-XG500 Bluetooth speaker review: outdoor sound and battery](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a closer look at a large outdoor speaker's volume and battery.
-- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300 compared](/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — three mid-size portable speakers head to head.
-- [Under ₩300,000 across categories: monitor, fan, power bank, speaker, purifier](/en/blog/2026-under-300-cross-category-buying-guide) — speakers compared at the same budget as other categories.
-- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio choices alongside other appliances.
-
+- [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a closer look at a large outdoor speaker's volume and battery.
+- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: Which Portable Speaker Wins?](/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — three mid-size portable speakers head to head.
+- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
+- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — speakers compared at the same budget as other categories.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio choices alongside other appliances.
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
-| Bose SoundLink Flex 2 (₩179,000) | Buyers wanting brand tuning in a portable water-resistant speaker | Anyone buying by output per won or on a budget under ₩100,000 |
+| Bose Sound Link Flex 2 (₩179,000) | Buyers wanting brand tuning in a portable water-resistant speaker | Anyone buying by output per won or on a budget under ₩100,000 |
 | JBL GO5 (₩55,900) | Buyers wanting a ₩50,000-class brand tiny speaker | Anyone needing loud volume for a group outdoors |
 | Tronsmart T8 (₩119,000) | Campers and picnickers wanting 40W and IPX7 | Dusty job sites where a dust rating is required |
-| Tribit StormBox Micro 2 (₩75,800) | Buyers wanting a brand tiny speaker to hang on a bag or bike | Anyone filling a wide outdoor space with sound |
+| Tribit Storm Box Micro 2 (₩75,800) | Buyers wanting a brand tiny speaker to hang on a bag or bike | Anyone filling a wide outdoor space with sound |
 
 Pick a Bluetooth speaker by **the water and dust where you'll use it and how many people will listen**. For groups at a campsite, the Tronsmart T8 or Ortizan 40W; for daily bathroom or kitchen use, the Bose SoundLink Flex 2 or Tribit PocketGo; for clipping to a bag, the Tribit StormBox Micro 2 or Monster M3. Prices were checked on 20 December 2026 — confirm the final price and option on the listing before checkout.

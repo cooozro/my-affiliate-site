@@ -24,7 +24,7 @@ coverImageAlt: budget smartphone on a desk
 coverImageAltKo: 책상 위의 스마트폰
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-08-31T10:58:57.000Z'
+updatedAt: '2026-12-20T12:22:44.666Z'
 publishedAt: '2026-08-31T01:59:00.296Z'
 noindex: false
 ---
@@ -112,7 +112,7 @@ There is always a new generation coming, and waiting means you never buy. If you
 
 ## Related guides
 
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
 - [Flagship Phones Now: Galaxy S26 Ultra vs iPhone 17 Pro vs Pixel 10 Pro — Which Upgrade Actually Makes Sense?](/en/blog/2026-flagship-smartphone-deep-dive) — We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on camera, battery,…
 - [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 - [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — Find the best budget monitor for work, gaming, or dual use. Panel, resolution, refresh ra…
@@ -142,8 +142,6 @@ Before you buy, think about the total cost of ownership over three years — not
 - [Family 3–5 Person Home Essentials: Scenario Guide](/en/blog/2026-family-3-5-home-essentials-scenario-guide)
 - [Summer Bluetooth Speakers: A Practical Guide](/en/blog/2026-summer-bluetooth-speakers-guide)
 
-<!-- aipick-approval-modules:v1 -->
-
 ## Spec cross-check: what to verify before you shortlist
 
 Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
@@ -164,5 +162,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

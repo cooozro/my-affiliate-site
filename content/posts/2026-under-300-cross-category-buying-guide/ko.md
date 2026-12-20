@@ -1,6 +1,8 @@
 ---
 title: '30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 30만 원 안팎 예산에서 모니터, 선풍기, 보조배터리, 스피커, 공기청정기를 카테고리별로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 30만 원 안팎 예산에서 모니터, 선풍기, 보조배터리, 스피커, 공기청정기를
+  카테고리별로 비교합니다.
 date: '2026-07-11'
 tags:
   - 가성비
@@ -25,7 +27,7 @@ coverImageAlt: budget tech gadgets on a desk
 coverImageAltKo: 책상 위 가성비 테크 기기
 coverImageCredit: Photo by Tranmautritam / Pexels
 coverImageSourceUrl: 'https://www.pexels.com/photo/4158/'
-updatedAt: '2026-12-20T11:08:54.000Z'
+updatedAt: '2026-12-20T12:22:55.260Z'
 publishedAt: '2026-07-11T13:27:19.499Z'
 automationBuffer: true
 ---
@@ -173,12 +175,11 @@ W는 보조배터리가 한 번에 내보낼 수 있는 출력입니다. 165W �
 
 ## 관련 가이드
 
-- [모니터구매 가이드: 해상도·주사율·패널을 예산별로 고르기](/ko/blog/2026-budget-monitors-buying-guide) — 27인치 QHD 모니터를 고를 때의 기준을 더 자세히 다룹니다.
-- [전기 선풍기 구매 가이드: 날개 크기와 풍량, 소음 비교](/ko/blog/2026-electric-fans-buying-guide) — 스탠드형·서큘레이터·탁상형을 비교했습니다.
-- [보조배터리 구매 가이드: 용량과 출력, 비행기 반입 기준](/ko/blog/2026-budget-power-banks-guide) — 20000mAh·PD 출력을 고르는 법을 정리했습니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 같은 예산을 원룸 생활에 맞춰 배분하는 방법은 이 글에서 이어집니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 예산으로 넓힐 때의 우선순위를 다룹니다.
-
+- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 예산으로 넓힐 때의 우선순위를 다룹니다.
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 같은 예산을 원룸 생활에 맞춰 배분하는 방법은 이 글에서 이어집니다.
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 27인치 QHD 모니터를 고를 때의 기준을 더 자세히 다룹니다.
+- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 스탠드형·서큘레이터·탁상형을 비교했습니다.
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 20000mAh·PD 출력을 고르는 법을 정리했습니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

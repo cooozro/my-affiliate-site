@@ -1,6 +1,10 @@
 ---
-title: 'Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5'
-description: 'Coupang and AliExpress picks checked 20 December 2026: Sony WF-C700N, Galaxy Buds3 FE, Soundcore Liberty 4 NC and 5, plus QCY and Baseus ANC earbuds.'
+title: >-
+  Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and
+  5
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: Sony WF-C700N, Galaxy
+  Buds3 FE, Soundcore Liberty 4 NC and 5, plus QCY and Baseus ANC earbuds.
 date: '2026-07-13'
 tags:
   - wireless earbuds
@@ -27,7 +31,7 @@ coverImageProvider: pexels
 coverImageAssetId: 4560166
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4560166/pexels-photo-4560166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:13:10.000Z'
+updatedAt: '2026-12-20T12:22:58.002Z'
 publishedAt: '2026-07-13T08:28:50.000Z'
 automationBuffer: true
 ---
@@ -44,7 +48,7 @@ This guide compares **domestic service and brand fit** against **whether ₩30,0
 | Anker Soundcore Liberty 4 NC | ₩68,600 | Noise cancelling | First ANC in the ₩70,000s |
 | Anker Soundcore Liberty 5 (A3957) | ₩99,900 | Noise cancelling | ANC under ₩100,000 |
 | Sony WF-C700N | ₩132,790.0 | Noise-cancelling wireless earbuds | Sony brand and fit |
-| Samsung Galaxy Buds3 FE | ₩134,740 | Galaxy Buds3 FE | Galaxy smartphone users |
+| Samsung Galaxy Buds 3 FE | ₩134,740 | Galaxy Buds3 FE | Galaxy smartphone users |
 
 ## 1. Anker Soundcore Liberty 4 NC — ₩68,600
 
@@ -176,11 +180,11 @@ For workouts, an IPX5 or higher claim and a secure fit matter. Several models he
 
 ## Related guides
 
-- [Wireless earbuds spec comparison: ANC, battery, and codecs in tables](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
-- [Budget wireless earbuds roundup: picks by price tier](/en/blog/2026-budget-wireless-earbuds-top5) — wireless earbud candidates by budget.
-- [Business-trip ANC headphones: from Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC headphone comparison continues here.
-- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
-
+- [Budget Wireless Earbuds: Battery, Codec, and ANC Specs Compared Across Three Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
+- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
+- [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — wireless earbud candidates by budget.
+- [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC headphone comparison continues here.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
 ## Final Verdict
 
 | Model | Recommended situation | Review concern |
@@ -188,10 +192,10 @@ For workouts, an IPX5 or higher claim and a secure fit matter. Several models he
 | Anker Soundcore Liberty 4 NC (₩68,600) | First ANC entry under ₩70,000 | ANC depth and call quality fall short of premium models |
 | Anker Soundcore Liberty 5 (₩99,900) | Anker's newer ANC under ₩100,000 | Two to three times the price of ₩30,000–40,000 AliExpress earbuds |
 | Sony WF-C700N (₩132,790.0) | Sony brand and fit | Three to five times the price of AliExpress ANC earbuds |
-| Samsung Galaxy Buds3 FE (₩134,740) | Galaxy smartphone users | Convenience features may be limited on iPhone or other brands |
-| QCY MeloBuds N70 ($45.90) | LDAC, wireless charging, 50 hours around ₩40,000–60,000 | No domestic service; check reviews for ANC feel |
+| Samsung Galaxy Buds 3 FE (₩134,740) | Galaxy smartphone users | Convenience features may be limited on iPhone or other brands |
+| QCY Melo Buds N70 ($45.90) | LDAC, wireless charging, 50 hours around ₩40,000–60,000 | No domestic service; check reviews for ANC feel |
 | QCY T13 ANC ($23.19) | Lowest-cost ANC commuter earbuds in the ₩20,000–30,000 range | Sound and isolation below premium models |
 | Baseus Bass EP10 Ultra ($35.13) | –55 dB and 65-hour claims in the ₩30,000–40,000 range | dB and battery are seller claims |
-| QCY HT21 MeloBuds N65 ($39.53) | –60 dB, LDAC, and eight-mic claims | Seller figures need review verification |
+| QCY HT21 Melo Buds N65 ($39.53) | –60 dB, LDAC, and eight-mic claims | Seller figures need review verification |
 
 **Bottom line:** for commute ANC with domestic service and brand fit, the Soundcore Liberty 4 NC / 5, Sony WF-C700N, and Galaxy Buds3 FE are safe. To save with LDAC and long-battery claims, compare QCY MeloBuds N70 / HT21 N65 and Baseus EP10 Ultra. Prices were checked on 20 December 2026 — confirm on the listing before checkout.

@@ -1,6 +1,8 @@
 ---
 title: '원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈리아·JONR·샤오미·삼성 로봇청소기 4종과 호환 소모품 4종을 원룸·물걸레·지도 관리·대형 평수 시나리오로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈리아·JONR·샤오미·삼성 로봇청소기 4종과 호환 소모품 4종을 원룸·물걸레·지도
+  관리·대형 평수 시나리오로 비교합니다.
 date: '2026-07-02'
 tags:
   - 로봇청소기
@@ -25,7 +27,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8566426
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8566426/pexels-photo-8566426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:53.278Z'
 automationBuffer: true
 publishedAt: '2026-07-02T01:23:30.000Z'
 ---
@@ -55,7 +57,7 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 
 ![홈리아 스마트 물걸레 로봇청소기 클린스테이션 화이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/0iVyO4VhidUuT-G40qsmGf5CW_2Gz6kyOiVw6EuLN3OoK4Gl4xkelmvFA6YnKWHrQmKoOe-lv9KKPSQUzUa1FFTLHbzxBbdbii7medUolVZIpvdCPRV5p1OHhMLb1F-CfUBGTckU74mt6VHOYYNXfGQKKfOuUwsXqS-NBGBLRde9HJVBRRv1Cr_w8HxBUspp-DHs8i0KMzGeIxHbf-pvuwJeqFcHZQ_bmX6CVW_NMp-t4G_XmrkEnQ2pc-foDfMwqqmsEM9h8ZtGO0G11ofJYL82R36_k4o2bkFt9qMhO9uysxquaVy89idKQUw2zfn8_ZWEEIwFSxfsXSemoUmfkDW_0gvHUTHPukWKax2RYSNhe2R4I62VSTODAkurt-P965WoVcTiNp2uxyk5PfqEJQd7Q-ea-qUh1F4JoNaTkGzDfAMmypiJYaQfbuQpr5C0_BPFbO64hA41i4QgZ-FpbsmfOM6ShKeU5MgXgxsIi9_aV-CPMJaUgKYMknUnfMk15GOlh7V9GYBnhtDbv3nPJCtOCQVsSMcg)
 
-쿠팡 판매 제목에 스마트 물걸레 청소, 강력 흡입, 자동충전, 화이트 색상과 클린스테이션 구성이 적힌 모델입니다. 2026년 12월 20일 조회 가격은 289,820원으로 이 글의 네 모델 중 가장 낮고, 로켓배송 표시가 붙어 있습니다. 원룸처럼 바닥 면적이 좁고 가구가 붙어 있는 집에서는 30만 원 안팎으로 물걸레와 자동충전을 같이 챙기는 것이 현실적인 출발점입니다. 다만 판매 제목만으로는 자동 먼지 비움이나 물걸레 자동세척·건조가 이 가격 구성에 포함됐는지 단정하기 어렵습니다. 결제 전에 선택한 옵션 이름과 상품 이미지에서 도크에 먼지통 비움·물통 세척 기능이 있는지 확인하고, 도크를 놓을 폭(보통 본체보다 20~30cm 넓게 잡으면 안전)을 먼저 재 두세요. 좁은 원룸에서 책상 위나 소파 틈새처럼 큰 본체가 닿지 않는 곳은 별도 소형 청소기로 보완하는 편이 낫습니다.
+쿠팡 판매 제목에 스마트 물걸레 청소, 강력 흡입, 자동충전, 화이트 색상과 클린스테이션 구성이 적힌 모델입니다. 2026년 12월 20일 조회 가격은 289,820원으로 이 글의 네 모델 중 가장 낮고, 로켓배송 표시가 붙어 있습니다. 원룸처럼 바닥 면적이 좁고 가구가 붙어 있는 집에서는 30만 원 안팎으로 물걸레와 자동충전을 같이 챙기는 것이 현실적인 출발점입니다. 다만 판매 제목만으로는 자동 먼지 비움이나 물걸레 자동세척·건조가 이 가격 구성에 포함됐는지 단정하기 어렵습니다. 결제 전에 선택한 옵션 이름과 상품 이미지에서 도크에 먼지통 비움·물통 세척 기능이 있는지 확인하고, 도크를 놓을 폭(보통 본체보다 20–30cm 넓게 잡으면 안전)을 먼저 재 두세요. 좁은 원룸에서 책상 위나 소파 틈새처럼 큰 본체가 닿지 않는 곳은 별도 소형 청소기로 보완하는 편이 낫습니다.
 
 **알리익스프레스 대안:** USB 충전식 3-in-1 미니 스위핑 로봇청소기 1500Pa ($5.79)
 
@@ -145,7 +147,7 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 
 ### 도크 자동 먼지 비움이 없으면 먼지통을 얼마나 자주 비워야 하나요?
 
-집 면적과 반려동물 유무에 따라 다르지만, 먼지통 용적이 작은 모델은 1~2회 청소마다 비워야 할 수도 있습니다. 자주 비우기 싫다면 자동 먼지 비움이 표기된 모델을 고르고, 대신 전용 먼지봉투 교체 비용과 구하기 쉬운지를 함께 따져 보세요. 봉투가 잘 맞지 않으면 먼지 비움이 제대로 되지 않을 수 있습니다.
+집 면적과 반려동물 유무에 따라 다르지만, 먼지통 용적이 작은 모델은 1–2회 청소마다 비워야 할 수도 있습니다. 자주 비우기 싫다면 자동 먼지 비움이 표기된 모델을 고르고, 대신 전용 먼지봉투 교체 비용과 구하기 쉬운지를 함께 따져 보세요. 봉투가 잘 맞지 않으면 먼지 비움이 제대로 되지 않을 수 있습니다.
 
 ### 로봇청소기 문턱은 어느 정도까지 넘나요?
 
@@ -154,10 +156,10 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 ## 관련 가이드
 
 - [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 도크 형태와 물걸레 관리, 소모품 호환을 기준으로 한 아파트용 로봇청소기 비교입니다.
-- [여름 무선 스틱 청소기: 에어컨 실내, 반려 털, 방학 청소 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 로봇청소기와 스틱 청소기를 같이 쓰는 조합과 관리법을 다룹니다.
+- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 로봇청소기와 스틱 청소기를 같이 쓰는 조합과 관리법을 다룹니다.
+- [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 마이디어·삼성 그랑데·LG 트롬 세탁기 5종과 알리 4종을 시나리오별로 비교합니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 로봇청소기까지 한 번에 맞출 때의 우선순위를 정리했습니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족이 늘수록 바닥 관리 장비를 어떻게 나누는지 비교했습니다.
-
 ## 최종 평가
 
 | 시나리오 | 추천 제품 | 검토 시 우려 |

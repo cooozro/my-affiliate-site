@@ -1,6 +1,8 @@
 ---
 title: 'Under ₩300,000 Across Categories: What Each Product Type Gives Back'
-description: 'Coupang and AliExpress picks checked 20 December 2026: monitors, fans, power banks, speakers, and air purifiers compared at a ₩300,000 budget.'
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: monitors, fans, power
+  banks, speakers, and air purifiers compared at a ₩300,000 budget.
 date: '2026-07-11'
 tags:
   - budget
@@ -25,7 +27,7 @@ coverImageAlt: budget tech gadgets on a desk
 coverImageAltKo: 책상 위 가성비 테크 기기
 coverImageCredit: Photo by Tranmautritam / Pexels
 coverImageSourceUrl: 'https://www.pexels.com/photo/4158/'
-updatedAt: '2026-12-20T11:08:54.000Z'
+updatedAt: '2026-12-20T12:22:55.220Z'
 publishedAt: '2026-07-11T13:27:19.499Z'
 automationBuffer: true
 ---
@@ -173,12 +175,11 @@ On paper a 40W claim looks stronger, but output is a seller figure and tuning, b
 
 ## Related guides
 
-- [Monitor buying guide: resolution, refresh rate, and panel by budget](/en/blog/2026-budget-monitors-buying-guide) — deeper criteria for choosing a 27-inch QHD monitor.
-- [Electric fan buying guide: blade size, airflow, and noise](/en/blog/2026-electric-fans-buying-guide) — stand fans, circulators, and desk fans compared.
-- [Power bank buying guide: capacity, output, and airline rules](/en/blog/2026-budget-power-banks-guide) — how to choose 20000mAh and PD output.
-- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how to allocate the same budget across a one-person studio.
-- [Family home essentials for 3–5 person households: five scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — priorities when the budget grows with a family.
-
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — priorities when the budget grows with a family.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how to allocate the same budget across a one-person studio.
+- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — deeper criteria for choosing a 27-inch QHD monitor.
+- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — stand fans, circulators, and desk fans compared.
+- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — how to choose 20000mAh and PD output.
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
@@ -186,7 +187,7 @@ On paper a 40W claim looks stronger, but output is a seller figure and tuning, b
 | Qubix VSG271QHD165 monitor (₩169,000) | Buyers who want QHD 165Hz gaming under ₩170,000 | Anyone who needs 4K/OLED or has not checked the panel type |
 | Shinil SIF-1214CPNK fan (₩49,900) | Households wanting a domestic-brand stand fan under ₩50,000 | Anyone without winter storage space or wanting a circulator |
 | UGREEN Nexode PB726 power bank (₩89,520) | Buyers who need 165W and 20000mAh for a laptop too | Anyone fine with 100W or wanting less weight |
-| Bose SoundLink Flex 2 (₩179,000) | Buyers who value brand tuning in a portable water-resistant speaker | Anyone shopping on output-per-won in the ₩30,000 range |
-| Samsung BlueSky 3100 (₩199,000) | Buyers wanting a 33.1 m² purifier under ₩300,000 | Anyone planning to cover a large open living room with one unit, or not checking filter cost |
+| Bose Sound Link Flex 2 (₩179,000) | Buyers who value brand tuning in a portable water-resistant speaker | Anyone shopping on output-per-won in the ₩30,000 range |
+| Samsung Blue Sky 3100 (₩199,000) | Buyers wanting a 33.1 m² purifier under ₩300,000 | Anyone planning to cover a large open living room with one unit, or not checking filter cost |
 
 ₩300,000 is a budget for either maxing one category or splitting across two for daily convenience. Pick the categories with the clearest payoff first (monitor, air purifier), then fill remaining budget with fans, mini gadgets, and AliExpress alternatives. Prices were checked on 20 December 2026 — confirm the final amount on the listing before checkout.

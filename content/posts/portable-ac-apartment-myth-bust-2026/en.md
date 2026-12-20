@@ -24,7 +24,7 @@ coverImageAlt: portable air conditioner in an apartment room
 coverImageAltKo: 원룸의 이동식 에어컨
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Rafael Gonzales / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-09-09T01:00:40.391Z'
+updatedAt: '2026-12-20T12:22:41.428Z'
 ---
 > **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
@@ -72,11 +72,11 @@ Who should skip: renters with casement or vertical windows should skip any unit 
 
 ## Related guides
 
-- [Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723) — Case-study checklist for one-person summer apartments — nine cross-category checks across…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Family Home Essentials: Five Scenarios for 3–5 Person Households From Fridge Capacity to Floor Care](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
+- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — Checked 20 December 2026: Quore, 21st Century, Carrier and Cuckoo window ACs plus AliExpr…
+- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
 - [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 - [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
 ## FAQ
 
 ### Does a higher BTU portable AC cool my apartment faster?
@@ -97,9 +97,9 @@ A 10,000 SACC unit with a CEER of 13 typically draws 800–1,000 watts on high. 
 ## Related guides on AI Pick & Report
 
 - [Heat-wave blackout readiness checklist](/en/blog/2026-heatwave-blackout-home-readiness-checklist)
-- [Solo apartment home essentials checklist](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723)
+- Solo apartment home essentials checklist
 - [Family 3–5 home essentials scenario guide](/en/blog/2026-family-3-5-home-essentials-scenario-guide)
-- [Under-$300 cross-category head-to-head guide](/en/blog/2026-under-300-cross-category-head-to-head-guide)
+- Under-$300 cross-category head-to-head guide
 
 ## Key takeaways
 

@@ -17,7 +17,7 @@ topicId: meta-summer-heat-bundle
 topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
-updatedAt: '2026-09-09T01:00:36.796Z'
+updatedAt: '2026-12-20T12:22:54.869Z'
 coverImage: /images/posts/2026-summer-heat-bundle-buying-guide/electric-fan-room-cover.jpg
 coverImageAlt: 선풍기
 coverImageAltKo: 선풍기
@@ -212,10 +212,10 @@ publishedAt: '2026-08-11T08:04:01.612Z'
 ## 관련 가이드
 
 - [소형 공간 대결: COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 깊이·폭·실사용 용량 대결: 좁은 원룸 옷장을 위한 COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기.
-- [창문형 에어컨 방별 가이드: 원룸·아이방·폭염 수면](/ko/blog/2026-window-ac-room-scenario-guide) — 여름 폭염에 맞춘 창문·벽걸이(슬롯) 에어컨을 방 크기, 설치 제약, 수면 소음 시나리오로 고르는 가이드입니다.
+- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 여름 폭염에 맞춘 창문·벽걸이(슬롯) 에어컨을 방 크기, 설치 제약, 수면 소음 시나리오로 고르는 가이드입니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
-- [휴대용 SSD, USB 속도·TBW·백업은 이렇게 고르세요](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…
+- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…
 ## 구매 전 다섯 가지 확인 사항
 
 1. **방 크기를 측정하세요.** 냉방 및 제습 용량은 BTU와 핀트로 표시됩니다. 너무 작은 제품은 따라가지 못하고, 너무 큰 제품은 에너지를 낭비합니다.
@@ -248,8 +248,6 @@ publishedAt: '2026-08-11T08:04:01.612Z'
 
 이번 여름, 가장 큰 고민거리를 기준으로 스택을 구성하세요. 습도가 문제라면 제습기부터 시작하세요. 열이 문제라면 창문형 에어컨을 고려하세요. 그리고 항상 수분 보충과 저열 조리를 염두에 두세요. 올바른 조합으로 밀폐된 여름 주간을 견딜 수 있을 뿐만 아니라 즐길 수도 있습니다.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -270,5 +268,3 @@ publishedAt: '2026-08-11T08:04:01.612Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

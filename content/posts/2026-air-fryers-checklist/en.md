@@ -1,6 +1,10 @@
 ---
-title: 'Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks'
-description: 'Checked 20 December 2026: Homeplanet, Hira, OYEAH and Shinil air fryers plus four AliExpress liners organised into seven pre-purchase checks.'
+title: >-
+  Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven
+  Checks
+description: >-
+  Checked 20 December 2026: Homeplanet, Hira, OYEAH and Shinil air fryers plus
+  four AliExpress liners organised into seven pre-purchase checks.
 date: '2026-07-04'
 tags:
   - air fryer
@@ -25,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 1370082
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1370082/pexels-photo-1370082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.165Z'
 automationBuffer: true
 publishedAt: '2026-07-04T06:43:31.577Z'
 ---
@@ -234,11 +238,11 @@ A peeled basket sticks and can expose metal, so check whether the maker sells a 
 
 ## Related guides
 
+- [Bidet seat checklist: water pressure, drying, toilet fit, and IP rating in seven checks](/en/blog/2026-bidets-checklist) — Checked 20 December 2026: Homeplanet, Cuckoo, Blooming, Daelim Bath and American Standard…
+- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — kitchen capacity planning.
 - [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — kitchen circuit and power context for the air fryer.
 - [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — choosing other kitchen appliances.
-- [Fuzzy Logic vs Induction: What Actually Changes Rice Cooker Results](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
-- [Open-Kitchen Summer: Five Refrigerators for 1–4 Person Homes by Capacity, kWh, and dB](/en/blog/2026-refrigerators-buying-guide) — kitchen capacity planning.
-
+- [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

@@ -1,0 +1,38 @@
+{
+  "slug": "2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
+  "hash": "736f8a53b410e5a054c95a5fc45e587ebeb9d1cee84ea54bb84529ceee196bce",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides an in-depth, original, and well-structured comparative buying guide for bedding and mattress vacuums in both English and Korean. It features concrete specs, current pricing from December 2026, honest limitations, and clear affiliate disclosures.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited topics, deceptive tactics, or doorway-style content. Safe and informative."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides concrete models, pricing, detailed comparison tables, realistic scenarios, and clear buying advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure included near the top in both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims regarding UV sterilization and suction are appropriately caveated as manufacturer specs and assisted by real certification references (KCL)."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions are complete, fully translated, and maintain parity in content structure and product selection."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-20T12:22:38.102Z"
+}

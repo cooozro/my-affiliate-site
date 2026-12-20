@@ -1,7 +1,7 @@
 ---
 draft: false
 date: '2026-10-01'
-updatedAt: '2026-10-02T06:07:05.024Z'
+updatedAt: '2026-12-20T12:22:58.236Z'
 manualOrigin: true
 automationBuffer: false
 writingProvider: manual
@@ -57,8 +57,7 @@ tags:
 
   <!-- 대표 이미지 1장 -->
   <div style="text-align: center; margin: 2.5rem 0;">
-    <img src="/images/posts/aipick-editorial-review-tozo-nc9-pro-ldac/tozo-nc9-pro.jpg" alt="[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남" loading="lazy" style="max-width:100%; height:auto; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
-  </div>
+      </div>
 
   <!-- 도입부 -->
   <section class="intro-section" style="margin-bottom: 2.5rem; background: rgba(37, 99, 235, 0.08); padding: 1.8rem; border-radius: 12px; border-left: 5px solid #2563eb;">
@@ -173,7 +172,7 @@ tags:
         <rect x="400" y="230" width="170" height="140" rx="12" fill="#1c1e29"/>
         <circle cx="485" cy="272" r="22" fill="#ff5c5c"/>
         <text x="485" y="279" font-size="13" font-weight="700" fill="#12131a" text-anchor="middle">참고</text>
-        <text x="485" y="316" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">~40–59h*</text>
+        <text x="485" y="316" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">약 40–59h*</text>
         <text x="485" y="338" font-size="12" fill="#9ea0ac" text-anchor="middle">케이스 포함 추정</text>
         <text x="485" y="354" font-size="10" fill="#6b6d78" text-anchor="middle">*베이스 NC9 기준 참고치</text>
 
@@ -294,7 +293,6 @@ tags:
 
 </body>
 </html>
-
 
 ## 관련 가이드
 

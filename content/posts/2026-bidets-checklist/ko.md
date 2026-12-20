@@ -1,6 +1,8 @@
 ---
 title: '비데 7가지 체크: 수압·건조·변기 규격·방수 등급까지'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·쿠쿠·블루밍·대림바스·아메리칸스탠다드 비데 5종과 알리 4종을 체크리스트로 정리합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·쿠쿠·블루밍·대림바스·아메리칸스탠다드 비데 5종과 알리 4종을 체크리스트로
+  정리합니다.
 date: '2026-07-10'
 tags:
   - 비데
@@ -20,7 +22,7 @@ imageSearchKeywords:
   - bidet
   - toilet seat
   - bathroom
-updatedAt: '2026-12-20T12:16:59.000Z'
+updatedAt: '2026-12-20T12:22:41.183Z'
 liveData: false
 automationBuffer: true
 publishedAt: '2026-07-10T05:25:29.985Z'
@@ -208,11 +210,10 @@ publishedAt: '2026-07-10T05:25:29.985Z'
 ## 관련 가이드
 
 - [바이오 비데 BB- 블리스 리뷰: 수압, 건조, 그리고 설치 적합성](/ko/blog/2026-bidets-bio-bidet-bb-2000-review) — 비데 한 모델을 깊게 리뷰한 글입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 욕실·실내 습기 관리 기준입니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 욕실·주방 가전을 함께 맞추는 글입니다.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 욕실·전기 안전을 점검하는 체크리스트입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 욕실·실내 습기와 함께 보면 좋은 글입니다.
-
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 욕실·실내 습기 관리 기준입니다.
+- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 욕실·전기 안전을 점검하는 체크리스트입니다.
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 욕실·주방 가전을 함께 맞추는 글입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

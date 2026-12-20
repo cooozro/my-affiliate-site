@@ -1,6 +1,10 @@
 ---
-title: 'Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes'
-description: 'Checked 20 December 2026: five Coupang rice cookers (Zeben, Cuckoo, Luniel, Cuchen) and four AliExpress models explained by heating type and presets.'
+title: >-
+  Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really
+  changes
+description: >-
+  Checked 20 December 2026: five Coupang rice cookers (Zeben, Cuckoo, Luniel,
+  Cuchen) and four AliExpress models explained by heating type and presets.
 date: '2026-07-05'
 tags:
   - rice cooker
@@ -27,7 +31,7 @@ coverImageProvider: pexels
 coverImageAssetId: 4682110
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4682110/pexels-photo-4682110.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:07:18.000Z'
+updatedAt: '2026-12-20T12:22:41.335Z'
 automationBuffer: true
 publishedAt: '2026-07-05T02:44:08.822Z'
 ---
@@ -230,11 +234,10 @@ IH cookers draw relatively high power, so sharing one 220V circuit with an air c
 ## Related guides
 
 - [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — how induction heating works and how to check kitchen circuit capacity.
-- [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — the checklist for another appliance that shares kitchen power.
 - [Capsule vs semi-auto vs fully automatic coffee machines: brew time and upkeep](/en/blog/2026-coffee-machines-head-to-head) — coffee machine comparison for the same morning kitchen.
-- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — picking kitchen appliances by capacity and running cost.
 - [Dishwasher Place Settings, dB, and Liters: What the Specs Actually Mean](/en/blog/2026-dishwashers-explainer) — how to read appliance spec sheets.
-
+- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — picking kitchen appliances by capacity and running cost.
+- [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — the checklist for another appliance that shares kitchen power.
 ## Key takeaways
 
 1. **Fuzzy logic is a control method based on temperature sensing.** "Digital" in a title is not enough; check the control stages and sensor description on the product page.

@@ -1,6 +1,10 @@
 ---
-title: 'Winter washing machines: indoor drying, sports loads, and year-end laundry sprints'
-description: 'Checked 20 December 2026: Midea, Samsung Grande and LG Tromm washers plus four AliExpress accessories compared by winter laundry scenario.'
+title: >-
+  Winter washing machines: indoor drying, sports loads, and year-end laundry
+  sprints
+description: >-
+  Checked 20 December 2026: Midea, Samsung Grande and LG Tromm washers plus four
+  AliExpress accessories compared by winter laundry scenario.
 date: '2026-07-10'
 tags:
   - washing machine
@@ -22,7 +26,7 @@ coverImageAlt: white front load washing machine in a laundry room
 coverImageAltKo: 세탁실에 있는 흰색 전면형 세탁기
 coverImageCredit: Photo by PlanetCare / Unsplash
 coverImageSourceUrl: 'https://unsplash.com/photos/symELidEVhs'
-updatedAt: '2026-12-20T12:16:59.000Z'
+updatedAt: '2026-12-20T12:22:41.391Z'
 automationBuffer: true
 publishedAt: '2026-07-10T07:11:46.885Z'
 ---
@@ -156,10 +160,9 @@ A main washing machine needs Korean delivery installation, service and drain con
 
 - [Heat Pump vs Vented Dryers: Five Picks for Humid Summer Indoor Laundry](/en/blog/2026-clothes-dryers-buying-guide) — comparing a washer-dryer with a separate dryer.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — winter indoor drying and humidity criteria.
-- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — portable washers for small homes.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — setting washer capacity for a family.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — compact washer criteria for studios.
-
+- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — portable washers for small homes.
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

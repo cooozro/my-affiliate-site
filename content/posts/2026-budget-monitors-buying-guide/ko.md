@@ -1,6 +1,8 @@
 ---
 title: '가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 큐빅스·클라인즈·한성·주연테크 27인치 모니터 5종과 알리 휴대용 모니터 4종을 패널·주사율·가격으로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 큐빅스·클라인즈·한성·주연테크 27인치 모니터 5종과 알리 휴대용 모니터 4종을
+  패널·주사율·가격으로 비교합니다.
 date: '2026-06-27'
 tags:
   - 모니터
@@ -15,7 +17,7 @@ liveData: false
 coverImage: /images/posts/2026-budget-monitors-buying-guide/cover.jpg
 coverImageAlt: 책상의 모니터
 coverImageCredit: Photo by sebagee / Pixabay
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:43.920Z'
 automationBuffer: true
 publishedAt: '2026-06-27T01:16:46.000Z'
 coverImageProvider: pixabay
@@ -81,7 +83,7 @@ coverImageAltKo: 책상의 모니터
 
 ![한성컴퓨터 FHD IPS 144Hz 게이밍 모니터 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qO55QbU4kZ-13RTwqGLlnlWz6yi17OZukkzL1AKnSlouUz9eDcxECUd9dbjnQdzXhSvt8mSZdIDo93HMMmzSKt1Af941wxIBGhJoqc704Z5Y3879MF9Zw6fl0V_BTlBIzH3tGH1Hiar5gRKDCxmO8SGGeIU5opbZsgTkalYMidcwMa8M_pVlk6RVwDmDz3D2xcfAHB3r7ZFWlQyLFGRRLI10vh8yY4YjTpuVnTZF_yqOf1882LQFJaaqdqGohIFaalRXg79DTV60LD7Zx0B9qQeqclEA96QwxWP5BbY-OmrbvDuzGkyLSOmUBsa73bbtV-PSLforCHG3ZBbWpP_74MhrhATDXdImHUMUKsGz70V0kNRg9Nt7XL62rc1B9DKOUpZDyVxtQ5n22mtz9pIw8Wh5290xkNejeCBqGZxyJHkYhcKyvG5-XMUbjCjB145vb3pHdZ8EDRLHq0Wnt7vkfEe4USzMAfhMAK1rphxewHTDzl-IfIMfoDHWVIOB2biDu_xsx7OAhTu23kXDgGsOJ3s=)
 
-쿠팡 판매 제목에 한성컴퓨터 FHD IPS 144Hz 게이밍 모니터라고 적힌 모델입니다. 94,610원으로 로켓배송 표시가 있으며, 이 글의 다섯 모델 중 가장 저렴합니다. IPS 패널에 144Hz 주사율을 갖춰 10만 원 이하에서 FPS·캐주얼 게임 입문용으로 적합합니다. 검색 결과에서 같은 모델의 가격대가 94,610원~131,040원으로 여러 옵션(화면 크기·스탠드·무결점 여부 등)이 보이므로, 결제 전 선택 옵션의 화면 크기(24인치인지 27인치인지)와 가격을 확인하세요. 144Hz를 제대로 쓰려면 그래픽카드와 케이블(DP 또는 HDMI 2.0 이상)도 함께 맞춰야 합니다.
+쿠팡 판매 제목에 한성컴퓨터 FHD IPS 144Hz 게이밍 모니터라고 적힌 모델입니다. 94,610원으로 로켓배송 표시가 있으며, 이 글의 다섯 모델 중 가장 저렴합니다. IPS 패널에 144Hz 주사율을 갖춰 10만 원 이하에서 FPS·캐주얼 게임 입문용으로 적합합니다. 검색 결과에서 같은 모델의 가격대가 94,610원약 131,040원으로 여러 옵션(화면 크기·스탠드·무결점 여부 등)이 보이므로, 결제 전 선택 옵션의 화면 크기(24인치인지 27인치인지)와 가격을 확인하세요. 144Hz를 제대로 쓰려면 그래픽카드와 케이블(DP 또는 HDMI 2.0 이상)도 함께 맞춰야 합니다.
 
 **강점:** 10만 원 이하에서 IPS·144Hz를 챙길 수 있어 가격 대비 게이밍 체감이 큽니다. 한성컴퓨터 국내 A/S를 기대할 수 있습니다.
 
@@ -139,11 +141,11 @@ coverImageAltKo: 책상의 모니터
 
 표시 정가 $66.25에서 11% 할인된 $58.39, 최근 주문 수 668건으로 조회된 15.6인치 FHD IPS 휴대용 모니터입니다. 판매 제목에 1920×1080 IPS 패널, USB-C·HDMI 입력, 스마트폰·노트북·PC·닌텐도 스위치용이라고 적혀 있습니다. 15.6인치 FHD는 휴대용으로 가장 흔한 크기로, 노트북 옆 서브 화면이나 여행용 모니터로 무난합니다. 2.5K 고해상도가 필요 없다면 가격과 크기의 균형이 좋습니다.
 
-### 4. 접이식 모니터 스탠드 (360도 회전, VESA 75×75, 9~18.4인치용) — $6.99
+### 4. 접이식 모니터 스탠드 (360도 회전, VESA 75×75, 9–18.4인치용) — $6.99
 
 ![접이식 모니터 스탠드 360도 회전 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb8ec4b1908b3455781b548954b39dc11f.png)
 
-표시 정가 $13.99에서 49% 할인된 $6.99, 최근 주문 수 2,234건으로 조회된 접이식 스탠드입니다. 판매 제목에 360도 회전, 다각도 조절, VESA 75×75mm, 9~18.4인치 화면용이라고 적혀 있습니다. 위의 휴대용 모니터를 책상 위에 세워 높이를 맞추거나 태블릿 거치대처럼 쓰는 용도입니다. 다만 9~18.4인치 소형 화면 전용이므로, 24~27인치 데스크톱 모니터는 무게를 버티지 못할 수 있습니다. 휴대용 모니터와 함께 살 때만 고려하세요.
+표시 정가 $13.99에서 49% 할인된 $6.99, 최근 주문 수 2,234건으로 조회된 접이식 스탠드입니다. 판매 제목에 360도 회전, 다각도 조절, VESA 75×75mm, 9–18.4인치 화면용이라고 적혀 있습니다. 위의 휴대용 모니터를 책상 위에 세워 높이를 맞추거나 태블릿 거치대처럼 쓰는 용도입니다. 다만 9–18.4인치 소형 화면 전용이므로, 24–27인치 데스크톱 모니터는 무게를 버티지 못할 수 있습니다. 휴대용 모니터와 함께 살 때만 고려하세요.
 
 <p><a href="https://s.click.aliexpress.com/e/_c41vPPRr" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ZEUSLAP 16인치 현재 가격 보기 →</strong></a></p>
 <p><a href="https://s.click.aliexpress.com/e/_c3CPqarj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ZSUS 14인치 현재 가격 보기 →</strong></a></p>
@@ -158,7 +160,7 @@ coverImageAltKo: 책상의 모니터
 
 **QHD 고주사율 게이밍:** 큐빅스 VSG271QHD165(169,000원). 그래픽카드가 QHD 165Hz를 감당하는지 먼저 확인하세요.
 
-**보조·세로 화면:** 주연테크 FHD 100Hz(85,540원) 또는 알리익스프레스 휴대용 모니터(14~16인치, 55~138달러). 이동이 잦으면 휴대용 모니터가 유리합니다.
+**보조·세로 화면:** 주연테크 FHD 100Hz(85,540원) 또는 알리익스프레스 휴대용 모니터(14–16인치, 55–138달러). 이동이 잦으면 휴대용 모니터가 유리합니다.
 
 ## 구매 전 체크리스트
 
@@ -189,10 +191,10 @@ FPS 게임을 자주 하거나 마우스 움직임이 부드럽게 느껴지길 
 ## 관련 가이드
 
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 용도별로 예산 모니터를 고르는 시나리오 가이드입니다.
+- [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 책상 셋업을 맞추는 키보드 선택 기준입니다.
 - [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 모니터와 함께 쓰는 예산 노트북 기준입니다.
-- [첫 기계식 키보드, 핫스왑·적축 이거 하나만 체크해도 된다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 책상 셋업을 맞추는 키보드 선택 기준입니다.
-- [여름 이동·방학 WFH, USB-C 허브는 PD 통과·포트 구성으로 고른다](/ko/blog/2026-usb-c-hubs-buying-guide) — 노트북과 모니터를 잇는 USB-C 허브 비교입니다.
-
+- [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 갤럭시탭 A9·A9+, 레노버 Tab 10.1, 뮤패드 K11과 알리 태블릿을 가격·저장공간·용도별로…
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 노트북과 모니터를 잇는 USB-C 허브 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

@@ -1,6 +1,9 @@
 ---
 title: 'Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area'
-description: 'Checked 20 December 2026 on Coupang and AliExpress: four robot vacuums and four consumable kits compared for studio, mopping, mapping and large-home scenarios.'
+description: >-
+  Checked 20 December 2026 on Coupang and AliExpress: four robot vacuums and
+  four consumable kits compared for studio, mopping, mapping and large-home
+  scenarios.
 date: '2026-07-02'
 tags:
   - robot vacuum
@@ -25,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8566426
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8566426/pexels-photo-8566426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.339Z'
 automationBuffer: true
 publishedAt: '2026-07-02T01:23:30.000Z'
 ---
@@ -154,10 +157,10 @@ It varies by robot and by threshold shape (a sharp step versus a slope), so chec
 ## Related guides
 
 - [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — dock types, mopping upkeep, and consumable compatibility compared for apartments.
-- [Cordless Stick Vacuums for Summer: AC-Sealed Rooms, Pet Hair, and School-Break Messes](/en/blog/2026-cordless-vacuums-scenario-guide) — how stick vacuums and robot vacuums split the work and how to maintain both.
+- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide) — how stick vacuums and robot vacuums split the work and how to maintain both.
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — Checked 20 December 2026: Midea, Samsung Grande and LG Tromm washers plus four AliExpress…
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how robot vacuums rank when a one-person studio buys everything at once.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how floor-care tools divide up as a household grows.
-
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

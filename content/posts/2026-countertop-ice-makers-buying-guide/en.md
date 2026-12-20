@@ -1,6 +1,9 @@
 ---
 title: 'Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost'
-description: 'Checked 20 December 2026: Cuckoo, Duplex, Shinil, Airrex and Magic Chef ice makers plus AliExpress options compared on ice shape, output, cleaning and cost.'
+description: >-
+  Checked 20 December 2026: Cuckoo, Duplex, Shinil, Airrex and Magic Chef ice
+  makers plus AliExpress options compared on ice shape, output, cleaning and
+  cost.
 date: '2026-07-20'
 tags:
   - countertop ice maker
@@ -29,7 +32,7 @@ coverImageProvider: pexels
 coverImageAssetId: '11931271'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11931271/pexels-photo-11931271.jpeg?auto=compress&cs=tinysrgb&w=1280
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.247Z'
 automationBuffer: true
 publishedAt: '2026-07-20T08:28:51.349Z'
 ---
@@ -198,11 +201,11 @@ Drain all water, dry the interior, and cover it to keep dust out. Before the nex
 
 ## Related guides
 
-- [Capsule vs Semi-Auto vs Fully Automatic: Summer Kitchen Heat and Milk Systems](/en/blog/2026-coffee-machines-head-to-head) — coffee machines to pair with a home café counter.
-- [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — coffee machine types and common myths explained.
 - [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — water and filter criteria that go with an ice maker.
+- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — Checked 20 December 2026: Midea, Cooing, Carrier, Samsung Bespoke and LG Dios refrigerato…
+- [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — coffee machine types and common myths explained.
+- [Capsule vs semi-auto vs fully automatic coffee machines: brew time and upkeep](/en/blog/2026-coffee-machines-head-to-head) — coffee machines to pair with a home café counter.
 - [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — how summer heat raises ice demand at home.
-
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |

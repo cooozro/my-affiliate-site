@@ -23,7 +23,7 @@ coverImageSourceUrl: 'https://www.pexels.com/photo/1037995/'
 coverImageCredit: Pexels
 coverImageAlt: Folded bedding and warm blanket on a tidy bed
 coverImageAltKo: 정돈된 침대 위 접힌 이불과 따뜻한 담요
-updatedAt: '2026-08-26T14:14:08.812Z'
+updatedAt: '2026-12-20T12:22:58.278Z'
 publishedAt: '2026-08-08T04:24:35.467Z'
 ---
 ## Editorial Overview
@@ -190,8 +190,6 @@ Plan for electricity (usually a few dollars per season at sleep settings), occas
 4. **Proper storage extends lifespan** — fold loosely and avoid heavy items on top.
 5. **Replace old blankets** if they lack auto-off or show signs of wear. Safety first.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## Spec cross-check: what to verify before you shortlist
 
 Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
@@ -212,5 +210,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

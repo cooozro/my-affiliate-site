@@ -1,6 +1,10 @@
 ---
-title: 'Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets'
-description: 'Checked 20 December 2026: HanKyoungHee, Homea, Vibre, Chaison and Shark stick vacuums plus AliExpress parts compared by winter cleaning scenario.'
+title: >-
+  Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest
+  resets
+description: >-
+  Checked 20 December 2026: HanKyoungHee, Homea, Vibre, Chaison and Shark stick
+  vacuums plus AliExpress parts compared by winter cleaning scenario.
 date: '2026-07-09'
 tags:
   - cordless vacuum
@@ -16,7 +20,7 @@ liveData: false
 imageSearchKeywords:
   - cordless stick vacuum cleaner
   - cordless vacuum hardwood floor
-updatedAt: '2026-12-20T12:13:58.000Z'
+updatedAt: '2026-12-20T12:22:41.244Z'
 coverImage: >-
   /images/posts/2026-cordless-vacuums-scenario-guide/cordless-stick-vacuum-cleaner-cover.jpg
 coverImageAlt: cordless stick vacuum cleaning a home floor
@@ -155,11 +159,10 @@ The auto-empty dock spins its motor briefly only when the vacuum is docked, to p
 ## Related guides
 
 - [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — pairing a robot vacuum with a stick vacuum.
-- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — robot vacuum comparison by dock and mop care.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — priorities for fitting out a studio including cleaning.
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how to split floor-care tools as a family grows.
 - [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — winter indoor dust and filter care.
-
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how to split floor-care tools as a family grows.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — priorities for fitting out a studio including cleaning.
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — robot vacuum comparison by dock and mop care.
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

@@ -23,7 +23,7 @@ coverImageAlt: webcam
 coverImageAltKo: 웹캠
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by geralt / Pixabay
 coverImageProvider: pixabay
-updatedAt: '2026-09-05T10:20:44.000Z'
+updatedAt: '2026-12-20T12:22:57.022Z'
 publishAfter: '2026-09-05'
 publishedAt: '2026-09-05T01:20:47.504Z'
 noindex: false
@@ -121,11 +121,11 @@ If you want the most features, the **Insta360 Link** is the most impressive. The
 
 ## Related guides
 
-- [Webcam Checklist for Summer Remote Work: Resolution, Focus, and Mic Quality](/en/blog/2026-webcams-checklist) — Seven checks for WFH webcams: native resolution, autofocus, mic quality, low light, field…
+- [Webcam Checklist: Native Resolution, Autofocus, Mic, Low Light, and Mount Fit](/en/blog/2026-webcams-checklist) — Seven checks for WFH webcams: native resolution, autofocus, mic quality, low light, field…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
 - [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
 ## Spec cross-check: what to verify before you shortlist
 
 Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
@@ -146,5 +146,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

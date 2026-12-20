@@ -1,6 +1,11 @@
 ---
-title: 'Refrigerators for one to four people: capacity, running cost, and kitchen noise'
-description: 'Checked 20 December 2026: Midea, Cooing, Carrier, Samsung Bespoke and LG Dios refrigerators compared by capacity and household size, plus AliExpress add-ons.'
+title: >-
+  Refrigerators for one to four people: capacity, running cost, and kitchen
+  noise
+description: >-
+  Checked 20 December 2026: Midea, Cooing, Carrier, Samsung Bespoke and LG Dios
+  refrigerators compared by capacity and household size, plus AliExpress
+  add-ons.
 date: '2026-07-09'
 tags:
   - refrigerator
@@ -15,7 +20,7 @@ draft: false
 noindex: false
 liveData: false
 createdAt: '2026-07-09T00:20:00.000Z'
-updatedAt: '2026-12-20T12:16:59.000Z'
+updatedAt: '2026-12-20T12:22:41.332Z'
 imageSearchKeywords:
   - modern refrigerator kitchen
 coverImage: >-
@@ -228,12 +233,11 @@ No. Even at the same top grade, a larger capacity uses more kWh. The grade only 
 
 ## Related guides
 
+- [Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — ice and frozen storage alongside the fridge.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — the laundry scenarios that go with the fridge.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — fitting out appliances for a larger household.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — criteria for small studio refrigerators.
-- [Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — ice and frozen storage alongside the fridge.
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
-
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

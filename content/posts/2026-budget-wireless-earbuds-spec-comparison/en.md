@@ -25,7 +25,7 @@ coverImageAlt: wireless earbuds on a desk
 coverImageAltKo: 책상 위의 무선 이어폰
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-09-07T14:33:54.000Z'
+updatedAt: '2026-12-20T12:22:45.261Z'
 publishedAt: '2026-09-07T05:33:56.614Z'
 noindex: false
 ---
@@ -84,8 +84,8 @@ Buy this if your real-world use matches the scenarios in this report.
 
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
+- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
 - [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 ## Spec cross-check: what to verify before you shortlist
 
@@ -107,5 +107,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

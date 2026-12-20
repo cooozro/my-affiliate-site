@@ -1,6 +1,8 @@
 ---
 title: '이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 신일·해피콜 이동식 인덕션과 나비엔매직·쿠첸 빌트인 3구, 알리 보조용품 4종을 화력·전원·냄비 호환으로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 신일·해피콜 이동식 인덕션과 나비엔매직·쿠첸 빌트인 3구, 알리 보조용품 4종을
+  화력·전원·냄비 호환으로 비교합니다.
 date: '2026-07-16'
 tags:
   - 인덕션
@@ -18,7 +20,7 @@ imageSearchKeywords:
   - induction cooktop kitchen
   - portable induction burner
   - modern kitchen stove
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:50.267Z'
 coverImage: >-
   /images/posts/2026-induction-cooktops-buying-guide/induction-cooktop-kitchen-portable-induction-bur-cover.jpg
 coverImageAlt: 실내의 induction cooktop kitchen
@@ -63,13 +65,13 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ![신일 프리미엄 인덕션 전기레인지 2구 SHL-DB228BK (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/NbX_7ZOe_EdLSKQsNd2uESlOYjRoNYydF-ZORIizluUutt3hkMNTvb9NDzaG1umCC0UM4RFabP2haOmA0NmfOWuDjcqmnKE_iZldW23CL_RZdJm8gEHMGC4G0tG9vTCmbw1MxUKhIz69nMLaD81POm0GjgrfcDK6YniMvn9MVgBFaEHHKLhdrKDEFNx26syV0GIL22cRbbCJ00ZPJkNQc5OzGuBqKigyD1lWH2POUYGuYSerYCDqzTj5bkaeJJv9fPV7y85JAExR2zGtqG4HMdFE_GwghJzLMOzp1-_Xmuyut-wZVb-PSiOGj2zHDIxd51tqKjVXU6ZntrpBYMiKa-la51dLaISTknJD8iArpU5Zvf_V5gfxRCzcGU3IDYVyOnpyOz-r4SBewqOA726JPnQGjSkOR9jY3qe33EUunfpVxHIJEGM5Lp2Yhhj2RyK65BpZJ9EiW_FACqSl5ZNzfOniO6qeovOzosJomMBGuO2FoQ_MB91cnS0Hdm2Bno1bRc2AW1Q1u7n2cNRYLP4ncuCTQHIuUZ4X)
 
-쿠팡 판매 제목에 신일 프리미엄 인덕션 전기레인지 2구, 프리스탠딩, 모델명 SHL-DB228BK가 적힌 이동식 2구 모델입니다. 1구보다 넓은 조리대가 필요하지만, 국물 요리와 팬 요리를 동시에 올려 둘 수 있어 1~2인 가구 주방에서 활용도가 높습니다. 로켓배송 표시가 있고 127,900원으로 이 글의 이동식 모델 중 가장 비쌉니다. 다만 2구를 동시에 최대 화력으로 쓰면 소비 전력이 커지므로, 같은 회로에 전자레인지·에어프라이어·전기포트를 함께 꽂는 것은 피해야 합니다. 각 구의 정확한 와트와 코드 길이, 프리스탠딩 받침의 안정감은 판매 페이지에서 확인하세요.
+쿠팡 판매 제목에 신일 프리미엄 인덕션 전기레인지 2구, 프리스탠딩, 모델명 SHL-DB228BK가 적힌 이동식 2구 모델입니다. 1구보다 넓은 조리대가 필요하지만, 국물 요리와 팬 요리를 동시에 올려 둘 수 있어 1–2인 가구 주방에서 활용도가 높습니다. 로켓배송 표시가 있고 127,900원으로 이 글의 이동식 모델 중 가장 비쌉니다. 다만 2구를 동시에 최대 화력으로 쓰면 소비 전력이 커지므로, 같은 회로에 전자레인지·에어프라이어·전기포트를 함께 꽂는 것은 피해야 합니다. 각 구의 정확한 와트와 코드 길이, 프리스탠딩 받침의 안정감은 판매 페이지에서 확인하세요.
 
 **강점:** 두 개의 구로 반찬과 국을 동시에 조리할 수 있어 시간을 아낍니다. 프리스탠딩 방식이라 타공 없이 조리대 위에 올려 쓰고, 이사할 때 들고 갈 수 있습니다.
 
 **한계:** 1구보다 조리대 폭을 많이 차지하고, 2구 동시 사용 시 같은 회로의 다른 가전과 충돌할 수 있습니다. 판매 제목에 구별 와트가 없으므로 상세 페이지의 정격 소비전력을 확인해야 합니다.
 
-**추천 시나리오:** 조리대 폭이 60cm 이상 있고, 국과 반찬을 동시에 만들어야 하는 1~2인 가구·오피스텔 주방.
+**추천 시나리오:** 조리대 폭이 60cm 이상 있고, 국과 반찬을 동시에 만들어야 하는 1–2인 가구·오피스텔 주방.
 
 <p><a href="https://link.coupang.com/a/jDtjldxj52" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 신일 SHL-DB228BK 현재 가격 보기 →</strong></a></p>
 
@@ -119,7 +121,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ![쿠첸 IH BLACK 3400 3구 인덕션 방문설치 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/H3QRGTtlvTBz5nXoH_6iM8c_RcIXjPwgLelT4n7mN8C0dAjqrDWa9cbrNZ8yyNs9v-ADEpFQssLxSLxc9bCIguDv8y4B4YzGNAdijdEzkVx3o89_dEEtkWZbSiXssz5dD7VrF1chFmKRYhZB1MhbsktGeYLLF_BHzDayzb7NyVrFKW7HPZC_VTBI3SfdvH_lTQU1MXXHnf0F3PwY8xXwSeMDahpNJ7cbU0b4Ydwpxksg3Og1LXzetjfajduMvvsdzLpZLCzaFaJ7FCxIxtp8zueCrReELX3uPvZq4CEBwWCmTmh7s-lgPSQm2TKHhTZeGQhkutoTOXl8Q1xdhbK19riAMwC0X4_DoF7fYQSmVxE-tltSW0g1pybaCOytAgqcm59MLevcOY_C1pF9vlhc5kGTBipg1aRo7HWKuCM_ixeDaeBXUOmJEXxDyZerb3uOEfFJ4mg6UJJiPW9AUVludsmLRFXkdspoqxvVncIqjmMr77oxEk5hn_4jk-r2uQdrPOEW51gmbe3HHorRWPvimAUA)
 
-쿠팡 판매 제목에 쿠첸 IH BLACK 3400 3구 인덕션, 방문설치가 적힌 빌트인 모델입니다. 모델명에 3400이 들어가 있는데, 이는 보통 3구 합계 또는 최대 출력과 관련된 표기이므로 정확한 구별 와트는 판매 페이지에서 확인해야 합니다. 265,050원으로 이 글의 빌트인 3구 중 가장 저렴하고 로켓배송·무료배송 표시가 있습니다. 기존 쿠첸 레인지 교체나 첫 빌트인 인덕션을 가성비로 들이려는 집에 맞습니다. 다만 쿠첸 IH BLACK 3400은 검색 결과에서 판매 옵션에 따라 가격대가 달라지므로(조회 기준 265,050원~340,000원대), 결제 전 선택 옵션의 정확한 모델명과 가격을 확인하세요. 방문설치 비용과 타공 치수도 함께 문의해야 합니다.
+쿠팡 판매 제목에 쿠첸 IH BLACK 3400 3구 인덕션, 방문설치가 적힌 빌트인 모델입니다. 모델명에 3400이 들어가 있는데, 이는 보통 3구 합계 또는 최대 출력과 관련된 표기이므로 정확한 구별 와트는 판매 페이지에서 확인해야 합니다. 265,050원으로 이 글의 빌트인 3구 중 가장 저렴하고 로켓배송·무료배송 표시가 있습니다. 기존 쿠첸 레인지 교체나 첫 빌트인 인덕션을 가성비로 들이려는 집에 맞습니다. 다만 쿠첸 IH BLACK 3400은 검색 결과에서 판매 옵션에 따라 가격대가 달라지므로(조회 기준 265,050원약 340,000원대), 결제 전 선택 옵션의 정확한 모델명과 가격을 확인하세요. 방문설치 비용과 타공 치수도 함께 문의해야 합니다.
 
 **강점:** 브랜드 빌트인 3구 중 가격이 가장 낮고, 방문설치와 무료배송 표시가 있습니다. 검정 유리 상판으로 주방 인테리어가 단정해 보입니다.
 
@@ -141,7 +143,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ![PESKOE 5000W 원형 인덕션 쿠커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5a36503082ea424fb1ac837efc5c8478o.png)
 
-표시 정가 $87.57에서 50% 할인된 $43.78로 조회된 PESKOE 5000W 원형(볼 형태) 인덕션 쿠커입니다. 판매 제목에 업소용·가정용, 훠궈용이라고 적혀 있습니다. 5000W는 일반 가정용 16A 회로에서 단독으로 쓰기에도 높은 출력이라, 전용 회로와 차단기 용량을 반드시 전기 공사 담당자에게 확인해야 합니다. 가정용 1~2인 조리에는 2,000W 안팎의 쿠팡 모델이 더 안전하고 보증도 기대할 수 있습니다.
+표시 정가 $87.57에서 50% 할인된 $43.78로 조회된 PESKOE 5000W 원형(볼 형태) 인덕션 쿠커입니다. 판매 제목에 업소용·가정용, 훠궈용이라고 적혀 있습니다. 5000W는 일반 가정용 16A 회로에서 단독으로 쓰기에도 높은 출력이라, 전용 회로와 차단기 용량을 반드시 전기 공사 담당자에게 확인해야 합니다. 가정용 1–2인 조리에는 2,000W 안팎의 쿠팡 모델이 더 안전하고 보증도 기대할 수 있습니다.
 
 ### 3. 인덕션 실리콘 보호 매트 (22cm 원형, 4개) — $3.27
 
@@ -164,7 +166,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 **원룸·자취방(조리대 좁음):** 해피콜 슬림 1구(54,900원)나 신일 SHL-M2000WT(62,900원). 설치 없이 올려 쓰고, 안 쓸 때는 치워 둘 수 있습니다.
 
-**1~2인 가구 동시 조리:** 신일 SHL-DB228BK 2구(127,900원). 국과 반찬을 동시에 올릴 수 있지만, 조리대 폭과 같은 회로의 다른 가전을 확인하세요.
+**1–2인 가구 동시 조리:** 신일 SHL-DB228BK 2구(127,900원). 국과 반찬을 동시에 올릴 수 있지만, 조리대 폭과 같은 회로의 다른 가전을 확인하세요.
 
 **신축·리모델링 주방:** 나비엔매직 ERI-3603AF(295,000원) 또는 쿠첸 IH BLACK 3400(265,050원). 방문설치와 타공 치수·전용 회로를 먼저 확인해야 합니다.
 
@@ -198,11 +200,11 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ## 관련 가이드
 
-- [퍼지 로직·IH·멀티쿡, 밥솥에서 실제로 달라지는 것](/ko/blog/2026-rice-cookers-explainer) — IH 가열 방식이 밥솥에서 어떤 차이를 만드는지 설명합니다.
-- [여름 주방 더위·방학 간식, 에어프라이어 용량·와트·세척 7가지 체크](/ko/blog/2026-air-fryers-checklist) — 인덕션과 같은 회로에 쓰기 전에 확인할 에어프라이어 전력 기준입니다.
+- [카운터톱 제빙기, 너겟과 총알 얼음·하루 생산량·3년 비용으로 고르기](/ko/blog/2026-countertop-ice-makers-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 쿠쿠·듀플렉스·신일·에어렉스·매직쉐프 제빙기 5종과 알리 대안을 얼음 모양, 생산량, 세척, 비용으로…
+- [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — IH 가열 방식이 밥솥에서 어떤 차이를 만드는지 설명합니다.
 - [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 주방 전원·설치 공간을 함께 보는 정수기 비교입니다.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 작은 주방 조리대 위에 올릴 가전을 고르는 기준입니다.
-
+- [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 인덕션과 같은 회로에 쓰기 전에 확인할 에어프라이어 전력 기준입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

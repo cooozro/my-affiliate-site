@@ -18,7 +18,7 @@ imageSearchKeywords:
   - clothes dryer laundry room
   - laundry dryer appliance
   - heat pump dryer
-updatedAt: '2026-09-09T01:00:28.427Z'
+updatedAt: '2026-12-20T12:22:45.696Z'
 coverImage: >-
   /images/posts/2026-clothes-dryers-buying-guide/clothes-dryer-laundry-room-laundry-dryer-applian-cover.jpg
 coverImageAlt: 실내의 clothes dryer laundry room
@@ -185,7 +185,7 @@ publishedAt: '2026-07-15T06:38:55.823Z'
 
 ## 관련 가이드
 
-- [여름 세탁기: 습한 실내 건조, 방학 운동복, 휴가 전 세탁, 냉방 실내 소음](/ko/blog/2026-washing-machines-scenario-guide) — 여름 세탁기 시나리오 — 습한 실내 건조, 방학 운동복·흙얼룩, 휴가 전 일괄 세탁, 에어컨 실내 소음을 공개 스펙 기준으로 비교합니다.
+- [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 여름 세탁기 시나리오 — 습한 실내 건조, 방학 운동복·흙얼룩, 휴가 전 일괄 세탁, 에어컨 실내 소음을 공개 스펙 기준으로 비교합니다.
 - [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가구 빨래량 맥락
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
@@ -222,8 +222,6 @@ publishedAt: '2026-07-15T06:38:55.823Z'
 | GE GTD58EBSNWS | 플래그십 저소음·스팀 패키지 원함 |
 | Electrolux ELFE7637AT | 예산이 약 $800 이하로 고정 |
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -244,5 +242,3 @@ publishedAt: '2026-07-15T06:38:55.823Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

@@ -25,7 +25,7 @@ coverImage: >-
 coverImageAlt: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T10:12:13.773Z'
+updatedAt: '2026-12-20T12:22:58.905Z'
 automationBuffer: true
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제조사 공개 스펙, RTINGS·TechRadar·Tom's Guide·PCMag·Expert Reviews의 공개 리뷰와 실측, 2026년 12월 20일 쿠팡·국내 판매처 가격입니다. TV와 주변기기 가격은 판매처와 옵션에 따라 수시로 바뀝니다.
@@ -238,11 +238,11 @@ RTINGS 기준으로 65인치의 30도 시야각(혼합 시청) 권장 거리는 
 
 ## 관련 가이드
 
-- [창문 닫고 시원하게: 여름 스포츠·스트리밍·HDMI 2.1 게이밍 TV 5선](/ko/blog/2026-television-buying-guide) — 여름 스포츠 눈부심, HDMI 2.1 게이밍, 에어컨 켠 HDR 시청 기준 TV 5종 비교. OLED 대 미니 LED 선택 가이드.
-- [여름 주방·오픈형 평면, 1~4인 가구 냉장고는 용량·kWh·소음으로 고른다](/ko/blog/2026-refrigerators-buying-guide) — LG·삼성·GE·Frigidaire·Haier 프렌치 도어 5종 — 가구당 용량, kWh, 오픈 주방 소음을 비교한 2026 여름 구매 가이드.
-- [여름 이동·방학 WFH, USB-C 허브는 PD 통과·포트 구성으로 고른다](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
-- [여름·방학 실내 게임 — 저장·독점·4K에 맞는 콘솔 시나리오 가이드](/ko/blog/2026-gaming-consoles-scenario-guide) — 폭염·방학 시즌 거실·침실 게임 시나리오별 추천. SSD 저장공간, 플랫폼 독점작, Game Pass·PS Plus 구독, 4K 출력까지 공개 스펙 기준 편집부…
-- [가성비 모니터, 1080p·1440p보다 패널 타입이 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
+- [65인치 TV, 겨울 스포츠·스트리밍·게이밍에 맞게 고르는 다섯 가지](/ko/blog/2026-television-buying-guide) — 여름 스포츠 눈부심, HDMI 2.1 게이밍, 에어컨 켠 HDR 시청 기준 TV 5종 비교. OLED 대 미니 LED 선택 가이드.
+- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — LG·삼성·GE·Frigidaire·Haier 프렌치 도어 5종 — 가구당 용량, kWh, 오픈 주방 소음을 비교한 2026 여름 구매 가이드.
+- [겨울방학 실내 게임, PS5·Xbox·스위치·라이트를 언제 고르나](/ko/blog/2026-gaming-consoles-scenario-guide) — 폭염·방학 시즌 거실·침실 게임 시나리오별 추천. SSD 저장공간, 플랫폼 독점작, Game Pass·PS Plus 구독, 4K 출력까지 공개 스펙 기준 편집부…
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
 ## 최종 평가
 
 | 이런 경우... | 선택 | 이런 분은 패스 |

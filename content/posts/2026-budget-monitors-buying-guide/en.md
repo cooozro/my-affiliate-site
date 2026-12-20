@@ -1,6 +1,9 @@
 ---
 title: 'Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo'
-description: 'Checked 20 December 2026: five 27-inch Coupang monitors (Qubix, Kleinz, Hansung, Juyon) compared with four AliExpress portable monitors on panel and price.'
+description: >-
+  Checked 20 December 2026: five 27-inch Coupang monitors (Qubix, Kleinz,
+  Hansung, Juyon) compared with four AliExpress portable monitors on panel and
+  price.
 date: '2026-06-27'
 tags:
   - monitors
@@ -15,7 +18,7 @@ liveData: false
 coverImage: /images/posts/2026-budget-monitors-buying-guide/cover.jpg
 coverImageAlt: computer monitor on a workspace desk
 coverImageCredit: Photo by sebagee / Pixabay
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.198Z'
 automationBuffer: true
 publishedAt: '2026-06-27T01:16:46.000Z'
 coverImageProvider: pixabay
@@ -189,10 +192,10 @@ Check USB-C power delivery, plug type, Korean manual, and A/S. Portable monitors
 ## Related guides
 
 - [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — a scenario guide to budget monitors by use.
+- [First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First](/en/blog/2026-budget-mechanical-keyboards-guide) — keyboard criteria for the same desk setup.
 - [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — budget laptops to pair with a monitor.
-- [First Mechanical Keyboard? Hot-Swap and Switch Type Beat the Hype](/en/blog/2026-budget-mechanical-keyboards-guide) — keyboard criteria for the same desk setup.
-- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide) — USB-C hubs that connect laptops and monitors.
-
+- [Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65](/en/blog/2026-summer-budget-tablets-buying-guide) — Checked 20 December 2026 on Coupang and AliExpress. Galaxy Tab A9 and A9+, Lenovo Tab 10.…
+- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — USB-C hubs that connect laptops and monitors.
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |

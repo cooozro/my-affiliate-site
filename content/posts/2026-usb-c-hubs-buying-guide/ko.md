@@ -1,6 +1,8 @@
 ---
 title: 'USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·베이직기어·유그린·벨킨 USB-C 허브 5종과 알리 4종을 PD 전력·HDMI 4K·10Gbps로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·베이직기어·유그린·벨킨 USB-C 허브 5종과 알리 4종을 PD
+  전력·HDMI 4K·10Gbps로 비교합니다.
 date: '2026-07-06'
 tags:
   - USB-C 허브
@@ -27,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 30708285
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/30708285/pexels-photo-30708285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:10:43.000Z'
+updatedAt: '2026-12-20T12:22:41.386Z'
 automationBuffer: true
 publishedAt: '2026-07-06T02:59:37.169Z'
 ---
@@ -232,9 +234,8 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 - [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — 고급 썬더볼트 도킹 스테이션을 따로 리뷰한 글입니다.
 - [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — 허브를 연결할 노트북의 포트·스펙 기준입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 허브로 연결할 모니터를 고르는 기준입니다.
-- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — 10Gbps 허브와 함께 쓸 외장 SSD 이야기입니다.
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — PD 충전기·케이블 선택 기준입니다.
-
+- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — 10Gbps 허브와 함께 쓸 외장 SSD 이야기입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

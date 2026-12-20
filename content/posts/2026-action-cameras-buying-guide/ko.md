@@ -1,6 +1,8 @@
 ---
 title: '액션캠 고르기: 방수 깊이·손떨림 보정·마운트 호환이 4K 해상도보다 먼저다'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. DJI 오스모 액션 2·4·5 프로, 아이나비 egg, 고프로 히어로12와 알리 4종을 방수·보정·마운트 기준으로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. DJI 오스모 액션 2·4·5 프로, 아이나비 egg, 고프로 히어로12와 알리
+  4종을 방수·보정·마운트 기준으로 비교합니다.
 date: '2026-07-01'
 tags:
   - 액션캠
@@ -25,7 +27,7 @@ coverImageProvider: pexels
 coverImageAssetId: 92723
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/92723/pexels-photo-92723.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.163Z'
 automationBuffer: true
 publishedAt: '2026-07-01T07:26:11.000Z'
 ---
@@ -244,11 +246,11 @@ publishedAt: '2026-07-01T07:26:11.000Z'
 
 ## 관련 가이드
 
-- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — 4K 영상을 옮기고 백업할 외장 저장장치 기준입니다.
+- [카운터톱 제빙기, 너겟과 총알 얼음·하루 생산량·3년 비용으로 고르기](/ko/blog/2026-countertop-ice-makers-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 쿠쿠·듀플렉스·신일·에어렉스·매직쉐프 제빙기 5종과 알리 대안을 얼음 모양, 생산량, 세척, 비용으로…
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 카메라·SD카드 리더를 노트북에 연결할 허브 기준입니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 여행 중 카메라·폰을 충전할 보조배터리 기준입니다.
-- [여름 이동·방학 WFH, USB-C 허브는 PD 통과·포트 구성으로 고른다](/ko/blog/2026-usb-c-hubs-buying-guide) — 카메라·SD카드 리더를 노트북에 연결할 허브 기준입니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 액션캠 영상을 편집할 폰을 함께 볼 때 참고하세요.
-
+- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — 4K 영상을 옮기고 백업할 외장 저장장치 기준입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

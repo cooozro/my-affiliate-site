@@ -27,7 +27,7 @@ coverImageProvider: pexels
 coverImageAssetId: '5208826'
 coverImageSourceUrl: 'https://www.pexels.com/photo/top-view-of-cables-and-chargers-on-table-5208826/'
 publishedAt: '2026-12-20T02:52:13.178Z'
-updatedAt: '2026-12-20T11:52:10.000Z'
+updatedAt: '2026-12-20T12:22:41.294Z'
 ---
 > **알리익스프레스 제휴 고지:** 이 가이드에는 알리익스프레스 제휴 링크가 포함되어 있습니다. 해당 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 가격, 정가, 할인율, 구매자 평점, 주문 수, 스토어명, 상품 이미지는 2026년 12월 19일 알리익스프레스 제휴 API(AliExpress Affiliate API)로 조회한 미국 달러(USD) 리스팅 데이터이며 수시로 바뀝니다. 제품 순서와 비교 기준은 수수료율이 아니라 표기된 출력, 포트 구성, 가격, 구매자 신호를 기준으로 정했습니다.
 
@@ -186,9 +186,9 @@ PPS(Programmable Power Supply)는 기기가 고정 단계 대신 전압과 전�
 
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무, 게임, 겸용에 맞는 예산 모니터를 찾아보세요. 패널, 해상도, 주사율을 실제 2026년 모델로 설명합니다.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 캡슐·반자동·완전자동 커피 머신의 오해와 진실을 분리하고, 우유 거품기와 스케일 제거를 비교하며 2026년 추천 모델을 소개합니다.
-- [방학·기숙사·과제: 학생용 가성비 노트북은 CPU·RAM·nits부터 본다](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
-- [여름 이동·방학 WFH, USB-C 허브는 PD 통과·포트 구성으로 고른다](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
-- [비행기에 들고 탈 보조배터리, Wh·PD만 보면 선택이 쉬워진다](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
+- [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
 ## 최종 평가
 
 | 충전기 | 이런 분께 추천 | 이런 분은 패스 |

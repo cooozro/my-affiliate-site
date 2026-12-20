@@ -1,6 +1,8 @@
 ---
 title: 'Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models'
-description: 'Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress portables compared on airflow, noise, wattage and price.'
+description: >-
+  Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus
+  AliExpress portables compared on airflow, noise, wattage and price.
 date: '2026-07-03'
 tags:
   - electric fan
@@ -27,7 +29,7 @@ coverImageProvider: pixabay
 coverImageAssetId: 3571028
 coverImageSourceUrl: >-
   https://pixabay.com/get/gc01ec4bb0cf2d5d3bba37a90ebb7f893e59ad26615992ac8c97993cb316ead329af64b7e9769974baf82d5658ba6fc833999d0de80eb9e271297d4b2c6105e43_1280.jpg
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.262Z'
 automationBuffer: true
 publishedAt: '2026-07-03T02:11:09.745Z'
 ---
@@ -246,12 +248,11 @@ USB-rechargeable ones work, but battery certification, quality and service are c
 
 ## Related guides
 
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — indoor air circulation alongside a fan.
 - [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — the AC to pair with a fan.
+- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — running cost by AC type.
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — indoor air circulation alongside a fan.
 - [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — room-by-room AC and fan setups.
 - [Evaporative Coolers vs Portable AC: Dry-Climate Value, Humidity Limits, and Five Models](/en/blog/2026-evaporative-coolers-buying-guide) — fans, coolers and portables compared.
-- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — running cost by AC type.
-
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

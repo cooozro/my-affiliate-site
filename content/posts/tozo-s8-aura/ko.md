@@ -1,7 +1,7 @@
 ---
 draft: false
 date: '2026-09-30'
-updatedAt: '2026-10-02T07:17:13.338Z'
+updatedAt: '2026-12-20T12:22:59.109Z'
 manualOrigin: true
 automationBuffer: false
 writingProvider: manual
@@ -74,7 +74,7 @@ tags:
         <tbody>
           <tr style="border-bottom: 1px solid rgba(128, 128, 128, 0.2);">
             <td style="padding: 14px 16px; font-weight: 700; background-color: rgba(128, 128, 128, 0.06);">공식 가격</td>
-            <td style="padding: 14px 16px;">약 $49.99~$59.99<br>(국내 유통가는 판매처별 상이, 구매 전 재확인 필요)</td>
+            <td style="padding: 14px 16px;">약 $49.99약 $59.99<br>(국내 유통가는 판매처별 상이, 구매 전 재확인 필요)</td>
             <td style="padding: 14px 16px;">약 30만 원 ~ 70만 원대</td>
             <td style="padding: 14px 16px;">약 5만 원 ~ 12만 원대</td>
           </tr>
@@ -180,7 +180,6 @@ tags:
 </article>
 </body>
 </html>
-
 
 ## 관련 가이드
 

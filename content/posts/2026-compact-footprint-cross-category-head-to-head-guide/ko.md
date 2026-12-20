@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: '2724749'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-09-09T01:00:29.130Z'
+updatedAt: '2026-12-20T12:22:46.475Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
 ---
 ## 편집부 개요
@@ -273,8 +273,6 @@ publishedAt: '2026-07-17T02:23:36.986Z'
 
 **실제 구매 기준으로 보면** 폭염 원룸은 **습기 또는 냉방**을 카운터 가젯보다 먼저 확보하고, 통로가 이미 얇으면 **세 번째 바닥 도크 대신 걸이 수납**을 고르는 편이 낫습니다. 용량 숫자는 풋프린트 수학이 통과한 뒤에야 의미가 있습니다.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -295,5 +293,3 @@ publishedAt: '2026-07-17T02:23:36.986Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

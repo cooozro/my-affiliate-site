@@ -14,7 +14,7 @@ contentProfile: explainer
 topicId: electric-blankets
 topicCluster: home-appliances
 writingProvider: deepseek
-updatedAt: '2026-09-09T01:00:39.718Z'
+updatedAt: '2026-12-20T12:22:58.318Z'
 coverImage: /images/posts/electric-blanket-safety-timers-wash-care-2026/cover-1037995.jpg
 coverImageProvider: pexels
 coverImageAssetId: 1037995
@@ -188,8 +188,6 @@ KC는 판매 합법성의 기본 조건이지만, 밤새 사용은 자동 꺼짐
 4. **올바른 보관은 수명을 연장합니다** — 느슨하게 접고 무거운 물건을 위에 올리지 마십시오.
 5. **오래된 제품은 교체하십시오** — 자동 꺼짐이 없거나 마모 징후가 있으면 안전을 위해 교체하십시오.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -210,5 +208,3 @@ KC는 판매 합법성의 기본 조건이지만, 밤새 사용은 자동 꺼짐
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

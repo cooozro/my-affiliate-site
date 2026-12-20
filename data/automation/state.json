@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-20T10:12:19.147Z",
-  "nextPublishAt": "2026-12-20T12:07:21.035Z",
-  "scheduledGapHours": 1.92,
-  "publishCountToday": 4,
+  "lastPublishAt": "2026-12-20T12:22:39.827Z",
+  "nextPublishAt": "2026-12-20T23:37:00.000Z",
+  "scheduledGapHours": 2.62,
+  "publishCountToday": 5,
   "publishDateKst": "2026-12-20",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-20",
@@ -406,16 +406,24 @@
         "https://www.aipick.shop/en/blog/2026-massage-guns-year-end-gift-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-massage-guns-year-end-gift-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
+      "topic": {
+        "id": "bedding-vacuums",
+        "cluster": "home-cleaning"
+      },
+      "at": "2026-12-20T12:22:39.827Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "bluetooth-speakers",
-      "cluster": "audio",
-      "at": "2026-08-17T03:04:42.026Z"
-    },
     {
       "id": "budget-monitors",
       "category": "displays",
@@ -568,14 +576,19 @@
       "id": "massage-guns",
       "cluster": "wellness",
       "at": "2026-12-20T10:12:19.154Z"
+    },
+    {
+      "id": "bedding-vacuums",
+      "cluster": "home-cleaning",
+      "at": "2026-12-20T12:22:39.839Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-09-09",
+  "lastDailyContentAuditKst": "2026-12-20",
   "lastDailyContentAudit": {
-    "at": "2026-09-09T01:00:41.086Z",
+    "at": "2026-12-20T12:22:59.110Z",
     "postsScanned": 89,
-    "autoRepairCount": 140,
-    "manualReviewCount": 5
+    "autoRepairCount": 184,
+    "manualReviewCount": 0
   },
   "formatDeck": [
     "model-deep-dive",
@@ -672,17 +685,17 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-20T10:12:13.296Z",
+    "at": "2026-12-20T12:22:29.930Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (7min past slot, KST 2026-12-20)",
-        "severity": "warning"
+        "message": "Publish ready but no post went live (15min past slot, KST 2026-12-20)",
+        "severity": "error"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "8 draft(s) have publish gate issues",
+        "message": "11 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
@@ -692,7 +705,9 @@
       }
     ],
     "repairs": [
-      "marked-slot-catch-up"
+      "marked-slot-catch-up",
+      "2026-massage-guns-year-end-gift-buying-guide/en.md: publishedAt 2026-12-20T19:12:17.000Z → 2026-12-20T10:12:19.147Z",
+      "2026-massage-guns-year-end-gift-buying-guide/ko.md: publishedAt 2026-12-20T19:12:17.000Z → 2026-12-20T10:12:19.147Z"
     ]
   }
 }

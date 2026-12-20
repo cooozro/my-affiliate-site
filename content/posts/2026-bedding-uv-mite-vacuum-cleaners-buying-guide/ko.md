@@ -1,6 +1,8 @@
 ---
 title: '침구 청소기, UV 살균보다 먼저 볼 것은 흡입력·타격 방식·필터와 유무선이다'
-description: 'UV 침구 청소기 10종을 흡입력(Pa), 분당 타격·진동, 필터, 유무선, 무게로 2026년 12월 쿠팡·알리익스프레스 가격과 함께 비교합니다.'
+description: >-
+  UV 침구 청소기 10종을 흡입력(Pa), 분당 타격·진동, 필터, 유무선, 무게로 2026년 12월 쿠팡·알리익스프레스 가격과 함께
+  비교합니다.
 date: '2026-12-20'
 tags:
   - 침구 청소기
@@ -8,7 +10,7 @@ tags:
   - 진드기
   - 침대 청소
   - 겨울 침구
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -19,13 +21,16 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-bedding-uv-mite-vacuum-cleaners-buying-guide/sunlit-white-bedding-linen-cover.jpg
-coverImageAlt: A bedding vacuum ready for sunlit white linen bedding crumpled on a bed in a quiet bedroom
+coverImageAlt: >-
+  A bedding vacuum ready for sunlit white linen bedding crumpled on a bed in a
+  quiet bedroom
 coverImageAltKo: 침구 청소기로 관리할 햇살 드는 조용한 침실 침대 위 구겨진 흰 린넨 침구
 coverImageCredit: Photo by cottonbro studio / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '4045542'
 coverImageSourceUrl: 'https://www.pexels.com/photo/bed-bedroom-morning-home-4045542/'
-updatedAt: '2026-12-20T11:20:00.000Z'
+updatedAt: '2026-12-20T12:22:41.177Z'
+publishedAt: '2026-12-20T21:22:38.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개된 제조사 스펙, 판매처 표기, 안전 인증 정보와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -281,11 +286,11 @@ Pa 숫자만으로 체감 차이를 단정하기는 어렵습니다. 제조사�
 
 ## 관련 가이드
 
-- [원룸·투룸 로봇청소기, 바닥·반려·여름 습기에 맞는 시나리오별 선택](/ko/blog/2026-robot-vacuums-scenario-guide) — 작은 집 로봇청소기를 시나리오별로 골랐습니다.
-- [여름 무선 스틱 청소기: 에어컨 실내, 반려 털, 방학 청소 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 무선 스틱 청소기를 상황별로 비교했습니다.
-- [폭염·냉방 시즌, 소형방 공기청정기는 CADR과 필터비로 고른다](/ko/blog/2026-air-purifiers-guide) — 소형 공기청정기를 CADR과 필터비로 비교했습니다.
+- [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide) — 연말 선물용 마사지건을 진폭, 스톨포스, 무게, 소음, 배터리, KC 인증과 2026년 12월 쿠팡·알리익스프레스 판매가로 비교했습니다. 사용해도 되는 부위와…
+- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 무선 스틱 청소기를 상황별로 비교했습니다.
+- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 소형 공기청정기를 CADR과 필터비로 비교했습니다.
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 겨울 침구 난방매트를 전기요금과 안전인증으로 비교했습니다.
-
+- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 작은 집 로봇청소기를 시나리오별로 골랐습니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

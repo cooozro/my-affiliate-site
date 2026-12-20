@@ -1,6 +1,10 @@
 ---
-title: 'Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up'
-description: 'Checked 20 December 2026: SanDisk E31 V3 and e61, MOVESPEED SP20, Samsung T9 and P9 plus AliExpress enclosures explained by USB tier, endurance and price.'
+title: >-
+  Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That
+  Hold Up
+description: >-
+  Checked 20 December 2026: SanDisk E31 V3 and e61, MOVESPEED SP20, Samsung T9
+  and P9 plus AliExpress enclosures explained by USB tier, endurance and price.
 date: '2026-07-05'
 tags:
   - portable SSD
@@ -26,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 13595074
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/13595074/pexels-photo-13595074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.321Z'
 automationBuffer: true
 publishedAt: '2026-07-05T03:33:06.533Z'
 noindex: false
@@ -247,11 +251,10 @@ Let a cold SSD from outdoors sit indoors before connecting, keep it in a waterpr
 ## Related guides
 
 - [Samsung T9 Portable SSD Review: Is 2,000 MB/s Worth It for Backup?](/en/blog/2026-portable-ssd-samsung-t9-review) — a standalone review of the Samsung T9 mentioned here.
-- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide) — choosing a hub to connect a laptop and SSD.
+- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — choosing a hub to connect a laptop and SSD.
 - [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — ports and storage of the laptop you will pair with the SSD.
 - [Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K Numbers](/en/blog/2026-action-cameras-buying-guide) — the 4K camera whose footage you will move.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — power banks to carry alongside your gear.
-
 ## Key takeaways
 
 1. **Speed only happens when port, cable and SSD all match.** A 10Gbps SSD needs a 10Gbps port and cable; a 40Gbps SSD needs USB4 or Thunderbolt ports and a 40Gbps cable.

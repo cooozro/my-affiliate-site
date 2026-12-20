@@ -1,6 +1,8 @@
 ---
 title: 'LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?'
-description: 'Checked 20 December 2026: LG LW1217ERSM 12,000 BTU window AC specs, install limits, noise, and four domestic 220V Coupang alternatives compared.'
+description: >-
+  Checked 20 December 2026: LG LW1217ERSM 12,000 BTU window AC specs, install
+  limits, noise, and four domestic 220V Coupang alternatives compared.
 date: '2026-08-19'
 tags:
   - LG LW1217ERSM
@@ -27,7 +29,7 @@ modelPickId: lg-lw1217ersm
 modelPickBrand: LG
 modelPickName: LW1217ERSM
 pressKitGallery: 'https://www.lgnewsroom.com/'
-updatedAt: '2026-12-20T11:14:10.000Z'
+updatedAt: '2026-12-20T12:22:57.219Z'
 publishedAt: '2026-08-19T10:07:51.424Z'
 automationBuffer: true
 ---
@@ -241,18 +243,18 @@ No. The LW1217ERSM is known to use a digital panel and remote without built-in W
 
 ## Related guides
 
-- [Window AC room scenario guide: from small bedrooms to living rooms](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
-- [Portable vs window AC in a studio: which cools better and costs less to run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — four portable and window units compared on installation and price.
-- [Window and wall AC installation checklist](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
-- [Summer AC buying checklist: BTU and electricity cost math](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
-
+- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
+- [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
+- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
+- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — four portable and window units compared on installation and price.
+- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
 | LG LW1217ERSM (North America 115V) | North American double-hung windows on 115V wanting 12,000 BTU basics | Korean 220V homes, domestic service, or smart features needed |
 | LG Whisen Objet Collection Edge (₩919,000) | Korean 220V, LG service, delivery installation | Budget under about ₩600,000 or frame work is impossible |
-| Samsung BESPOKE WindowFit (₩707,870) | 19.2 m² WindFree cooling from a domestic brand | Price and installation scheduling feel high |
+| Samsung BESPOKE Window Fit (₩707,870) | 19.2 m² WindFree cooling from a domestic brand | Price and installation scheduling feel high |
 | Winix window AC 2nd gen (₩679,000) | 19.1 m² inverter window unit from a domestic brand | You have not checked design and frame compatibility |
 | Carrier JAWB-006 (₩535,790) | Mid-₩500,000 grade 1 inverter window unit for self-install | Self-install is hard or the frame width does not match |
 

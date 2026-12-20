@@ -1,6 +1,9 @@
 ---
 title: 'Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers'
-description: 'Coupang and AliExpress picks checked 20 December 2026: four apartment robot vacuums and compatible consumables compared on dock setup, mopping, and upkeep.'
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: four apartment robot
+  vacuums and compatible consumables compared on dock setup, mopping, and
+  upkeep.
 date: '2026-09-08'
 tags:
   - robot vacuum
@@ -20,7 +23,7 @@ coverImageAlt: robot vacuum on a hardwood floor
 coverImageAltKo: 마루 바닥의 로봇 청소기
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Andrey Matveev / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T11:06:00.000Z'
+updatedAt: '2026-12-20T12:22:42.139Z'
 automationBuffer: true
 publishedAt: '2026-09-08T01:45:57.258Z'
 noindex: false
@@ -45,7 +48,7 @@ This guide compares four robot vacuums actually sold on Coupang on 20 December 2
 | ECOVACS Deebot X8 Pro Omni (DEX56) | ₩672,190 | Direct-plumbing model, all-in-one dock line | Homes with space to connect water supply and drain |
 | Roborock Qrevo L Pro | ₩473,050 | Roborock mop robot line | Mid-size apartments mixing hardwood and rugs |
 | Xiaomi H50 Pro (OV42GL) | ₩499,000 | H50 Pro, white finish | Homes already using Xiaomi's app and service |
-| LG CordZero R5 (R585WKA) | ₩507,020 | LG CordZero R5 body | Buyers prioritizing domestic service locations |
+| LG Cord Zero R5 (R585WKA) | ₩507,020 | LG CordZero R5 body | Buyers prioritizing domestic service locations |
 
 Prices reflect the 20 December 2026 Coupang listings and vary by option, coupon, and membership. The table lists only model names and features visible in the listing titles; figures such as suction, battery time, or dock noise are discussed in each product section because sellers report them differently.
 
@@ -197,11 +200,11 @@ Listings titled "For Roborock Q Revo" and the like are usually compatible (non-O
 
 ## Related guides
 
-- [Robot vacuum scenario guide: picking by floor plan and budget](/en/blog/2026-robot-vacuums-scenario-guide) — how to choose a robot vacuum for studios, two-room flats, and larger homes.
-- [Cordless vacuum scenario guide: stick and robot together](/en/blog/2026-cordless-vacuums-scenario-guide) — how stick vacuums and robot vacuums split the work, and what each needs.
-- [Solo apartment home essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how robot vacuums rank when a one-person studio buys everything at once.
-- [Family home essentials for 3–5 person households: fridge, laundry, TV, air, floor](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how floor-care tools divide up as a household grows.
-
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — how to choose a robot vacuum for studios, two-room flats, and larger homes.
+- [Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp](/en/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide) — Ten bedding and mattress vacuums compared on December 2026 Coupang and AliExpress prices:…
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how robot vacuums rank when a one-person studio buys everything at once.
+- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide) — how stick vacuums and robot vacuums split the work, and what each needs.
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how floor-care tools divide up as a household grows.
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
@@ -209,6 +212,6 @@ Listings titled "For Roborock Q Revo" and the like are usually compatible (non-O
 | ECOVACS Deebot X8 Pro Omni (DEX56) | Homes with a water-and-drain dock spot that want automated mopping and direct plumbing | Buyers who cannot plumb the dock in, or who want to stay near ₩600,000 or less |
 | Roborock Qrevo L Pro | Buyers near ₩500,000 who want rotating mops and map controls balanced | Anyone who has not confirmed whether self-emptying and drying are in the chosen option |
 | Xiaomi H50 Pro (OV42GL) | Existing Xiaomi app users who want a mid-size apartment bundle | Buyers who will not compare option bundles before picking the cheapest price |
-| LG CordZero R5 (R585WKA) | Households that value domestic service and basic scheduled cleaning | Buyers who need automated mopping or a direct-plumbing dock |
+| LG Cord Zero R5 (R585WKA) | Households that value domestic service and basic scheduled cleaning | Buyers who need automated mopping or a direct-plumbing dock |
 
 In the end, the dock location decides more than the spec sheet: with water and drain available and frequent mopping, the ECOVACS Deebot X8 Pro Omni earns its price; for a balanced mop robot near ₩500,000, the Roborock Qrevo L Pro; inside the Xiaomi ecosystem, the H50 Pro; and for domestic service with the basics, the LG CordZero R5. Restock consumables on AliExpress only after matching your exact model name, and favor listings with established ratings and order counts.

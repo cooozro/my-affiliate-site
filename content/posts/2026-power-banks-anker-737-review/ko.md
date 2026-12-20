@@ -27,7 +27,7 @@ modelPickBrand: Anker
 modelPickName: 737 PowerBank (PowerCore 24K)
 pressKitGallery: >-
   https://www.google.com/search?q=Anker%20737%20PowerBank%20(PowerCore%2024K)%20press%20kit
-updatedAt: '2026-12-20T14:32:28.000Z'
+updatedAt: '2026-12-20T12:22:41.330Z'
 automationBuffer: true
 publishedAt: '2026-12-20T05:32:30.169Z'
 ---
@@ -181,11 +181,11 @@ Blade H1은 두께, 무게, 가격에서 737을 앞섭니다. 대신 USB-C 최�
 
 ## 관련 가이드
 
-- [비행기에 들고 탈 보조배터리, Wh·PD만 보면 선택이 쉬워진다](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
 - [삼성 T9 포터블 SSD 리뷰: 2,000 MB/s 속도, 백업용으로 가치 있을까?](/ko/blog/2026-portable-ssd-samsung-t9-review) — 삼성 T9 포터블 SSD를 실사용 관점에서 살펴봅니다. USB 3.2 Gen 2x2 속도, TBW 내구성, 실제 백업 작업 흐름, 구매 추천 대상과 건너뛰어야…
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
 - [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 여름 캠핑·로드트립·장마철 정전용 파워스테이션을 용량 우선으로 비교합니다 — 인산철 수명, 충전 시간, 3년 사이클당 비용까지 따집니다.
-- [방학·기숙사·과제: 학생용 가성비 노트북은 CPU·RAM·nits부터 본다](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
-- [여름 이동·방학 WFH, USB-C 허브는 PD 통과·포트 구성으로 고른다](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
+- [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
 ## 최종 평가
 
 | 모델 | 이런 분께 추천 | 이런 분은 패스 |

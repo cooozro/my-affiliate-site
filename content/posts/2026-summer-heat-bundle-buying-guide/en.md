@@ -17,7 +17,7 @@ topicId: meta-summer-heat-bundle
 topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
-updatedAt: '2026-08-26T14:14:08.772Z'
+updatedAt: '2026-12-20T12:22:54.828Z'
 coverImage: /images/posts/2026-summer-heat-bundle-buying-guide/electric-fan-room-cover.jpg
 coverImageAlt: electric fan
 coverImageAltKo: 선풍기
@@ -212,10 +212,10 @@ Portable ACs are easier to install and can be moved from room to room, but they'
 ## Related guides
 
 - [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — Depth, width, and real capacity face-off: COMFEE countertop dishwasher vs. BLACK+DECKER p…
-- [Window AC by Room: Studio, Nursery, and Sleep-Hot Nights in Heat Waves](/en/blog/2026-window-ac-room-scenario-guide) — Scenario picks for window and through-wall air conditioners by room size, install limits,…
+- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — Scenario picks for window and through-wall air conditioners by room size, install limits,…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
+- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
 ## Five checks before you buy
 
 1. **Measure your room size.** Cooling and dehumidifying capacity is rated in BTUs and pints. A unit too small won't keep up; too large wastes energy.
@@ -248,8 +248,6 @@ Portable ACs are easier to install and can be moved from room to room, but they'
 
 This summer, build your stack based on your biggest pain point. If humidity is the enemy, start with a dehumidifier. If heat is the issue, consider a window AC. And always keep hydration and low-heat cooking in mind. With the right combination, you can survive — and even enjoy — the sealed summer weeks.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## Spec cross-check: what to verify before you shortlist
 
 Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
@@ -270,5 +268,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

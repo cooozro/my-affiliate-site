@@ -19,7 +19,7 @@ coverImage: >-
 coverImageAlt: 실내의 가습기
 coverImageCredit: Photo by asundermeier / Pixabay
 coverImageProvider: pixabay
-updatedAt: '2026-09-09T01:00:39.882Z'
+updatedAt: '2026-12-20T12:22:58.511Z'
 publishedAt: '2026-08-12T04:33:58.635Z'
 ---
 ## 편집부 개요
@@ -186,8 +186,6 @@ publishedAt: '2026-08-12T04:33:58.635Z'
 3. **곰팡이 예방은 설계와 습관의 문제입니다.** 넓은 입구, 항균 소재, UV-C 조명을 찾으면서도 주간 청소 루틴을 지키세요. 어떤 기능도 직접 문지르는 청소를 대체하지 못합니다.
 4. **스티커 가격보다 총 소유 비용이 중요합니다.** 3년간 초음파 제품의 증류수·필터 비용을 고려하면, 센물 지역에서는 증발식 모델이 실제로 더 경제적일 수 있습니다.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -208,5 +206,3 @@ publishedAt: '2026-08-12T04:33:58.635Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

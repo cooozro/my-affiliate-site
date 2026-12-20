@@ -1,6 +1,9 @@
 ---
 title: 'Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3'
-description: 'Coupang and AliExpress picks checked 20 December 2026: Sony WH-CH720N, Soundcore Q45, JBL Tune 770NC, WH-1000XM5, and QCY H3 compared on ANC and price.'
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: Sony WH-CH720N,
+  Soundcore Q45, JBL Tune 770NC, WH-1000XM5, and QCY H3 compared on ANC and
+  price.
 date: '2026-07-03'
 tags:
   - noise cancelling headphones
@@ -27,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 610945
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/610945/pexels-photo-610945.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:11:37.000Z'
+updatedAt: '2026-12-20T12:22:41.315Z'
 publishedAt: '2026-07-03T07:10:50.785Z'
 automationBuffer: true
 ---
@@ -167,11 +170,11 @@ Glasses arms can break the ear-pad seal, weakening ANC and adding pressure. Pick
 
 ## Related guides
 
-- [ANC and codecs explained: understanding noise cancelling, LDAC, and AAC](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — how ANC works and how codecs differ.
-- [Wireless earbuds spec comparison: ANC, battery, and codecs in tables](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
-- [Camping, shower, picnic: pick a Bluetooth speaker by IP rating and watts](/en/blog/2026-summer-bluetooth-speakers-guide) — another audio choice for the road.
-- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
-
+- [Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — how ANC works and how codecs differ.
+- [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — Coupang and AliExpress picks checked 20 December 2026: Sony WF-C700N, Galaxy Buds3 FE, So…
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
+- [Budget Wireless Earbuds: Battery, Codec, and ANC Specs Compared Across Three Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
+- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — another audio choice for the road.
 ## Final Verdict
 
 | Model | Recommended situation | Review concern |

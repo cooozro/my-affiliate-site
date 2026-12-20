@@ -18,7 +18,7 @@ imageSearchKeywords:
   - dishwasher kitchen
   - compact dishwasher
   - built-in dishwasher
-updatedAt: '2026-09-09T01:00:30.473Z'
+updatedAt: '2026-12-20T12:22:47.860Z'
 coverImage: >-
   /images/posts/2026-dishwashers-explainer/dishwasher-kitchen-compact-dishwasher-cover.jpg
 coverImageAlt: 주방에 설치된 식기세척기
@@ -183,8 +183,8 @@ Bosch SHPM65Z55N은 **14 place setting**, **3rd rack**을 공개합니다. 3–5
 
 ## 관련 가이드
 
-- [퍼지 로직·IH·멀티쿡, 밥솥에서 실제로 달라지는 것](/ko/blog/2026-rice-cookers-explainer) — 퍼지 로직 마이컴, 인덕션 가열(IH), 멀티쿡 프리셋이 밥 질감·전력·여름 주방 열기에 미치는 영향을 마케팅 없이 정리합니다. 공개 스펙과 매뉴얼 기준.
-- [휴대용 SSD, USB 속도·TBW·백업은 이렇게 고르세요](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…
+- [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 퍼지 로직 마이컴, 인덕션 가열(IH), 멀티쿡 프리셋이 밥 질감·전력·여름 주방 열기에 미치는 영향을 마케팅 없이 정리합니다. 공개 스펙과 매뉴얼 기준.
+- [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…
 - [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
 - [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 다인 가구 주방 부하
@@ -199,8 +199,6 @@ Bosch SHPM65Z55N은 **14 place setting**, **3rd rack**을 공개합니다. 3–5
 5. 콤팩트 vs 빌트인은 **하루 평균 접시 수**와 남은 임대 기간으로 고르세요.
 
 **실제 구매 기준으로 보면** 인원·임대 기간부터 잠그고, 3–4인 빌트인은 Bosch SHPM65Z55N, 단기 임대는 FFCD2413US, 문 열림 건조가 필요하면 Samsung DW80B7070US부터 표를 좁히겠습니다. 3년 소유 비용은 에코 리터·전기·필터 없이도 **하루 두 사이클 vs 한 사이클**과 예약·건조 방식이 월 공과금과 저녁 대기 시간을 더 크게 갈라놓습니다.
-
-<!-- aipick-approval-modules:v1 -->
 
 ## 실무에서 확인할 점
 
@@ -222,5 +220,3 @@ Bosch SHPM65Z55N은 **14 place setting**, **3rd rack**을 공개합니다. 3–5
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

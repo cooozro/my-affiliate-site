@@ -1,6 +1,9 @@
 ---
 title: 'JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: Which Portable Speaker Wins?'
-description: 'Checked 20 December 2026: JBL Flip 7, UE Boom 4, Sony SRS-XE300, JBL Charge 6 and Bose SoundLink Flex 2 compared on output, water resistance, battery and price.'
+description: >-
+  Checked 20 December 2026: JBL Flip 7, UE Boom 4, Sony SRS-XE300, JBL Charge 6
+  and Bose SoundLink Flex 2 compared on output, water resistance, battery and
+  price.
 date: '2026-08-17'
 tags:
   - portable bluetooth speakers
@@ -24,7 +27,7 @@ coverImageProvider: press-kit
 coverImageAssetId: 8aa5d58b1d
 coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:58.666Z'
 automationBuffer: true
 publishedAt: '2026-08-17T03:04:42.008Z'
 ---
@@ -40,7 +43,7 @@ In winter people play more music indoors and hold year-end gatherings at home or
 | UE Boom 4 | 18W RMS | up to 15h | IP67 | about 0.76 kg | SBC, AAC | ₩272,800 |
 | Sony SRS-XE300 | 36W RMS | up to 24h | IP67 | about 1.30 kg | SBC, AAC, LDAC | ₩175,890 |
 | JBL Charge 6 | check listing | up to 24h | IP68 | check listing | check listing | ₩199,000 |
-| Bose SoundLink Flex 2 | check listing | check listing | check listing | check listing | check listing | ₩179,000 |
+| Bose Sound Link Flex 2 | check listing | check listing | check listing | check listing | check listing | ₩179,000 |
 
 Output, battery, water rating, and weight for the first three come from manufacturer public specs and prior editorial research. For the Charge 6 and SoundLink Flex 2, the listing titles show only some figures, so unconfirmed values are left blank; check the listing page before buying. Prices are Coupang listings from 20 December 2026.
 
@@ -187,11 +190,11 @@ The Sony SRS-XE300 lists hands-free calling in its title. Other models often hav
 
 ## Related guides
 
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — the basics of choosing by water rating and output.
 - [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a review of Sony's larger party speaker.
+- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — the basics of choosing by water rating and output.
+- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — wireless earbuds to pair with outdoor listening.
 - [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — alternatives for commuting and trips.
-
 ## Final Verdict
 
 | Model | Recommended situation | Review concern |
@@ -200,6 +203,6 @@ The Sony SRS-XE300 lists hands-free calling in its title. Other models often hav
 | UE Boom 4 (₩272,800) | Want 360-degree sound and floating design outdoors or by a pool | Highest price here and lower output than the Sony |
 | Sony SRS-XE300 (₩175,890) | Several people listening loud and long in a living room or campsite | At 1.30 kg, heavy for daily carrying |
 | JBL Charge 6 (₩199,000) | Campers wanting a power bank function and IP68 | Large and heavy; confirm exact output and weight on the listing |
-| Bose SoundLink Flex 2 (₩179,000) | Indoor listeners prioritising Bose voicing and finish | No water or battery figures in the title; hard to call it an outdoor pick |
+| Bose Sound Link Flex 2 (₩179,000) | Indoor listeners prioritising Bose voicing and finish | No water or battery figures in the title; hard to call it an outdoor pick |
 
 In short, **the lightest balanced choice is the JBL Flip 7**, **the loudest and longest-running is the Sony SRS-XE300**, **360-degree floating design is the UE Boom 4**, **power-bank camping is the JBL Charge 6**, and **indoor tone is the Bose SoundLink Flex 2**. Treat cheap AliExpress Flip 7 listings as uncertain on official warranty and use them only for secondary units or cases. Prices are snapshots from 20 December 2026 — recheck the final price and specs on the listing page before checkout.

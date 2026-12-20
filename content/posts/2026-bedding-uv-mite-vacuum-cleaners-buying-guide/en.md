@@ -4,7 +4,8 @@ title: >-
   Before the UV Lamp
 description: >-
   Ten bedding and mattress vacuums compared on December 2026 Coupang and
-  AliExpress prices: suction in Pa, beating rate, filtration, corded or cordless.
+  AliExpress prices: suction in Pa, beating rate, filtration, corded or
+  cordless.
 date: '2026-12-20'
 tags:
   - bedding vacuum
@@ -12,7 +13,7 @@ tags:
   - dust mites
   - mattress cleaning
   - buying guide
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -23,13 +24,16 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-bedding-uv-mite-vacuum-cleaners-buying-guide/sunlit-white-bedding-linen-cover.jpg
-coverImageAlt: A bedding vacuum ready for sunlit white linen bedding crumpled on a bed in a quiet bedroom
+coverImageAlt: >-
+  A bedding vacuum ready for sunlit white linen bedding crumpled on a bed in a
+  quiet bedroom
 coverImageAltKo: 침구 청소기로 관리할 햇살 드는 조용한 침실 침대 위 구겨진 흰 린넨 침구
 coverImageCredit: Photo by cottonbro studio / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '4045542'
 coverImageSourceUrl: 'https://www.pexels.com/photo/bed-bedroom-morning-home-4045542/'
-updatedAt: '2026-12-20T11:20:00.000Z'
+updatedAt: '2026-12-20T21:22:38.000Z'
+publishedAt: '2026-12-20T21:22:38.000Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, safety-certification information, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -78,9 +82,9 @@ The five products below were chosen from live Coupang listings. Prices are from 
 
 | Model | Power | Published specs | Price (20 Dec 2026) |
 | --- | --- | --- | --- |
-| Panasonic MC-DC10W | Corded 500 W | 13,000 Pa, 60,000 beats/min, UV-C, ~55°C warm air, 5-stage filter, 5 m cord, 1.9 kg | 129,000 won |
+| Panasonic MC-DC10W | Corded 500 W | 13,000 Pa, 60,000 beats/min, UV-C, about 55°C warm air, 5-stage filter, 5 m cord, 1.9 kg | 129,000 won |
 | Shinil SVC-BCL20 | Corded 300 W | 12,000 Pa, 8,000 vibrations/min, 254 nm UV, HEPA + steel dual filter, 4 m cord, 2.1 kg | 47,830 won |
-| HanKyungHee NightClean HEVS-D100 | Corded 350 W | 11,000 Pa, UV-C, rotating brush, 3-stage HEPA, surface sensor, 265×125×245 mm | 89,000 won |
+| Han Kyung Hee Night Clean HEVS-D100 | Corded 350 W | 11,000 Pa, UV-C, rotating brush, 3-stage HEPA, surface sensor, 265×125×245 mm | 89,000 won |
 | Teendow MV12 (2026) | Corded 500 W BLDC | 16,000 Pa, 120,000 beats/min, UV-C, 60°C hot air, 5-stage filter, 4 m cord, 2.1 kg | 149,900 won |
 | Leovi V6-E | Corded 600 W | 18 kPa, wet/dry fabric cleaner (carpet, bedding, sofa); no tank or filter in title | 199,900 won |
 
@@ -285,11 +289,11 @@ Detach the cup and filter, rinse under running water, and let them dry fully in 
 
 ## Related guides
 
-- [Small-Apartment Robot Vacuums: Which Mapping and Mop Setup Fits Your Floor Plan?](/en/blog/2026-robot-vacuums-scenario-guide) — Robot vacuum picks by floor plan and household.
-- [Cordless Stick Vacuums for Summer: AC-Sealed Rooms, Pet Hair, and School-Break Messes](/en/blog/2026-cordless-vacuums-scenario-guide) — Cordless stick vacuums compared by use scenario.
-- [Small-Room Air Purifiers: CADR, Filter Math, Noise, and Running Costs](/en/blog/2026-air-purifiers-guide) — Five compact air purifiers compared by CADR fit and filter cost.
+- [Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K Numbers](/en/blog/2026-action-cameras-buying-guide) — Checked 20 December 2026: DJI Osmo Action 2, 4 and 5 Pro, an Inavi egg cam and GoPro Hero…
+- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide) — Cordless stick vacuums compared by use scenario.
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — Five compact air purifiers compared by CADR fit and filter cost.
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — Winter bed-heating mats compared by running cost and safety marks.
-
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — Robot vacuum picks by floor plan and household.
 ## Final Verdict
 
 | Product | Buy if | Skip if |

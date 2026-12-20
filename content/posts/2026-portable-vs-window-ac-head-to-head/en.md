@@ -1,6 +1,8 @@
 ---
 title: 'Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?'
-description: 'Coupang and AliExpress picks checked 20 December 2026: window units vs portable ACs compared on installation, coverage, sealing kits, and price.'
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: window units vs
+  portable ACs compared on installation, coverage, sealing kits, and price.
 date: '2026-06-27'
 tags:
   - air conditioner
@@ -18,7 +20,7 @@ coverImage: >-
   /images/posts/2026-portable-vs-window-ac-head-to-head/portable-air-conditioner-window-air-conditioner--cover.jpg
 coverImageAlt: portable air conditioner in an apartment room
 coverImageCredit: Photo by Geri Tech / Pexels
-updatedAt: '2026-12-20T11:10:07.000Z'
+updatedAt: '2026-12-20T12:22:52.229Z'
 publishedAt: '2026-06-27T07:15:04.000Z'
 coverImageProvider: pexels
 coverImageAssetId: 32737485
@@ -42,7 +44,7 @@ On Coupang on 20 December 2026, the window units were the Carrier JAWB-006 (6-py
 | --- | --- | --- | --- | --- |
 | Carrier JAWB-006 | Window | ₩535,790 | Inverter grade 1, 6 pyeong (18.7 m²), self-install | Check window frame width and height |
 | LG Whisen Objet Edge 16.5 m² | Window (frame type) | ₩919,000 | 16.5 m² (4.9 pyeong), installation kit set, delivery install | Requires a compatible window frame |
-| Katuor Coolwin AiryGO | Portable | ₩414,860 | Low-noise one-piece, no outdoor unit, mobile | Hose and window sealing required |
+| Katuor Coolwin Airy GO | Portable | ₩414,860 | Low-noise one-piece, no outdoor unit, mobile | Hose and window sealing required |
 | Weltem WPC-1700 | Portable (mini) | ₩494,000 | 15 m² (4.5 pyeong), camping mini, customer self-install | Hose and window sealing required |
 
 ## 1. Carrier JAWB-006 window AC (6 pyeong, inverter grade 1) — ₩535,790
@@ -182,18 +184,18 @@ No. Hose diameters (5.1 or 5.9 inches, etc.) and window types (sliding, tilt, ca
 
 ## Related guides
 
-- [LG LW1217ERSM window AC review: does 12,000 BTU really cool a hot room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined by specs and limits.
-- [Window AC room scenario guide: from small bedrooms to living rooms](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
-- [Window and wall AC installation checklist](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
-- [Summer AC buying checklist: BTU and electricity cost math](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
-
+- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
+- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…
+- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
+- [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
+- [LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined by specs and limits.
 ## Final Verdict
 
 | Model | Recommended situation | Review concern |
 | --- | --- | --- |
 | Carrier JAWB-006 (window) | Studio under 18.7 m² with a standard frame window | Self-install difficulty and frame-width compatibility must be checked |
 | LG Whisen Objet Edge (frame type) | 4–5 pyeong bedroom wanting a brand window unit without self-install | Twice the price of a portable and requires frame work |
-| Katuor Coolwin AiryGO (portable) | Rental studio that forbids frame work, lowest price | Hose sealing and night noise need checking |
+| Katuor Coolwin Airy GO (portable) | Rental studio that forbids frame work, lowest price | Hose sealing and night noise need checking |
 | Weltem WPC-1700 (mini portable) | Camping and rooms under 15 m² | 4.5 pyeong falls short for a whole studio with living and sleeping areas |
 
 **Bottom line:** if window installation is possible, a window unit (Carrier JAWB-006, or the LG Whisen Edge for delivery installation) wins on efficiency and upkeep. If frame work is impossible or you only need one small room cooled, choose the Katuor AiryGO or Weltem WPC-1700 — and seal the exhaust hose gap with an AliExpress kit. Prices were checked on 20 December 2026; confirm the final price and option on the listing before checkout.

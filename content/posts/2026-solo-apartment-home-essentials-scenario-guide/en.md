@@ -1,6 +1,9 @@
 ---
 title: 'Solo Studio Essentials: Five Scenarios From Cooling to Floor Care'
-description: 'Checked 20 December 2026 on Coupang and AliExpress. A room-by-room guide to fans, purifiers, earbuds, air fryers, and robot vacuums for one-person studios.'
+description: >-
+  Checked 20 December 2026 on Coupang and AliExpress. A room-by-room guide to
+  fans, purifiers, earbuds, air fryers, and robot vacuums for one-person
+  studios.
 date: '2026-07-11'
 tags:
   - solo apartment
@@ -28,7 +31,7 @@ imageSearchKeywords:
   - small apartment
   - studio essentials
   - compact home
-updatedAt: '2026-12-20T11:07:05.000Z'
+updatedAt: '2026-12-20T12:22:41.353Z'
 publishedAt: '2026-07-11T08:43:16.000Z'
 automationBuffer: true
 ---
@@ -177,11 +180,11 @@ Budget robots may fail to climb a threshold or get stuck on it. Measure each doo
 
 ## Related guides
 
-- [Apartment robot vacuums: four specs that matter more than suction numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — dock setup, mopping, and upkeep compared from studio to three-room flats.
-- [Under $300 across categories: what each product type delivers at the same price](/en/blog/2026-under-300-cross-category-buying-guide) — monitors, fans, power banks, speakers, and purifiers at one budget ceiling.
-- [Family home essentials for 3–5 person households: five scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how appliance needs change as a household grows.
-- [Winter heating mats buying guide: running cost, safety marks, and washing](/en/blog/2026-winter-heating-mats-guide) — the next seasonal purchase for a studio winter.
-
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how appliance needs change as a household grows.
+- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — monitors, fans, power banks, speakers, and purifiers at one budget ceiling.
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — dock setup, mopping, and upkeep compared from studio to three-room flats.
+- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — the next seasonal purchase for a studio winter.
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

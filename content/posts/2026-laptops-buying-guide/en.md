@@ -1,6 +1,10 @@
 ---
-title: 'Student laptops: CPU, RAM, screen brightness, and battery — what to check first'
-description: 'Checked 20 December 2026: five laptops from a ₩432,000 i3 to a Galaxy Book6, plus CHUWI and accessories on AliExpress, compared on CPU, RAM and display.'
+title: >-
+  Student laptops: CPU, RAM, screen brightness, and battery — what to check
+  first
+description: >-
+  Checked 20 December 2026: five laptops from a ₩432,000 i3 to a Galaxy Book6,
+  plus CHUWI and accessories on AliExpress, compared on CPU, RAM and display.
 date: '2026-07-06'
 tags:
   - laptops
@@ -26,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 35745699
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/35745699/pexels-photo-35745699.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:08:33.000Z'
+updatedAt: '2026-12-20T12:22:41.303Z'
 automationBuffer: true
 publishedAt: '2026-07-06T03:36:25.166Z'
 ---
@@ -227,11 +231,10 @@ A Linux configuration is a laptop without Windows installed, which can be cheape
 ## Related guides
 
 - [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — a deeper comparison of CPU, RAM and screen brightness.
-- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — how to choose a hub when the laptop has too few ports.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — criteria for adding a monitor on a dorm desk.
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — choosing an external SSD when storage runs short.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the criteria for a power bank that can charge a laptop.
-
+- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — how to choose a hub when the laptop has too few ports.
+- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — choosing an external SSD when storage runs short.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

@@ -29,7 +29,7 @@ coverImageCredit: Photo by juliane Monari / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '30768272'
 coverImageSourceUrl: 'https://www.pexels.com/photo/cozy-workspace-with-monitor-and-snack-30768272/'
-updatedAt: '2026-12-20T11:20:00.000Z'
+updatedAt: '2026-12-20T12:22:31.877Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, safety-certification information, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -76,7 +76,7 @@ The five products below were chosen from live Coupang listings. Prices are from 
 
 | Model | Published specs | Mounting fit | Price (20 Dec 2026) |
 | --- | --- | --- | --- |
-| BenQ ScreenBar Halo 2 | Ra≥95, Rf≥96, >1,000 lux at 50 cm, 2700–6500 K, front and rear light, wireless dial | Flat and curved (1800R), 0.43–6 cm | 231,570 won |
+| Ben Q Screen Bar Halo 2 | Ra≥95, Rf≥96, >1,000 lux at 50 cm, 2700–6500 K, front and rear light, wireless dial | Flat and curved (1800R), 0.43–6 cm | 231,570 won |
 | Xiaomi 1S Mijia Monitor Light Bar (MJGJD02YL) | Ra95, 300 lm at 3,900 K, 2700–6500 K, 5 W, Bluetooth remote | Up to 32 mm | 39,900 won |
 | Baseus 4th Gen Blue-Light-Blocking Screen Bar | 44.2 cm, 3-step plus stepless dimming, 2700/4000/6300 K (reviews), touch, rear mood light | Flat, 5–40 mm | 44,010 won |
 | Elesense 2-in-1 Monitor Light E1132 | Ra95–97, 2700–6500 K, 90 front + 48 rear LEDs, 7 W, 50 cm | Flat and curved (1800R), 0.5–6.3 cm | 76,900 won |
@@ -283,11 +283,11 @@ USB-powered products work in Korea as long as the 5V adapter matches. However, a
 
 ## Related guides
 
-- [1080p vs 1440p on a Budget: Panel Type Decides More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Choosing a budget monitor by panel type first.
+- [Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift](/en/blog/2026-massage-guns-year-end-gift-buying-guide) — Massage guns compared by amplitude, stall force, weight, noise, battery, and December 202…
+- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Choosing a budget monitor by panel type first.
 - [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — Budget monitor picks by scenario.
-- [First Mechanical Keyboard? Hot-Swap and Switch Type Beat the Hype](/en/blog/2026-budget-mechanical-keyboards-guide) — Checkpoints for a first mechanical keyboard on a desk setup.
-- [Webcam Checklist for Summer Remote Work: Resolution, Focus, and Mic Quality](/en/blog/2026-webcams-checklist) — A webcam checklist for working from home.
-
+- [Webcam Checklist: Native Resolution, Autofocus, Mic, Low Light, and Mount Fit](/en/blog/2026-webcams-checklist) — A webcam checklist for working from home.
+- [First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First](/en/blog/2026-budget-mechanical-keyboards-guide) — Checkpoints for a first mechanical keyboard on a desk setup.
 ## Final Verdict
 
 | Product | Buy if | Skip if |

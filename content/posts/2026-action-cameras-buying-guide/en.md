@@ -1,6 +1,10 @@
 ---
-title: 'Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K Numbers'
-description: 'Checked 20 December 2026: DJI Osmo Action 2, 4 and 5 Pro, an Inavi egg cam and GoPro Hero12 plus four AliExpress picks compared on depth and stabilization.'
+title: >-
+  Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K
+  Numbers
+description: >-
+  Checked 20 December 2026: DJI Osmo Action 2, 4 and 5 Pro, an Inavi egg cam and
+  GoPro Hero12 plus four AliExpress picks compared on depth and stabilization.
 date: '2026-07-01'
 tags:
   - action camera
@@ -25,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 92723
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/92723/pexels-photo-92723.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.162Z'
 automationBuffer: true
 publishedAt: '2026-07-01T07:26:11.000Z'
 ---
@@ -244,11 +248,11 @@ Start from the shot you want: a neck mount for chest-height hands-free vlogging,
 
 ## Related guides
 
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — external storage for moving and backing up 4K video.
+- [Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — Checked 20 December 2026: Cuckoo, Duplex, Shinil, Airrex and Magic Chef ice makers plus A…
+- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — hubs for card readers and drives.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — power banks for charging camera and phone on the road.
-- [One USB-C Port, Five Jobs: Laptop Hub PD and Port Math Before Summer Travel](/en/blog/2026-usb-c-hubs-buying-guide) — hubs for card readers and drives.
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — a phone for editing action-cam footage.
-
+- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — external storage for moving and backing up 4K video.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

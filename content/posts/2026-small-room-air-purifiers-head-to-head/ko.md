@@ -14,7 +14,7 @@ contentProfile: head-to-head
 topicId: air-purifiers
 topicCluster: home-appliances
 writingProvider: deepseek
-updatedAt: '2026-09-09T01:00:35.363Z'
+updatedAt: '2026-12-20T12:22:53.473Z'
 coverImage: >-
   /images/posts/2026-small-room-air-purifiers-head-to-head/air-purifier-small-room-cover.jpg
 coverImageAlt: HEPA 공기청정기
@@ -152,7 +152,7 @@ AP-1012C는 작은 방에서 최고의 정화 성능을 제공하지만, 어느 
 
 ## 관련 가이드
 
-- [폭염·냉방 시즌, 소형방 공기청정기는 CADR과 필터비로 고른다](/ko/blog/2026-air-purifiers-guide) — 침실·원룸·기숙사용 소형 공기청정기 5종을 CADR 적합도, HEPA·탄소 필터, 수면 소음, 연간 전기·필터 비용 기준으로 비교한 2026년 여름 구매 가이드…
+- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 침실·원룸·기숙사용 소형 공기청정기 5종을 CADR 적합도, HEPA·탄소 필터, 수면 소음, 연간 전기·필터 비용 기준으로 비교한 2026년 여름 구매 가이드…
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 온수매트, 카본매트, 전기요를 소비전력과 누진 전기요금, KC 안전인증, 세탁 조건으로 비교합니다. 2026년 12월 쿠팡 판매가 기준 네 모델의 강점과 한계를…
 - [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
 - [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
@@ -188,8 +188,6 @@ AP-1012C는 작은 방에서 최고의 정화 성능을 제공하지만, 어느 
 
 이 보고서는 코웨이 에어메가 AP-1012C, 레보이트 코어 300S, 블루에어 블루 퓨어 411 오토 세 가지 모델을 선정했습니다. 추천: 전반적인 가성비는 레보이트 코어 300S, 조용한 작동은 블루에어, 최대 CADR은 코웨이입니다.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -210,5 +208,3 @@ AP-1012C는 작은 방에서 최고의 정화 성능을 제공하지만, 어느 
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

@@ -27,7 +27,7 @@ coverImageCredit: Photo by Daniel Wells / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '36864512'
 coverImageSourceUrl: 'https://www.pexels.com/photo/sunlit-radiator-in-a-cozy-home-interior-36864512/'
-updatedAt: '2026-12-20T09:09:55.569Z'
+updatedAt: '2026-12-20T12:22:32.130Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, KC 안전인증 정보, 설치 환경의 전기요금 계산입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -300,7 +300,7 @@ PTC 소자는 온도가 오르면 저항이 커져 전류를 줄이는 특성 �
 
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 온수매트, 카본매트, 전기요를 소비전력과 누진 전기요금, KC 안전인증, 세탁 조건으로 비교합니다. 2026년 12월 쿠팡 판매가 기준 네 모델의 강점과 한계를…
 - [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전에 쓰는 파워스테이션을 용량 우선으로 비교합니다.
-- [폭염·냉방 시즌, 소형방 공기청정기는 CADR과 필터비로 고른다](/ko/blog/2026-air-purifiers-guide) — 소형 공기청정기 5종을 CADR, 필터, 수면 소음, 연간 비용으로 비교했습니다.
+- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 소형 공기청정기 5종을 CADR, 필터, 수면 소음, 연간 비용으로 비교했습니다.
 - [전기장판 안전 인증, 타이머, 세탁 관리 — 라벨이 말하는 진짜 의미](/ko/blog/electric-blanket-safety-timers-wash-care-2026) — 전기장판 안전 인증, 타이머 기능, 세탁 규칙을 이해하기 쉽게 설명합니다.
 - [초음파 vs 증발식 가습기: 작동 원리와 곰팡이 예방까지, 어떤 타입을 골라야 할까?](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 초음파 가습기와 증발식 가습기의 작동 원리와 곰팡이 예방법을 분석합니다.
 ## 최종 평가

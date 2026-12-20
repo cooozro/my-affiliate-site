@@ -23,13 +23,16 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-electric-toothbrush-water-flosser-gift-buying-guide/woman-brushing-teeth-bathroom-cover.jpg
-coverImageAlt: A woman in a white shirt rinsing a toothbrush at a bathroom sink in soft daylight
+coverImageAlt: >-
+  A woman in a white shirt rinsing a toothbrush at a bathroom sink in soft
+  daylight
 coverImageAltKo: 밝은 욕실 세면대에서 칫솔을 헹구는 흰 셔츠 차림의 여성
 coverImageCredit: Photo by Miriam Alonso / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7623578'
-coverImageSourceUrl: 'https://www.pexels.com/photo/woman-wearing-white-shirt-brushing-teeth-in-a-white-bathroom-7623578/'
-updatedAt: '2026-12-20T11:20:00.000Z'
+coverImageSourceUrl: >-
+  https://www.pexels.com/photo/woman-wearing-white-shirt-brushing-teeth-in-a-white-bathroom-7623578/
+updatedAt: '2026-12-20T12:22:31.257Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, water-resistance and safety certifications, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 
@@ -78,9 +81,9 @@ The five products below were chosen from live Coupang listings. Prices are from 
 
 | Model | Type | Key published specs | Price (20 Dec 2026) |
 | --- | --- | --- | --- |
-| Philips Sonicare 3100 Series | Sonic brush | 31,000 strokes/min, pressure sensor, 2-min timer, ~14-day battery | 54,900 won |
-| Oral-B iO2 | Oscillating brush | 3 modes, pressure sensor (slows motor), 2-min timer, up to 4-week battery | 87,220 won |
-| Philips Sonicare DiamondClean 9000 Special Edition | Sonic brush | 62,000 strokes/min, 4 modes × 3 intensities, pressure sensor, app | 209,000 won |
+| Philips Sonicare 3100 Series | Sonic brush | 31,000 strokes/min, pressure sensor, 2-min timer, about 14-day battery | 54,900 won |
+| Oral-B i O2 | Oscillating brush | 3 modes, pressure sensor (slows motor), 2-min timer, up to 4-week battery | 87,220 won |
+| Philips Sonicare Diamond Clean 9000 Special Edition | Sonic brush | 62,000 strokes/min, 4 modes × 3 intensities, pressure sensor, app | 209,000 won |
 | Philips Sonicare Cordless Power Flosser 3000 | Cordless flosser | 1,400 pulses/min, 250 ml, 2 nozzles, 2 modes × 3 intensities, IPX7 | 114,900 won |
 | OHA Clean Water B | Cordless flosser | 1,800 pulses/min, 350 ml, 5 modes, IPX7, USB-C | 39,900 won |
 
@@ -288,10 +291,10 @@ The same model often ships with one, two, or four heads depending on the option.
 ## Related guides
 
 - [Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift](/en/blog/2026-massage-guns-year-end-gift-buying-guide) — A year-end massage-gun guide comparing amplitude, stall force, weight, and noise.
-- [Summer Fitness Trackers: Fitbit Inspire 3 vs Xiaomi Smart Band 9 vs Amazfit Band 7](/en/blog/2026-budget-fitness-trackers-head-to-head) — Three budget fitness bands compared on battery and sensors.
+- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
+- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — How capacity and PD output decide a travel power bank.
 - [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — What multi-port chargers actually deliver when several devices share the load.
-- [Travel-Ready Power Banks: How Wh and PD Wattage Change the Pick](/en/blog/2026-budget-power-banks-guide) — How capacity and PD output decide a travel power bank.
-
+- [Xiaomi Band 11 vs Amazfit Bip 6 vs Fitbit: which budget tracker wins winter workouts](/en/blog/2026-budget-fitness-trackers-head-to-head) — Three budget fitness bands compared on battery and sensors.
 ## Final Verdict
 
 | Product | Buy if | Skip if |

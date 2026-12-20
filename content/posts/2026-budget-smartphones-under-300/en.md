@@ -1,6 +1,8 @@
 ---
 title: 'Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared'
-description: 'Checked 20 December 2026: Galaxy A16, Jump 4, A17, a refurbished S23 FE and Moto G56 plus four AliExpress phones compared on chipset and updates.'
+description: >-
+  Checked 20 December 2026: Galaxy A16, Jump 4, A17, a refurbished S23 FE and
+  Moto G56 plus four AliExpress phones compared on chipset and updates.
 date: '2026-06-26'
 tags:
   - smartphones
@@ -15,7 +17,7 @@ coverImage: >-
   /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg
 coverImageAlt: budget smartphone on a desk
 coverImageCredit: Photo by Andrey Matveev / Pexels
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.212Z'
 automationBuffer: true
 publishedAt: '2026-06-26T02:57:56.000Z'
 coverImageProvider: pexels
@@ -244,10 +246,10 @@ If you plan to keep it three years or more and rely on banking and payment apps,
 ## Related guides
 
 - [What Should You Actually Buy in a Budget Phone? Three Real-Life Scenarios](/en/blog/2026-budget-smartphones-scenario-guide) — scenario-based budget phone guide.
+- [Flagship Phones Now: Galaxy S26 Ultra vs iPhone 17 Pro vs Pixel 10 Pro — Which Upgrade Actually Makes Sense?](/en/blog/2026-flagship-smartphone-deep-dive) — We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on camera, battery,…
+- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the power bank to carry alongside.
 - [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — the value of the same budget in other categories.
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — earbuds to pair with the phone, compared on codecs and ANC.
-- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the power bank to carry alongside.
-
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

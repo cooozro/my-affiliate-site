@@ -31,7 +31,7 @@ coverImageCredit: Photo by Max Vakhtbovych / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '6980571'
 coverImageSourceUrl: 'https://images.pexels.com/photos/6980571/pexels-photo-6980571.jpeg'
-updatedAt: '2026-08-26T14:14:08.646Z'
+updatedAt: '2026-12-20T12:22:46.633Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 ---
 ## Editorial Overview
@@ -355,8 +355,6 @@ Compact living rewards **task frequency and working clearance**, not the smalles
 
 The clearest buy judgment is **one compressor for the dominant comfort problem, one heated counter appliance for the dominant meal, and one cleaning system that can be serviced in place**. Skip any category that cannot pass that test. In a small home, unused capability is not free: it occupies the exact counter, outlet, or wall the next heatwave routine may need.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## Spec cross-check: what to verify before you shortlist
 
 Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
@@ -377,5 +375,3 @@ Street prices, bundle SKUs, and firmware change. Limits the official pages still
 | Compatibility / certification | The same official document | Marketing pages omit constraints |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

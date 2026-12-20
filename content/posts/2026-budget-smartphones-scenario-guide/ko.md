@@ -22,7 +22,7 @@ coverImage: >-
 coverImageAlt: 책상 위의 스마트폰
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-09-09T01:00:27.527Z'
+updatedAt: '2026-12-20T12:22:44.706Z'
 publishedAt: '2026-08-31T01:59:00.296Z'
 noindex: false
 ---
@@ -110,7 +110,7 @@ noindex: false
 
 ## 관련 가이드
 
-- [30만 원대 폰 살 때 칩셋·업데이트 몇 년인지부터 보라](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
+- [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
 - [플래그십 폰 지금 사야 할까? 갤럭시 S26 울트라 vs 아이폰 17 프로 vs 픽셀 10 프로 — 어떤 업그레이드가 진짜 합리적일까?](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
 - [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무, 게임, 겸용에 맞는 예산 모니터를 찾아보세요. 패널, 해상도, 주사율을 실제 2026년 모델로 설명합니다.
@@ -147,8 +147,6 @@ noindex: false
 
 지금 사기 / 기다리기 / 건너뛰기: 본문 스펙과 사용 시나리오를 기준으로 판단하세요.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -169,5 +167,3 @@ noindex: false
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

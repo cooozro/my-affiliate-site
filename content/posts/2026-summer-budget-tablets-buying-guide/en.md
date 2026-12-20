@@ -1,6 +1,10 @@
 ---
-title: 'Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65'
-description: 'Checked 20 December 2026 on Coupang and AliExpress. Galaxy Tab A9 and A9+, Lenovo Tab 10.1, MuPad K11 LTE, and Ali tablets compared on storage and price.'
+title: >-
+  Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast
+  T65
+description: >-
+  Checked 20 December 2026 on Coupang and AliExpress. Galaxy Tab A9 and A9+,
+  Lenovo Tab 10.1, MuPad K11 LTE, and Ali tablets compared on storage and price.
 date: '2026-07-08'
 tags:
   - tablets
@@ -26,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8533358
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8533358/pexels-photo-8533358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T11:12:26.000Z'
+updatedAt: '2026-12-20T12:22:54.628Z'
 publishedAt: '2026-07-08T02:58:57.557Z'
 automationBuffer: true
 ---
@@ -185,11 +189,11 @@ For e-books and carrying around, 8–9 inches; for video, lectures, and notes, 1
 
 ## Related guides
 
-- [Budget tablet reading and video scenario guide](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — choosing a tablet for reading and video.
-- [Under ₩300,000 across categories: monitor, fan, power bank, speaker, purifier](/en/blog/2026-under-300-cross-category-buying-guide) — the same budget across other categories.
-- [Budget smartphones under ₩300,000: check the chipset and updates](/en/blog/2026-budget-smartphones-under-300) — a companion phone comparison.
-- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — one-person home prep alongside other appliances.
-
+- [Budget Tablets for Reading and Video: A Scenario Guide to Display, Storage, and Stylus Support](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — choosing a tablet for reading and video.
+- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Checked 20 December 2026: five 27-inch Coupang monitors (Qubix, Kleinz, Hansung, Juyon) c…
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — a companion phone comparison.
+- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — the same budget across other categories.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — one-person home prep alongside other appliances.
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |
@@ -197,9 +201,9 @@ For e-books and carrying around, 8–9 inches; for video, lectures, and notes, 1
 | Samsung Galaxy Tab A9+ (₩285,000) | Buyers wanting a big screen and Samsung service under ₩300,000 | Budget buyers or anyone not checking the storage option |
 | Samsung Galaxy Tab A9 8.7-inch (₩272,490) | E-books, light video, and a carry-around secondary tablet | Anyone expecting a large lecture or note-taking screen |
 | Lenovo Tab 10.1 (₩229,000) | Buyers wanting a 10-inch entry tablet in the ₩220,000s | Anyone needing demanding games or video editing |
-| iMuz MuPad K11 LTE (₩274,550) | Users who need internet outdoors without Wi-Fi | Anyone who will only use Wi-Fi without an LTE plan |
+| i Muz Mu Pad K11 LTE (₩274,550) | Users who need internet outdoors without Wi-Fi | Anyone who will only use Wi-Fi without an LTE plan |
 | Teclast T65 13.4-inch ($174.10) | Buyers wanting a big 120Hz screen under about ₩250,000 | Anyone worried about domestic service or virtual RAM claims |
-| Cubot TAB KingKong Mini ($179.99) | Campers and outdoor users wanting long battery | Anyone who does not need an 8.68-inch rugged tablet |
+| Cubot TAB King Kong Mini ($179.99) | Campers and outdoor users wanting long battery | Anyone who does not need an 8.68-inch rugged tablet |
 | 10-inch Android 16 ($84.11) | Lowest-price 10-inch video tablet | Anyone whose work needs more than 3GB-class performance |
 | DS808 10-inch ($64.28) | Cheapest e-book and YouTube tablet | Anyone worried about Android 12 app compatibility |
 

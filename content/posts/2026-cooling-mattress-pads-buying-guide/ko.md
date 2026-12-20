@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: '8801681'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8801681/pexels-photo-8801681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-09-09T01:00:29.529Z'
+updatedAt: '2026-12-20T12:22:46.878Z'
 publishedAt: '2026-07-18T03:46:35.985Z'
 ---
 ## 편집부 개요
@@ -263,8 +263,6 @@ publishedAt: '2026-07-18T03:46:35.985Z'
 
 **총 소유 비용(3년): 구독·펌프 교체·전기요금이 패드 본체보다 커질 수 있습니다.**
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -285,5 +283,3 @@ publishedAt: '2026-07-18T03:46:35.985Z'
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

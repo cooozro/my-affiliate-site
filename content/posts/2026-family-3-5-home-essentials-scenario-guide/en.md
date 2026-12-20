@@ -1,6 +1,9 @@
 ---
 title: 'Family Home Essentials for 3–5 Person Households: Five Scenarios'
-description: 'Coupang and AliExpress picks checked 20 December 2026: fridge capacity, 21kg laundry, 65-inch TV, air purifier, and cordless vacuum for 3–5 person families.'
+description: >-
+  Coupang and AliExpress picks checked 20 December 2026: fridge capacity, 21kg
+  laundry, 65-inch TV, air purifier, and cordless vacuum for 3–5 person
+  families.
 date: '2026-07-14'
 tags:
   - family home
@@ -21,7 +24,7 @@ coverImageAlt: family living room home
 coverImageAltKo: family living room home
 imageSearchKeywords:
   - family living room home appliances
-updatedAt: '2026-12-20T11:08:03.000Z'
+updatedAt: '2026-12-20T12:22:41.274Z'
 coverImageCredit: Photo by Surprising_Media / Pixabay
 coverImageProvider: pixabay
 coverImageAssetId: 7244468
@@ -167,11 +170,11 @@ No. Headline runtime is usually measured at low power; maximum power drains much
 
 ## Related guides
 
-- [Apartment robot vacuums: four specs that matter more than suction numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — how to judge adding a robot vacuum as a household grows.
-- [Solo studio essentials: five scenarios from cooling to floor care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — compare priorities for a one-person home.
-- [Refrigerator buying guide: capacity, door layout, and installation](/en/blog/2026-refrigerators-buying-guide) — a closer look at fridge sizing and install conditions.
-- [Washing machine scenario guide: choosing by household size and laundry room](/en/blog/2026-washing-machines-scenario-guide) — washer-dryer combos versus dedicated washers.
-
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — compare priorities for a one-person home.
+- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — washer-dryer combos versus dedicated washers.
+- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — a closer look at fridge sizing and install conditions.
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — how to judge adding a robot vacuum as a household grows.
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

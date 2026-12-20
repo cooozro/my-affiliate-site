@@ -1,6 +1,8 @@
 ---
 title: 'Home IP cameras: 2K vs 4K and cloud vs local storage in real monthly costs'
-description: 'Checked 20 December 2026: ipTIME, AMSKY and TP-Link Tapo cameras plus AliExpress models explained by resolution, storage and subscription costs.'
+description: >-
+  Checked 20 December 2026: ipTIME, AMSKY and TP-Link Tapo cameras plus
+  AliExpress models explained by resolution, storage and subscription costs.
 date: '2026-07-08'
 tags:
   - smart home
@@ -26,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 16423102
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/16423102/pexels-photo-16423102.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:17:54.000Z'
+updatedAt: '2026-12-20T12:22:41.344Z'
 automationBuffer: true
 publishedAt: '2026-07-08T07:17:54.698Z'
 ---
@@ -224,11 +226,10 @@ Lithium batteries lose capacity in low temperatures and drain faster. A wireless
 ## Related guides
 
 - [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — indoor appliance scenarios for empty-home cleaning and pet hair.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — managing winter indoor air and pet environments.
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — a one-pass guide to family home appliances and safety.
 - [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — safety checks before leaving home empty.
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — a one-pass guide to family home appliances and safety.
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — winter fire and power safety for an empty home.
-
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — managing winter indoor air and pet environments.
 ## Key takeaways
 
 1. **Set resolution by room size.** Rooms and entryways are fine at 2K (3–4MP); 4K (8MP) matters for zooming into a large living room or yard.

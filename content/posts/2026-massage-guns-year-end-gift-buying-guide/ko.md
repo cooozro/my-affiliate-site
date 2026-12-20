@@ -27,8 +27,8 @@ coverImageCredit: Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '6388468'
 coverImageSourceUrl: 'https://www.pexels.com/photo/people-woman-rope-sport-6388468/'
-updatedAt: '2026-12-20T19:12:17.000Z'
-publishedAt: '2026-12-20T19:12:17.000Z'
+updatedAt: '2026-12-20T12:22:41.307Z'
+publishedAt: '2026-12-20T10:12:19.147Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙(진폭·스톨포스·무게·배터리), KC 인증 정보, 판매가입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -258,7 +258,7 @@ LED 표시창이 있고 99단계 조절과 저소음을 내세운 권총형 마�
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — Baseus·UGREEN·안커 GaN 충전기 4종을 포트 구성과 가격으로 비교합니다.
 - [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — 2026년 12월 가격과 기내 반입 규정으로 본 Anker 737 리뷰.
 - [가성비 피트니스 트래커 구매 전 확인할 7가지 체크리스트](/ko/blog/2026-budget-fitness-trackers-checklist) — 심박수 정확도, 수면 추적, 앱 생태계를 확인하는 7가지 체크리스트.
-- [여름용 예산 피트니스 밴드, 핏빗·샤오미·어메이즈핏 맞대결](/ko/blog/2026-budget-fitness-trackers-head-to-head) — 예산형 피트니스 트래커 3종을 심박·수면·GPS·앱으로 비교했습니다.
+- [샤오미 밴드 11 vs 어메이즈핏 Bip 6 vs 핏빗, 겨울 운동에서 누가 이기나](/ko/blog/2026-budget-fitness-trackers-head-to-head) — 예산형 피트니스 트래커 3종을 심박·수면·GPS·앱으로 비교했습니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

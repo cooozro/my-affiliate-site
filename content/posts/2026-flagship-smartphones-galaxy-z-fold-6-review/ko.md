@@ -25,7 +25,7 @@ coverImageProvider: press-kit
 modelPickId: galaxy-z-fold-6
 modelPickBrand: Samsung
 modelPickName: Galaxy Z Fold6
-updatedAt: '2026-09-09T01:00:32.020Z'
+updatedAt: '2026-12-20T12:22:49.063Z'
 coverImageAssetId: 9ae65cb9fd
 coverImageSourceUrl: >-
   https://img.global.news.samsung.com/global/wp-content/uploads/2024/07/Samsung-Mobile-Galaxy-Unpacked-2024-Galaxy-Z-Fold6-and-Z-Flip6-Official-press-release_dl1-728x410.jpg
@@ -146,7 +146,7 @@ Z 폴드6는 개선된 보호층이 있는 초박형 유리(UTG)를 사용합니
 
 - [플래그십 폰 지금 사야 할까? 갤럭시 S26 울트라 vs 아이폰 17 프로 vs 픽셀 10 프로 — 어떤 업그레이드가 진짜 합리적일까?](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
 - [가성비 폰, 실제로 뭘 사야 할까? 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 게임, 카메라, 배터리 수명 등 실제 사용 목적별로 2026년 가성비 스마트폰을 분석합니다. 칩셋, 카메라, 배터리 사양 중 무엇이 중요한지 알려드립니다.
-- [30만 원대 폰 살 때 칩셋·업데이트 몇 년인지부터 보라](/ko/blog/2026-budget-smartphones-under-300) — Z 폴드6가 예산을 벗어난 경우.
+- [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — Z 폴드6가 예산을 벗어난 경우.
 - [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 ## 최종 평가
@@ -169,8 +169,6 @@ Z 폴드6는 개선된 보호층이 있는 초박형 유리(UTG)를 사용합니
 
 **편집부 해석:** 실사용 기준으로 스펙 표와 FAQ를 교차 검증했으며, 총 소유 비용(액세서리·보호필름 3년)도 함께 고려했습니다.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -191,5 +189,3 @@ Z 폴드6는 개선된 보호층이 있는 초박형 유리(UTG)를 사용합니
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

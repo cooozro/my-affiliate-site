@@ -1,6 +1,8 @@
 ---
 title: 'Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter'
-description: 'Checked 20 December 2026: Quore, 21st Century, Carrier and Cuckoo window ACs plus AliExpress sealing parts compared by room size, installation and noise.'
+description: >-
+  Checked 20 December 2026: Quore, 21st Century, Carrier and Cuckoo window ACs
+  plus AliExpress sealing parts compared by room size, installation and noise.
 date: '2026-07-14'
 tags:
   - window air conditioner
@@ -18,7 +20,7 @@ imageSearchKeywords:
   - window air conditioner
   - apartment cooling
   - wall air conditioner
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:41.406Z'
 coverImage: >-
   /images/posts/2026-window-ac-room-scenario-guide/window-air-conditioner-apartment-cooling-cover.jpg
 coverImageAlt: window air conditioner in an apartment room
@@ -158,11 +160,11 @@ Under the same conditions, a window AC is often better. Heat exchange happens in
 
 ## Related guides
 
-- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — portable and window units compared on installation, area, and price.
 - [LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined on specs and limits.
 - [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
-- [7 Checks Before You Buy a Summer Air Conditioner](/en/blog/2026-summer-ac-buying-checklist) — BTU and electricity cost calculations.
-
+- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — portable and window units compared on installation, area, and price.
+- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — BTU and electricity cost calculations.
+- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

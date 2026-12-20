@@ -1,6 +1,8 @@
 ---
 title: 'USB-C hubs: pass-through watts and port mix before the port count'
-description: 'Checked 20 December 2026: Homeplanet, BasicGear, UGREEN and Belkin USB-C hubs plus four AliExpress models compared on PD wattage, 4K HDMI and 10Gbps.'
+description: >-
+  Checked 20 December 2026: Homeplanet, BasicGear, UGREEN and Belkin USB-C hubs
+  plus four AliExpress models compared on PD wattage, 4K HDMI and 10Gbps.
 date: '2026-07-06'
 tags:
   - USB-C hub
@@ -27,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 30708285
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/30708285/pexels-photo-30708285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:10:43.000Z'
+updatedAt: '2026-12-20T12:22:41.384Z'
 automationBuffer: true
 publishedAt: '2026-07-06T02:59:37.169Z'
 ---
@@ -232,9 +234,8 @@ It matters if your router and internet line support 2.5Gbps and you transfer lar
 - [Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?](/en/blog/2026-usb-c-hubs-caldigit-ts4-review) — a separate review of a high-end Thunderbolt dock.
 - [Student laptops: CPU, RAM, screen brightness, and battery — what to check first](/en/blog/2026-laptops-buying-guide) — port and spec criteria for the laptop you plug the hub into.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — choosing the monitor that connects through the hub.
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — external SSDs to pair with a 10Gbps hub.
 - [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — PD charger and cable criteria.
-
+- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — external SSDs to pair with a 10Gbps hub.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

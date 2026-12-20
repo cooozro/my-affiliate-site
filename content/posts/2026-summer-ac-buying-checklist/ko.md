@@ -1,6 +1,8 @@
 ---
-title: '겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 쿠오레·21센추리·롯데이라이프·카투어·웰템 에어컨 5종과 알리 배기·창문용품 4종으로 설치·소음·전기료 체크 항목을 정리합니다.'
+title: 겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 쿠오레·21센추리·롯데이라이프·카투어·웰템 에어컨 5종과 알리 배기·창문용품
+  4종으로 설치·소음·전기료 체크 항목을 정리합니다.
 date: '2026-06-28'
 tags:
   - 에어컨
@@ -18,7 +20,7 @@ coverImage: >-
   /images/posts/2026-summer-ac-buying-checklist/air-conditioner-buying-guide-home-appliances-cover.jpg
 coverImageAlt: 여름 침실의 이동식 에어컨
 coverImageCredit: Photo by Shuaizhi Tian / Pexels
-updatedAt: '2026-12-20T11:57:16.000Z'
+updatedAt: '2026-12-20T12:22:41.359Z'
 automationBuffer: true
 publishedAt: '2026-06-28T08:36:05.216Z'
 coverImageProvider: pexels
@@ -233,11 +235,10 @@ coverImageAltKo: 여름 침실의 이동식 에어컨
 ## 관련 가이드
 
 - [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 두 방식의 냉방·전기료를 직접 비교한 글입니다.
-- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방별 창문형 선택 시나리오입니다.
 - [창문형 에어컨 vs 벽걸이 에어컨: 올여름 구매 전 7단계 체크리스트](/ko/blog/2026-window-wall-ac-checklist) — 벽걸이까지 포함한 또 다른 체크리스트입니다.
-- [기화식 쿨러 vs 이동식 에어컨: 건조 기후 가성비, 습도 한계, 모델 5종](/ko/blog/2026-evaporative-coolers-buying-guide) — 이동식 대안인 기화식 쿨러와 비교한 글입니다.
+- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방별 창문형 선택 시나리오입니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 에어컨과 함께 쓰는 제습기 선택 기준입니다.
-
+- [기화식 쿨러 vs 이동식 에어컨: 건조 기후 가성비, 습도 한계, 모델 5종](/ko/blog/2026-evaporative-coolers-buying-guide) — 이동식 대안인 기화식 쿨러와 비교한 글입니다.
 ## 최종 평가
 
 | 유형 | 추천 제품 | 이런 분께 추천 | 이런 분은 패스 |

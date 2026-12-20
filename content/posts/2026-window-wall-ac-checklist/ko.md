@@ -20,7 +20,7 @@ coverImage: >-
 coverImageAlt: 여름 침실의 창문형 에어컨
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by FOX ^.ᆽ.^= ∫ / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-09-09T01:00:39.233Z'
+updatedAt: '2026-12-20T12:22:57.649Z'
 publishedAt: '2026-08-28T06:53:41.458Z'
 noindex: false
 ---
@@ -105,7 +105,7 @@ noindex: false
 
 ## 관련 가이드
 
-- [창문형 에어컨 방별 가이드: 원룸·아이방·폭염 수면](/ko/blog/2026-window-ac-room-scenario-guide) — 여름 폭염에 맞춘 창문·벽걸이(슬롯) 에어컨을 방 크기, 설치 제약, 수면 소음 시나리오로 고르는 가이드입니다.
+- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 여름 폭염에 맞춘 창문·벽걸이(슬롯) 에어컨을 방 크기, 설치 제약, 수면 소음 시나리오로 고르는 가이드입니다.
 - [LG LW1217ERSM 창문형 에어컨 리뷰: 12,000 BTU는 더운 방을 정말 시원하게 할까?](/ko/blog/2026-window-ac-lg-lw1217ersm-review) — 2026년 12월 20일 기준. LG LW1217ERSM 창문형 에어컨의 12,000 BTU 냉방, 설치 조건, 소음, 한계를 분석하고 쿠팡에서 살 수 있는 국…
 - [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
@@ -150,8 +150,6 @@ EER(에너지 효율 비율)은 정상 상태 조건에서 전기 입력을 냉�
 
 지금 사기 / 기다리기 / 건너뛰기: 본문 스펙과 사용 시나리오를 기준으로 판단하세요.
 
-<!-- aipick-approval-modules:v1 -->
-
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
@@ -172,5 +170,3 @@ EER(에너지 효율 비율)은 정상 상태 조건에서 전기 입력을 냉�
 | 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
 
 Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->

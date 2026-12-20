@@ -1,6 +1,8 @@
 ---
 title: 'JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. JBL Flip 7, UE Boom 4, Sony SRS-XE300에 JBL Charge 6와 Bose SoundLink Flex 2를 더해 음량·방수·배터리·가격을 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. JBL Flip 7, UE Boom 4, Sony SRS-XE300에 JBL
+  Charge 6와 Bose SoundLink Flex 2를 더해 음량·방수·배터리·가격을 비교합니다.
 date: '2026-08-17'
 tags:
   - 휴대용 블루투스 스피커
@@ -20,7 +22,7 @@ coverImage: >-
 coverImageAlt: JBL Flip 7 휴대용 스피커 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of JBL (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-12-20T11:41:17.000Z'
+updatedAt: '2026-12-20T12:22:58.707Z'
 coverImageAssetId: 8aa5d58b1d
 coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
@@ -39,7 +41,7 @@ publishedAt: '2026-08-17T03:04:42.008Z'
 | UE Boom 4 | 18W RMS | 최대 15시간 | IP67 | 약 0.76kg | SBC, AAC | 272,800원 |
 | Sony SRS-XE300 | 36W RMS | 최대 24시간 | IP67 | 약 1.30kg | SBC, AAC, LDAC | 175,890원 |
 | JBL Charge 6 | 판매 페이지 확인 | 최대 24시간 | IP68 | 판매 페이지 확인 | 판매 페이지 확인 | 199,000원 |
-| Bose SoundLink Flex 2 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 179,000원 |
+| Bose Sound Link Flex 2 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 판매 페이지 확인 | 179,000원 |
 
 표의 출력·배터리·방수·무게는 각 제조사 공개 스펙과 기존 편집부 조사 자료를 기준으로 정리했습니다. Charge 6와 SoundLink Flex 2는 판매 제목에 일부 수치만 적혀 있어 확인되지 않은 값은 비워 두었고, 구매 전 판매 페이지에서 확인하시길 권합니다. 가격은 2026년 12월 20일 쿠팡 조회 시점의 판매가입니다.
 
@@ -186,11 +188,11 @@ Sony SRS-XE300은 판매 제목에 핸즈프리 통화 기능이 명시돼 있�
 
 ## 관련 가이드
 
-- [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 방수 등급과 출력 기준으로 스피커를 고르는 기본 가이드입니다.
 - [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 소니의 더 큰 파티용 스피커를 리뷰했습니다.
+- [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 방수 등급과 출력 기준으로 스피커를 고르는 기본 가이드입니다.
+- [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 야외에서 함께 쓰는 무선 이어폰 비교입니다.
 - [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 통근·출장용 오디오 대안을 비교했습니다.
-
 ## 최종 평가
 
 | 모델 | 추천 상황 | 검토 시 우려 |
@@ -199,6 +201,6 @@ Sony SRS-XE300은 판매 제목에 핸즈프리 통화 기능이 명시돼 있�
 | UE Boom 4 (272,800원) | 야외·수영장에서 360도 사운드와 플로팅을 원한다 | 가격이 가장 높고 출력은 Sony보다 낮다 |
 | Sony SRS-XE300 (175,890원) | 거실·캠핑에서 여러 명이 크게 오래 듣는다 | 1.30kg으로 무거워 매일 휴대하기 부담이다 |
 | JBL Charge 6 (199,000원) | 캠핑에서 보조배터리 겸용과 IP68을 원한다 | 크고 무거우며 정확한 출력·무게는 판매 페이지 확인이 필요하다 |
-| Bose SoundLink Flex 2 (179,000원) | 실내에서 보스 음색과 마감을 우선한다 | 판매 제목에 방수·배터리 수치가 없어 야외용으로 단정하기 어렵다 |
+| Bose Sound Link Flex 2 (179,000원) | 실내에서 보스 음색과 마감을 우선한다 | 판매 제목에 방수·배터리 수치가 없어 야외용으로 단정하기 어렵다 |
 
 결론적으로 **가장 가볍고 균형 잡힌 선택은 JBL Flip 7**, **가장 크게 오래 듣는 선택은 Sony SRS-XE300**, **360도·플로팅은 UE Boom 4**, **보조배터리 겸용은 JBL Charge 6**, **실내 음색은 Bose SoundLink Flex 2**입니다. 알리익스프레스의 Flip 7 저가 리스팅은 정품 보증이 불확실하므로 보조·케이스용으로만 보고, 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 스펙을 다시 확인하시길 권합니다.

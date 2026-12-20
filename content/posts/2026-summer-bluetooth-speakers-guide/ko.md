@@ -1,6 +1,8 @@
 ---
 title: '캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 보스·JBL·Tronsmart·트리빗과 알리 방수 스피커를 방수 표기, 출력, 배터리, 가격으로 비교합니다.'
+description: >-
+  2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 보스·JBL·Tronsmart·트리빗과 알리 방수 스피커를 방수 표기, 출력,
+  배터리, 가격으로 비교합니다.
 date: '2026-06-30'
 tags:
   - 블루투스 스피커
@@ -19,7 +21,7 @@ coverImageProvider: pixabay
 coverImageAssetId: 1822629
 coverImageSourceUrl: >-
   https://pixabay.com/get/g81ffd1485e67d1e44ac2c1451e2b2e4ee4fceeac6e4d6c495cd661ecdbb866f84f12e6c7a374408a9af265c66ba1f0b26e1bc12a68b3bbeee212070c0d2f404e_1280.jpg
-updatedAt: '2026-12-20T11:10:54.000Z'
+updatedAt: '2026-12-20T12:22:41.362Z'
 publishedAt: '2026-06-30T08:14:30.000Z'
 coverImageAltKo: 여름 야외의 블루투스 스피커
 noindex: false
@@ -170,11 +172,11 @@ IPX7은 먼지 등급 표기 없이 물 1m에서 30분 정도 견디는 등급�
 
 ## 관련 가이드
 
-- [소니 SRS-XG500 블루투스 스피커 리뷰: 야외용 사운드와 배터리](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 대형 야외 스피커의 음량과 배터리를 자세히 살펴봅니다.
-- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300 비교](/ko/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — 중형 휴대 스피커 3종을 맞대결합니다.
-- [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기](/ko/blog/2026-under-300-cross-category-buying-guide) — 스피커를 다른 카테고리와 같은 예산으로 비교했습니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 오디오 선택을 다른 가전과 함께 정리했습니다.
-
+- [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 대형 야외 스피커의 음량과 배터리를 자세히 살펴봅니다.
+- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나](/ko/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — 중형 휴대 스피커 3종을 맞대결합니다.
+- [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
+- [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 스피커를 다른 카테고리와 같은 예산으로 비교했습니다.
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 오디오 선택을 다른 가전과 함께 정리했습니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
