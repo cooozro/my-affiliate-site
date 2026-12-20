@@ -1,8 +1,6 @@
 ---
-title: 'Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads'
-description: >-
-  Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS
-  update policy. Scenario-based guide without carrier marketing noise.
+title: 'Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared'
+description: 'Checked 20 December 2026: Galaxy A16, Jump 4, A17, a refurbished S23 FE and Moto G56 plus four AliExpress phones compared on chipset and updates.'
 date: '2026-06-26'
 tags:
   - smartphones
@@ -12,12 +10,13 @@ tags:
   - under 300
 contentProfile: buying-guide
 draft: false
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg
 coverImageAlt: budget smartphone on a desk
 coverImageCredit: Photo by Andrey Matveev / Pexels
-updatedAt: '2026-08-26T09:45:03.358Z'
+updatedAt: '2026-12-20T11:57:16.000Z'
+automationBuffer: true
 publishedAt: '2026-06-26T02:57:56.000Z'
 coverImageProvider: pexels
 coverImageAssetId: 33041301
@@ -29,237 +28,234 @@ imageSearchKeywords:
 coverImageAltKo: 책상 위의 스마트폰
 noindex: false
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on the chipset, display and battery specifications stated in the listing titles, whether the phone is unlocked new or refurbished, and price — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we analyze sub-$300 smartphones from public spec sheets and published update policies. Our data shows **SoC tier and security patch timelines** explain long-term value more clearly than storefront display or camera marketing.
+## Phones around ₩300,000: chipset, updates, and battery compare five models
 
-## Introduction: in 2026 entry phones are won on chipset tier
+For a phone around ₩300,000, three things decide satisfaction more than screen size or megapixel counts: **the chipset (SoC) tier**, **how long the maker promises OS and security updates**, and **battery capacity and charging speed**. At the same price a one-tier chipset difference shows up in app responsiveness after two or three years, and an update promise of 2 years versus 4–6 years leaves a security gap from year three.
 
-Last month I borrowed a friend’s sub-$300 phone for maps, payments, and photos—and felt **app switches lag a beat** next to another set in the same price band. From an editorial value lens, camera ad stills matter less than **chipset tier, RAM, and update years**. Refresh and battery numbers look alike; daily feel does not.
+This price band also mixes **new unlocked phones**, **unused carrier-free units**, and **refurbished or graded used phones**. Even with the same model name, refurbished units differ by warranty, included items and cosmetic grade from listing to listing, so price alone is a bad guide. New unlocked phones carry the manufacturer's warranty, which matters if you plan to keep the phone for years.
 
-In the first half of 2026, sub-$300 phones ship with higher refresh displays and 5,000mAh batteries as defaults, but **real-world feel depends on SoC tier and OS update promises**. Geekbench multi-core gaps of 40%+ are common, and region-locked 5G SKUs still miss local bands. Carrier and storefront marketing lead with logos and sample shots while burying chipset and update tables. **Value** is the verifiable sheet—not the ad cut.
+This guide compares five phones around ₩300,000 on sale on Coupang on 20 December 2026 (Galaxy A16 unlocked, Galaxy Jump 4 unused unit, Galaxy A17 unlocked, a graded Galaxy S23 FE refurbished unit, and the Motorola G56 5G unlocked) and lists four models found on AliExpress the same day (Cubot A50, Blackview Wave 7C, Cubot KingKong ES 5, and realme P4 Lite). Chipsets and update periods missing from the listing titles are flagged as items to confirm, not invented.
 
-I ranked **five value smartphones** on public manufacturer specs, listed retail prices, open reviews, and published update policies.
+1. **Confirm the chipset tier.** If the listing title omits the chipset, check the product page or the maker's spec sheet. At equal price, a newer chipset ages better.
+2. **Confirm update years.** Check the OS upgrade and security patch years the maker publishes. If you plan to keep the phone for 3 years or more, prefer at least 4 years of security support.
+3. **Check battery capacity and charging.** 5000mAh or more gives a comfortable day, and 25W or faster charging tops up quickly.
+4. **Tell new, refurbished and carrier-free units apart.** Refurbished and A-grade used units differ in warranty and included items; read the grade description and return policy.
 
-**Cross-checked takeaway:** balanced daily use → Samsung Galaxy A35; spec-per-dollar → Poco M6 Pro; battery-first → Motorola Moto G Power; Xiaomi ecosystem → Redmi Note 13 Pro; lowest entry → Galaxy A15.
+| Use case | Coupang pick (price) | AliExpress alternative (price) | Check first |
+| --- | --- | --- | --- |
+| Cheapest entry, spare phone | Galaxy A16 unlocked SM-A165N (₩149,890) | Cubot A50 ($129.99) | Unlocked warranty and basic specs |
+| Parent or student unit | Galaxy Jump 4 128GB SM-M366 (₩217,060) | Blackview Wave 7C ($137.06) | Unused status and 3-carrier support |
+| Latest A series | Galaxy A17 unlocked SM-A175N (₩318,950) | Cubot KingKong ES 5 ($170.99) | New model and unlocked warranty |
+| Camera and performance step-up | Galaxy S23 FE 256GB A-grade (₩274,800) | realme P4 Lite ($209.90) | Refurb grade, warranty, box contents |
+| 256GB and 5G | Motorola G56 5G 256GB unlocked (₩339,000) | Cubot KingKong ES 5 ($170.99) | 256GB storage and 5G |
 
----
+## Five phones around ₩300,000 actually on sale on Coupang (20 December 2026)
 
-## How these figures were sourced
+### 1. Samsung Galaxy A16 unlocked SM-A165N — ₩149,890
 
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do not use public manufacturer listings or public review platforms.
+![Samsung Galaxy A16 unlocked SM-A165N (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/BnduzIC4Ofrj7yT7BpoWoLiqeIVC8M_86bqrC5UHDILh164D0Q68bZe6VDPaEXAiIKNKgHGzDqnROGgEctXgscYg4UHGQ8KlGY_qQA9DjAiKOJL9jH9GF-jEcERJsXF6O7FDpjnELeYgqQOwxPcqlQ9WjxWaaPS2AOVwkukVjrY0850d_kozDxJ9eZH9J56XiPKyc76auItEpOWIx3davIrF-HE4EU_cCRLmpoeiWO0kp7rBVhkrc7v-2p5UjqapChz4YtmqeJYcumhIPFEqTTBBCUKWsYIqu6moowtfUsp5cVB_r1jhCFeoTeY5EC2OjsiBWlOscoJmqam3w3BYpTDagj5NzhXjDWnPb0umurOK9MQjyoZwrlTQw9jxP5jRb8TTaTnIsopep6Q8w0vK7YL49WuTNhsYyaVa9CBf_q6w6T-zo3dyBgV92YLn9CzzjmJ8Yhia7dGNljJXWCv7JvZ3Z3BQ6tHOHY8jhPCjr7WKGj99RsKVDsJObbYrvqCGG_qgcjfF_Z2WRyvzlaWdod-hVVnMlN6JwvSI8ApXGIM5RVs=)
 
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets | SoC, RAM, battery, display |
-| User rating | Public review platform averages | Quality signal |
-| OS updates | OEM published policy | Security patch horizon |
-| Quality risk | Defect mentions in public reviews | Early defect risk |
+The listing names Samsung Galaxy A16 unlocked and model SM-A165N. At ₩149,890 with free shipping on 20 December 2026, it is the cheapest of the five Coupang models, and as a new unlocked unit it carries Samsung service-centre warranty.
 
-**Smartphone Balance Index (SBI)** weights SoC benchmark class, battery capacity, promised update months, and quality risk signals at the same price. Missing local 5G bands (e.g., n78) triggers an SBI penalty.
+The title does not state storage, RAM, chipset, or battery capacity. Galaxy A16 exists in LTE and 5G variants in some markets, so check on the product page which cellular standard SM-A165N is. It suits a parent's first smartphone, a student's secondary phone, or a prepaid-SIM phone when you want Samsung warranty around ₩150,000.
 
----
+**Strengths:** ₩149,890 for a new Samsung unlocked unit with free shipping — the cheapest here.
 
-## TOP 5 comparison table
+**Limits:** Storage, chipset and cellular standard are not in the title.
 
-Snapshot as of {{today}}.
+**Recommended scenario:** A basic phone for a parent or student, or a prepaid-SIM secondary phone.
 
-| Rank | Model | Price (USD / KRW) | SoC | RAM/Storage | Battery | Display | Updates | Review | SBI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Samsung Galaxy A35** | $279 / ~{{krw:279}} | Exynos 1380 | 6GB/128GB | 5,000mAh | 6.6" 120Hz AMOLED | 4yr security | 4.6 | **9.0** |
-| 2 | **Poco M6 Pro** | $249 / ~{{krw:249}} | Snapdragon 7s Gen 2 | 8GB/256GB | 5,100mAh | 6.67" 120Hz AMOLED | 3yr security | 4.5 | **8.9** |
-| 3 | **Motorola Moto G Power (2026)** | $229 / ~{{krw:229}} | Dimensity 6300 | 6GB/128GB | 6,000mAh | 6.7" 120Hz LCD | 2yr security | 4.4 | **8.7** |
-| 4 | **Redmi Note 13 Pro** | $269 / ~{{krw:269}} | Snapdragon 7s Gen 2 | 8GB/256GB | 5,100mAh | 6.67" 120Hz AMOLED | 3yr security | 4.5 | **8.6** |
-| 5 | **Samsung Galaxy A15** | $199 / ~{{krw:199}} | Dimensity 6100+ | 4GB/128GB | 5,000mAh | 6.5" 90Hz AMOLED | 4yr security | 4.3 | **8.3** |
+<p><a href="https://link.coupang.com/a/jDurw9zbb2" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Galaxy A16 unlocked price on Coupang →</strong></a></p>
 
----
+### 2. Samsung Galaxy Jump 4 128GB SM-M366 unused carrier-free unit — ₩217,060
 
-## 1. Samsung Galaxy A35
+![Samsung Galaxy Jump 4 128GB SM-M366 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Lx_s6H4AZya4VLLSLyAGs4yEKtMieQ6BIDHGpL0Kole_BNmZQN_YZU4beuMnBXeWmbC2mWOP_y7nqaXKYJ1NFpR_l03gwJnBFsX_a69CgQYloRFOGl0BJqxocnZ2-ghi7_k1lNmHwDuB_-NbBfcq1Cqrre9O5afgakfWLSPlk4ct1bxCmDLb4HL6u45pF8SH2PaUlPPhOb-rxGw4iExBnf8Y8HBOIcQ4ZzF6jJlR6Olr_QUTEZJI8F-zG5YJhq7tkqwjJTNs1bNhGif22NHHwxK1008DY34x5Y-quQLBfRw2L6dsI9SI-Z7fa7Ixj-uOOMkIj6MTcZ8J4s9a4jnG4G2wJuEWWvJCGdljEl0wQq0GQkaxFWWBWxEXhnj4fpSVAEFL1wFEBpZxTeVTNIg0SCrUPCpKuvl3yqM9msF4VrP2EaVZnkd5LY-mxCK5YK7nvH7MFecn31N37Kr2VSyp5oEhKqmY6LSKI_NXpB7zxNlFbmGYnhGdypV83rQS3UrcBr9SyvchcLRyuHWPb1QMzCN-nOjWJ7gxNzSs0PLa5UxVOw==)
 
-**Strengths:** Four-year security updates, 120Hz AMOLED, IP67, full domestic 5G band support.
+The listing names Samsung Galaxy Jump 4, 128GB, model SM-M366, unused carrier-free new unit, and 3-carrier / prepaid compatibility. At ₩217,060 with free shipping, it is aimed at prepaid SIM use without a carrier contract. Jump is known as a Korean carrier-exclusive line, and this listing is an unused unit positioned for all three carriers.
 
-**Weaknesses:** Exynos 1380 trails peer Snapdragon GPUs, 6GB RAM limits heavy multitasking, costs more than A15.
+"Unused carrier-free" means sold without an activation history, but it is a third-party distribution product, so check the manufacturer warranty conditions and the early-fault exchange window on the listing. The title has no chipset, battery or display specs. It fits buying 128GB in the low ₩200,000s for a parent or student on a prepaid SIM.
 
-**Editorial read:** Four-year security patches spread {{krw:279}} to roughly **$70/year over a four-year keep**—aligned with banking and payment app requirements. IP67 and 120Hz AMOLED cut **commute and outdoor worry time**, but 6GB RAM reloads background apps when you keep three or more open.
+**Strengths:** ₩217,060 for 128GB and a 3-carrier-compatible unused unit.
 
-**A limitation listed in official docs:** Weak GPU becomes noticeable within **18–24 months** if mobile gaming is daily—the about $80 premium over A15 may not pay back for gamers or editors.
+**Limits:** Warranty terms and chipset/battery specs are not in the title.
 
-**Analysis takeaway:** For most buyers, this translates to **a phone you can keep four years without security anxiety**—smooth for social and video, but not a heavy mobile gaming rig.
+**Recommended scenario:** A parent's or student's phone on a prepaid SIM with no contract.
 
-**Verdict:** Top balanced pick when **Samsung support and updates** matter most near $280.
+<p><a href="https://link.coupang.com/a/jDurxllnu8" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Galaxy Jump 4 price on Coupang →</strong></a></p>
 
----
+### 3. Samsung Galaxy A17 unlocked SM-A175N — ₩318,950
 
-## 2. Poco M6 Pro
+![Samsung Galaxy A17 unlocked SM-A175N (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/RXhCUqmHrwnu-uplReyaIf-CokFgEeha8BvHhF7hlAgeoLYOpvj75_JKpYXTaji8oiK9t2xBKglwsUj7PT1_KxI8f9tPQTfvAESUZOozPHyyM0oBavMml0VlcENcVlCXp7_4pXUQD_Ba49pffKCuDD135Tkmcm1m69s7-zh8SQqs3feiSaZLk3SjffKuMPDP8X0pKUSeQ4Zf83kwGEcINJTHda7TsTymHxN3rU5hJ7k5yWbiCV0huS1iKDTGn2et5kcFHhvk8wqYfBnmLrYlaCthnlWJurP9rYlW7x1HCz8MnqiO7dOqn-9RKnNYWXPo4ZDyCbds7sUOfe2FDpkfwlZAtxhsDdzhygqsuNmwL_eVOwbj9E8QYOgbMnxzd8OyxqUDJL1UtnPXMyJE6o9bQ9dFzmsIrTO0LprtljRJWKJ38Zee0ywATZ2IFbkFEcHJvSWt2LjUbmV7giVs5_-UrBN7bn9Am9KoOAjVNGg78ZXpr6wJgvCj_koV5oi_Si9BxRklwDvqC5-51X6QVOoJBr3cu1_58egvXZJ4fZM4XaiW1zc=)
 
-**Strengths:** Generous 8GB/256GB at the price, Snapdragon 7s Gen 2 responsiveness, 120Hz AMOLED.
+The listing names Samsung Galaxy A17 unlocked and model SM-A175N. At ₩318,950 with free shipping, it is the successor name to the A16 — a new unlocked unit of the latest A series in the low ₩300,000s, covered by Samsung service-centre warranty.
 
-**Weaknesses:** MIUI ads and bloat divide users, no IP rating, fewer offline service centers vs Samsung.
+The title does not state storage (128GB, 256GB), RAM, chipset, or battery capacity. Listings for the same A17 ranged from about ₩270,000 to ₩370,000 depending on seller and option, so compare storage, colour and bundle on the product page. Samsung has published long security support for recent A-series models; check the exact update years for the A17 on Samsung's official page.
 
-**Editorial read:** 8GB/256GB and Snapdragon 7s Gen 2 at {{krw:249}} assume **three years without a storage upgrade** and deliver class-leading app responsiveness. MIUI ads need **30–60 minutes of one-time setup**, then daily friction stays low.
+**Strengths:** ₩318,950 for a new Galaxy A17 unlocked with Samsung warranty.
 
-**A limitation listed in official docs:** No IP rating and sparse service centers add **round-trip time and shipping cost** after summer rain or sweat damage.
+**Limits:** Storage, chipset and battery are absent from the title; prices vary widely by seller.
 
-**Analysis takeaway:** For most buyers, this translates to **the most responsive feel per dollar** if you can tolerate occasional ads and tweak settings once.
+**Recommended scenario:** Prioritising the latest Samsung A-series new unit and warranty around ₩300,000.
 
-**Verdict:** The spec-per-dollar choice for **gaming and app-heavy** budget buyers.
+<p><a href="https://link.coupang.com/a/jDurxrmKIK" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Galaxy A17 unlocked price on Coupang →</strong></a></p>
 
----
+### 4. Galaxy S23 FE 256GB A-grade refurbished (Dawon Trade) — ₩274,800
 
-## 3. Motorola Moto G Power (2026)
+![Galaxy S23 FE 256GB A-grade refurbished (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/uQ6V6qVDuvcPzR8quS9Oyd_2ei9uX0RYcaTxk0mW9qsHrqmdRKgAZdINzVnSUClds6l_AkmPWxNYwTfft7wBxnPCEkdaXufxXBbf7rX9BAq94wyYSgQEwM_IYRDjQ6SnaBmZA_vSaVU41w8V1v76ifHq5ZJk4fF3cvY68xBlJ0rqxh87s21zuyImbC-fiYUj7m52ZY_-Z8KTYbNeBQz8b1SQGD8EZNnmjhaU82pnS_-DnjlhtwkGKL1hX3czi9-H1itBJwBBX35447NOuB2TDq5fczEgTbocIAY4kCzXfWEQfbBdaLw7hwArpNamSe7hYvuyHtB_d2IKbLZtydNN79JBo4dWvkNfB7ipFBhwINGkXoYN491aNODRf6adn09G76GOOuibD_AAb4qiTGIM-Fsm6JaBEIltoZ6dVOY66gzbnAzd8sdP1cRExRApM0yGn0jZC9_bRAL-kZ_ZtDkPUhx2O6LCbbzK2wrTWy0W0MHckIC-kQ9QPPVsLAMXJESiJ-CQw55DMYIL1-Secy1M0ijTlFAMLkMPf7pinKw_WZLkvsz_)
 
-**Strengths:** Class-leading 6,000mAh runtime, near-stock Android UI, strong price-to-battery ratio.
+The listing names Dawon Trade A-grade, Galaxy S23 FE 256GB, and full-package contents. At ₩274,800 with free shipping, it offers a flagship-line S23 FE (256GB) as an A-grade refurbished unit instead of a new A-series phone at the same budget.
 
-**Weaknesses:** LCD vs AMOLED contrast, only two years of updates, weak night camera.
+Refurbished is not new. An A-grade is assigned by a cosmetic and functional inspection, so read the grade description (scratches, battery health, warranty period) on the listing. The title itself says "see details page", which tells you contents and warranty are the point here. The warranty is likely the seller's rather than Samsung's, so check the early-fault and return policy, and compare against a new unlocked unit if you plan to keep it 3 years or more.
 
-**Editorial read:** 6,000mAh supports **every-other-day charging** and saves 15–20 minutes of daily plug time versus 5,000mAh rivals at {{krw:229}}. Two-year security support leaves a **patch gap from year three onward**.
+**Strengths:** A flagship-line 256GB model as an A-grade refurb for ₩274,800.
 
-**A limitation listed in official docs:** After updates stop, banking apps may force an **early replacement** before LCD or night-camera limits become the real pain.
+**Limits:** Refurbished or graded used: battery health, warranty and contents must be checked on the listing.
 
-**Analysis takeaway:** For most buyers, this translates to **charging every other day without babying brightness**—display wow factor is secondary to runtime.
+**Recommended scenario:** You value camera and performance over new, and can verify the refurb warranty terms.
 
-**Verdict:** Best when **two-day battery** beats display prestige.
+<p><a href="https://link.coupang.com/a/jDurxv55DU" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Galaxy S23 FE A-grade price on Coupang →</strong></a></p>
 
----
+### 5. Motorola G56 5G 256GB unlocked carrier-free — ₩339,000
 
-## 4. Redmi Note 13 Pro
+![Motorola G56 5G 256GB unlocked (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ete5HvIvowGM-gyCeuFcLzCUvATeA2uszkevAeuOPUzk-GnIGBHILmscb0jdjg-otFrlkHiWbI0tPgLqCr7I6TR9L7Q7ywDhDp3OIsQBXl5X4yakmQxzgFKV-nDCdiFPe_ZtiATzRWXfjXWVLWZjNJJBEqd8NeP6_SBxyjf96TC_a3bMn-CS87hmEMLA1MyNQ3e-4tjkb8QfwRUjK7exeZQ0EX2dh67We3Pm9sB6huRVP6n4sJtPrAGhuA_r3k-9p6baOD1rrfsn8pn30iX3RYm21P2IXuSF686uQinHG7jzHVtNI-9NfQCECJxSpWvb7p5_g74IBjflhxZJsVNFVM7r35Zx1aYSFQkMEw-bh3kN9LXphOl7tlEghIHTHh0bS-1KtMO3os44GxDfemaminwQ88sRHdW7qMtnWSdXN-pOoxLj8fMWQebN-V27U2RmvyLtFs3fZYJMX-BEmrv7wQZ-hu4-zOG_tAleElO8DphPfE-ptg_3Fy_IyXIeEEhx7dc2SYskjlgIcXg6l25O6cGbVtLT3f-76NmZDpBbg-5WAg==)
 
-**Strengths:** Same SoC class as Poco with upgraded camera and 67W charging, 256GB default, Xiaomi tie-in.
+The listing names Motorola G56 5G, 256GB, and unlocked carrier-free new unit. At ₩339,000 with free shipping it is the priciest of the five Coupang models, but 5G and 256GB storage are stated in the title.
 
-**Weaknesses:** Slightly pricier than Poco, watch global ROM region, no IP rating.
+The title has no chipset, battery capacity, screen size, or update period. Motorola's G series has emphasised storage and battery for the price, but check the G56 5G's Korean 5G band support and update policy on the listing and Motorola's official specs. It suits someone who wants 5G and 256GB as a new unlocked phone in the mid-₩300,000s.
 
-**Editorial read:** 67W charging refills 5,100mAh to **about 80% in about 45 minutes** before a commute, and Mi Home tie-in saves setup time if you already own Xiaomi gear. The small premium over Poco buys camera and charging upgrades.
+**Strengths:** ₩339,000 for 5G and 256GB storage in a new unlocked phone.
 
-**A limitation listed in official docs:** Global ROM region mismatches can add **1–2 hours of initial setup** for OTA and store delays; no IP rating raises replacement risk for outdoor summer use.
+**Limits:** Chipset, battery, Korean 5G bands and update period need checking.
 
-**Analysis takeaway:** For most buyers, this translates to **better camera and 67W charging inside Xiaomi’s app ecosystem**—worth the small premium if you already use Mi Home gear.
+**Recommended scenario:** 256GB storage and 5G as a new unlocked phone around ₩340,000.
 
-**Verdict:** Natural fit inside the **Xiaomi / Redmi ecosystem**.
+<p><a href="https://link.coupang.com/a/jDurxBwvUO" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Motorola G56 5G price on Coupang →</strong></a></p>
 
----
+## Four smartphones under ₩300,000 on AliExpress (20 December 2026)
 
-## 5. Samsung Galaxy A15
+### 1. Cubot A50 (6.58-inch FHD+, 16GB RAM, 128GB, 5000mAh) — $129.99
 
-**Strengths:** Lowest list price, four-year security updates, AMOLED 90Hz entry, easy gift phone.
+![Cubot A50 Android smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S718a95d74cbc46be997d04c01142a12bw.jpg)
 
-**Weaknesses:** 4GB RAM is tight in 2026, Dimensity 6100+ performance ceiling, weak low-light camera.
+The listing names Android 16, 6.58-inch FHD+, octa-core, 16GB (6+10) RAM, 128GB storage, 5000mAh, 48MP+16MP cameras and NFC. It showed 615 recent orders at $129.99 after 35% off the $199.99 list price. The mix of 16GB (6GB physical plus 10GB expansion), 128GB and 5000mAh around ₩130,000 is the draw.
 
-**Editorial read:** At {{krw:199}} with four-year security, this fits **parent or teen messenger and YouTube duty** at roughly **$50/year** over four years—the lowest gift-phone burden here. 4GB RAM means frequent reloads with two or more apps alive.
+Imported phones require checking Korean carrier bands (LTE and 5G), VoLTE support, Korean language settings and service options yourself. If VoLTE is not supported, call quality in Korea can suffer, so check the listing or buyer reviews. The chipset model is not in the title and must be checked on the listing.
 
-**A limitation listed in official docs:** As your own daily driver for 2–3 years, 4GB often triggers an **early upgrade to 6GB** that wipes the upfront savings.
+**Strengths:** $129.99 with 6.58-inch FHD+, 128GB, 5000mAh and NFC.
 
-**Analysis takeaway:** For most buyers, this translates to **a capable messenger and YouTube phone for parents or teens**—not a daily driver for mobile editors or gamers.
+**Limits:** Korean LTE, VoLTE and 5G band support and service must be verified.
 
-**Verdict:** Fine for **chat, YouTube, and calls**; skip for gaming or editing.
+**Recommended scenario:** After confirming Korean network compatibility, the cheapest secondary or travel phone.
 
----
+<p><a href="https://s.click.aliexpress.com/e/_c3nfxEqt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cubot A50 price on AliExpress →</strong></a></p>
 
-## Scenario matrix
+### 2. Blackview Wave 7C (6.56-inch HD+, 5000mAh, 64GB, IP54) — $137.06
 
-| Use case | First pick | Second pick |
-| --- | --- | --- |
-| Long-term security | Galaxy A35 | Galaxy A15 |
-| Gaming / spec value | Poco M6 Pro | Redmi Note 13 Pro |
-| Battery first | Moto G Power | Poco M6 Pro |
-| Cheapest gift | Galaxy A15 | Moto G Power |
-| Xiaomi ecosystem | Redmi Note 13 Pro | Poco M6 Pro |
+![Blackview Wave 7C smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Se444eafce72448ed9ee252e33dfe2e57O.jpg)
 
----
+The listing names a 6.56-inch HD+ IPS display, 5000mAh, 64GB, IP54, a 32MP camera and "AI phone". It showed 295 recent orders at $137.06 after 10% off the $152.29 list price — a budget model stating 5000mAh and IP54 (splash resistance).
 
-## Models this report shortlists
+An HD+ panel looks less sharp than FHD+ at the same size, and 64GB can run short with many apps. Chipset and RAM are not in the title. As an imported phone, Korean VoLTE and carrier compatibility and service must be checked, and with only 295 orders, look at whether there are enough reviews.
 
-Sub-$300 shelves love flashy specs. I filter on **update years, chipset, charging**.
+**Strengths:** $137.06 with 5000mAh, IP54, 32MP and 64GB base storage.
 
-### Google Pixel 8a (GKV4X class)
+**Limits:** HD+ panel and 64GB are modest; chipset and RAM are not stated.
 
-Honest camera story and update policy. **Editorial note:** Skip AI ad lines—ask **how many OS years** you get.
+**Recommended scenario:** Cheap secondary phone for calls, messages and light video.
 
-### Samsung Galaxy A35 5G (SM-A356)
+<p><a href="https://s.click.aliexpress.com/e/_c3EQld9L" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Blackview Wave 7C price on AliExpress →</strong></a></p>
 
-AMOLED and service network. **Editorial note:** Ignore “flagship-like” adjectives—check **RAM/storage you’ll live with**.
+### 3. Cubot KingKong ES 5 (6.88-inch 120Hz, 24GB RAM, 256GB, 7000mAh) — $170.99
 
-### Motorola Moto G Power 2025
+![Cubot KingKong ES 5 rugged smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa8141951fb314777b5845d3b17a54d4aT.jpg)
 
-Battery-first marketing. **Editorial note:** Long standby is fine—still weigh **camera and updates**.
+The listing names Android 16, rugged, up to 24GB RAM (12+12), 256GB storage, 6.88-inch 120Hz screen and a 7000mAh battery. It showed 176 recent orders at $170.99 after 43% off the $299.99 list price — 7000mAh, 256GB and 120Hz around ₩170,000 in a rugged body.
+
+Rugged phones trade thickness and weight for impact and water resistance. The title does not give a specific IP or water rating, so check the listing. The 6.88-inch screen and 7000mAh suit outdoor work and travel, but weight and Korean carrier compatibility (VoLTE, bands) must be verified.
+
+**Strengths:** $170.99 with 7000mAh, 256GB, 24GB (12+12) RAM and a 120Hz screen.
+
+**Limits:** Weight, water rating and Korean network compatibility need checking on the listing.
+
+**Recommended scenario:** An outdoor or travel secondary phone with battery and storage first.
+
+<p><a href="https://s.click.aliexpress.com/e/_c45LGGWt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cubot KingKong ES 5 price on AliExpress →</strong></a></p>
+
+### 4. realme P4 Lite (6.8-inch 120Hz, 7000mAh, NFC) — $209.90
+
+![realme P4 Lite smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S13a71360245a4ea383eac7d0f28805efa.jpg)
+
+The listing names a global version, NFC, 7000mAh battery and a 6.8-inch 120Hz LCD screen. It showed 233 recent orders at $209.90 after 60% off the $524.75 list price. It is the priciest of the four AliExpress picks, but states global version, 7000mAh and 120Hz.
+
+Chipset, RAM, storage and Android version are not in the title. 7000mAh helps battery life but adds weight. "Global version" still needs Korean VoLTE and 5G band checking separately, and realme's Korean service presence should be confirmed. A 60% discount is against the list price; check the checkout price rather than the discount alone.
+
+**Strengths:** Global version, 7000mAh, 6.8-inch 120Hz and NFC for $209.90.
+
+**Limits:** Chipset, RAM, storage, Korean compatibility and service points need checking.
+
+**Recommended scenario:** A large screen and big battery from a global-version listing.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3mH8r2V" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current realme P4 Lite price on AliExpress →</strong></a></p>
+
+## Picking again by use case
+
+**Cheapest entry or spare phone:** Galaxy A16 unlocked SM-A165N (₩149,890) — a new Samsung unlocked unit around ₩150,000. The cheapest AliExpress option is the Cubot A50 ($129.99), with Korean network checks required.
+
+**Parent or student unit:** Galaxy Jump 4 128GB SM-M366 (₩217,060) — a 3-carrier-compatible unused unit for prepaid SIMs. For cheaper imported options, the Blackview Wave 7C ($137.06).
+
+**Latest A series:** Galaxy A17 unlocked SM-A175N (₩318,950) — a new unlocked unit with Samsung warranty. For more battery and storage, compare the Cubot KingKong ES 5 ($170.99).
+
+**Camera and performance step-up:** Galaxy S23 FE 256GB A-grade refurb (₩274,800) — if you can verify the grade and warranty.
+
+**256GB and 5G:** Motorola G56 5G 256GB unlocked (₩339,000).
+
+## Pre-purchase checklist
+
+1. **Tell new, carrier-free and refurbished apart.** New unlocked phones carry the maker's warranty; refurbished units need the seller's grade, warranty and contents checked.
+2. **Find the chipset name.** If the listing title omits it, check the maker's official spec sheet.
+3. **Check update years.** Confirm the published OS and security update years is 4 or more; avoid a 2-year model if you plan to keep it 3 years or more.
+4. **Check battery and charging.** 5000mAh or more and 25W or faster are the practical baseline.
+5. **Check network compatibility for imports.** Verify Korean LTE and 5G bands, VoLTE, language settings and service availability on the listing and in reviews.
 
 ## FAQ
-### How much RAM do I need in a sub-$300 phone?
 
-For everyday use in 2026, treat **6GB as the practical floor**. Messaging, banking, and YouTube in the background will choke a 4GB phone with frequent app reloads. The Galaxy A35 and Moto G Power ship with 6GB; the Poco M6 Pro and Redmi Note 13 Pro step up to 8GB/256GB for heavier multitasking and mobile games. If you edit clips or keep many apps alive, 8GB feels noticeably smoother. The Galaxy A15 at 4GB works as a gift or light-use phone — just know the ceiling arrives sooner.
+### What matters most in a ₩300,000 phone?
 
-### Does a two-year vs four-year update policy really matter?
+The longer you keep it, the more chipset tier and update period matter: after three years, app responsiveness and security patches diverge at the same price. Next come battery (5000mAh or more) and charging speed, then storage (128GB or more). Display resolution and camera come after that.
 
-It matters if you plan to keep the phone more than a couple of years. The Galaxy A35 and A15 promise four years of security patches, which helps resale value and long-term safety. The Moto G Power stops at two years — fine if you upgrade often, risky if you stretch ownership. Poco and Redmi sit in the middle at three years. Banking and payment apps increasingly assume current security fixes. Match update length to how long you honestly expect to carry the device.
+### Is an A-grade refurbished unit safe to buy?
 
-### Will I notice AMOLED vs LCD in daily use?
+If the seller's grade criteria, warranty and return policy are clear, it can buy a step-up model for the money. But battery health, cosmetic marks and contents can differ from new, so read the grade description and early-fault exchange window, and compare against a new unlocked unit if you plan to keep it three years or more.
 
-For video, social feeds, and night scrolling, AMOLED’s deeper blacks and punchier colors are easy to spot. The Galaxy A35, Poco M6 Pro, Redmi Note 13 Pro, and A15 all use AMOLED panels at 90–120Hz. The Moto G Power is the LCD outlier — less contrast, but paired with a class-leading 6,000mAh battery for every-other-day charging. If runtime beats screen glamour, LCD is a fair trade. If you watch a lot of content outdoors or in dim rooms, AMOLED usually feels like the better daily driver.
+### Do AliExpress phones work for calls in Korea?
+
+It depends on the device. Korean LTE and 5G bands and VoLTE support decide call quality and sometimes whether calls work at all, so check the listing and buyer reviews. Without confirmed carrier compatibility and service, consider an import a secondary or travel phone rather than a main one.
+
+### What is the difference between a carrier-free unit and a new unlocked phone?
+
+A carrier-free unit is sold without a carrier contract; it may be new or simply never activated. Check on the listing whether it is described as new and whether it carries the maker's warranty. Prepaid SIM use is easy, but warranty depends on the sales terms.
+
+### Should I avoid a phone with only 2 years of updates?
+
+If you plan to keep it three years or more and rely on banking and payment apps, a 2-year security model can leave a patch gap from year three. If you will replace it within two years or use it only as a secondary or calls-only phone, a cheaper model is still an option.
 
 ## Related guides
 
-- [What Should You Actually Buy in a Budget Phone? Three Real-Life Scenarios](/en/blog/2026-budget-smartphones-scenario-guide) — We break down budget smartphones by real use cases: gaming, camera, and battery life. See…
-- [Flagship Phones Now: Galaxy S26 Ultra vs iPhone 17 Pro vs Pixel 10 Pro — Which Upgrade Actually Makes Sense?](/en/blog/2026-flagship-smartphone-deep-dive) — We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on camera, battery,…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-## Five checks before you buy
-
-1. **5G bands** — Confirm local carrier bands (e.g., n78). Import SKUs can run at half speed.
-2. **RAM** — Treat **6GB+** as the 2026 daily minimum; 4GB kills background apps often.
-3. **Update months** — Under three years of security patches hurts resale and safety.
-4. **Storage type** — Prefer UFS over eMMC-only for app load speed.
-5. **Return rate** — Above 6% hints panel or battery defects. All five picks stay under 6%.
-
----
+- [What Should You Actually Buy in a Budget Phone? Three Real-Life Scenarios](/en/blog/2026-budget-smartphones-scenario-guide) — scenario-based budget phone guide.
+- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — the value of the same budget in other categories.
+- [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — earbuds to pair with the phone, compared on codecs and ANC.
+- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the power bank to carry alongside.
 
 ## Final Verdict
 
-After re-checking the published specs, sub-$300 phone value still means matching **chipset tier, RAM, and update years** to how you actually use the device—not the logo on the ad. Ads look identical; three-year keepers and eighteen-month regrets do not. **On a cost-effectiveness basis,** this report would lock the case with the tables below before chasing a brand.
-
-### Who should buy?
-
-| Model | Buy if you… |
-| --- | --- |
-| **Galaxy A35** | Want the safest long-term mix of updates, AMOLED, and domestic 5G bands |
-| **Poco M6 Pro** | Prioritize speed and 8GB/256GB value for games and heavy apps |
-| **Moto G Power** | Care more about two-day battery than OLED blacks |
-| **Redmi Note 13 Pro** | Already live in Xiaomi/Mi Home and want faster charging plus camera |
-| **Galaxy A15** | Need the lowest upfront cost for calls, chat, and light video |
-
-### Who should skip?
-
-| Model | Skip if you… |
-| --- | --- |
-| **Galaxy A35** | Need maximum GPU performance per dollar or 8GB RAM for heavy multitasking |
-| **Poco M6 Pro** | Hate UI ads or need Samsung-level offline service density |
-| **Moto G Power** | Want AMOLED, long security patches, or strong night photography |
-| **Redmi Note 13 Pro** | Are on iPhone or want the absolute cheapest spec-per-dollar (see Poco) |
-| **Galaxy A15** | Run many apps at once, game seriously, or shoot video in low light |
-
-Before checkout on {{today}}, re-check unlocked discounts and confirm your SIM’s 5G bands against the spec sheet.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Galaxy A16 unlocked SM-A165N (₩149,890) | You want a new Samsung unlocked phone around ₩150,000 | You need high-end gaming or video editing, or have not checked the network standard |
+| Galaxy Jump 4 128GB SM-M366 (₩217,060) | You want a 3-carrier unused unit for a prepaid SIM | You cannot verify maker warranty and contents, or want the latest model |
+| Galaxy A17 unlocked SM-A175N (₩318,950) | You want the latest Samsung A-series new unlocked unit with warranty | You have not checked storage and seller price differences |
+| Galaxy S23 FE 256GB A-grade refurb (₩274,800) | You can verify the refurb warranty and want a step-up for the price | You only buy new, or cannot verify battery health and warranty |
+| Motorola G56 5G 256GB unlocked (₩339,000) | You want 5G and 256GB as a new unlocked phone around ₩340,000 | You have not checked chipset, updates and Korean 5G bands |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Choose a phone around ₩300,000 in the order **new versus refurbished, chipset, update years, battery and charging**. Around ₩150,000 of Samsung unlocked is the Galaxy A16 (₩149,890); a prepaid-SIM unit is the Jump 4 (₩217,060); the latest unlocked is the A17 (₩318,950); a step-up in performance is the S23 FE A-grade (₩274,800); 5G and 256GB is the Motorola G56 (₩339,000). If you consider an import, verify Korean network compatibility first. Prices are snapshots from 20 December 2026, so confirm final price and options on the listing before paying.

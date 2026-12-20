@@ -1,8 +1,6 @@
 ---
-title: 'Air Fryer Checklist: Capacity, Wattage, and Cleanup Before Summer Kitchen Heat'
-description: >-
-  Seven air fryer checks before summer — basket liters, wattage, presets,
-  nonstick coating, dishwasher parts, counter clearance, and oven overlap.
+title: 'Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks'
+description: 'Checked 20 December 2026: Homeplanet, Hira, OYEAH and Shinil air fryers plus four AliExpress liners organised into seven pre-purchase checks.'
 date: '2026-07-04'
 tags:
   - air fryer
@@ -27,148 +25,228 @@ coverImageProvider: pexels
 coverImageAssetId: 1370082
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1370082/pexels-photo-1370082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-08-26T14:14:08.600Z'
+updatedAt: '2026-12-20T11:57:16.000Z'
+automationBuffer: true
 publishedAt: '2026-07-04T06:43:31.577Z'
 ---
-## Editorial Overview
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The checks and comparison criteria are based on basket capacity (litres), power draw, heating type, cleaning and coating, and kitchen installation conditions — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-> As an independent tech review publication, we build seasonal checklists from public manufacturer specs and kitchen safety guidance — not seller scripts. During summer heat waves and school-break snack weeks, **basket capacity in liters, honest wattage, and dishwasher-safe parts** matter more than a long preset menu on the box.
+## Air fryer checklist: capacity, wattage, coating, cleaning, and kitchen heat in seven checks
 
-## Introduction: use this before the heat-season kitchen rush
+Winter snacks and year-end gatherings bring new air-fryer buyers. At the same price, the real experience depends on **basket capacity (litres)**, **power draw (W)**, **heating type (single, dual, oven-style)** and **coating and cleaning design** far more than on how many presets a box lists.
 
-When outdoor temperatures climb and families lean on quick dinners, frozen snacks, and reheated leftovers, air fryer listings multiply and marketing blur together. Walk through these seven checks **before** you buy so you do not discover a basket too small for two adults, a unit that trips a shared kitchen circuit, or a nonstick tray that cannot survive daily scrubbing on the hottest week of the year.
+Kitchen conditions matter too. An air fryer produces 1,300–1,800W of hot air, so sharing a circuit with other high-power appliances can trip the breaker, and without exhaust clearance walls and counters can heat up.
 
-This checklist targets **countertop air fryers** for summer meal shortcuts — not built-in oven replacements or commercial combi units. Each item includes what to verify, why it matters for daily use, and a red flag that often leads to returns.
+This guide compares five air fryers on sale on Coupang on 20 December 2026 (Homeplanet 5L, Hira Visible 5L HR-1002, OYEAH Quiet 5.0L, Hira 9.2L HR-WF-2300, and Shinil Dual Heating Oven 15L) and lists four paper-liner, silicone-pot and oil-sprayer picks from AliExpress the same day.
 
----
+1. **Set basket capacity first.** 3.5–5L for one or two people, 5–9L for three or four, 15L and up for oven-style.
+2. **Check power draw and heating type.** Dual heating and oven styles are better for meat and baking but draw more power.
+3. **Check coating and cleaning.** Removable basket and tray, dishwasher compatibility, and the non-stick coating type.
+4. **Check kitchen fit.** Circuit, clearance from counter and wall, body size and weight.
 
-## How these figures were sourced
-
-This comparison is **editorial research** cross-checking public manufacturer specs, listed retail prices, and open reviews. We do **not** use proprietary seller APIs or private seller databases.
-
-| Item | Source | Purpose |
-| --- | --- | --- |
-| Retail price | OEM sites and major storefronts | Reference price comparison |
-| Product specs | Manufacturer spec sheets | Capacity, wattage, temperature range |
-| User rating | Public review platform averages | Quality signal |
-| Market interest | Search and review volume trends | Demand context |
-| Quality risk | Defect mentions in public reviews | Relative risk signal |
-
-Spec thresholds in the quick reference table come from common air-fryer datasheets and published kitchen-appliance review methodology — not from undisclosed commerce feeds.
-
----
-
-## The checklist
-
-1. **Convert “servings” claims to basket liters and usable depth**  
-   **Why it matters:** A “4–6 serving” label often measures frozen fries stacked loosely, not a whole chicken or two salmon fillets side by side. Look for **rated basket volume in liters or quarts** and interior width at the base — shallow trays force batch cooking when guests arrive during vacation week. A 4–5 L basket fits a small whole bird or family frozen-appetizer tray; 2–3 L suits one or two portions.  
-   **Red flag:** Marketing that lists only “servings” with no liter rating and no interior dimensions diagram.
-
-2. **Match wattage to your circuit and kitchen heat load**  
-   **Why it matters:** Most countertop units draw **1,400–1,800 W** during preheat — similar to a hair dryer running beside a microwave. In summer, that heat vents forward and upward, adding load when your **AC or fan already runs**. Shared kitchen circuits with a fridge, kettle, or portable AC on the same line can trip breakers mid-cycle. Check the nameplate wattage and whether the manual warns against extension cords.  
-   **Red flag:** “Energy saving” claims with no wattage number, or a 2,000 W+ unit on a 15 A circuit shared with other heat appliances.
-
-3. **Verify temperature range and preset honesty**  
-   **Why it matters:** Presets like “chicken,” “steak,” or “dehydrate” are shortcuts to time and temperature — useless if the machine cannot hold **200 °C (390 °F)** for crispy skin or **120 °C (250 °F)** for gentle reheating. Read the spec sheet for min/max °C/°F, not just icon count. Dual-zone models should list **independent temperature control per drawer**; shared heating elements mean presets may not match the label.  
-   **Red flag:** A dozen food icons with no published temperature table, or “max 200 °C” buried in fine print while the box shows steak photos.
-
-4. **Inspect nonstick coating type and max safe temperature**  
-   **Why it matters:** Basket and crisper plates take abrasive scrubbing and metal-tool slips. PTFE-style coatings tolerate high heat but scratch; ceramic-style coatings resist scratching but may have lower peak temperature limits. Overheating empty baskets during preheat is a common warranty void. Confirm **dishwasher-safe** labeling applies to the parts you will actually remove daily.  
-   **Red flag:** Reviews mentioning flaking after three months, or manuals that ban metal utensils without including a silicone-safe tool.
-
-5. **Confirm which parts are truly dishwasher-safe**  
-   **Why it matters:** Summer schedules mean more daily cycles — hand-washing a greasy basket and multi-piece rack every night gets old fast. Manufacturers often mark the basket dishwasher-safe but require **hand wash for the heating-element housing or drip tray**. Misreading this leads to warped plastics and smoke smells on the next run.  
-   **Red flag:** “Easy clean” marketing with only the lid listed as dishwasher-safe while the basket is hand-wash only.
-
-6. **Measure counter footprint, vent clearance, and cord reach**  
-   **Why it matters:** Air fryers need **5–10 cm rear clearance** for hot exhaust; tucking one under a cabinet lip yellows paint and triggers thermal shutdown. Depth plus pulled drawer travel can exceed 40 cm — critical on narrow galley counters near a window AC hose. Cord length matters when the only open outlet sits away from the ventilated edge of the counter.  
-   **Red flag:** “Slim design” photos shot from above with no side clearance shown, or a drawer that hits the backsplash when fully open.
-
-7. **Decide realistic overlap with your conventional oven**  
-   **Why it matters:** Air fryers excel at **small-batch crisping and frozen reheats** without preheating a full oven — valuable when you want to avoid heating the whole kitchen during a heat wave. They struggle with large casseroles, multiple sheet pans, or broiler tasks. If you already run a convection oven daily, a dual-drawer air fryer may duplicate function; if the wall oven stays off all summer, capacity and wattage become the deciding specs.  
-   **Red flag:** Buying a premium dual-zone unit “to replace the oven” when your household regularly bakes half-sheet meals or two pizzas at once.
-
----
-
-## Quick reference table
-
-| Household use | Basket target | Wattage note | Cleaning priority |
+| Use case | Coupang pick (price) | AliExpress add-ons (price) | Check first |
 | --- | --- | --- | --- |
-| Solo / couple snacks | 2.5–3.5 L | 1,400 W OK on dedicated outlet | Dishwasher basket |
-| Family of 3–4 | 4–5 L | 1,500–1,700 W; mind shared circuits | Split dishwasher vs hand-wash parts |
-| Dual simultaneous dishes | Twin 3–4 L drawers | Often 1,700 W+ total | Two baskets + drip trays |
-| Oven-off summer mode | 4 L+ single drawer | Preheat time vs oven | Nonstick durability under daily use |
+| Basic for 1–2 people | Homeplanet 5L (₩39,990) | Paper liners 50/100 ($1.82) | 5L capacity and cleaning |
+| Visible basket | Hira Visible 5L HR-1002 (₩38,900) | Silicone pot ($2.04) | Window and coating |
+| Quiet and visible | OYEAH 5.0L (₩49,800) | Oil sprayer ($2.40) | Low-noise label and 5L |
+| 3–4 person capacity | Hira 9.2L HR-WF-2300 (₩64,900) | Rectangle liners ($1.94) | 9.2L and basket |
+| Oven-style dual heating | Shinil Oven 15L (₩68,900) | Liners and silicone pot | Dual heating and 15L |
 
-Treat preset count as a tiebreaker after capacity and wattage fit your counter and electrical layout.
+## Five air fryers actually on sale on Coupang (20 December 2026)
 
----
+### 1. Homeplanet air fryer 5L — ₩39,990
 
-## Models this report shortlists
+![Homeplanet air fryer 5L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ygcJGOCP1CxPEAd0ykUwWgrtxo2rheeE2bGAozaI7Nyh8WkxXbt0oA-pfbPMJYQPB0foA3Bfl0Nd6X6HWgYAOiXIyl4RvWUvNlq3dsK7nAr_lf4acjqQN317di3pk1Ri8RqFWgChSL__-9BvrPpHxvpXWrknznCrf08y8BRIQ3GpZKVxD-S3GGgKT8Oglu054h3c_teK_JYw8q0G1glOJKXBUO4tpbKttvg01ySX2WQaViWGtE4AZg-rJ-pjjRKMuxN6gY9k6QB_SiSriPOqjFv3tefidSBJDFE7hBkmYY_fDt6d7ykDXdjhcYxi679VDIuj7UDH5PQwiJQVmIELgbRkRAIhXV0BiBgimXZuOGK4yKnyD9DDc8Zt6inADWamv8kPpF2BCknanI_lQh8yg5HSgy9VShj1ErAzuuHrwDyN8CUBSJ15nWC0qxrSa6xlidTvn-1_ey9ulxtOEDgwORS4GJe2Jejxfr3eiKnO_Su-D16jKzg0b9bpfsOxcj-0wL3I1U0ik1mBiVz8tXmJn9SerQ==)
 
-After cross-checking summer kitchen loads, regret tracked basket liters, honest watts, and washability more than preset count.
+The listing names Homeplanet air fryer 5L. At ₩39,990 with Rocket Delivery on 20 December 2026, a 5L basket is the standard size for one or two people — frozen fries, chicken nuggets and dumplings fit in one round.
 
-| Brand | Model |
-| --- | --- |
-| Cosori | CAF-LI211 |
-| Ninja | AF101 |
-| Instant | Instant VP6Qt |
-| Philips | HD9252 |
-| Samsung | NQ70M6650DS |
+The title does not state power draw, temperature range, presets, coating, or dishwasher compatibility. Since 5L is the standard size, check whether the basket detaches for cleaning and whether the coating is non-stick on the listing. It is a value default model around ₩40,000 for a first air fryer.
 
-**Editorial read:** Model codes above are pinned to manufacturer datasheets and official store pages. Check regional firmware and bundles before buying. Cross-check brand references used in this report: Anker, Samsung, LG, Dell, Levoit, Cosori, eufy, Roborock, Logitech, Honeywell.
+**Strengths:** ₩39,990 for a standard 5L basket with Rocket Delivery.
 
-**A limitation listed in official docs: checklist-only pages look thin without named models, so we shortlist OEM units.**
+**Limits:** Power, presets, coating and dishwasher information are not in the title.
 
-**Total cost of ownership (3-year): nonstick wear, spare baskets, and electricity take a large share of lifetime spend.**
+**Recommended scenario:** A first air fryer for one or two people around ₩40,000.
+
+<p><a href="https://link.coupang.com/a/jDusMMuu2C" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homeplanet 5L price on Coupang →</strong></a></p>
+
+### 2. Hira Visible 5L air fryer HR-1002 — ₩38,900
+
+![Hira Visible 5L air fryer HR-1002 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/u_7LjodISyVlr65zu5_sypXuQz94RwwNmQE5AqFAJTc3HQGxh-Lh1J_pgxT3uvd_EVIdaWdRMnv-d-gtHwvRokWOaXagNJsbcCojWdx7yCqb7gXt0sbZVj8WAPfCDFjuJ1mudE3DKvpZwtQ9nCD5TBpacmudizeoH2C5TAzZVoWk8Xp8mEdeu9ZZXy_Idz41-DxRtAQIW-_OnR8W-lZgp1vYaLNGGgV0yE9hO1qpHlEjpzsRhB2FoY8a0BySM3grEKpEBzZhCQKv4hUhNaBtrHk6KSzPiiECogyl1xLo6raBvmxMeVhkPFFtOqDrHqSklrIypK5AbMvjYPKHYgJd_3mbxvYv1RaS3XxBpAjfG0s10vOo-_3SkisT9aIaZ9OopyrA3O-p3b92xkCA21ZyqND3aX3-ilrPz2-Y2ogCr-D6azCtb_RuRSKQ0TcNoK0NqmNFYZPG2sFchootSiIPx77Ba9xoLnuwZEWbz30mJphvnqlaXfVh4wuSsj475oPJSrJ1r0dr__iKXEGw5Xx5dCETk0yBaR0c)
+
+The listing names Hira, Visible 5L air fryer, model HR-1002 and black. At ₩38,900 with Rocket Delivery, "Visible" refers to a transparent window so you can see cooking progress without opening the basket.
+
+Power, temperature range, coating and cleaning compatibility are not in the title. A window lets you avoid opening and dropping temperature, but the window collects grease. Check the window material and whether the basket detaches on the listing.
+
+**Strengths:** ₩38,900 for a 5L model with a window to watch food cook.
+
+**Limits:** Power, coating and cleaning information are not in the title.
+
+**Recommended scenario:** Watching food cook so it does not burn.
+
+<p><a href="https://link.coupang.com/a/jDusMRvq5Q" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Hira Visible 5L price on Coupang →</strong></a></p>
+
+### 3. OYEAH quiet air fryer 5.0L (visible window) — ₩49,800
+
+![OYEAH quiet air fryer 5.0L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/6xSViF3ENAYOgReV6_4DF4-V7TUdJlhxjHqhxsN59_ghRXdpJn935998_0K_QMK7AOdLcnEYF5PCnW-Kigf_ypZ3QaNAEG1RJkM8GVAkVYfBnrz5cFvAEweYj1jQ71WoYNoDWbtSfLYX_GMWk384aSJRnSTnBSzlV9WBuAboi7-CD7SE3Ktbco7oxBgpnwlejqGKTwtGAiHRkBcLZfydMVc4CksRqICucy9v8h3SjjBP6LRJY7GE_Sqwt6MH7-sGTpbeRQe42KV6g2udE0j7AixPk9pw8GXX9qMWFzCTATVBnViqucNygA29UJaCpVaKnPVQ6pFYwdTERxwkp1DRw1-uX2bfhM083J1WZ4XC4MnNpCebPTraSj8fCKB5pcRxKqN9l5DyOMaH6-5wPm5w9tOnqBr35mLEOs2s6uckgYkUskcz9m-M4beTJZq7J8w5pkNi9xMtub3OfUK0jUsSYRYq7-cnZbSf0wDrN7kvThVFy4kj1Ijsz-gZOk3SUUZijMs_AFqeEUQ7XuolyUZf21hW1WE2vOjE)
+
+The listing names OYEAH, quiet air fryer, 5.0L, visible, large capacity and black. At ₩49,800 with Rocket Delivery, it combines 5L with low-noise and visible-window labels.
+
+"Quiet" without a dB figure tells you little; check the listing and reviews. Power, coating and cleaning compatibility are also absent. It is the priciest of the 5L models, so weigh how much the low-noise and visible labels are worth to you.
+
+**Strengths:** ₩49,800 with 5.0L, low-noise and visible-window labels.
+
+**Limits:** No dB, power or coating figures in the title.
+
+**Recommended scenario:** Reducing kitchen noise while still watching the food.
+
+<p><a href="https://link.coupang.com/a/jDusMWVRmK" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current OYEAH 5.0L price on Coupang →</strong></a></p>
+
+### 4. Hira large visible air fryer 9.2L HR-WF-2300 — ₩64,900
+
+![Hira 9.2L visible air fryer HR-WF-2300 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/4bU7kNQhYXTMK_lJ4cGPU980t-7pddBLG0bU8JPA3pGiYrkVzOtd1-ICu_LfHx2NUWQXx9xIzAHVJ5RTZR7WDCJ9NjXWo9VWbdQSjXo8WXbi6jq_JH2izn7JcAmqFC0ycLguqkkSBOLdY_ihrz5EaE9wIH9TqBjeJzwjq-hyV6VX1fpgtvRR78WEgkcOoiz8vSE30lZJoKDIIh-JV1Ry1kT1PScojDX54-xkf_f0dRhguT7YoQHaQQSu0MaEepLAX-5g9tzSb01Gz2Ah4s08_OT0VAIJoeTT_XPOJb8XprKvUW7NxdJMkFXUnUF0QbOjmPPcD0y2paR1Me31TyLGEili-I-D78u2udMrNR2U_MAcKK9OU0EeTeTSl9CAA4vCvUhtikkhgkVVd5yIrV930yDVxsir_zeIGsKcA3YNcbePpDhhTvyzWkaEneOvzMIQLBc4GFAbM1GT5jZLe0BzCI16fCOzYWUp1lCGYkZjeADeqUJE1g5Rh3pLdgW5bp4NOvGPECudHoVx7wD7BKZxO6ZOs8HKeSI=)
+
+The listing names Hira, large capacity, Visible 9.2L air fryer, model HR-WF-2300 and mixed colour. At ₩64,900 with Rocket Delivery, 9.2L suits a family of three or four cooking several portions at once.
+
+At 9.2L the body can be large and heavy, so measure counter width and storage first. Power, coating and cleaning compatibility are not in the title. At this price there is also the oven-style Shinil 15L; compare basket simplicity against oven functions.
+
+**Strengths:** ₩64,900 for 9.2L capacity and a visible window.
+
+**Limits:** Body size and weight, power and coating need checking on the listing.
+
+**Recommended scenario:** A family of three or four cooking a large batch at once.
+
+<p><a href="https://link.coupang.com/a/jDusM2XeAm" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Hira 9.2L price on Coupang →</strong></a></p>
+
+### 5. Shinil dual-heating oven-style air fryer 15L full set — ₩68,900
+
+![Shinil dual-heating oven-style air fryer 15L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/QkofXzZJaMGiDIUdQrHA0hkB11ZwSX26qeQ26KjsRZRc2A9AxJKho5tubu9PWJx-FbVSt1z4m1hA-JtEuooBVjTs5SOYmLrhzncizTLqOAqSDNOaK7jy5Wo9XUzHoPPpOBFePvDftYSR7apcl9A9zsGG-OlBMdwi13K_b1i9ZL7NoBT1N20SV-z4ACd-3tIeCt2WFaWOMqn4nfUyVFdgQjAUA7EB9i4SPMDnyHKQXH9jygZBoA6aCTFsBZRxFWqEsqNQR0w4Uc1Hk0lYztgCWt475x-EcXUGL_LerZ95eH806E3Jma9CHNieujkSyql0KnEVv2ucQzPiQ1Cvt9W4tNLd8kCWZj1SvJMCTskX-DByE4mKI7afbBJLtvTvMbXeU9xPrG7n7eY9agh_6CKyhK2RGM0upz8RglhnFZW9mEWFKq7w2Tq6KboHgkh8G4lUyEKTPc6tNWNv3vTjITNE-2moaPDimu6Q7Ip_hdG6h5antvFWQz2qrx9Ff8_F1-OTXJmqBhxexbwpn60UDSI376MfIfPqwkW0kxJLI49wKV7V2A==)
+
+The listing names Shinil, dual-heating air fryer, oven-style, 15L large capacity, full-set configuration. At ₩68,900 with Rocket Delivery, it is the only oven-style model among the five, stating top-and-bottom dual heating and 15L capacity.
+
+Oven styles are roomier than baskets, letting you use several trays or bake, but need more preheat time and space. Power, temperature range and included accessories are not in the title, so check what "full set" contains on the listing.
+
+**Strengths:** ₩68,900 for dual heating, oven-style, 15L and a full set with Rocket Delivery.
+
+**Limits:** Oven styles need more space and preheat time; box contents need checking.
+
+**Recommended scenario:** An oven-style for roasting and baking beyond basket cooking.
+
+<p><a href="https://link.coupang.com/a/jDusM70drg" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shinil oven 15L price on Coupang →</strong></a></p>
+
+## Four air fryer accessories on AliExpress (20 December 2026)
+
+### 1. Air fryer disposable paper liners (round, 50/100) — $1.82
+
+![Round air fryer paper liners (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S8be908a56ad84a1a8a53993f80b40cf09.jpg)
+
+The listing names disposable non-stick air fryer paper liners, round, 50/100 sheets. It showed 6,539 recent orders at $1.82 after 66% off the $5.36 list price. They line the basket to cut grease and crumbs and shorten cleaning.
+
+Match liner diameter to the basket, and avoid covering the food completely so air still circulates. Diameter (for example 16cm or 20cm) is not in the title — check the listing. Choose between 50 and 100 sheets to suit your use.
+
+**Strengths:** $1.82 for non-stick round liners that cut cleaning time.
+
+**Limits:** Match basket diameter first.
+
+**Recommended scenario:** 5L owners who want less basket washing.
+
+<p><a href="https://s.click.aliexpress.com/e/_c2w1PLLR" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current paper liners price on AliExpress →</strong></a></p>
+
+### 2. Silicone air fryer pot (reusable) — $2.04
+
+![Silicone air fryer pot (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sddec2450df0248c1943763db3dc13fc4S.jpg)
+
+The listing names a silicone air fryer liner pot, basket cooking gadget, reusable, non-stick baking tray and pizza pan. It showed 5,695 recent orders at $2.04 after 50% off the $4.09 list price. It is a reusable pot instead of paper liners.
+
+Size (diameter and depth) must match the basket, and check whether the base has air-circulation holes. Size is not in the title. Because it is reused, hygiene and washing matter.
+
+**Strengths:** $2.04 for a reusable silicone pot that reduces paper waste.
+
+**Limits:** Check basket diameter and depth and whether airflow holes exist.
+
+**Recommended scenario:** Reusable liner instead of disposable paper.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3z8K0eD" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current silicone pot price on AliExpress →</strong></a></p>
+
+### 3. 2-in-1 oil spray dispenser — $2.40
+
+![2-in-1 oil spray dispenser (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S2f58af872ca94c7a8a17f2986ec398dep.jpg)
+
+The listing names a 2-in-1 oil spray dispenser, olive oil spray bottle, for air fryer, BBQ and baking. It showed 13,312 recent orders at $2.40 after 52% off the $5.00 list price — the most orders among the four picks. It sprays oil evenly to cut how much oil you pour.
+
+Check plastic material, heat resistance and leaks on the listing. It is for spraying oil evenly, not a part that makes the air fryer use less oil by itself. Some listings state 470ml capacity; check volume and material on the page.
+
+**Strengths:** $2.40 with 13,312 orders for even oil spraying.
+
+**Limits:** Check material, heat resistance and leakage.
+
+**Recommended scenario:** Light, even oil on dumplings and fries.
+
+<p><a href="https://s.click.aliexpress.com/e/_c2z6Rs4l" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current oil sprayer price on AliExpress →</strong></a></p>
+
+### 4. Rectangle air fryer paper liners (50/100) — $1.94
+
+![Rectangle air fryer paper liners (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S7e9bd650003a4b4e8f0b6dd9368eae06e.jpg)
+
+The listing names disposable air fryer paper liners, rectangle, kitchen baking, oilproof, for microwave and BBQ. It showed 5,732 recent orders at $1.94 after 65% off the $5.64 list price. Rectangular liners fit square baskets and oven-style trays.
+
+Rectangles suit oven styles and square baskets (9.2L, 15L) but may fold or be small in a round 5L basket. Size (cm) is not in the title — check the listing. In an oven style, lay one sheet to fit without blocking airflow.
+
+**Strengths:** $1.94 for rectangle liners that cut cleaning in oven trays and square baskets.
+
+**Limits:** Check tray or basket size in cm.
+
+**Recommended scenario:** Oven-style 15L or large square-basket owners.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4sRdmGH" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current rectangle liners price on AliExpress →</strong></a></p>
+
+## The seven pre-purchase checks
+
+1. **Match basket capacity to household size.** Check: 3.5–5L for one or two, 5–9L for three or four, 15L and up for oven-style. Example: 5L fits frozen fries and nuggets for one or two. **Why it matters:** too small means cooking in two batches; too large means more preheat, more cleaning and more counter space. **Red flag:** "large capacity" with no litre figure.
+2. **Check power draw and the circuit.** Check: rated wattage (often 1,300–1,800W class) and what else is on the same outlet (microwave, air conditioner, electric kettle). **Why it matters:** an air fryer draws a lot, and sharing a circuit can trip the breaker. **Red flag:** no wattage figure, or several high-power appliances on one power strip.
+3. **Check the heating type (single, dual, oven-style).** Check: baskets usually use a top heater; dual heating and oven styles state top and bottom. **Why it matters:** dual heating and ovens help meat and baking but cost more and need more space; simple snacks are served by a basket. **Red flag:** vague heating description.
+4. **Check removable basket and coating.** Check: whether basket and tray detach, non-stick coating type and dishwasher compatibility. **Why it matters:** if the coating peels or the basket does not detach, daily cleaning gets hard and use drops off. **Red flag:** no removable-cleaning or coating information.
+5. **Check kitchen space and exhaust clearance.** Check: body size and weight, counter width, gap to wall at back and above. **Why it matters:** the rear vents hot air, so a unit against a wall or counter can discolour or overheat. **Red flag:** no size or weight, or a tight shelf fit.
+6. **Look at temperature range and timer before presets.** Check: temperature range (for example 80–200°C), max timer and number of presets. **Why it matters:** presets are convenience; results depend on temperature and time control. **Red flag:** preset count emphasised with no temperature range.
+7. **Add up consumables and accessories.** Check: prices of liners, silicone pot, oil sprayer and replacement basket. **Why it matters:** daily liners add up, and liners that do not fit the basket are wasted money. **Red flag:** bulk-buying liners without checking basket diameter.
 
 ## FAQ
 
-### Can I run an air fryer in a studio that already has a portable AC?
+### Can I plug an air fryer into the same outlet as an air conditioner or microwave?
 
-Usually yes, if the unit has its **own outlet or a lightly loaded circuit**. A 1,700 W preheat cycle adds heat and fan noise for 15–20 minutes — less than a full oven, but noticeable in a single-room layout. Pull the exhaust toward the window side, run the AC or fan first, and avoid stacking the air fryer beside the AC hose where hot air recirculates. If breakers trip when the kettle and AC run together, treat wattage as a hard filter before brand shopping.
+Sharing a circuit (outlet) with high-power appliances like an air conditioner, microwave or electric kettle can trip the breaker. Use a different circuit if possible, or schedule them so they are not on at once. Check the air fryer's wattage and the rated capacity of any power strip.
 
-### Frozen fries only: is a 5 liter basket overkill?
+### How many servings is 5L?
 
-Not always, but often **2.5–3.5 L** handles single-tray frozen snacks for one or two people. Step up to 4 L+ when you routinely cook a whole chicken, two protein portions at once, or family-size appetizer trays during school break. Overbuying liters adds counter depth and cleanup surface without shortening cook time if you still overcrowd the basket.
+For frozen fries, nuggets and dumplings, 5L is realistically one or two servings; for a whole chicken or a large roast, it fits one bird. A family of three or four cooking several dishes at once should look at 9L or an oven-style 15L. Larger capacity also means longer preheat and more cleaning.
 
-### What cooking jobs still need the wall oven if we skipped it all summer?
+### Oven-style or basket type — which is better?
 
-Crisping, reheating, and small-batch roasting translate well to an air fryer. **Half-sheet bakes, broiled cheese, large casseroles, and two-pan meals** still belong in an oven or on a stovetop. If those tasks happen weekly, keep oven access or choose a larger single drawer with verified temperature range instead of assuming dual presets cover baking tasks.
+For simple snacks and frozen food, a basket is easy to use and wash. For roasting, baking and several trays, an oven style with top and bottom heat is better but needs more space and preheat time. Measure counter width before choosing.
 
----
+### Paper liners or a silicone pot?
+
+Paper liners are convenient and disposable but cost money over time and must match basket diameter. Silicone pots are reusable but need washing and hygiene care, and you must check for airflow holes. With either, leave airflow open rather than covering the food completely.
+
+### What if the air fryer coating peels?
+
+A peeled basket sticks and can expose metal, so check whether the maker sells a replacement basket. To extend coating life, wash with a soft sponge rather than steel wool, and follow the listing on dishwasher compatibility.
 
 ## Related guides
 
-- [7 Checks Before You Buy a Summer Air Conditioner](/en/blog/2026-summer-ac-buying-checklist) — Pre-purchase checklist for window and portable AC — BTU fit, install rules, noise, energy…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Summer Backup Workflows](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
+- [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — kitchen circuit and power context for the air fryer.
+- [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — choosing other kitchen appliances.
+- [Fuzzy Logic vs Induction: What Actually Changes Rice Cooker Results](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
+- [Open-Kitchen Summer: Five Refrigerators for 1–4 Person Homes by Capacity, kWh, and dB](/en/blog/2026-refrigerators-buying-guide) — kitchen capacity planning.
+
 ## Final Verdict
 
-Run the checklist in order: **liters and depth → wattage → temperature truth → coating → dishwasher parts → counter clearance → oven overlap**. Skipping capacity and wattage checks causes more summer frustration than choosing the wrong brand. Once your household size and electrical layout are clear, narrow models by verified specs, then use our cooling and air-quality guides if the air fryer will live in the same room you keep closed against the heat.
-
-<!-- aipick-approval-modules:v1 -->
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Who should buy | Who should skip |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Homeplanet 5L (₩39,990) | A first air fryer for one or two people around ₩40,000 | You need three-to-four portions or baking |
+| Hira Visible 5L HR-1002 (₩38,900) | You want to watch food cook | You cannot check window care and cleaning |
+| OYEAH 5.0L (₩49,800) | You want 5L with low-noise and visible labels | You need a dB figure or power data |
+| Hira 9.2L HR-WF-2300 (₩64,900) | A family of three or four cooking large batches | You have not measured counter width or body size |
+| Shinil Oven 15L (₩68,900) | You want oven-style dual heating for roasting and baking | Space is tight, or you only make simple snacks |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
-
-<!-- /aipick-approval-modules -->
+Check an air fryer in the order **capacity, power and circuit, heating type, coating and cleaning, then kitchen space**. For one or two people, Homeplanet 5L (₩39,990) or Hira Visible 5L (₩38,900); for quiet and visible, OYEAH 5.0L (₩49,800); for three or four, Hira 9.2L (₩64,900); oven-style is the Shinil 15L (₩68,900). Paper liners, silicone pots and oil sprayers are cheap to add from AliExpress. Prices are snapshots from 20 December 2026, so confirm final price and specs on the listing before paying.
