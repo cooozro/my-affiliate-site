@@ -1,12 +1,7 @@
 ---
-title: >-
-  Ecovacs DEEBOT X8 PRO OMNI Review: Does the All-in-One Station Pay Off for
-  Apartments?
-description: >-
-  We break down the Ecovacs DEEBOT X8 PRO OMNI for apartment living—suction,
-  mapping, mopping, maintenance, and the real cost of ownership over three
-  years.
-date: '2026-08-26'
+title: 'Ecovacs DEEBOT X8 PRO OMNI Review: Is the OZMO Roller Still Worth It?'
+description: 'Ecovacs DEEBOT X8 PRO OMNI review: 18,000Pa suction, OZMO Roller mopping, OMNI station costs, December 2026 prices, and the 2026 T90/X11 lineup compared.'
+date: '2026-12-20'
 tags:
   - Ecovacs DEEBOT X8 PRO OMNI
   - robot vacuum review
@@ -18,143 +13,195 @@ legacyDraft: true
 contentProfile: model-deep-dive
 topicId: robot-vacuums
 topicCluster: floor-care
-writingProvider: deepseek
+writingProvider: picklebunny
 createdAt: '2026-08-26T13:30:12.440Z'
-liveData: true
+liveData: false
 coverImage: >-
   /images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/ecovacs-deebot-x8-pro-omni-product-photo-ecovacs-cover.jpg
-coverImageAlt: Ecovacs Deebot X8 PRO OMNI robot vacuum on a hardwood floor
-coverImageAltKo: >-
-  Ecovacs 에코백스 X8 PRO OMNI 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — 마루 바닥의 Ecovacs DEEBOT
-  X8 PRO
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Kindel Media / Pexels
+coverImageAlt: 'Ecovacs DEEBOT X8 PRO OMNI robot vacuum on a hardwood floor (stock photo illustration, not the actual product)'
+coverImageAltKo: '에코백스 디봇 X8 프로 옴니 로봇 청소기 마루 바닥 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)'
+coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Kindel Media / Pexels'
 coverImageProvider: pexels
 modelPickId: ecovacs-deebot-x8
 modelPickBrand: Ecovacs
 modelPickName: DEEBOT X8 PRO OMNI
 pressKitGallery: >-
   https://www.google.com/search?q=Ecovacs%20DEEBOT%20X8%20PRO%20OMNI%20press%20kit
-updatedAt: '2026-08-26T13:30:56.725Z'
-automationBuffer: false
+updatedAt: '2026-12-20T03:15:00.000Z'
+automationBuffer: true
 ---
-> **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
-## What it costs to keep, not just to buy
+> **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for DEEBOT X8 PRO OMNI-compatible consumables. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The DEEBOT X8 PRO OMNI robot itself was not offered on AliExpress through the affiliate API on 20 December 2026 — only parts and accessories were returned — so this guide links the consumables it verified and does not invent a robot listing. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, independent tests, and owner reports — not on commission rates.
 
-When you look at the Ecovacs DEEBOT X8 PRO OMNI, the first number that jumps out is the purchase price. But for anyone living in an apartment, the real question is what this robot vacuum costs to keep running over three years. The OMNI station is the centerpiece—it auto-empties the dustbin, washes and dries the mop pads, and refills the water tank. That convenience comes with consumables you will need to replace: dust bags, mop pads, filters, and cleaning solution. Over 36 months, we estimate the total cost of ownership lands around **$1,100 to $1,300** when you factor in the initial price and parts. That is roughly **$30** per month in consumables alone, which is modest compared to the time you save.
+## A 2025 flagship that now sells in the mid-500,000-won range
 
-**Editorial read:** The X8 PRO OMNI is not the cheapest robot vacuum to run, but the maintenance burden is far lower than a model that forces you to empty the bin every few days. For an apartment dweller who values convenience, the extra cost is often worth it.
+The Ecovacs DEEBOT X8 PRO OMNI was shown as part of the X8 family at IFA 2024 and launched in Korea on 5 February 2025 at 1,390,000 won. What made it stand out was the OZMO ROLLER: a roller mop that rinses itself while it cleans. It was Ecovacs' first robot with a roller instead of spinning pads — 16 nozzles keep feeding clean water to the roller while a scraper wipes the wastewater off.
 
-## At-a-glance spec sheet
+By 20 December 2026 its position has changed a lot. Danawa's lowest Korean price was 557,560 won (updated 17 December 2026), and Coupang listed it at 567,270 won on 20 December 2026. On Amazon.com it was $699.99 (list $1,099.99, 36% off, rated 3.4/5 from 222 ratings, checked 17 December 2026); a US price tracker put its 2026 low at $599.99 on 22 September. Ecovacs' US store showed it sold out. In the meantime Ecovacs launched the X11 PRO OMNI (19,500Pa) and the T90 PRO OMNI (30,000Pa) in January 2026, and the X9 PRO OMNI (16,600Pa) arrived in 2025 as the X8 family's successor.
 
-![Ecovacs DEEBOT X8 PRO OMNI product detail angle for editorial review (stock photo illustration)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-2-e67edb.jpg)
+So the December 2026 question is not whether the X8 PRO OMNI is a good robot vacuum. It is whether a 2025 flagship at 550,000–570,000 won is still worth buying. The short answer: if you want a roller mop, a 4L clean / 4L dirty water station and 40–75°C mop washing at that price, it is still strong value. If it costs 800,000 won or more, or your home has thresholds above 2cm and a lot of carpet or low furniture, the 2026 models or a different machine fit better.
 
-*Staged category example image (not a photo of the actual product). Photo by Kindel Media / Pexels*
+## At-a-glance spec sheet: Ecovacs DEEBOT X8 PRO OMNI
 
-Here are the key specs that matter for apartment use, cross-checked against public manufacturer listings and open reviews:
+| Item | Ecovacs DEEBOT X8 PRO OMNI |
+| --- | --- |
+| Suction | 18,000Pa (manufacturer figure) |
+| Mopping | OZMO ROLLER, 16 nozzles, 200 rpm, up to 4,000Pa contact pressure (manufacturer figure) |
+| Edges | TruEdge 2.0 with TruEdge 3D sensor; extending roller mop and side brush |
+| Anti-tangle | ZeroTangle 2.0 |
+| Navigation and obstacle avoidance | dToF, AIVI 3D 3.0 (structured light and RGB camera) |
+| Threshold and height | Threshold up to 20mm; 98mm robot height |
+| Mop lift | 10mm |
+| Battery and runtime | 6,400mAh; hard-floor standard vacuum and mop 145 min (156m²), quiet 194 min (198m²); charge 4 h 37 min |
+| Robot | 353 × 351.5 × 98 mm, 5.3kg, 0.22L dust bin, 110ml clean / 95ml dirty water |
+| Station | 3L dust bag, 4L clean + 4L dirty tanks (manual), 40–75°C mop wash, 63°C hot-air dry (2-hour default), auto detergent, 350 × 477 × 533 mm, 7.6kg |
+| Noise | 65dB standard, 75dB dust collection, 63dB mop washing |
+| Price, December 2026 | Coupang 567,270 won · Danawa low 557,560 won (17 Dec) · Amazon.com $699.99 |
 
-| Spec | Ecovacs DEEBOT X8 PRO OMNI | Dreame X50 Ultra (rival) |
-| --- | --- | --- |
-| Suction power | 18,000 Pa | 15,000 Pa |
-| Mapping | LiDAR + TrueMapping | LiDAR + AI |
-| Mopping | OZMO Pro 2.0, dual spinning pads with auto lift | MopExtend, auto lift |
-| Auto-empty bin | Yes (OMNI station) | Yes |
-| Mop washing & drying | Yes (hot air drying) | Yes (hot air drying) |
-| Water tank refill | Yes (auto) | Yes (auto) |
-| Obstacle avoidance | AIVI 3D 2.0 | AI Action |
-| Noise level | about 67 dB (standard mode) | about 65 dB (standard mode) |
-| Dimensions (robot) | 13.8 x 13.8 x 3.8 in | 13.8 x 13.8 x 3.9 in |
+The table cross-checks Ecovacs' Korean, US and Canadian product pages with Danawa's listing data. "18,000Pa" and "4,000Pa contact pressure" are manufacturer figures. The standard OMNI station does not refill or drain itself: you swap the 4L clean tank and the 4L dirty tank by hand. A plumbed "direct-water" variant (sold in Korea as the direct-water or Aqua Roller model) is a separate product.
 
-**From the public spec sheet:** The X8 PRO OMNI leads on raw suction, which helps with embedded dirt on low-pile rugs, but the Dreame X50 Ultra counters with a slightly quieter operation and a more aggressive mop extension for edges.
+## Design and installation: 98mm height, two 4L tanks, 10mm mop lift
 
-## How it behaves in real rooms
-
-![Ecovacs DEEBOT X8 PRO OMNI in a real-world lifestyle setting (stock photo illustration)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-1-c03388.jpg)
+![Staged category example image: a robot vacuum on a hardwood floor (not a photo of the actual product)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-1-c03388.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by Jens Mahnke / Pexels*
 
-In a typical apartment—a mix of hardwood, tile, and a few area rugs—the X8 PRO OMNI does a solid job. The LiDAR mapping is quick; it builds a floor plan in about 10 minutes for a 700-square-foot space. You can set no-go zones and virtual walls from the app, which is essential if you have pet bowls or a tangle of cables.
+The robot measures 353 × 351.5 × 98mm and weighs 5.3kg. The station is 350 × 477 × 533mm and 7.6kg — about 35 × 48cm of floor space that gets heavier once the tanks are full. Plan for that footprint near a power outlet. The 4L clean tank and 4L dirty tank sit side by side on top and lift out by their handles.
 
-Suction-wise, the 18,000 Pa is overkill for bare floors but makes a noticeable difference on rugs. It pulls up pet hair and fine dust that a 6,000 Pa model would leave behind. The mop pads lift automatically when transitioning to carpet, so you do not get wet streaks on rugs. On tile, the dual spinning pads scrub with decent pressure, but they are not a substitute for a manual mop on sticky spills—you will still want to spot-clean those.
+At 98mm the robot is on the low side for its class, but not the lowest in 2026. Ecovacs' own T50 PRO OMNI is 81mm and the Dreame X50 Ultra is 89mm, which matters if your sofa or bed clearance is around 10cm. Threshold crossing is 20mm, below the Dreame X50 Ultra (42mm single step, up to 60mm two-step) and the Ecovacs T90/X11 PRO OMNI (24mm single, 40mm continuous). Measure your front-door sill or balcony sliding-door track before buying; anything above 2cm can stop the X8.
 
-**A limitation listed in official docs:** The OMNI station takes up a fair amount of floor space—roughly 16 x 16 inches—so you need a dedicated spot near a power outlet. In a cramped apartment, that can be a dealbreaker.
+The mop lifts 10mm. That is enough to avoid wet streaks when it crosses a rug, but a roller cannot leave the carpet behind the way detachable spinning pads can. Ecovacs compensates with a "Carpet First" routine that vacuums carpets before mopping.
+
+## Core performance: how well does the OZMO Roller actually mop?
+
+![Staged category example image: a robot vacuum cleaning a living-room floor (not a photo of the actual product)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-2-e67edb.jpg)
+
+*Staged category example image (not a photo of the actual product). Photo by Kindel Media / Pexels*
+
+Independent reviews broadly agree. It is strong on hard floors and stains, and weaker on carpet and corners.
+
+- **TechRadar (21 August 2025, four weeks of use):** called the roller mop very effective and the edge cleaning arguably the best it had tested. In its obstacle course the robot avoided a slipper, shoe, cable, socks and a tissue box, though the side brush pulled in one dangling cable. It flagged the noisy station suction, brittle-sounding wheels and running costs for bags and detergent. Water use was lower than any robot it had tested — the clean tank lasted four or five sessions — and after four weeks the roller was still as soft as new.
+- **RTINGS (tested 26 January 2026, updated 17 November 2026):** found it clears nearly all debris from hard floors, removes dried-on stains completely and has impressive station maintenance. On the other side, it requires a lot of user maintenance, leaves debris in corners and along edges, leaves some pet hair behind in standard modes, does not reliably avoid pet waste, and tangles on tasseled rugs. The small 0.22L onboard bin means frequent trips back to the dock, and a recharge takes about 4.5 hours. Battery life and quiet operation were listed as strengths.
+- **I'mTech (March 2025):** averaged 133 minutes over 100m² and 1.2–1.5 minutes per m² over 50m²; about 150 minutes in the default vacuum-and-mop setting and about 120 minutes in AI mode. Noise stayed below 65dB in normal modes and reached 75dB only at maximum power and during dust dumping.
+- **Vacuum Wars results cited in a 2026 comparison:** pet-hair pickup measured 97% for the X8 versus 98% for the Dreame X50 Ultra, and its deep-carpet score was 79% versus 83% for the X50.
+
+Owner sentiment is more mixed. On 17 December 2026 the Amazon.com rating was 3.4/5 from 222 ratings — not high, despite the strong expert reviews. An aggregation of 249 owner comments found 30% praising suction and 28% praising mopping, but 20% mentioning a failure, 10% saying the unit broke or died, 11% reporting navigation problems and 9% complaining about customer support. Read that as "great mopping, but maintenance and durability disappoint some owners."
+
+## Where it sits in the 2026 lineup: T90 PRO OMNI, X11 PRO OMNI and T50 PRO OMNI
+
+The Korean Coupang prices checked on 20 December 2026 show how Ecovacs' own lineup frames the X8.
+
+| Model | Suction (manufacturer) | Mopping | Height / threshold | Coupang price (20 Dec 2026) |
+| --- | --- | --- | --- | --- |
+| Ecovacs DEEBOT X8 PRO OMNI | 18,000Pa | OZMO ROLLER (instant self-washing) | 98mm · 20mm | 567,270 won |
+| Ecovacs DEEBOT T90 PRO OMNI | 30,000Pa | Roller (27cm) | 95mm · 24mm single / 40mm continuous | 849,000 won |
+| Ecovacs DEEBOT X11 PRO OMNI | 19,500Pa | Roller | 98mm · 24mm single / 40mm continuous | 1,065,840 won |
+| Ecovacs DEEBOT T50 PRO OMNI | 15,000Pa | Two spinning pads | 81mm | 499,000 won |
+
+The T90 PRO OMNI, launched in Korea in January 2026, lists 30,000Pa, a 27cm roller that Ecovacs says is 50% longer than before, a 95mm body, 24mm single / 40mm continuous threshold clearance and 75°C mop washing. At 849,000 won it costs about 280,000 won more than the X8; that premium buys suction, threshold clearance and a longer roller, which matters if your home has high sills or a lot of carpet. The X11 PRO OMNI adds 19,500Pa, 24/40mm thresholds and a "PowerBoost" fast charge (13% in three minutes) for 1,065,840 won — nearly twice the X8's price. The T50 PRO OMNI is 81mm tall with two spinning pads and 15,000Pa at 499,000 won; it fits under lower furniture, but it does not rinse its mop while working and offers less suction. On 20 December 2026 the robot itself was not available on AliExpress through the affiliate API, so this edition compares them by Korean retail prices rather than linking them.
+
+## How it compares to one rival: Dreame X50 Ultra
+
+The rival most often compared with the X8 PRO OMNI in 2025–2026 is the Dreame X50 Ultra. A 17 November 2026 RTINGS comparison concluded that the X50 performs noticeably better under low furniture, the X8 is significantly better at stain removal and hard-floor debris pickup, and the X50 has much better obstacle avoidance.
+
+| Factor | Ecovacs X8 PRO OMNI | Dreame X50 Ultra |
+| --- | --- | --- |
+| Suction (manufacturer) | 18,000Pa | 20,000Pa |
+| Mopping | OZMO ROLLER (instant rinse, 10mm lift) | Two spinning pads (MopExtend up to 4cm, 10.5mm lift, detach on long carpet) |
+| Threshold | 20mm | 42mm single step, up to 60mm two-step (ProLeap) |
+| Robot height | 98mm | 89mm with lidar retracted (111mm raised) |
+| Station | 3L bag, 40–75°C wash, 63°C drying | 3.2L bag, up to 80°C wash, hot-air drying, UV |
+| Water tanks | 4L clean / 4L dirty | 4.5L clean / 4.0L dirty |
+| Battery | 6,400mAh, 145 min standard vacuum-and-mop | 6,400mAh, up to 220 min (manufacturer) |
+| Price, December 2026 | Coupang 567,270 won · Amazon.com $699.99 | Dreame US store $999.99 (list $1,599.99) · Amazon.com $1,019.98–$1,099.99 |
+| Best fit | Tile and hardwood, stains and grease, price | High thresholds, carpet and long hallways, low furniture |
+
+The strengths split cleanly. TechRadar rated the X8's roller mopping among the best it had tested, while RTINGS rated the X50 higher for obstacle avoidance, threshold crossing and carpet cleaning. In the US in December 2026 the X8 at $699.99 is more than $300 cheaper than the X50 at $1,019.98 or more.
 
 ## Strengths and weaknesses
 
-### Strengths
-- **Excellent suction** for a robot vacuum, especially on rugs.
-- **True hands-free maintenance** with auto-empty, mop washing, and drying.
-- **Reliable mapping** with easy app controls and no-go zones.
-- **Great for pet owners**—picks up hair without tangling the brush (self-cleaning brush roll).
+- **Strengths:** the OZMO ROLLER is rinsed with fresh water as it cleans, limiting cross-contamination, and its hard-floor stain removal is excellent (RTINGS). It has 40–75°C mop washing, 63°C hot-air drying, auto detergent, a 3L dust bag and 4L/4L water tanks, so upkeep visits are less frequent. AIVI 3D 3.0 obstacle avoidance and TruEdge 2.0 edge cleaning passed TechRadar's whole obstacle course. It is quiet at 65dB in standard mode, 98mm is fairly low, and it supports YIKO-GPT voice, app control, zone cleaning and no-go zones.
+- **Weaknesses:** it needs a lot of hands-on maintenance (RTINGS). Debris is left in corners and along edges, some pet hair remains in standard mode, and it does not reliably avoid pet waste. Tasseled rugs tangle the side brush. The 0.22L onboard bin is small, so the robot returns to the dock often. Dust collection reaches 75dB, and a full charge takes 4 h 37 min. Thresholds above 20mm and gaps under 98mm are problems. The standard station does not refill or drain water automatically, and the Amazon rating of 3.4/5 from 222 ratings shows mixed owner sentiment.
 
-### Weaknesses
-- **High upfront cost** compared to mid-range models.
-- **Bulky station** requires floor space.
-- **Mop performance is not enough** for deep-cleaning sticky messes.
-- **Consumables add up** over time (dust bags, mop pads, filters, solution).
+## Maintenance and consumables: what you will replace
 
-**Analysis takeaway:** For apartments, the X8 PRO OMNI shines if you prioritize convenience and have the budget. If you rarely mop and have mostly bare floors, a cheaper model with auto-empty might be enough.
+RTINGS describes the X8 PRO OMNI's recurring costs as high. Parts that need regular replacement include the antibacterial roller mop, dust bags (3-pack or 6-pack), side brushes (2-pack), main brushroll, antibacterial filters (3-pack) and optional cleaning solution; a bundled accessory kit can cost less than buying parts singly.
+
+For hands-on care, TechRadar's tester refilled the clean water every four or five sessions, I'mTech's five-week schedule calls for washing the robot filter every 14 days, replacing the station dust bag when the app prompts, checking the roller mop every 30–90 days and checking the wash tray every 30–60 days. RTINGS found the roller and dust bin can still show visible debris after automatic cleaning, so some manual follow-up is needed.
+
+Genuine Ecovacs parts cost more; third-party compatible parts are common. On AliExpress on 20 December 2026, the three X8 PRO OMNI-compatible items below were available through the affiliate API. They are compatible parts, not Ecovacs' own official store listings unless stated; check the fit for your exact model (DEX56) before ordering.
+
+![Compatible accessories for Ecovacs X8 Pro Omni: main brush, side brushes, roller mops, filters and dust bags — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S26633b12dcd646a5b8c83d5aecfd9deaw.jpg)
+
+**Compatible for Ecovacs X8 Pro Omni Accessories Main Side Brush Hepa Filter Rag Dust Bag Replacement Parts** — Sweeper Accessories Store Store · $10.89 · 97.8% buyer rating · 42 orders · checked 20 December 2026. The listing image shows a main brush, four roller mops, five side brushes, two filters, two dust bags and two mop mounting plates.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4KDVOM5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the X8 Pro Omni-compatible accessory kit on AliExpress →</strong></a></p>
+
+![Roller mop for Ecovacs DEEBOT X8 Pro Omni (and X9 Pro / T80 / X11 Pro) — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S4a33901e649d41a1a568975a33e7b3ccM.jpg)
+
+**Mop Roller Mop Brush Part For ECOVACS DEEBOT X9 Pro X9 Pro Omni X8 Pro X8 Pro Omni T80 OMNI T80 Pro Omni X11 PRO Spare Parts Kit** — RoboParts Direct Accessories Factory Store · $7.09 (list $14.18, −50%) · 7 orders · no buyer rating yet · checked 20 December 2026. The listing image shows ten replacement roller mops; confirm the roller size for the X8 PRO OMNI before buying.
+
+<p><a href="https://s.click.aliexpress.com/e/_c38OTTFR" target="_blank" rel="sponsored nofollow noopener"><strong>Check the X8 Pro Omni-compatible roller mop on AliExpress →</strong></a></p>
+
+![Ecovacs Original Cleaning Solution for DEEBOT X8 series and other models — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S3b4b7039fbb04c4296eb7bbb2c5d5750R.png)
+
+**Ecovacs Original Cleaning Solution for Deebot X11 / T50 / N30 OMNI / X9 / X8 PRO OMNI/ X12 PRO OMNI/ T8/ T9/ T30S/T30C/T50 Pro** — RoboSpare Direct Store · $32.69 (list $80.10, −59%) · 8 orders · no buyer rating yet · checked 20 December 2026. The listing image labels it "Original Cleaning Solution" and lists the DEEBOT X8 Series as compatible. It is a liquid consumable, so check the seller's shipping and expiry information.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4nmGPXf" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Ecovacs original cleaning solution on AliExpress →</strong></a></p>
 
 ## FAQ
 
-### How often do I need to replace the dust bag in the OMNI station?
+### Should I buy the X8 PRO OMNI or the T90 PRO OMNI?
 
-With normal use in a one-bedroom apartment, the dust bag lasts about 60 to 90 days. If you have pets, you may need to change it every month. The app tracks the bag usage and sends a notification, so you don't have to guess.
+The difference is thresholds and carpet more than price. The X8 PRO OMNI is 18,000Pa with a 20mm threshold, a 98mm body and a Coupang price of 567,270 won. The T90 PRO OMNI is 30,000Pa with a 27cm roller, 24mm single / 40mm continuous threshold clearance, a 95mm body and a Coupang price of 849,000 won. If your balcony sill or sliding-door track is above 2cm or you have a lot of carpet, the T90 is the safer pick. If your floors are mostly tile and hardwood and your budget is in the mid-500,000-won range, the X8 is enough.
 
-### Can I control the X8 PRO OMNI with voice assistants?
+### Is the OZMO Roller really better than spinning mop pads?
 
-Yes, it works with Amazon Alexa and Google Assistant. You can say “Alexa, ask Ecovacs to clean the living room” or use the Google Home app to start a cleaning cycle. The app also supports scheduling and zone cleaning.
+On hard-floor stains and grease, yes. RTINGS found it removed dried-on stains completely, and TechRadar's roller was still soft after four weeks. On carpet, comparisons put spinning-pad models such as the Dreame X50 Ultra ahead, and the X8 can leave debris in corners and along edges and some pet hair in standard modes.
 
-### Is the mop function good enough to replace manual mopping?
+### Do the water tanks refill themselves?
 
-For everyday maintenance, yes—it keeps tile and hardwood floors clean. But for sticky spills or heavy grime, you'll still need a manual mop. The robot's mop pads are more for light cleaning and dust removal.
+Not on the standard OMNI station. You fill the 4L clean tank and empty the 4L dirty tank by hand. TechRadar found water use so low that the clean tank needed refilling only every four or five sessions. A plumbed direct-water version that refills and drains automatically is a separate model that needs installation.
 
-### How loud is the X8 PRO OMNI during operation?
+### What if my home has 2cm thresholds and low furniture?
 
-In standard mode, it's around 67 dB, which is comparable to a conversation. The auto-empty station is louder, briefly hitting about 75 dB when it sucks the dust into the bag. You might want to run it when you're not in the room.
+The rated threshold crossing is 20mm and the body is 98mm tall, so sills above 2cm or furniture gaps around 9–10cm may block it. The T50 PRO OMNI (81mm) or the Dreame X50 Ultra (89mm, 42mm single-step threshold) fit those homes better. Measure your actual sill and sofa clearance with a tape before buying.
 
-### What maintenance do I need to do myself?
+### Is it a good choice for pet owners?
 
-You'll need to replace the dust bag every 1-3 months, clean the filter monthly, and replace the mop pads every 3-6 months. The station's water tank needs refilling, and you should clean the washboard periodically to prevent buildup. The app provides maintenance reminders.
+Hair pickup itself is strong: Vacuum Wars measured 97% pet-hair pickup, close to the Dreame X50 Ultra's 98%. Some hair can remain in standard mode, so run a deeper cleaning mode. RTINGS also found it does not reliably avoid pet waste, so if your pet has accidents, run it only while you are home.
 
-## Final Verdict
-The Ecovacs DEEBOT X8 PRO OMNI is one of the most complete robot vacuums for apartment living in 2026. It combines powerful suction, reliable mapping, and a station that handles most maintenance automatically. The main drawbacks are the price and the station's footprint. If you have a small space with bare floors and a tight budget, you can get away with a simpler model. But if you want to set it and forget it, and you have rugs or pets, the X8 PRO OMNI is a strong buy.
+### How often do I need to replace consumables?
 
-**Who should buy:** Apartment dwellers with a mix of flooring, pet owners, and anyone who hates emptying dust bins.
-
-**Who should skip:** Budget shoppers, people with very small spaces lacking outlet space, and those who expect robot mopping to replace manual mopping entirely.
-
-**Buy/wait/skip:** Buy if you value hands-free maintenance and have the budget. Wait if you can find a deal on the previous generation. Skip if you rarely mop and want to save money.
+Wash the robot filter every two weeks, replace the station dust bag when the app prompts (typically every one to three months), check and wash the roller mop every 30–90 days, and check the wash tray every 30–60 days. Pets shorten bag life. In Korea, a compatible 21-piece set (main brush, six side brushes, four filters, three roller mops, six dust bags, one cleaning brush) was listed on Coupang at 26,900 won on 20 December 2026; genuine parts cost more.
 
 ## Related guides
 
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723) — Case-study checklist for one-person summer apartments — nine cross-category checks across…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-- [Family Home Essentials: Five Scenarios for 3–5 Person Households From Fridge Capacity to Floor Care](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Sub-$300 Phones: Chipset Tier and Update Years Matter More Than Ads](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
+- [Robot Vacuums for Apartments: Which Specs Actually Matter in a Small Space?](/en/blog/2026-apartment-robot-vacuum-comparison)
+- [Small-Apartment Robot Vacuums: Which Mapping and Mop Setup Fits Your Floor Plan?](/en/blog/2026-robot-vacuums-scenario-guide)
+- [Cordless Stick Vacuums for Summer: AC-Sealed Rooms, Pet Hair, and School-Break Messes](/en/blog/2026-cordless-vacuums-scenario-guide)
+- [Solo Apartment Summer Essentials Checklist: Fan, Purifier, Fryer, Earbuds, and Robot Vacuum](/en/blog/2026-solo-apartment-home-essentials-checklist-guide-20260723)
 
-<!-- aipick-approval-modules:v1 -->
+## Final Verdict
 
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Model | Buy if | Skip if |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Ecovacs DEEBOT X8 PRO OMNI | You want a roller mop, hot-water washing and 4L tanks for 550,000–570,000 won | Your thresholds are above 2cm, your furniture is low, or it costs 800,000 won or more |
+| Ecovacs DEEBOT T90 PRO OMNI | You have high thresholds or lots of carpet and need 30,000Pa, 40mm continuous clearance and a 27cm roller | A mid-500,000-won budget is enough or you want the cheaper 98mm option |
+| Ecovacs DEEBOT X11 PRO OMNI | You want the top 2026 model and PowerBoost charging | Paying nearly twice the X8's price is too much |
+| Ecovacs DEEBOT T50 PRO OMNI | Your sofa or bed clearance is 8–9cm and you want to stay under 500,000 won | 15,000Pa and spinning pads are not enough for you |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+### Who should buy
 
-<!-- /aipick-approval-modules -->
+- **Your floors are mostly tile and hardwood and stain removal matters:** RTINGS and TechRadar both rate its hard-floor stain removal and roller mopping highly, and its December 2026 price of 550,000–570,000 won is what makes it attractive again.
+- **You want a low-effort station:** 4L clean and 4L dirty tanks, a 3L dust bag, auto detergent, 40–75°C mop washing and 63°C drying mean refilling water about once every four or five cleans.
+- **Your thresholds are 2cm or less and your furniture gaps fit a 98mm body:** when height and threshold clearances match, few stations at this price combine a roller mop with hot-water washing.
+
+### Who should skip
+
+- **Your thresholds are above 2cm or you have a lot of carpet:** a 20mm threshold rating and 10mm mop lift are not enough. Look at the Ecovacs T90 PRO OMNI (24/40mm, 30,000Pa) or the Dreame X50 Ultra (42/60mm, 89mm).
+- **Your sofa or bed clearance is around 9–10cm:** a 98mm body may not fit. The 81mm T50 PRO OMNI is the better match.
+- **It costs 800,000 won or more (or list price above 1,000,000 won):** at that price the 2026 T90 PRO OMNI, the X11 PRO OMNI or the Dreame X50 Ultra make more sense. The X8 PRO OMNI is worth it at 550,000–570,000 won.
+- **You expect nearly zero hands-on care:** rollers and dust bins can still need touching up after automatic cleaning, and filters, dirty water, trays and sensors need manual attention. The standard model does not refill or drain water by itself.
+
+In short, the Ecovacs DEEBOT X8 PRO OMNI in December 2026 is worth it as a 2025 flagship selling in the mid-500,000-won range. If you want hard-floor stain removal, a roller mop and a 4L-tank station, and your thresholds and furniture clearances fit, Coupang's 567,270 won or Danawa's low of 557,560 won is a reasonable price. If you would have to pay 800,000 won or more, or your home has high thresholds and a lot of carpet, move up to the 2026 T90 PRO OMNI instead.
