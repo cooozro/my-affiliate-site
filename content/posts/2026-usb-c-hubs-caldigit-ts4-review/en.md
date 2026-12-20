@@ -1,8 +1,6 @@
 ---
-title: Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?
-description: >-
-  We put the CalDigit TS4 Thunderbolt 4 Dock through real-world workflows — 18
-  ports, 98W charging, and compatibility. See who should buy, wait, or skip.
+title: 'Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?'
+description: 'CalDigit TS4 Thunderbolt 4 dock: 18 ports, 98W charging and 2.5GbE, compared with five Coupang and four AliExpress docks.'
 date: '2026-09-09'
 tags:
   - CalDigit TS4
@@ -11,165 +9,274 @@ tags:
   - laptop dock
   - desk setup
 draft: false
+noindex: false
 contentProfile: model-deep-dive
 topicId: usb-c-hubs
 topicCluster: accessories
 writingProvider: deepseek
-coverImage: >-
-  /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-4-dock-product-photo-ca-cover.jpg
-coverImageAlt: CalDigit TS4 Thunderbolt 4 dock for laptop — editorial product photo
-coverImageAltKo: CalDigit 캘디짓 TS4 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — CalDigit TS4 Thunderbolt 4
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by viarami / Pixabay
+liveData: false
+updatedAt: '2026-12-20T15:30:00.000Z'
+coverImage: /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-4-dock-product-photo-ca-cover.jpg
+coverImageAlt: 'CalDigit TS4 Thunderbolt 4 dock for laptop — editorial product photo'
+coverImageAltKo: 'CalDigit 캘디짓 TS4 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — CalDigit TS4 Thunderbolt 4'
+coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by viarami / Pixabay'
 coverImageProvider: pixabay
-modelPickId: caldigit-ts4
-modelPickBrand: CalDigit
-modelPickName: TS4 Thunderbolt 4 Dock
-pressKitGallery: >-
-  https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit
-updatedAt: '2026-12-20T12:22:55.616Z'
-automationBuffer: true
+modelPickId: 'caldigit-ts4'
+modelPickBrand: 'CalDigit'
+modelPickName: 'TS4 Thunderbolt 4 Dock'
+pressKitGallery: 'https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit'
 publishedAt: '2026-09-08T17:53:58.171Z'
-noindex: false
+automationBuffer: true
 ---
-> **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
+
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on port mix, host power, Ethernet and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
+
+## Is the CalDigit TS4 Thunderbolt 4 dock worth it?
+
+If your laptop has Thunderbolt 4 or USB4 and you are tired of plugging and unplugging cables every time you sit down, the **CalDigit TS4** is a natural candidate. It puts 18 ports, 98W host charging and 2.5GbE Ethernet into one Thunderbolt 4 dock. The price is not small, so it pays to know exactly what it does and does not do before buying. This article reviews the TS4 from its published specification and product-page claims, then compares it with five CalDigit and alternative docks found on Coupang on 20 December 2026 and four found on AliExpress the same day. This is not a measured lab review; figures the titles do not state are left for the product page.
 
 ## Who this review is for
 
-If your laptop has a Thunderbolt 4 or USB4 port and you are tired of plugging and unplugging a tangle of cables every time you sit down, this review is for you. The CalDigit TS4 is not a cheap accessory, so before you spend over $300, it helps to know exactly what it does and what it does not solve.
+![CalDigit TS4 editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/body-1-9b3e95.jpg)
 
-This is also for people who work from a single desk most of the week — not for someone who travels daily and needs the lightest possible hub. If you run an external monitor, keep a webcam and microphone plugged in, and want one cable to connect everything, the TS4 is the kind of product that quietly changes your routine.
+This is for someone who sits at one desk most of the day and leaves an external monitor, webcam, microphone and external SSD plugged in, wanting to **connect the laptop with a single cable**. For someone who travels daily and needs the lightest hub, the TS4 is overkill. Many people do fine with an inexpensive USB-C hub, so ask first whether 18 ports are genuinely needed.
 
-## public listings and manufacturer spec sheets
+## A day around the device: the flow from published specs
 
-![CalDigit TS4 Thunderbolt 4 Dock in a real-world lifestyle setting (stock photo illustration)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/body-1-9b3e95.jpg)
+The TS4's core is **one Thunderbolt cable from the host handling a 4K monitor, laptop charging, an external SSD and wired networking at once**. The front holds the frequently used ports (3.5mm audio, SD card slot, USB-C and so on), while the back carries the DisplayPort, Thunderbolt 4 downstream ports, USB-A ports and 2.5GbE Ethernet. For photographers the SD and microSD slots read cards without a dongle. The 98W power delivery is the benchmark for keeping a large laptop such as a 16-inch MacBook Pro charging under load. Check heat, noise and long-term stability in user reviews and firmware update history.
 
-*Staged category example image (not a photo of the actual product). Photo by geralt / Pixabay*
-
-A typical day starts with one Thunderbolt cable from the TS4 to a laptop. That single connection brings up a 4K monitor, charges the laptop, and wakes the external SSD. There is no scramble to find the right adapter before a video call.
-
-The front of the dock is where the everyday ports live: a 3.5mm headphone jack, an SD card slot, and two USB-C ports. For a photographer or video editor, the SD slot is a small but meaningful convenience — no dongle needed after a shoot. The rear panel holds the heavy-duty connections: DisplayPort, two Thunderbolt 4 downstream ports, and multiple USB-A ports.
-
-One thing that stands out during the day is the 98W power delivery. A 16-inch MacBook Pro stays topped up even under load, which is rare among docks in this class. By the evening, the desk looks almost the same as it did in the morning — nothing was unplugged, nothing was lost.
-
-## Spec sheet that matters
-
-![CalDigit TS4 Thunderbolt 4 Dock product detail angle for editorial review (stock photo illustration)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/body-2-26db52.jpg)
-
-*Staged category example image (not a photo of the actual product). Photo by Peggy_Marco / Pixabay*
+## Key specification table
 
 | Port or feature | CalDigit TS4 | Why it matters |
 | --- | --- | --- |
-| Total ports | 18 | Enough for a full desk without a second hub |
-| Thunderbolt 4 downstream | 3 (1 front, 2 rear) | Daisy-chain displays or connect TB4 devices |
+| Total ports | 18 | A whole desk without a second hub |
+| Thunderbolt 4 downstream | 3 | Display chaining and TB4 devices |
 | USB-C (10Gbps) | 3 | Fast data for SSDs and phones |
-| USB-A (10Gbps) | 5 | Legacy peripherals at high speed |
-| DisplayPort 1.4 | 1 | Single-cable 4K@60Hz or 8K support |
-| SD / microSD slots | 2 | Direct card reads for creators |
-| Power delivery | 98W to host | Charges large laptops under load |
+| USB-A (10Gbps) | 5 | Fast connections for older peripherals |
+| DisplayPort 1.4 | 1 | 4K or 8K output from one cable |
+| SD / microSD | 2 | Direct card reads for creators |
+| Host power delivery | 98W | Big laptops keep charging under load |
 | Ethernet | 2.5GbE | Faster wired networking than 1GbE docks |
-| Audio | 3.5mm in/out | Clean headphone output without a separate DAC |
+| Audio | 3.5mm in/out | Headphone output without a separate DAC |
+| Power | Own power adapter required | Not bus-powered |
 
-Thunderbolt 4 certification means the TS4 guarantees 40Gbps bandwidth on its TB4 ports, but the real value is in the mix of speeds across the other ports. The 2.5GbE port is a quiet upgrade over older docks — if you move large files to a NAS, it cuts transfer time noticeably.
-
-The dock also supports two external displays on a compatible host, which is useful for MacBook users who want a second monitor without a DisplayLink driver. That is a genuine compatibility advantage over many cheaper hubs.
+Thunderbolt 4 certification means the TS4 guarantees 40Gbps on its TB4 ports, but the practical value lies in the mix of other ports. The 2.5GbE port is a quiet upgrade over older 1GbE docks when moving large files to a NAS. On a compatible host the dock supports two external displays, which helps MacBook users who want a second monitor without DisplayLink drivers. Display routing depends on the host and port combination, so confirm both the product page and host spec.
 
 ## Strengths and weaknesses
 
 **Strengths**
 
-The build quality is the first thing you notice. The aluminum chassis feels solid and acts as a heatsink, so the dock stays cool even when several ports are active. The 98W power delivery is the headline spec, but the port selection is what makes it a desk anchor rather than a travel dongle.
-
-The SD and microSD slots are fast enough for RAW photo transfer, and the front USB-C port makes quick phone backups painless. For a creative professional, the TS4 replaces three separate adapters with one device.
+- **18 ports:** five USB-A, three USB-C, three Thunderbolt 4 downstream, SD and microSD, DisplayPort and 2.5GbE Ethernet in one box.
+- **98W host charging:** the benchmark for keeping a large laptop such as a 16-inch MacBook Pro charging under load.
+- **2.5GbE Ethernet:** faster wired networking than 1GbE docks for NAS and large transfers.
+- **Aluminium chassis:** rigid and acts as a heatsink to keep temperatures in check with many ports active.
 
 **Weaknesses**
 
-The price is the obvious barrier. At around $360 MSRP, the TS4 costs more than many budget laptops. The included Thunderbolt cable is short, so you may need to buy a longer one depending on your desk layout. Also, the dock is not bus-powered — it needs its own power brick, which adds weight if you ever move it.
-
-Another limitation: the TS4 does not support Thunderbolt 3 on older Intel Macs as reliably as on newer machines. If your laptop is more than four years old, check your host's TB4 or USB4 support before buying.
+- **Price:** in the 20 December 2026 Coupang check, TS4 listings ran ₩599,000–₩740,000 — potentially more than a budget laptop.
+- **Own power adapter:** no bus power, so weight goes up when moving it.
+- **Included cable length:** the bundled Thunderbolt cable is short; some desk layouts need a longer one.
+- **Check host compatibility:** confirm compatibility for older Intel Macs on Thunderbolt 3 or hosts over four years old.
 
 ## One rival, briefly
 
-The Anker 778 Thunderbolt Dock is the most common alternative. It offers 12 ports, 85W charging, and a smaller footprint at a lower price, usually around $250. For a laptop with a 14-inch screen and lighter power needs, the Anker 778 is a sensible choice.
+Common comparisons are the **Artmu USB4 Thunderbolt 4 dock U4D110** (₩257,000) and the **Belkin Connect USB-C 14-in-1 Thunderbolt 4 dock**. Artmu lists a USB4 and Thunderbolt 4 compatible hub at a far lower price. If you do not need 18 ports, 98W and 2.5GbE, Artmu wins on price. If you need 18 ports, 2.5GbE and two SD slots, the TS4 premium is justified.
 
-| Feature | CalDigit TS4 | Anker 778 |
+| Feature | CalDigit TS4 | Artmu U4D110 |
 | --- | --- | --- |
-| Total ports | 18 | 12 |
-| Power delivery | 98W | 85W |
-| Ethernet | 2.5GbE | 1GbE |
-| SD card slots | 2 | 1 |
-| Price (MSRP) | $359 | $249 |
+| Checked price | ₩599,000–₩740,000 | ₩257,000 |
+| Total ports | 18 | Check product page |
+| Host charging | 98W | Check product page |
+| Ethernet | 2.5GbE | Check product page |
+| SD slots | 2 | Check product page |
 
-Where the TS4 wins is the extra bandwidth on USB-A ports, the faster Ethernet, and the additional SD slot. The Anker 778 is a fine dock, but if you regularly transfer large files or run multiple high-speed peripherals, the TS4's headroom is worth the premium.
+## Five docking stations found on Coupang (checked 20 December 2026)
+
+### 1. CalDigit port-expansion C-type Thunderbolt 4 MacBook docking station — ₩599,000
+
+![CalDigit Thunderbolt 4 docking station (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV)
+
+The listing reads **CalDigit port-expansion C-type Thunderbolt 4 MacBook docking station**. The checked price is ₩599,000 with Rocket Delivery.
+
+**Strengths:** A CalDigit Thunderbolt 4 dock at the lowest price among the Coupang picks here, in the low-₩590,000 range.
+
+**Limits:** The title does not state the exact model name (whether it is the TS4); confirm on the product page.
+
+**Best for:** a CalDigit Thunderbolt 4 dock with local delivery.
+
+<p><a href="https://link.coupang.com/a/jDBbSOoSC4" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the CalDigit Thunderbolt 4 dock on Coupang →</strong></a></p>
+
+### 2. CalDigit TS4 Thunderbolt USB hub — ₩740,000
+
+![CalDigit TS4 docking station (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Ow74hY6SVDg_uy2rOzr4nh5U-HxlqTBax5O5uQqQDWV_i7OBXtPDAruWq1eoUHWrb-_KoSvxSqpXqbcui4cBRq-zh2KNzbybG_-J8Y50yVwiL4TNL7uGfywMTPtOyKSqMQ_Td0Ce3w0FuqqDWIusr-hwh1wt7YseY4Pokntmtj7julPxji9wPg99sUFh4-iCtSv0Dkzvc9lCZ0Fb0DyYUr9F1avTTJMGNBWNCP-cb6tEd1z6tYz3_BeUAFFK54VRNK9ldRhQXTgvmpOo4A9S2otkWCTkPlsfyYYHOHoHInEKiysifGZMHiRmpfx8qGeNeg51E-AMTeWGoeQgqYsuKJZBTqQy-yO7AEtCJk134W2E88ceBS8q7vBY65KmmT5ULAlB4of9UjttMt6IU-jbuTLC7OCinuNPCZVGLswbsEtSX4k6eOoWQUnCTy-rLoL3EraQrgKGnACOUAi1jbCFQKP0_wg8loj7iJTMNWOudVRR2pmZIgqBRAX810uC1u2KMrm1O-9gZ6v5mTFiTeERUWkgD6F199kLNqrlkCy2AudW)
+
+The listing reads **CalDigit TS4 Thunderbolt CalDigit USB hub**. The checked price is ₩740,000.
+
+**Strengths:** A listing that names the TS4 directly, so you can buy the exact model this article covers.
+
+**Limits:** ₩740,000 is high, and there is no Rocket Delivery mark, so weigh delivery convenience.
+
+**Best for:** buying the TS4 by its exact model name.
+
+<p><a href="https://link.coupang.com/a/jDBbSThRkq" target="_blank" rel="sponsored nofollow noopener"><strong>See the CalDigit TS4 ₩740,000 listing on Coupang →</strong></a></p>
+
+### 3. CalDigit docking station — ₩899,000
+
+![CalDigit docking station (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/AuoVsM_wFcn6udy5Av8UiWslzM-NIea5oDGftG7ry6ojeo1bcGmHMHZWdRSYLVuBCIuIXr7tGlRw-jXXeLIO4-RNvUqiHERlzP8O4F2yfZkYfa2WlOSyWjr9OpTH2pj2lW5BQ81uEECJhYPN_xL0NPJbPfDQu1tSjUm1CyRvF7AHNGseb2Z4c6zcsh9nqxWdMQ5xYDbfLvY0yTZbMA7Ae9jEbjwOuzCkhKsm75BjitFcQC4NVJOmjRjWqfyzQwWJVca1JMQvLG7e3aJrHS2chIh4izBRH_-OS_Yyihojdw-rxCrlgTRtmfCnN1asN1z3brx7-yB7wylSbzR7XvCyDJGB6V9TerFhgVThzoQ_-OYlv70xCcjZKE8fUx42tiHk6kVCvWOJYKD2lm62KyRsoyRAnrpoXmlxkymc9VtVUGTZHo4B4EPA2J6vhFdrjw5McxKiFfhioe4kna7TqaosR_AdGZTwcJn27lQdWvdnb_MG4ETKQl92X7zAPs5fXc4JJGbDj0c3TMkArDEks032GshVJns=)
+
+The listing reads **CalDigit docking station**. The checked price is ₩899,000 with Rocket Delivery.
+
+**Strengths:** A CalDigit docking station available with Rocket Delivery.
+
+**Limits:** The priciest Coupang pick here, and the exact model name is not in the title; check the product page.
+
+**Best for:** a CalDigit dock with Rocket Delivery and a generous budget.
+
+<p><a href="https://link.coupang.com/a/jDBbSYtNkW" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the CalDigit docking station on Coupang →</strong></a></p>
+
+### 4. CalDigit port-expansion C-type Thunderbolt 5 MacBook docking station — ₩449,000
+
+![CalDigit Thunderbolt 5 docking station (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/k4U0rte56dfYaIetk9avANlUae7Il4FIQ4dqtDMGzFEB51UcJWsYZuBWVytMOXc7e7faNAEpJytLyMRuYEoQXFcLVHObD-Sx3CFSNiUzh0gVWr1apR_hY6Cm8EBStLKLoBDUTZNZsJAbJRONtu5W9eSpDYekqZ9n4UD-5T_r-UQav_HngPrkcd-vkPhlDQbbE8RcRMqsReBCFVikH2c93ROI1yQj8QOnTxJTYcS96qWyb5cxSudOZ6NKPl1YFkaKHbm1ptjBJaBLMU-QiRBAsA0Nv-O4WewmaI6FCuH6tvv45j7QzV34fhGtWtD5Y_V99gjDX2EtI6RvCqHj9Lop7nMK5b42W36yfomTY3hOqzIuqbbzQaLr4Pr1zA3v1BRHol4FcKOAQWyYIE-7QAiXNoyPfMFAKUzP7PRPSQC_fBKcHRcw3Qm11w4KjjoSJ7NGxkgNDzttNC_NRRqSkedbF0oh9nHBVaNb8Tt17qtQgIADdJolu68LCdgngLHMW-Ind-fMSKEgIR6yZv0mhO36)
+
+The listing reads **CalDigit port-expansion C-type Thunderbolt 5 MacBook docking station**. The checked price is ₩449,000 with Rocket Delivery.
+
+**Strengths:** A CalDigit dock listing Thunderbolt 5 in the low-₩440,000 range — cheaper than the TS4 listings here.
+
+**Limits:** Thunderbolt 5 speed requires a compatible host too; confirm the port layout on the product page.
+
+**Best for:** the newer Thunderbolt 5 line below the TS4 price.
+
+<p><a href="https://link.coupang.com/a/jDBbS27YAK" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the CalDigit Thunderbolt 5 dock on Coupang →</strong></a></p>
+
+### 5. Artmu USB4 Thunderbolt 4 dock C-type multi-hub, U4D110 — ₩257,000
+
+![Artmu U4D110 Thunderbolt 4 dock (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/_DegcjExgzbCmjLl_BR0ni02-s004l0vrZDNePTrLx_5xkuM-DwztXLLvr9sYFpQji00vKJQmNgPqeU-4tK_UfazczEmmHM1C0_c8e_z6_zGTzXSrjxYy_mOUmnDSa_nYxWjTaU0GOkzmjNvoCpuiw1zc9_aqddILpZzywy-5iAgT19sDk4i8BEdf1m2C4B7NEGep7bk11p1eTfxdHUntptUyPC0s6bMud9vqqs-KRUR0sci7wyTapYL0pjiqYg2wYfJ-kyq0wvHxVmpfj5BzGukq9XjAaDOSPT4hgruZc4WR_W6spuGdHRy6zQc4VdzX8Bl5LNnKhiqfAuEaHzjysY-WQmrUTTIeTOUQMZxI4HQm9NBuPwMTEEwHqD-C_mzNRbaPRjzY21gG5AXb_xwR8rkqkutA-nShlwSjsOLggls1Dv-oZI_phGkd-SD5jKE-hJU7JLP9Y_70C1kdX7dG-jE0KpO_k4uP-SdH5D286eEHyit8EOh2_x7Kt55ogojeIiG36mAaEQ1l8Lu7jH7_JgD-CGH)
+
+The listing reads **Artmu USB4 Thunderbolt 4 dock C-type multi-hub docking station, U4D110**. The checked price is ₩257,000 with Rocket Delivery.
+
+**Strengths:** A USB4 and Thunderbolt 4 compatible hub in the mid-₩250,000 range, with a much lower barrier than the TS4.
+
+**Limits:** Compare port count, charging power and Ethernet speed against the TS4 on the product page.
+
+**Best for:** lowering the price when the TS4's 18 ports feel like more than you need.
+
+<p><a href="https://link.coupang.com/a/jDBbS8gNJA" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Artmu U4D110 on Coupang →</strong></a></p>
+
+## Four docking stations and hubs found on AliExpress (checked 20 December 2026)
+
+On AliExpress, **Acasis and Hagibis Thunderbolt 4 and USB4 docks** and **inexpensive UGREEN multi-hubs** show up often. Prices are in US dollars; check overseas shipping, warranty and plug type before ordering.
+
+### 1. Acasis 40Gbps Thunderbolt 4 21-in-1 hub — $209.88
+
+![Acasis Thunderbolt 4 21-in-1 hub (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/A1dcbcd36a86d4b418db7f8e4b3dccd14Z.png)
+
+The listing reads **Acasis 40Gbps Thunderbolt 4 21-in-1 Hub, Max 90W for Host, 8K 60HZ, TF, SD 4.0, for Mac Mini, Video Editing**. It showed $209.88 (10% off $233.20), 209 recent orders and a 95.4% rating.
+
+**Strengths:** Lists 21 ports, 40Gbps, up to 90W for the host, 8K 60Hz and SD 4.0 — a close port-count comparison to the TS4.
+
+**Limits:** Host charging is listed at up to 90W, below the TS4's 98W; check overseas shipping and warranty.
+
+**Best for:** comparing TS4-class port counts at an overseas price.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4rqSczP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Acasis 21-in-1 on AliExpress →</strong></a></p>
+
+### 2. Hagibis USB4 Docking Station (triple display) — $81.92
+
+![Hagibis USB4 docking station (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S60af8e2faab0481bba5e7b13d7dd38e3H.jpg)
+
+The listing reads **Hagibis USB4 Docking Station, USB C Triple Display Hub, Compatible with Thunderbolt 4/5, 40Gbps, 8K Dock for MacBook Pro Air**. It showed $81.92 (50% off $163.84), 294 recent orders and a 98.0% rating.
+
+**Strengths:** Lists USB4 and Thunderbolt 4/5 compatibility, 40Gbps, 8K and triple display at $81.92.
+
+**Limits:** Triple-display configurations depend on the host; check overseas shipping and warranty.
+
+**Best for:** a USB4 dock comparison in the low-$80s.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3CasYu5" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Hagibis USB4 dock on AliExpress →</strong></a></p>
+
+### 3. UGREEN 12-in-1 USB-C hub (2 HDMI 4K 120Hz) — $23.22
+
+![UGREEN 12-in-1 USB-C hub (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S60c3dbe0d1e443cfa7fd4d74d6b049cdd.jpg)
+
+The listing reads **UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W, for Windows Dell HP Laptop**. It showed $23.22 (10% off $25.99), 4,371 recent orders and a 96.2% rating.
+
+**Strengths:** Lists 12 ports, 2 HDMI at 4K120Hz, PD100W and RJ45 for $23.22, with 4,371 recent orders.
+
+**Limits:** It is a USB-C hub, not a Thunderbolt dock like the TS4; compare bandwidth and charging power on the product page.
+
+**Best for:** a cheap alternative when basic port expansion is all you need.
+
+<p><a href="https://s.click.aliexpress.com/e/_c37TEw73" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the UGREEN 12-in-1 on AliExpress →</strong></a></p>
+
+### 4. UGREEN Uno USB C HUB 6-in-1 — $23.51
+
+![UGREEN Uno 6-in-1 USB-C hub (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S9e7b9f8a11ad4a5f915b02e6b69f65bb4.jpg)
+
+The listing reads **UGREEN Uno USB C HUB 6-in-1, 4K60Hz, PD100W, 10Gbps USB3.2, Splitter Adapter for Laptop, MacBook Pro Air**. It showed $23.51 (37% off $37.32), 4,108 recent orders and a 96.9% rating.
+
+**Strengths:** A 6-port hub listing 4K60Hz, PD100W and 10Gbps USB3.2, with 4,108 recent orders.
+
+**Limits:** Six ports serve a different purpose from the TS4's 18.
+
+**Best for:** a light hub for travel and outside work.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3NWtfFB" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the UGREEN Uno 6-in-1 on AliExpress →</strong></a></p>
 
 ## FAQ
 
 ### Can the CalDigit TS4 charge a 16-inch MacBook Pro at full speed?
 
-Yes, the TS4 delivers up to 98W to the host, which is enough to charge a 16-inch MacBook Pro under moderate load. Under heavy sustained load, the laptop may draw slightly more than the dock provides, but in normal daily use the battery stays level or increases.
+The TS4 supplies up to 98W to the host, enough to charge a 16-inch MacBook Pro under moderate load. Under sustained heavy load the laptop can draw more than the dock supplies, but in everyday use the battery holds or rises.
 
-### Does the TS4 work with Windows laptops?
+### Is the TS4 compatible with Windows laptops?
 
-It works with any laptop that has a Thunderbolt 4 or USB4 port. Windows machines with USB4 support will see the full 40Gbps bandwidth, while older Thunderbolt 3 hosts may have limited display support. Check your laptop's port specification before buying.
+It works with laptops that have a Thunderbolt 4 or USB4 port. USB4-capable Windows machines can use the 40Gbps bandwidth, while older Thunderbolt 3 hosts may see limited display support — check the laptop's port spec before buying.
 
-### Can I connect two 4K monitors to the TS4?
+### Can the TS4 drive two 4K monitors?
 
-On a compatible host, yes. The TS4 supports dual 4K@60Hz displays through a combination of DisplayPort and Thunderbolt outputs. Some Windows laptops with strict display routing may require specific port combinations, so test with your setup.
+On compatible hosts it supports dual 4K@60Hz through a combination of DisplayPort and Thunderbolt outputs. Some Windows laptops with strict display routing need a specific port combination, so check the host spec and the product page.
 
 ### Is the CalDigit TS4 worth it for a student?
 
-For a student with a single laptop and no external monitor, the TS4 is overkill. A compact USB-C hub for under $50 would cover the basics. The TS4 makes sense when you have a permanent desk with multiple peripherals and a large display.
+For a student with a single laptop and no external monitor, the TS4 is overkill; a ₩20,000–₩30,000 USB-C hub covers the basics. The TS4 makes sense on a fixed desk with several peripherals and large displays.
 
-### How long does the CalDigit TS4 last?
+### How long will the CalDigit TS4 last?
 
-CalDigit has a reputation for long product cycles and reliable firmware updates. The TS4 has been on the market for several years and remains a top recommendation, which suggests it will stay relevant for many more. The aluminum build also holds up well over time.
+CalDigit is known for long product lifecycles and firmware updates. The TS4 is several years old but still recommended, and the aluminium build holds up well. Check firmware and compatibility notes on the product page and manufacturer notices.
 
 ## Buy / wait / skip
 
-**Buy if** you have a Thunderbolt 4 laptop, a permanent desk, and a need for 18 ports without a second hub. The 98W charging and 2.5GbE are features you will appreciate every day.
+**Buy if:** you have a Thunderbolt 4 laptop and a fixed desk and use 18 ports, 98W charging and 2.5GbE every day. In this Coupang check, listings ran ₩599,000–₩740,000; check refurbished or sale conditions on the product page.
 
-**Wait if** your laptop is older than four years or you are unsure whether it supports Thunderbolt 4. Also wait if you are about to switch laptops — a TB4 dock is a long-term investment, so match it to your next machine.
+**Wait if:** your laptop is over four years old or Thunderbolt 4 support is uncertain, or if you are replacing the laptop soon — match the dock to the next machine.
 
-**Skip if** you travel constantly, use only a mouse and a single monitor, or want a bus-powered hub for occasional use. The TS4 is a desk component, not a travel accessory.
+**Skip if:** you travel often or use only a mouse and one monitor; the TS4 is too much. Look at the Artmu U4D110 (₩257,000) or the AliExpress UGREEN hub ($23.22). The TS4 is a desk centrepiece, not a travel accessory.
 
-**A limitation listed in official docs:** the price and the short included cable are the two things we would flag. Budget for a longer Thunderbolt cable if your desk layout demands it, and confirm your host's TB4 support to avoid a disappointing first connection.
+## Who should buy and who should skip
+
+**Who should buy:** someone with a Thunderbolt 4 or USB4 laptop on a fixed desk who wants monitor, webcam, microphone, external SSD and wired LAN over one cable. It fits photo and video workers who need 2.5GbE and SD slots especially well.
+
+**Who should skip:** if you only need a hub now and then, want a travel hub, or have a budget under ₩300,000, skip the TS4 and choose a lighter hub such as Artmu or UGREEN. On an older Thunderbolt 3 host, check compatibility first.
 
 ## Related guides
 
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-## Final Verdict
-The CalDigit TS4 is the reference Thunderbolt 4 dock for a reason. It is not the cheapest, and it is not for everyone, but for a single-cable desk setup with serious peripherals, it earns its price. Cross-checked against public specs and long-term user reports, the TS4 remains a top pick in 2026. If you need 18 ports, 98W charging, and reliable multi-monitor support, this is the dock to measure others against.
+- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — how to choose a hub.
+- [Which budget monitor should you buy? A scenario guide](/en/blog/2026-budget-monitors-scenario-guide) — the monitor to plug into the dock.
+- [Keychron Q1 Pro review: is the gasket-mount wireless custom still worth it?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — a desk keyboard review.
+- [Samsung T9 portable SSD review](/en/blog/2026-portable-ssd-samsung-t9-review) — external SSD comparison for the dock.
+- [Webcams for remote work: Logitech Brio 100 to Elgato Facecam 4K compared](/en/blog/2026-webcams-remote-work-head-to-head) — webcams to plug into the dock.
 
-## Who should buy
+## Final verdict
 
-- Shoppers whose room and install path match this CalDigit TS4 Thunderbolt 4 Dock review
-- Anyone who wants noise, power, and install limits before buying
-
-## Who should skip
-
-- A portable or split unit fits the space better
-- Window or power constraints make this install unrealistic
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Recommended for | Skip if |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| CalDigit TS4 (₩599,000–₩740,000) | 18 ports, 98W and 2.5GbE on a fixed desk | Your budget is under ₩300,000 |
+| CalDigit Thunderbolt 5 dock (₩449,000) | The newer Thunderbolt 5 line | Your host does not support Thunderbolt 5 |
+| CalDigit docking station (₩899,000) | A CalDigit dock with Rocket Delivery | You want to lower the price |
+| Artmu U4D110 (₩257,000) | A USB4 and TB4 hub around ₩250,000 | 18 ports and 2.5GbE are essential |
+| AliExpress Acasis 21-in-1 ($209.88) | TS4-class port count at an overseas price | You need local warranty |
+| AliExpress Hagibis USB4 dock ($81.92) | A low-$80s USB4 dock comparison | You will not check triple-display support |
+| AliExpress UGREEN 12-in-1 ($23.22) | Basic port expansion only | You need 40Gbps bandwidth |
+| AliExpress UGREEN Uno 6-in-1 ($23.51) | A light travel hub | You need a fixed-desk main dock |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+The CalDigit TS4's core value is **18 ports, 98W charging and 2.5GbE in one Thunderbolt 4 docking station**. In the 20 December 2026 Coupang check, TS4 listings ran ₩599,000–₩740,000; to lower the budget, keep the Artmu U4D110 (₩257,000) or the AliExpress UGREEN hub ($23.22) as practical alternatives.

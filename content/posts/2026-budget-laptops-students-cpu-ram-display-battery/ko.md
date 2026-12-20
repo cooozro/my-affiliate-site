@@ -1,156 +1,239 @@
 ---
-title: '대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?'
-description: >-
-  2026년 학생용 노트북 두 모델을 CPU, RAM 업그레이드, 화면 밝기, 배터리 수명 기준으로 비교합니다. 수업, 예산, 3년 사용
-  계획에 맞는 제품을 찾아보세요.
+title: '대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교'
+description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 대학생 예산 노트북 5종과 알리 4종을 CPU·RAM·화면·가격으로 비교했습니다.'
 date: '2026-08-29'
 tags:
   - 가성비 노트북
   - 학생 노트북
-  - Ryzen 5
-  - Core i5
+  - 중고 노트북
+  - 노트북 RAM
   - 노트북 배터리
 draft: false
-publishAfter: '2026-08-29'
+noindex: false
 contentProfile: head-to-head
 topicId: laptops
 topicCluster: computing
 writingProvider: deepseek
-liveData: true
-coverImage: >-
-  /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
-coverImageAlt: 책상의 노트북
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels
+liveData: false
+updatedAt: '2026-12-20T15:30:00.000Z'
+coverImage: /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
+coverImageAlt: '책상의 노트북'
+coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels'
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:43.523Z'
 publishedAt: '2026-08-29T02:59:34.854Z'
-noindex: false
 ---
-> **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 
-## 이 비교가 학생 구매자에게 알려주는 것
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 CPU, RAM 용량과 확장성, 화면, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
-대학생용 예산 노트북을 고를 때는 주로 몇 가지 트레이드오프를 따지게 됩니다. 필기와 조사에 실제로 필요한 CPU 성능, 나중에 RAM을 업그레이드할 수 있는지 여부, 햇빛이 드는 도서관에서도 충분히 밝은 디스플레이인지, 그리고 하루 종일 수업을 버틸 수 있는 배터리인지가 핵심입니다. 이번 비교는 같은 가격대에 있지만 이 네 가지 질문에 서로 다른 접근을 하는 2026년형 두 모델을 살펴봅니다.
+## 대학생 예산 노트북: 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교
 
-비교 대상은 **에이서 아스파이어 5 (A515-59, 라이젠 5 7530U)** 와 **레노버 아이디어패드 슬림 5 (16IRL9, 코어 i5-1335U)** 입니다. 두 제품 모두 소매가 $550–$650에 널리 판매되고 있으며, 학생 중심 커뮤니티에서 인기 있는 선택입니다. 저희 편집부 해석은 공개된 사양표, 소매 가격, 공개 리뷰를 기반으로 한 것이지 직접 만져본 실험실 테스트가 아닙니다. 전체 교차 검증 방법론은 /about 페이지에 있습니다.
+대학생 노트북을 고를 때 가장 많이 나오는 질문은 "Ryzen 5와 Core i5 중 무엇이 좋으냐"입니다. 그런데 실제 수업을 따라가는 데 더 크게 작용하는 것은 CPU 이름보다 RAM 용량과 업그레이드 가능성, 화면 밝기, 그리고 3년 뒤까지 쓸 수 있는 저장장치 구성입니다. 2026년 12월 20일 쿠팡에서 판매 중인 노트북 5종을 고르고, 같은 날 알리익스프레스에서 조회한 4종을 보조 선택지로 나눠 비교했습니다. 판매 제목에 적힌 표기만 근거로 삼고, 제목에 없는 수치(정확한 화면 밝기, 배터리 시간, 무게 등)는 지어내지 않고 판매 페이지에서 확인할 항목으로 남겼습니다.
 
-가벼운 작업용으로 크롬북이나 태블릿도 고려 중이라면, 2026년 예산 태블릿 읽기·영상 시나리오 가이드에서 대안을 확인해 보세요.
+1. **RAM 16GB가 기준선이다.** 8GB 모델은 웹 탭과 문서를 함께 띄우면 금방 버벅입니다. 판매 제목에 16GB가 적혀 있는지부터 확인하세요.
+2. **저장장치 256GB vs 512GB.** 전공 소프트웨어와 자료를 함께 넣는다면 512GB가 안전합니다. 256GB는 비용을 아끼는 대신 외장 저장장치를 전제로 보세요.
+3. **중고·리퍼 제품은 보증을 먼저 본다.** 쿠팡에서 검색되는 저가 노트북 다수는 8세대·11세대 중고 모델입니다. 판매자 보증 기간과 초기 불량 반품 조건을 확인해야 합니다.
+4. **화면은 크기와 해상도를 함께 본다.** 14인치 FHD는 휴대에, 15.6인치 FHD는 책상에서 문서를 나란히 놓기에 유리합니다. 밝기 수치는 제목에 없는 경우가 많아 판매 페이지 확인이 필요합니다.
+5. **알리 노트북은 저가 구성이 많지만 배송·인증·AS가 변수다.** 판매 제목만으로는 실제 품질을 알기 어려우므로 주문 전에 후기와 반품 정책을 확인하세요.
 
 ## 한눈에 보는 비교표
 
-| 사양 | 에이서 아스파이어 5 (A515-59) | 레노버 아이디어패드 슬림 5 (16IRL9) |
-| --- | --- | --- |
-| CPU | AMD 라이젠 5 7530U (6코어/12스레드, 젠3+) | 인텔 코어 i5-1335U (10코어, 2P+8E) |
-| RAM | 16GB DDR4 (슬롯 2개, 최대 32GB 업그레이드 가능) | 16GB LPDDR5 (납땜, 업그레이드 불가) |
-| 저장장치 | 512GB NVMe SSD (M.2 슬롯 1개, 2.5인치 베이 추가) | 512GB NVMe SSD (M.2 슬롯 1개) |
-| 디스플레이 | 15.6형 FHD IPS, 250니트 | 16형 FHD+ IPS, 300니트 |
-| 배터리 | 50Wh, 최대 10시간 주장 | 56.6Wh, 최대 11시간 주장 |
-| 무게 | 1.77kg | 1.68kg |
-| 포트 | USB-A 2개, USB-C 1개, HDMI, 이더넷 | USB-A 2개, USB-C 1개, HDMI, SD카드 |
-| 일반 시장가 | 약 $599 | 약 $629 |
+| 제품(2026년 12월 20일 조회) | 가격 | 판매 제목의 CPU·RAM·저장 | 화면 | 먼저 볼 점 |
+| --- | --- | --- | --- | --- |
+| 삼성 Plus2 NT551XDA 중고 | 589,000원 | i5-1135G7 · 16GB · SSD 256GB | 15.6형 FHD | 중고 보증, 윈도우 11 Pro 포함 |
+| HP 프로북 440 G6 | 468,000원 | 8세대 i5 · 16GB · 512GB 옵션 | 14형 | 웹캠 없음 표기, 중고 |
+| 델 래티튜드 7490 중고 | 359,000원 | i5-8350U · 16GB · SSD 256GB | 14형 | 8세대 CPU 세대, 중고 보증 |
+| 레노버 V15 G5 IRL | 949,000원 | 코어 i5 13세대 | 판매 페이지 확인 | 신품, RAM·SSD 옵션 확인 |
+| 삼성 노트북 플러스2 NT551XDA | 815,000원 | i5-1135G7 · 16GB · SSD 512GB | 15.6형 FHD | 한정 무상 업그레이드 조건 |
+| 알리 LENO 14.1 (16GB·2TB) | $223.42 | 4405U · 16GB · 2TB | 1920×1080 | 해외 배송·인증·반품 |
+| 알리 Ultra Slim 14.1 (16GB·2TB) | $187.88 | 4405U · 16GB · 2TB | 1920×1080 | 후기 수, 해외 배송 |
+| 알리 Core i9-9900 14.1 (32GB·2TB) | $241.90 | i9-9900 · 32GB · 2TB | 1920×1080 | 표기만으로 품질 판단 어려움 |
+| 알리 CHUWI MiniBook X 2in1 | $630.88 | Core U300 · 16GB · 512GB | 10.51형 2K | 소형 2in1, 휴대용 |
 
-두 제품 모두 같은 학생 예산을 겨냥하지만, RAM 업그레이드 가능 여부와 디스플레이 밝기의 차이는 3년 사용 계획에 중요한 의미를 갖습니다.
+## 1. 삼성 Plus2 NT551XDA i5-1135G7 16GB, 중고 — 589,000원
 
-## 1. 에이서 아스파이어 5 일상 사용기
+![삼성 Plus2 NT551XDA 중고 노트북 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/ZZcYweizSHemCXnPZRwDFo-KsVmQnQNleHeza-yW4_V5cIuSUvMqr-cG2dgHM9kgebJY1xGx4nhgX2ebw7qVVwKGfA_d-SpgqLhBFfAYqzfZwfWmz0pyQvOYE81Ozy2onGpPm8hwuEhkSwASELCpxDHtQlHmFcgbZkoiiJsdjjgUKky5F2CH6o5ezam_EHa38hxRh0hH3wvF5yTboCSr41bwc9w-yM3Idz_dgteb4IbKoA0qGv_7mu4rPy3hPrPzjTlkqMpoQap733lQQTp1Gv1CdQOuv5SibURSnuzF-CXaKz0qsO_nndi20vsvJjG_T1f-DE5Lf9EG4Smw3yR0F9bxGDCiolOtZcN85rk6q0QuF-o5H0eHLnSrgWlZqFq91M2gdXWHZMaMX1DDMRis3-2d0Us-QZ1uyvwzQ8YNo8Rhw4yhVMB1sITgpAQ6K15o-RDGvG1cucpIWLhPnQL6kAEyHpqZVm-ijLPp2x8oAOtPptqyUFYJuyQdS-63kQDb--heBqeUT0qbg9yPxKIJnTYg_lKqyTA=)
 
-라이젠 5 7530U를 탑재한 에이서 아스파이어 5는 전통파의 선택입니다. 넉넉한 15.6형 섀시에 포트가 다양하고, 무엇보다 SODIMM 슬롯이 두 개 있습니다. 즉 16GB DDR4를 나중에 32GB로 교체할 수 있다는 뜻입니다. 컴퓨터공학 과목에서 가상 머신을 돌리거나 글을 쓰면서 브라우저 탭을 수십 개 열어 두는 경우에 이는 실질적인 이점입니다.
+판매 제목에 **삼성 Plus2 NT551XDA, i5-1135G7, 16GB, SSD 256GB, Iris Xe, 15.6 FHD, 윈도우 11 Pro, 중고노트북**이라고 적힌 매물입니다. 2026년 12월 20일 조회 가격은 589,000원입니다. 11세대 i5에 16GB RAM이 들어간 15.6형 모델이라 강의 필기, 문서, 가벼운 사진 편집까지 무리 없이 소화하는 사양입니다.
 
-일상 사용에서 라이젠 5는 오피스, 구글 독스, 줌, 가벼운 사진 편집을 무리 없이 처리합니다. 6코어/12스레드 설계는 멀티태스킹에 효율적이고, 내장 라데온 그래픽은 낮은 설정의 가벼운 게임도 소화할 수 있지만, 여기서는 그게 초점이 아닙니다. 키보드는 긴 타이핑 세션에 편안하고, 이더넷 포트는 와이파이가 불안정한 기숙사에서 조용한 구세주 역할을 합니다.
+**장점:** 16GB RAM과 11세대 i5 조합을 신품보다 낮은 가격에 살 수 있고, 윈도우 11 Pro가 포함됐다고 표기돼 있습니다. 15.6형 화면은 자료를 나란히 놓고 보기 편합니다.
 
-**약점:** 디스플레이가 250니트로 제한되어 밝은 형광등 아래나 창가에서 작업할 때 어둡게 느껴집니다. 섀시가 다소 투박하고, 배터리 50Wh는 두 제품 중 작은 편이라 하루 종일 사용하려면 중간에 충전이 필요할 가능성이 높습니다. 지속적인 부하에서는 팬 소음도 들릴 수 있습니다.
+**한계:** 중고 매물이므로 배터리 상태와 초기 불량 보증 조건을 판매 페이지에서 확인해야 합니다. SSD 256GB는 전공 프로그램을 많이 깔면 빠듯할 수 있습니다.
 
-**편집부 해석:** 얇은 디자인보다 미래 대비와 수리 용이성을 중시한다면, 아스파이어 5가 더 현명한 장기 투자입니다. RAM 업그레이드 경로만으로도 수명을 2년 더 연장할 수 있습니다.
+**추천 시나리오:** 문서·인강·과제 중심으로 쓰면서 신품 가격을 줄이고 싶은 학생.
 
-## 2. 레노버 아이디어패드 슬림 5 일상 사용기
+<p><a href="https://link.coupang.com/a/jDA8ph1YrY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 Plus2 NT551XDA 현재 가격 보기 →</strong></a></p>
 
-코어 i5-1335U를 탑재한 레노버 아이디어패드 슬림 5는 세련된 대안입니다. 더 가볍고 슬림한 16형 노트북으로, 밝은 300니트 디스플레이와 약간 더 큰 배터리를 갖췄습니다. 10코어 인텔 칩(성능 코어 2개 + 효율 코어 8개)은 앱 열기, 탭 전환 같은 순간적인 작업에 민첩하고, LPDDR5 메모리는 에이서의 DDR4보다 빨라 메모리 집약적 작업에 도움이 됩니다.
+## 2. HP 프로북 440 G6, 8세대 i5·16GB·512GB 옵션 — 468,000원
 
-창문이 큰 강의실이나 눈부심이 있는 카페에서 공부하는 학생에게 300니트 패널은 확실히 더 잘 보입니다. 추가된 6.6Wh 배터리 용량과 효율 코어의 조합은 실제 사용에서 한 시간 정도 더 긴 수명으로 이어지는 경우가 많아, 충전기 없이 하루 수업을 마칠 수 있습니다.
+![HP 프로북 440 G6 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Bj3DW78B3dwQ-WIsBmm2Prm72hY9dhg00osR5SJUfmWX75HOPGR6oEWZHOMBmUgNcZcA6N1eZhHkvNJ9pY6ECQrTxMPkytpz5TqZ9xPEHSfIbR4N62q1sMiC7p0H-tY2GHIGxN5TIdTYxflUgr6OecALUWUE-swaoV-IXYddIkuBTEPpz2vLLz5SW08t7fPAzsTsszoEdrAAON2_RGfe4nlQTW16cArjlpbJqgutGl_5cJfs6KgVQPDTjUm0wiuinIecB7Xf4sV8uF0IQZWq8SbyMrTiITOBnsCPuVE5iHZBqnMsWJV3uliZHTXva2DszssJnvsMDbxIFYE_p1vEKJXFMFvBAANcOy5cOdF_CpvnetwM_KcFU7WRFUHslP01a0bhEX_G-G78MsBIhx95PkcX7ssdu6hETx0UolvR4tzRPgtBz2UQfG1W2KStyXWEYmll130Yiv3WxuFZGpIYdJY9u8cbmLdBg54y0s2OyJAUuH_3r9kRrMscS3fAFEnj-UNiD5vqetlQQJE68kiI56sVYHThRNK4iXisYKuK4cm2MaBgublMwJtRrKuXu61rR6-DCH6QN71TBDi_liAU2zATTfgwoMlUbcg6BSZhV_Fpb9PBEBStNy-L6vvPoBt56NzLqXPblw==)
 
-**약점:** RAM이 납땜되어 16GB 이상 업그레이드할 수 없습니다. 전공에서 나중에 더 무거운 시뮬레이션이나 데이터 분석 소프트웨어가 필요하다면 이는 단단한 한계입니다. M.2 슬롯이 하나뿐이라 저장장치 업그레이드도 기존 드라이브를 교체해야 하며, 이더넷 포트가 없어 와이파이나 USB 어댑터에 의존해야 합니다.
+판매 제목에 **HP 프로북 440 G6, 8세대 i5-8265U, 14인치, 윈도우 11 Pro, 16GB, 512GB** 옵션이 적힌 중고 매물입니다. 조회 가격은 468,000원입니다. 선택한 옵션은 16GB·512GB 구성입니다.
 
-**편집부 해석:** 아이디어패드 슬림 5는 포터블리티와 화면 품질을 개조보다 중시하는 평균적인 인문·상경계 학생에게 더 나은 "개봉 즉시 사용" 경험을 제공합니다. 납땜 RAM은 졸업 전에 더 많은 메모리가 필요할 것 같다면 멈춰야 할 주된 이유입니다.
+**장점:** 14인치라 가방에 넣고 다니기 부담이 적고, 16GB·512GB 구성이면 3년 정도 문서 작업용으로 쓰기 좋습니다. 512GB는 저장 공간 여유가 큽니다.
 
-## 시나리오별 승자: 어떤 수업에서 누가 유리한가?
+**한계:** 판매 제목에 **웹캠 없음**이 표기돼 있어, 비대면 수업·화상회의가 잦다면 외장 웹캠이 필요합니다. 8세대 CPU는 최신 세대보다 성능이 낮고 중고 매물입니다.
 
-**컴퓨터공학·공대생에게 최적:** 에이서 아스파이어 5. 업그레이드 가능한 RAM과 추가 2.5인치 드라이브 베이 덕분에 32GB로 확장하고 VM이나 대용량 데이터셋용 SSD를 추가할 수 있어 아이디어패드가 따라올 수 없습니다. 이더넷 포트도 안정적인 실습실 연결에 플러스입니다.
+**추천 시나리오:** 화상 수업이 적고, 휴대성과 저장 용량을 우선하는 학생.
 
-**장시간 도서관·야외 공부에 최적:** 레노버 아이디어패드 슬림 5. 300니트 디스플레이와 더 큰 배터리가 밝은 환경과 하루 종일 지속력에서 확실한 우위를 제공합니다. 케이스를 열 계획이 없다면, 이 제품이 더 편한 일상 동반자입니다.
+<p><a href="https://link.coupang.com/a/jDA8pmZ6OG" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 HP 프로북 440 G6 현재 가격 보기 →</strong></a></p>
 
-**예산 유연성에 최적:** 에이서 아스파이어 5. 약간 낮은 시장 가격과 업그레이드 경로 덕분에 지금은 저렴한 구성으로 사고 나중에 RAM을 추가해 총 소유 비용을 3년에 걸쳐 분산할 수 있습니다.
+## 3. 델 래티튜드 7490, i5-8350U·16GB·256GB, 중고 — 359,000원
 
-**휴대성에 최적:** 레노버 아이디어패드 슬림 5. 더 가볍고 슬림해서 캠퍼스를 오갈 때 들고 다니기 쉽습니다. 차이는 작지만 배낭에서 느껴집니다.
+![델 래티튜드 7490 중고 노트북 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/wZLubgF_K9-_SvlkwSyxlk79M45XoF8UPijdgtGw_ExCShhBP4qzcAuDo7jRxzbiRYsUEwd_8k_EFePJIYuV09wp_TxTGDOfve8paFtvKtuGZsjdUVypo9ZjKQXvkqt5MtmsTaadvkhR324cPgPbre0GxQ46_vgShKPF7MFI53YTa_Vaia4OQ5-Lco8kG18XRtt3bJByuTTQinuAhfOn9GdanZQEuPMVTolDBv18Awr0RhyPjqPJH4Yt9D-bzqYKdTSn3hKvmp8WZfKPl5lUu1czFBhbFLhwVg8EaKfN5Nba2T-TlKIZoHgM8Rrju8mYqUx7K2kqjTB4mWjbMfNpUuyIIdItSane454uMBa-AM3kAAQI5NE4HLJfkNQ2t2hTvjy2uGhsvb2WU8DeiiaNduyhBYM4WR7tQiCnQHBRv9wVBJ5lREJLjtcbnYLDHCz0vO1Jt2AtN-Ac08kt7-QHct8schMU3U7_FNa1ghn1p1q8nWhHMf_Gb9unubb4XMAEM0BFgL5SVJyijywHoKjxpqAXUwI4DgwPUTMxn9kvmVpSsXEyIu2QU2LoMWHBocisdHthhrlcRONM3Ag=)
 
-**공식 문서에 적힌 제한:** 에이서의 250니트 디스플레이는 밝은 방에서 확실한 약점이고, 아이디어패드의 납땜 RAM은 영구적인 한계입니다. 모든 학생에게 치명적이지는 않지만, 매장에서 시연할 때 짚어야 할 두 가지 문제입니다.
+판매 제목에 **DELL 래티튜드 7490, 14인치, 코어 i5-8350U, RAM 16GB, SSD 256GB, 윈도우 11 프로**라고 적힌 중고 매물입니다. 조회 가격은 359,000원으로 이 글에서 확인한 쿠팡 노트북 중 가장 낮습니다.
+
+**장점:** 35만 원대에 16GB RAM과 윈도우 11 Pro가 포함된 14인치 업무용 노트북입니다. 예산이 매우 빠듯할 때 선택지가 됩니다.
+
+**한계:** 8세대 CPU라 장시간 연산이나 영상 편집에는 불리하고, 매물 상태와 배터리 소모는 개별 확인이 필요합니다. SSD 256GB는 저장 여유가 작습니다.
+
+**추천 시나리오:** 최저 예산으로 인강·문서·웹 조사만 하는 학생, 또는 두 번째 노트북이 필요한 경우.
+
+<p><a href="https://link.coupang.com/a/jDA8prmGWq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 델 래티튜드 7490 현재 가격 보기 →</strong></a></p>
+
+## 4. 레노버 V15 G5 IRL, 코어 i5 13세대 — 949,000원
+
+![레노버 V15 G5 IRL 노트북 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Hid_Q43N4QRdoOKLHm3V_SlEV7N3RrgVgtiXjppAOiYm94smni0WsMbQf6cBCm7MX8wv2mwzA7byd68yDXrHaw4yzxBm8tt3v39-4javcvpbBPwbgJQD1nnIFpC305tT3qbae8w2kV7ee_HTsCNgNiQ9IdjbC5dOTbQRxir_0yE5OkPurGi9byZoJULUAhmncRrg_fKK_9mkvfwIAvktbvauOkjmJyBV2MVdxeBG-6OCFhN08jyfAZD7E6fZQJaIK5Q2k4dKeHk6Y5t1iqY507WpP3n9kOBeohBeC4zuZli1RZpQug54d3xhLyyYQlR9BCCD8OpusiwNC0bgMyHfS5xmCY4NRcPd1frxVAjrR0uRcSOo4QMq0M26zTEmnvZk0-8Z7BJA26xgvP2lrpg37yqloZVU1O6PXwTdDo26bVWeFrs3PgZGywBjmlqaTpR6IaUEz-sdWV-_i2jVRl3Z-rEBoyH6Io3kA0LdXwtMn1u9IS_TQPiZUAmQZLL1Jxkst-vKx7Bx9n3RXm7IJKmLX8UVIYoV1VgYvnekvFFGkUzJ7Sc=)
+
+판매 제목에 **레노버 2025 V15 G5 IRL, 코어 i5, 인텔 13세대**라고 적힌 모델입니다. 조회 가격은 949,000원입니다. 이 글의 쿠팡 후보 중 13세대 CPU를 표기한 비교적 최신 구성입니다.
+
+**장점:** 13세대 i5는 중고 8세대·11세대 모델보다 연산 성능과 장기 사용 여지가 큽니다. 신품 매물이므로 배터리·보증 측면에서 안전합니다.
+
+**한계:** 가격이 94만 원대로 올라가고, 판매 제목에는 RAM·SSD 용량이 명시되지 않았으므로 주문 전 옵션을 확인해야 합니다. 화면 밝기와 무게도 판매 페이지 확인 항목입니다.
+
+**추천 시나리오:** 중고를 피하고 신품을 원하면서, 4년 이상 쓸 기기를 찾는 학생.
+
+<p><a href="https://link.coupang.com/a/jDA8pxZjdQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 레노버 V15 G5 IRL 현재 가격 보기 →</strong></a></p>
+
+## 5. 삼성전자 노트북 플러스2 NT551XDA, i5-1135G7·16GB·512GB — 815,000원
+
+![삼성 노트북 플러스2 NT551XDA (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/bqIbybtoh4wQwQ2nblFqySSGSgu_mAWux4OCxkaIjqwc2aTb5wqEUAGTYe7x6CDWQkwjpRWvsJTJ3rpm-A-fsOfT1ZcSJkPBx87c2yWhRt6wW_QP0oSSX5ZubiQI2Z0dp0Jk5Urk8znmEoe-gzUGnLpgp4AlN2pNCcFDItIn86IYB8aKoJ2fnltrmj8vRCVCmgnQgFZEgTvcSOYd0RlswBHbU44nv7DpGJNzyoN3Ro6Wo2IaqOEqGZhJdSKwIyPwGhM3m4emFUowj3L7DCek4HW9ODasHGaskqXq6ZE8_Q2__bMT7HvPzXPAElYuawTSDtg8DT0A9DCA-b0zDQsWYhaO0-uLM8Q6GNAVwqqiGMtPIRLt87PqclQL0Rdb9xtgg8eV3HkJmMyJqJGAbwb1p04Wx8d8HIIn0oKFK0c55PoG1qR61dc4EHyAvqQIdhfi2RujUR84ChCZqTMgreSwQZPYaKviYCaPR6gMlBWbCWfn7Dy01T8Bux8MZYXtQnw9JBJkE4_HmhAVrQvofAyqSdJodDpYfV5uBF-aZ0JftoFjnNs=)
+
+판매 제목에 **삼성전자 노트북 플러스2 NT551XDA, i5-1135G7, 16GB, SSD 512GB, Iris Xe, 윈도우 11 Pro**가 적혀 있고, **50대 한정 메모리 32GB & SSD 1TB 무료 업그레이드** 문구가 붙어 있습니다. 조회 가격은 815,000원입니다.
+
+**장점:** 16GB·512GB 기본 구성에 15.6형 화면을 갖췄고, 한정 업그레이드 조건에 해당하면 32GB·1TB로 쓸 수 있습니다. 1번 매물과 같은 계열이지만 신품이라는 점이 차이입니다.
+
+**한계:** 무상 업그레이드는 수량 한정이라 재고 여부를 확인해야 합니다. 11세대 CPU는 4년 이상 장기 사용을 생각하면 중급 성능입니다.
+
+**추천 시나리오:** 한정 업그레이드 옵션이 남아 있다면 3년 이상 쓸 예산형 신품으로 좋은 선택입니다.
+
+<p><a href="https://link.coupang.com/a/jDA8pDjTcO" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 노트북 플러스2 현재 가격 보기 →</strong></a></p>
+
+## 알리익스프레스에서 조회된 노트북 4종 (2026년 12월 20일 조회)
+
+알리익스프레스에는 **14.1인치 슬림 노트북, 16GB·2TB 구성을 표기한 저가 모델**이 다수 검색됩니다. 표시 가격은 달러이고 해외 배송·전원 플러그·보증은 직접 확인해야 합니다.
+
+### 1. LENO 14.1인치 Ultra Slim Laptop (16GB · 2TB SSD) — $223.42
+
+![LENO 14.1인치 슬림 노트북 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S2a6abfdcac934d17a398c1b2e574c3aeJ.jpg)
+
+판매 제목에 **LENO 14.1" Ultra Slim Laptop, Windows 11, Intel 4405U, 16GB, 2TB SSD, 1920×1080**이라고 적힌 리스팅입니다. 표시 가격은 $223.42(정가 $279.27에서 20% 할인), 최근 주문 수 146건, 평점 97.7%로 조회됐습니다.
+
+**장점:** 16GB RAM과 2TB SSD를 표기한 저가 구성입니다. 기본 사무·학업 작업에는 충분한 용량입니다.
+
+**한계:** CPU 4405U는 오래된 저전력 계열로 표기돼 있어 무거운 작업에는 부족할 수 있고, 해외 배송과 국내 AS는 확인이 필요합니다.
+
+**추천 시나리오:** 예산을 최소화하고 문서·웹·간단한 과제용 서브 노트북을 찾는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c2w50sPj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 LENO 14.1인치 현재 가격 보기 →</strong></a></p>
+
+### 2. Ultra Slim Laptop 14.1인치 (16GB · 2TB SSD) — $187.88
+
+![Ultra Slim 14.1인치 노트북 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca278902ea74e3d8ac62e8fa20eaa72m.jpg)
+
+판매 제목에 **New Ultra Slim Laptop 14.1", 16GB RAM, 2TB SSD, Intel 4405U, 1920×1080, Windows 11 Pro**라고 적힌 리스팅입니다. 표시 가격은 $187.88, 최근 주문 수 731건, 평점 96.7%로 조회됐습니다.
+
+**장점:** 4종 중 가격이 가장 낮으면서 16GB·2TB를 표기합니다. 주문 수가 비교적 많은 편입니다.
+
+**한계:** 4405U 기반으로 표기돼 있어 고성능 작업에는 맞지 않습니다. 할인율은 0%로 표시됐습니다.
+
+**추천 시나리오:** 최저가로 서브 노트북 한 대를 추가하려는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3Mz77GZ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Ultra Slim 14.1 현재 가격 보기 →</strong></a></p>
+
+### 3. Core i9-9900 14.1인치 (32GB · 2TB) — $241.90
+
+![Core i9-9900 14.1인치 노트북 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6dc48775e4a94579ad0f31148b1c163eP.jpg)
+
+판매 제목에 **New 14.1' Laptop, Intel Core i9-9900, 32GB, 2TB, Windows 11 Pro, 1920×1080**이라고 적힌 리스팅입니다. 표시 가격은 $241.90, 최근 주문 수 125건, 평점 94.9%입니다.
+
+**장점:** 32GB RAM과 2TB SSD를 표기한 구성입니다. 제목상 CPU 등급도 가장 높습니다.
+
+**한계:** 판매 제목만으로는 실제 성능과 발열·배터리를 판단하기 어렵고, 해외 배송·인증·보증을 직접 확인해야 합니다.
+
+**추천 시나리오:** 표기 용량이 큰 저가 구성을 비교 후보로만 보고, 후기와 정책을 확인한 뒤 결정하려는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c33EWW85" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Core i9-9900 14.1 현재 가격 보기 →</strong></a></p>
+
+### 4. CHUWI MiniBook X 2in1 (16GB · 512GB) — $630.88
+
+![CHUWI MiniBook X 2in1 태블릿 노트북 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6eb95cc8d97b4e18ae409dd6924cd6208.jpg)
+
+판매 제목에 **CHUWI MiniBook X, 2in1, Intel Core U300, 16GB, 512GB SSD, 10.51인치 2K, WiFi6, Windows 11**이라고 적힌 리스팅입니다. 표시 가격은 $630.88, 최근 주문 수 28건, 평점 93.8%입니다.
+
+**장점:** 10.5인치 2K 화면의 2in1 휴대용 모델입니다. 태블릿처럼 접어 들고 다니기 좋은 크기입니다.
+
+**한계:** 화면이 작아 장시간 문서 작업에는 불편할 수 있고, 주문 수가 적어 실제 사용 후기가 충분하지 않습니다. 가격도 저가형과는 거리가 있습니다.
+
+**추천 시나리오:** 메인 노트북이 따로 있고, 들고 다니는 보조 2in1을 찾는 경우.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3q7jCTj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 CHUWI MiniBook X 현재 가격 보기 →</strong></a></p>
+
+## 시나리오별 승자: 수업·기숙사·공대·최저가에서 누가 유리한가
+
+**문서·인강·과제 중심 학생:** 삼성 Plus2 NT551XDA 중고(589,000원) 또는 삼성 노트북 플러스2(815,000원). 16GB RAM과 15.6형 FHD 화면이 기본기를 갖췄습니다.
+
+**휴대성이 중요한 학생:** HP 프로북 440 G6(468,000원)과 델 래티튜드 7490(359,000원)이 14인치입니다. 다만 프로북은 웹캠 없음 표기를 확인해야 합니다.
+
+**중고를 피하고 오래 쓰려는 학생:** 레노버 V15 G5 IRL(949,000원)이 13세대 i5 신품이라는 점에서 가장 앞섭니다. RAM·SSD 옵션을 반드시 확인하세요.
+
+**최저 예산:** 델 래티튜드 7490(359,000원)이 쿠팡 후보 중 가장 낮고, 알리 Ultra Slim 14.1($187.88)은 해외 배송을 감수할 때의 초저가 선택지입니다.
 
 ## 자주 묻는 질문
 
 ### 대학 생활에 RAM은 얼마나 필요할까요?
 
-필기, 웹 조사, 문서 작성에는 8GB가 최소한이고, 2026년에는 16GB가 적정선입니다. 브라우저 탭 수십 개를 열어 두고, 워드 프로세서와 함께 줌을 쓰고, 가벼운 사진·영상 편집을 버벅임 없이 할 수 있습니다. 공대생이라면 16GB는 시작점이고, 32GB로 업그레이드할 수 있는 경로가 있다면 든든한 안전망입니다.
+문서 작성과 웹 조사, 강의 시청이 중심이라도 2026년에는 16GB가 기준선입니다. 브라우저 탭 여러 개와 문서 프로그램, 화상 수업을 함께 띄우면 8GB는 금방 버거워집니다. 이 글의 쿠팡 후보 5종은 모두 판매 제목에 16GB를 표기하거나 16GB 옵션을 제공합니다. 전공 프로그램이나 가상 환경을 돌릴 계획이면 32GB 옵션이 있는지도 확인하세요.
 
-### 250니트 디스플레이로 학생이 쓰기에 충분한가요?
+### 14인치와 15.6인치 중 무엇을 골라야 하나요?
 
-직사광선이 없는 실내에서는 괜찮지만, 밝은 강의실이나 창가에서는 어둡게 느껴질 수 있습니다. 아이디어패드의 300니트 패널은 그런 환경에서 확실히 더 편안합니다. 햇볕이 잘 드는 곳에서 자주 공부한다면, 약간 더 빠른 CPU보다 밝은 디스플레이를 우선하세요.
+가방에 넣고 자주 이동한다면 14인치가 편하고, 책상에서 자료를 나란히 놓고 보는 시간이 길다면 15.6인치가 유리합니다. 다만 판매 제목만으로는 무게를 알 수 없으므로, 무게와 두께는 판매 페이지에서 확인하는 것이 정확합니다.
 
-### 이 노트북들 RAM을 나중에 업그레이드할 수 있나요?
+### 중고 노트북을 사도 괜찮을까요?
 
-에이서 아스파이어 5는 SODIMM 슬롯이 두 개라 16GB를 나중에 32GB로 교체할 수 있습니다. 레노버 아이디어패드 슬림 5는 LPDDR5가 납땜되어 있어 16GB가 최대입니다. 업그레이드 가능성이 중요하다면 구매 전에 해당 모델의 서비스 매뉴얼을 확인하세요.
+예산을 크게 낮출 수 있지만 배터리 상태와 보증 조건을 반드시 확인해야 합니다. 이 글의 삼성 Plus2, HP 프로북 440 G6, 델 래티튜드 7490은 판매 제목에 중고 또는 8세대·11세대 매물임이 드러나 있습니다. 판매자 보증 기간과 초기 불량 반품 절차를 읽어 보세요.
 
-### 하루 종일 수업에 배터리가 얼마나 가야 하나요?
+### 알리익스프레스 노트북은 믿고 사도 될까요?
 
-실사용 기준 최소 8시간을 목표로 하세요. 두 노트북 모두 10–11시간을 주장하지만, 실제 배터리 수명은 화면 밝기, 와이파이, 앱에 따라 다릅니다. 아이디어패드의 더 큰 배터리와 효율 코어가 실제 지속력에서 약간 우위를 보이는 편입니다. 긴 하루를 대비해 작은 USB-C 충전기를 챙기는 것도 좋습니다.
+표시 가격은 낮지만 해외 배송 기간, 전원 플러그, 국내 AS, 반품 비용을 따로 확인해야 합니다. 판매 제목에 적힌 CPU·RAM·SSD 수치만으로 실제 성능을 판단하기는 어려우므로, 후기 수와 평점을 보고 보조 선택지로만 검토하는 편이 안전합니다.
 
-### 전용 그래픽 카드에 추가 비용을 지불해야 하나요?
+### 화면 밝기와 배터리 시간은 어디서 확인하나요?
 
-대부분의 학생에게는 아닙니다. 내장 그래픽(라이젠 5의 라데온이나 인텔 아이리스 Xe)으로 영상 재생, 가벼운 사진 편집, 캐주얼 게임이 가능합니다. 3D 렌더링이나 CAD가 필요한 창의·공학 전공이 아니라면, 보통 $200–$300 더 비싸고 배터리 수명이 줄어드는 외장 GPU 달린 예산 노트북을 고려할 필요가 없습니다.
+쿠팡 판매 제목에는 밝기(니트)나 배터리 시간이 드물게 적혀 있습니다. 이 글에서 다루지 않은 수치는 판매 페이지의 상세 표와 제조사 사양을 직접 확인하세요.
+
+## 이런 분께 추천 / 이런 분은 패스
+
+**이런 분께 추천:** 16GB RAM을 기준으로 40만~90만 원대에서 문서·인강·과제용 노트북을 찾고, 중고와 신품의 차이를 비교해 고르고 싶은 학생.
+
+**이런 분은 패스:** 영상 편집·3D·고사양 게임처럼 전용 그래픽과 고성능 CPU가 필요한 작업이 주 목적이라면 이 글의 예산형 목록으로는 부족합니다. 화상 수업이 많고 웹캠이 필수라면 웹캠 없음 표기 제품은 피하세요. 임대·해외 직구를 꺼린다면 알리 노트북도 패스하는 편이 낫습니다.
 
 ## 관련 가이드
 
-- [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
-- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
-- [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
-## 이런 분께 추천
-
-실제 사용 조건이 본문 시나리오와 맞는 독자에게 우선 권합니다.
-
-## 이런 분은 패스
-
-서비스 센터 접근, 케이블/포트 호환, 설치 전력, 무게·휴대성 중 하나라도 막히면 패스하세요.
+- [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — 예산형 학생 노트북을 고르는 기준을 정리한 구매 가이드입니다.
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 노트북과 함께 책상에 둘 모니터 선택 기준입니다.
+- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무·게임·겸용 모니터를 시나리오별로 비교합니다.
+- [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 예산 스마트폰 선택 기준입니다.
+- [독서·영상·필기 보급형 태블릿, 시나리오별로 고르는 법](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 필기가 목적이라면 태블릿 대안도 비교해 보세요.
 
 ## 최종 평가
 
-가장 다양한 학생에게 하나를 고르라면, **에이서 아스파이어 5**가 업그레이드 가능한 RAM과 더 낮은 가격 덕분에 아이디어패드를 약간 앞섭니다. 250니트 디스플레이는 절충점이지만, 나중에 32GB RAM을 추가할 수 있다는 점이 특히 공대생에게 더 나은 3년 투자가 됩니다. **레노버 아이디어패드 슬림 5**는 화면 밝기, 휴대성, 하루 종일 배터리를 개조보다 중시하고 16GB로 충분하다고 확신하는 학생에게 더 나은 선택입니다.
-
-**에이서를 건너뛰어야 할 사람:** 공부 시간 대부분을 밝고 햇볕이 드는 곳에서 보내고 충전기 들고 다니기를 싫어한다면, 어두운 디스플레이와 작은 배터리가 답답할 것입니다.
-
-**레노버를 건너뛰어야 할 사람:** 컴퓨터공학이나 공학 프로그램에 진학할 예정이고 16GB 이상의 RAM이 필요할 것 같다면, 납땜 메모리 때문에 더 일찍 새 노트북을 사야 할 것입니다.
-
-어느 쪽이든 예산을 정하고, 반품 정책을 확인하고, 3년 사고 보호 플랜을 고려하세요. 더 많은 예산 컴퓨팅 옵션은 2026년 예산 모니터 구매 가이드와 2026년 예산 기계식 키보드 가이드를 참고하세요.
-
-**분석 요약:** 최고의 예산 노트북은 종이 사양상 CPU가 가장 빠른 제품이 아니라, 전공, 학습 환경, 나중에 케이스를 열 의향에 맞는 제품입니다. 구매 전 제조사 사이트에서 사양을 교차 검증하고, RAM 업그레이드 가능성이 작은 클럭 속도 차이보다 더 중요하다는 점을 기억하세요.
-
-지금 사기 / 기다리기 / 건너뛰기: 본문 스펙과 사용 시나리오를 기준으로 판단하세요.
-
-## 실무에서 확인할 점
-
-공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.
-
-## 주의·한계: 공개 리스팅이 증명하지 않는 것
-
-가격·번들 SKU·펌웨어는 수시로 바뀝니다. Limits listed on the official page still own the decision.
-
-## 제조사·규제 기관 페이지
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| 확인 항목 | 어디서 검증 | 왜 필요한가 |
+| 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| 표기 스펙 | 제조사 데이터시트 | 이 글의 숫자는 실시간 호가가 아님 |
-| 호환·인증 | 같은 공식 문서 | 마케팅 페이지는 제약을 생략함 |
+| 삼성 Plus2 NT551XDA 중고 (589,000원) | 16GB·15.6형을 적은 예산으로 원한다 | 신품·장기 보증이 꼭 필요하다 |
+| HP 프로북 440 G6 (468,000원) | 14인치 휴대성과 512GB 저장이 필요하다 | 화상 수업이 많아 웹캠이 필수다 |
+| 델 래티튜드 7490 (359,000원) | 최저 예산으로 문서·인강만 본다 | 고성능 작업이나 긴 배터리를 원한다 |
+| 레노버 V15 G5 IRL (949,000원) | 신품으로 4년 이상 쓰려 한다 | 60만 원 이하 예산이다 |
+| 삼성 노트북 플러스2 (815,000원) | 한정 32GB·1TB 업그레이드를 노린다 | 재고·조건이 이미 끝났다 |
+| 알리 Ultra Slim 14.1 ($187.88) | 해외 배송을 감수하고 최저가만 본다 | 국내 AS와 빠른 배송이 필요하다 |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+예산형 노트북은 CPU 이름보다 **16GB RAM, 저장 용량, 매물 상태(중고·신품)** 세 가지가 체감을 가릅니다. 쿠팡 후보 중에서는 16GB를 표기한 삼성 Plus2 중고(589,000원)와 HP 프로북 440 G6(468,000원)이 가격과 사양의 균형이 좋고, 신품으로 오래 쓰려면 레노버 V15 G5 IRL(949,000원)을 봅니다. 알리 4종은 가격이 낮은 대신 배송·보증을 감수하는 보조 선택지로 두는 편이 현실적입니다.

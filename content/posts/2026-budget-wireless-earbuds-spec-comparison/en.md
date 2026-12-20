@@ -1,109 +1,237 @@
 ---
-title: >-
-  Budget Wireless Earbuds: Battery, Codec, and ANC Specs Compared Across Three
-  Models
-description: >-
-  We compare real battery, codec, and ANC data across Soundcore, EarFun, and
-  Samsung budget earbuds to show where the money actually goes.
+title: 'Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models'
+description: 'Budget wireless earbuds from EarFun, Soundcore, QCY and Baseus compared on battery, codec, ANC and price with Coupang and AliExpress picks.'
 date: '2026-09-07'
 tags:
   - wireless earbuds
   - budget earbuds
   - ANC earbuds
   - codec comparison
-  - audio buying guide
+  - LDAC
 draft: false
-automationBuffer: true
+noindex: false
 contentProfile: buying-guide
 topicId: wireless-earbuds
 topicCluster: audio
 writingProvider: deepseek
-liveData: true
-coverImage: >-
-  /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
-coverImageAlt: wireless earbuds on a desk
-coverImageAltKo: 책상 위의 무선 이어폰
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels
+liveData: false
+updatedAt: '2026-12-20T15:30:00.000Z'
+coverImage: /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
+coverImageAlt: 'wireless earbuds on a desk'
+coverImageAltKo: '책상 위의 무선 이어폰'
+coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels'
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:45.261Z'
 publishedAt: '2026-09-07T05:33:56.614Z'
-noindex: false
+automationBuffer: true
 ---
-> **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
-## Start with the limit that actually bites: budget, room, and noise
-Many budget earbuds look identical on an online listing: a compact case, a small battery number, a vague 'noise reduction' badge. But the first useful filter is blunt: how much are you willing to lose, how noisy is the room you actually use them in, and how long do you need them before the case needs a charger? For under $100, you will not get flagship-tier ANC, and that is fine. You should be checking which sacrifices affect your daily pattern. A bus commuter needs stronger low-frequency attenuation. A desk worker needs comfort and multipoint. A runner needs a stable fit and an IP rating, not just codec marketing.
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on battery, codec, ANC claims and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
-## The trade-offs that actually change the bill
-Codec support is the most misunderstood spec. SBC and AAC are everywhere; LDAC and Samsung SSC improve streaming detail on supporting phones but also cost battery. A high-bitrate LDAC session can cut runtime by roughly one to two hours versus SBC/AAC in the same buds. ANC depth also trades against battery and comfort: deeper cancellation often means a sealed nozzle, larger case, and pressure that some ears hate. Then there is the boring stuff—microphone placement, app EQ, and ear tip sizes—which often matters more day-to-day than a 3 dB ANC spec. The comparison below focuses on cross-checked public manufacturer numbers and widely reported open-review patterns, not lab measurements we did not run.
+## Budget wireless earbuds: battery, codec and ANC specs across five models
 
-## Three retail models that fit those limits
-**Anker Soundcore Space A40**
-Listed around $99.99 (`{{krw:99.99}}`), this is the pick when multipoint, wireless charging, and LDAC matter more than maximum ANC. Soundcore publishes up to 10 hours with ANC off and 50 hours with the case; open reviews generally report slightly lower under LDAC. You get a compact case, IPX4, and a very flexible app EQ. The main weakness is microphone quality in wind, which can make outdoor calls frustrating. **Recommended pick:** for Android users who want LDAC without spending over $100.
+Budget wireless earbuds look alike in online listings: a small case, short battery figures and a vague "noise cancelling" badge. Once you buy them, differences in battery endurance, ANC depth and call quality show up. This guide compares five wireless earbuds found on Coupang on 20 December 2026 with four found on AliExpress the same day, based on listing-title claims. Figures the titles do not state are left for the product page rather than invented.
 
-**EarFun Air Pro 4**
-Listed around $89.99 (`{{krw:89.99}}`), the Air Pro 4 covers hybrid ANC, LDAC, Bluetooth 5.4, and multipoint. EarFun claims up to 11 hours per charge and 52 hours total; real-use numbers typically land around 8–9 hours with LDAC and ANC on. It is the strongest value for people who switch between a laptop and phone often. **Editorial read:** the spec sheet is unusually complete for the price; the trade-off is less brand-known app polish and a slightly larger stem design.
+1. **Read codecs together with your phone.** iPhone connects over AAC; Android can also use LDAC, which draws more battery.
+2. **Look for stated ANC depth.** Models that list 46dB or 50dB differ from ones that do not state a figure.
+3. **Separate case-total battery from bud-only battery.** A case total is not continuous playback time.
+4. **Check fit and water resistance.** Look for IPX5 or IP55 in the title and for the ear-tip style.
 
-**Samsung Galaxy Buds FE**
-Listed around $99.99 (`{{krw:99.99}}`), Samsung's entry ANC earbuds use SSC for best quality on Galaxy phones, falling back to AAC/SBC elsewhere. Samsung rates battery at up to 8.5 hours with ANC off and about 6 hours with ANC on; case total is roughly 21–30 hours depending on codec. Wingtips make it the most stable for exercise and long walks. **A limitation listed in official docs:** iPhone users lose SSC and most of the codec advantage, so they are paying a Samsung tax for a standard AAC earbud.
+## The trade-offs that change what you spend
 
-| Model | Listed price | Battery (earbuds / case) | Codec | ANC | Evidence and note |
-|---|---|---|---|---|---|
-| Anker Soundcore Space A40 | $99.99 (`{{krw:99.99}}`) | Up to 10h / 50h | SBC, AAC, LDAC | Active, adaptive | Public spec lists multipoint and wireless charging; open reviews note LDAC reduces runtime. |
-| Ear Fun Air Pro 4 | $89.99 (`{{krw:89.99}}`) | Up to 11h / 52h | SBC, AAC, LDAC | Hybrid ANC | Public spec includes Bluetooth 5.4, multipoint, IPX5; open reviews say stem mic handles indoor calls well but not strong wind. |
-| Samsung Galaxy Buds FE | $99.99 (`{{krw:99.99}}`) | Up to 8.5h / 21–30h | SBC, AAC, SSC | Active | Public spec lists wingtips and 3-mic system; Galaxy phones get SSC but iPhones drop to AAC. |
+Codec support is the most misunderstood spec. SBC and AAC work on nearly every device; LDAC offers high-resolution transfer on Android and cannot be used on iPhone. Some Coupang picks here do not list a codec at all, while the AliExpress QCY MeloBuds Pro and MeloBuds N70 list LDAC.
 
-## Three-year cost, not launch-day MSRP
-The $10 difference between these three disappears fast when you consider accessories and wear. Replaceable ear tips matter if you use them daily; all three support standard tips, but Samsung's wingtip design may require official replacements if you lose one. Battery degradation after two to three years also changes the math: a case that starts at 50 hours may be closer to 40 hours by year two, so buying a slightly larger initial battery is a form of future-proofing. Over three years, the EarFun Air Pro 4 has the lowest total expected cost because of its lower entry price and commonly available third-party tips; the Soundcore Space A40 offsets cost with longer case capacity but may need a new case sooner if wireless charging pads wear. The Buds FE carry the highest replacement friction for non-Samsung ecosystems. **Analysis takeaway:** total three-year cost is mostly initial price plus one set of tips and one possible case, so the $10 gap is real but not dominant. **Total cost of ownership (3-year):** the gap between these three is less than one replacement case, so codec and ecosystem fit should decide the purchase.
+ANC trades against battery and comfort. Deeper isolation tends to bring sealed nozzles and pressure, and ANC reduces battery time. Battery figures in titles are often measured with ANC off, so check the ANC-on figure on the product page.
 
-1. **Capacity and power** — match real use and the outlet/circuit you actually have.
-2. **Upkeep cost** — price filters, descaling, and parts over three years.
-3. **Install and service** — check footprint, plumbing, and a reachable service center before you buy.
+## Model comparison table (checked 20 December 2026)
+
+| Product | Price | Key claims in title | Codec claim | Check first |
+| --- | --- | --- | --- | --- |
+| EarFun Air Pro 4 (TW600) | ₩79,000 | Active noise cancelling (ANC), 52 hours, water resistant | Check product page | ANC-on battery hours |
+| Soundcore Liberty 5 (A3957) | ₩99,900 | Noise cancelling | Check product page | Codec and battery |
+| Soundcore Liberty 4 Pro (A3954) | ₩125,900 | Noise cancelling | Check product page | Difference from Liberty 5 |
+| QCY-T13 APP | ₩22,440 | 8-hour battery | Check product page | Whether it has ANC |
+| Britz MUSEPOP3 | ₩24,900 | Active noise cancelling | Check product page | Detailed specs |
+| AliExpress QCY MeloBuds Pro | $31.35 | 46dB hybrid ANC, LDAC, 34H, 6 mics | Hi-Res, LDAC | Shipping and warranty |
+| AliExpress QCY T13 ANC | $18.28 | Active ANC, 4 mics, 30H, IPX5 | Check product page | Shipping |
+| AliExpress Baseus EP10 Pro | $26.79 | 50dB ANC, LDAC, 6 mics, IP55 | Hi-Res, LDAC | Real ANC feel |
+| AliExpress QCY MeloBuds N70 | $44.56 | Adaptive ANC, LDAC, wireless charging, 50H, IPX5 | Hi-Res, LDAC | Wireless charging and reviews |
+
+## Five wireless earbuds found on Coupang (checked 20 December 2026)
+
+### 1. EarFun Air Pro 4 wireless earbuds (TW600) — ₩79,000
+
+![EarFun Air Pro 4 wireless earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/fSdY3L9DqdROSbehfQI09pVL0w_XDFsrlELmROKI3OxQ9d3u7gwhlrRSgIMbDRvPKdvUxMH_GPDzqHH8GBWkstaWg7kTeAgZchCCqc1mrvRfrY_c5nByuLvC_x2NxuvVA5CRV-rN_SdjMGk1Hsq3KgfEzR64wPmwN1AQr3ab7ByRtwybRkt49XbQlTEqRj3n-HvrN8GxtGgogQT0f258v_oCJuEe2YjceB9eVuAKPD-2jC9zPpPye5T-2z3XjGflj6Hr0mvXecJDuMOnnY0VOSgZtpKc9XUyqZpoafjLDWeEf-5WNYirrrFLfPeY0YghnhLGxdqgeT57BNYeby0yGWqSzaghlQDda0qlhWk9njQLaUhAmeF21CAqvG70mcMGx7iEzolQ43WgpFKCQFTneW1OWsQDXr0vdz1TOd1wu6xpn7PPMzBBZjiuFl6BAzDjACGad25V_zLKK1qvggJkdYWe6A7ThvcJK-JQnAZAbK4BWdmyWgvabct9SDEtgRjQFt33jS2DK31wxAZIZKsLmA==)
+
+The listing reads **EarFun Air Pro 4 wireless Bluetooth earbuds, TW600, Black, 52 hours, active noise cancelling (ANC), water resistant**. The checked price is ₩79,000 with Rocket Delivery.
+
+**Strengths:** Lists active noise cancelling, a 52-hour battery and water resistance in the mid-₩70,000 range.
+
+**Limits:** Codec and ANC-on battery figures are not in the title; check the product page.
+
+**Best for:** ANC and long battery under ₩80,000.
+
+<p><a href="https://link.coupang.com/a/jDBbbZcY7U" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the EarFun Air Pro 4 on Coupang →</strong></a></p>
+
+### 2. Anker Soundcore Liberty 5 (A3957) — ₩99,900
+
+![Anker Soundcore Liberty 5 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/AUjrOvD_oHRaR2HUAbo7jVK2p6N_KrrPQJFwZNvXPN4Y6ZEaCQg2pn4x0upHqYqv7LHABvWO49FDyqM_rOSiS2Lf315mxTrpIlcd0aHEmsLvgNAZ2eiA1I50AZN8PKfUdCw97S-qnkPpHkHmaHW52BFBbjdxprvMtyJiCnlYTHsiypj0rdGRVXAUux6OESb0t_cKZqxut_WzP3l-uJ4c28dbcm2ddeXex7a8_erOtDdgikxgm95e_B74vPnAxcoCOc2M_4qk6lHpR374uS-bTMCF8htKFEILm4lDk6h6uThWgyP7Ik4G-IdIt2Y9V7hda0zX9h5igPzGf9lXUn4p6yGdAk3VgjOdI1ryOcGE3RukLO--digRYaEpPZW3JGnxU-dc0nFkjR9FkfiRLnYK6EklnAHXyHm_ZRUMmDC17vo2fd_56TkHGkWKGj46rtVv_1kCdrB1UxPQdqVG85AzTg2qVsCuH3QumioaSOQt0KFiw5q_Sk7jwXG3t3-fmVXJ-lakRnsWIDA1vmzHgMehhSGaXt1YcjaccA==)
+
+The listing reads **Anker Soundcore Liberty 5 noise-cancelling Bluetooth earbuds, black, A3957**. The checked price is ₩99,900.
+
+**Strengths:** A Soundcore Liberty-line noise-cancelling model under ₩100,000.
+
+**Limits:** No codec, battery or water resistance figures in the title; check the product page.
+
+**Best for:** the Soundcore Liberty line around ₩100,000.
+
+<p><a href="https://link.coupang.com/a/jDBbb4Mmyq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Soundcore Liberty 5 on Coupang →</strong></a></p>
+
+### 3. Anker Soundcore Liberty 4 Pro (A3954) — ₩125,900
+
+![Anker Soundcore Liberty 4 Pro (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/iJjOP31oZqHJ-MMtiGKoVTUVYQ2LbDJZSDEUIplj4LniPgMWww-4-riAfdJxwj0imVTRLadapM0z_whsT4JCwGkxsMthLV4Beb2CCgBZ5kiVpMxGAFsINKQmqEfNnCR6Xpb2j7aLNMRAHWOlKCZz3RU4OYnScUaYgVDgPPmIbpxylpCcAuzbddmN2rtMpm7C3RMvpbIBKbjPudKTmDZRxq5FADpyKVkWBw48LnFpxDK6GNk1fqHfTnXCaxBKV0YkyQWQOffbE_iCbP2-iCIR0c0ZtuV5UDwcqTOfvUICTKgv1-ekXIRImJmQ8tmtM2Hhddb1qKQDAHXV9_lcq1bWhVH6AP_HA9h0Ivi3VA4VgumdMsTArURjkdBcxIZyS3AHVqd4Z88eWmak6Nq4EE8qjI-WTDCkPCyoxbsIzhvrfGJf89ls2-GG2dfB-zqAkH6n-pBilzHjzCkBL8Ynuv3pyfrwVhIVEr5inTKhy2Gsy9E3Bq-upg68jYPQNgMO09NyoqKl0uW1eGN2X8JzT_CCxt9hPa-jIZ8ysA==)
+
+The listing reads **Anker Soundcore Liberty 4 Pro noise-cancelling Bluetooth earbuds, black, A3954**. The checked price is ₩125,900.
+
+**Strengths:** The upper Liberty 4 Pro line with noise cancelling.
+
+**Limits:** The priciest Coupang pick here; compare its features against the Liberty 5 (₩99,900) on the product page.
+
+**Best for:** buyers who specifically want the Liberty 4 Pro with a budget around ₩120,000.
+
+<p><a href="https://link.coupang.com/a/jDBbb76orQ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Soundcore Liberty 4 Pro on Coupang →</strong></a></p>
+
+### 4. QCY Bluetooth earbuds (QCY-T13 APP) — ₩22,440
+
+![QCY-T13 APP wireless earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/G5UWldb6JfgO6SKEG_GTuyPE4YDkORZu2hnu7E1N6qrKirDvTuG8udSCynfl5yillWGRCi-R1kAoRq_UDuSrGEyNp0_EwdtXUpRUFdk7bwKctN1TN4oaDzeidkRtE8G1Ds4JYwqrhrZ8qEHf5aT0d4R50N1lqBZInaKg-YXUXwYnY1h6FPC_V5d-HPlmUbEot756aahdnp0x2pdtsmE_PQb2kAqqvbvUJEhVlYoTMPV0hgHrkAgfMbekwTTnFb6tsQ9E1dr86Z8K1pmcitJpoiGtarUyAs0DNHWEo7Hsd1OxjhVdyf7ys2LbqT_pk_I93gYMV5VD3ikETf4UWCZq14dyy_RVO8MpQ0fIYXkyG_0qkN8wbjbDhP7xiNl9-RIhVDOE8DCI1cdcJJs1sGJxoCyBpDTytdOUwKoJjnm6_QY7Vl7FJkcMem_c1QZKaxPuuzeFBMNO4pcuf-pUcTq20BawA7HckEXhIczr7aPFojioX-mKL64lbRF8ZkGkNgyonUnOkGgwAU6Z82tGgP5_f7aJ)
+
+The listing reads **QCY Bluetooth earbuds, QCY-T13 APP, black, 8 hours**. The checked price is ₩22,440 with Rocket Delivery.
+
+**Strengths:** The lowest-priced Coupang pick here, in the low-₩20,000 range, from QCY, a brand known for wireless earbuds.
+
+**Limits:** No ANC claim in the title, and the 8 hours looks like bud-only battery.
+
+**Best for:** starting with wireless earbuds at the lowest price.
+
+<p><a href="https://link.coupang.com/a/jDBbca1xpQ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY-T13 APP on Coupang →</strong></a></p>
+
+### 5. Britz wireless active noise cancelling earbuds (MUSEPOP3) — ₩24,900
+
+![Britz MUSEPOP3 ANC earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ZPcA2gU-8wLDY1wLZKH7GnpRIGh0m9A8o99r5DqBv7d3KxlnEoBo8s0BIPxxIZ6iJo5CJy9GxTSemBaQS4QOl42gmOQuQ5J5ZuCnULfIcQFlctNWoKeW_V4iHr9n_e02mD1GTfM7x78FkNaEDf6wGMsLQEmrvkzlpaLZry-0aj0SEOgG6RUlcGREx_KOvCHfv-zTi5J6ZUSQGs6aQEcDzOWRyJuDAsF1C7no5LTE7d6ewv9BncYJHEZ7WXMC71FPyj88qSLHdgQTbZLRKfZpKk7_6CgTUTCzhuomNhw7Z_wcKcs-FabqTrqmTcWww4FqxenlMmg8wv9udq3OPxCPgQY3_e-t0eAwkAbjL2t3aSpGV38JI9fycu7hX92N77NuJxPPxvLPVIhdbnxxGo7wDsS9TeMufYQY8B_MXdaBRT7q4yRb5UwaQYX-e2UkW6Ci_QrheFn1Q3b6RpRfhhnV8CIPH_qeLuGfNgFNQIl8xUfOs_1BTwpyCbtw1yY5QQoHDWb4bSbPfDFQC2XYpTWapkYO8g==)
+
+The listing reads **Britz wireless active noise cancelling Bluetooth earbuds, black, MUSEPOP3**. The checked price is ₩24,900 with Rocket Delivery.
+
+**Strengths:** A Korean-brand earbud listing active noise cancelling in the mid-₩20,000 range.
+
+**Limits:** ANC depth and battery figures are not in the title; check the product page.
+
+**Best for:** an ANC earbud entry around ₩25,000.
+
+<p><a href="https://link.coupang.com/a/jDBbcelzjh" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Britz MUSEPOP3 on Coupang →</strong></a></p>
+
+## Four wireless earbuds found on AliExpress (checked 20 December 2026)
+
+On AliExpress, **QCY and Baseus ANC earbuds** come up with dB and codec claims in the title. Prices are in US dollars; check overseas shipping and warranty before ordering.
+
+### 1. QCY MeloBuds Pro ANC (46dB, LDAC) — $31.35
+
+![QCY MeloBuds Pro ANC earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf3383a35bac041acad10e4c903fa6804V.jpg)
+
+The listing reads **QCY MeloBuds Pro ANC, Bluetooth 5.3, 46dB Hybrid ANC, Hi-Res, LDAC, 6 Mic, 34H**. It showed $31.35, 9,386 recent orders and a 96.3% rating.
+
+**Strengths:** Lists 46dB hybrid ANC, LDAC, six microphones and 34 hours, with 9,386 recent orders.
+
+**Limits:** A global version with no local warranty, and LDAC works only on Android.
+
+**Best for:** LDAC and ANC together in the low-$30s.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4Eajv0v" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY MeloBuds Pro on AliExpress →</strong></a></p>
+
+### 2. QCY T13 ANC (30 hours, IPX5) — $18.28
+
+![QCY T13 ANC earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5fdfcad8a1a24f919f7734a805f46c84l.jpg)
+
+The listing reads **QCY T13 ANC, Bluetooth 5.3, 4 Mics ENC, 30H Playtime, IPX5**. It showed $18.28 (52% off $38.09), 5,319 recent orders and a 99.1% rating.
+
+**Strengths:** Lists active ANC, IPX5 and 30 hours, with a 99.1% rating at $18.28.
+
+**Limits:** No codec in the title; check overseas shipping and warranty.
+
+**Best for:** ANC earbuds around $18.
+
+<p><a href="https://s.click.aliexpress.com/e/_c30wfbqN" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY T13 ANC on AliExpress →</strong></a></p>
+
+### 3. Baseus EP10 Pro ANC (50dB, LDAC, IP55) — $26.79
+
+![Baseus EP10 Pro ANC earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa21551e144154e10bccedd360936647fp.jpg)
+
+The listing reads **Baseus EP10 Pro ANC, Bluetooth 6.0, 50dB Realtime Adaptive, 6 Mic, Hi-Res, LDAC, IP55**. It showed $26.79, 11,588 recent orders and a 96.6% rating.
+
+**Strengths:** Lists 50dB adaptive ANC, LDAC, six microphones and IP55, with the highest recent order count among the AliExpress picks (11,588).
+
+**Limits:** A dB claim is a peak figure, so read reviews for the real feel.
+
+**Best for:** high ANC and order-count figures in the high-$20s.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4dhYcyN" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Baseus EP10 Pro on AliExpress →</strong></a></p>
+
+### 4. QCY MeloBuds N70 (adaptive ANC, LDAC, wireless charging) — $44.56
+
+![QCY MeloBuds N70 earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S3b48a73adbf5451a8bf88e81333c1564q.jpg)
+
+The listing reads **QCY MeloBuds N70 Adaptive ANC, Bluetooth 6.0, LDAC, Hi-Res, 6 Mics, Wireless Charging, 50Hrs, IPX5**. It showed $44.56, 5,983 recent orders and a 95.4% rating.
+
+**Strengths:** Lists adaptive ANC, LDAC, wireless charging, 50-hour battery and IPX5.
+
+**Limits:** The priciest AliExpress pick here; check local warranty.
+
+**Best for:** wireless charging and long battery together.
+
+<p><a href="https://s.click.aliexpress.com/e/_c4kPEJM1" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY MeloBuds N70 on AliExpress →</strong></a></p>
 
 ## FAQ
-### Do I need LDAC if I mostly stream from YouTube or Spotify?
-No, because those services use lossy streams that sit within AAC/SBC territory on most phones. LDAC helps with local high-resolution files or lossless services like Apple Music or Tidal on Android. If your phone is an iPhone, LDAC is irrelevant from the start.
 
-### Which budget earbud has the strongest ANC for a bus commute?
-On paper, the EarFun Air Pro 4 has the most aggressive hybrid ANC spec for the price, but the Galaxy Buds FE often feels more effective on low rumble because its wingtips give a tighter seal. The Soundcore Space A40 is more about comfort than maximum cancellation, so it is better for a library than a diesel bus.
+### If most of my listening is YouTube or Spotify, do I need LDAC?
 
-### What does the total battery number mean in real life?
-The case total includes recharging from the case, not continuous 50 hours of playback. If a model says 50 hours, you may get about five full top-ups of a 10-hour earbud, minus real-world codec and volume losses. Budget estimates are best treated as 70–80% of published numbers.
+Those services use lossy streams, so LDAC adds little. LDAC matters for high-resolution audio or local files on Android and cannot be used on iPhone at all. For streaming, look at ANC and fit rather than codec.
 
-### Who should skip these budget ANC earbuds?
-Skip if you need premium transparency mode, one-tap voice assistant with always-on mics, or extreme wind-noise isolation for biking; those are still flagship features. Also skip if your daily device is an iPhone and you care about Samsung SSC, because the Buds FE lose that advantage. And if you are very sensitive to in-ear pressure, all three can feel tight; over-ear noise-cancelling headphones may suit you better.
+### Which budget earbuds have the strongest ANC for a bus commute?
 
-## Who should buy
+On title claims, the Baseus EP10 Pro (50dB) and QCY MeloBuds Pro (46dB) quote the highest figures. Since dB is a peak claim, read reviews for the real feel. For Rocket Delivery on Coupang, the EarFun Air Pro 4 (₩79,000) and Britz MUSEPOP3 (₩24,900) list ANC.
 
-Buy this if your real-world use matches the scenarios in this report.
+### What does a total battery figure mean in real life?
 
-## Final Verdict
-**Buy:** the Soundcore Space A40 if you want LDAC, multipoint, and wireless charging on Android. **Buy:** the EarFun Air Pro 4 if you juggle two devices and want the most complete spec sheet under $100. **Buy:** the Galaxy Buds FE if you already live in Samsung's ecosystem and want stable fit. **Wait:** if you are on a tight $50 limit, wait for a sale or an older generation discount; the codec gains do not justify staying up a tier. **Skip:** if you expect flagship-level transparency, wind-call quality, or zero pressure; these are still budget earbuds, not mini flagship buds. **Who should skip:** iPhone users who want Samsung SSC, and anyone who needs an always-on voice assistant with low latency across devices.
+A case-total figure includes recharges from the case and is not continuous playback. A 50-hour claim means several recharges of the buds; real time varies with volume and codec.
+
+### Who should avoid these budget ANC earbuds?
+
+If you expect premium ambient modes or wind-proof call quality, budget models will fall short. If you dislike in-ear pressure, open-style earbuds or over-ear headphones may suit better. iPhone users should not pay extra for an LDAC claim.
+
+## Who should buy and who should skip
+
+**Who should buy:** anyone with a ₩20,000–₩120,000 budget who wants ANC wireless earbuds and is willing to compare the ANC, battery and codec claims in listing titles.
+
+**Who should skip:** top-tier ANC and call quality are beyond budget models. If overseas shipping and warranty are a concern, choose Coupang Rocket Delivery over AliExpress. Under ₩40,000, prioritise basics over LDAC.
 
 ## Related guides
 
-- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
-- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-## Spec cross-check: what to verify before you shortlist
+- [Budget wireless earbuds: when LDAC and ANC beat brand names](/en/blog/2026-budget-wireless-earbuds-top5) — another budget earbud comparison.
+- [Wireless earbuds head-to-head](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
+- [Budget ANC headphones: how deep noise cancellation really goes under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC and codec principles explained.
+- [Business-trip and commute ANC headphones: from Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC comparison.
+- [Phones around ₩300,000: chipset tier, update years, and battery](/en/blog/2026-budget-smartphones-under-300) — the phone to pair with the earbuds.
 
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
+## Final verdict
 
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Recommended for | Skip if |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| EarFun Air Pro 4 (₩79,000) | ANC and 52 hours in the ₩70,000 range | You want codec claims stated up front |
+| Soundcore Liberty 5 (₩99,900) | Soundcore ANC under ₩100,000 | You want detailed specs up front |
+| Soundcore Liberty 4 Pro (₩125,900) | Specifically wanting the Liberty 4 Pro | The Liberty 5 is enough |
+| QCY-T13 APP (₩22,440) | Wireless earbud entry in the low ₩20,000s | ANC is a must |
+| Britz MUSEPOP3 (₩24,900) | ANC entry around ₩25,000 | You expect deep ANC |
+| AliExpress QCY MeloBuds Pro ($31.35) | LDAC and 46dB ANC in the low $30s | You need local warranty |
+| AliExpress QCY T13 ANC ($18.28) | ANC and IPX5 under $20 | You want a codec claim |
+| AliExpress Baseus EP10 Pro ($26.79) | 50dB ANC and LDAC claims | Real feel matters most |
+| AliExpress QCY MeloBuds N70 ($44.56) | Wireless charging, 50 hours, LDAC | Your budget is under ₩40,000 |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+Budget wireless earbuds disappoint less when you judge **ANC claims, battery and codec together with your phone**. For local delivery and warranty, pick the EarFun Air Pro 4 (₩79,000) and Soundcore Liberty 5 (₩99,900), with the Britz MUSEPOP3 (₩24,900) and QCY-T13 APP (₩22,440) for the low-₩20,000 entry; for LDAC and high ANC claims, reach for the AliExpress QCY MeloBuds Pro ($31.35) and Baseus EP10 Pro ($26.79).

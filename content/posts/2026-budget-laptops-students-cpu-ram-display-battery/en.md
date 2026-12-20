@@ -1,152 +1,240 @@
 ---
-title: 'Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?'
-description: >-
-  Compare two 2026 student laptops on CPU, RAM upgrade, display brightness, and
-  battery life. Find which one fits your classes, budget, and three-year
-  ownership.
+title: 'Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared'
+description: 'Checked 20 December 2026: five Coupang budget laptops and four AliExpress options compared on CPU, RAM, display and price.'
 date: '2026-08-29'
 tags:
   - budget laptops
   - student laptops
-  - Ryzen 5
-  - Core i5
+  - used laptop
+  - laptop RAM
   - laptop battery
 draft: false
-publishAfter: '2026-08-29'
+noindex: false
 contentProfile: head-to-head
 topicId: laptops
 topicCluster: computing
 writingProvider: deepseek
-liveData: true
-coverImage: >-
-  /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
-coverImageAlt: laptop on a workspace desk
-coverImageAltKo: 책상의 노트북
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels
+liveData: false
+updatedAt: '2026-12-20T15:30:00.000Z'
+coverImage: /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
+coverImageAlt: 'laptop on a workspace desk'
+coverImageAltKo: '책상의 노트북'
+coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels'
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:43.482Z'
 publishedAt: '2026-08-29T02:59:34.854Z'
-noindex: false
 ---
-> **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
-## What This Comparison Settles for Student Buyers
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on CPU, RAM capacity and upgrade room, display and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
-Choosing a budget laptop for college usually comes down to a handful of trade-offs: how much CPU you actually need for note-taking and research, whether you can upgrade RAM later, whether the display is bright enough for a sunlit library, and whether the battery survives a full day of classes. This head-to-head looks at two current 2026 models that sit in the same price band but take different approaches to those four questions.
+## Budget laptops for college: five Coupang picks and four AliExpress options compared
 
-We are comparing the **Acer Aspire 5 (A515-59, Ryzen 5 7530U)** and the **Lenovo IdeaPad Slim 5 (16IRL9, Core i5-1335U)**. Both are widely listed at retail in the $550–$650 range, and both are popular picks in student-focused forums. Our editorial read is based on public spec sheets, listed retail prices, and open reviews — not a hands-on lab test. The full cross-checking methodology lives on our /about page.
+The usual budget-laptop question is "Ryzen 5 or Core i5?" In practice, what really decides whether a laptop carries you through three years of classes is RAM capacity and upgrade room, display size and brightness, and the storage configuration. On 20 December 2026 we pulled five laptops on sale on Coupang and four options found on AliExpress the same day, and split them into a main list and a secondary list. Product notes use only what is written in the listing titles; figures the titles do not state (exact brightness, battery life, weight) are left as items to confirm on the product page rather than invented.
 
-If you are also weighing a Chromebook or a tablet for lighter work, our 2026 budget tablets for reading and video scenario guide covers that alternative aisle.
+1. **16GB RAM is the baseline.** An 8GB machine slows down as soon as tabs and documents pile up. Check the listing title for 16GB first.
+2. **256GB vs 512GB storage.** If you install major software and keep course files locally, 512GB is safer. A 256GB model saves money but assumes an external drive.
+3. **For used or refurbished units, read the warranty first.** Many of the cheap laptops on Coupang are 8th- or 11th-generation used models. Check the seller warranty and the return policy for early faults.
+4. **Read display size and resolution together.** A 14-inch FHD suits commuting; a 15.6-inch FHD is better for side-by-side documents on a desk. Brightness is often missing from titles and needs the product page.
+5. **AliExpress laptops are cheap on paper, but shipping, certification and service are variables.** Judge from reviews and return terms before ordering, not only the title.
 
-## Side-by-Side at a Glance
+## Side-by-side at a glance
 
-| Spec | Acer Aspire 5 (A515-59) | Lenovo IdeaPad Slim 5 (16IRL9) |
-| --- | --- | --- |
-| CPU | AMD Ryzen 5 7530U (6-core/12-thread, Zen 3+) | Intel Core i5-1335U (10-core, 2P+8E) |
-| RAM | 16GB DDR4 (2 slots, upgradeable to 32GB) | 16GB LPDDR5 (soldered, not upgradeable) |
-| Storage | 512GB NVMe SSD (one M.2 slot, extra 2.5" bay) | 512GB NVMe SSD (single M.2 slot) |
-| Display | 15.6" FHD IPS, 250 nits | 16" FHD+ IPS, 300 nits |
-| Battery | 50Wh, claimed up to 10 hours | 56.6Wh, claimed up to 11 hours |
-| Weight | 3.9 lbs (1.77 kg) | 3.7 lbs (1.68 kg) |
-| Ports | 2x USB-A, 1x USB-C, HDMI, Ethernet | 2x USB-A, 1x USB-C, HDMI, SD card |
-| Typical street price | about $599 | about $629 |
+| Product (checked 20 December 2026) | Price | CPU / RAM / storage in listing | Display | Check first |
+| --- | --- | --- | --- | --- |
+| Samsung Plus2 NT551XDA (used) | ₩589,000 | i5-1135G7 · 16GB · 256GB SSD | 15.6" FHD | Used warranty, Windows 11 Pro included |
+| HP ProBook 440 G6 | ₩468,000 | 8th-gen i5 · 16GB · 512GB option | 14" | Listing says no webcam; used |
+| Dell Latitude 7490 (used) | ₩359,000 | i5-8350U · 16GB · 256GB SSD | 14" | 8th-gen CPU, used warranty |
+| Lenovo V15 G5 IRL | ₩949,000 | Core i5 13th-gen | Check product page | New unit; confirm RAM and SSD options |
+| Samsung Notebook Plus2 NT551XDA | ₩815,000 | i5-1135G7 · 16GB · 512GB SSD | 15.6" FHD | Limited free upgrade terms |
+| AliExpress LENO 14.1 (16GB · 2TB) | $223.42 | 4405U · 16GB · 2TB | 1920×1080 | Overseas shipping, certification, returns |
+| AliExpress Ultra Slim 14.1 (16GB · 2TB) | $187.88 | 4405U · 16GB · 2TB | 1920×1080 | Review count, overseas shipping |
+| AliExpress Core i9-9900 14.1 (32GB · 2TB) | $241.90 | i9-9900 · 32GB · 2TB | 1920×1080 | Hard to judge quality from specs alone |
+| AliExpress CHUWI MiniBook X 2-in-1 | $630.88 | Core U300 · 16GB · 512GB | 10.51" 2K | Small 2-in-1 for portability |
 
-Both machines target the same student budget, but the differences in RAM upgradeability and display brightness are meaningful for a three-year ownership plan.
+## 1. Samsung Plus2 NT551XDA i5-1135G7 16GB, used — ₩589,000
 
-## 1. Acer Aspire 5 in Daily Use
+![Samsung Plus2 NT551XDA used laptop (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ZZcYweizSHemCXnPZRwDFo-KsVmQnQNleHeza-yW4_V5cIuSUvMqr-cG2dgHM9kgebJY1xGx4nhgX2ebw7qVVwKGfA_d-SpgqLhBFfAYqzfZwfWmz0pyQvOYE81Ozy2onGpPm8hwuEhkSwASELCpxDHtQlHmFcgbZkoiiJsdjjgUKky5F2CH6o5ezam_EHa38hxRh0hH3wvF5yTboCSr41bwc9w-yM3Idz_dgteb4IbKoA0qGv_7mu4rPy3hPrPzjTlkqMpoQap733lQQTp1Gv1CdQOuv5SibURSnuzF-CXaKz0qsO_nndi20vsvJjG_T1f-DE5Lf9EG4Smw3yR0F9bxGDCiolOtZcN85rk6q0QuF-o5H0eHLnSrgWlZqFq91M2gdXWHZMaMX1DDMRis3-2d0Us-QZ1uyvwzQ8YNo8Rhw4yhVMB1sITgpAQ6K15o-RDGvG1cucpIWLhPnQL6kAEyHpqZVm-ijLPp2x8oAOtPptqyUFYJuyQdS-63kQDb--heBqeUT0qbg9yPxKIJnTYg_lKqyTA=)
 
-The Acer Aspire 5 with the Ryzen 5 7530U is the traditionalist's choice: a roomy 15.6-inch chassis with a full set of ports and, crucially, two SODIMM slots. That means the 16GB of DDR4 can be swapped to 32GB later, which is a real advantage if you start running virtual machines for a computer science course or keep dozens of browser tabs open while writing.
+The listing reads **Samsung Plus2 NT551XDA, i5-1135G7, 16GB, 256GB SSD, Iris Xe, 15.6" FHD, Windows 11 Pro, used laptop**. The price checked on 20 December 2026 is ₩589,000. An 11th-generation i5 with 16GB RAM in a 15.6-inch body handles lecture notes, documents and light photo editing without strain.
 
-In daily use, the Ryzen 5 handles Office, Google Docs, Zoom, and light photo editing without breaking a sweat. The 6-core/12-thread design is efficient for multitasking, and the integrated Radeon graphics can even handle light gaming at low settings, though that is not the focus here. The keyboard is comfortable for long typing sessions, and the Ethernet port is a quiet lifesaver in dorm rooms with flaky Wi-Fi.
+**Strengths:** A 16GB RAM and 11th-gen i5 combination below the price of a new unit, with Windows 11 Pro stated in the title. The 15.6-inch screen is comfortable for two documents side by side.
 
-**Weaknesses:** The display tops out at 250 nits, which is dim under bright fluorescent lights or when you work near a window. The chassis is a bit bulky, and the 50Wh battery is the smaller of the two, so you will likely need to charge once during a long day. The fan can also become audible under sustained load.
+**Limits:** It is a used unit, so check battery condition and the seller's early-fault warranty on the listing. A 256GB SSD fills quickly if your major uses heavy software.
 
-**Editorial read:** If you value future-proofing and repairability over thinness, the Aspire 5 is the more sensible long-term investment. The RAM upgrade path alone can extend its useful life by two years.
+**Best for:** a student who wants to cut cost while mostly writing, watching lectures and doing assignments.
 
-## 2. Lenovo IdeaPad Slim 5 in Daily Use
+<p><a href="https://link.coupang.com/a/jDA8ph1YrY" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung Plus2 NT551XDA on Coupang →</strong></a></p>
 
-The Lenovo IdeaPad Slim 5 with the Core i5-1335U is the polished alternative: a lighter, slimmer 16-inch laptop with a brighter 300-nit display and a slightly larger battery. The 10-core Intel chip (2 performance + 8 efficiency cores) is snappy for bursty tasks like opening apps and switching between tabs, and the LPDDR5 memory is faster than the Acer's DDR4, which helps in memory-heavy workloads.
+## 2. HP ProBook 440 G6, 8th-gen i5, 16GB · 512GB option — ₩468,000
 
-For a student who sits in lecture halls with large windows or studies in a coffee shop with glare, the 300-nit panel is noticeably more legible. The extra 6.6Wh of battery capacity, combined with the efficient efficiency cores, often translates to an extra hour of real-world use — enough to get through a full day of classes without a charger.
+![HP ProBook 440 G6 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Bj3DW78B3dwQ-WIsBmm2Prm72hY9dhg00osR5SJUfmWX75HOPGR6oEWZHOMBmUgNcZcA6N1eZhHkvNJ9pY6ECQrTxMPkytpz5TqZ9xPEHSfIbR4N62q1sMiC7p0H-tY2GHIGxN5TIdTYxflUgr6OecALUWUE-swaoV-IXYddIkuBTEPpz2vLLz5SW08t7fPAzsTsszoEdrAAON2_RGfe4nlQTW16cArjlpbJqgutGl_5cJfs6KgVQPDTjUm0wiuinIecB7Xf4sV8uF0IQZWq8SbyMrTiITOBnsCPuVE5iHZBqnMsWJV3uliZHTXva2DszssJnvsMDbxIFYE_p1vEKJXFMFvBAANcOy5cOdF_CpvnetwM_KcFU7WRFUHslP01a0bhEX_G-G78MsBIhx95PkcX7ssdu6hETx0UolvR4tzRPgtBz2UQfG1W2KStyXWEYmll130Yiv3WxuFZGpIYdJY9u8cbmLdBg54y0s2OyJAUuH_3r9kRrMscS3fAFEnj-UNiD5vqetlQQJE68kiI56sVYHThRNK4iXisYKuK4cm2MaBgublMwJtRrKuXu61rR6-DCH6QN71TBDi_liAU2zATTfgwoMlUbcg6BSZhV_Fpb9PBEBStNy-L6vvPoBt56NzLqXPblw==)
 
-**Weaknesses:** The RAM is soldered, so you cannot upgrade beyond 16GB. That is a hard ceiling if your major requires heavier simulation or data analysis software later. The single M.2 slot also means storage upgrades require replacing the existing drive, and there is no Ethernet port, so you rely on Wi-Fi or a USB adapter.
+The listing reads **HP ProBook 440 G6, 8th-gen i5-8265U, 14-inch, Windows 11 Pro, 16GB, 512GB** as a used unit. The checked price is ₩468,000 for the selected option.
 
-**Editorial read:** The IdeaPad Slim 5 is the better "out of the box" experience for the average liberal arts or business student who values portability and screen quality over tinkering. The soldered RAM is the main reason to pause if you see yourself needing more memory before graduation.
+**Strengths:** At 14 inches it slips into a bag easily, and 16GB with 512GB is comfortable for three years of document work. The 512GB drive leaves real headroom.
 
-## Scenario Winners: Who Takes Each Class? 
+**Limits:** The listing title says **no webcam**, so frequent video classes mean adding an external webcam. The 8th-gen CPU is older and the unit is used.
 
-**Best for computer science and engineering majors:** Acer Aspire 5. The upgradeable RAM and extra 2.5-inch drive bay let you expand to 32GB and add a second SSD for VMs or large datasets, which the IdeaPad cannot match. The Ethernet port is also a plus for stable lab connections.
+**Best for:** a student with few video classes who values portability and storage.
 
-**Best for long library sessions and outdoor study:** Lenovo IdeaPad Slim 5. The 300-nit display and larger battery give it a clear edge in bright environments and all-day endurance. If you never plan to open the case, this is the easier daily companion.
+<p><a href="https://link.coupang.com/a/jDA8pmZ6OG" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the HP ProBook 440 G6 on Coupang →</strong></a></p>
 
-**Best for budget flexibility:** Acer Aspire 5. Its slightly lower street price and upgrade path mean you can buy a cheaper configuration now and add RAM later, spreading the total cost of ownership over three years.
+## 3. Dell Latitude 7490, i5-8350U, 16GB, 256GB, used — ₩359,000
 
-**Best for portability:** Lenovo IdeaPad Slim 5. It is a bit lighter and slimmer, making it easier to carry across campus. The difference is small but noticeable in a backpack.
+![Dell Latitude 7490 used laptop (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/wZLubgF_K9-_SvlkwSyxlk79M45XoF8UPijdgtGw_ExCShhBP4qzcAuDo7jRxzbiRYsUEwd_8k_EFePJIYuV09wp_TxTGDOfve8paFtvKtuGZsjdUVypo9ZjKQXvkqt5MtmsTaadvkhR324cPgPbre0GxQ46_vgShKPF7MFI53YTa_Vaia4OQ5-Lco8kG18XRtt3bJByuTTQinuAhfOn9GdanZQEuPMVTolDBv18Awr0RhyPjqPJH4Yt9D-bzqYKdTSn3hKvmp8WZfKPl5lUu1czFBhbFLhwVg8EaKfN5Nba2T-TlKIZoHgM8Rrju8mYqUx7K2kqjTB4mWjbMfNpUuyIIdItSane454uMBa-AM3kAAQI5NE4HLJfkNQ2t2hTvjy2uGhsvb2WU8DeiiaNduyhBYM4WR7tQiCnQHBRv9wVBJ5lREJLjtcbnYLDHCz0vO1Jt2AtN-Ac08kt7-QHct8schMU3U7_FNa1ghn1p1q8nWhHMf_Gb9unubb4XMAEM0BFgL5SVJyijywHoKjxpqAXUwI4DgwPUTMxn9kvmVpSsXEyIu2QU2LoMWHBocisdHthhrlcRONM3Ag=)
 
-**A limitation listed in official docs:** The Acer's 250-nit display is a genuine weak point for bright rooms, and the IdeaPad's soldered RAM is a permanent limitation. Neither is a dealbreaker for every student, but they are the two issues we would flag in a store demo.
+The listing reads **DELL Latitude 7490, 14-inch, Core i5-8350U, RAM 16GB, 256GB SSD, Windows 11 Pro** as a used unit. At ₩359,000 it is the cheapest Coupang laptop in this roundup.
+
+**Strengths:** A 14-inch business laptop with 16GB RAM and Windows 11 Pro in the mid-300,000 won range. It works as a tight-budget option.
+
+**Limits:** The 8th-gen CPU limits long calculations and video editing; condition and battery wear need checking per unit. A 256GB SSD leaves little room.
+
+**Best for:** the tightest budget, or a second laptop for lectures, documents and web research.
+
+<p><a href="https://link.coupang.com/a/jDA8prmGWq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Dell Latitude 7490 on Coupang →</strong></a></p>
+
+## 4. Lenovo V15 G5 IRL, Core i5 13th-gen — ₩949,000
+
+![Lenovo V15 G5 IRL laptop (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Hid_Q43N4QRdoOKLHm3V_SlEV7N3RrgVgtiXjppAOiYm94smni0WsMbQf6cBCm7MX8wv2mwzA7byd68yDXrHaw4yzxBm8tt3v39-4javcvpbBPwbgJQD1nnIFpC305tT3qbae8w2kV7ee_HTsCNgNiQ9IdjbC5dOTbQRxir_0yE5OkPurGi9byZoJULUAhmncRrg_fKK_9mkvfwIAvktbvauOkjmJyBV2MVdxeBG-6OCFhN08jyfAZD7E6fZQJaIK5Q2k4dKeHk6Y5t1iqY507WpP3n9kOBeohBeC4zuZli1RZpQug54d3xhLyyYQlR9BCCD8OpusiwNC0bgMyHfS5xmCY4NRcPd1frxVAjrR0uRcSOo4QMq0M26zTEmnvZk0-8Z7BJA26xgvP2lrpg37yqloZVU1O6PXwTdDo26bVWeFrs3PgZGywBjmlqaTpR6IaUEz-sdWV-_i2jVRl3Z-rEBoyH6Io3kA0LdXwtMn1u9IS_TQPiZUAmQZLL1Jxkst-vKx7Bx9n3RXm7IJKmLX8UVIYoV1VgYvnekvFFGkUzJ7Sc=)
+
+The listing reads **Lenovo 2025 V15 G5 IRL, Core i5, Intel 13th-gen**. The checked price is ₩949,000. It is the newest-generation CPU among the Coupang picks here.
+
+**Strengths:** A 13th-gen i5 gives more headroom over the years than used 8th- or 11th-gen machines. It is new stock, which is safer for battery and warranty.
+
+**Limits:** At ₩949,000 it is the priciest pick, and the title does not state RAM or SSD size, so confirm the option before ordering. Brightness and weight also belong on the product page.
+
+**Best for:** a student who wants a new machine to keep for four years or more.
+
+<p><a href="https://link.coupang.com/a/jDA8pxZjdQ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Lenovo V15 G5 IRL on Coupang →</strong></a></p>
+
+## 5. Samsung Notebook Plus2 NT551XDA, i5-1135G7, 16GB, 512GB — ₩815,000
+
+![Samsung Notebook Plus2 NT551XDA (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/bqIbybtoh4wQwQ2nblFqySSGSgu_mAWux4OCxkaIjqwc2aTb5wqEUAGTYe7x6CDWQkwjpRWvsJTJ3rpm-A-fsOfT1ZcSJkPBx87c2yWhRt6wW_QP0oSSX5ZubiQI2Z0dp0Jk5Urk8znmEoe-gzUGnLpgp4AlN2pNCcFDItIn86IYB8aKoJ2fnltrmj8vRCVCmgnQgFZEgTvcSOYd0RlswBHbU44nv7DpGJNzyoN3Ro6Wo2IaqOEqGZhJdSKwIyPwGhM3m4emFUowj3L7DCek4HW9ODasHGaskqXq6ZE8_Q2__bMT7HvPzXPAElYuawTSDtg8DT0A9DCA-b0zDQsWYhaO0-uLM8Q6GNAVwqqiGMtPIRLt87PqclQL0Rdb9xtgg8eV3HkJmMyJqJGAbwb1p04Wx8d8HIIn0oKFK0c55PoG1qR61dc4EHyAvqQIdhfi2RujUR84ChCZqTMgreSwQZPYaKviYCaPR6gMlBWbCWfn7Dy01T8Bux8MZYXtQnw9JBJkE4_HmhAVrQvofAyqSdJodDpYfV5uBF-aZ0JftoFjnNs=)
+
+The listing reads **Samsung Notebook Plus2 NT551XDA, i5-1135G7, 16GB, 512GB SSD, Iris Xe, Windows 11 Pro**, with a **limited free upgrade to 32GB RAM and 1TB SSD for 50 units** note. The checked price is ₩815,000.
+
+**Strengths:** A 16GB and 512GB base with a 15.6-inch screen. If the limited upgrade is still available, it becomes a 32GB and 1TB machine.
+
+**Limits:** The free upgrade is limited in quantity, so availability has to be checked. An 11th-gen CPU is mid-tier for a four-year horizon.
+
+**Best for:** a budget new machine for three years or more, if the upgrade stock remains.
+
+<p><a href="https://link.coupang.com/a/jDA8pDjTcO" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung Notebook Plus2 on Coupang →</strong></a></p>
+
+## Four laptops found on AliExpress (checked 20 December 2026)
+
+On AliExpress, searches turn up many **14.1-inch slim laptops listed with 16GB RAM and 2TB SSD** at low prices. Prices are in US dollars; check overseas shipping, plug type and warranty directly.
+
+### 1. LENO 14.1-inch Ultra Slim Laptop (16GB · 2TB SSD) — $223.42
+
+![LENO 14.1-inch slim laptop (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S2a6abfdcac934d17a398c1b2e574c3aeJ.jpg)
+
+The listing reads **LENO 14.1" Ultra Slim Laptop, Windows 11, Intel 4405U, 16GB, 2TB SSD, 1920×1080**. It showed $223.42 (20% off $279.27), 146 recent orders and a 97.7% rating.
+
+**Strengths:** A 16GB RAM and 2TB SSD configuration at a low price, enough capacity for basic office and study work.
+
+**Limits:** The 4405U is an older low-power CPU, so heavy work will be slow; overseas shipping and local service need checking.
+
+**Best for:** a secondary laptop for documents, web and light assignments on a minimum budget.
+
+<p><a href="https://s.click.aliexpress.com/e/_c2w50sPj" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the LENO 14.1 laptop on AliExpress →</strong></a></p>
+
+### 2. Ultra Slim Laptop 14.1-inch (16GB · 2TB SSD) — $187.88
+
+![Ultra Slim 14.1-inch laptop (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca278902ea74e3d8ac62e8fa20eaa72m.jpg)
+
+The listing reads **New Ultra Slim Laptop 14.1", 16GB RAM, 2TB SSD, Intel 4405U, 1920×1080, Windows 11 Pro**. It showed $187.88 with 0% discount, 731 recent orders and a 96.7% rating.
+
+**Strengths:** The lowest price of the four while still listing 16GB and 2TB, with a relatively high order count.
+
+**Limits:** It lists a 4405U-class CPU, so it is not for demanding work.
+
+**Best for:** adding a very cheap second laptop.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3Mz77GZ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Ultra Slim 14.1 on AliExpress →</strong></a></p>
+
+### 3. Core i9-9900 14.1-inch (32GB · 2TB) — $241.90
+
+![Core i9-9900 14.1-inch laptop (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6dc48775e4a94579ad0f31148b1c163eP.jpg)
+
+The listing reads **New 14.1' Laptop, Intel Core i9-9900, 32GB, 2TB, Windows 11 Pro, 1920×1080**. It showed $241.90 with 125 recent orders and a 94.9% rating.
+
+**Strengths:** It lists 32GB RAM and a 2TB SSD, the largest specification in this set on paper.
+
+**Limits:** Actual performance, heat and battery cannot be judged from the title; check overseas shipping, certification and warranty.
+
+**Best for:** a paper comparison only until reviews and policies have been checked.
+
+<p><a href="https://s.click.aliexpress.com/e/_c33EWW85" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Core i9-9900 14.1 on AliExpress →</strong></a></p>
+
+### 4. CHUWI MiniBook X 2-in-1 (16GB · 512GB) — $630.88
+
+![CHUWI MiniBook X 2-in-1 tablet laptop (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6eb95cc8d97b4e18ae409dd6924cd6208.jpg)
+
+The listing reads **CHUWI MiniBook X, 2-in-1, Intel Core U300, 16GB, 512GB SSD, 10.51" 2K, WiFi 6, Windows 11**. It showed $630.88 with 28 recent orders and a 93.8% rating.
+
+**Strengths:** A 10.5-inch 2K display in a 2-in-1 body — small enough to carry like a tablet.
+
+**Limits:** The small screen is tiring for long documents, order volume is low so real-use feedback is thin, and the price is no longer budget territory.
+
+**Best for:** someone who already has a main laptop and wants a carry-around 2-in-1.
+
+<p><a href="https://s.click.aliexpress.com/e/_c3q7jCTj" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the CHUWI MiniBook X on AliExpress →</strong></a></p>
+
+## Scenario winners: classes, dorm room, engineering and lowest price
+
+**Documents, lectures and assignments:** the used Samsung Plus2 NT551XDA (₩589,000) or the new Samsung Notebook Plus2 (₩815,000). Both list 16GB RAM and a 15.6-inch FHD display.
+
+**Portability:** the HP ProBook 440 G6 (₩468,000) and Dell Latitude 7490 (₩359,000) are 14-inch. Remember the ProBook listing says no webcam.
+
+**New unit for a longer run:** the Lenovo V15 G5 IRL (₩949,000) leads on its 13th-gen i5 and new-stock status; confirm the RAM and SSD option.
+
+**Lowest price:** the Dell Latitude 7490 (₩359,000) is cheapest on Coupang, while the AliExpress Ultra Slim 14.1 ($187.88) is the budget floor if you accept overseas shipping.
 
 ## FAQ
 
-### How much RAM do I really need for college?
+### How much RAM does a college student need?
 
-For note-taking, web research, and document writing, 8GB is the bare minimum, but 16GB is the sweet spot in 2026. It lets you keep dozens of browser tabs open, use Zoom alongside a word processor, and run light photo or video editing without slowdowns. If you are in a technical major, 16GB is the starting point, and having an upgrade path to 32GB is a smart safety net.
+16GB is the baseline in 2026 even for writing, web research and lecture streaming. Several browser tabs, a document editor and a video class quickly overwhelm 8GB. All five Coupang picks here list 16GB or offer it as an option. For major-specific software or virtual machines, look for a 32GB option.
 
-### Is a 250-nit display good enough for a student?
+### Should I pick a 14-inch or a 15.6-inch laptop?
 
-It is acceptable for indoor use away from direct light, but it can feel dim in bright lecture halls or near windows. A 300-nit panel, like the one on the IdeaPad, is noticeably more comfortable in those conditions. If you often study in sunny spots, prioritize a brighter display over a slightly faster CPU.
+A 14-inch is easier to carry to class; a 15.6-inch is better for viewing two documents side by side on a desk. Titles rarely state weight, so confirm weight and thickness on the product page.
 
-### Can I upgrade the RAM in these laptops later?
+### Is a used laptop a safe buy?
 
-The Acer Aspire 5 has two SODIMM slots, so you can replace the 16GB with 32GB later. The Lenovo IdeaPad Slim 5 has soldered LPDDR5, so 16GB is the maximum you will ever have. Check the service manual for your specific model before buying if upgradeability matters to you.
+It can cut the price a lot, but battery condition and warranty terms must be checked. The Samsung Plus2, HP ProBook 440 G6 and Dell Latitude 7490 in this list are used or older-generation units. Read the seller warranty and early-fault return process.
 
-### How long should the battery last for a full day of classes?
+### Can I trust a laptop bought on AliExpress?
 
-Aim for at least 8 hours of real-world use. Both laptops claim 10–11 hours, but actual battery life depends on screen brightness, Wi-Fi, and apps. The IdeaPad's larger battery and efficient cores typically give it a slight edge in real-world endurance. Carrying a small USB-C charger is still a good idea for long days.
+The sticker price is low, but check delivery time, plug type, local service and return costs. Judge actual quality from review counts and ratings, not the title, and treat these as secondary options.
 
-### Should I pay extra for a dedicated graphics card?
+### Where do I find display brightness and battery life?
 
-For most students, no. Integrated graphics (like the Radeon in the Ryzen 5 or the Intel Iris Xe) handle video playback, light photo editing, and casual gaming. Only if you are in a creative or engineering major that requires 3D rendering or CAD should you consider a budget laptop with a discrete GPU, which usually costs $200–$300 more and reduces battery life.
+Coupang titles rarely list nits or battery hours. Check the product detail table and the manufacturer specification for any figure this article does not state.
+
+## Who should buy and who should skip
+
+**Who should buy:** a student who wants a 16GB laptop in the ₩400,000–₩900,000 range for documents, lectures and assignments, and is willing to compare used against new.
+
+**Who should skip:** anyone whose main work is video editing, 3D or demanding games — this budget list is not enough. Skip listing titles that say "no webcam" if video classes are frequent, and skip AliExpress laptops if overseas shipping and no local service are a problem.
 
 ## Related guides
 
-- [Student laptops: CPU, RAM, screen brightness, and battery — what to check first](/en/blog/2026-laptops-buying-guide) — Five budget student laptops on CPU tier, RAM upgrades, display nits, and battery for summ…
-- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Five budget monitors compared by panel type, resolution, refresh rate, and ergonomics. Wo…
-- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-## Who should buy
+- [Student laptops: CPU, RAM, display brightness or battery — what to check first?](/en/blog/2026-laptops-buying-guide) — the buying criteria for budget student laptops.
+- [Budget monitors: panel type and ergonomics matter more than resolution and refresh rate](/en/blog/2026-budget-monitors-buying-guide) — how to choose a monitor to sit beside the laptop.
+- [Which budget monitor should you buy? A scenario guide](/en/blog/2026-budget-monitors-scenario-guide) — work, gaming and dual-use monitors compared by scenario.
+- [Phones around ₩300,000: chipset tier, update years, and battery](/en/blog/2026-budget-smartphones-under-300) — budget smartphone criteria.
+- [Budget tablets by scenario: reading, video and stylus notes](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — compare tablets if note-taking is the main goal.
 
-Buy this if your real-world use matches the scenarios in this report.
+## Final verdict
 
-## Final Verdict
-
-If we had to pick one for the widest range of students, the **Acer Aspire 5** edges out the IdeaPad because of its upgradeable RAM and lower price. The 250-nit display is a compromise, but the ability to add 32GB of RAM later makes it a better three-year investment, especially for technical majors. The **Lenovo IdeaPad Slim 5** is the better choice for students who prioritize screen brightness, portability, and all-day battery over tinkering — and who are confident 16GB will be enough.
-
-**Who should skip the Acer:** If you spend most of your study time in bright, sunlit spaces and hate carrying a charger, the dimmer display and smaller battery will frustrate you.
-
-**Who should skip the Lenovo:** If you are entering a computer science or engineering program and foresee needing more than 16GB of RAM, the soldered memory will force you to buy a new laptop sooner.
-
-Either way, set a budget, check the return policy, and consider a three-year accident protection plan. For more budget computing options, see our 2026 budget monitors buying guide and 2026 budget mechanical keyboards guide.
-
-**Analysis takeaway:** The best budget laptop is not the one with the fastest CPU on paper, but the one that fits your major, your study environment, and your willingness to open the case later. Cross-check the specs on the manufacturer's site before you buy, and remember that RAM upgradeability often matters more than a small clock-speed difference.
-
-## Spec cross-check: what to verify before you shortlist
-
-Match capacity, ports, and firmware notes against the manufacturer datasheet. What to verify before you shortlist is always the latest official table, not a reseller blurb.
-
-## Limits and cautions public listings do not prove
-
-Street prices, bundle SKUs, and firmware change. Limits the official pages still own the decision.
-
-## Manufacturer and regulator pages
-
-- [FTC](https://www.ftc.gov)
-- [FCC](https://www.fcc.gov)
-- [NIST](https://www.nist.gov)
-
-| Check | Where to verify | Why it matters |
+| Product | Recommended for | Skip if |
 | --- | --- | --- |
-| Listed spec | Manufacturer datasheet | Numbers here are not a live quote |
-| Compatibility / certification | The same official document | Marketing pages omit constraints |
+| Samsung Plus2 NT551XDA used (₩589,000) | Wanting 16GB and a 15.6-inch screen on a low budget | You need new stock and a long warranty |
+| HP ProBook 440 G6 (₩468,000) | 14-inch portability plus 512GB storage | You have many video classes and need a webcam |
+| Dell Latitude 7490 (₩359,000) | Lowest budget for documents and lectures only | You need heavier performance or long battery life |
+| Lenovo V15 G5 IRL (₩949,000) | A new machine to keep for four years or more | Your budget is under ₩600,000 |
+| Samsung Notebook Plus2 (₩815,000) | You want the limited 32GB and 1TB upgrade | The limited stock or conditions have ended |
+| AliExpress Ultra Slim 14.1 ($187.88) | Accepting overseas shipping for the lowest price | You need local service and fast delivery |
 
-Written by AIPick Homepage editorial. Publisher: AIPick Homepage. Contact: /contact
+A budget laptop is decided less by the CPU name than by **16GB RAM, storage capacity and used-versus-new condition**. Among the Coupang picks, the Samsung Plus2 used (₩589,000) and HP ProBook 440 G6 (₩468,000) balance price and specification well; for a new machine to last, look at the Lenovo V15 G5 IRL (₩949,000). The four AliExpress options are cheap enough to keep as secondary choices, provided you accept the shipping and warranty trade-offs.
