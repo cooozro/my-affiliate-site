@@ -179,6 +179,21 @@ function isCandidateAllowedByQuota(draft, quota) {
   return quota.newQuotaLeft > 0;
 }
 
+/**
+ * Replenish queueing is best-effort: a topic-pool failure here (e.g. no
+ * pickable topic in the current roadmap phase) must not abort the publish loop.
+ */
+async function safeEnsurePublishableDraftBuffer() {
+  try {
+    return await ensurePublishableDraftBuffer();
+  } catch (error) {
+    console.warn(
+      `Publish buffer check skipped (non-fatal): ${error instanceof Error ? error.message : String(error)}`,
+    );
+    return false;
+  }
+}
+
 export async function publishOneDraft(options = {}) {
   const { force = false } = options;
   const state = loadState();
@@ -203,7 +218,7 @@ export async function publishOneDraft(options = {}) {
   }
 
   await ensureDraftReplenishQueued(null);
-  await ensurePublishableDraftBuffer();
+  await safeEnsurePublishableDraftBuffer();
 
   if (!canPublishNow(state, force)) {
     if (JSON.stringify(state) !== stateBefore) {
@@ -356,7 +371,7 @@ export async function publishOneDraft(options = {}) {
     if (diversitySkipped > 0 && integritySkipped === 0 && geminiSkipped === 0) {
       reason = "topic-diversity";
       detail = `${diversitySkipped} draft(s) blocked by topic diversity — product-topic replenish required.`;
-      await ensurePublishableDraftBuffer();
+      await safeEnsurePublishableDraftBuffer();
     } else if (geminiSkipped > 0 && integritySkipped === 0) {
       reason = "gemini-review";
       detail = `${geminiSkipped} draft(s) blocked by the Gemini review gate (fix issues or check GEMINI_API_KEY / GEMINI_FALLBACK_API_KEY).`;
@@ -369,7 +384,7 @@ export async function publishOneDraft(options = {}) {
     } else if (publishEligible === 0 && drafts.length > 0 && deferredSkipped === 0 && geminiSkipped === 0) {
       reason = "no-publish-eligible-drafts";
       detail = `${drafts.length} draft(s) in buffer but none pass publish slot gates.`;
-      await ensurePublishableDraftBuffer();
+      await safeEnsurePublishableDraftBuffer();
     } else if (integritySkipped > 0) {
       detail = `${integritySkipped} draft(s) failed integrity gate.`;
     } else if (quotaSkipped > 0) {

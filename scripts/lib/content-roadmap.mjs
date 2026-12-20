@@ -60,12 +60,21 @@ export function topicHasAnyPost(topicId, coverage) {
   return Boolean(entry?.slugs?.length);
 }
 
+function topicById(topicId) {
+  return PRODUCT_TOPICS.find((topic) => topic.id === topicId) ?? { id: topicId };
+}
+
 /**
+ * Tier-1 personal-tech topics must all have a post, except season-only topics
+ * that are hard-blocked out of season (e.g. electric-fans in December) —
+ * those cannot be written in tier1-first-pass anyway.
  * @param {Map<string, { slugs: string[] }>} coverage
  */
 export function tier1FirstPassComplete(coverage) {
   for (const id of TIER1_PERSONAL_TOPIC_IDS) {
-    if (!topicHasAnyPost(id, coverage)) return false;
+    if (topicHasAnyPost(id, coverage)) continue;
+    if (isDeferredOffSeason(topicById(id))) continue;
+    return false;
   }
   return true;
 }
@@ -124,7 +133,7 @@ export function isTopicBlockedByRoadmap(
 export function describeRoadmapPhase(phase, coverage) {
   if (phase === "tier1-first-pass") {
     const missing = [...TIER1_PERSONAL_TOPIC_IDS].filter(
-      (id) => !topicHasAnyPost(id, coverage),
+      (id) => !topicHasAnyPost(id, coverage) && !isDeferredOffSeason(topicById(id)),
     );
     return `Tier-1 first pass (${missing.length} personal-tech topics without any post)`;
   }
