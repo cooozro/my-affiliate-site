@@ -27,7 +27,7 @@ coverImageAssetId: '7055750'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/
 publishedAt: '2026-12-19T10:30:00.000Z'
-updatedAt: '2026-12-20T02:25:00.000Z'
+updatedAt: '2026-12-20T02:41:47.000Z'
 ---
 
 > **Coupang Partners disclosure:** This post is part of the Coupang Partners program and earns a small commission on qualifying purchases. Products and comparison criteria are based on published specifications, safety certification, and the practical care each type needs — not on commission rates. Prices were checked on Coupang on 19 December 2026 and change often.
@@ -231,5 +231,20 @@ It varies, but the manufacturer's stated free warranty ranges from one year (Bot
 | Boteun BT-2511 | You want a hot-water mat that fits a 200cm bed for around 100,000 won | You need separate left/right heating or a warranty longer than a year |
 | Hanil Medical Carbon Mat Double | You want fast warm-up, machine washing, and a two-person mat around 70,000 won | You use latex bedding or need separate left/right heating |
 | Hanil Medical HL-D205 | You have a single bed and want the lowest price and lowest power draw | You are buying for a two-person bed or find hand washing a chore |
+
+### Who should buy
+
+- **You share a two-person bed at the same temperature and want to stay near 100,000 won:** the Boteun BT-2511 (400W, 1500×2000mm, 25–65℃, 1–15-hour timer) covers a 200cm mattress and costs 119,000 won. It has no separate left/right heating.
+- **You want fine temperature control and a long warranty:** the Kyungdong Navien EMW520-QS lets you set 28–45℃ in 0.5℃ steps, turns off after 15 hours, and carries a 3-year free warranty — at 358,000 won, the highest price here.
+- **You want a fast warm-up and easy washing around 70,000 won:** the Hanil Medical Carbon Mat Double (190W, 135×180cm, 9 levels, 12-hour auto shutoff) is listed as drum-washable once the controller is detached.
+- **You sleep on a single bed, in a dorm, or in a small room and care most about price and power draw:** the Hanil Medical HL-D205 electric blanket (150W, 100×180cm, 27,900 won) is the cheapest and lowest-power model here.
+
+### Who should skip
+
+- **You need separate left/right heating:** none of these four models lists it, so look for a model that explicitly offers it.
+- **You sleep on a latex mattress, or may fold the mat in use or storage:** skip the Hanil Medical carbon mat and HL-D205 electric blanket; both contain a heating wire that should never be folded, and latex traps heat. A hot-water mat has no heating wire inside the mat.
+- **Filling and draining water is a chore, or pump noise bothers you:** skip the two hot-water mats, the Kyungdong Navien EMW520-QS and the Boteun BT-2511, which need a boiler and hose beside the bed.
+- **You dislike hand washing, or need a two-person size:** skip the 100×180cm Hanil Medical HL-D205, which is single size and hand wash only.
+- **358,000 won is too much, or you want a free warranty longer than one year:** the Kyungdong Navien EMW520-QS costs the most here; the other three models list a one-year free warranty.
 
 In short: for two people sleeping at the same temperature on a budget around 100,000 won, the Boteun BT-2511; for fine temperature control and a 3-year free warranty, the Kyungdong Navien EMW520-QS; for fast warm-up and machine washing, the Hanil Medical Carbon Mat Double; and for the lowest cost on a single bed, the Hanil Medical HL-D205. If you need different left and right temperatures, choose only a model marked for separate heating; if filling and draining water is a hassle, look at a carbon mat or electric blanket; if overheating and washing care for a heating-wire product feel like a burden, look at a hot-water mat. Do not judge safety by price or an EMF mark alone — check the KC safety confirmation and conformity assessment numbers and your own habits. That is the conclusion of this guide.
