@@ -2389,6 +2389,57 @@
       "contentHash": "665b7d1a68b9f86b9d76189e2d244797ff811da49f0326f42e4ffa5bebce6531",
       "provider": "pixabay",
       "registeredAt": "2026-09-09T01:06:18.855Z"
+    },
+    {
+      "slug": "2026-gan-charger-65w-100w-guide",
+      "url": "https://www.pexels.com/photo/top-view-of-cables-and-chargers-on-table-5208826/",
+      "assetKey": "pexels:5208826",
+      "hash": "7feebdc0b34a137006c0ed0b3f860c2145827de31cbc4513a7c8ce837863dc3d",
+      "contentHash": "7feebdc0b34a137006c0ed0b3f860c2145827de31cbc4513a7c8ce837863dc3d",
+      "provider": "pexels",
+      "registeredAt": "2026-12-20T02:54:50.496Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-checklist",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-20T02:54:50.501Z"
+    },
+    {
+      "slug": "2026-winter-heating-mats-guide",
+      "url": "https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/",
+      "assetKey": "pexels:7055750",
+      "hash": "a10b08551a60aa9da0532ecb54bf3c01297b95832bb56231d9d16f40c3adec25",
+      "contentHash": "a10b08551a60aa9da0532ecb54bf3c01297b95832bb56231d9d16f40c3adec25",
+      "provider": "pexels",
+      "registeredAt": "2026-12-20T02:54:50.529Z"
+    },
+    {
+      "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
+      "assetKey": null,
+      "hash": "7f93f84b2c55aa7656bff82cd2388dfae2499a9af1857e3bc1ff2b2dabe4c8e1",
+      "contentHash": "7f93f84b2c55aa7656bff82cd2388dfae2499a9af1857e3bc1ff2b2dabe4c8e1",
+      "provider": "manual-body",
+      "registeredAt": "2026-12-20T02:54:50.538Z"
+    },
+    {
+      "slug": "tozo-s8-aura",
+      "assetKey": null,
+      "hash": "7555c89eab15eab087cbfc47c3f12119cab08ad664a53a4cc6d94b03696fd61e",
+      "contentHash": "cd9c7660b6f80a57910d5307b773f74ca9317ee688016a147cb675ffd58e437c",
+      "provider": "manual-body",
+      "registeredAt": "2026-12-20T02:54:50.545Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-checklist",
+      "url": "https://pixabay.com/get/gf077e3d32177a1242b1760159837ee29e1a6f3e9263eb672aea843b4a350ff4d96dd3810085dedb6596d0f87ddc0cb37bb752b3ba8dfc2de6660a4b268da269f_1280.jpg",
+      "assetKey": "pixabay:3001598",
+      "hash": "933507cbbed5c5ba6046d4d71ede7c7252ea8b240a0a34a0681a7951e87fb1b7",
+      "contentHash": "933507cbbed5c5ba6046d4d71ede7c7252ea8b240a0a34a0681a7951e87fb1b7",
+      "provider": "pixabay",
+      "registeredAt": "2026-12-20T02:55:12.651Z"
     }
   ]
 }
