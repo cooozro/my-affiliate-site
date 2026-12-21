@@ -3,14 +3,14 @@ title: '겨울 니트·코트를 위한 스팀 다리미, 핸디형과 스탠드
 description: >-
   핸디형부터 스탠드형까지 스팀 다리미 10종을 연속 스팀량, 물통 용량, 예열 시간, 소비전력 기준으로 2026년 12월 쿠팡·알리익스프레스
   가격과 함께 비교합니다.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - 스팀 다리미
   - 핸디 스팀기
   - 의류 관리
   - 겨울 옷
   - 울 코트
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -28,7 +28,8 @@ coverImageProvider: pexels
 coverImageAssetId: '10558201'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/man-steam-ironing-shirt-hanging-from-clothing-rack-10558201/
-updatedAt: '2026-12-21T01:51:04.701Z'
+updatedAt: '2026-12-21T13:12:16.000Z'
+publishedAt: '2026-12-21T13:12:16.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개된 제조사 스펙, 판매처 표기, 안전 인증 정보와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 

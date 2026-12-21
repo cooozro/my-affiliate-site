@@ -5,14 +5,14 @@ title: >-
 description: >-
   Handheld and stand garment steamers compared on December 2026 Coupang and
   AliExpress prices: steam output, tank size, heat-up time, and wattage.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - garment steamer
   - handheld steamer
   - clothes care
   - winter wardrobe
   - buying guide
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -30,7 +30,8 @@ coverImageProvider: pexels
 coverImageAssetId: '10558201'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/man-steam-ironing-shirt-hanging-from-clothing-rack-10558201/
-updatedAt: '2026-12-20T15:17:08.386Z'
+updatedAt: '2026-12-21T13:12:16.000Z'
+publishedAt: '2026-12-21T13:12:16.000Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, safety-certification information, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 

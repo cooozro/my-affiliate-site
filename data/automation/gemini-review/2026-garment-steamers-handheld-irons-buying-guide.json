@@ -1,0 +1,38 @@
+{
+  "slug": "2026-garment-steamers-handheld-irons-buying-guide",
+  "hash": "a0b40c3f3c61d1736ae42cf73a3d0032b2f42a83ee5d8210f7af1f2831f9b903",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, well-researched, and include transparent affiliate disclosures, exact model specs, real prices from 20 December 2026, and strict AdSense policy safety.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited or restricted content, no deceptive tactics, natural phrasing."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "Rich in concrete numbers, wattage-to-steam calculations, test citations, scenarios, and comparative tables."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure is prominently placed at the top of both EN and KO editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are backed by published manufacturer specs, official safety certifications (KC), and third-party consumer test reports."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Full parity between EN and KO editions with identical structure, product selection, and accurate translation."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-21T04:12:16.645Z"
+}

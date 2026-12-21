@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-21T01:51:11.423Z",
-  "nextPublishAt": "2026-12-21T04:00:43.132Z",
-  "scheduledGapHours": 2.16,
-  "publishCountToday": 2,
+  "lastPublishAt": "2026-12-21T04:12:19.377Z",
+  "nextPublishAt": "2026-12-21T07:05:59.818Z",
+  "scheduledGapHours": 2.89,
+  "publishCountToday": 3,
   "publishDateKst": "2026-12-21",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-21",
@@ -445,16 +445,24 @@
         "https://www.aipick.shop/en/blog/2026-electric-toothbrush-water-flosser-gift-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-electric-toothbrush-water-flosser-gift-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-garment-steamers-handheld-irons-buying-guide",
+      "topic": {
+        "id": "garment-steamers",
+        "cluster": "laundry-care"
+      },
+      "at": "2026-12-21T04:12:19.377Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-garment-steamers-handheld-irons-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-garment-steamers-handheld-irons-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "flagship-smartphones",
-      "cluster": "smartphones",
-      "at": "2026-08-18T02:09:25.864Z"
-    },
     {
       "id": "window-ac",
       "cluster": "air-conditioning",
@@ -605,6 +613,11 @@
       "id": "oral-care",
       "cluster": "wellness",
       "at": "2026-12-21T01:51:11.434Z"
+    },
+    {
+      "id": "garment-steamers",
+      "cluster": "laundry-care",
+      "at": "2026-12-21T04:12:19.389Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-20",
@@ -709,7 +722,7 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T01:51:03.627Z",
+    "at": "2026-12-21T04:12:08.762Z",
     "issueCount": 3,
     "issues": [
       {
@@ -719,7 +732,7 @@
       },
       {
         "code": "draft-integrity-issues",
-        "message": "9 draft(s) have publish gate issues",
+        "message": "8 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
@@ -729,7 +742,9 @@
       }
     ],
     "repairs": [
-      "marked-slot-catch-up"
+      "marked-slot-catch-up",
+      "2026-electric-toothbrush-water-flosser-gift-buying-guide/en.md: publishedAt 2026-12-21T10:51:09.000Z → 2026-12-21T01:51:11.423Z",
+      "2026-electric-toothbrush-water-flosser-gift-buying-guide/ko.md: publishedAt 2026-12-21T10:51:09.000Z → 2026-12-21T01:51:11.423Z"
     ]
   }
 }
