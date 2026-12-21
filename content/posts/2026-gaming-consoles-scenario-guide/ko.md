@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 9071502
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/9071502/pexels-photo-9071502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:49.461Z'
+updatedAt: '2026-12-21T09:17:31.511Z'
 automationBuffer: true
 publishedAt: '2026-07-02T03:15:31.755Z'
 ---
@@ -156,7 +156,7 @@ TV에 연결해 가족·친구와 함께 하려면 스위치 OLED가, TV 연결 
 - [65인치 TV, 겨울 스포츠·스트리밍·게이밍에 맞게 고르는 다섯 가지](/ko/blog/2026-television-buying-guide) — 콘솔을 연결할 4K TV를 고르는 기준을 정리했습니다.
 - [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 휴대용으로 게임을 즐길 때의 태블릿 대안을 비교합니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 콘솔용 27인치 모니터의 패널·주사율 기준을 비교했습니다.
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — PC 게임 패스와 함께 쓰는 보급형 노트북 기준입니다.
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — PC 게임 패스와 함께 쓰는 보급형 노트북 기준입니다.
 ## 최종 평가
 
 | 시나리오 | 추천 제품 | 검토 시 우려 |

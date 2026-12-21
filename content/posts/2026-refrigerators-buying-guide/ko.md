@@ -18,7 +18,7 @@ noindex: false
 liveData: false
 imageSearchKeywords:
   - modern refrigerator kitchen
-updatedAt: '2026-12-20T12:22:52.667Z'
+updatedAt: '2026-12-21T09:17:40.039Z'
 coverImage: >-
   /images/posts/2026-refrigerators-buying-guide/modern-refrigerator-kitchen-cover.jpg
 coverImageAlt: 주방의 열린 냉장고 안을 들여다보는 사람

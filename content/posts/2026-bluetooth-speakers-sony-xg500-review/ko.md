@@ -27,7 +27,7 @@ modelPickId: sony-xg500
 modelPickBrand: Sony
 modelPickName: SRS-XG500
 pressKitGallery: 'https://electronics.sony.com/'
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:32.783Z'
 publishedAt: '2026-08-21T01:52:46.207Z'
 createdAt: '2026-08-21T07:13:42.314Z'
 coverImageAssetId: 13658001
@@ -50,8 +50,6 @@ automationBuffer: true
 Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피커입니다. **30시간 배터리**, **IP66 방진·방수**, **110mm 우퍼 2개 + 25mm 트위터 2개**, **마이크·기타 입력**을 갖춘, 야외 파티·캠핑을 겨냥한 모델입니다. 2026년 12월 현재는 후속 세대와 경쟁 모델이 많이 나왔고, 쿠팡에서 XG500 본체는 검색되지 않고 **전용 케이스·스트랩 액세서리만** 확인됩니다.
 
 이 글은 SRS-XG500의 **소니 공개 스펙**과 현재 판매 상황을 정리하고, 2026년 12월 20일 쿠팡에서 판매 중인 경쟁 스피커 5종(JBL CHARGE6, 소니 SRS-XE300, 소니 SRS-ULT30, 보스 사운드링크 플렉스 2, XG500 전용 케이스)과 같은 날 알리익스프레스에서 조회한 포터블 스피커 4종을 비교합니다. 실제로 들어 본 척하는 단계가 아니라 공개 스펙·판매 페이지 기준의 점검입니다.
-
-![Sony SRS-XG500 포터블 파티 블루투스 스피커 (공식 제품 이미지)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp)
 
 ## 한눈에 보는 소니 SRS-XG500 공개 스펙
 
@@ -94,7 +92,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 - 소니 LDAC 음질과 2-way 40W급 출력을 중시하는 분.
 
 **이런 분은 패스:**
-- 가볍게 들고 다니는 **1~2kg대 휴대용 스피커**를 원하는 분. 5.6kg은 부담스럽습니다.
+- 가볍게 들고 다니는 **1–2kg대 휴대용 스피커**를 원하는 분. 5.6kg은 부담스럽습니다.
 - 국내 정식 판매·AS·최신 모델을 원하는 분. 지금은 JBL CHARGE6(199,000원)·소니 SRS-XE300(175,890원)·SRS-ULT30(189,000원)·보스 사운드링크 플렉스 2(179,000원)가 쿠팡에서 바로 구매됩니다.
 - 수영·물놀이에 담그는 용도(IP66은 잠수 불가)를 원하는 분.
 
@@ -254,12 +252,11 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 ## 관련 가이드
 
-- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 2026년 말 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 스피커에 블루투스로 붙일 스마트폰 리뷰입니다.
-- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — LDAC·Bluetooth 소스가 될 플래그십 폰 비교입니다.
-- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 파티에서 영상 소스로 쓸 태블릿 가이드입니다.
 - [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 음악·영상 라이브러리를 담을 외장 SSD입니다.
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 스피커에 블루투스로 붙일 스마트폰 리뷰입니다.
+- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 파티에서 영상 소스로 쓸 태블릿 가이드입니다.
+- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — LDAC·Bluetooth 소스가 될 플래그십 폰 비교입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 야외 파티·여름 가전 조합입니다.
-
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

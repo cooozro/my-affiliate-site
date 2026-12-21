@@ -17,12 +17,13 @@ topicId: flagship-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
-coverImage: /images/posts/2026-flagship-smartphone-deep-dive/flagship-smartphone-upgrade-comparison-cover.jpg
+coverImage: >-
+  /images/posts/2026-flagship-smartphone-deep-dive/flagship-smartphone-upgrade-comparison-cover.jpg
 coverImageAlt: flagship smartphone on a desk for editorial comparison
 coverImageAltKo: 편집부 비교용 책상 위 플래그십 스마트폰
 coverImageCredit: Official press image courtesy of Apple (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:37.181Z'
 publishedAt: '2026-08-18T02:09:25.841Z'
 automationBuffer: true
 ---
@@ -43,7 +44,7 @@ This guide takes a different angle from the Fold6 review: it compares the three 
 | Model | Coupang price, 20 December 2026 | Sales form | Option price range | Check before buying |
 | --- | --- | --- | --- | --- |
 | Samsung Galaxy S26 Ultra unlocked SM-S948N | from ₩1,713,300 | Unlocked (Rocket Delivery) | up to about ₩1,936,000 | Storage prices, stock |
-| Apple iPhone 17 Pro unlocked | from ₩1,536,390 | Unlocked (Rocket Delivery) | up to about ₩2,285,500 | Storage prices, colour, stock |
+| Apple i Phone 17 Pro unlocked | from ₩1,536,390 | Unlocked (Rocket Delivery) | up to about ₩2,285,500 | Storage prices, colour, stock |
 | Google Pixel 10 Pro US unlocked | from ₩1,434,000 | US unlocked unit | up to about ₩1,625,000 | Bands, eSIM, warranty, certification |
 
 ## What the price tags say
@@ -224,12 +225,11 @@ Case, film and power bank together run roughly ₩30,000–100,000. For example:
 
 ## Related guides
 
-- [Galaxy Z Fold6 in late 2026: 7.6-inch main screen, IP48 and S Pen weighed against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the foldable comparison review.
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the foldable comparison review.
+- [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for phone photos and videos.
 - [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a big-screen companion to a flagship phone.
 - [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a Bluetooth speaker for the phone.
-- [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for phone photos and videos.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — indoor gadgets for summer.
-
 ## Final verdict
 
 | Product | Recommended for | Skip if |

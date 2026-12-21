@@ -19,15 +19,19 @@ topicId: meta-summer-heat-bundle
 topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T14:00:00.000Z'
-coverImage: '/images/posts/2026-summer-heat-bundle-buying-guide/cuisin-airforest-bladeless-fan-cover.jpg'
-coverImageAlt: 'Cuisin Airforest BLDC bladeless HEPA fan official product photo for the summer heat bundle guide'
-coverImageAltKo: '쿠진 에어포레스트 BLDC 무날개 헤파필터 선풍기 공식 상품 이미지 — 폭염 대비 냉방·제습 가전 묶음 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+updatedAt: '2026-12-21T09:17:31.563Z'
+coverImage: >-
+  /images/posts/2026-summer-heat-bundle-buying-guide/cuisin-airforest-bladeless-fan-cover.jpg
+coverImageAlt: >-
+  Cuisin Airforest BLDC bladeless HEPA fan official product photo for the summer
+  heat bundle guide
+coverImageAltKo: 쿠진 에어포레스트 BLDC 무날개 헤파필터 선풍기 공식 상품 이미지 — 폭염 대비 냉방·제습 가전 묶음 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 imageSearchKeywords:
   - electric fan room
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/5LVZSh3I8d-PvLpr5PSD4zn_vSkBrys6DLIM-tKs3VS5AcwQ0mlx9hFXKKUWw8EbIYjBjInX2IfaRmgMPMZZ_jXmhdXzTzYbYQ1ipxWMpHIWlfVlPO-yaqgrKrWHqhcyJqdSVtNPEioA5SO1N6kgaUHrtrSS5M20PR2tBwLv_8mlMVuKFgfVlD3-03VZ4NhAEfg7Br3s_DsApe_1JAoq5vAGAoSwtfRaBXsL-H-UxXaw-6SqMc-xqhlzxZsb50OMUF8J7AgbqIgG_N5XCZFmcpYkqWxy0up1mNw5QlwyghNEAv8Fz82YJeFpnM2YMqWXz_lRYc6kOpLTl7NdyRW9N3c9SASpzfdMggrwkhwysbL0KXHKdPvvR571VEzUfFjkjC6UkNLcoAEIsAIaLP-3H33-o6y5DhS9r7oHuE0Z9rB3KrONnX-iFBZTjApbb01-Aw5mW0jkJHP2e7sxRAR-gMpf3LlInU740Krg5_ERTg0iTNFONEun_UcamEKEJReJu0uxkUMYGJRcppAJbZxu5O4XpVaKV1Y='
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/5LVZSh3I8d-PvLpr5PSD4zn_vSkBrys6DLIM-tKs3VS5AcwQ0mlx9hFXKKUWw8EbIYjBjInX2IfaRmgMPMZZ_jXmhdXzTzYbYQ1ipxWMpHIWlfVlPO-yaqgrKrWHqhcyJqdSVtNPEioA5SO1N6kgaUHrtrSS5M20PR2tBwLv_8mlMVuKFgfVlD3-03VZ4NhAEfg7Br3s_DsApe_1JAoq5vAGAoSwtfRaBXsL-H-UxXaw-6SqMc-xqhlzxZsb50OMUF8J7AgbqIgG_N5XCZFmcpYkqWxy0up1mNw5QlwyghNEAv8Fz82YJeFpnM2YMqWXz_lRYc6kOpLTl7NdyRW9N3c9SASpzfdMggrwkhwysbL0KXHKdPvvR571VEzUfFjkjC6UkNLcoAEIsAIaLP-3H33-o6y5DhS9r7oHuE0Z9rB3KrONnX-iFBZTjApbb01-Aw5mW0jkJHP2e7sxRAR-gMpf3LlInU740Krg5_ERTg0iTNFONEun_UcamEKEJReJu0uxkUMYGJRcppAJbZxu5O4XpVaKV1Y=
 publishedAt: '2026-08-11T08:04:01.612Z'
 automationBuffer: true
 ---
@@ -253,12 +257,11 @@ No. It has no compressor and cools by evaporating water; it cannot lower a whole
 
 ## Related guides
 
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — the opposite role to a dehumidifier in a shut room.
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — more detail on choosing dehumidifier capacity.
 - [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — seven checks before installing a window unit.
-- [Dehumidifiers: 1L mini vs 12L compressor for winter condensation and laundry](/en/blog/2026-dehumidifiers-guide) — more detail on choosing dehumidifier capacity.
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — preparing drinking water in a hot kitchen.
 - [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — what to use while the windows stay shut.
-
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — the opposite role to a dehumidifier in a shut room.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

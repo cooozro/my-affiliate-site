@@ -19,13 +19,17 @@ topicId: dehumidifiers
 topicCluster: home-appliances
 writingProvider: deepseek
 createdAt: '2026-08-26T11:32:08.669Z'
-coverImage: '/images/posts/dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026/dehumidifier-duplex-11l-cover.jpg'
-coverImageAlt: 'Duplex 11L home dehumidifier official product photo for the dehumidifier capacity, noise and energy cost guide'
-coverImageAltKo: '듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T12:22:41.418Z'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/MJBoGzy5CYSxoFBYMOXI948EWsIj161_EOavhHvaT7WgfV8H_Li0kcgK5J0uANB8UpgrqdhwWG3OgpbuCznZ-qPQVuBGdxzw8pCWB7DvkKjdFU77_oMEnM3NsmW-hsccEvfHwyUsMY1ZZv_KDFEwrk5PeJ4KdApxTREycyOfITMcYtUFnXPOp3XOZ1tQ576zrpPyKIUJizlEfEC-kga1pFzD_YssVbb6EdgXE_8NZzPJ6sQbFMOAc_ywRXlxPebfs7F3BfhuLLUxsASKkeVnErig6KFSPQY-6OKCTgsXT45MUwD5lhZg1ntp8EmQYYQckBjUBV_hXsZPV2eJ9H1ZYwTQBRWAGD9Nf4d5cvYe8XByr_rMGeluHrO67EQFUFQgQ5wu3tOWJCXUo5B1g4WsoaH9jfmSW5WDXNE0UjD-YgCjLPsOlMIU4Xt6lJ3OIBQY7uBn2NB9Socm9NuixPQUeopmyYPn2zh7gnAgFZUQB_WfQqaZJ5LR48wDp7nw6XEEwmos8vVzNLdcOcvq2lVNvPVT52jyAFID249F5BYV8VjLQhPN'
+coverImage: >-
+  /images/posts/dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026/dehumidifier-duplex-11l-cover.jpg
+coverImageAlt: >-
+  Duplex 11L home dehumidifier official product photo for the dehumidifier
+  capacity, noise and energy cost guide
+coverImageAltKo: 듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:31.597Z'
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/MJBoGzy5CYSxoFBYMOXI948EWsIj161_EOavhHvaT7WgfV8H_Li0kcgK5J0uANB8UpgrqdhwWG3OgpbuCznZ-qPQVuBGdxzw8pCWB7DvkKjdFU77_oMEnM3NsmW-hsccEvfHwyUsMY1ZZv_KDFEwrk5PeJ4KdApxTREycyOfITMcYtUFnXPOp3XOZ1tQ576zrpPyKIUJizlEfEC-kga1pFzD_YssVbb6EdgXE_8NZzPJ6sQbFMOAc_ywRXlxPebfs7F3BfhuLLUxsASKkeVnErig6KFSPQY-6OKCTgsXT45MUwD5lhZg1ntp8EmQYYQckBjUBV_hXsZPV2eJ9H1ZYwTQBRWAGD9Nf4d5cvYe8XByr_rMGeluHrO67EQFUFQgQ5wu3tOWJCXUo5B1g4WsoaH9jfmSW5WDXNE0UjD-YgCjLPsOlMIU4Xt6lJ3OIBQY7uBn2NB9Socm9NuixPQUeopmyYPn2zh7gnAgFZUQB_WfQqaZJ5LR48wDp7nw6XEEwmos8vVzNLdcOcvq2lVNvPVT52jyAFID249F5BYV8VjLQhPN
 ---
 > **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
@@ -108,10 +112,10 @@ A bucket works if you can empty it once or twice a day. A 30-pint unit fills a t
 
 ## Related guides
 
-- [Midea MAD50C1ZWS Dehumidifier Review: Pint Capacity, Noise, and Real Daily Energy Cost](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — We break down the Midea MAD50C1ZWS 50-pint dehumidifier: smart bucket alerts, real noise…
-- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — Discover the key differences between ultrasonic and evaporative humidifiers, optimal tank…
+- [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — We break down the Midea MAD50C1ZWS 50-pint dehumidifier: smart bucket alerts, real noise…
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — Discover the key differences between ultrasonic and evaporative humidifiers, optimal tank…
 - [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
 ## Final Verdict
 Buy / wait / skip: decide from the specs and scenarios in this report, not from a marketing slogan.

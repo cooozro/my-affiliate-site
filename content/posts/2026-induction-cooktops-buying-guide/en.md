@@ -20,7 +20,7 @@ imageSearchKeywords:
   - induction cooktop kitchen
   - portable induction burner
   - modern kitchen stove
-updatedAt: '2026-12-20T12:22:41.300Z'
+updatedAt: '2026-12-21T09:17:31.517Z'
 coverImage: >-
   /images/posts/2026-induction-cooktops-buying-guide/induction-cooktop-kitchen-portable-induction-bur-cover.jpg
 coverImageAlt: Portable induction cooktop with a pot and a bamboo steamer on a wooden counter
@@ -202,7 +202,7 @@ It needs electrical wiring and counter fixing, so delivery installation is gener
 
 - [Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — Checked 20 December 2026: Cuckoo, Duplex, Shinil, Airrex and Magic Chef ice makers plus A…
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — what IH heating changes in a rice cooker.
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — kitchen power and space checks that apply to water purifiers too.
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — kitchen power and space checks that apply to water purifiers too.
 - [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — choosing another counter appliance for a small kitchen.
 - [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — air fryer power limits to check before sharing a circuit with induction.
 ## Final Verdict

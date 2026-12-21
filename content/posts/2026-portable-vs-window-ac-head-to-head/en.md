@@ -20,7 +20,7 @@ coverImage: >-
   /images/posts/2026-portable-vs-window-ac-head-to-head/portable-air-conditioner-window-air-conditioner--cover.jpg
 coverImageAlt: portable air conditioner in an apartment room
 coverImageCredit: Photo by Geri Tech / Pexels
-updatedAt: '2026-12-20T12:22:52.229Z'
+updatedAt: '2026-12-21T09:17:31.535Z'
 publishedAt: '2026-06-27T07:15:04.000Z'
 coverImageProvider: pexels
 coverImageAssetId: 32737485
@@ -187,7 +187,7 @@ No. Hose diameters (5.1 or 5.9 inches, etc.) and window types (sliding, tilt, ca
 - [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
 - [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…
 - [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
-- [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
+- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
 - [LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined by specs and limits.
 ## Final Verdict
 

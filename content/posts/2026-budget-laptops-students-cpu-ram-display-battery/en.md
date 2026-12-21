@@ -1,6 +1,10 @@
 ---
-title: 'Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared'
-description: 'Checked 20 December 2026: five Coupang budget laptops and four AliExpress options compared on CPU, RAM, display and price.'
+title: >-
+  Budget Laptop for College: Five Coupang Picks and Four AliExpress Options
+  Compared
+description: >-
+  Checked 20 December 2026: five Coupang budget laptops and four AliExpress
+  options compared on CPU, RAM, display and price.
 date: '2026-08-29'
 tags:
   - budget laptops
@@ -15,15 +19,15 @@ topicId: laptops
 topicCluster: computing
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
+updatedAt: '2026-12-21T09:17:31.441Z'
+coverImage: >-
+  /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
 coverImageAlt: Student writing in a notebook beside an open laptop on a desk
 coverImageAltKo: 책상에 노트북을 두고 노트를 쓰는 학생
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-08-29T02:59:34.854Z'
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on CPU, RAM capacity and upgrade room, display and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Budget laptops for college: five Coupang picks and four AliExpress options compared
@@ -220,12 +224,11 @@ Coupang titles rarely list nits or battery hours. Check the product detail table
 
 ## Related guides
 
-- [Student laptops: CPU, RAM, display brightness or battery — what to check first?](/en/blog/2026-laptops-buying-guide) — the buying criteria for budget student laptops.
-- [Budget monitors: panel type and ergonomics matter more than resolution and refresh rate](/en/blog/2026-budget-monitors-buying-guide) — how to choose a monitor to sit beside the laptop.
-- [Which budget monitor should you buy? A scenario guide](/en/blog/2026-budget-monitors-scenario-guide) — work, gaming and dual-use monitors compared by scenario.
-- [Phones around ₩300,000: chipset tier, update years, and battery](/en/blog/2026-budget-smartphones-under-300) — budget smartphone criteria.
-- [Budget tablets by scenario: reading, video and stylus notes](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — compare tablets if note-taking is the main goal.
-
+- [Student laptops: CPU, RAM, screen brightness, and battery — what to check first](/en/blog/2026-laptops-buying-guide) — the buying criteria for budget student laptops.
+- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — how to choose a monitor to sit beside the laptop.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — compare tablets if note-taking is the main goal.
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — budget smartphone criteria.
+- [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — work, gaming and dual-use monitors compared by scenario.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

@@ -14,21 +14,22 @@ contentProfile: buying-guide
 draft: false
 noindex: false
 liveData: false
-coverImage: '/images/posts/2026-budget-power-banks-guide/pantone-pd-power-bank-cover.jpg'
-coverImageAlt: '팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-updatedAt: '2026-12-20T12:22:44.509Z'
+coverImage: /images/posts/2026-budget-power-banks-guide/pantone-pd-power-bank-cover.jpg
+coverImageAlt: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+updatedAt: '2026-12-21T09:17:31.452Z'
 topicId: meta-power-banks
 topicCluster: power
 automationBuffer: true
 publishedAt: '2026-06-25T12:06:58.000Z'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/VJ7afgWE9j0pEryXVHCKPTAGboZK7nVdemQgpQm-9m6WXYYMkB3MGGsQn2C-lJMaBTsTt7n34skvSARRCyopUEDMEPx8CufMU_oi8QE8GwMr-5fLFBbDeH2_yvkCHZuxQVBdIxOgkzS7P5IrjUzytiOA22IX4Q11jb0pigu496Qbvi0reuiLtiMVpYWPEG71nRmKmIa4GY5l2zUYWUVbIM4CpXfO6IhM92abbOx9MeCvruq59rRwuMvPDVgxWgeEhbNqM2RBHH3DiF-2OVQMfPrTc60TnIYQCvKRlTIbrXYR3GMM2_ijUeLmpKQBGpQSzVt2OqESGblZB5R2EowJ0Zzf1oouLyqxKxawDUfIa2CaoY9a7qKTpBXQdSyO0vCkIF3WsjNvlKP0Rwj5yuHAoKn3_sJLsojHMqUsEITPDL7A_PQXLd2u6sF-BL4QsQEaenAAq941VfQPoKwqcwHORXCVWhy2vyVufeMWYuNc8AJMRVQitn8oE46I-HNQzQKC7vuOmOBK7zu3J2yOa56QI_xqn8oIhodoFYV3MDknfar5ow=='
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/VJ7afgWE9j0pEryXVHCKPTAGboZK7nVdemQgpQm-9m6WXYYMkB3MGGsQn2C-lJMaBTsTt7n34skvSARRCyopUEDMEPx8CufMU_oi8QE8GwMr-5fLFBbDeH2_yvkCHZuxQVBdIxOgkzS7P5IrjUzytiOA22IX4Q11jb0pigu496Qbvi0reuiLtiMVpYWPEG71nRmKmIa4GY5l2zUYWUVbIM4CpXfO6IhM92abbOx9MeCvruq59rRwuMvPDVgxWgeEhbNqM2RBHH3DiF-2OVQMfPrTc60TnIYQCvKRlTIbrXYR3GMM2_ijUeLmpKQBGpQSzVt2OqESGblZB5R2EowJ0Zzf1oouLyqxKxawDUfIa2CaoY9a7qKTpBXQdSyO0vCkIF3WsjNvlKP0Rwj5yuHAoKn3_sJLsojHMqUsEITPDL7A_PQXLd2u6sF-BL4QsQEaenAAq941VfQPoKwqcwHORXCVWhy2vyVufeMWYuNc8AJMRVQitn8oE46I-HNQzQKC7vuOmOBK7zu3J2yOa56QI_xqn8oIhodoFYV3MDknfar5ow==
 imageSearchKeywords:
   - portable power bank
   - USB-C power bank
   - phone charging battery pack
-coverImageAltKo: '팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진'
+coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 용량(Wh), USB-C PD 출력과 포트 구성, 케이블 포함 여부, 기내 반입 기준입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -248,7 +249,7 @@ coverImageAltKo: '팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 - [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 갤럭시탭 A9·A9+, 레노버 Tab 10.1, 뮤패드 K11과 알리 태블릿을 가격·저장공간·용도별로…
 - [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — 100W 이상 고출력 보조배터리의 대표 모델을 따로 리뷰한 글입니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 보조배터리를 쓸 폰을 함께 고를 때 참고하세요.
-- [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전 대비 대용량 전원을 비교한 글입니다.
+- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전 대비 대용량 전원을 비교한 글입니다.
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — 보조배터리와 함께 쓰는 충전기·케이블 기준입니다.
 ## 최종 평가
 

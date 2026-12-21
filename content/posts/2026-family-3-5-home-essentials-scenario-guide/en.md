@@ -18,15 +18,19 @@ topicCluster: household-family
 writingMode: benchmark
 draft: false
 liveData: false
-coverImage: '/images/posts/2026-family-3-5-home-essentials-scenario-guide/carrier-clwind-427l-refrigerator-cover.jpg'
-coverImageAlt: 'Carrier Clwind Fit-in 427L four-door refrigerator official product photo for the family of 3-5 home appliance scenarios'
-coverImageAltKo: '캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진'
+coverImage: >-
+  /images/posts/2026-family-3-5-home-essentials-scenario-guide/carrier-clwind-427l-refrigerator-cover.jpg
+coverImageAlt: >-
+  Carrier Clwind Fit-in 427L four-door refrigerator official product photo for
+  the family of 3-5 home appliance scenarios
+coverImageAltKo: 캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진
 imageSearchKeywords:
   - family living room home appliances
-updatedAt: '2026-12-20T12:22:41.274Z'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/TWHjmhiQ84Arb_dhTXB-g4VwpqIJoe8rSfna1h7NyKVQCJ_a349jcMRBcm4P2RxbYsjMuGE6evpF1JcDesn7JuQ9A4IO5JSsjzCEPVsaHL2hpELT-aXGYAsx3dzU5VvSnYs_r2gp2t71-M0otnaTtxRuLq38Tki-SqZqc-Q6LyhZgrv_bXpwDE7wAla67ItjPuv2tKm0BPKD_MJQcjWs57pnvIom6hi4HlZ8xqKF67kARbw-JioPQajxbumOU92DF-ooHeUIo8LBNwgHHsgChaToPy25mkq9YEa6pzlm99yVNhl-HI846-f-s9Qku8lye9qXeZRqeaRbU8ZZ-SFCZFBWTOK88sgARVNe-k7wtjXTkl1nDr80rZvnHNkUP5DmtSOc7BBV55TCZpDQOHK4PwhY8s1UnuKihuKlzogSNlWT-eKB1rfo8dZTQW2i6esx1Fn0TkjoVU4uswtWfn_S-oBJ0F_zxpgRVloreF6xVW05Tb3pg8fuJEzubrLvnRsyRfR-xuyGRZuexhtkIq7NWkGXzrk='
+updatedAt: '2026-12-21T09:17:31.498Z'
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/TWHjmhiQ84Arb_dhTXB-g4VwpqIJoe8rSfna1h7NyKVQCJ_a349jcMRBcm4P2RxbYsjMuGE6evpF1JcDesn7JuQ9A4IO5JSsjzCEPVsaHL2hpELT-aXGYAsx3dzU5VvSnYs_r2gp2t71-M0otnaTtxRuLq38Tki-SqZqc-Q6LyhZgrv_bXpwDE7wAla67ItjPuv2tKm0BPKD_MJQcjWs57pnvIom6hi4HlZ8xqKF67kARbw-JioPQajxbumOU92DF-ooHeUIo8LBNwgHHsgChaToPy25mkq9YEa6pzlm99yVNhl-HI846-f-s9Qku8lye9qXeZRqeaRbU8ZZ-SFCZFBWTOK88sgARVNe-k7wtjXTkl1nDr80rZvnHNkUP5DmtSOc7BBV55TCZpDQOHK4PwhY8s1UnuKihuKlzogSNlWT-eKB1rfo8dZTQW2i6esx1Fn0TkjoVU4uswtWfn_S-oBJ0F_zxpgRVloreF6xVW05Tb3pg8fuJEzubrLvnRsyRfR-xuyGRZuexhtkIq7NWkGXzrk=
 publishedAt: '2026-07-14T03:03:54.000Z'
 noindex: false
 automationBuffer: true
@@ -168,7 +172,7 @@ No. Headline runtime is usually measured at low power; maximum power drains much
 ## Related guides
 
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — compare priorities for a one-person home.
-- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — washer-dryer combos versus dedicated washers.
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — a closer look at fridge sizing and install conditions.
 - [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — how to judge adding a robot vacuum as a household grows.

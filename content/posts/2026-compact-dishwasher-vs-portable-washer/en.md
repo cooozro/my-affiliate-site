@@ -23,7 +23,7 @@ coverImageAlt: Close-up of a stainless steel countertop dishwasher control panel
 coverImageAltKo: 스테인리스 조작 패널이 보이는 카운터탑 식기세척기 전면 클로즈업
 coverImageCredit: Photo by AS Photography / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:31.470Z'
 publishedAt: '2026-08-14T01:37:15.074Z'
 imageSearchKeywords:
   - countertop dishwasher
@@ -229,11 +229,10 @@ Ultrasonic mini cleaners suit fruit, vegetables and cups rather than greasy plat
 ## Related guides
 
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — choosing summer appliances by role in a small home.
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidity and mould care in a studio.
-- [Dehumidifiers: 1L mini vs 12L compressor for winter condensation and laundry](/en/blog/2026-dehumidifiers-guide) — helping laundry dry after a mini washer spin.
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — small-appliance combinations by room.
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — choosing a purifier for a small kitchen.
-- [Compact-footprint cross-category scenario guide](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — small-appliance combinations by room.
-
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — helping laundry dry after a mini washer spin.
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidity and mould care in a studio.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

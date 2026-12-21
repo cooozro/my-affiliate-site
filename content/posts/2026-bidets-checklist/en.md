@@ -16,20 +16,23 @@ contentProfile: checklist
 topicId: bidets
 draft: false
 noindex: false
-coverImage: '/images/posts/2026-bidets-checklist/homeplanet-ipx5-bidet-cover.jpg'
-coverImageAlt: 'Homeplanet No-filter IPX5 touch bidet official product photo for the bidet buying checklist'
-coverImageAltKo: '홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImage: /images/posts/2026-bidets-checklist/homeplanet-ipx5-bidet-cover.jpg
+coverImageAlt: >-
+  Homeplanet No-filter IPX5 touch bidet official product photo for the bidet
+  buying checklist
+coverImageAltKo: 홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 imageSearchKeywords:
   - bidet
   - toilet seat
   - bathroom
-updatedAt: '2026-12-20T12:22:41.181Z'
+updatedAt: '2026-12-21T09:17:31.432Z'
 liveData: false
 automationBuffer: true
 publishedAt: '2026-07-10T05:25:29.985Z'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_27o9SqVbWa7cQ20D6JGCx6sQgmV6356x7ko0zE197BJGqrlI77d9XEEHsvwm0-g_naJivWFDrVUqSKq7HYSSTHYb8EfM9eolIqJYoYt3mIeqoITYZwZKTjgnbdt2iTveReTmXOXEkiOnZUUjqumHEejQ6qxBNRDAO0K7prdJoBnm9xThMXjGn49PBLMcnc1q9LlLETAPFOvhNgSOYdbQSPkMtkQbvV6VspCDVScdcD09bwkkv0qBzQVef5mlZD_P3EZDNTaUWkEnZuwRny3nQicI2I32fSR0sUfwq6P4ieNTOzh3h3CBmw1_yzOUvAePpsCxCAoE6E5rb8s0s4SC6SfFFYQw2gx_uuyHEWcx_Kop3Wi2__KOecp2JvaozousUKjkl78OC5sbbIRIPLoA3cmTiw0Qwzc0OMeV19K3gVWIIc-_VO5XkRJqpCLU5iv6GGYVX6WoojNFrhmN24U9m_4TZoh6MyxOA8kW3kKunqrw0DzAtKLbv1LoRvukiPof5Onwk='
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_27o9SqVbWa7cQ20D6JGCx6sQgmV6356x7ko0zE197BJGqrlI77d9XEEHsvwm0-g_naJivWFDrVUqSKq7HYSSTHYb8EfM9eolIqJYoYt3mIeqoITYZwZKTjgnbdt2iTveReTmXOXEkiOnZUUjqumHEejQ6qxBNRDAO0K7prdJoBnm9xThMXjGn49PBLMcnc1q9LlLETAPFOvhNgSOYdbQSPkMtkQbvV6VspCDVScdcD09bwkkv0qBzQVef5mlZD_P3EZDNTaUWkEnZuwRny3nQicI2I32fSR0sUfwq6P4ieNTOzh3h3CBmw1_yzOUvAePpsCxCAoE6E5rb8s0s4SC6SfFFYQw2gx_uuyHEWcx_Kop3Wi2__KOecp2JvaozousUKjkl78OC5sbbIRIPLoA3cmTiw0Qwzc0OMeV19K3gVWIIc-_VO5XkRJqpCLU5iv6GGYVX6WoojNFrhmN24U9m_4TZoh6MyxOA8kW3kKunqrw0DzAtKLbv1LoRvukiPof5Onwk=
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The checks and comparison criteria are toilet fit, water supply connection, IP rating, drying and heated-seat power, controls and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
@@ -213,10 +216,10 @@ Self-install means the product ships and you connect the T-valve and fix the sea
 
 ## Related guides
 
-- [Bio Bidet BB- Bliss Review: Water Pressure, Drying, and Fit for](/en/blog/2026-bidets-bio-bidet-bb-2000-review) — a deep review of one bidet model.
+- [Bio Bidet BB Bliss Review: Water Pressure, Drying and Install Fit](/en/blog/2026-bidets-bio-bidet-bb-2000-review) — a deep review of one bidet model.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor humidity alongside the bidet.
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — bathroom and electrical safety checks.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bathroom and indoor humidity criteria.
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — bathroom and electrical safety checks.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — fitting out studio bathroom and kitchen appliances together.
 ## Final Verdict
 

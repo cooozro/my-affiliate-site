@@ -1,6 +1,8 @@
 ---
 title: '캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드'
-description: '캡슐·반자동·완전자동 커피 머신을 2026년 12월 20일 쿠팡 5종과 알리 4종으로 비교하고, 우유 시스템과 스케일 제거 기준을 정리했습니다.'
+description: >-
+  캡슐·반자동·완전자동 커피 머신을 2026년 12월 20일 쿠팡 5종과 알리 4종으로 비교하고, 우유 시스템과 스케일 제거 기준을
+  정리했습니다.
 date: '2026-09-02'
 tags:
   - 커피 머신
@@ -15,15 +17,15 @@ topicId: coffee-machines
 topicCluster: kitchen
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
+updatedAt: '2026-12-21T09:17:35.001Z'
+coverImage: >-
+  /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
 coverImageAlt: 하얀 머그컵에 에스프레소가 내려지는 커피 머신 클로즈업
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Ketut Subiyanto / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Ketut Subiyanto / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-02T01:56:55.980Z'
 coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머신 클로즈업
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 추출 방식, 관리 난이도, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드
@@ -66,7 +68,7 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 **한계:** 버츄오 전용 캡슐을 써야 하고, 캡슐 단가는 원두보다 높습니다. 우유 거품 기능은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 아침에 빠르게 한 잔, 설거지를 최소화하고 싶은 1~2인 가구.
+**추천 시나리오:** 아침에 빠르게 한 잔, 설거지를 최소화하고 싶은 1–2인 가구.
 
 <p><a href="https://link.coupang.com/a/jDA9rIgERo" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 네스프레소 버츄오 팝 플러스 현재 가격 보기 →</strong></a></p>
 
@@ -210,18 +212,17 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 아침 커피를 빠르게 만들고 싶은 분, 예산을 7만~68만 원으로 정하고 캡슐·반자동·완전자동 중 하나를 고르려는 분.
+**이런 분께 추천:** 아침 커피를 빠르게 만들고 싶은 분, 예산을 7만약 68만 원으로 정하고 캡슐·반자동·완전자동 중 하나를 고르려는 분.
 
 **이런 분은 패스:** 매일 여러 잔을 마셔 캡슐 단가가 부담될 것 같다면 캡슐 머신을 피하세요. 우유 라인 청소를 할 시간이 없다면 자동 우유 시스템이 있는 모델을 피하거나 스팀 완드를 쓰지 않는 모델을 고르세요. 해외 직구에 익숙하지 않다면 알리 머신은 패스하는 편이 낫습니다.
 
 ## 관련 가이드
 
 - [캡슐·반자동·전자동 커피머신, 아침 시간과 관리로 고르는 법](/ko/blog/2026-coffee-machines-head-to-head) — 커피 머신 유형을 맞대결로 비교한 글입니다.
+- [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 주방 가전 전력 기준입니다.
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 커피용 물 관리 기준입니다.
-- [인덕션 쿡탑, 휴대용과 빌트인은 와트·회로부터 봐야 한다](/ko/blog/2026-induction-cooktops-buying-guide) — 주방 가전 전력 기준입니다.
-- [밥솥, 압력·무압력·IH·전기 중 무엇을 고를까](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 원리 비교입니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 단위 주방 가전 조합입니다.
-
+- [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 원리 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

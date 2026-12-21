@@ -16,17 +16,18 @@ writingMode: stable
 draft: false
 noindex: false
 liveData: false
-coverImage: '/images/posts/2026-rice-cookers-explainer/zeben-digital-rice-cooker-cover.jpg'
-coverImageAlt: '제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImage: /images/posts/2026-rice-cookers-explainer/zeben-digital-rice-cooker-cover.jpg
+coverImageAlt: 제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 imageSearchKeywords:
   - electric rice cooker
   - kitchen
   - home appliances
-coverImageAltKo: '제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ENJMrgcK0COHgz1qEFhW8Z73bql6hL75PmgRcD4pYtKDDTlZ_QBSbjPbsWMDtNq7Bx_XAU_7Ax2SLxVAIdMbr7E-0PKiLrGxSFt6EcFtW7_n8SK8FkC28Jwr3oeuSkoSA4ZUS7gF6FktzQJo6PIrKdl4NToL8d-A_gYO5_yq2qYbBXYiJU_rWM_3xc-icZ_fxNY2CB0GbVI9LL8noKare4LaQROS0X5VQbLUerLlSaHwV_bp7OkNyunVnrmojU5dYOKEp4SyYERoXXzxHLXLiXGF9JB1lSheGTGVNaDP1WjQGu4PN8EwlNgn1TwN8MNhkEIJ5UvvcfPPiUqUFbMrjba7FpEN9EhBBN-SPJZHd6v6cC8Pc5Srz3ZtbrJyBjcOSE7kb0v4MTOxx09U_Vpsiwjzz_zBPk2PJONtcs_eiPpLRMHKZ7jwhA6Lxna6Lcs22VDP-GU63qJEr5mKOH3wKcxfwahVUYedNXmvWlv6AR87byp7UXs6LI2Ob6cdKLw='
-updatedAt: '2026-12-20T12:22:52.868Z'
+coverImageAltKo: 제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/ENJMrgcK0COHgz1qEFhW8Z73bql6hL75PmgRcD4pYtKDDTlZ_QBSbjPbsWMDtNq7Bx_XAU_7Ax2SLxVAIdMbr7E-0PKiLrGxSFt6EcFtW7_n8SK8FkC28Jwr3oeuSkoSA4ZUS7gF6FktzQJo6PIrKdl4NToL8d-A_gYO5_yq2qYbBXYiJU_rWM_3xc-icZ_fxNY2CB0GbVI9LL8noKare4LaQROS0X5VQbLUerLlSaHwV_bp7OkNyunVnrmojU5dYOKEp4SyYERoXXzxHLXLiXGF9JB1lSheGTGVNaDP1WjQGu4PN8EwlNgn1TwN8MNhkEIJ5UvvcfPPiUqUFbMrjba7FpEN9EhBBN-SPJZHd6v6cC8Pc5Srz3ZtbrJyBjcOSE7kb0v4MTOxx09U_Vpsiwjzz_zBPk2PJONtcs_eiPpLRMHKZ7jwhA6Lxna6Lcs22VDP-GU63qJEr5mKOH3wKcxfwahVUYedNXmvWlv6AR87byp7UXs6LI2Ob6cdKLw=
+updatedAt: '2026-12-21T09:17:40.191Z'
 automationBuffer: true
 publishedAt: '2026-07-05T02:44:08.822Z'
 ---
@@ -229,8 +230,8 @@ IH 밥솥은 소비전력이 높은 편이라 같은 220V 회로에 에어컨·�
 ## 관련 가이드
 
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — IH 가열의 원리와 주방 회로 용량을 더 자세히 다룬 글입니다.
+- [식기세척기 플레이스·dB·리터, 이 숫자들이 실제로 말하는 것](/ko/blog/2026-dishwashers-explainer) — 주방 가전의 스펙 표기를 읽는 방법입니다.
 - [캡슐·반자동·전자동 커피머신, 아침 시간과 관리로 고르는 법](/ko/blog/2026-coffee-machines-head-to-head) — 아침 주방에서 함께 쓰는 커피머신 비교입니다.
-- [식기세척기 플레이스 세팅·데시벨·리터: 스펙이 실제로 뜻하는 것](/ko/blog/2026-dishwashers-explainer) — 주방 가전의 스펙 표기를 읽는 방법입니다.
 - [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전을 용량과 전기료 기준으로 고르는 글입니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 밥솥과 함께 주방 전력을 나눠 쓸 가전의 체크리스트입니다.
 ## 핵심 정리

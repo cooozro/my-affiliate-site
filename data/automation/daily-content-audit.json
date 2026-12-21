@@ -1,241 +1,148 @@
 {
-  "dateKst": "2026-12-20",
-  "scannedAt": "2026-12-20T12:22:59.110Z",
+  "dateKst": "2026-12-21",
+  "scannedAt": "2026-12-21T09:17:44.743Z",
   "postsScanned": 89,
-  "autoRepairCount": 184,
+  "autoRepairCount": 75,
   "autoRepairs": [
     {
       "slug": "2026-air-fryers-checklist",
       "repairs": [
-        "2026-air-fryers-checklist/ko.md: replaced 27 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-air-fryers-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-air-fryers-checklist/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
-      ]
-    },
-    {
-      "slug": "2026-air-purifiers-guide",
-      "repairs": [
-        "2026-air-purifiers-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-air-purifiers-guide/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-apartment-robot-vacuum-comparison",
       "repairs": [
-        "2026-apartment-robot-vacuum-comparison/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-apartment-robot-vacuum-comparison/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-apartment-robot-vacuum-comparison/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-apartment-robot-vacuum-comparison/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-bidets-bio-bidet-bb-2000-review",
       "repairs": [
-        "2026-bidets-bio-bidet-bb-2000-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-bidets-bio-bidet-bb-2000-review/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-bidets-bio-bidet-bb-2000-review/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-bidets-bio-bidet-bb-2000-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-bidets-bio-bidet-bb-2000-review/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-bluetooth-speakers-sony-xg500-review",
       "repairs": [
-        "2026-bluetooth-speakers-sony-xg500-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-bluetooth-speakers-sony-xg500-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-bluetooth-speakers-sony-xg500-review/en.md: removed in-body duplicate of cover /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp",
+        "2026-bluetooth-speakers-sony-xg500-review/ko.md: removed in-body duplicate of cover /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp",
+        "2026-bluetooth-speakers-sony-xg500-review/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-budget-fitness-trackers-checklist",
       "repairs": [
-        "2026-budget-fitness-trackers-checklist/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-fitness-trackers-checklist/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-budget-fitness-trackers-head-to-head",
-      "repairs": [
-        "2026-budget-fitness-trackers-head-to-head/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-budget-fitness-trackers-checklist/ko.md: replaced 4 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-budget-laptops-students-cpu-ram-display-battery",
       "repairs": [
-        "2026-budget-laptops-students-cpu-ram-display-battery/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-laptops-students-cpu-ram-display-battery/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-budget-monitors-buying-guide",
-      "repairs": [
-        "2026-budget-monitors-buying-guide/ko.md: replaced 7 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-budget-laptops-students-cpu-ram-display-battery/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-budget-monitors-scenario-guide",
       "repairs": [
-        "2026-budget-monitors-scenario-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-monitors-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-budget-monitors-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-budget-monitors-scenario-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-budget-monitors-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
       "repairs": [
-        "2026-budget-noise-cancelling-headphones-anc-codecs-explainer/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-noise-cancelling-headphones-anc-codecs-explainer/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-budget-power-banks-guide",
-      "repairs": [
-        "2026-budget-power-banks-guide/ko.md: replaced 9 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-budget-smartphones-scenario-guide",
-      "repairs": [
-        "2026-budget-smartphones-scenario-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-smartphones-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-budget-smartphones-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-budget-smartphones-scenario-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-budget-smartphones-under-300",
-      "repairs": [
-        "2026-budget-smartphones-under-300/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-budget-noise-cancelling-headphones-anc-codecs-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-budget-tablets-reading-video-scenario-guide",
       "repairs": [
-        "2026-budget-tablets-reading-video-scenario-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-tablets-reading-video-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-budget-tablets-reading-video-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-budget-tablets-reading-video-scenario-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-budget-tablets-reading-video-scenario-guide/ko.md: replaced 8 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-budget-wireless-earbuds-spec-comparison",
       "repairs": [
-        "2026-budget-wireless-earbuds-spec-comparison/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-budget-wireless-earbuds-spec-comparison/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-budget-wireless-earbuds-spec-comparison/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-clothes-dryers-buying-guide",
       "repairs": [
-        "2026-clothes-dryers-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-clothes-dryers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-clothes-dryers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-clothes-dryers-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-clothes-dryers-buying-guide/ko.md: replaced 23 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-coffee-machine-types-buying-guide",
       "repairs": [
-        "2026-coffee-machine-types-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-coffee-machine-types-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-coffee-machine-types-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-coffee-machine-types-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-coffee-machines-head-to-head",
-      "repairs": [
-        "2026-coffee-machines-head-to-head/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-coffee-machine-types-buying-guide/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-coffee-machine-types-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-compact-dishwasher-vs-portable-washer",
       "repairs": [
-        "2026-compact-dishwasher-vs-portable-washer/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-compact-dishwasher-vs-portable-washer/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-compact-dishwasher-vs-portable-washer/ko.md: replaced 12 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
       "repairs": [
-        "2026-compact-footprint-cross-category-head-to-head-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-compact-footprint-cross-category-head-to-head-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-compact-footprint-cross-category-head-to-head-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-compact-footprint-cross-category-head-to-head-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-compact-footprint-cross-category-head-to-head-guide/ko.md: replaced 9 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-compact-footprint-cross-category-scenario-guide",
       "repairs": [
-        "2026-compact-footprint-cross-category-scenario-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-compact-footprint-cross-category-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-compact-footprint-cross-category-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-compact-footprint-cross-category-scenario-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-compact-footprint-cross-category-scenario-guide/ko.md: replaced 20 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-cooling-mattress-pads-buying-guide",
       "repairs": [
-        "2026-cooling-mattress-pads-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-cooling-mattress-pads-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-cooling-mattress-pads-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-cooling-mattress-pads-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-cooling-mattress-pads-buying-guide/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-cordless-vacuums-scenario-guide",
       "repairs": [
-        "2026-cordless-vacuums-scenario-guide/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-cordless-vacuums-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-cordless-vacuums-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-countertop-ice-makers-buying-guide",
       "repairs": [
-        "2026-countertop-ice-makers-buying-guide/ko.md: replaced 14 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-countertop-ice-makers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-countertop-ice-makers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
-      ]
-    },
-    {
-      "slug": "2026-dehumidifiers-guide",
-      "repairs": [
-        "2026-dehumidifiers-guide/ko.md: replaced 15 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-dehumidifiers-midea-mad50c1-review",
       "repairs": [
-        "2026-dehumidifiers-midea-mad50c1-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-dehumidifiers-midea-mad50c1-review/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-dehumidifiers-midea-mad50c1-review/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-dehumidifiers-midea-mad50c1-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-dehumidifiers-midea-mad50c1-review/ko.md: replaced 13 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-dishwashers-explainer",
       "repairs": [
-        "2026-dishwashers-explainer/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-dishwashers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-dishwashers-explainer/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-dishwashers-explainer/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-electric-fans-buying-guide",
-      "repairs": [
-        "2026-electric-fans-buying-guide/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-dishwashers-explainer/ko.md: replaced 16 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-dishwashers-explainer/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-evaporative-coolers-buying-guide",
       "repairs": [
         "2026-evaporative-coolers-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-evaporative-coolers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-evaporative-coolers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-evaporative-coolers-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-evaporative-coolers-buying-guide/ko.md: replaced 6 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-family-3-5-home-essentials-scenario-guide",
       "repairs": [
-        "2026-family-3-5-home-essentials-scenario-guide/ko.md: replaced 23 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-family-3-5-home-essentials-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-family-3-5-home-essentials-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
@@ -243,22 +150,13 @@
       "slug": "2026-flagship-smartphone-deep-dive",
       "repairs": [
         "2026-flagship-smartphone-deep-dive/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-flagship-smartphone-deep-dive/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-flagship-smartphone-deep-dive/ko.md: replaced 7 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-flagship-smartphones-galaxy-z-fold-6-review",
       "repairs": [
-        "2026-flagship-smartphones-galaxy-z-fold-6-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-flagship-smartphones-galaxy-z-fold-6-review/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-flagship-smartphones-galaxy-z-fold-6-review/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-flagship-smartphones-galaxy-z-fold-6-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-gaming-consoles-scenario-guide",
-      "repairs": [
-        "2026-gaming-consoles-scenario-guide/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-flagship-smartphones-galaxy-z-fold-6-review/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -271,104 +169,60 @@
     {
       "slug": "2026-heatwave-blackout-home-readiness-checklist",
       "repairs": [
-        "2026-heatwave-blackout-home-readiness-checklist/en.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-heatwave-blackout-home-readiness-checklist/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-heatwave-blackout-home-readiness-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-heatwave-blackout-home-readiness-checklist/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-heatwave-blackout-home-readiness-checklist/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-induction-cooktops-buying-guide",
-      "repairs": [
-        "2026-induction-cooktops-buying-guide/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-laptops-buying-guide",
-      "repairs": [
-        "2026-laptops-buying-guide/ko.md: replaced 8 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-heatwave-blackout-home-readiness-checklist/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-mechanical-keyboards-keychron-q1-pro-review",
       "repairs": [
-        "2026-mechanical-keyboards-keychron-q1-pro-review/en.md: removed draft/preview URL links",
-        "2026-mechanical-keyboards-keychron-q1-pro-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-mechanical-keyboards-keychron-q1-pro-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-noise-cancelling-headphones-head-to-head",
-      "repairs": [
-        "2026-noise-cancelling-headphones-head-to-head/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-mechanical-keyboards-keychron-q1-pro-review/ko.md: replaced 6 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-portable-power-stations-buying-guide",
       "repairs": [
         "2026-portable-power-stations-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-portable-power-stations-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-portable-power-stations-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
+        "2026-portable-power-stations-buying-guide/ko.md: replaced 12 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-portable-power-stations-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-portable-ssd-explainer",
-      "repairs": [
-        "2026-portable-ssd-explainer/ko.md: replaced 8 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-portable-ssd-samsung-t9-review",
       "repairs": [
-        "2026-portable-ssd-samsung-t9-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-portable-ssd-samsung-t9-review/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-portable-ssd-samsung-t9-review/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-portable-ssd-samsung-t9-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-portable-vs-window-ac-head-to-head",
-      "repairs": [
-        "2026-portable-vs-window-ac-head-to-head/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-portable-vs-window-ac-head-to-head/ko.md: replaced 10 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-portable-ssd-samsung-t9-review/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-refrigerators-buying-guide",
       "repairs": [
-        "2026-refrigerators-buying-guide/ko.md: replaced 35 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-refrigerators-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-refrigerators-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-rice-cookers-explainer",
       "repairs": [
-        "2026-rice-cookers-explainer/ko.md: replaced 69 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-rice-cookers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-rice-cookers-explainer/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-robot-vacuums-scenario-guide",
       "repairs": [
-        "2026-robot-vacuums-scenario-guide/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-robot-vacuums-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-robot-vacuums-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-small-room-air-purifiers-head-to-head",
       "repairs": [
-        "2026-small-room-air-purifiers-head-to-head/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-small-room-air-purifiers-head-to-head/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-small-room-air-purifiers-head-to-head/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-small-room-air-purifiers-head-to-head/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-small-room-air-purifiers-head-to-head/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-smart-home-cameras-explainer",
       "repairs": [
-        "2026-smart-home-cameras-explainer/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-smart-home-cameras-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-smart-home-cameras-explainer/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
@@ -380,38 +234,21 @@
       ]
     },
     {
-      "slug": "2026-summer-bluetooth-speakers-guide",
-      "repairs": [
-        "2026-summer-bluetooth-speakers-guide/en.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-summer-budget-tablets-buying-guide",
-      "repairs": [
-        "2026-summer-budget-tablets-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-summer-budget-tablets-buying-guide/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
       "slug": "2026-summer-heat-bundle-buying-guide",
       "repairs": [
-        "2026-summer-heat-bundle-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-summer-heat-bundle-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-summer-heat-bundle-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-summer-heat-bundle-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-summer-heat-bundle-buying-guide/ko.md: replaced 8 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-television-buying-guide",
       "repairs": [
-        "2026-television-buying-guide/ko.md: replaced 7 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-television-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-television-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-under-300-cross-category-buying-guide",
       "repairs": [
-        "2026-under-300-cross-category-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
         "2026-under-300-cross-category-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-under-300-cross-category-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
@@ -419,10 +256,7 @@
     {
       "slug": "2026-usb-c-hubs-caldigit-ts4-review",
       "repairs": [
-        "2026-usb-c-hubs-caldigit-ts4-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-usb-c-hubs-caldigit-ts4-review/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-usb-c-hubs-caldigit-ts4-review/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-usb-c-hubs-caldigit-ts4-review/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-usb-c-hubs-caldigit-ts4-review/ko.md: replaced 6 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -435,17 +269,15 @@
     {
       "slug": "2026-washing-machines-scenario-guide",
       "repairs": [
-        "2026-washing-machines-scenario-guide/ko.md: replaced 17 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-washing-machines-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "2026-washing-machines-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "2026-water-purifiers-buying-guide",
       "repairs": [
-        "2026-water-purifiers-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-water-purifiers-buying-guide/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-water-purifiers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-water-purifiers-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-water-purifiers-buying-guide/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "2026-water-purifiers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
@@ -457,75 +289,32 @@
     {
       "slug": "2026-webcams-remote-work-head-to-head",
       "repairs": [
-        "2026-webcams-remote-work-head-to-head/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-webcams-remote-work-head-to-head/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-webcams-remote-work-head-to-head/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-webcams-remote-work-head-to-head/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "2026-webcams-remote-work-head-to-head/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-window-ac-lg-lw1217ersm-review",
       "repairs": [
-        "2026-window-ac-lg-lw1217ersm-review/en.md: removed draft/preview URL links",
-        "2026-window-ac-lg-lw1217ersm-review/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-window-ac-lg-lw1217ersm-review/ko.md: replaced 27 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-window-ac-room-scenario-guide",
-      "repairs": [
-        "2026-window-ac-room-scenario-guide/ko.md: replaced 8 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-window-ac-lg-lw1217ersm-review/en.md: removed draft/preview URL links"
       ]
     },
     {
       "slug": "2026-window-wall-ac-checklist",
       "repairs": [
-        "2026-window-wall-ac-checklist/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-window-wall-ac-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-window-wall-ac-checklist/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "2026-window-wall-ac-checklist/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-wireless-earbuds-head-to-head",
-      "repairs": [
-        "2026-wireless-earbuds-head-to-head/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-wireless-earbuds-head-to-head/ko.md: replaced 7 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-wireless-earbuds-head-to-head/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
-      "repairs": [
-        "aipick-editorial-review-tozo-nc9-pro-ldac/en.md: removed in-body duplicate of cover /images/posts/aipick-editorial-review-tozo-nc9-pro-ldac/tozo-nc9-pro.jpg",
-        "aipick-editorial-review-tozo-nc9-pro-ldac/en.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "aipick-editorial-review-tozo-nc9-pro-ldac/ko.md: removed in-body duplicate of cover /images/posts/aipick-editorial-review-tozo-nc9-pro-ldac/tozo-nc9-pro.jpg",
-        "aipick-editorial-review-tozo-nc9-pro-ldac/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-window-wall-ac-checklist/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "electric-blanket-safety-timers-wash-care-2026",
       "repairs": [
-        "electric-blanket-safety-timers-wash-care-2026/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "electric-blanket-safety-timers-wash-care-2026/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "electric-blanket-safety-timers-wash-care-2026/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "electric-blanket-safety-timers-wash-care-2026/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "electric-blanket-safety-timers-wash-care-2026/ko.md: replaced 7 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
+        "electric-blanket-safety-timers-wash-care-2026/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
       ]
     },
     {
       "slug": "humidifier-types-explained-ultrasonic-evaporative-mold-prevention",
       "repairs": [
-        "humidifier-types-explained-ultrasonic-evaporative-mold-prevention/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "humidifier-types-explained-ultrasonic-evaporative-mold-prevention/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "humidifier-types-explained-ultrasonic-evaporative-mold-prevention/ko.md: Related guides 5 → 5 links (indexable only, max 5)",
-        "humidifier-types-explained-ultrasonic-evaporative-mold-prevention/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
-      "repairs": [
-        "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/ko.md: repaired shortlist table / pipeline comments / numbered stump"
+        "humidifier-types-explained-ultrasonic-evaporative-mold-prevention/ko.md: replaced 5 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -533,14 +322,6 @@
       "repairs": [
         "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
         "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
-      ]
-    },
-    {
-      "slug": "tozo-s8-aura",
-      "repairs": [
-        "tozo-s8-aura/en.md: removed in-body duplicate of cover /images/posts/tozo-s8-aura/TOZOS8Aura.webp",
-        "tozo-s8-aura/ko.md: removed in-body duplicate of cover /images/posts/tozo-s8-aura/TOZOS8Aura.webp",
-        "tozo-s8-aura/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     }
   ],

@@ -20,7 +20,7 @@ coverImageAlt: 작은 침실의 HEPA 공기청정기
 coverImageAltKo: 작은 침실의 HEPA 공기청정기
 coverImageCredit: Uploaded via admin
 coverImageProvider: admin-upload
-updatedAt: '2026-12-20T12:22:41.977Z'
+updatedAt: '2026-12-21T09:17:31.424Z'
 automationBuffer: true
 publishedAt: '2026-06-30T13:06:30.000Z'
 imageSearchKeywords:
@@ -201,10 +201,10 @@ CADR은 공기청정기가 분당 깨끗한 공기를 얼마나 내보내는지 
 
 ## 관련 가이드
 
-- [작은 방용 공기청정기 3종 비교: 과연 어떤 제품이 공기를 제대로 정화할까?](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 소형 공기청정기 3종을 CADR·필터·소음으로 맞대결했습니다.
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 소형 공기청정기 3종을 CADR·필터·소음으로 맞대결했습니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 건조한 겨울 실내 습도와 결로를 관리하는 제습기 비교입니다.
-- [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
-- [초음파 vs 증발식 가습기: 작동 원리와 곰팡이 예방까지, 어떤 타입을 골라야 할까?](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 공기청정기와 함께 쓰는 가습기 유형을 설명합니다.
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 공기청정기와 함께 쓰는 가습기 유형을 설명합니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 공기청정기를 어떤 순서로 들일지 정리했습니다.
 ## 최종 평가
 

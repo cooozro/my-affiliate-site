@@ -24,7 +24,7 @@ coverImageAlt: 집 바닥을 청소하는 무선 스틱 청소기
 coverImageAltKo: 집 바닥을 청소하는 무선 스틱 청소기
 coverImageCredit: Photo by eMotion Tech / Unsplash
 coverImageSourceUrl: 'https://unsplash.com/photos/tmw-sC48Rb8'
-updatedAt: '2026-12-20T12:22:47.076Z'
+updatedAt: '2026-12-21T09:17:35.885Z'
 automationBuffer: true
 publishedAt: '2026-07-09T05:23:27.620Z'
 ---

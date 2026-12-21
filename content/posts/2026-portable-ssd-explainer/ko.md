@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 13595074
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/13595074/pexels-photo-13595074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:51.876Z'
+updatedAt: '2026-12-21T09:17:31.533Z'
 automationBuffer: true
 publishedAt: '2026-07-05T03:33:06.533Z'
 noindex: false
@@ -248,9 +248,9 @@ TBW는 보증 기간 동안 견디도록 표기한 총 기록량입니다. 일�
 
 ## 관련 가이드
 
-- [삼성 T9 포터블 SSD 리뷰: 2,000 MB/s 속도, 백업용으로 가치 있을까?](/ko/blog/2026-portable-ssd-samsung-t9-review) — 이 글에 나온 삼성 T9을 단독으로 리뷰한 글입니다.
+- [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 이 글에 나온 삼성 T9을 단독으로 리뷰한 글입니다.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 노트북과 SSD를 연결할 허브 선택 기준입니다.
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — SSD를 쓸 노트북의 포트·저장공간 기준입니다.
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — SSD를 쓸 노트북의 포트·저장공간 기준입니다.
 - [액션캠 고르기: 방수 깊이·손떨림 보정·마운트 호환이 4K 해상도보다 먼저다](/ko/blog/2026-action-cameras-buying-guide) — 4K 촬영분을 옮길 카메라 선택 기준입니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 촬영 장비와 함께 챙기는 보조배터리 기준입니다.
 ## 핵심 정리

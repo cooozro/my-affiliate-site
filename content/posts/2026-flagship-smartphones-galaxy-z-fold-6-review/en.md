@@ -27,7 +27,7 @@ coverImageProvider: press-kit
 modelPickId: galaxy-z-fold-6
 modelPickBrand: Samsung
 modelPickName: Galaxy Z Fold6
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:31.507Z'
 coverImageAssetId: 9ae65cb9fd
 coverImageSourceUrl: >-
   https://img.global.news.samsung.com/global/wp-content/uploads/2024/07/Samsung-Mobile-Galaxy-Unpacked-2024-Galaxy-Z-Fold6-and-Z-Flip6-Official-press-release_dl1-728x410.jpg
@@ -255,11 +255,10 @@ Price is the main fork. The Fold6 sits around ₩700,000–900,000 while newer g
 ## Related guides
 
 - [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — a buying guide to three bar flagships.
-- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — if stylus notes are the goal, compare a tablet.
 - [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — storage to pair with the Fold6.
 - [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a speaker to pair over Bluetooth.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — if stylus notes are the goal, compare a tablet.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — indoor gadgets for the summer.
-
 ## Final verdict
 
 | Product | Recommended for | Skip if |

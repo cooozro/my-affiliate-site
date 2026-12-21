@@ -17,19 +17,23 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: '/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-whisen-window-air-conditioner-cover.jpg'
-coverImageAlt: 'LG Whisen Objet Collection Edge window air conditioner official product photo for the LG LW1217ERSM review'
-coverImageAltKo: 'LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+coverImage: >-
+  /images/posts/2026-window-ac-lg-lw1217ersm-review/lg-whisen-window-air-conditioner-cover.jpg
+coverImageAlt: >-
+  LG Whisen Objet Collection Edge window air conditioner official product photo
+  for the LG LW1217ERSM review
+coverImageAltKo: LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 modelPickId: lg-lw1217ersm
 modelPickBrand: LG
 modelPickName: LW1217ERSM
 pressKitGallery: 'https://www.lgnewsroom.com/'
-updatedAt: '2026-12-20T12:22:57.219Z'
+updatedAt: '2026-12-21T09:17:43.316Z'
 publishedAt: '2026-08-19T10:07:51.424Z'
 automationBuffer: true
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA='
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA=
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on coverage, installation conditions, noise, and price — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
@@ -242,7 +246,7 @@ No. The LW1217ERSM is known to use a digital panel and remote without built-in W
 ## Related guides
 
 - [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — window-unit selection by room size and window structure.
-- [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
+- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
 - [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — how to calculate coverage and running cost.
 - [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — four portable and window units compared on installation and price.
 - [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…

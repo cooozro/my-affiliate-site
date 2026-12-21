@@ -1,6 +1,8 @@
 ---
 title: 'Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared'
-description: 'Five Coupang webcams and four AliExpress options compared on resolution, autofocus, microphone and price, checked 20 December 2026.'
+description: >-
+  Five Coupang webcams and four AliExpress options compared on resolution,
+  autofocus, microphone and price, checked 20 December 2026.
 date: '2026-09-05'
 tags:
   - webcams
@@ -15,16 +17,19 @@ topicId: webcams
 topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: '/images/posts/2026-webcams-remote-work-head-to-head/logitech-brio-100-webcam-cover.jpg'
-coverImageAlt: 'Logitech Brio 100 webcam official product photo for the video call webcam comparison'
-coverImageAltKo: '로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+updatedAt: '2026-12-21T09:17:31.584Z'
+coverImage: >-
+  /images/posts/2026-webcams-remote-work-head-to-head/logitech-brio-100-webcam-cover.jpg
+coverImageAlt: >-
+  Logitech Brio 100 webcam official product photo for the video call webcam
+  comparison
+coverImageAltKo: 로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 publishedAt: '2026-09-05T01:20:47.504Z'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/cJAX4k6gUwANMX5NcNZBUKYbnGQe3WbTeKTV--0bbc5OIFj1SFSrS2HsCVbTyblOeyNtTG5W52JyB42oU552Uil5d1cxyCCiICB0mRbwptFOUXNKF9g69M2z5yJFD1_-TyN5LeGHRqclluR7vEaKeQO5faqEIbMUw7-WtUfLxmIGpuCKdFSK5J4joXQMCHXljiXvdubki6SR4A_kkeO64JRzvSZ30BCqhZrgSZBiHKiG0WJ3sa7QUXqb75l9pHd0PsoPAQm-SM4L0rcBJCUPgTSeH3hdqbZGLTyRW1QPbQYliO_J4lq79DUtmqw39Ao3HUbqAwpWrOa_f1iXSttk9kinPQfH91_AkYOf0wHb-bogaRaRapj6Ad7jBZp_PBcNpPmtouXsNulzNzfb1PuM940mAE2AZjwLuPFKWlRfH5MOoyveBmqlZwMDCFrHnJw6tfkwvRtolG9mVFNQnZD3GGYf9Q-27NpYWYzpXXZLgpkK9INxS7f0hebMnTr7C95-1Lyv76dHyRBmJA49aIfYU4o7pQ=='
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/cJAX4k6gUwANMX5NcNZBUKYbnGQe3WbTeKTV--0bbc5OIFj1SFSrS2HsCVbTyblOeyNtTG5W52JyB42oU552Uil5d1cxyCCiICB0mRbwptFOUXNKF9g69M2z5yJFD1_-TyN5LeGHRqclluR7vEaKeQO5faqEIbMUw7-WtUfLxmIGpuCKdFSK5J4joXQMCHXljiXvdubki6SR4A_kkeO64JRzvSZ30BCqhZrgSZBiHKiG0WJ3sa7QUXqb75l9pHd0PsoPAQm-SM4L0rcBJCUPgTSeH3hdqbZGLTyRW1QPbQYliO_J4lq79DUtmqw39Ao3HUbqAwpWrOa_f1iXSttk9kinPQfH91_AkYOf0wHb-bogaRaRapj6Ad7jBZp_PBcNpPmtouXsNulzNzfb1PuM940mAE2AZjwLuPFKWlRfH5MOoyveBmqlZwMDCFrHnJw6tfkwvRtolG9mVFNQnZD3GGYf9Q-27NpYWYzpXXZLgpkK9INxS7f0hebMnTr7C95-1Lyv76dHyRBmJA49aIfYU4o7pQ==
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on resolution, autofocus, microphone and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Webcams for remote work: Logitech Brio 100 to Elgato Facecam 4K compared
@@ -220,12 +225,11 @@ USB webcams are often plug-and-play, but companion software and warranty are ove
 
 ## Related guides
 
-- [Webcam checklist: native resolution, autofocus, mic, low light and mount](/en/blog/2026-webcams-checklist) — the pre-purchase checklist for webcams.
+- [Webcam Checklist: Native Resolution, Autofocus, Mic, Low Light, and Mount Fit](/en/blog/2026-webcams-checklist) — the pre-purchase checklist for webcams.
+- [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — a home-desk keyboard review.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — the laptop to pair with the webcam.
+- [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — choosing a monitor for the home desk.
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — the hub your webcam plugs into.
-- [Which budget monitor should you buy? A scenario guide](/en/blog/2026-budget-monitors-scenario-guide) — choosing a monitor for the home desk.
-- [Keychron Q1 Pro review: is the gasket-mount wireless custom still worth it?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — a home-desk keyboard review.
-- [Budget laptops for college: five Coupang picks and four AliExpress options compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — the laptop to pair with the webcam.
-
 ## Final verdict
 
 | Product | Recommended for | Skip if |

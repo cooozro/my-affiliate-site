@@ -23,7 +23,7 @@ imageSearchKeywords:
   - home dehumidifier
   - room dehumidifier appliance
 coverImageAltKo: 습한 실내의 제습기
-updatedAt: '2026-12-20T12:22:47.467Z'
+updatedAt: '2026-12-21T09:17:31.484Z'
 topicId: meta-dehumidifiers
 topicCluster: air-quality
 automationBuffer: true
@@ -196,11 +196,11 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 ## 관련 가이드
 
+- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — 대용량 제습기 단일 모델의 용량·소음·전기요금을 살펴봤습니다.
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 겨울 실내 공기질을 함께 관리하는 공기청정기 비교입니다.
-- [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 실내 건조와 세탁 환경을 함께 보는 세탁기 가이드입니다.
-- [Midea MAD50C1ZWS 제습기 리뷰: 50파인트 용량, 소음, 그리고 실제 하루 전기요금](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — 대용량 제습기 단일 모델의 용량·소음·전기요금을 살펴봤습니다.
-- [작은 방용 공기청정기 3종 비교: 과연 어떤 제품이 공기를 제대로 정화할까?](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 소형 공기청정기 3종을 맞대결했습니다.
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 소형 공기청정기 3종을 맞대결했습니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

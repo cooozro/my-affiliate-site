@@ -27,7 +27,7 @@ coverImageProvider: pexels
 coverImageAssetId: 6937666
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/6937666/pexels-photo-6937666.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.397Z'
+updatedAt: '2026-12-21T09:17:31.581Z'
 automationBuffer: true
 publishedAt: '2026-07-04T01:56:28.535Z'
 ---
@@ -236,8 +236,8 @@ USB webcams are usually plug-and-play with no driver, so they work. But 4K and 6
 
 ## Related guides
 
-- [Logitech Brio 505 vs Razer Kiyo Pro Ultra vs Insta360 Link: Which Webcam Survives a Summer of Video Calls?](/en/blog/2026-webcams-remote-work-head-to-head) — a three-way mid-range webcam comparison.
-- [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — a laptop for online classes.
+- [Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared](/en/blog/2026-webcams-remote-work-head-to-head) — a three-way mid-range webcam comparison.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — a laptop for online classes.
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — hubs for cameras and card readers.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — the monitor your webcam will sit on.
 - [First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First](/en/blog/2026-budget-mechanical-keyboards-guide) — the rest of the home-office desk.

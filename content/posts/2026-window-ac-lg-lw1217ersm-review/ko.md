@@ -17,19 +17,21 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: '/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-whisen-window-air-conditioner-cover.jpg'
-coverImageAlt: 'LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+coverImage: >-
+  /images/posts/2026-window-ac-lg-lw1217ersm-review/lg-whisen-window-air-conditioner-cover.jpg
+coverImageAlt: LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 modelPickId: lg-lw1217ersm
 modelPickBrand: LG
 modelPickName: LW1217ERSM
 pressKitGallery: 'https://www.lgnewsroom.com/'
-updatedAt: '2026-12-20T12:22:57.260Z'
+updatedAt: '2026-12-21T09:17:31.587Z'
 publishedAt: '2026-08-19T10:07:51.424Z'
 automationBuffer: true
-coverImageAltKo: 'LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA='
+coverImageAltKo: LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA=
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 적용 면적, 설치 조건, 소음, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·평점·주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -242,7 +244,7 @@ LG LW1217ERSM은 표준 115V 접지 콘센트를 사용하며, 전용 15A 회로
 ## 관련 가이드
 
 - [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방 크기와 창문 구조에 맞춘 창문형 선택 기준입니다.
-- [창문형 에어컨 vs 벽걸이 에어컨: 올여름 구매 전 7단계 체크리스트](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
+- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
 - [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — 적용 면적과 전기요금을 계산하는 방법입니다.
 - [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 이동식·창문형 4종을 설치와 가격으로 비교했습니다.
 - [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·듀플렉스·신일·샤오미 선풍기 5종과 알리 휴대용 4종을 풍량, 소음, 소비전력, 가격으로 비교…

@@ -22,17 +22,18 @@ imageSearchKeywords:
   - cooling mattress pad bed
   - bedroom summer bed
   - mattress topper bedroom
-coverImage: '/images/posts/2026-cooling-mattress-pads-buying-guide/inhand-cooling-mattress-pad-cover.jpg'
-coverImageAlt: '인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진'
-coverImageAltKo: '인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/2QizGFDznyeOq7Rk2YzahoDcTE2s0T14ITrxga-EJSt-v3f1wIFNVhZUgsu3b-7PH3t8M_39SIzbrWnvAcERBv-tkln2bUHSrGJbEjuujTdcn2WZjdTvOzFvwMd92Kxaz9lHIH1gXmFzq4K7qoEGLbWeteyT7LrHk70LRjME27K4HZPAww2Z_XbPKufAQqHDQO8fpAXB7x-H2VxK2w4Nd0s5QObsuZblPbmejHo9J3naFmtCJbuzOMe4S1HDQ6T_PVAvgEasYwYSnS7pglZGOd97MPZE-PYXMa_Xx8xra26FiGgaRhNkhsB2ZjjqFLVYcoD_ymplkktHNLWRpQZp6I42ijoFvKNIPpmBmrsjMyB4F7nHR4At5__p7v_j2Ixj4G0t7EUz6vLZ4kFdzctYNZ0d74RzNCSjNqtcxEVD7Uib_WKDGC_X5cxWgN4ufAaSBTc-v5lIpH4lCScQ330gSzCPjiRnn9APSs_ptsvtnE8KKlby3VSZ9IuFuJq4nKvpkcIW5AQC2l25m7-4owLkO2LIpmx0ejbIcg=='
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-cooling-mattress-pads-buying-guide/inhand-cooling-mattress-pad-cover.jpg
+coverImageAlt: 인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진
+coverImageAltKo: 인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/2QizGFDznyeOq7Rk2YzahoDcTE2s0T14ITrxga-EJSt-v3f1wIFNVhZUgsu3b-7PH3t8M_39SIzbrWnvAcERBv-tkln2bUHSrGJbEjuujTdcn2WZjdTvOzFvwMd92Kxaz9lHIH1gXmFzq4K7qoEGLbWeteyT7LrHk70LRjME27K4HZPAww2Z_XbPKufAQqHDQO8fpAXB7x-H2VxK2w4Nd0s5QObsuZblPbmejHo9J3naFmtCJbuzOMe4S1HDQ6T_PVAvgEasYwYSnS7pglZGOd97MPZE-PYXMa_Xx8xra26FiGgaRhNkhsB2ZjjqFLVYcoD_ymplkktHNLWRpQZp6I42ijoFvKNIPpmBmrsjMyB4F7nHR4At5__p7v_j2Ixj4G0t7EUz6vLZ4kFdzctYNZ0d74RzNCSjNqtcxEVD7Uib_WKDGC_X5cxWgN4ufAaSBTc-v5lIpH4lCScQ330gSzCPjiRnn9APSs_ptsvtnE8KKlby3VSZ9IuFuJq4nKvpkcIW5AQC2l25m7-4owLkO2LIpmx0ejbIcg==
+updatedAt: '2026-12-21T09:17:35.735Z'
 publishedAt: '2026-07-18T03:46:35.985Z'
 automationBuffer: true
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 소재 표기, 인증(오코텍스·KC), 세탁 가능 여부, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 냉감패드·쿨매트, 1.8만 원대부터 4.9만 원까지 — 소재·인증·세탁으로 고르기
@@ -44,7 +45,7 @@ automationBuffer: true
 1. **소재 표기를 먼저 본다.** 아이스실크·냉감 원단·고밀도 직물처럼 표기가 다르며, 피부에 닿는 촉감과 세탁 후 변형 정도가 달라집니다.
 2. **인증은 오코텍스와 KC를 확인한다.** 온다쿨은 오코텍스 인증을, 누메로는 KC인증을 판매 제목에 표기합니다.
 3. **세탁 가능 여부가 관리 비용을 가른다.** 물세탁이 되는 제품은 여름 내내 위생을 유지하기 쉽고, 안 되는 제품은 커버·패드를 따로 써야 합니다.
-4. **가격대는 1.8만~4.9만 원으로 갈린다.** 2만 원 안팎 입문 제품과 5만 원 고밀도 제품의 차이는 두께·마감·고정 방식에서 확인해야 합니다.
+4. **가격대는 1.8만약 4.9만 원으로 갈린다.** 2만 원 안팎 입문 제품과 5만 원 고밀도 제품의 차이는 두께·마감·고정 방식에서 확인해야 합니다.
 5. **알리의 냉감 블랭킷·시트는 보조 레이어로 좋다.** 국내 쿠팡 패드와 별개로, 얇은 여름 이불·시트를 저렴하게 더할 수 있습니다.
 
 | 모델 | 조회가 | 소재·특징 표기 | 인증 표기 | 세탁·관리 | 이런 분께 맞다 |
@@ -229,15 +230,14 @@ automationBuffer: true
 
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 반대 계절 매트를 고르는 기준입니다.
 - [전기장판 안전 인증·타이머·세탁, 표기에서 무엇을 봐야 할까](/ko/blog/electric-blanket-safety-timers-wash-care-2026) — 전기매트 안전 표기 설명입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 침실 습도와 수면 환경입니다.
-- [창문을 몇 주 동안 닫아야 할 때: 여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방·수면 용품을 함께 보는 글입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 수면 환경에 맞춘 가전 선택입니다.
-
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방·수면 용품을 함께 보는 글입니다.
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 침실 습도와 수면 환경입니다.
 ## 핵심 정리
 
 1. **수동형 냉감패드는 보조 레이어다.** 초기 냉감은 좋지만 밤새 지속 냉각은 에어컨·선풍기와 함께 해야 합니다.
 2. **소재·인증 표기를 본다.** 오코텍스(온다쿨), KC인증(누메로)처럼 제목에 적힌 인증을 확인합니다.
-3. **가격은 1.8만~4.9만 원.** 입문은 INHAND 쿨잠(18,400원), 인증은 온다쿨(22,490원), 고밀도는 누메로(49,000원)입니다.
+3. **가격은 1.8만약 4.9만 원.** 입문은 INHAND 쿨잠(18,400원), 인증은 온다쿨(22,490원), 고밀도는 누메로(49,000원)입니다.
 4. **사이즈와 고정 방식을 먼저 잰다.** 커버형·고무 밴드형·패드형이 다릅니다.
 5. **알리는 시트·블랭킷 보조로 쓴다.** 저렴한 냉감 시트($5.38)·쿨링 블랭킷($11.41)은 보조 레이어로 유용합니다.
 

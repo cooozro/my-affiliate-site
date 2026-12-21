@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 13595074
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/13595074/pexels-photo-13595074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.321Z'
+updatedAt: '2026-12-21T09:17:31.532Z'
 automationBuffer: true
 publishedAt: '2026-07-05T03:33:06.533Z'
 noindex: false
@@ -250,9 +250,9 @@ Let a cold SSD from outdoors sit indoors before connecting, keep it in a waterpr
 
 ## Related guides
 
-- [Samsung T9 Portable SSD Review: Is 2,000 MB/s Worth It for Backup?](/en/blog/2026-portable-ssd-samsung-t9-review) — a standalone review of the Samsung T9 mentioned here.
+- [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — a standalone review of the Samsung T9 mentioned here.
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — choosing a hub to connect a laptop and SSD.
-- [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — ports and storage of the laptop you will pair with the SSD.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — ports and storage of the laptop you will pair with the SSD.
 - [Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K Numbers](/en/blog/2026-action-cameras-buying-guide) — the 4K camera whose footage you will move.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — power banks to carry alongside your gear.
 ## Key takeaways

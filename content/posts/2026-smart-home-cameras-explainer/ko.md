@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 16423102
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/16423102/pexels-photo-16423102.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:53.667Z'
+updatedAt: '2026-12-21T09:17:40.798Z'
 automationBuffer: true
 publishedAt: '2026-07-08T07:17:54.698Z'
 ---
@@ -228,9 +228,9 @@ RTSP는 카메라가 영상 스트림을 실시간으로 내보내는 표준으�
 ## 관련 가이드
 
 - [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 빈집 청소·반려동물 털을 위한 실내 가전 시나리오입니다.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 집을 비울 때 점검할 안전 체크리스트입니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 집 안전·가전을 한 번에 정리한 글입니다.
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 겨울철 빈집 화재·전력 안전을 점검하는 글입니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 집을 비울 때 점검할 안전 체크리스트입니다.
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 겨울 실내 공기·반려동물 환경 관리입니다.
 ## 핵심 정리
 

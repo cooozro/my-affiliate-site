@@ -22,7 +22,7 @@ coverImage: >-
 coverImageAlt: JBL Flip 7 휴대용 스피커 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of JBL (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-12-20T12:22:58.707Z'
+updatedAt: '2026-12-21T09:17:31.604Z'
 coverImageAssetId: 8aa5d58b1d
 coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
@@ -189,7 +189,7 @@ Sony SRS-XE300은 판매 제목에 핸즈프리 통화 기능이 명시돼 있�
 
 ## 관련 가이드
 
-- [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 소니의 더 큰 파티용 스피커를 리뷰했습니다.
+- [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 소니의 더 큰 파티용 스피커를 리뷰했습니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 방수 등급과 출력 기준으로 스피커를 고르는 기본 가이드입니다.
 - [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 야외에서 함께 쓰는 무선 이어폰 비교입니다.

@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8533358
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8533358/pexels-photo-8533358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:54.628Z'
+updatedAt: '2026-12-21T09:17:31.561Z'
 publishedAt: '2026-07-08T02:58:57.557Z'
 automationBuffer: true
 ---
@@ -189,7 +189,7 @@ For e-books and carrying around, 8–9 inches; for video, lectures, and notes, 1
 
 ## Related guides
 
-- [Budget Tablets for Reading and Video: A Scenario Guide to Display, Storage, and Stylus Support](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — choosing a tablet for reading and video.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — choosing a tablet for reading and video.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Checked 20 December 2026: five 27-inch Coupang monitors (Qubix, Kleinz, Hansung, Juyon) c…
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — a companion phone comparison.
 - [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — the same budget across other categories.

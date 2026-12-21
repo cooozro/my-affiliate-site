@@ -1,6 +1,8 @@
 ---
 title: '키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?'
-description: '키크론 Q1 Pro의 가스켓 마운트, 무선, QMK/VIA, 빌드 품질을 정리하고 2026년 12월 20일 쿠팡 5종·알리 4종 가격과 대안을 비교합니다.'
+description: >-
+  키크론 Q1 Pro의 가스켓 마운트, 무선, QMK/VIA, 빌드 품질을 정리하고 2026년 12월 20일 쿠팡 5종·알리 4종 가격과
+  대안을 비교합니다.
 date: '2026-09-09'
 tags:
   - 키크론 Q1 Pro
@@ -15,21 +17,22 @@ topicId: mechanical-keyboards
 topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: '/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-official-cover.jpg'
-coverImageAlt: 'Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-modelPickId: 'keychron-q1-pro'
-modelPickBrand: 'Keychron'
-modelPickName: 'Q1 Pro'
+updatedAt: '2026-12-21T09:17:38.692Z'
+coverImage: >-
+  /images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-official-cover.jpg
+coverImageAlt: Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+modelPickId: keychron-q1-pro
+modelPickBrand: Keychron
+modelPickName: Q1 Pro
 pressKitGallery: 'https://www.google.com/search?q=Keychron%20Q1%20Pro%20press%20kit'
 publishedAt: '2026-09-09T00:57:59.835Z'
 automationBuffer: true
-coverImageAltKo: 'Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Op_dckNXdf4MP-92OlEguVyqUuGd6woa50zQx8O7eXZ1pH8oD0-n7EeQvspWpus2eYjbG75IJQKc-QQQgY1zdiShRLYEtktZEPkZvZ78O9NEfI8rLDKqcoipgG_sG4WbJqXgfRqmOmS0ZS0jdmUWOgThnXXmojfYEHreiAM1pLRB_AiuGJlnDmjfwvBA7bEBAClvwRkviIUsjVIeYBOfvXtIZ1UdPJpc7q_o5e03aDM4Kalddd-Qz5yvY1jtC79ZDM0Nwe6G9rCt4EB_p2d8kpHK4LLp5JsQKCQCjwoVVa56Ux2xqo1n3bnPsxRjsbXoYvZUZk08etkypt-hQTyTk5iIn6p9K24dxrWwU_Og8UzKLA8TUMYVSh7LvJM8K-T10vyvFsPJX6CW37x12QVdPIWrTZfyghxVE5ijAHQ6gQMwnQCgcQ0uQH8azuZ6YsV4ZETQL93w0doWlC-MlsyCCwri2BHU9-WtIk2Rd_94_frWFVn2tCcr4cupc2YyTRFnMvnisanCQOEMf-t2Pm8xkoXipm7vFJQfdV9SpQDLJDQ-Py3i'
+coverImageAltKo: Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/Op_dckNXdf4MP-92OlEguVyqUuGd6woa50zQx8O7eXZ1pH8oD0-n7EeQvspWpus2eYjbG75IJQKc-QQQgY1zdiShRLYEtktZEPkZvZ78O9NEfI8rLDKqcoipgG_sG4WbJqXgfRqmOmS0ZS0jdmUWOgThnXXmojfYEHreiAM1pLRB_AiuGJlnDmjfwvBA7bEBAClvwRkviIUsjVIeYBOfvXtIZ1UdPJpc7q_o5e03aDM4Kalddd-Qz5yvY1jtC79ZDM0Nwe6G9rCt4EB_p2d8kpHK4LLp5JsQKCQCjwoVVa56Ux2xqo1n3bnPsxRjsbXoYvZUZk08etkypt-hQTyTk5iIn6p9K24dxrWwU_Og8UzKLA8TUMYVSh7LvJM8K-T10vyvFsPJX6CW37x12QVdPIWrTZfyghxVE5ijAHQ6gQMwnQCgcQ0uQH8azuZ6YsV4ZETQL93w0doWlC-MlsyCCwri2BHU9-WtIk2Rd_94_frWFVn2tCcr4cupc2YyTRFnMvnisanCQOEMf-t2Pm8xkoXipm7vFJQfdV9SpQDLJDQ-Py3i
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 가스켓 마운트, 무선 연결, QMK/VIA, 빌드 품질과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?
@@ -81,7 +84,7 @@ QMK/VIA를 무선에서도 쓸 수 있다는 점이 Q1 Pro의 차별점입니다
 
 **단점**
 
-- **가격:** 이 글의 쿠팡 조회가 기준으로 Q1 Pro 신품은 41만~46만 원대입니다. 저렴한 가스켓 키보드보다 분명히 비쌉니다.
+- **가격:** 이 글의 쿠팡 조회가 기준으로 Q1 Pro 신품은 41만약 46만 원대입니다. 저렴한 가스켓 키보드보다 분명히 비쌉니다.
 - **넘버패드 없음:** 75% 배열이라 숫자 입력이 많은 업무에는 별도 넘버패드가 필요할 수 있습니다.
 - **무게:** 약 1.5kg대로 휴대용으로는 부담이 있습니다.
 - **동글·구성 확인 필요:** 2.4GHz 동글 포함 여부와 스위치·키캡 옵션은 판매 제목과 판매 페이지에서 확인해야 합니다.
@@ -96,7 +99,7 @@ QMK/VIA를 무선에서도 쓸 수 있다는 점이 Q1 Pro의 차별점입니다
 | 연결 | 블루투스·2.4GHz·유선 | 무선 | 무선 8K |
 | 하우징 | 알루미늄 | 판매 페이지 확인 | 판매 페이지 확인 |
 | 프로그래밍 | QMK/VIA | 판매 페이지 확인 | 판매 페이지 확인 |
-| 조회 가격 | 416,970~461,850원 | $42.11 | $249.99 |
+| 조회 가격 | 416,970–461,850원 | $42.11 | $249.99 |
 
 ## 쿠팡에서 조회한 키크론 키보드 5종 (2026년 12월 20일 조회)
 
@@ -250,27 +253,26 @@ QMK/VIA를 무선에서도 쓸 수 있다는 점이 Q1 Pro의 차별점입니다
 
 ### 2026년에 키크론 Q1 Pro는 가격 대비 가치가 있나요?
 
-알루미늄 하우징과 가스켓 마운트, 무선 QMK/VIA를 한 제품에 담고 싶다면 가치가 있습니다. 이 글의 쿠팡 조회가 기준으로 Q1 Pro는 41만~46만 원대(리퍼 310,600원)입니다. 가격이 부담되면 AULA F75($42.11)나 AULA F87 Pro($38.81)를 대안으로 비교해 보세요.
+알루미늄 하우징과 가스켓 마운트, 무선 QMK/VIA를 한 제품에 담고 싶다면 가치가 있습니다. 이 글의 쿠팡 조회가 기준으로 Q1 Pro는 41만약 46만 원대(리퍼 310,600원)입니다. 가격이 부담되면 AULA F75($42.11)나 AULA F87 Pro($38.81)를 대안으로 비교해 보세요.
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 알루미늄 하우징과 가스켓 마운트, 무선 QMK/VIA를 한 번에 갖춘 75% 키보드를 찾고, 30만~46만 원 예산을 잡을 수 있는 분. 리퍼비시(310,600원)나 Q1 Ultra(367,880원)로 가격을 낮출 수도 있습니다.
+**이런 분께 추천:** 알루미늄 하우징과 가스켓 마운트, 무선 QMK/VIA를 한 번에 갖춘 75% 키보드를 찾고, 30만약 46만 원 예산을 잡을 수 있는 분. 리퍼비시(310,600원)나 Q1 Ultra(367,880원)로 가격을 낮출 수도 있습니다.
 
 **이런 분은 패스:** 넘버패드가 필수라면 75% 배열인 Q1 Pro는 맞지 않습니다. 저렴한 75% 무선 키보드로 충분하다면 알리 AULA F75($42.11)가 낫습니다. 휴대용 키보드가 필요하다면 1.5kg대의 알루미늄 바디는 부담입니다. 자석축 래피드트리거가 목적이라면 Q1 HE(489,900원)를 별도로 비교하세요.
 
 ## 관련 가이드
 
-- [첫 기계식 키보드? 핫스왑·스위치 타입·배열부터](/ko/blog/2026-budget-mechanical-keyboards-guide) — 기계식 키보드 입문 기준입니다.
-- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 책상 주변기기 구매 가이드입니다.
+- [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 기계식 키보드 입문 기준입니다.
+- [화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지](/ko/blog/2026-webcams-remote-work-head-to-head) — 재택 책상 웹캠 비교입니다.
 - [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — 데스크 셋업 도킹스테이션 리뷰입니다.
-- [화상 회의용 웹캠 5종 비교](/ko/blog/2026-webcams-remote-work-head-to-head) — 재택 책상 웹캠 비교입니다.
 - [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 키보드와 함께 쓸 노트북 비교입니다.
-
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 책상 주변기기 구매 가이드입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| 키크론 Q1 Pro 신품 (416,970~461,850원) | 알루미늄·가스켓·무선 QMK/VIA | 30만 원 이하 예산이다 |
+| 키크론 Q1 Pro 신품 (416,970–461,850원) | 알루미늄·가스켓·무선 QMK/VIA | 30만 원 이하 예산이다 |
 | 리퍼비시 Q1 Pro (310,600원) | Q1 Pro를 예산을 낮춰 원한다 | 리퍼 조건을 감수하기 어렵다 |
 | 키크론 Q1 Ultra (367,880원) | 8K 폴링과 3모드를 원한다 | QMK/VIA 지원을 먼저 따진다 |
 | 키크론 Q1 HE (489,900원) | 자석축 래피드트리거 게이밍 | 일반 기계식으로 충분하다 |
@@ -279,4 +281,4 @@ QMK/VIA를 무선에서도 쓸 수 있다는 점이 Q1 Pro의 차별점입니다
 | 알리 Keychron C1 Pro 8K ($64.72) | 키크론 QMK 유선 TKL | 무선이 필요하다 |
 | 알리 Keychron Q6 Ultra 8K ($249.99) | 풀사이즈 키크론 무선 | 가격이 부담된다 |
 
-키크론 Q1 Pro는 **알루미늄 하우징, 가스켓 마운트, 무선 QMK/VIA를 한 제품에 담은 75% 커스텀 키보드**라는 점이 핵심 가치입니다. 2026년 12월 20일 쿠팡 조회가 기준으로 신품은 416,970~461,850원, 리퍼비시는 310,600원이었고, 같은 폼팩터를 저렴하게 쓰려면 알리 AULA F75($42.11)를 대안으로 둘 수 있습니다. 넘버패드와 휴대성이 중요하다면 다른 배열을 고르세요.
+키크론 Q1 Pro는 **알루미늄 하우징, 가스켓 마운트, 무선 QMK/VIA를 한 제품에 담은 75% 커스텀 키보드**라는 점이 핵심 가치입니다. 2026년 12월 20일 쿠팡 조회가 기준으로 신품은 416,970–461,850원, 리퍼비시는 310,600원이었고, 같은 폼팩터를 저렴하게 쓰려면 알리 AULA F75($42.11)를 대안으로 둘 수 있습니다. 넘버패드와 휴대성이 중요하다면 다른 배열을 고르세요.

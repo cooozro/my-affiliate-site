@@ -17,7 +17,7 @@ coverImage: >-
   /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg
 coverImageAlt: 책상 위의 스마트폰
 coverImageCredit: Photo by Andrey Matveev / Pexels
-updatedAt: '2026-12-20T12:22:44.902Z'
+updatedAt: '2026-12-21T09:17:31.457Z'
 automationBuffer: true
 publishedAt: '2026-06-26T02:57:56.000Z'
 coverImageProvider: pexels
@@ -245,8 +245,8 @@ noindex: false
 
 ## 관련 가이드
 
-- [가성비 폰, 실제로 뭘 사야 할까? 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 사용 시나리오별 예산 폰 선택 가이드입니다.
-- [플래그십 폰 지금 사야 할까? 갤럭시 S26 울트라 vs 아이폰 17 프로 vs 픽셀 10 프로 — 어떤 업그레이드가 진짜 합리적일까?](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
+- [가성비 폰, 실제로 뭘 사야 할까? 5종 비교와 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 사용 시나리오별 예산 폰 선택 가이드입니다.
+- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 폰과 함께 챙기는 보조배터리 기준입니다.
 - [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 같은 예산으로 다른 제품을 살 때의 가치 비교입니다.
 - [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 폰과 함께 쓸 이어폰의 코덱·ANC 비교입니다.

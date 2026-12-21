@@ -22,7 +22,7 @@ coverImage: >-
 coverImageAlt: 책상 위에 놓인 플래그십 스마트폰 비교 이미지
 coverImageCredit: Official press image courtesy of Apple (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-12-20T12:22:41.284Z'
+updatedAt: '2026-12-21T09:17:31.506Z'
 automationBuffer: false
 coverImageAltKo: 책상 위에 놓인 플래그십 스마트폰 비교 이미지
 ---
@@ -125,11 +125,11 @@ coverImageAltKo: 책상 위에 놓인 플래그십 스마트폰 비교 이미지
 
 ## 관련 가이드
 
-- [플래그십 폰 지금 사야 할까? 갤럭시 S26 울트라 vs 아이폰 17 프로 vs 픽셀 10 프로 — 어떤 업그레이드가 진짜 합리적일까?](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
-- [가성비 폰, 실제로 뭘 사야 할까? 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 게임, 카메라, 배터리 수명 등 실제 사용 목적별로 2026년 가성비 스마트폰을 분석합니다. 칩셋, 카메라, 배터리 사양 중 무엇이 중요한지 알려드립니다.
+- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
+- [가성비 폰, 실제로 뭘 사야 할까? 5종 비교와 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 게임, 카메라, 배터리 수명 등 실제 사용 목적별로 2026년 가성비 스마트폰을 분석합니다. 칩셋, 카메라, 배터리 사양 중 무엇이 중요한지 알려드립니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 ## 실무에서 확인할 점
 
 공개 스펙시트에서 용량·포트·펌웨어 표기를 대조하세요. What to verify before you shortlist: 제조사 페이지의 최신 표가 이 글보다 우선합니다.

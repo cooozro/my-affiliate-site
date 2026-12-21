@@ -16,13 +16,15 @@ topicCluster: accessories
 writingProvider: deepseek
 createdAt: '2026-08-26T10:41:08.478Z'
 liveData: true
-coverImage: '/images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/urbaneus-pd-power-bank-cover.jpg'
-coverImageAlt: '어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T12:22:41.435Z'
-coverImageAltKo: '어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ='
+coverImage: >-
+  /images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/urbaneus-pd-power-bank-cover.jpg
+coverImageAlt: 어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:31.611Z'
+coverImageAltKo: 어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ=
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 
@@ -79,8 +81,8 @@ Anker, UGREEN, Baseus, Belkin, Zendure 모두 정격 용량과 포트별 사양�
 
 - [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — Anker 737 파워뱅크(PowerCore 24K)를 2026년 12월 가격, 기내 반입 규정, 실측 효율, Anker A1695·A110A·Baseus Bl…
 - [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — CalDigit TS4 썬더볼트 4 독을 실제 작업 흐름에 적용해 보았습니다. 18개 포트, 98W 충전, 호환성까지. 사야 할 사람, 기다려야 할 사람, 건너…
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 ## FAQ
 

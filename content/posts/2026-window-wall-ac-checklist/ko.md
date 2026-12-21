@@ -16,16 +16,18 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: '/images/posts/2026-window-wall-ac-checklist/samsung-bespoke-windowfit-ac-cover.jpg'
-coverImageAlt: '삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T14:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-window-wall-ac-checklist/samsung-bespoke-windowfit-ac-cover.jpg
+coverImageAlt: 삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:43.636Z'
 publishedAt: '2026-08-28T06:53:41.458Z'
 noindex: false
 automationBuffer: true
-coverImageAltKo: '삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw'
+coverImageAltKo: 삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 적용 면적, 설치 방식, 냉방 효율·전기, 설치비입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -59,7 +61,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkF
 | 항목 | 창문형 에어컨 | 벽걸이 에어컨 |
 | --- | --- | --- |
 | 설치 | 창틀에 끼우는 방식(일부 방문설치·자가설치) | 벽 상단 설치 + 실외기 + 배관 |
-| 적용 면적 예시 | 16.5~19.3㎡ (조회 제품 기준) | 18.7㎡(6평) 표기 |
+| 적용 면적 예시 | 16.5–19.3㎡ (조회 제품 기준) | 18.7㎡(6평) 표기 |
 | 장점 | 실외기·배관 부담이 적고 설치가 비교적 간단 | 넓은 방에 효율적, 실내기 소음이 상대적으로 낮음 |
 | 단점 | 창틀 조건 제약, 실내외기 일체형으로 소음·가격 부담 | 실외기 자리·설치비·철거·재설치 비용 |
 | 가격 예시(2026년 12월 20일) | LG 1,155,000원 · 삼성 707,870원 · 쿠쿠 560,000원 | LG 305,000원(수도권 설치) · 캐리어 408,380원 |
@@ -75,7 +77,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkF
 
 **장점:** LG 브랜드의 방문설치 창문형으로, 16.5㎡ 적용 면적과 LG 서비스망을 표기합니다.
 
-**한계:** 이 비교에서 가장 비싸며(1,155,000원), 16.5㎡는 다른 두 창문형(19.2~19.3㎡)보다 적용 면적이 작습니다.
+**한계:** 이 비교에서 가장 비싸며(1,155,000원), 16.5㎡는 다른 두 창문형(19.2–19.3㎡)보다 적용 면적이 작습니다.
 
 **추천 시나리오:** LG 서비스·방문설치를 중시하고 16.5㎡ 이하 방에 창문형을 설치하려는 경우.
 
@@ -215,27 +217,26 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkF
 
 모델마다 다릅니다. LG 벽걸이(305,000원)는 판매 제목에 "수도권설치"가 표기돼 있고, 캐리어 벽걸이(408,380원)는 "방문설치"가 표기돼 있습니다. 다만 기본설치 범위(배관 길이, 브래킷, 실외기 위치)를 넘으면 추가 비용이 붙으므로 결제 전에 판매 페이지·설치 상담에서 포함 범위를 확인하세요.
 
-### 알리익스프레스의 창문 키트(18~38달러)는 국내 창문형·이동식 에어컨에 맞나요?
+### 알리익스프레스의 창문 키트(18–38달러)는 국내 창문형·이동식 에어컨에 맞나요?
 
 창문 키트·배기 덕트는 배기구 지름과 창틀 규격이 맞아야 합니다. 15cm 평구 덕트($38.14)나 조절식 창문 키트($18.73)는 이동식 에어컨용으로 많이 쓰이지만, 국내 미닫이창·창문형 에어컨 본체와 호환되는지 판매 페이지의 치수를 확인하고 여유 있게 주문하세요.
 
 ## 관련 가이드
 
-- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 여름철 냉방과 함께 쓰는 공기청정기입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 습한 여름철 냉방 효율을 돕는 제습기입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 창문형 에어컨·제습기·선풍기 조합입니다.
-- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 에어컨과 함께 겨울 건조를 관리하는 기준입니다.
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 여름철 냉방과 함께 쓰는 공기청정기입니다.
 - [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — 냉방과 함께 쓰는 제습기 상세 비교입니다.
-
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 습한 여름철 냉방 효율을 돕는 제습기입니다.
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 에어컨과 함께 겨울 건조를 관리하는 기준입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| LG 휘센 창문형 16.5㎡ (1,155,000원) | LG 방문설치·서비스를 중시하고 16.5㎡ 이하 방이다 | 20만~55만 원을 절약하고 싶거나 19㎡ 이상 방이다 |
+| LG 휘센 창문형 16.5㎡ (1,155,000원) | LG 방문설치·서비스를 중시하고 16.5㎡ 이하 방이다 | 20만약 55만 원을 절약하고 싶거나 19㎡ 이상 방이다 |
 | 삼성 BESPOKE 무풍 윈도우핏 19.2㎡ (707,870원) | 실외기 없이 19㎡ 방을 무풍으로 냉방한다 | 창호 시공 조건이 맞지 않거나 70만 원대가 부담스럽다 |
 | 쿠쿠 인스퓨어 창문형 19.3㎡ (560,000원) | 19㎡대 창문형을 가장 합리적인 가격으로 설치한다 | 창틀 폭·창문 방식 조건을 확인하지 않았다 |
 | LG 인버터 벽걸이 6평 (305,000원) | 수도권에서 실외기 설치가 가능하고 6평 방을 벽걸이로 쓴다 | 실외기 자리가 없거나 수도권 밖이다 |
 | 캐리어 인버터 벽걸이 6평 (408,380원) | 로켓배송·방문설치로 6평 벽걸이를 원한다 | 기본설치 포함 범위·추가 비용을 확인하지 않았다 |
 | 알리 창문 키트 ($18.73) | 이동식 에어컨 배기용 저가 창문 키트가 필요하다 | 국내 창틀·배기구 호환을 확인하지 않았다 |
 
-창문형 vs 벽걸이 결정은 **면적 계산 → 창틀·실외기 조건 → 설치비 → 전기·소음** 순서로 확인하면 실패가 적습니다. 수도권 자가·아파트에서 실외기 자리가 있으면 **LG 벽걸이 6평(305,000원)·캐리어 벽걸이 6평(408,380원)**, 실외기 없이 원룸·오피스텔에 설치하려면 **쿠쿠 인스퓨어 창문형 19.3㎡(560,000원)·삼성 무풍 윈도우핏 19.2㎡(707,870원)·LG 휘센 창문형 16.5㎡(1,155,000원)** 순으로 비교해 보세요. 창문 키트·배기 부품은 알리익스프레스에서 $8.57~$38.14로 보조할 수 있습니다.
+창문형 vs 벽걸이 결정은 **면적 계산 → 창틀·실외기 조건 → 설치비 → 전기·소음** 순서로 확인하면 실패가 적습니다. 수도권 자가·아파트에서 실외기 자리가 있으면 **LG 벽걸이 6평(305,000원)·캐리어 벽걸이 6평(408,380원)**, 실외기 없이 원룸·오피스텔에 설치하려면 **쿠쿠 인스퓨어 창문형 19.3㎡(560,000원)·삼성 무풍 윈도우핏 19.2㎡(707,870원)·LG 휘센 창문형 16.5㎡(1,155,000원)** 순으로 비교해 보세요. 창문 키트·배기 부품은 알리익스프레스에서 $8.57약 $38.14로 보조할 수 있습니다.

@@ -30,7 +30,7 @@ imageSearchKeywords:
   - small apartment
   - studio essentials
   - compact home
-updatedAt: '2026-12-20T12:22:53.864Z'
+updatedAt: '2026-12-21T09:17:40.945Z'
 publishedAt: '2026-07-11T08:43:16.000Z'
 automationBuffer: true
 ---
@@ -180,7 +180,7 @@ automationBuffer: true
 ## 관련 가이드
 
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 단위로 늘어난 가전 수요를 시나리오별로 정리했습니다.
-- [소형 가전 시나리오 가이드: 좁은 집에서 자리를 줄 제품은?](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
+- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
 - [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 모니터·선풍기·보조배터리·스피커·공기청정기를 같은 예산으로 비교합니다.
 - [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 원룸부터 쓰리룸까지 로봇청소기 도크와 물걸레 관리 기준을 비교했습니다.
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 원룸 겨울 준비로 이어지는 난방매트 비교입니다.

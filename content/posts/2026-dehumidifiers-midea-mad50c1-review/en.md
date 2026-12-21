@@ -23,13 +23,17 @@ modelPickId: midea-mad50c1
 modelPickBrand: Midea
 modelPickName: MAD50C1ZWS
 pressKitGallery: 'https://www.google.com/search?q=Midea%20MAD50C1ZWS%20press%20kit'
-updatedAt: '2026-12-20T14:00:00.000Z'
-coverImageAlt: 'Winix Bbosong inverter 20L dehumidifier official product photo for the Midea MAD50C1ZWS dehumidifier review'
-coverImageAltKo: '위닉스 뽀송 인버터 제습기 20L 공식 상품 이미지 — Midea MAD50C1ZWS 제습기 리뷰 대표 비교 사진'
-coverImage: '/images/posts/2026-dehumidifiers-midea-mad50c1-review/winix-20l-dehumidifier-cover.jpg'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/qgOgoAb_haufzCNoqqhhmnudGCv4PJYR0QIb5ZfsZBsk5bwrRd9PRalvWFCgAjeT_ASjApwfORbVOfqv8AuBFycnQqUcD4t5B3voQatrbphagHPavo2Xl2lYLIo_OA0OPUP1_SUT83HtPP7gtjsHeMCRUT3rR6mNW834WI2JE9vQsDKQBN9KRz-bYhxR00d9YHGxIPiI6XeK2p-SoMTR53dQRI-HStK3YVQRvGuViBhq2ISoijZ7m7Gg69OrCU7R6v6TF4mOeP71hOeIdmK0h2x7p4vi2LhG1Uv-Nf103YAVW8qhTB7pICDDaB7D_96w9-2DzgVNIesu08aRrtPq0nKAyXsLzUoSBHYRq43n4bi8Rr89CE_xoIiq_dz6DspPIPVjjcjEEk9ON49i2HaXxuVqnjRONL-LwHGkr0SxuYETDQNyYHAd5ZqjbKSvT7DRdZtOE9wwiYJqP5o_7TTYR7JO57R21Ossx0yq1NgAHSzuHtTo2OKRL92lYJEJqrgEVGQvvyy767LmaC4ffVz1pdXQ'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+updatedAt: '2026-12-21T09:17:31.485Z'
+coverImageAlt: >-
+  Winix Bbosong inverter 20L dehumidifier official product photo for the Midea
+  MAD50C1ZWS dehumidifier review
+coverImageAltKo: 위닉스 뽀송 인버터 제습기 20L 공식 상품 이미지 — Midea MAD50C1ZWS 제습기 리뷰 대표 비교 사진
+coverImage: >-
+  /images/posts/2026-dehumidifiers-midea-mad50c1-review/winix-20l-dehumidifier-cover.jpg
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/qgOgoAb_haufzCNoqqhhmnudGCv4PJYR0QIb5ZfsZBsk5bwrRd9PRalvWFCgAjeT_ASjApwfORbVOfqv8AuBFycnQqUcD4t5B3voQatrbphagHPavo2Xl2lYLIo_OA0OPUP1_SUT83HtPP7gtjsHeMCRUT3rR6mNW834WI2JE9vQsDKQBN9KRz-bYhxR00d9YHGxIPiI6XeK2p-SoMTR53dQRI-HStK3YVQRvGuViBhq2ISoijZ7m7Gg69OrCU7R6v6TF4mOeP71hOeIdmK0h2x7p4vi2LhG1Uv-Nf103YAVW8qhTB7pICDDaB7D_96w9-2DzgVNIesu08aRrtPq0nKAyXsLzUoSBHYRq43n4bi8Rr89CE_xoIiq_dz6DspPIPVjjcjEEk9ON49i2HaXxuVqnjRONL-LwHGkr0SxuYETDQNyYHAd5ZqjbKSvT7DRdZtOE9wwiYJqP5o_7TTYR7JO57R21Ossx0yq1NgAHSzuHtTo2OKRL92lYJEJqrgEVGQvvyy767LmaC4ffVz1pdXQ
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 publishedAt: '2026-08-20T07:48:44.525Z'
 liveData: false
 automationBuffer: true
@@ -245,12 +249,11 @@ Rarely. Units with 1000ml–2.2L tanks are secondary devices for closets, bathro
 
 ## Related guides
 
-- [Dehumidifiers: 1L mini vs 12L compressor for winter condensation and laundry](/en/blog/2026-dehumidifiers-guide) — choosing dehumidifier capacity.
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — the opposite job, humidifying.
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — choosing dehumidifier capacity.
 - [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — a purifier to pair with a dehumidifier.
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — the opposite job, humidifying.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer dehumidifier use.
 - [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — pre-install checks for humidity and cooling.
-
 ## Final verdict
 
 | Product | Recommended for | Skip if |

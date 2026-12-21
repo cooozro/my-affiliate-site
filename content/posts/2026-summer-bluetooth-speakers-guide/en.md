@@ -13,14 +13,18 @@ tags:
 contentProfile: buying-guide
 draft: false
 liveData: false
-coverImage: '/images/posts/2026-summer-bluetooth-speakers-guide/bose-soundlink-flex-2-speaker-cover.jpg'
-coverImageAlt: 'Bose SoundLink Flex 2 portable Bluetooth speaker official product photo for the outdoor Bluetooth speaker guide'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt'
-updatedAt: '2026-12-20T12:22:54.432Z'
+coverImage: >-
+  /images/posts/2026-summer-bluetooth-speakers-guide/bose-soundlink-flex-2-speaker-cover.jpg
+coverImageAlt: >-
+  Bose SoundLink Flex 2 portable Bluetooth speaker official product photo for
+  the outdoor Bluetooth speaker guide
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt
+updatedAt: '2026-12-21T09:17:31.560Z'
 publishedAt: '2026-06-30T08:14:30.000Z'
-coverImageAltKo: '보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진'
+coverImageAltKo: 보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진
 noindex: false
 automationBuffer: true
 ---
@@ -169,7 +173,7 @@ For a daily main speaker, a Coupang product with domestic service and fast deliv
 
 ## Related guides
 
-- [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a closer look at a large outdoor speaker's volume and battery.
+- [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a closer look at a large outdoor speaker's volume and battery.
 - [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: Which Portable Speaker Wins?](/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — three mid-size portable speakers head to head.
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — speakers compared at the same budget as other categories.

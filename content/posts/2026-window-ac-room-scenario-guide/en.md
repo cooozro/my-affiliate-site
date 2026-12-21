@@ -20,13 +20,17 @@ imageSearchKeywords:
   - window air conditioner
   - apartment cooling
   - wall air conditioner
-updatedAt: '2026-12-20T12:22:41.406Z'
-coverImage: '/images/posts/2026-window-ac-room-scenario-guide/cuore-window-air-conditioner-cover.jpg'
-coverImageAlt: 'Cuore window air conditioner CWA-63E official product photo for the room-by-room window air conditioner guide'
-coverImageAltKo: '쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/oCTOMLCR9dssuwgBoErfnWkIPbL2SBenAJeW9fOBwXG6FjUroEXZTvdc1TISi7pug8egfPbpkgF1LNvRRy5OMwwc0KZaUxMCMg1k1N2ujLfh4FJrHkSIF6qiqZR70GVtGoKDkctSK_NJgYFhQZ9B20K43C-81jA2pl02R14wBZ2-H7G35Wyg-EjKv8Y_BBTZWstUMEFnZ_jfhiUTDOfQIHWqI7pbdI5WSKZHVSIFX0dls9S5gh77sNaAjdSf-7sP7oiHTXsFuABB-G-8SUWs7NR-RAkn4qW4qMQBpD50EYY0GieW4c9u2UuZawihvtWgBgufJnKNfh-_Wdf4ETRCTz7fLLBcEMMfPMWjUKgq-1yUhD8oTwxuq_Uwc4Y50raX7dRLrDZ9yR4a7LGojZEQ1mHBmLNOgRJUkSXo7LKW1vYjpW7CLSA6OqcmcVO-lu3YOep5T9-N0phh68agt9EpIMpI5v_SR-DsgTBxJYutsdwy0Vu8nOVZ7krsqupU_fksVQ2gvAVb2jhVQ59MIlpnSfDmpgsVHDfxeH78VoCotEQ='
+updatedAt: '2026-12-21T09:17:31.588Z'
+coverImage: >-
+  /images/posts/2026-window-ac-room-scenario-guide/cuore-window-air-conditioner-cover.jpg
+coverImageAlt: >-
+  Cuore window air conditioner CWA-63E official product photo for the
+  room-by-room window air conditioner guide
+coverImageAltKo: 쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/oCTOMLCR9dssuwgBoErfnWkIPbL2SBenAJeW9fOBwXG6FjUroEXZTvdc1TISi7pug8egfPbpkgF1LNvRRy5OMwwc0KZaUxMCMg1k1N2ujLfh4FJrHkSIF6qiqZR70GVtGoKDkctSK_NJgYFhQZ9B20K43C-81jA2pl02R14wBZ2-H7G35Wyg-EjKv8Y_BBTZWstUMEFnZ_jfhiUTDOfQIHWqI7pbdI5WSKZHVSIFX0dls9S5gh77sNaAjdSf-7sP7oiHTXsFuABB-G-8SUWs7NR-RAkn4qW4qMQBpD50EYY0GieW4c9u2UuZawihvtWgBgufJnKNfh-_Wdf4ETRCTz7fLLBcEMMfPMWjUKgq-1yUhD8oTwxuq_Uwc4Y50raX7dRLrDZ9yR4a7LGojZEQ1mHBmLNOgRJUkSXo7LKW1vYjpW7CLSA6OqcmcVO-lu3YOep5T9-N0phh68agt9EpIMpI5v_SR-DsgTBxJYutsdwy0Vu8nOVZ7krsqupU_fksVQ2gvAVb2jhVQ59MIlpnSfDmpgsVHDfxeH78VoCotEQ=
 topicCluster: air-conditioning
 automationBuffer: true
 publishedAt: '2026-07-14T07:23:04.352Z'
@@ -157,8 +161,8 @@ Under the same conditions, a window AC is often better. Heat exchange happens in
 
 ## Related guides
 
+- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
 - [LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined on specs and limits.
-- [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
 - [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — portable and window units compared on installation, area, and price.
 - [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — BTU and electricity cost calculations.
 - [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…

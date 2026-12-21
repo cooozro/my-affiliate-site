@@ -20,17 +20,18 @@ imageSearchKeywords:
   - water purifier
   - kitchen
   - dispenser
-coverImage: '/images/posts/2026-water-purifiers-buying-guide/purebalance-countertop-water-purifier-cover.jpg'
-coverImageAlt: '퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진'
-coverImageAltKo: '퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-water-purifiers-buying-guide/purebalance-countertop-water-purifier-cover.jpg
+coverImageAlt: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
+coverImageAltKo: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+updatedAt: '2026-12-21T09:17:42.745Z'
 publishedAt: '2026-07-10T05:30:48.298Z'
 automationBuffer: true
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4VDdH-P3s8hJAlP5e65Ecie_J-k4SgvHYK7uQk5yasclj6_D5DMLTn8V6v5L3u8iUi_viwDNuGz-_adLF6T6YK5LLCtKziUDnh0AjErzmx7tqdbyYa9yA4OVeXmO-QlwYS30OewwIgmFlKeslWBEZoYb3Teh8ME6BSEXxdTSLPsMxY6ooI_cQDqadtK-8NjrR3SL1oFhzILF6xqhqWsSHX3hbg3M1KDNpT3wZZs7apepHNeM8q1rvW5i9Pag2dMWJlewEOIti1kRZX5yW9zG0wJ7-sbzWGfytwfS1sKS2Xv5eIoQyIVrZMyDao0c1F_aomV268CkSNSEdssV2yHh1VBLYpaFtKMtTxUjp32Dc-7C20_x3TyO959pOIAvYSByTtIDfooKYjAFdySmvlhvkyym78DGrkYZBtjACq_PKOJrWZjWSGiMjODb87KVK4YLhAiLEBorPJy1AaNGvjmFtIsivSwg_rsMVlYr3BxnJwCI-TEK6tF7J5WGvglsjd4pU4rTrUveu-pjCQ='
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4VDdH-P3s8hJAlP5e65Ecie_J-k4SgvHYK7uQk5yasclj6_D5DMLTn8V6v5L3u8iUi_viwDNuGz-_adLF6T6YK5LLCtKziUDnh0AjErzmx7tqdbyYa9yA4OVeXmO-QlwYS30OewwIgmFlKeslWBEZoYb3Teh8ME6BSEXxdTSLPsMxY6ooI_cQDqadtK-8NjrR3SL1oFhzILF6xqhqWsSHX3hbg3M1KDNpT3wZZs7apepHNeM8q1rvW5i9Pag2dMWJlewEOIti1kRZX5yW9zG0wJ7-sbzWGfytwfS1sKS2Xv5eIoQyIVrZMyDao0c1F_aomV268CkSNSEdssV2yHh1VBLYpaFtKMtTxUjp32Dc-7C20_x3TyO959pOIAvYSByTtIDfooKYjAFdySmvlhvkyym78DGrkYZBtjACq_PKOJrWZjWSGiMjODb87KVK4YLhAiLEBorPJy1AaNGvjmFtIsivSwg_rsMVlYr3BxnJwCI-TEK6tF7J5WGvglsjd4pU4rTrUveu-pjCQ=
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 설치 방식, 필터 구성, 물 쓰는 양, 유지비, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?
@@ -51,7 +52,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4
 | 오버싱크 직수 | 슬로운 핸디형 OSH21PA01 (59,800원) | 전원 불필요·무타공 | 낮음(자가설치) | 좁은 싱크대, 수도꼭지 위 설치 |
 | 언더싱크 직수 | 쓰리엠 AP EASY COMPLETE (97,650원) | 전원 불필요·수납장 안 설치 | 중간(고객직접설치) | 자가 주택, 조리수 상시 사용 |
 | 방문설치 미니 | 세스코 워터 스마트핏 미니 (160,550원) | 전원·배수 연결, 기사 설치 | 낮음(방문설치) | 관리 부담을 줄이고 싶은 가구 |
-| 피처형 | 브리타 마렐라 XL (29,610원) | 전원 불필요·냉장고 보관 | 없음 | 1~2인, 최저가로 시작 |
+| 피처형 | 브리타 마렐라 XL (29,610원) | 전원 불필요·냉장고 보관 | 없음 | 1–2인, 최저가로 시작 |
 
 ## 정수기 형식부터: 물이 어디서 어떻게 걸러지는가
 
@@ -133,7 +134,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4
 
 **한계:** 물을 자주 채워야 하고 하루 공급량이 물통 크기에 묶이며, 필터를 주기적으로 교체해야 합니다.
 
-**추천 시나리오:** 1~2인 가구, 자취방, 이사가 잦은 집에서 최저 비용으로 정수 시작을 하고 싶은 경우.
+**추천 시나리오:** 1–2인 가구, 자취방, 이사가 잦은 집에서 최저 비용으로 정수 시작을 하고 싶은 경우.
 
 <p><a href="https://link.coupang.com/a/jDxnZWMR6y" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 브리타 마렐라 XL 현재 가격 보기 →</strong></a></p>
 
@@ -189,7 +190,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4
 
 판매 제목에 **1000-2500L/H Under-Sink Ultrafiltration Water Purifier, PVDF UF Filter Machine 0.01 Micron, Stainless Steel Pre-Filter**라고 적힌 리스팅입니다. 표시 가격 $13.63(할인율 0%, 최근 주문 수 15건)로 조회됐습니다. 싱크대 아래에 설치하는 UF 정수 장치로, 스테인리스 프리필터를 함께 표기합니다.
 
-**장점:** 시간당 1,000~2,500L 표기의 큰 처리량과 스테인리스 프리필터 구성을 $13.63에 표기합니다.
+**장점:** 시간당 1,000–2,500L 표기의 큰 처리량과 스테인리스 프리필터 구성을 $13.63에 표기합니다.
 
 **한계:** 본체·밸브·호스 구성과 전원 유무를 판매 페이지에서 확인해야 하고, 국내 배관 규격 호환을 직접 챙겨야 합니다.
 
@@ -222,11 +223,10 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4
 ## 관련 가이드
 
 - [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 정수한 물을 채워 둘 주방 가전을 함께 고르는 기준입니다.
-- [식기세척기 플레이스·dB·리터, 이 숫자들이 실제로 말하는 것](/ko/blog/2026-dishwashers-explainer) — 같은 주방에서 쓰는 물 사용량을 비교하는 글입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기와 함께 실내 습기를 관리하는 기준입니다.
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 필터 교체비를 비교하는 방법을 다룹니다.
-- [창문을 몇 주 동안 닫아야 할 때: 여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 주방·실내 전력과 물을 함께 준비하는 글입니다.
-
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기와 함께 실내 습기를 관리하는 기준입니다.
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 주방·실내 전력과 물을 함께 준비하는 글입니다.
+- [식기세척기 플레이스·dB·리터, 이 숫자들이 실제로 말하는 것](/ko/blog/2026-dishwashers-explainer) — 같은 주방에서 쓰는 물 사용량을 비교하는 글입니다.
 ## 핵심 정리
 
 1. **설치 방식부터 정한다.** 타공 불가 임대는 무타공 오버싱크·카운터탑, 자가 주택은 언더싱크 직수·방문설치, 최저가는 피처형입니다.
@@ -243,6 +243,6 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4
 | 슬로운 오버싱크 핸디형 OSH21PA01 (59,800원) | 원룸·좁은 싱크대에서 무타공 자가설치를 원한다 | 수전 호환 확인 없이 덜컥 주문하거나 필터 비용을 계산하지 않았다 |
 | 쓰리엠 AP EASY COMPLETE (97,650원) | 자가 주택에서 브랜드 언더싱크 직수기를 조리수와 함께 쓰고 싶다 | 타공이 안 되거나 수납장 자리가 없다 |
 | 세스코 워터 스마트핏 미니 (160,550원) | 설치·점검을 기사에게 맡기고 싶다 | 약정·월 이용료 조건을 확인하지 않았거나 비용을 최소화하려 한다 |
-| 브리타 마렐라 XL (29,610원) | 1~2인 가구가 설치 없이 최저가로 시작하고 싶다 | 매일 많은 양의 조리수가 필요하다 |
+| 브리타 마렐라 XL (29,610원) | 1–2인 가구가 설치 없이 최저가로 시작하고 싶다 | 매일 많은 양의 조리수가 필요하다 |
 
 정수기는 **설치 가능 여부 → 하루에 쓰는 물의 양 → 필터 포함·유지비 → 가격** 순서로 고르면 실패가 적습니다. 임대 원룸은 슬로운 오버싱크 핸디형(59,800원)이나 퓨어발란스 카운터탑(119,000원), 4인 이상 자가 주택은 3M 언더싱크(97,650원)나 세스코 방문설치(160,550원), 최저가 시작은 브리타 마렐라 XL(29,610원)이 기준점이 됩니다. 익숙지 않은 저렴한 선택을 찾는다면 알리의 MIJIA 수도꼭지 필터($17.68)를 보조로 두는 정도가 현실적입니다.

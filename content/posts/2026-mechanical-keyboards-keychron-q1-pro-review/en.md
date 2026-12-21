@@ -1,6 +1,8 @@
 ---
 title: 'Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?'
-description: 'Keychron Q1 Pro reviewed for gasket mount, wireless, QMK/VIA and build quality, with Coupang and AliExpress price comparisons.'
+description: >-
+  Keychron Q1 Pro reviewed for gasket mount, wireless, QMK/VIA and build
+  quality, with Coupang and AliExpress price comparisons.
 date: '2026-09-09'
 tags:
   - Keychron Q1 Pro
@@ -15,21 +17,24 @@ topicId: mechanical-keyboards
 topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: '/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-official-cover.jpg'
-coverImageAlt: 'Keychron Q1 Pro QMK/VIA mechanical keyboard official product photo for the Keychron Q1 Pro review'
-coverImageAltKo: 'Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-modelPickId: 'keychron-q1-pro'
-modelPickBrand: 'Keychron'
-modelPickName: 'Q1 Pro'
+updatedAt: '2026-12-21T09:17:31.522Z'
+coverImage: >-
+  /images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-official-cover.jpg
+coverImageAlt: >-
+  Keychron Q1 Pro QMK/VIA mechanical keyboard official product photo for the
+  Keychron Q1 Pro review
+coverImageAltKo: Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+modelPickId: keychron-q1-pro
+modelPickBrand: Keychron
+modelPickName: Q1 Pro
 pressKitGallery: 'https://www.google.com/search?q=Keychron%20Q1%20Pro%20press%20kit'
 publishedAt: '2026-09-09T00:57:59.835Z'
 automationBuffer: true
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Op_dckNXdf4MP-92OlEguVyqUuGd6woa50zQx8O7eXZ1pH8oD0-n7EeQvspWpus2eYjbG75IJQKc-QQQgY1zdiShRLYEtktZEPkZvZ78O9NEfI8rLDKqcoipgG_sG4WbJqXgfRqmOmS0ZS0jdmUWOgThnXXmojfYEHreiAM1pLRB_AiuGJlnDmjfwvBA7bEBAClvwRkviIUsjVIeYBOfvXtIZ1UdPJpc7q_o5e03aDM4Kalddd-Qz5yvY1jtC79ZDM0Nwe6G9rCt4EB_p2d8kpHK4LLp5JsQKCQCjwoVVa56Ux2xqo1n3bnPsxRjsbXoYvZUZk08etkypt-hQTyTk5iIn6p9K24dxrWwU_Og8UzKLA8TUMYVSh7LvJM8K-T10vyvFsPJX6CW37x12QVdPIWrTZfyghxVE5ijAHQ6gQMwnQCgcQ0uQH8azuZ6YsV4ZETQL93w0doWlC-MlsyCCwri2BHU9-WtIk2Rd_94_frWFVn2tCcr4cupc2YyTRFnMvnisanCQOEMf-t2Pm8xkoXipm7vFJQfdV9SpQDLJDQ-Py3i'
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/Op_dckNXdf4MP-92OlEguVyqUuGd6woa50zQx8O7eXZ1pH8oD0-n7EeQvspWpus2eYjbG75IJQKc-QQQgY1zdiShRLYEtktZEPkZvZ78O9NEfI8rLDKqcoipgG_sG4WbJqXgfRqmOmS0ZS0jdmUWOgThnXXmojfYEHreiAM1pLRB_AiuGJlnDmjfwvBA7bEBAClvwRkviIUsjVIeYBOfvXtIZ1UdPJpc7q_o5e03aDM4Kalddd-Qz5yvY1jtC79ZDM0Nwe6G9rCt4EB_p2d8kpHK4LLp5JsQKCQCjwoVVa56Ux2xqo1n3bnPsxRjsbXoYvZUZk08etkypt-hQTyTk5iIn6p9K24dxrWwU_Og8UzKLA8TUMYVSh7LvJM8K-T10vyvFsPJX6CW37x12QVdPIWrTZfyghxVE5ijAHQ6gQMwnQCgcQ0uQH8azuZ6YsV4ZETQL93w0doWlC-MlsyCCwri2BHU9-WtIk2Rd_94_frWFVn2tCcr4cupc2YyTRFnMvnisanCQOEMf-t2Pm8xkoXipm7vFJQfdV9SpQDLJDQ-Py3i
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on gasket mount, wireless connection, QMK/VIA, build quality and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Keychron Q1 Pro review: is the gasket-mount wireless custom still worth it?
@@ -260,12 +265,11 @@ It is worth it if you want an aluminium housing, gasket mount and wireless QMK/V
 
 ## Related guides
 
-- [First mechanical keyboard? Hot-swap, switch type and layout](/en/blog/2026-budget-mechanical-keyboards-guide) — entry criteria for mechanical keyboards.
-- [Budget monitors: panel type and ergonomics matter more than resolution and refresh rate](/en/blog/2026-budget-monitors-buying-guide) — desk peripheral buying guide.
-- [Is the CalDigit TS4 Thunderbolt 4 dock worth it?](/en/blog/2026-usb-c-hubs-caldigit-ts4-review) — a desk-setup dock review.
-- [Webcams for remote work: Logitech Brio 100 to Elgato Facecam 4K compared](/en/blog/2026-webcams-remote-work-head-to-head) — home-desk webcam comparison.
-- [Budget laptops for college: five Coupang picks and four AliExpress options compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — the laptop to pair with the keyboard.
-
+- [First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First](/en/blog/2026-budget-mechanical-keyboards-guide) — entry criteria for mechanical keyboards.
+- [Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared](/en/blog/2026-webcams-remote-work-head-to-head) — home-desk webcam comparison.
+- [Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?](/en/blog/2026-usb-c-hubs-caldigit-ts4-review) — a desk-setup dock review.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — the laptop to pair with the keyboard.
+- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — desk peripheral buying guide.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

@@ -1,6 +1,8 @@
 ---
 title: '예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드'
-description: '업무·게임·겸용 시나리오에 맞는 예산 모니터를 2026년 12월 20일 쿠팡 5종과 알리 4종으로 비교합니다. 패널, 해상도, 주사율을 정리했습니다.'
+description: >-
+  업무·게임·겸용 시나리오에 맞는 예산 모니터를 2026년 12월 20일 쿠팡 5종과 알리 4종으로 비교합니다. 패널, 해상도, 주사율을
+  정리했습니다.
 date: '2026-09-07'
 tags:
   - 예산 모니터
@@ -15,15 +17,15 @@ topicId: budget-monitors
 topicCluster: displays
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-monitors-scenario-guide/budget-computer-monitor-desk-setup-cover.jpg
-coverImageAlt: 파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Maurício Mascaro / Pexels'
+updatedAt: '2026-12-21T09:17:33.675Z'
+coverImage: >-
+  /images/posts/2026-budget-monitors-scenario-guide/budget-computer-monitor-desk-setup-cover.jpg
+coverImageAlt: '파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Maurício Mascaro / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-07T01:30:06.658Z'
-coverImageAltKo: 파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상
+coverImageAltKo: '파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상'
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 패널, 해상도, 주사율, 거치와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드
@@ -218,7 +220,7 @@ QHD 165Hz 모델(큐빅스 VSG271QHD165, 169,000원)처럼 해상도와 주사�
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 13만~20만 원 예산으로 업무·게임·겸용 중 목적이 분명하고, IPS·VA·해상도·주사율 표기를 비교해 고르려는 분.
+**이런 분께 추천:** 13만약 20만 원 예산으로 업무·게임·겸용 중 목적이 분명하고, IPS·VA·해상도·주사율 표기를 비교해 고르려는 분.
 
 **이런 분은 패스:** 4K 144Hz 이상의 고사양 게이밍을 원한다면 이 글의 예산형 목록으로는 부족합니다. 스탠드 높이 조절이 반드시 필요하면 판매 페이지 확인 없이 구매하지 마세요. 해외 배송과 보증을 꺼린다면 알리 모니터는 패스하는 편이 낫습니다.
 
@@ -226,10 +228,9 @@ QHD 165Hz 모델(큐빅스 VSG271QHD165, 169,000원)처럼 해상도와 주사�
 
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 모니터 구매 가이드입니다.
 - [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 모니터와 함께 쓸 노트북 비교입니다.
-- [게임기 시나리오 가이드: 겨울방학 거실 게임 환경](/ko/blog/2026-gaming-consoles-scenario-guide) — 콘솔과 모니터·TV 조합을 고민한다면 참고하세요.
-- [65인치 TV 구매 가이드: 겨울 스포츠·스트리밍·HDMI 2.1](/ko/blog/2026-television-buying-guide) — 거실 화면을 함께 비교하는 기준입니다.
-- [USB-C 허브 구매 가이드: 패스스루 전력과 포트 구성을 먼저 본다](/ko/blog/2026-usb-c-hubs-buying-guide) — 모니터 연결용 허브 기준입니다.
-
+- [겨울방학 실내 게임, PS5·Xbox·스위치·라이트를 언제 고르나](/ko/blog/2026-gaming-consoles-scenario-guide) — 콘솔과 모니터·TV 조합을 고민한다면 참고하세요.
+- [65인치 TV, 겨울 스포츠·스트리밍·게이밍에 맞게 고르는 다섯 가지](/ko/blog/2026-television-buying-guide) — 거실 화면을 함께 비교하는 기준입니다.
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 모니터 연결용 허브 기준입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

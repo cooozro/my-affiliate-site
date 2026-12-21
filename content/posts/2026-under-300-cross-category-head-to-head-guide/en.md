@@ -21,13 +21,17 @@ imageSearchKeywords:
   - budget home tech desk
   - monitor fan power bank
   - summer gadgets comparison
-coverImage: '/images/posts/2026-under-300-cross-category-head-to-head-guide/ugreen-nexode-power-bank-cover.jpg'
-coverImageAlt: 'UGREEN Nexode retractable-cable 165W 20,000mAh power bank official product photo for the budget cross-category head-to-head'
-coverImageAltKo: '유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU='
-updatedAt: '2026-12-20T12:22:41.381Z'
+coverImage: >-
+  /images/posts/2026-under-300-cross-category-head-to-head-guide/ugreen-nexode-power-bank-cover.jpg
+coverImageAlt: >-
+  UGREEN Nexode retractable-cable 165W 20,000mAh power bank official product
+  photo for the budget cross-category head-to-head
+coverImageAltKo: 유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU=
+updatedAt: '2026-12-21T09:17:31.570Z'
 publishedAt: '2026-07-20T00:05:21.473Z'
 noindex: false
 automationBuffer: false
@@ -247,7 +251,7 @@ Reserve **15–20%** for the hidden kit: HDMI cable and VESA arm (monitor), extr
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — portable audio scenarios
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 ## Final Verdict
 
 Under a hard **$300 / {{krw:300}}** ceiling, the winning aisle is the one that removes the **most repeated summer friction**, not the one with the flashiest unboxing. Editorial standard after cross-checks: fund **heat sensation or sealed-room air quality** before leisure audio when nights are miserable; fund **desk pixels** when weekday screen hours dominate; fund **portable Wh** when the household lives between outlets outdoors.

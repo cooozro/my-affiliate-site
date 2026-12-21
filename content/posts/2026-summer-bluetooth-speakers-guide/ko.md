@@ -13,14 +13,16 @@ tags:
 contentProfile: buying-guide
 draft: false
 liveData: false
-coverImage: '/images/posts/2026-summer-bluetooth-speakers-guide/bose-soundlink-flex-2-speaker-cover.jpg'
-coverImageAlt: '보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt'
-updatedAt: '2026-12-20T12:22:41.362Z'
+coverImage: >-
+  /images/posts/2026-summer-bluetooth-speakers-guide/bose-soundlink-flex-2-speaker-cover.jpg
+coverImageAlt: 보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt
+updatedAt: '2026-12-21T09:17:31.561Z'
 publishedAt: '2026-06-30T08:14:30.000Z'
-coverImageAltKo: '보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진'
+coverImageAltKo: 보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진
 noindex: false
 automationBuffer: true
 ---
@@ -169,7 +171,7 @@ IPX7은 먼지 등급 표기 없이 물 1m에서 30분 정도 견디는 등급�
 
 ## 관련 가이드
 
-- [소니 SRS-XG500 리뷰: 30시간 배터리와 IP66 파티 사운드 — 솔직한 평가](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 대형 야외 스피커의 음량과 배터리를 자세히 살펴봅니다.
+- [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 대형 야외 스피커의 음량과 배터리를 자세히 살펴봅니다.
 - [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나](/ko/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — 중형 휴대 스피커 3종을 맞대결합니다.
 - [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 스피커를 다른 카테고리와 같은 예산으로 비교했습니다.

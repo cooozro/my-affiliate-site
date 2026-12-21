@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 19651262
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19651262/pexels-photo-19651262.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:46.086Z'
+updatedAt: '2026-12-21T09:17:31.469Z'
 automationBuffer: true
 publishedAt: '2026-07-07T03:34:46.035Z'
 ---
@@ -224,7 +224,7 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 커피머신 타입별 오해를 풀어 주는 기본 가이드입니다.
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 주방 전원·회로를 함께 확인하는 글입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙 읽기입니다.
-- [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 커피물·정수기를 함께 고르는 글입니다.
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 커피물·정수기를 함께 고르는 글입니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 아침 주방 다른 가전의 체크리스트입니다.
 ## 최종 평가
 

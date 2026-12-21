@@ -20,7 +20,7 @@ imageSearchKeywords:
   - induction cooktop kitchen
   - portable induction burner
   - modern kitchen stove
-updatedAt: '2026-12-20T12:22:50.267Z'
+updatedAt: '2026-12-21T09:17:31.518Z'
 coverImage: >-
   /images/posts/2026-induction-cooktops-buying-guide/induction-cooktop-kitchen-portable-induction-bur-cover.jpg
 coverImageAlt: 나무 조리대 위 휴대용 인덕션에 올린 냄비와 찜기
@@ -202,7 +202,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 - [카운터톱 제빙기, 너겟과 총알 얼음·하루 생산량·3년 비용으로 고르기](/ko/blog/2026-countertop-ice-makers-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 쿠쿠·듀플렉스·신일·에어렉스·매직쉐프 제빙기 5종과 알리 대안을 얼음 모양, 생산량, 세척, 비용으로…
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — IH 가열 방식이 밥솥에서 어떤 차이를 만드는지 설명합니다.
-- [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 주방 전원·설치 공간을 함께 보는 정수기 비교입니다.
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 주방 전원·설치 공간을 함께 보는 정수기 비교입니다.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 작은 주방 조리대 위에 올릴 가전을 고르는 기준입니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 인덕션과 같은 회로에 쓰기 전에 확인할 에어프라이어 전력 기준입니다.
 ## 최종 평가

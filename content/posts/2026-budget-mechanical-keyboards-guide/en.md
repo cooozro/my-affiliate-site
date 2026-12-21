@@ -18,7 +18,7 @@ coverImage: >-
   /images/posts/2026-budget-mechanical-keyboards-guide/mechanical-keyboard-hot-swap-keyboard-cover.jpg
 coverImageAlt: mechanical keyboard on a desk
 coverImageCredit: Photo by FOX ^.ᆽ.^= ∫ / Pexels
-updatedAt: '2026-12-20T12:22:41.196Z'
+updatedAt: '2026-12-21T09:17:31.443Z'
 automationBuffer: true
 publishedAt: '2026-06-26T08:03:41.000Z'
 coverImageProvider: pexels
@@ -248,7 +248,7 @@ Keyboards have few regional restrictions, but account for English legends and th
 
 - [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — a review of a higher-priced custom keyboard.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — build the rest of the desk setup.
-- [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — the laptop you will plug the keyboard into.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — the laptop you will plug the keyboard into.
 - [Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65](/en/blog/2026-summer-budget-tablets-buying-guide) — Checked 20 December 2026 on Coupang and AliExpress. Galaxy Tab A9 and A9+, Lenovo Tab 10.…
 - [Webcam Checklist: Native Resolution, Autofocus, Mic, Low Light, and Mount Fit](/en/blog/2026-webcams-checklist) — the rest of a home-office desk.
 ## Final Verdict

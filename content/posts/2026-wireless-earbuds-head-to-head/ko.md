@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 4560166
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4560166/pexels-photo-4560166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:58.043Z'
+updatedAt: '2026-12-21T09:17:31.595Z'
 publishedAt: '2026-07-13T08:28:50.000Z'
 automationBuffer: true
 ---
@@ -178,7 +178,7 @@ LDAC은 고음질 대신 전력을 더 써서 배터리 시간이 줄어듭니�
 
 ## 관련 가이드
 
-- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 세 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 이어폰 ANC 제품을 같은 기준으로 비교했습니다.
+- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 이어폰 ANC 제품을 같은 기준으로 비교했습니다.
 - [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산대별 무선 이어폰 후보를 정리했습니다.
 - [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 오버이어 ANC 헤드폰 비교는 이 글에서 이어집니다.

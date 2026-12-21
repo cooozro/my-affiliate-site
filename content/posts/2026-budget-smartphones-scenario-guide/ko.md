@@ -1,6 +1,8 @@
 ---
 title: '가성비 폰, 실제로 뭘 사야 할까? 5종 비교와 세 가지 실전 시나리오'
-description: '게임·카메라·배터리 시나리오별로 2026년 12월 20일 쿠팡 5종과 알리 4종을 비교합니다. 칩셋·카메라·배터리 중 무엇이 중요한지 정리했습니다.'
+description: >-
+  게임·카메라·배터리 시나리오별로 2026년 12월 20일 쿠팡 5종과 알리 4종을 비교합니다. 칩셋·카메라·배터리 중 무엇이 중요한지
+  정리했습니다.
 date: '2026-08-31'
 tags:
   - 가성비 스마트폰
@@ -15,15 +17,15 @@ topicId: budget-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg
-coverImageAlt: '책상 위의 스마트폰'
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels'
+updatedAt: '2026-12-21T09:17:31.455Z'
+coverImage: >-
+  /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg
+coverImageAlt: 책상 위의 스마트폰
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-08-31T01:59:00.296Z'
 coverImageAltKo: 책상 위의 스마트폰
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 게임 성능, 카메라, 배터리와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 가성비 폰, 실제로 뭘 사야 할까? 세 가지 실전 시나리오
@@ -230,11 +232,10 @@ coverImageAltKo: 책상 위의 스마트폰
 ## 관련 가이드
 
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 예산을 30만 원대로 낮췄을 때의 선택 기준입니다.
-- [플래그십 폰 지금 사야 할까? 갤럭시 S26 울트라 vs 아이폰 17 프로 vs 픽셀 10 프로](/ko/blog/2026-flagship-smartphone-deep-dive) — 예산을 더 올렸을 때의 비교입니다.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 폴더블 폰을 검토 중이라면 참고하세요.
-- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙 비교](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 스마트폰과 함께 쓸 이어버드 비교입니다.
-- [출장·여행용 보조배터리: Wh·PD 와트·5종 비교](/ko/blog/2026-budget-power-banks-guide) — 충전이 고민이라면 보조배터리 기준도 확인하세요.
-
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 폴더블 폰을 검토 중이라면 참고하세요.
+- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 예산을 더 올렸을 때의 비교입니다.
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 충전이 고민이라면 보조배터리 기준도 확인하세요.
+- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 스마트폰과 함께 쓸 이어버드 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

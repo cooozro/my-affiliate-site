@@ -23,17 +23,18 @@ imageSearchKeywords:
   - compact appliances small kitchen
   - small apartment appliances
   - portable ac air fryer
-coverImage: '/images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg'
-coverImageAlt: '오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진'
-coverImageAltKo: '오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A=='
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg
+coverImageAlt: 오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진
+coverImageAltKo: 오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A==
+updatedAt: '2026-12-21T09:17:35.439Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
 automationBuffer: true
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 비교 기준은 수수료율이 아니라 설치 시 차지하는 바닥·조리대 자리, 필요한 여유 공간, 수납 방식, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 컴팩트 풋프린트 대결: 이동식 에어컨·제습기·에어프라이어·밥솥·로봇청소기, 누가 바닥을 덜 먹나
@@ -122,13 +123,13 @@ automationBuffer: true
 
 ![OYEAH 저소음 에어프라이어 4.5L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/XEtAVcrPXdEEr8GGXFlLyd2V8kU-BhrkfdNqL3WRs0-ji96gdAGjsivtAqPBKJx6YzwSPSYSK_juSbTayBa7l6BJqdNDkUMPXB6kbPY1g5tzLLSykDyP-AvXi0Dmw4ZRtsbkWuCv7HsZxPsGmViifiUVBqxfposYzHqZsoP2KZayF-8EtmiMULBNbb9WGQtxu8fbU_NoNGV6IfDmQbA7iXO4zXgXRa0M0YlInW1oaEeI4DV8mVQ3AonsFLPo4SQtF3Tsr__rxDs1npMdkQyivD7JvtncTF7ChDAmLjyYrWshnYWSrJMllyz0__MiX6G0hPBX3kQkJ3r_Ij_k34NJF3xSEU3KwwvAwSaelx-PXJc9Fj37ODAydD1Bsg-WmpPE0aqQhGNaucHqmrBiFT_8oIhobnX_VJH-9GKh38BUE7Hn8UL88PCJfMwtx3fG7CIUU19a96lRt44jm_49vyqiP6MCEfEnh81GDenDP8EK1gzUolJ2SIp2cONgcYBa2OV8r3vp5n17oI-tCqiCyRAigqESvtWkPGro7NDM_blzRPhacn8L8uZ8uq1zOZo97oINtWlnPVRx6fQBJsgrdSx5jrkCfZm-SBJBOVegx58wHQ==)
 
-판매 제목에 **OYEAH, 저소음 에어프라이어, 4.5L, 가정용, AF-4501, 즉시발열, 간편세척**이라고 적힌 모델입니다. 조회 가격은 36,800원이고 로켓배송 표시가 있습니다. 4.5L 바스켓은 1~2인 가구가 한 끼 간식·소형 단백질을 굽기 좋은 크기입니다.
+판매 제목에 **OYEAH, 저소음 에어프라이어, 4.5L, 가정용, AF-4501, 즉시발열, 간편세척**이라고 적힌 모델입니다. 조회 가격은 36,800원이고 로켓배송 표시가 있습니다. 4.5L 바스켓은 1–2인 가구가 한 끼 간식·소형 단백질을 굽기 좋은 크기입니다.
 
 **장점:** 4.5L 에어프라이어를 36,800원에 로켓배송으로 받고, 저소음·즉시발열·간편세척을 표기합니다.
 
 **한계:** 서랍을 열면 본체 앞으로 상당한 깊이가 필요하고, 후면 배기 여유와 정확한 치수는 판매 페이지 확인이 필요합니다.
 
-**추천 시나리오:** 좁은 조리대에서 1~2인분 간식을 자주 만드는 경우.
+**추천 시나리오:** 좁은 조리대에서 1–2인분 간식을 자주 만드는 경우.
 
 <p><a href="https://link.coupang.com/a/jDxoV75bmm" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 OYEAH 에어프라이어 4.5L 현재 가격 보기 →</strong></a></p>
 
@@ -152,21 +153,21 @@ automationBuffer: true
 
 ![쿠쿠 마시멜로 밥솥 2인용 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/_uaZbpe-Ax2wDA1c_pQucUof6kwEkR3JoMVnrJU3rFg66NmcNqt8kk-WuTeR-TDa1kgsfUD845twbvCrKmezpyuL20ucGfrquSlvci_Iff9tnn-6aUdf8cic_fTVmoVIGzPcq_VHS9uzf0aToks5hnAoZVJV4m6wpVEnS4GlODzqqq5Sg-mDVdAvHs0luw-AcIMSElUzp6EkLOgONS8cTzubiTBMIBkU1Ffq57zQEipijMi0OmGpb6SUy15zVXHvk3ZnxmSyNSGKEOk9-iIWFhzKOT37lokyNvAzjECqvvmq0p2mKXbPCCN3NOcy6VwBSqF_2dRP51ZawIGTTf-nQHvtA-5VnI6rLwS_PCIyW-CKYnrmJ-ujlrYK1q-xAtotwZkPU-L_GcioJIl5ekY1gd1Zo3daxcuJLrkg-0wsQa5TnSURNDKjv6Q0rlESjjDrWqdAQT1fA7sE9wjNgtNBD-YT74uU33irmOrGEAftu7J6dPAZdAQicwVgIkZCZnvXhDWtc0hypoeKVsWu63jfl0buOA==)
 
-판매 제목에 **쿠쿠, 마시멜로 밥솥, 2인용**이라고 적힌 모델입니다. 조회 가격은 52,040원이고 로켓배송 표시가 있습니다. 1~2인용으로 맞춘 소형 밥솥이며, 브랜드 밥솥을 5만 원대에 들이는 가격대입니다.
+판매 제목에 **쿠쿠, 마시멜로 밥솥, 2인용**이라고 적힌 모델입니다. 조회 가격은 52,040원이고 로켓배송 표시가 있습니다. 1–2인용으로 맞춘 소형 밥솥이며, 브랜드 밥솥을 5만 원대에 들이는 가격대입니다.
 
 **장점:** 쿠쿠 2인용 밥솥을 52,040원에 로켓배송으로 받아, 적은 양의 밥을 매일 짓기 좋습니다.
 
 **한계:** 만화경·IH·압력 등 상세 스펙과 정확한 크기, 보온 성능은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 1~2인 가구가 매일 소량의 밥을 짓고 압력밥솥 관리는 피하고 싶은 경우.
+**추천 시나리오:** 1–2인 가구가 매일 소량의 밥을 짓고 압력밥솥 관리는 피하고 싶은 경우.
 
 <p><a href="https://link.coupang.com/a/jDxoWdyIuW" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠쿠 마시멜로 2인용 밥솥 현재 가격 보기 →</strong></a></p>
 
-**알리: 1.2L 미니 전기밥솥 (1~2인용) — $15.43**
+**알리: 1.2L 미니 전기밥솥 (1–2인용) — $15.43**
 
 ![1.2L 미니 전기밥솥 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S4e4c2efbf3db48f68d93efcb57e511b9W.jpeg)
 
-판매 제목에 **Mini Rice Cooker, Automatic Household Kitchen Electric Cooking Machine, 1-2 People, Food Warmer, Steamer, 1.2L**라고 적힌 리스팅입니다. 최근 주문 수 282건, 표시 정가 $32.14에서 52% 할인된 $15.43로 조회됐습니다. 1.2L 용량의 1~2인용 미니 전기밥솥입니다.
+판매 제목에 **Mini Rice Cooker, Automatic Household Kitchen Electric Cooking Machine, 1-2 People, Food Warmer, Steamer, 1.2L**라고 적힌 리스팅입니다. 최근 주문 수 282건, 표시 정가 $32.14에서 52% 할인된 $15.43로 조회됐습니다. 1.2L 용량의 1–2인용 미니 전기밥솥입니다.
 
 **장점:** 1.2L 미니 밥솥을 $15.43에 구매할 수 있고, 282건 주문이 있습니다.
 
@@ -213,7 +214,7 @@ automationBuffer: true
 | 4평 원룸 침실 냉방 | 오름컴퍼니 미니 이동식 에어컨 (178,450원) | 압축기식 냉방·방문설치, 작은 방 사이즈 |
 | 장마철 침실 전체 제습 | 롯데알미늄 제습기 12L (179,000원) | 12L 용량 표기의 본격 제습기 |
 | 옷장·욕실 미니 제습 | 1000ml 미니 제습기 ($24.11) | 작은 자리, $24.11의 저가 |
-| 좁은 조리대 1~2인 간식 | OYEAH 4.5L 에어프라이어 (36,800원) | 4.5L 소형 바스켓, 로켓배송 |
+| 좁은 조리대 1–2인 간식 | OYEAH 4.5L 에어프라이어 (36,800원) | 4.5L 소형 바스켓, 로켓배송 |
 | 매일 소량 밥 | 쿠쿠 마시멜로 2인용 (52,040원) | 브랜드 2인용 밥솥, 5만 원대 |
 | 자동비움 도크 매일 청소 | ABIR K30 ($190.00) | 자동비움 도크·6500PA 표기 |
 | 국내 AS 우선 바닥 청소 | 홈리아 클린스테이션 (289,820원) | 로켓배송·국내 AS, 물걸레 겸용 |
@@ -243,19 +244,18 @@ automationBuffer: true
 ## 관련 가이드
 
 - [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 같은 소형 가전을 생활 장면별로 고르는 글입니다.
-- [소형 공간 대결: COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집에서 두 대형 가전을 맞대결한 글입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기 용량 선택 기준입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 가전을 한 번에 정리하는 글입니다.
+- [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집에서 두 대형 가전을 맞대결한 글입니다.
 - [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 로봇청소기 도크와 시나리오별 선택입니다.
-
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기 용량 선택 기준입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
 | 오름컴퍼니 13㎡ 미니 이동식 에어컨 (178,450원) | 4평 원룸 한 곳을 확실히 냉방하고 싶다 | 더 넓은 공간이거나 창·호스 자리를 확보하지 못했다 |
 | 롯데알미늄 제습기 12L (179,000원) | 장마철 침실·거실 습기를 본격적으로 잡고 싶다 | 물통 이동 공간이 없거나 소음을 확인하지 않았다 |
-| OYEAH 4.5L 에어프라이어 (36,800원) | 1~2인 간식을 좁은 조리대에서 쓴다 | 서랍 열림 공간과 후면 배기 여유를 계산하지 않았다 |
-| 쿠쿠 마시멜로 2인용 (52,040원) | 1~2인 가구가 브랜드 미니 밥솥을 원한다 | IH·압력 등 세부 스펙을 확인하지 않았다 |
+| OYEAH 4.5L 에어프라이어 (36,800원) | 1–2인 간식을 좁은 조리대에서 쓴다 | 서랍 열림 공간과 후면 배기 여유를 계산하지 않았다 |
+| 쿠쿠 마시멜로 2인용 (52,040원) | 1–2인 가구가 브랜드 미니 밥솥을 원한다 | IH·압력 등 세부 스펙을 확인하지 않았다 |
 | 홈리아 로봇청소기 클린스테이션 (289,820원) | 국내 AS와 로켓배송을 우선한다 | 자동비움 여부와 도크 크기를 확인하지 않았다 |
 | Ice Air Cooler 12L ($117.60) | 저렴한 보조 냉방기를 원한다 | 압축기식 에어컨의 냉방력을 기대한다 |
 | 1000ml 미니 제습기 ($24.11) | 옷장·욕실 작은 공간을 제습한다 | 침실 전체 제습을 기대하거나 전압·인증을 확인하지 않았다 |

@@ -27,7 +27,7 @@ coverImageProvider: pexels
 coverImageAssetId: 6937666
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/6937666/pexels-photo-6937666.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.398Z'
+updatedAt: '2026-12-21T09:17:31.582Z'
 automationBuffer: true
 publishedAt: '2026-07-04T01:56:28.535Z'
 ---
@@ -236,8 +236,8 @@ USB 웹캠은 드라이버 설치 없이 플러그 앤 플레이로 쓰는 경�
 
 ## 관련 가이드
 
-- [로지텍 Brio 505 vs 레이저 Kiyo Pro Ultra vs 인스타360 Link: 화상 회의용 웹캠, 여름을 버틸 수 있는 것은?](/ko/blog/2026-webcams-remote-work-head-to-head) — 중급 웹캠 3종의 맞대결입니다.
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 온라인 수업용 노트북 기준입니다.
+- [화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지](/ko/blog/2026-webcams-remote-work-head-to-head) — 중급 웹캠 3종의 맞대결입니다.
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 온라인 수업용 노트북 기준입니다.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 웹캠·카메라를 연결할 허브 기준입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 웹캠을 올릴 모니터 선택 기준입니다.
 - [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 재택 책상 주변기기를 함께 고를 때 참고하세요.

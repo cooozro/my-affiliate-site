@@ -31,7 +31,7 @@ imageSearchKeywords:
   - small apartment
   - studio essentials
   - compact home
-updatedAt: '2026-12-20T12:22:41.353Z'
+updatedAt: '2026-12-21T09:17:31.554Z'
 publishedAt: '2026-07-11T08:43:16.000Z'
 automationBuffer: true
 ---
@@ -181,7 +181,7 @@ Budget robots may fail to climb a threshold or get stuck on it. Measure each doo
 ## Related guides
 
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how appliance needs change as a household grows.
-- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
 - [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — monitors, fans, power banks, speakers, and purifiers at one budget ceiling.
 - [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — dock setup, mopping, and upkeep compared from studio to three-room flats.
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — the next seasonal purchase for a studio winter.

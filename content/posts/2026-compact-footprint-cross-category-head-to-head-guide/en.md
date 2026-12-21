@@ -25,17 +25,20 @@ imageSearchKeywords:
   - compact appliances small kitchen
   - small apartment appliances
   - portable ac air fryer
-coverImage: '/images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg'
-coverImageAlt: 'Oreum Company 13 sqm mini portable air conditioner official product photo for the compact footprint head-to-head'
-coverImageAltKo: '오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A=='
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg
+coverImageAlt: >-
+  Oreum Company 13 sqm mini portable air conditioner official product photo for
+  the compact footprint head-to-head
+coverImageAltKo: 오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A==
+updatedAt: '2026-12-21T09:17:31.472Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The comparison criteria are the floor or worktop space taken up during use, required clearance, storage method and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Compact footprint face-off: portable AC, dehumidifier, air fryer, rice cooker and robot vacuum dock
@@ -245,11 +248,10 @@ Check on the product page for 220V support, plug shape, KC certification or equi
 ## Related guides
 
 - [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — choosing compact appliances by life scenario.
-- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — a two-appliance face-off for small homes.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — how to pick dehumidifier capacity.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — planning studio appliances in one pass.
+- [Countertop dishwasher vs mini washing machine: what fits a small studio first?](/en/blog/2026-compact-dishwasher-vs-portable-washer) — a two-appliance face-off for small homes.
 - [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — robot vacuum docks and scenario picks.
-
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — how to pick dehumidifier capacity.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

@@ -20,7 +20,7 @@ imageSearchKeywords:
   - dishwasher kitchen
   - compact dishwasher
   - built-in dishwasher
-updatedAt: '2026-12-20T13:00:00.000Z'
+updatedAt: '2026-12-21T09:17:31.487Z'
 coverImage: >-
   /images/posts/2026-dishwashers-explainer/dishwasher-kitchen-compact-dishwasher-cover.jpg
 coverImageAlt: built-in dishwasher in a kitchen
@@ -33,7 +33,6 @@ coverImageSourceUrl: >-
 publishedAt: '2026-07-15T01:08:30.765Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The explanation and comparison criteria are install type, place-setting ratings, how noise and water-use figures are quoted, drying method and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Dishwasher place settings, dB, and liters: what the numbers really tell you
@@ -237,12 +236,11 @@ Heated drying adds heat and moisture to the kitchen, while door-release and resi
 
 ## Related guides
 
-- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — choosing kitchen appliances by capacity and running cost.
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — how to read appliance spec sheets.
-- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — kitchen water supply and purifiers alongside the dishwasher.
-- [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — another kitchen appliance checklist.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — comparing home appliance install and capacity.
-
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — kitchen water supply and purifiers alongside the dishwasher.
+- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — choosing kitchen appliances by capacity and running cost.
+- [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — another kitchen appliance checklist.
 ## Key takeaways
 
 1. **Place settings are a test template.** Real loading depends on lower-rack height, a third rack and foldable tines.

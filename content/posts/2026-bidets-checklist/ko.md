@@ -14,20 +14,21 @@ contentProfile: checklist
 topicId: bidets
 draft: false
 noindex: false
-coverImage: '/images/posts/2026-bidets-checklist/homeplanet-ipx5-bidet-cover.jpg'
-coverImageAlt: '홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageAltKo: '홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진'
+coverImage: /images/posts/2026-bidets-checklist/homeplanet-ipx5-bidet-cover.jpg
+coverImageAlt: 홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageAltKo: 홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진
 imageSearchKeywords:
   - bidet
   - toilet seat
   - bathroom
-updatedAt: '2026-12-20T12:22:41.183Z'
+updatedAt: '2026-12-21T09:17:31.433Z'
 liveData: false
 automationBuffer: true
 publishedAt: '2026-07-10T05:25:29.985Z'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_27o9SqVbWa7cQ20D6JGCx6sQgmV6356x7ko0zE197BJGqrlI77d9XEEHsvwm0-g_naJivWFDrVUqSKq7HYSSTHYb8EfM9eolIqJYoYt3mIeqoITYZwZKTjgnbdt2iTveReTmXOXEkiOnZUUjqumHEejQ6qxBNRDAO0K7prdJoBnm9xThMXjGn49PBLMcnc1q9LlLETAPFOvhNgSOYdbQSPkMtkQbvV6VspCDVScdcD09bwkkv0qBzQVef5mlZD_P3EZDNTaUWkEnZuwRny3nQicI2I32fSR0sUfwq6P4ieNTOzh3h3CBmw1_yzOUvAePpsCxCAoE6E5rb8s0s4SC6SfFFYQw2gx_uuyHEWcx_Kop3Wi2__KOecp2JvaozousUKjkl78OC5sbbIRIPLoA3cmTiw0Qwzc0OMeV19K3gVWIIc-_VO5XkRJqpCLU5iv6GGYVX6WoojNFrhmN24U9m_4TZoh6MyxOA8kW3kKunqrw0DzAtKLbv1LoRvukiPof5Onwk='
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_27o9SqVbWa7cQ20D6JGCx6sQgmV6356x7ko0zE197BJGqrlI77d9XEEHsvwm0-g_naJivWFDrVUqSKq7HYSSTHYb8EfM9eolIqJYoYt3mIeqoITYZwZKTjgnbdt2iTveReTmXOXEkiOnZUUjqumHEejQ6qxBNRDAO0K7prdJoBnm9xThMXjGn49PBLMcnc1q9LlLETAPFOvhNgSOYdbQSPkMtkQbvV6VspCDVScdcD09bwkkv0qBzQVef5mlZD_P3EZDNTaUWkEnZuwRny3nQicI2I32fSR0sUfwq6P4ieNTOzh3h3CBmw1_yzOUvAePpsCxCAoE6E5rb8s0s4SC6SfFFYQw2gx_uuyHEWcx_Kop3Wi2__KOecp2JvaozousUKjkl78OC5sbbIRIPLoA3cmTiw0Qwzc0OMeV19K3gVWIIc-_VO5XkRJqpCLU5iv6GGYVX6WoojNFrhmN24U9m_4TZoh6MyxOA8kW3kKunqrw0DzAtKLbv1LoRvukiPof5Onwk=
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 체크 항목과 비교 기준은 수수료율이 아니라 변기 규격, 급수 연결, 방수 등급(IPX), 냉각·건조 기능, 조작 방식과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -211,10 +212,10 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_
 
 ## 관련 가이드
 
-- [바이오 비데 BB- 블리스 리뷰: 수압, 건조, 그리고 설치 적합성](/ko/blog/2026-bidets-bio-bidet-bb-2000-review) — 비데 한 모델을 깊게 리뷰한 글입니다.
+- [바이오 비데 BB 블리스 리뷰: 수압, 건조, 그리고 설치 적합성](/ko/blog/2026-bidets-bio-bidet-bb-2000-review) — 비데 한 모델을 깊게 리뷰한 글입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 욕실·실내 습기와 함께 보면 좋은 글입니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 욕실·전기 안전을 점검하는 체크리스트입니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 욕실·실내 습기 관리 기준입니다.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 욕실·전기 안전을 점검하는 체크리스트입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 욕실·주방 가전을 함께 맞추는 글입니다.
 ## 최종 평가
 

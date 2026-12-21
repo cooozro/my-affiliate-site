@@ -31,7 +31,7 @@ modelPickId: sony-xg500
 modelPickBrand: Sony
 modelPickName: SRS-XG500
 pressKitGallery: 'https://electronics.sony.com/'
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:32.750Z'
 publishedAt: '2026-08-21T01:52:46.207Z'
 createdAt: '2026-08-21T07:13:42.314Z'
 coverImageAssetId: 13658001
@@ -54,8 +54,6 @@ automationBuffer: true
 The Sony SRS-XG500 is a large portable party speaker Sony launched in 2021. It has a **30-hour battery**, **IP66 dust and water resistance**, **two 110mm woofers and two 25mm tweeters**, and **microphone and guitar inputs** for outdoor parties and camping. By December 2026, newer generations and rivals are everywhere, and Coupang no longer lists the XG500 body — only **dedicated case and strap accessories** appear.
 
 This article sets out the XG500's **Sony published specs** and current availability, then compares it with five rival speakers on Coupang on 20 December 2026 (JBL CHARGE6, Sony SRS-XE300, Sony SRS-ULT30, Bose SoundLink Flex 2 and an XG500 case) plus four portable speakers from AliExpress the same day. This is **a public-spec and listing check, not a listening test**.
-
-![Sony SRS-XG500 portable party Bluetooth speaker (official product image)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp)
 
 ## Sony SRS-XG500 public specs at a glance
 
@@ -258,12 +256,11 @@ On 20 December 2026 Coupang showed only the XG500 case and strap. Available in K
 
 ## Related guides
 
-- [Galaxy Z Fold6 in late 2026: 7.6-inch main screen, IP48 and S Pen weighed against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the phone to pair over Bluetooth.
-- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — flagship phones as LDAC and Bluetooth sources.
-- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a tablet as a party video source.
 - [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for a music and video library.
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the phone to pair over Bluetooth.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a tablet as a party video source.
+- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — flagship phones as LDAC and Bluetooth sources.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer and outdoor party gadgets.
-
 ## Final verdict
 
 | Product | Recommended for | Skip if |

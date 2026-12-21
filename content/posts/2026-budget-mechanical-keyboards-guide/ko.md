@@ -18,7 +18,7 @@ coverImage: >-
   /images/posts/2026-budget-mechanical-keyboards-guide/mechanical-keyboard-hot-swap-keyboard-cover.jpg
 coverImageAlt: 책상 위의 기계식 키보드
 coverImageCredit: Photo by FOX ^.ᆽ.^= ∫ / Pexels
-updatedAt: '2026-12-20T12:22:41.197Z'
+updatedAt: '2026-12-21T09:17:31.444Z'
 automationBuffer: true
 publishedAt: '2026-06-26T08:03:41.000Z'
 coverImageProvider: pexels
@@ -248,7 +248,7 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 커스텀 키보드 상위 가격대를 리뷰한 글입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 키보드와 함께 책상 셋업을 맞출 때 참고하세요.
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 키보드를 연결할 노트북 선택 기준입니다.
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 키보드를 연결할 노트북 선택 기준입니다.
 - [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 갤럭시탭 A9·A9+, 레노버 Tab 10.1, 뮤패드 K11과 알리 태블릿을 가격·저장공간·용도별로…
 - [웹캠 7가지 체크: 해상도·오토포커스·마이크·저조도·거치대까지](/ko/blog/2026-webcams-checklist) — 재택 책상 주변기기를 함께 볼 때 참고하세요.
 ## 최종 평가

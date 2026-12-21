@@ -24,17 +24,20 @@ imageSearchKeywords:
   - cooling mattress pad bed
   - bedroom summer bed
   - mattress topper bedroom
-coverImage: '/images/posts/2026-cooling-mattress-pads-buying-guide/inhand-cooling-mattress-pad-cover.jpg'
-coverImageAlt: 'INHAND Cool Sleep summer cooling mattress pad official product photo for the cooling mattress pad buying guide'
-coverImageAltKo: '인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/2QizGFDznyeOq7Rk2YzahoDcTE2s0T14ITrxga-EJSt-v3f1wIFNVhZUgsu3b-7PH3t8M_39SIzbrWnvAcERBv-tkln2bUHSrGJbEjuujTdcn2WZjdTvOzFvwMd92Kxaz9lHIH1gXmFzq4K7qoEGLbWeteyT7LrHk70LRjME27K4HZPAww2Z_XbPKufAQqHDQO8fpAXB7x-H2VxK2w4Nd0s5QObsuZblPbmejHo9J3naFmtCJbuzOMe4S1HDQ6T_PVAvgEasYwYSnS7pglZGOd97MPZE-PYXMa_Xx8xra26FiGgaRhNkhsB2ZjjqFLVYcoD_ymplkktHNLWRpQZp6I42ijoFvKNIPpmBmrsjMyB4F7nHR4At5__p7v_j2Ixj4G0t7EUz6vLZ4kFdzctYNZ0d74RzNCSjNqtcxEVD7Uib_WKDGC_X5cxWgN4ufAaSBTc-v5lIpH4lCScQ330gSzCPjiRnn9APSs_ptsvtnE8KKlby3VSZ9IuFuJq4nKvpkcIW5AQC2l25m7-4owLkO2LIpmx0ejbIcg=='
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-cooling-mattress-pads-buying-guide/inhand-cooling-mattress-pad-cover.jpg
+coverImageAlt: >-
+  INHAND Cool Sleep summer cooling mattress pad official product photo for the
+  cooling mattress pad buying guide
+coverImageAltKo: 인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/2QizGFDznyeOq7Rk2YzahoDcTE2s0T14ITrxga-EJSt-v3f1wIFNVhZUgsu3b-7PH3t8M_39SIzbrWnvAcERBv-tkln2bUHSrGJbEjuujTdcn2WZjdTvOzFvwMd92Kxaz9lHIH1gXmFzq4K7qoEGLbWeteyT7LrHk70LRjME27K4HZPAww2Z_XbPKufAQqHDQO8fpAXB7x-H2VxK2w4Nd0s5QObsuZblPbmejHo9J3naFmtCJbuzOMe4S1HDQ6T_PVAvgEasYwYSnS7pglZGOd97MPZE-PYXMa_Xx8xra26FiGgaRhNkhsB2ZjjqFLVYcoD_ymplkktHNLWRpQZp6I42ijoFvKNIPpmBmrsjMyB4F7nHR4At5__p7v_j2Ixj4G0t7EUz6vLZ4kFdzctYNZ0d74RzNCSjNqtcxEVD7Uib_WKDGC_X5cxWgN4ufAaSBTc-v5lIpH4lCScQ330gSzCPjiRnn9APSs_ptsvtnE8KKlby3VSZ9IuFuJq4nKvpkcIW5AQC2l25m7-4owLkO2LIpmx0ejbIcg==
+updatedAt: '2026-12-21T09:17:31.477Z'
 publishedAt: '2026-07-18T03:46:35.985Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are stated fabric, certification (OEKO-TEX, KC), washability and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Cooling mattress pads from ₩18,400 to ₩49,000: fabric, certification and wash care
@@ -231,10 +234,9 @@ Check fabric content (polyester, nylon, rayon and so on), size, washing method, 
 
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — choosing mats for the opposite season.
 - [Electric blanket safety marks, timers and wash care: what the labels really mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — explaining electrical mat safety labels.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bedroom humidity and sleep comfort.
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling and sleep gear together.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio sleep-comfort appliances.
-
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling and sleep gear together.
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bedroom humidity and sleep comfort.
 ## Key takeaways
 
 1. **A passive cooling pad is a supporting layer.** The first touch is cool, but overnight cooling still needs an air conditioner or fan.

@@ -22,7 +22,7 @@ imageSearchKeywords:
   - rechargeable fan LED lantern power bank
   - family heatwave preparedness
   - portable power station home outage
-updatedAt: '2026-12-20T13:00:00.000Z'
+updatedAt: '2026-12-21T09:17:38.101Z'
 coverImage: >-
   /images/posts/2026-heatwave-blackout-home-readiness-checklist/portable-power-station-cover.jpg
 coverImageAlt: 아파트 정전 대비용 휴대용 파워스테이션과 보조배터리
@@ -35,7 +35,6 @@ publishedAt: '2026-07-22T04:40:08.419Z'
 noindex: false
 automationBuffer: true
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 점검 항목과 비교 기준은 수수료율이 아니라 정보 수신, 냉방·전력·조명·물·충전 우선순위와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서
@@ -210,7 +209,7 @@ automationBuffer: true
 
 ### 아파트 가족이 폭염 정전 한 번을 버티려면 파워스테이션이 얼마나 커야 하나요?
 
-휴대폰 충전(10~20Wh), LED 랜턴(100Wh 안팎), 노트북(250Wh 안팎), 소형 선풍기를 하루 8시간 쓰는 경우를 더해 계산합니다. 이 글에서는 512Wh 에코플로우 리버2 맥스(599,660원)가 여유 있는 기준이고, 소형 가족·짧은 정전은 256~300Wh급으로도 시작할 수 있습니다.
+휴대폰 충전(10–20Wh), LED 랜턴(100Wh 안팎), 노트북(250Wh 안팎), 소형 선풍기를 하루 8시간 쓰는 경우를 더해 계산합니다. 이 글에서는 512Wh 에코플로우 리버2 맥스(599,660원)가 여유 있는 기준이고, 소형 가족·짧은 정전은 256–300Wh급으로도 시작할 수 있습니다.
 
 ### 파워스테이션으로 정전 중 냉장고를 돌릴 수 있나요?
 
@@ -230,12 +229,11 @@ automationBuffer: true
 
 ## 관련 가이드
 
-- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 예비 전력 용량·출력을 고르는 글입니다.
-- [창문을 몇 주 동안 닫아야 할 때: 여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방·전력 대비 용품입니다.
 - [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — 여름 에어컨 설치 조건을 점검하는 글입니다.
+- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 예비 전력 용량·출력을 고르는 글입니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 보조배터리 용량·출력 기준입니다.
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — 정전 대비 충전기를 고르는 기준입니다.
-
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방·전력 대비 용품입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

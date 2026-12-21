@@ -31,7 +31,7 @@ coverImageCredit: Photo by Vecislavas Popa / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '1571468'
 coverImageSourceUrl: 'https://images.pexels.com/photos/1571468/pexels-photo-1571468.jpeg'
-updatedAt: '2026-12-20T12:22:41.278Z'
+updatedAt: '2026-12-21T09:17:31.502Z'
 publishedAt: '2026-07-22T09:17:40.568Z'
 automationBuffer: false
 ---
@@ -328,7 +328,7 @@ Dyson V15 Detect급은 레이저 먼지 가시화와 입자 읽기로, 회의적
 ## 관련 가이드
 
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
-- [소형 가전 시나리오 가이드: 좁은 집에서 자리를 줄 제품은?](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
+- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 1인 원룸의 냉방, 공기질, 오디오, 에어프라이어, 로봇청소기를 시나리오별로 고르는 기준과 실제 상품을…
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
 - [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…

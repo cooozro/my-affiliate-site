@@ -23,7 +23,7 @@ coverImage: /images/posts/2026-television-buying-guide/smart-tv-living-room-cove
 coverImageAlt: 여름 스포츠와 스트리밍을 위한 거실 스마트 TV
 coverImageCredit: Photo by Jens Kreuter / Unsplash
 coverImageAltKo: 여름 스포츠와 스트리밍을 위한 거실 스마트 TV
-updatedAt: '2026-12-20T12:22:55.063Z'
+updatedAt: '2026-12-21T09:17:41.843Z'
 automationBuffer: true
 publishedAt: '2026-07-10T11:32:02.328Z'
 ---
@@ -196,9 +196,9 @@ TV를 사고 나면 남는 건 연결과 설치는 별도 비용이라는 점입
 
 ## 관련 가이드
 
-- [무더위 수분 보충: 정수기 5종 비교 — 상판형 vs 싱크대 하부, 필터 수명, TDS, 설치비](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
 - [겨울방학 실내 게임, PS5·Xbox·스위치·라이트를 언제 고르나](/ko/blog/2026-gaming-consoles-scenario-guide) — 4K TV와 함께 쓰는 콘솔 선택 기준입니다.
-- [창문을 몇 주 동안 닫아야 할 때: 여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — TV와 냉방·공기 가전을 함께 맞추는 우선순위를 다룹니다.
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — TV와 냉방·공기 가전을 함께 맞추는 우선순위를 다룹니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 거실 TV와 생활 가전을 함께 고르는 기준입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 TV·오디오를 우선순위에 넣는 방법입니다.
 ## 최종 평가

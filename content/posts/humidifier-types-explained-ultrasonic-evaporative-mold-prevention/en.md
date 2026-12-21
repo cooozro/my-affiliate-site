@@ -21,11 +21,13 @@ topicCluster: home-appliances
 writingProvider: deepseek
 coverImage: >-
   /images/posts/humidifier-types-explained-ultrasonic-evaporative-mold-prevention/humidifier-ultrasonic-evaporative-mold-clean-cover.jpg
-coverImageAlt: Wood-grain ultrasonic humidifier releasing a plume of mist with a purple accent light
+coverImageAlt: >-
+  Wood-grain ultrasonic humidifier releasing a plume of mist with a purple
+  accent light
 coverImageAltKo: 분무구에서 물안개가 피어오르는 나무 무늬 초음파 가습기
 coverImageCredit: Photo by asundermeier / Pixabay
 coverImageProvider: pixabay
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:31.601Z'
 publishedAt: '2026-08-12T04:33:58.635Z'
 liveData: false
 automationBuffer: true
@@ -245,12 +247,11 @@ An evaporative or heated/hybrid model with little white dust and easy whole-tank
 
 ## Related guides
 
-- [Dehumidifiers: 1L mini vs 12L compressor for winter condensation and laundry](/en/blog/2026-dehumidifiers-guide) — the opposite job to a humidifier.
 - [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — purifiers for the dry, dusty heating season.
-- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — a whole-room humidity and heat stack.
-- [Galaxy Z Fold6 in late 2026: 7.6-inch main screen, IP48 and S Pen weighed against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — an indoor IT review.
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — the opposite job to a humidifier.
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — what water to put in the tank.
-
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — an indoor IT review.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — a whole-room humidity and heat stack.
 ## Key takeaways
 
 1. **Split by room: evaporative, hybrid or heated for a whole room; small ultrasonic for a desk or bedside.**

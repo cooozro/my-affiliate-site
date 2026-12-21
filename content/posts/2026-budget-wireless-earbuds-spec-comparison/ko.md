@@ -1,6 +1,8 @@
 ---
 title: '저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다'
-description: '이어펀·사운드코어·QCY 등 저가형 무선 이어버드를 2026년 12월 20일 쿠팡 5종·알리 4종으로 비교합니다. 배터리, 코덱, ANC, 가격을 정리했습니다.'
+description: >-
+  이어펀·사운드코어·QCY 등 저가형 무선 이어버드를 2026년 12월 20일 쿠팡 5종·알리 4종으로 비교합니다. 배터리, 코덱, ANC,
+  가격을 정리했습니다.
 date: '2026-09-07'
 tags:
   - 무선 이어버드
@@ -15,16 +17,16 @@ topicId: wireless-earbuds
 topicCluster: audio
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
-coverImageAlt: 검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels'
+updatedAt: '2026-12-21T09:17:34.551Z'
+coverImage: >-
+  /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
+coverImageAlt: '검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-07T05:33:56.614Z'
 automationBuffer: true
-coverImageAltKo: 검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰
+coverImageAltKo: '검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰'
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 배터리, 코덱, ANC 표기와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다
@@ -208,18 +210,17 @@ ANC는 배터리와 착용감을 맞바꿉니다. 차음이 깊어지면 밀폐�
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 2만~12만 원 예산으로 ANC 무선 이어버드를 찾고, 판매 제목의 ANC·배터리·코덱 표기를 비교해 고르려는 분.
+**이런 분께 추천:** 2만약 12만 원 예산으로 ANC 무선 이어버드를 찾고, 판매 제목의 ANC·배터리·코덱 표기를 비교해 고르려는 분.
 
 **이런 분은 패스:** 최상급 ANC와 통화 품질을 원한다면 저가형으로는 부족합니다. 해외 배송과 보증을 꺼린다면 알리 제품보다 쿠팡 로켓배송 제품을 고르세요. 4만 원 이하 예산이라면 LDAC보다 기본 성능을 먼저 보세요.
 
 ## 관련 가이드
 
-- [가성비 무선 이어버드 TOP 5: LDAC과 ANC가 브랜드보다 중요할 때](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산형 무선 이어버드 비교입니다.
-- [무선 이어버드 맞대결](/ko/blog/2026-wireless-earbuds-head-to-head) — 이어버드 모델별 비교입니다.
+- [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 이어버드 모델별 비교입니다.
+- [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산형 무선 이어버드 비교입니다.
 - [예산 ANC 헤드폰: 10만 원 이하에서 실제 노이즈 캔슬링은 어느 정도일까?](/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC와 코덱 원리를 설명한 글입니다.
-- [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 오버이어 ANC 헤드폰 비교입니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 이어버드와 함께 쓸 스마트폰 기준입니다.
-
+- [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 오버이어 ANC 헤드폰 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

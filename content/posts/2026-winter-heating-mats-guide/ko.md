@@ -19,14 +19,16 @@ topicId: heating-mats
 topicCluster: home-appliances
 writingProvider: picklebunny
 liveData: false
-coverImage: '/images/posts/2026-winter-heating-mats-guide/kyungdong-navien-water-heating-mat-cover.jpg'
-coverImageAlt: '경동나비엔 숙면매트 온수 슬림 EMW520-QS 공식 상품 이미지 — 겨울 난방매트 구매 가이드 대표 사진'
-coverImageAltKo: '경동나비엔 숙면매트 온수 슬림 EMW520-QS 공식 상품 이미지 — 겨울 난방매트 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/j3LALMCrEbsrOkYojwnxAC8Icq0N22mdZ6SwQHHkfl63eEPjV3-coGMYtOHINjjQyWaA474mDS8sHZV6rlD26549QB74CgBlK-U4AoHYzl45n4LeoXGrbt_PFLYV25J1k5e97KjtqkV4XboXoECtxvuk-BArhUwnqn4DWvhQ_LRVRlaM8RjmLDsLKDUZ1y71hi6P9g0NsC9vODh0e7zZp_Ca5wZOcwff_xPRmfokEblnf41DQg8zDHk2WCdPy5cwWouVBCaYkgx31KdBUQydzfb8QlCwiuNOU3O1Le2-CalhGr53PEEAbiuQK_IrMep17HosTAtgWTVOPKcuR6X7o4DaKgXaLQn9bQgIZwted8jC9JHbPjM886Zh9dl12F8Nfo-9MZYazPjY-S1uLMYONXc_Orb9GPJp5Mx_Z4FHAD4JfDHjeWEqle8guboFpgkBFZxJC0Tqs3txwNVGs7uQSf-FwfHJYvbUY5rw2M1sbgkpqlsp2zyc2VjD5R1J1KM2aaYZjjjEf-4='
+coverImage: >-
+  /images/posts/2026-winter-heating-mats-guide/kyungdong-navien-water-heating-mat-cover.jpg
+coverImageAlt: 경동나비엔 숙면매트 온수 슬림 EMW520-QS 공식 상품 이미지 — 겨울 난방매트 구매 가이드 대표 사진
+coverImageAltKo: 경동나비엔 숙면매트 온수 슬림 EMW520-QS 공식 상품 이미지 — 겨울 난방매트 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/j3LALMCrEbsrOkYojwnxAC8Icq0N22mdZ6SwQHHkfl63eEPjV3-coGMYtOHINjjQyWaA474mDS8sHZV6rlD26549QB74CgBlK-U4AoHYzl45n4LeoXGrbt_PFLYV25J1k5e97KjtqkV4XboXoECtxvuk-BArhUwnqn4DWvhQ_LRVRlaM8RjmLDsLKDUZ1y71hi6P9g0NsC9vODh0e7zZp_Ca5wZOcwff_xPRmfokEblnf41DQg8zDHk2WCdPy5cwWouVBCaYkgx31KdBUQydzfb8QlCwiuNOU3O1Le2-CalhGr53PEEAbiuQK_IrMep17HosTAtgWTVOPKcuR6X7o4DaKgXaLQn9bQgIZwted8jC9JHbPjM886Zh9dl12F8Nfo-9MZYazPjY-S1uLMYONXc_Orb9GPJp5Mx_Z4FHAD4JfDHjeWEqle8guboFpgkBFZxJC0Tqs3txwNVGs7uQSf-FwfHJYvbUY5rw2M1sbgkpqlsp2zyc2VjD5R1J1KM2aaYZjjjEf-4=
 publishedAt: '2026-12-20T08:02:08.791Z'
-updatedAt: '2026-12-20T17:02:07.000Z'
+updatedAt: '2026-12-21T09:17:31.593Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 안전 인증, 실제 사용 환경의 관리 난이도입니다. 가격은 2026년 12월 19일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
@@ -217,11 +219,11 @@ updatedAt: '2026-12-20T17:02:07.000Z'
 
 ## 관련 가이드
 
-- [전기장판 안전 인증, 타이머, 세탁 관리 — 라벨이 말하는 진짜 의미](/ko/blog/electric-blanket-safety-timers-wash-care-2026) — 전기장판 안전 인증, 타이머 기능, 세탁 규칙을 이해하기 쉽게 설명합니다. 안전하게 따뜻한 침구를 선택하고 관리하는 방법을 다룹니다.
-- [바이오 비데 BB- 블리스 리뷰: 수압, 건조, 그리고 설치 적합성](/ko/blog/2026-bidets-bio-bidet-bb-2000-review) — 바이오 비데 BB-2000 블리스를 자세히 살펴봅니다: 진동 노즐, 온풍 건조, 온열 시트, 설치 적합성. 2026년에도 구매할 가치가 있을까요?
-- [Midea MAD50C1ZWS 제습기 리뷰: 50파인트 용량, 소음, 그리고 실제 하루 전기요금](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — Midea MAD50C1ZWS 50파인트 제습기의 스마트 물통 알림, 실제 소음, 하루 전기요금을 분석하고 습한 여름 방에 적합한지 판단합니다.
-- [초음파 vs 증발식 가습기: 작동 원리와 곰팡이 예방까지, 어떤 타입을 골라야 할까?](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 초음파 가습기와 증발식 가습기의 작동 원리, 적정 물탱크 크기, 곰팡이 예방법을 상세히 분석하여 가습기 선택을 돕는 정보를 제공합니다.
-- [냉각 매트리스 패드·토퍼 구매 가이드: 폭염 수면을 위한 능동식 vs 수동식](/ko/blog/2026-cooling-mattress-pads-buying-guide) — 폭염 열대야용 냉각 패드를 능동 수냉·강제 송풍·수동 토퍼로 비교합니다 — 전기료, 유지관리, 3년 총비용까지 따집니다.
+- [전기장판 안전 인증·타이머·세탁, 표기에서 무엇을 봐야 할까](/ko/blog/electric-blanket-safety-timers-wash-care-2026) — 전기장판 안전 인증, 타이머 기능, 세탁 규칙을 이해하기 쉽게 설명합니다. 안전하게 따뜻한 침구를 선택하고 관리하는 방법을 다룹니다.
+- [바이오 비데 BB 블리스 리뷰: 수압, 건조, 그리고 설치 적합성](/ko/blog/2026-bidets-bio-bidet-bb-2000-review) — 바이오 비데 BB-2000 블리스를 자세히 살펴봅니다: 진동 노즐, 온풍 건조, 온열 시트, 설치 적합성. 2026년에도 구매할 가치가 있을까요?
+- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — Midea MAD50C1ZWS 50파인트 제습기의 스마트 물통 알림, 실제 소음, 하루 전기요금을 분석하고 습한 여름 방에 적합한지 판단합니다.
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 초음파 가습기와 증발식 가습기의 작동 원리, 적정 물탱크 크기, 곰팡이 예방법을 상세히 분석하여 가습기 선택을 돕는 정보를 제공합니다.
+- [냉감패드·쿨매트, 1.8만 원대부터 4.9만 원까지 — 소재·인증·세탁으로 고르기](/ko/blog/2026-cooling-mattress-pads-buying-guide) — 폭염 열대야용 냉각 패드를 능동 수냉·강제 송풍·수동 토퍼로 비교합니다 — 전기료, 유지관리, 3년 총비용까지 따집니다.
 ## 최종 평가
 
 | 모델 | 이런 분께 추천 | 이런 분은 패스 |

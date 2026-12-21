@@ -32,12 +32,11 @@ coverImageCredit: Photo by Amar Preciado / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '37489595'
 coverImageSourceUrl: 'https://images.pexels.com/photos/37489595/pexels-photo-37489595.jpeg'
-updatedAt: '2026-12-20T13:00:00.000Z'
+updatedAt: '2026-12-21T09:17:31.515Z'
 publishedAt: '2026-07-22T04:40:08.419Z'
 noindex: false
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The checklist items and comparison criteria are information access, cooling, power, light, water and charging priority, and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order
@@ -232,12 +231,11 @@ Open flame carries a serious fire and burn risk and should not be used. Keep rec
 
 ## Related guides
 
-- [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — choosing backup capacity and output.
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling and power supplies.
 - [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — checking room AC install conditions early.
+- [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — choosing backup capacity and output.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — power bank capacity and output criteria.
 - [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — choosing chargers for outage readiness.
-
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling and power supplies.
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

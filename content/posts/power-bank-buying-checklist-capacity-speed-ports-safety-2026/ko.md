@@ -21,7 +21,7 @@ coverImage: >-
 coverImageAlt: 흰색 보조배터리와 파란색 USB 충전 케이블
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Markus Winkler / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:41.432Z'
+updatedAt: '2026-12-21T09:17:31.610Z'
 coverImageAltKo: 흰색 보조배터리와 파란색 USB 충전 케이블
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
@@ -110,7 +110,7 @@ coverImageAltKo: 흰색 보조배터리와 파란색 USB 충전 케이블
 
 - [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — Anker 737 파워뱅크(PowerCore 24K)를 2026년 12월 가격, 기내 반입 규정, 실측 효율, Anker A1695·A110A·Baseus Bl…
 - [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — CalDigit TS4 썬더볼트 4 독을 실제 작업 흐름에 적용해 보았습니다. 18개 포트, 98W 충전, 호환성까지. 사야 할 사람, 기다려야 할 사람, 건너…
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — USB 3.2 세대 표기, TBW 내구 등급, 백업 루틴이 방학 여행·기숙사 이사·폭염기 편집에서 실제 전송 시간으로 어떻게 바뀌는지 — 셀러 과장 없이 정리합…
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 ## 자주 묻는 질문

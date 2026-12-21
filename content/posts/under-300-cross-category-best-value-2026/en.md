@@ -17,13 +17,17 @@ topicId: archived-under-300-best-value
 topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
-updatedAt: '2026-12-20T12:22:41.436Z'
-coverImage: '/images/posts/under-300-cross-category-best-value-2026/samsung-bluesky-3100-air-purifier-cover.jpg'
-coverImageAlt: 'Samsung Blue Sky 3100 air purifier official product photo for the under-300,000-won best value comparison'
-coverImageAltKo: '삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Xek2XuhTrE77z8YMXaJAB7IeWV-ukCkjwTl5RUNpXbJK6nLBxFlsAGzKbpgjuKkBYwJHHe0jcCtjfeqSgKM5_06Nht5siX7MLG-RX6OyF4fUvEHJFbhP-es6WR7U-wOuBIA_GUA8wkr-krSr__yJHaF75O0p5nxgcz_fTBCUu_2KqB_nMNp664fXjSEmsgSs-vkozYAD4SnPGgOjveiftmx8B3wSez2W1Tc2uxUgO5nI0ksqbe6TRb4slPmO9tDd-12hvnDxLnCrjc8epnTBc79Wcor4NcmYHqGINWXKgj7fhf2-TlOXpWGMwFnY4CeNCuMo676FCAIKFb7ZtDRmaKz0MNQCswaqNP3BiwUW8ZRIqi5U2pZ0bN8d2q9-a3JwHmldvgJz833xJzW-JR9PDUmHzZ3rQNicBKRb2yTWMNwmcONdLyWLhWkK9jpsLnw-0YmQ1XvDk7gjSaK-yG05w-atRW-Z9_MApYjxbXdDdRO9XDIXYfsN4kYaobPu-eBsXpcN8PV9F_GmWoY4_JKwEUjiIA=='
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+updatedAt: '2026-12-21T09:17:31.613Z'
+coverImage: >-
+  /images/posts/under-300-cross-category-best-value-2026/samsung-bluesky-3100-air-purifier-cover.jpg
+coverImageAlt: >-
+  Samsung Blue Sky 3100 air purifier official product photo for the
+  under-300,000-won best value comparison
+coverImageAltKo: 삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/Xek2XuhTrE77z8YMXaJAB7IeWV-ukCkjwTl5RUNpXbJK6nLBxFlsAGzKbpgjuKkBYwJHHe0jcCtjfeqSgKM5_06Nht5siX7MLG-RX6OyF4fUvEHJFbhP-es6WR7U-wOuBIA_GUA8wkr-krSr__yJHaF75O0p5nxgcz_fTBCUu_2KqB_nMNp664fXjSEmsgSs-vkozYAD4SnPGgOjveiftmx8B3wSez2W1Tc2uxUgO5nI0ksqbe6TRb4slPmO9tDd-12hvnDxLnCrjc8epnTBc79Wcor4NcmYHqGINWXKgj7fhf2-TlOXpWGMwFnY4CeNCuMo676FCAIKFb7ZtDRmaKz0MNQCswaqNP3BiwUW8ZRIqi5U2pZ0bN8d2q9-a3JwHmldvgJz833xJzW-JR9PDUmHzZ3rQNicBKRb2yTWMNwmcONdLyWLhWkK9jpsLnw-0YmQ1XvDk7gjSaK-yG05w-atRW-Z9_MApYjxbXdDdRO9XDIXYfsN4kYaobPu-eBsXpcN8PV9F_GmWoY4_JKwEUjiIA==
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 publishedAt: '2026-07-28T05:24:50.271Z'
 automationBuffer: false
 ---
@@ -168,11 +172,11 @@ Under $100, purifiers often lack true HEPA and have low CADR. They may filter la
 
 ## Related guides
 
-- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — Depth, width, and real capacity face-off: COMFEE countertop dishwasher vs. BLACK+DECKER p…
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — A cross-category buying guide for cooling, dehumidifying, hydration, and low-heat cooking…
+- [Countertop dishwasher vs mini washing machine: what fits a small studio first?](/en/blog/2026-compact-dishwasher-vs-portable-washer) — Depth, width, and real capacity face-off: COMFEE countertop dishwasher vs. BLACK+DECKER p…
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — A cross-category buying guide for cooling, dehumidifying, hydration, and low-heat cooking…
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — Five sub-$300 smartphones compared by SoC, battery, display, 5G bands, and OS update poli…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 ## Final Verdict
 
 ### Buy if

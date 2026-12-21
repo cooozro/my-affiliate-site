@@ -24,17 +24,18 @@ imageSearchKeywords:
   - portable air cooler
   - summer apartment cooling
   - water cooler fan
-coverImage: '/images/posts/2026-evaporative-coolers-buying-guide/arkin-mini-evaporative-cooler-cover.jpg'
-coverImageAlt: '아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진'
-coverImageAltKo: '아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/whlkPrvcDlUpqSvBwpDhplS87c41gMI05dnayUGXvbZ6UB6wfsV5ZpFNOzRA4C2_WPhXx1VBJVinGO9lwJK8T_TvrBjHoEdZsaaTfGHow9nevGLTObiqw7-T-QpIgpcQxDVhHvhY5WoL9Zz0EjhYMPyt4fvMQigsC6fmF7IkKT9ngdihgRa14Hnebu6vYQhdXcexlzSLGZcLge918hqsCTHgl4Ebv4l7VhCF4U-OTTZrSf4VDTh4b02soT9Fn1GGe9WgFL76dwua6A64YAJiBeBnk35R1W7XOa7eVH8Vz6pBEaSjPas853kp1uwt5OEcbG_ZWKc6f6UsJCqVeFELO5Y_z6cyHm8W8ip2IZvDBglkRZZhuslnWx8DvR79XuPu1gaQcceOYb-J_XwMMVGStT4QMGIgJ_s-BBuUB_7BYEFGg3BKWo9xpOACNoFkxQhZF25bCtl74JPIE4b6AXNtm-GtXKTuZcbxTKZaEPPXCpBiT2NVYCuEqM6X_LtfNPhw2vNU_fqmzHoZtgZ3Z4tWK9ZIuXpskZS7RpProUrNu3tw'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-evaporative-coolers-buying-guide/arkin-mini-evaporative-cooler-cover.jpg
+coverImageAlt: 아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진
+coverImageAltKo: 아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/whlkPrvcDlUpqSvBwpDhplS87c41gMI05dnayUGXvbZ6UB6wfsV5ZpFNOzRA4C2_WPhXx1VBJVinGO9lwJK8T_TvrBjHoEdZsaaTfGHow9nevGLTObiqw7-T-QpIgpcQxDVhHvhY5WoL9Zz0EjhYMPyt4fvMQigsC6fmF7IkKT9ngdihgRa14Hnebu6vYQhdXcexlzSLGZcLge918hqsCTHgl4Ebv4l7VhCF4U-OTTZrSf4VDTh4b02soT9Fn1GGe9WgFL76dwua6A64YAJiBeBnk35R1W7XOa7eVH8Vz6pBEaSjPas853kp1uwt5OEcbG_ZWKc6f6UsJCqVeFELO5Y_z6cyHm8W8ip2IZvDBglkRZZhuslnWx8DvR79XuPu1gaQcceOYb-J_XwMMVGStT4QMGIgJ_s-BBuUB_7BYEFGg3BKWo9xpOACNoFkxQhZF25bCtl74JPIE4b6AXNtm-GtXKTuZcbxTKZaEPPXCpBiT2NVYCuEqM6X_LtfNPhw2vNU_fqmzHoZtgZ3Z4tWK9ZIuXpskZS7RpProUrNu3tw
+updatedAt: '2026-12-21T09:17:36.919Z'
 publishedAt: '2026-07-23T06:46:19.243Z'
 automationBuffer: true
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 물통 용량, 풍속·풍량 표기, 사용 공간(밀폐·환기), 소음·관리, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 냉풍기·기화식 쿨러, 2만 원 미니부터 업소용 대형까지 — 습도와 풍량으로 고르기
@@ -45,7 +46,7 @@ automationBuffer: true
 
 1. **습도가 60%를 넘는 날이 많으면 냉풍기는 보조용이다.** 증발이 잘 안 돼 시원함이 줄고 습도만 올라갈 수 있습니다.
 2. **문·창을 열어 둘 수 있는 공간에 맞다.** 밀폐된 방에서 돌리면 습해지고 냉방 체감이 떨어집니다.
-3. **물통 용량은 리필 횟수를 정한다.** 3.5~4L 타워형은 자주, 10L 이동식은 상대적으로 덜 채웁니다.
+3. **물통 용량은 리필 횟수를 정한다.** 3.5–4L 타워형은 자주, 10L 이동식은 상대적으로 덜 채웁니다.
 4. **미니 제품은 데스크·캠핑 보조다.** 2만 원 미니 냉풍기는 손 닿는 곳의 바람을 식히는 용도입니다.
 5. **업소용 대형은 풍량·내구가 우선이다.** 매장·작업장에서는 가정용 타워형보다 대형 냉풍기가 맞습니다.
 
@@ -63,7 +64,7 @@ automationBuffer: true
 
 ## 냉풍기는 왜 습한 날에 약한가
 
-냉풍기는 내부 물통·패드에 물을 적신 뒤 팬으로 공기를 통과시키며 물을 증발시킵니다. 물이 증발할 때 주변 공기에서 열을 빼앗기 때문에 나오는 바람이 시원해집니다. 이 증발량은 **공기의 습도**가 낮을수록 커지고, 습도가 높으면 급격히 줄어듭니다. 그래서 한국의 장마철이나 실외 습도가 60~80%를 넘는 날에는 시원함이 기대만 못하고, 오히려 실내 습도만 높아질 수 있습니다.
+냉풍기는 내부 물통·패드에 물을 적신 뒤 팬으로 공기를 통과시키며 물을 증발시킵니다. 물이 증발할 때 주변 공기에서 열을 빼앗기 때문에 나오는 바람이 시원해집니다. 이 증발량은 **공기의 습도**가 낮을수록 커지고, 습도가 높으면 급격히 줄어듭니다. 그래서 한국의 장마철이나 실외 습도가 60–80%를 넘는 날에는 시원함이 기대만 못하고, 오히려 실내 습도만 높아질 수 있습니다.
 
 냉풍기를 사기 전에 해 볼 일은 간단합니다. **문·창을 조금 열어 습기를 내보낼 수 있는지**, **에어컨·제습기와 함께 쓸 공간인지**, 그리고 **물을 얼마나 자주 채울 의향이 있는지**를 확인하세요. 건조한 겨울의 가습기처럼, 여름 냉풍기는 '환기·습도'와 함께 쓰면 만족도가 달라집니다.
 
@@ -71,7 +72,7 @@ automationBuffer: true
 
 **미니 냉풍기**는 책상·탁자·캠핑에 올리는 크기로, 손 닿는 곳에 바람을 보내는 보조 용도입니다. 아르킨 미니(20,000원)와 알리 3 in 1 미니 2종($10.28, $10.71)이 여기에 해당합니다.
 
-**이동식 10L 냉풍기**는 바닥에 두고 바퀴·손잡이로 옮기는 원룸·사무실용입니다. 26신형 FC08-26AR(42,980원)과 쿠오레 10L(179,000원)이 여기에 해당하고, 10L 물통은 3~4L 타워형보다 리필 횟수가 적습니다.
+**이동식 10L 냉풍기**는 바닥에 두고 바퀴·손잡이로 옮기는 원룸·사무실용입니다. 26신형 FC08-26AR(42,980원)과 쿠오레 10L(179,000원)이 여기에 해당하고, 10L 물통은 3–4L 타워형보다 리필 횟수가 적습니다.
 
 **타워형**은 바닥 한 칸을 적게 쓰면서 상부로 바람을 보내는 형태입니다. 한경희 타워형 3.5L(209,000원)은 저소음모터·AI자동건조·얼음팩을 표기합니다.
 
@@ -153,11 +154,11 @@ automationBuffer: true
 
 알리익스프레스에는 국내 A/S가 없다는 대신 **스웜프 쿨러와 3 in 1 미니 냉풍기, 배터리 타워형 냉풍기**가 낮은 달러 가격으로 있습니다. 아래 4종은 달러 표시 가격이며, 전원·플러그·인증은 주문 전에 판매 페이지에서 확인하세요.
 
-### 1. 기화식 에어 쿨러 (100° 회전, 2.11갤런, 1~7시간 타이머) — $36.91
+### 1. 기화식 에어 쿨러 (100° 회전, 2.11갤런, 1–7시간 타이머) — $36.91
 
 ![기화식 에어 쿨러 스웜프 쿨러 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S76192856aac64d5d8adf69ef9d9285134.jpg)
 
-판매 제목에 **Evaporative Air Cooler, 100° Oscillation, Swamp Cooler, with Remote Control, 2 Ice Boxes, 2.11 Gal Water Tank, 1-7H Timer, 3 Wind**라고 적힌 리스팅입니다. 최근 주문 수 42건, 표시 정가 $73.83에서 50% 할인된 $36.91로 조회됐습니다. 2.11갤런(약 8L) 물통과 얼음팩 2개, 리모컨, 1~7시간 타이머를 표기한 기화식 쿨러입니다.
+판매 제목에 **Evaporative Air Cooler, 100° Oscillation, Swamp Cooler, with Remote Control, 2 Ice Boxes, 2.11 Gal Water Tank, 1-7H Timer, 3 Wind**라고 적힌 리스팅입니다. 최근 주문 수 42건, 표시 정가 $73.83에서 50% 할인된 $36.91로 조회됐습니다. 2.11갤런(약 8L) 물통과 얼음팩 2개, 리모컨, 1–7시간 타이머를 표기한 기화식 쿨러입니다.
 
 **장점:** 약 8L 물통·얼음팩 2개·리모컨·타이머를 표기한 스웜프 쿨러를 $36.91에 구매할 수 있습니다.
 
@@ -213,7 +214,7 @@ automationBuffer: true
 
 ### 한국처럼 습한 여름에 냉풍기가 정말 효과가 있나요?
 
-주력 냉방으로는 약합니다. 증발에는 건조한 공기 여유가 필요해, 장마철처럼 습도가 60~80%를 넘는 날에는 시원함이 크게 줄고 실내 습도만 높아질 수 있습니다. 건조한 날·환기되는 공간·에어컨 보조용으로 보고, 습한 날에는 제습기·에어컨을 함께 쓰세요.
+주력 냉방으로는 약합니다. 증발에는 건조한 공기 여유가 필요해, 장마철처럼 습도가 60–80%를 넘는 날에는 시원함이 크게 줄고 실내 습도만 높아질 수 있습니다. 건조한 날·환기되는 공간·에어컨 보조용으로 보고, 습한 날에는 제습기·에어컨을 함께 쓰세요.
 
 ### 냉풍기와 이동식 에어컨은 무엇이 다른가요?
 
@@ -233,12 +234,11 @@ automationBuffer: true
 
 ## 관련 가이드
 
-- [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 냉풍기의 대안인 이동식·창문형 에어컨 비교입니다.
 - [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 선풍기와 냉풍기를 함께 보는 기준입니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 습한 날 냉풍기 대신 볼 제습기입니다.
-- [창문을 몇 주 동안 닫아야 할 때: 여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방 용품을 함께 고르는 글입니다.
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방 용품을 함께 고르는 글입니다.
 - [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방별 에어컨 설치 조건입니다.
-
+- [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 냉풍기의 대안인 이동식·창문형 에어컨 비교입니다.
 ## 핵심 정리
 
 1. **냉풍기는 습도에 성능이 크게 좌우된다.** 습도 60% 이상인 날에는 보조용으로 보고 에어컨·제습기를 우선합니다.

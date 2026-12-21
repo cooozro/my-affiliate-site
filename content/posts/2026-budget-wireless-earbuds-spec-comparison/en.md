@@ -1,6 +1,8 @@
 ---
 title: 'Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models'
-description: 'Budget wireless earbuds from EarFun, Soundcore, QCY and Baseus compared on battery, codec, ANC and price with Coupang and AliExpress picks.'
+description: >-
+  Budget wireless earbuds from EarFun, Soundcore, QCY and Baseus compared on
+  battery, codec, ANC and price with Coupang and AliExpress picks.
 date: '2026-09-07'
 tags:
   - wireless earbuds
@@ -15,16 +17,18 @@ topicId: wireless-earbuds
 topicCluster: audio
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
-coverImageAlt: White wireless earbuds and charging case on a glossy black surface with red light
-coverImageAltKo: 검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels'
+updatedAt: '2026-12-21T09:17:31.460Z'
+coverImage: >-
+  /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
+coverImageAlt: >-
+  White wireless earbuds and charging case on a glossy black surface with red
+  light
+coverImageAltKo: '검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-07T05:33:56.614Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on battery, codec, ANC claims and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Budget wireless earbuds: battery, codec and ANC specs across five models
@@ -214,12 +218,11 @@ If you expect premium ambient modes or wind-proof call quality, budget models wi
 
 ## Related guides
 
-- [Budget wireless earbuds: when LDAC and ANC beat brand names](/en/blog/2026-budget-wireless-earbuds-top5) — another budget earbud comparison.
-- [Wireless earbuds head-to-head](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
-- [Budget ANC headphones: how deep noise cancellation really goes under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC and codec principles explained.
-- [Business-trip and commute ANC headphones: from Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC comparison.
-- [Phones around ₩300,000: chipset tier, update years, and battery](/en/blog/2026-budget-smartphones-under-300) — the phone to pair with the earbuds.
-
+- [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
+- [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — another budget earbud comparison.
+- [Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC and codec principles explained.
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — the phone to pair with the earbuds.
+- [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC comparison.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

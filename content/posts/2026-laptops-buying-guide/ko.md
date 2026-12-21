@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 35745699
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/35745699/pexels-photo-35745699.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:50.462Z'
+updatedAt: '2026-12-21T09:17:31.520Z'
 automationBuffer: true
 publishedAt: '2026-07-06T03:36:25.166Z'
 ---
@@ -228,7 +228,7 @@ Linux 구성은 윈도우 운영체제가 설치되지 않은 노트북으로, �
 
 ## 관련 가이드
 
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — CPU·RAM·화면 밝기를 더 깊게 비교한 글입니다.
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — CPU·RAM·화면 밝기를 더 깊게 비교한 글입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 기숙사 책상에 모니터를 추가할 때의 기준입니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 노트북을 충전할 보조배터리 기준입니다.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 노트북 포트가 부족할 때 연결할 허브 기준입니다.

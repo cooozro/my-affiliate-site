@@ -1,6 +1,8 @@
 ---
-title: 'Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?'
-description: 'CalDigit TS4 Thunderbolt 4 dock: 18 ports, 98W charging and 2.5GbE, compared with five Coupang and four AliExpress docks.'
+title: Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?
+description: >-
+  CalDigit TS4 Thunderbolt 4 dock: 18 ports, 98W charging and 2.5GbE, compared
+  with five Coupang and four AliExpress docks.
 date: '2026-09-09'
 tags:
   - CalDigit TS4
@@ -15,21 +17,25 @@ topicId: usb-c-hubs
 topicCluster: accessories
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: '/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-dock-official-cover.jpg'
-coverImageAlt: 'CalDigit TS4 Thunderbolt 4 docking station official product photo for the CalDigit TS4 review'
-coverImageAltKo: 'CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-modelPickId: 'caldigit-ts4'
-modelPickBrand: 'CalDigit'
-modelPickName: 'TS4 Thunderbolt 4 Dock'
-pressKitGallery: 'https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit'
+updatedAt: '2026-12-21T09:17:31.573Z'
+coverImage: >-
+  /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-dock-official-cover.jpg
+coverImageAlt: >-
+  CalDigit TS4 Thunderbolt 4 docking station official product photo for the
+  CalDigit TS4 review
+coverImageAltKo: CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+modelPickId: caldigit-ts4
+modelPickBrand: CalDigit
+modelPickName: TS4 Thunderbolt 4 Dock
+pressKitGallery: >-
+  https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit
 publishedAt: '2026-09-08T17:53:58.171Z'
 automationBuffer: true
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV'
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on port mix, host power, Ethernet and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Is the CalDigit TS4 Thunderbolt 4 dock worth it?
@@ -262,11 +268,10 @@ CalDigit is known for long product lifecycles and firmware updates. The TS4 is s
 ## Related guides
 
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — how to choose a hub.
-- [Which budget monitor should you buy? A scenario guide](/en/blog/2026-budget-monitors-scenario-guide) — the monitor to plug into the dock.
-- [Keychron Q1 Pro review: is the gasket-mount wireless custom still worth it?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — a desk keyboard review.
-- [Samsung T9 portable SSD review](/en/blog/2026-portable-ssd-samsung-t9-review) — external SSD comparison for the dock.
-- [Webcams for remote work: Logitech Brio 100 to Elgato Facecam 4K compared](/en/blog/2026-webcams-remote-work-head-to-head) — webcams to plug into the dock.
-
+- [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external SSD comparison for the dock.
+- [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — a desk keyboard review.
+- [Which Budget Monitor Should You Buy? A Scenario Guide](/en/blog/2026-budget-monitors-scenario-guide) — the monitor to plug into the dock.
+- [Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared](/en/blog/2026-webcams-remote-work-head-to-head) — webcams to plug into the dock.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

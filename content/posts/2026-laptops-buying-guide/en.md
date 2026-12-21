@@ -20,7 +20,9 @@ noindex: false
 liveData: false
 coverImage: >-
   /images/posts/2026-laptops-buying-guide/laptop-desk-workspace-student-laptop-cover.jpg
-coverImageAlt: Student and adult looking at a laptop together at a table against a pink background
+coverImageAlt: >-
+  Student and adult looking at a laptop together at a table against a pink
+  background
 coverImageCredit: Photo by Ahmet Kurt / Pexels
 imageSearchKeywords:
   - laptop desk workspace
@@ -30,7 +32,7 @@ coverImageProvider: pexels
 coverImageAssetId: 35745699
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/35745699/pexels-photo-35745699.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.303Z'
+updatedAt: '2026-12-21T09:17:31.519Z'
 automationBuffer: true
 publishedAt: '2026-07-06T03:36:25.166Z'
 ---
@@ -230,7 +232,7 @@ A Linux configuration is a laptop without Windows installed, which can be cheape
 
 ## Related guides
 
-- [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — a deeper comparison of CPU, RAM and screen brightness.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — a deeper comparison of CPU, RAM and screen brightness.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — criteria for adding a monitor on a dorm desk.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the criteria for a power bank that can charge a laptop.
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — how to choose a hub when the laptop has too few ports.

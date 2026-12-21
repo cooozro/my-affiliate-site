@@ -33,11 +33,10 @@ coverImageProvider: pexels
 coverImageAssetId: '37489593'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/37489593/pexels-photo-37489593.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T13:00:00.000Z'
+updatedAt: '2026-12-21T09:17:39.259Z'
 publishedAt: '2026-07-18T08:40:18.328Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are battery capacity in Wh, rated output in W, battery chemistry (LiFePO4 or not), weight and portability, and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages
@@ -54,14 +53,14 @@ This guide compares five power stations on sale on Coupang on 20 December 2026 �
 
 | Model | Capacity | Stated output | Chemistry stated | Checked price | Best use |
 | --- | --- | --- | --- | --- | --- |
-| EcoFlow River 2 | 256Wh | Not in title | LiFePO4 | ₩314,000 | Hiking, road-trip entry, portability first |
+| Eco Flow River 2 | 256Wh | Not in title | LiFePO4 | ₩314,000 | Hiking, road-trip entry, portability first |
 | Jackery 300Plus | Not in title | Not in title | Not in title | ₩379,000 | Branded compact station |
-| Bluetti Elite30V2 | 288Wh | 600W | 220V listed | ₩429,000 | One- to two-person camping, short outages |
-| EcoFlow River 2 Pro | 768Wh | Not in title | LiFePO4 | ₩748,000 | Two- to three-person camping, one appliance all day |
-| Jackery 1000v2 | Not in title | Not in title | LiFePO4 | ₩949,000 | Families and longer outages |
+| Bluetti Elite 30V2 | 288Wh | 600W | 220V listed | ₩429,000 | One- to two-person camping, short outages |
+| Eco Flow River 2 Pro | 768Wh | Not in title | LiFePO4 | ₩748,000 | Two- to three-person camping, one appliance all day |
+| Jackery 1000v 2 | Not in title | Not in title | LiFePO4 | ₩949,000 | Families and longer outages |
 | Ali 400W 192Wh | 192Wh | 400W | 220V listed | $77.66 | Cheapest small unit |
 | Ali 400W 192Wh (second listing) | 192Wh | 400W | 220V listed | $85.56 | Backup power bank |
-| Ali 300W LiFePO4 | Not in title | 300W (peak 1680W) | LiFePO4 | $134.26 | LiFePO4 entry |
+| Ali 300W Li Fe PO4 | Not in title | 300W (peak 1680W) | LiFePO4 | $134.26 | LiFePO4 entry |
 | Ali 800W/600W 716.8Wh | 716.8Wh | 800W/600W | 220V listed | $136.28 | Large capacity at low cost |
 
 ## Wh math: how much do your camping trip or outage need?
@@ -234,12 +233,11 @@ Check 220V, plug shape, KC certification or equivalent, and grounding on the pro
 
 ## Related guides
 
-- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — ordering power, light and charging for an outage.
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — choosing carry-on power banks by Wh and PD.
-- [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — a single large power-bank review.
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — speakers to pair with camping power.
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — summer outage and heat supplies.
-
+- [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — a single large power-bank review.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer outage and heat supplies.
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — ordering power, light and charging for an outage.
 ## Key takeaways
 
 1. **Calculate the Wh you need.** Lights, charging and a laptop point to 256–288Wh; adding small appliances points to 768Wh or more.

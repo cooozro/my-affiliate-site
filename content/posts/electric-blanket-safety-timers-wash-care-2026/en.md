@@ -18,18 +18,21 @@ contentProfile: explainer
 topicId: electric-blankets
 topicCluster: home-appliances
 writingProvider: deepseek
-coverImage: '/images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-hanil-official-cover.jpg'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/hdN01n8g0mrpgB4_hekSypb9TOf_u57KCz-KCfBInGYu9wKhray-Mb2s6_nVID1Rpci311-TzGLh9ieRZotSvrcfwXP5ry7QXwYq6i_nK747PJEvIaKncy5dm_I7nrMXZ_G7diEsieQklfzmcw7gloafzVRDC2wJzLqSXLoiPTZWtAEqETi_6zs58tGi0xxtEqWI7aqaMfUbvOE354UkgYp4fqdTzQutxbBCGO8iZupp8QEVMS_24VJAZes3lLAHVfKycq715ZSnV-iFboAeNMsNcueilGEDJjkVE0kefNfeFcnoNXCzyrLPbL3JvHMv0QkbNAE_xAfn-tFYG0RmC_eU1J3woWCLx09tvTzaiqtge6Qaq64yzgmpBbX2nTAex3WvlYcLQ6s7NtIGeJKP1Y3jMNeKXQ9_7jM8Um_eCDel4u0xEtZVWE4-umRLrl7yHeMYr-tC6xaFvw-FLsiizmUx_-hFTQQOMpI-iVpiKzg_oj7Cp0GNT1Cfjk4_ZNPXKxXhDSVL-uC0jf_LX3wwOnrVpyCSbyQbi2abySomRFVWIBKF6sbATA_zHNibBi5BMzMwtA6HCYhrOfbBvfNnqwYsfi2yWVS5R4Jx82C3G0k='
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageAlt: 'HanilMedical carbon heating electric blanket official product photo for the electric blanket safety and care guide'
-coverImageAltKo: '한일의료기 탄소열선 고급 전기요 공식 상품 이미지 — 전기장판 안전·타이머·세탁 가이드 대표 사진'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-hanil-official-cover.jpg
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/hdN01n8g0mrpgB4_hekSypb9TOf_u57KCz-KCfBInGYu9wKhray-Mb2s6_nVID1Rpci311-TzGLh9ieRZotSvrcfwXP5ry7QXwYq6i_nK747PJEvIaKncy5dm_I7nrMXZ_G7diEsieQklfzmcw7gloafzVRDC2wJzLqSXLoiPTZWtAEqETi_6zs58tGi0xxtEqWI7aqaMfUbvOE354UkgYp4fqdTzQutxbBCGO8iZupp8QEVMS_24VJAZes3lLAHVfKycq715ZSnV-iFboAeNMsNcueilGEDJjkVE0kefNfeFcnoNXCzyrLPbL3JvHMv0QkbNAE_xAfn-tFYG0RmC_eU1J3woWCLx09tvTzaiqtge6Qaq64yzgmpBbX2nTAex3WvlYcLQ6s7NtIGeJKP1Y3jMNeKXQ9_7jM8Um_eCDel4u0xEtZVWE4-umRLrl7yHeMYr-tC6xaFvw-FLsiizmUx_-hFTQQOMpI-iVpiKzg_oj7Cp0GNT1Cfjk4_ZNPXKxXhDSVL-uC0jf_LX3wwOnrVpyCSbyQbi2abySomRFVWIBKF6sbATA_zHNibBi5BMzMwtA6HCYhrOfbBvfNnqwYsfi2yWVS5R4Jx82C3G0k=
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageAlt: >-
+  HanilMedical carbon heating electric blanket official product photo for the
+  electric blanket safety and care guide
+coverImageAltKo: 한일의료기 탄소열선 고급 전기요 공식 상품 이미지 — 전기장판 안전·타이머·세탁 가이드 대표 사진
+updatedAt: '2026-12-21T09:17:31.599Z'
 publishedAt: '2026-08-08T04:24:35.467Z'
 liveData: false
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The explanation and comparison criteria are safety and certification markings, timer and auto-shutoff features, washability, material and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Electric blanket safety marks, timers and wash care: what the labels really mean
@@ -223,9 +226,8 @@ A timer model turns off automatically after a set time, reducing the risk of for
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — the winter bed-heating buying guide.
 - [Cooling mattress pads from ₩18,400 to ₩49,000: fabric, certification and wash care](/en/blog/2026-cooling-mattress-pads-buying-guide) — the opposite-season cooling pad guide.
 - [Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift](/en/blog/2026-massage-guns-year-end-gift-buying-guide) — another winter gift guide.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — indoor air during the winter heating season.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — winter appliances for a family household.
-
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — indoor air during the winter heating season.
 ## Key takeaways
 
 1. **The KC mark is the baseline.** For imported products, check CE or UL together with 220V, plug and KC.

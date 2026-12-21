@@ -27,7 +27,7 @@ coverImageProvider: press-kit
 coverImageAssetId: 8aa5d58b1d
 coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
-updatedAt: '2026-12-20T12:22:58.666Z'
+updatedAt: '2026-12-21T09:17:31.603Z'
 automationBuffer: true
 publishedAt: '2026-08-17T03:04:42.008Z'
 ---
@@ -190,7 +190,7 @@ The Sony SRS-XE300 lists hands-free calling in its title. Other models often hav
 
 ## Related guides
 
-- [Sony SRS-XG500 Review: 30-Hour Battery and IP66 Party Sound — Honest Verdict](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a review of Sony's larger party speaker.
+- [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a review of Sony's larger party speaker.
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — the basics of choosing by water rating and output.
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — wireless earbuds to pair with outdoor listening.

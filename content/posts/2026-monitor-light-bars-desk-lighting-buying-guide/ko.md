@@ -3,14 +3,14 @@ title: '모니터 라이트바, 밝기(lux)보다 연색성·비대칭 배광·�
 description: >-
   모니터 라이트바·클립 조명 10종을 조도, 연색성(Ra), 색온도, 비대칭 배광, 거치 호환으로 2026년 12월 쿠팡·알리익스프레스 가격과
   함께 비교합니다.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - 모니터 조명
   - 스크린바
   - 데스크 조명
   - 눈부심 방지
   - 홈오피스
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -27,7 +27,8 @@ coverImageCredit: Photo by juliane Monari / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '30768272'
 coverImageSourceUrl: 'https://www.pexels.com/photo/cozy-workspace-with-monitor-and-snack-30768272/'
-updatedAt: '2026-12-20T12:22:31.919Z'
+updatedAt: '2026-12-21T09:17:31.527Z'
+publishedAt: '2026-12-21T18:17:29.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개된 제조사 스펙, 판매처 표기, 안전 인증 정보와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -282,8 +283,8 @@ USB 전원 제품은 5V 어댑터만 맞으면 국내에서 쓸 수 있습니다
 ## 관련 가이드
 
 - [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide) — 연말 선물용 마사지건을 진폭, 스톨포스, 무게, 소음, 배터리, KC 인증과 2026년 12월 쿠팡·알리익스프레스 판매가로 비교했습니다. 사용해도 되는 부위와…
-- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 용도별 예산 모니터 선택 기준입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 예산 모니터를 패널 타입 기준으로 고르는 법입니다.
+- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 용도별 예산 모니터 선택 기준입니다.
 - [웹캠 7가지 체크: 해상도·오토포커스·마이크·저조도·거치대까지](/ko/blog/2026-webcams-checklist) — 재택 근무용 웹캠 체크리스트입니다.
 - [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 데스크 셋업용 첫 기계식 키보드 체크포인트입니다.
 ## 최종 평가

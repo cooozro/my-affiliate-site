@@ -1,6 +1,6 @@
 ---
 title: '대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교'
-description: '2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 대학생 예산 노트북 5종과 알리 4종을 CPU·RAM·화면·가격으로 비교했습니다.'
+description: 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 대학생 예산 노트북 5종과 알리 4종을 CPU·RAM·화면·가격으로 비교했습니다.
 date: '2026-08-29'
 tags:
   - 가성비 노트북
@@ -15,15 +15,15 @@ topicId: laptops
 topicCluster: computing
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
+updatedAt: '2026-12-21T09:17:33.234Z'
+coverImage: >-
+  /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
 coverImageAlt: 책상에 노트북을 두고 노트를 쓰는 학생
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-08-29T02:59:34.854Z'
 coverImageAltKo: 책상에 노트북을 두고 노트를 쓰는 학생
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 CPU, RAM 용량과 확장성, 화면, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 대학생 예산 노트북: 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교
@@ -214,7 +214,7 @@ coverImageAltKo: 책상에 노트북을 두고 노트를 쓰는 학생
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 16GB RAM을 기준으로 40만~90만 원대에서 문서·인강·과제용 노트북을 찾고, 중고와 신품의 차이를 비교해 고르고 싶은 학생.
+**이런 분께 추천:** 16GB RAM을 기준으로 40만약 90만 원대에서 문서·인강·과제용 노트북을 찾고, 중고와 신품의 차이를 비교해 고르고 싶은 학생.
 
 **이런 분은 패스:** 영상 편집·3D·고사양 게임처럼 전용 그래픽과 고성능 CPU가 필요한 작업이 주 목적이라면 이 글의 예산형 목록으로는 부족합니다. 화상 수업이 많고 웹캠이 필수라면 웹캠 없음 표기 제품은 피하세요. 임대·해외 직구를 꺼린다면 알리 노트북도 패스하는 편이 낫습니다.
 
@@ -222,10 +222,9 @@ coverImageAltKo: 책상에 노트북을 두고 노트를 쓰는 학생
 
 - [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — 예산형 학생 노트북을 고르는 기준을 정리한 구매 가이드입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 노트북과 함께 책상에 둘 모니터 선택 기준입니다.
-- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무·게임·겸용 모니터를 시나리오별로 비교합니다.
+- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 필기가 목적이라면 태블릿 대안도 비교해 보세요.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 예산 스마트폰 선택 기준입니다.
-- [독서·영상·필기 보급형 태블릿, 시나리오별로 고르는 법](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 필기가 목적이라면 태블릿 대안도 비교해 보세요.
-
+- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무·게임·겸용 모니터를 시나리오별로 비교합니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

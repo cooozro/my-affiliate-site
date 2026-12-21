@@ -1,6 +1,8 @@
 ---
 title: '화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지'
-description: '2026년 12월 20일 쿠팡 5종·알리 4종 웹캠을 해상도, 오토포커스, 마이크, 가격으로 비교합니다. 원격 근무에 맞는 웹캠 선택 기준을 정리했습니다.'
+description: >-
+  2026년 12월 20일 쿠팡 5종·알리 4종 웹캠을 해상도, 오토포커스, 마이크, 가격으로 비교합니다. 원격 근무에 맞는 웹캠 선택 기준을
+  정리했습니다.
 date: '2026-09-05'
 tags:
   - 웹캠
@@ -15,16 +17,17 @@ topicId: webcams
 topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: '/images/posts/2026-webcams-remote-work-head-to-head/logitech-brio-100-webcam-cover.jpg'
-coverImageAlt: '로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+updatedAt: '2026-12-21T09:17:43.200Z'
+coverImage: >-
+  /images/posts/2026-webcams-remote-work-head-to-head/logitech-brio-100-webcam-cover.jpg
+coverImageAlt: 로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 publishedAt: '2026-09-05T01:20:47.504Z'
-coverImageAltKo: '로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/cJAX4k6gUwANMX5NcNZBUKYbnGQe3WbTeKTV--0bbc5OIFj1SFSrS2HsCVbTyblOeyNtTG5W52JyB42oU552Uil5d1cxyCCiICB0mRbwptFOUXNKF9g69M2z5yJFD1_-TyN5LeGHRqclluR7vEaKeQO5faqEIbMUw7-WtUfLxmIGpuCKdFSK5J4joXQMCHXljiXvdubki6SR4A_kkeO64JRzvSZ30BCqhZrgSZBiHKiG0WJ3sa7QUXqb75l9pHd0PsoPAQm-SM4L0rcBJCUPgTSeH3hdqbZGLTyRW1QPbQYliO_J4lq79DUtmqw39Ao3HUbqAwpWrOa_f1iXSttk9kinPQfH91_AkYOf0wHb-bogaRaRapj6Ad7jBZp_PBcNpPmtouXsNulzNzfb1PuM940mAE2AZjwLuPFKWlRfH5MOoyveBmqlZwMDCFrHnJw6tfkwvRtolG9mVFNQnZD3GGYf9Q-27NpYWYzpXXZLgpkK9INxS7f0hebMnTr7C95-1Lyv76dHyRBmJA49aIfYU4o7pQ=='
+coverImageAltKo: 로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/cJAX4k6gUwANMX5NcNZBUKYbnGQe3WbTeKTV--0bbc5OIFj1SFSrS2HsCVbTyblOeyNtTG5W52JyB42oU552Uil5d1cxyCCiICB0mRbwptFOUXNKF9g69M2z5yJFD1_-TyN5LeGHRqclluR7vEaKeQO5faqEIbMUw7-WtUfLxmIGpuCKdFSK5J4joXQMCHXljiXvdubki6SR4A_kkeO64JRzvSZ30BCqhZrgSZBiHKiG0WJ3sa7QUXqb75l9pHd0PsoPAQm-SM4L0rcBJCUPgTSeH3hdqbZGLTyRW1QPbQYliO_J4lq79DUtmqw39Ao3HUbqAwpWrOa_f1iXSttk9kinPQfH91_AkYOf0wHb-bogaRaRapj6Ad7jBZp_PBcNpPmtouXsNulzNzfb1PuM940mAE2AZjwLuPFKWlRfH5MOoyveBmqlZwMDCFrHnJw6tfkwvRtolG9mVFNQnZD3GGYf9Q-27NpYWYzpXXZLgpkK9INxS7f0hebMnTr7C95-1Lyv76dHyRBmJA49aIfYU4o7pQ==
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 해상도, 오토포커스, 마이크, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지
@@ -214,18 +217,17 @@ USB 웹캠은 플러그 앤 플레이로 동작하는 경우가 많지만, 동�
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 재택·원격 회의를 위해 노트북 내장 카메라보다 나은 웹캠을 4만~10만 원대에서 찾는 분. 2K·4K 해상도와 오토포커스 표기를 비교하고 싶은 분.
+**이런 분께 추천:** 재택·원격 회의를 위해 노트북 내장 카메라보다 나은 웹캠을 4만약 10만 원대에서 찾는 분. 2K·4K 해상도와 오토포커스 표기를 비교하고 싶은 분.
 
 **이런 분은 패스:** 가끔 통화만 한다면 2만 원대 기본 웹캠으로도 충분하므로 10만 원 이상 모델은 과합니다. 스트리밍이나 녹화를 하지 않는다면 4K 60FPS 표기에 큰돈을 쓸 필요가 없습니다. 별도 마이크 없이 조용하지 않은 방에서 쓸 계획이라면 웹캠 내장 마이크만 믿지 마세요.
 
 ## 관련 가이드
 
 - [웹캠 7가지 체크: 해상도·오토포커스·마이크·저조도·거치대까지](/ko/blog/2026-webcams-checklist) — 웹캠 구매 전 점검 항목을 정리했습니다.
-- [유그린·로지텍·AOC 대안을 포함한 USB-C 허브 구매 가이드](/ko/blog/2026-usb-c-hubs-buying-guide) — 웹캠을 꽂을 허브 기준입니다.
-- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 재택 책상의 모니터 선택 기준입니다.
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 재택 책상 키보드 리뷰입니다.
 - [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 웹캠과 함께 쓸 노트북 비교입니다.
-
+- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 재택 책상의 모니터 선택 기준입니다.
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 웹캠을 꽂을 허브 기준입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

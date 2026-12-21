@@ -25,7 +25,7 @@ imageSearchKeywords:
   - true wireless earphones
   - TWS earbuds case
 coverImageAltKo: 책상 위의 무선 이어폰
-updatedAt: '2026-12-20T12:22:41.222Z'
+updatedAt: '2026-12-21T09:17:31.463Z'
 draft: false
 topicCluster: audio
 automationBuffer: true
@@ -247,7 +247,7 @@ LDAC는 안드로이드 기기에서 쓸 수 있는 고음질 코덱이라 아�
 
 ## 관련 가이드
 
-- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 세 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 세 모델의 스펙을 더 좁게 비교한 글입니다.
+- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 세 모델의 스펙을 더 좁게 비교한 글입니다.
 - [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [예산 ANC 헤드폰: 10만 원 이하에서 실제 노이즈 캔슬링은 어느 정도일까?](/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC와 코덱 원리를 설명한 해설입니다.
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 5만 원을 넘는 통근용 모델과 비교할 때 참고하세요.

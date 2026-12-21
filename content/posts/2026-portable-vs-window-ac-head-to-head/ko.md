@@ -20,7 +20,7 @@ coverImage: >-
   /images/posts/2026-portable-vs-window-ac-head-to-head/portable-air-conditioner-window-air-conditioner--cover.jpg
 coverImageAlt: 원룸의 이동식 에어컨
 coverImageCredit: Photo by Geri Tech / Pexels
-updatedAt: '2026-12-20T12:22:52.270Z'
+updatedAt: '2026-12-21T09:17:31.537Z'
 publishedAt: '2026-06-27T07:15:04.000Z'
 coverImageProvider: pexels
 coverImageAssetId: 32737485
@@ -187,7 +187,7 @@ automationBuffer: true
 - [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — 적용 면적과 전기요금을 계산하는 방법을 다룹니다.
 - [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·듀플렉스·신일·샤오미 선풍기 5종과 알리 휴대용 4종을 풍량, 소음, 소비전력, 가격으로 비교…
 - [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방 크기와 창문 구조에 맞춘 창문형 선택 기준입니다.
-- [창문형 에어컨 vs 벽걸이 에어컨: 올여름 구매 전 7단계 체크리스트](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
+- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
 - [LG LW1217ERSM 창문형 에어컨 리뷰: 12,000 BTU는 더운 방을 정말 시원하게 할까?](/ko/blog/2026-window-ac-lg-lw1217ersm-review) — 창문형 에어컨 단일 모델을 스펙과 한계로 뜯어봅니다.
 ## 최종 평가
 

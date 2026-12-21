@@ -21,13 +21,15 @@ imageSearchKeywords:
   - solo apartment living room summer
   - apartment fan cooling
   - small apartment essentials
-coverImage: '/images/posts/2026-summer-solo-heat-essentials-checklist/homeplanet-stand-fan-cover.jpg'
-coverImageAlt: '홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진'
-coverImageAltKo: '홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/sb7-nnLiqA_EP_mCsdyyhtZgE_bel9LneOO4ibCnNkfhmQlfBGBJ44beY46iDQM9WocjK3ZKxcK4yQga27aS2EFemn7zQYaG3jdphysPHOJk6WYkZ4Oe1fBi-92c6Ld4jNbFCcS1o5g80k1E0Rm5_kyeW0_c6xI3V7JymXl_Hz82_nYbecDD1ftnymUk_If5J20-STJBlrgWXxYox0r3WtVEplBch6gzqXEaGC7dHGQcx5Ccpb4bmNrwX0bwAeQ9zi7wjWlvCvvIjicmAUcZfZHhanLJSbrTQYevkdEWxaNz7ou7WlS7dg0-wAkQcDS_23OcK8GQcpktIvrFlDGVdx_-vXo_72w5JyWW7xoXd5g23kTmQMQU8mY0N3klcUC42pfn6NUBksYMAgfzD_f2weSmd7W057-r-Py4fMMPSUGwjuDJnTjE_2Hn0KvkmB8ByxjmYp4nq89on70e4gxaHyRHYYsygsnFCxZsY7QIdury0DymEwQarDTvKPiE-Zm1bjE0OZ3pgisYyUd6Afpomib-fjyK'
-updatedAt: '2026-12-20T12:22:41.375Z'
+coverImage: >-
+  /images/posts/2026-summer-solo-heat-essentials-checklist/homeplanet-stand-fan-cover.jpg
+coverImageAlt: 홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진
+coverImageAltKo: 홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/sb7-nnLiqA_EP_mCsdyyhtZgE_bel9LneOO4ibCnNkfhmQlfBGBJ44beY46iDQM9WocjK3ZKxcK4yQga27aS2EFemn7zQYaG3jdphysPHOJk6WYkZ4Oe1fBi-92c6Ld4jNbFCcS1o5g80k1E0Rm5_kyeW0_c6xI3V7JymXl_Hz82_nYbecDD1ftnymUk_If5J20-STJBlrgWXxYox0r3WtVEplBch6gzqXEaGC7dHGQcx5Ccpb4bmNrwX0bwAeQ9zi7wjWlvCvvIjicmAUcZfZHhanLJSbrTQYevkdEWxaNz7ou7WlS7dg0-wAkQcDS_23OcK8GQcpktIvrFlDGVdx_-vXo_72w5JyWW7xoXd5g23kTmQMQU8mY0N3klcUC42pfn6NUBksYMAgfzD_f2weSmd7W057-r-Py4fMMPSUGwjuDJnTjE_2Hn0KvkmB8ByxjmYp4nq89on70e4gxaHyRHYYsygsnFCxZsY7QIdury0DymEwQarDTvKPiE-Zm1bjE0OZ3pgisYyUd6Afpomib-fjyK
+updatedAt: '2026-12-21T09:17:31.566Z'
 publishedAt: '2026-07-21T02:01:11.150Z'
 automationBuffer: false
 ---
@@ -138,8 +140,8 @@ automationBuffer: false
 
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 1인 원룸의 냉방, 공기질, 오디오, 에어프라이어, 로봇청소기를 시나리오별로 고르는 기준과 실제 상품을…
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
-- [소형 가전 시나리오 가이드: 좁은 집에서 자리를 줄 제품은?](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
 ## 최종 평가
 

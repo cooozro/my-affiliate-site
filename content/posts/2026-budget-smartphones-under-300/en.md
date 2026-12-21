@@ -17,7 +17,7 @@ coverImage: >-
   /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg
 coverImageAlt: budget smartphone on a desk
 coverImageCredit: Photo by Andrey Matveev / Pexels
-updatedAt: '2026-12-20T12:22:41.212Z'
+updatedAt: '2026-12-21T09:17:31.456Z'
 automationBuffer: true
 publishedAt: '2026-06-26T02:57:56.000Z'
 coverImageProvider: pexels
@@ -245,8 +245,8 @@ If you plan to keep it three years or more and rely on banking and payment apps,
 
 ## Related guides
 
-- [What Should You Actually Buy in a Budget Phone? Three Real-Life Scenarios](/en/blog/2026-budget-smartphones-scenario-guide) — scenario-based budget phone guide.
-- [Flagship Phones Now: Galaxy S26 Ultra vs iPhone 17 Pro vs Pixel 10 Pro — Which Upgrade Actually Makes Sense?](/en/blog/2026-flagship-smartphone-deep-dive) — We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on camera, battery,…
+- [Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options](/en/blog/2026-budget-smartphones-scenario-guide) — scenario-based budget phone guide.
+- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on camera, battery,…
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the power bank to carry alongside.
 - [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — the value of the same budget in other categories.
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — earbuds to pair with the phone, compared on codecs and ANC.

@@ -18,7 +18,9 @@ noindex: false
 liveData: false
 coverImage: >-
   /images/posts/2026-coffee-machines-head-to-head/espresso-coffee-machine-kitchen-coffee-maker-cover.jpg
-coverImageAlt: Gastroback espresso coffee machine with a steel milk pitcher on a kitchen counter
+coverImageAlt: >-
+  Gastroback espresso coffee machine with a steel milk pitcher on a kitchen
+  counter
 coverImageCredit: Photo by valverdesupport / Pexels
 imageSearchKeywords:
   - espresso coffee machine kitchen
@@ -29,7 +31,7 @@ coverImageProvider: pexels
 coverImageAssetId: 19651262
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19651262/pexels-photo-19651262.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.232Z'
+updatedAt: '2026-12-21T09:17:31.468Z'
 automationBuffer: true
 publishedAt: '2026-07-07T03:34:46.035Z'
 ---
@@ -224,7 +226,7 @@ A fully automatic brews from beans on one button, but a milk system still needs 
 - [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — the primer on coffee machine types.
 - [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — checking kitchen power and circuits.
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — choosing the water for your coffee.
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — choosing the water for your coffee.
 - [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — the checklist for another morning-kitchen appliance.
 ## Final Verdict
 

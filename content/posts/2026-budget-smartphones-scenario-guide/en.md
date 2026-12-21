@@ -1,6 +1,8 @@
 ---
 title: 'Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options'
-description: 'Gaming, camera and battery scenarios with five Coupang and four AliExpress budget phones checked on 20 December 2026.'
+description: >-
+  Gaming, camera and battery scenarios with five Coupang and four AliExpress
+  budget phones checked on 20 December 2026.
 date: '2026-08-31'
 tags:
   - budget smartphones
@@ -15,15 +17,15 @@ topicId: budget-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg
-coverImageAlt: 'budget smartphone on a desk'
-coverImageAltKo: '책상 위의 스마트폰'
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels'
+updatedAt: '2026-12-21T09:17:31.453Z'
+coverImage: >-
+  /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg
+coverImageAlt: budget smartphone on a desk
+coverImageAltKo: 책상 위의 스마트폰
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-08-31T01:59:00.296Z'
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on gaming performance, camera, battery and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## What should you actually buy in a budget phone? Three real-life scenarios
@@ -229,12 +231,11 @@ Read battery capacity (mAh) and charging speed (W) together. A large battery sti
 
 ## Related guides
 
-- [Phones around ₩300,000: chipset tier, update years, and battery](/en/blog/2026-budget-smartphones-under-300) — how to choose if your budget is closer to ₩300,000.
-- [Galaxy S26 Ultra vs iPhone 17 Pro vs Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — what more money buys at the flagship end.
-- [Samsung Galaxy Z Fold 6 deep review](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — if you are considering a foldable.
-- [Budget wireless earbuds: battery, codec and ANC specs compared](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — earbuds to pair with the phone.
-- [Travel-ready power banks: Wh, PD wattage, and five real picks](/en/blog/2026-budget-power-banks-guide) — charging backup to go with your phone.
-
+- [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — how to choose if your budget is closer to ₩300,000.
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — if you are considering a foldable.
+- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — what more money buys at the flagship end.
+- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — charging backup to go with your phone.
+- [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — earbuds to pair with the phone.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

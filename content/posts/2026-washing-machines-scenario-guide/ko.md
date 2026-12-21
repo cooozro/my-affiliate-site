@@ -22,7 +22,7 @@ coverImageAlt: 세탁실에 있는 흰색 전면형 세탁기
 coverImageAltKo: 세탁실에 있는 흰색 전면형 세탁기
 coverImageCredit: Photo by PlanetCare / Unsplash
 coverImageSourceUrl: 'https://unsplash.com/photos/symELidEVhs'
-updatedAt: '2026-12-20T12:22:56.261Z'
+updatedAt: '2026-12-21T09:17:42.595Z'
 automationBuffer: true
 publishedAt: '2026-07-10T07:11:46.885Z'
 ---
@@ -154,11 +154,11 @@ publishedAt: '2026-07-10T07:11:46.885Z'
 
 ## 관련 가이드
 
-- [히트펌프 vs 배기형 건조기: 습한 여름 실내 빨래를 위한 5가지](/ko/blog/2026-clothes-dryers-buying-guide) — 세탁건조기와 별도 건조기를 비교하는 글입니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 겨울 실내 건조·습기 관리 기준입니다.
+- [건조기, 4kg 미니부터 10kg 히트펌프까지 — 용량과 설치 방식으로 고르는 다섯 모델](/ko/blog/2026-clothes-dryers-buying-guide) — 세탁건조기와 별도 건조기를 비교하는 글입니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 세탁기 용량을 정하는 글입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 소형 세탁기 기준입니다.
-- [소형 공간 대결: COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집에서 휴대용 세탁기를 비교한 글입니다.
+- [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집에서 휴대용 세탁기를 비교한 글입니다.
 ## 최종 평가
 
 | 시나리오 | 추천 제품 | 검토 시 우려 |

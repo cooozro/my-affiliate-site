@@ -19,16 +19,20 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: '/images/posts/2026-window-wall-ac-checklist/samsung-bespoke-windowfit-ac-cover.jpg'
-coverImageAlt: 'Samsung Bespoke WindFree WindowFit air conditioner official product photo for the window and wall-mounted AC checklist'
-coverImageAltKo: '삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T14:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-window-wall-ac-checklist/samsung-bespoke-windowfit-ac-cover.jpg
+coverImageAlt: >-
+  Samsung Bespoke WindFree WindowFit air conditioner official product photo for
+  the window and wall-mounted AC checklist
+coverImageAltKo: 삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:31.590Z'
 publishedAt: '2026-08-28T06:53:41.458Z'
 noindex: false
 automationBuffer: true
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw'
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on coverage area, installation type, efficiency and power, and installation cost — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
@@ -224,12 +228,11 @@ Window kits and ducts need matching hose diameter and frame size. The 15cm flat-
 
 ## Related guides
 
-- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — a purifier to use alongside summer cooling.
-- [Dehumidifiers: 1L mini vs 12L compressor for winter condensation and laundry](/en/blog/2026-dehumidifiers-guide) — a dehumidifier that helps cooling in humid summer air.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — a window AC, dehumidifier and fan stack.
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — winter dryness care alongside cooling.
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — a purifier to use alongside summer cooling.
 - [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — a detailed dehumidifier comparison to pair with cooling.
-
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — a dehumidifier that helps cooling in humid summer air.
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — winter dryness care alongside cooling.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

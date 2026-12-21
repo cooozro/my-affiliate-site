@@ -22,17 +22,20 @@ imageSearchKeywords:
   - water purifier
   - kitchen
   - dispenser
-coverImage: '/images/posts/2026-water-purifiers-buying-guide/purebalance-countertop-water-purifier-cover.jpg'
-coverImageAlt: 'Purebalance countertop direct water purifier official product photo for the water purifier buying guide'
-coverImageAltKo: '퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-water-purifiers-buying-guide/purebalance-countertop-water-purifier-cover.jpg
+coverImageAlt: >-
+  Purebalance countertop direct water purifier official product photo for the
+  water purifier buying guide
+coverImageAltKo: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+updatedAt: '2026-12-21T09:17:31.579Z'
 publishedAt: '2026-07-10T05:30:48.298Z'
 automationBuffer: true
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4VDdH-P3s8hJAlP5e65Ecie_J-k4SgvHYK7uQk5yasclj6_D5DMLTn8V6v5L3u8iUi_viwDNuGz-_adLF6T6YK5LLCtKziUDnh0AjErzmx7tqdbyYa9yA4OVeXmO-QlwYS30OewwIgmFlKeslWBEZoYb3Teh8ME6BSEXxdTSLPsMxY6ooI_cQDqadtK-8NjrR3SL1oFhzILF6xqhqWsSHX3hbg3M1KDNpT3wZZs7apepHNeM8q1rvW5i9Pag2dMWJlewEOIti1kRZX5yW9zG0wJ7-sbzWGfytwfS1sKS2Xv5eIoQyIVrZMyDao0c1F_aomV268CkSNSEdssV2yHh1VBLYpaFtKMtTxUjp32Dc-7C20_x3TyO959pOIAvYSByTtIDfooKYjAFdySmvlhvkyym78DGrkYZBtjACq_PKOJrWZjWSGiMjODb87KVK4YLhAiLEBorPJy1AaNGvjmFtIsivSwg_rsMVlYr3BxnJwCI-TEK6tF7J5WGvglsjd4pU4rTrUveu-pjCQ='
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/K54Xzdcyjo9NcHJQK4VDdH-P3s8hJAlP5e65Ecie_J-k4SgvHYK7uQk5yasclj6_D5DMLTn8V6v5L3u8iUi_viwDNuGz-_adLF6T6YK5LLCtKziUDnh0AjErzmx7tqdbyYa9yA4OVeXmO-QlwYS30OewwIgmFlKeslWBEZoYb3Teh8ME6BSEXxdTSLPsMxY6ooI_cQDqadtK-8NjrR3SL1oFhzILF6xqhqWsSHX3hbg3M1KDNpT3wZZs7apepHNeM8q1rvW5i9Pag2dMWJlewEOIti1kRZX5yW9zG0wJ7-sbzWGfytwfS1sKS2Xv5eIoQyIVrZMyDao0c1F_aomV268CkSNSEdssV2yHh1VBLYpaFtKMtTxUjp32Dc-7C20_x3TyO959pOIAvYSByTtIDfooKYjAFdySmvlhvkyym78DGrkYZBtjACq_PKOJrWZjWSGiMjODb87KVK4YLhAiLEBorPJy1AaNGvjmFtIsivSwg_rsMVlYr3BxnJwCI-TEK6tF7J5WGvglsjd4pU4rTrUveu-pjCQ=
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are install type, filter configuration, daily water use, running cost and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?
@@ -224,11 +227,10 @@ No. A visit-installed model like the CESCO Water Smart Fit Mini can carry a cont
 ## Related guides
 
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — choosing the kitchen appliance that stores the water you filter.
-- [Dishwasher place settings, dB, and liters: what the numbers really tell you](/en/blog/2026-dishwashers-explainer) — comparing water use in the same kitchen.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing indoor humidity alongside a purifier.
 - [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — how to compare filter replacement costs.
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — preparing kitchen power and water together.
-
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing indoor humidity alongside a purifier.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — preparing kitchen power and water together.
+- [Dishwasher place settings, dB, and liters: what the numbers really tell you](/en/blog/2026-dishwashers-explainer) — comparing water use in the same kitchen.
 ## Key takeaways
 
 1. **Pick the install type first.** No-drill rentals go for over-sink or countertop; owner-occupied homes for under-sink or visit install; the lowest price is a pitcher.

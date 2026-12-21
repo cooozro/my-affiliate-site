@@ -21,13 +21,15 @@ imageSearchKeywords:
   - family living room home appliances
   - family kitchen refrigerator
   - open living room kitchen
-coverImage: '/images/posts/2026-family-3-5-home-essentials-buying-guide/lg-trom-21kg-washing-machine-cover.jpg'
-coverImageAlt: 'LG전자 트롬 세탁기 21kg 공식 상품 이미지 — 3~5인 가구 용량 우선 구매 가이드 대표 사진'
-coverImageAltKo: 'LG전자 트롬 세탁기 21kg 공식 상품 이미지 — 3~5인 가구 용량 우선 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/aYpv2uMWeHbowzPXafJ6awZYiGCw1FHTSTQomTsikh_u0KLRdSBuZqL1f6_p41-nGjggCFDr0DJyQcbXrW7POF7Pq3qsDrNa6rJIEYv1QOWeMWDgrucpXAiLGCJ77uIXFEtOWpG1JYFpzkRftrwZWhOYw_KoEhXphUKQe6xRCIy54_EevtPM56o5iJ2K5gf_c2Ff1cqkizHvH16gmdWPji83b7BeZ-D6Xk_6c_C0kD0rVDawo0vy-JGCHxekJV5BJMsgNHmn6H10T6jpvKL9z1rYqkh4DSQvNMjqtdK0UaQq3HJm0qmKnqgZZGPV2c2tpeZACodCW280ZKlUoa0UT8rPoHMmgSA5QwTzhs1uXjacYNDgFrGb7uKhyLGXXRLpOrBhfjRkq-PjOghwOnVlDEvhBIWRpXN2vlJ2lS5muKmqKHEEA8_Vy6m-5kc5dXmMTmepoiA6L8gA0BbOzHsXTlgRwWede5VyIh_WJXYW8Bat5vYgPjkaOZeTfnqOCI1Mdu7CkYAGvEc-rZtWjUPfmVEa'
-updatedAt: '2026-12-20T12:22:41.272Z'
+coverImage: >-
+  /images/posts/2026-family-3-5-home-essentials-buying-guide/lg-trom-21kg-washing-machine-cover.jpg
+coverImageAlt: LG전자 트롬 세탁기 21kg 공식 상품 이미지 — 3~5인 가구 용량 우선 구매 가이드 대표 사진
+coverImageAltKo: LG전자 트롬 세탁기 21kg 공식 상품 이미지 — 3~5인 가구 용량 우선 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/aYpv2uMWeHbowzPXafJ6awZYiGCw1FHTSTQomTsikh_u0KLRdSBuZqL1f6_p41-nGjggCFDr0DJyQcbXrW7POF7Pq3qsDrNa6rJIEYv1QOWeMWDgrucpXAiLGCJ77uIXFEtOWpG1JYFpzkRftrwZWhOYw_KoEhXphUKQe6xRCIy54_EevtPM56o5iJ2K5gf_c2Ff1cqkizHvH16gmdWPji83b7BeZ-D6Xk_6c_C0kD0rVDawo0vy-JGCHxekJV5BJMsgNHmn6H10T6jpvKL9z1rYqkh4DSQvNMjqtdK0UaQq3HJm0qmKnqgZZGPV2c2tpeZACodCW280ZKlUoa0UT8rPoHMmgSA5QwTzhs1uXjacYNDgFrGb7uKhyLGXXRLpOrBhfjRkq-PjOghwOnVlDEvhBIWRpXN2vlJ2lS5muKmqKHEEA8_Vy6m-5kc5dXmMTmepoiA6L8gA0BbOzHsXTlgRwWede5VyIh_WJXYW8Bat5vYgPjkaOZeTfnqOCI1Mdu7CkYAGvEc-rZtWjUPfmVEa
+updatedAt: '2026-12-21T09:17:31.497Z'
 publishedAt: '2026-07-17T06:30:01.360Z'
 automationBuffer: false
 ---
@@ -207,8 +209,8 @@ automationBuffer: false
 
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 평면·동선 우선
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 1인 원룸의 냉방, 공기질, 오디오, 에어프라이어, 로봇청소기를 시나리오별로 고르는 기준과 실제 상품을…
-- [소형 가전 시나리오 가이드: 좁은 집에서 자리를 줄 제품은?](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
 ## 구매 전 다섯 가지 점검
 

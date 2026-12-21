@@ -20,18 +20,22 @@ writingMode: benchmark
 draft: true
 noindex: false
 liveData: true
-coverImage: '/images/posts/2026-solo-apartment-home-essentials-checklist-guide/philips-mini-air-purifier-cover.jpg'
-coverImageAlt: 'Philips mini air purifier 600 series official product photo for the solo apartment home essentials checklist'
-coverImageAltKo: '필립스 미니 공기청정기 600 시리즈 공식 상품 이미지 — 1인 아파트 필수 가전 체크리스트 대표 사진'
+coverImage: >-
+  /images/posts/2026-solo-apartment-home-essentials-checklist-guide/philips-mini-air-purifier-cover.jpg
+coverImageAlt: >-
+  Philips mini air purifier 600 series official product photo for the solo
+  apartment home essentials checklist
+coverImageAltKo: 필립스 미니 공기청정기 600 시리즈 공식 상품 이미지 — 1인 아파트 필수 가전 체크리스트 대표 사진
 imageSearchKeywords:
   - small apartment
   - studio essentials
   - compact home
   - solo living
-updatedAt: '2026-12-20T12:22:41.347Z'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ZK2xjI1SoTcoMyMsZGlnZ3reEGq5S9_pC8CtN1JJf-gAaLaENxz-afB-4CyRU0NaNukCF4I4eYMWFpUrxz635NqQ9T3tpATNJQixOgd1IEt9n7f6IjkyKtU0YBt2NgOL0XqUFUUFI_Pl2Qp5gALzBqmPfQSz0BeRDiZYyETJSMTHB6FSEA7TKPipxiNaDiougjlS1YIb32P4hC_CIOyDLSUSBFA4vCG-H-OrW28ogqSTEd-VcvoF3LzppIJzddNg_ah_Q8Cjq1D2WFHAxpULsEEOfi2OE-VyyEGOZqDmtBfzXeDuvi2Qx-1nmYzUyG3PkLV-O-XgKEVrL6Fc465xJ7JskBcbQ53FD_1-9GkjZv6jMeG5NMvOy6dR7XQSrFDOq1OHGxmoGPkNtMnla2o88pRcztLd-nXyYxO6BTQe2STtwjr6yjHzZPvbWYv1kYHBvEezwBPuh4KVDt1fHD1HN-iR0m-Csm6Fx1oSz5laQ84ot0o9gfbUP-O0Zo_JJ-QFMqhwmc-TvMwW7Y0pmFKvl_pdRbAlCsmnHfpl2D58QC7vaVc='
+updatedAt: '2026-12-21T09:17:31.550Z'
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/ZK2xjI1SoTcoMyMsZGlnZ3reEGq5S9_pC8CtN1JJf-gAaLaENxz-afB-4CyRU0NaNukCF4I4eYMWFpUrxz635NqQ9T3tpATNJQixOgd1IEt9n7f6IjkyKtU0YBt2NgOL0XqUFUUFI_Pl2Qp5gALzBqmPfQSz0BeRDiZYyETJSMTHB6FSEA7TKPipxiNaDiougjlS1YIb32P4hC_CIOyDLSUSBFA4vCG-H-OrW28ogqSTEd-VcvoF3LzppIJzddNg_ah_Q8Cjq1D2WFHAxpULsEEOfi2OE-VyyEGOZqDmtBfzXeDuvi2Qx-1nmYzUyG3PkLV-O-XgKEVrL6Fc465xJ7JskBcbQ53FD_1-9GkjZv6jMeG5NMvOy6dR7XQSrFDOq1OHGxmoGPkNtMnla2o88pRcztLd-nXyYxO6BTQe2STtwjr6yjHzZPvbWYv1kYHBvEezwBPuh4KVDt1fHD1HN-iR0m-Csm6Fx1oSz5laQ84ot0o9gfbUP-O0Zo_JJ-QFMqhwmc-TvMwW7Y0pmFKvl_pdRbAlCsmnHfpl2D58QC7vaVc=
 publishedAt: '2026-07-13T12:13:57.000Z'
 automationBuffer: false
 ---
@@ -186,8 +190,8 @@ In many North American and Korean studio layouts, **one 15 A kitchen circuit** f
 
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — Checked 20 December 2026 on Coupang and AliExpress. A room-by-room guide to fans, purifie…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
 ## Final Verdict
 

@@ -23,36 +23,37 @@ imageSearchKeywords:
   - compact appliances small apartment
   - portable air conditioner small room
   - compact kitchen appliances
-coverImage: '/images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg'
-coverImageAlt: '한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진'
-coverImageAltKo: '한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg
+coverImageAlt: 한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진
+coverImageAltKo: 한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp
+updatedAt: '2026-12-21T09:17:35.587Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 automationBuffer: true
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 좁은 집에서 차지하는 실제 자리, 그 자리로 해결하는 불편, 관리 난이도, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것
 
 원룸·오피스텔·자취방은 바닥 한 칸과 조리대 한 칸이 모두 소중합니다. 가전을 고를 때 "작다"는 말보다 중요한 것은 **그 자리를 내주고 무엇을 얻는가**입니다. 이 글은 좁은 집에서 자주 겪는 다섯 생활 장면을 골라, 각 장면에서 가장 먼저 들일 만한 쿠팡 모델과 알리익스프레스 대안을 하나씩 제시합니다.
 
-2026년 12월 20일 쿠팡에서 판매 중인 다섯 모델(한경희 냉풍기 4L, EXTEDRG 미니 제습기 2.8L, 홈플래닛 에어프라이어 5L, 제벤 디지털 마카롱 밥솥 2~3인용, 홈플래닛 무선 핸디 청소기)과 같은 날 알리익스프레스에서 조회한 5종(3 in 1 미니 에어쿨러, USB 미니 제습기, ARIER 3.0L 에어프라이어, 1.7L 전기밥솥, MIJIA 차량·틈새 청소기)을 시나리오별로 묶었습니다. 판매 제목에 없는 정확한 치수·소음(dB)·전력(W)은 지어내지 않고 판매 페이지 확인 항목으로 남겼습니다.
+2026년 12월 20일 쿠팡에서 판매 중인 다섯 모델(한경희 냉풍기 4L, EXTEDRG 미니 제습기 2.8L, 홈플래닛 에어프라이어 5L, 제벤 디지털 마카롱 밥솥 2–3인용, 홈플래닛 무선 핸디 청소기)과 같은 날 알리익스프레스에서 조회한 5종(3 in 1 미니 에어쿨러, USB 미니 제습기, ARIER 3.0L 에어프라이어, 1.7L 전기밥솥, MIJIA 차량·틈새 청소기)을 시나리오별로 묶었습니다. 판매 제목에 없는 정확한 치수·소음(dB)·전력(W)은 지어내지 않고 판매 페이지 확인 항목으로 남겼습니다.
 
 | 시나리오 | 쿠팡 추천 (조회가) | 알리익스프레스 대안 (조회가) | 먼저 볼 것 |
 | --- | --- | --- | --- |
 | 원룸 열대야 수면 냉방 | 한경희 냉풍기 4L (159,900원) | 3 in 1 미니 에어쿨러 ($6.13) | 물통 크기·소음·전원 자리 |
 | 장마철 습기·빨래 건조 | EXTEDRG 제습기 2.8L (116,900원) | USB 미니 제습기 ($15.45) | 물통 용량·배수·소음 |
 | 좁은 주방 한 끼 조리 | 홈플래닛 에어프라이어 5L (39,990원) | ARIER 3.0L 에어프라이어 ($53.17) | 서랍 열림·후면 배기 |
-| 매일 소량 밥 짓기 | 제벤 마카롱 밥솥 2~3인용 (42,900원) | 1.7L 전기밥솥 ($10.43) | 상부 증기·내솥 코팅 |
+| 매일 소량 밥 짓기 | 제벤 마카롱 밥솥 2–3인용 (42,900원) | 1.7L 전기밥솥 ($10.43) | 상부 증기·내솥 코팅 |
 | 책상·틈새 먼지 청소 | 홈플래닛 무선 핸디 청소기 (27,990원) | MIJIA 청소기 ($57.97) | 무게·충전 방식·필터 |
 
 ## 시나리오: 원룸 열대야, 잠잘 때 조용히 식히고 싶을 때
 
-여름밤 원룸에서 가장 괴로운 것은 잠자리에 들 때의 답답함입니다. 벽걸이 에어컨이 없거나 설치가 안 되는 집이라면, 물과 얼음팩을 쓰는 **냉풍기**가 첫 선택지가 됩니다. 냉풍기는 압축기식 에어컨이 아니라 물의 증발로 공기를 식히는 방식이라 습한 날에는 체감이 약해지지만, 잠들기 전 1~2시간만 시원하게 쓰고 싶은 수면 용도에는 부담이 적습니다.
+여름밤 원룸에서 가장 괴로운 것은 잠자리에 들 때의 답답함입니다. 벽걸이 에어컨이 없거나 설치가 안 되는 집이라면, 물과 얼음팩을 쓰는 **냉풍기**가 첫 선택지가 됩니다. 냉풍기는 압축기식 에어컨이 아니라 물의 증발로 공기를 식히는 방식이라 습한 날에는 체감이 약해지지만, 잠들기 전 1–2시간만 시원하게 쓰고 싶은 수면 용도에는 부담이 적습니다.
 
 **추천: 한경희 초저소음 AI음성인식 냉풍기 4L (타워형, IA-LF1450, 159,900원)**
 
@@ -60,7 +61,7 @@ automationBuffer: true
 
 판매 제목에 **한경희, 초저소음, AI음성인식, 냉풍기, 저소음 BLDC모터, 에어쿨러, 타워형, 4L, 리모컨, 얼음팩**이라고 적힌 모델입니다. 조회 가격은 159,900원이고 무료배송 표시가 있습니다. 타워형으로 바닥 한 칸에 세워 두고 4L 물통과 얼음팩으로 공기를 식히는 방식입니다.
 
-**알리익스프레스 대안:** 3 in 1 미니 휴대용 에어쿨러 (5홀 가습, LED 야간등, 1~3시간 타이머, $6.13)
+**알리익스프레스 대안:** 3 in 1 미니 휴대용 에어쿨러 (5홀 가습, LED 야간등, 1–3시간 타이머, $6.13)
 
 ![3 in 1 미니 휴대용 에어쿨러 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbacc4dcb62d8401fbfb6f18d0e789e36y.jpg)
 
@@ -73,7 +74,7 @@ automationBuffer: true
 
 ## 시나리오: 장마철 원룸·욕실 빨래 때문에 집이 눅눅할 때
 
-장마철에는 빨래를 실내에 널어 두는 것만으로 습도가 올라가고, 욕실·옷장 구석에 곰팡이 냄새가 생깁니다. 좁은 집에서는 큰 제습기 본체와 물통이 부담스러우므로, 침실·욕실 한 곳에 두는 **2~3L 소형 제습기**가 현실적입니다.
+장마철에는 빨래를 실내에 널어 두는 것만으로 습도가 올라가고, 욕실·옷장 구석에 곰팡이 냄새가 생깁니다. 좁은 집에서는 큰 제습기 본체와 물통이 부담스러우므로, 침실·욕실 한 곳에 두는 **2–3L 소형 제습기**가 현실적입니다.
 
 **추천: EXTEDRG 제습기 2.8L 강력제습 미니 제습기 D9 (116,900원)**
 
@@ -94,13 +95,13 @@ automationBuffer: true
 
 ## 시나리오: 좁은 주방에서 오븐 없이 한 끼 만들어 먹을 때
 
-조리대 폭이 60cm도 안 되는 자취방 주방에서는 큰 오븐을 놓을 자리가 없습니다. 이때 **4~5L 에어프라이어**는 냉동 간식·닭다리·구운 채소를 오븐 예열 없이 만들 수 있어 조리대 한 칸을 쓸 만한 가치가 있습니다. 다만 서랍이 앞으로 나오는 깊이와 후면 배기 여유를 반드시 계산해야 합니다.
+조리대 폭이 60cm도 안 되는 자취방 주방에서는 큰 오븐을 놓을 자리가 없습니다. 이때 **4–5L 에어프라이어**는 냉동 간식·닭다리·구운 채소를 오븐 예열 없이 만들 수 있어 조리대 한 칸을 쓸 만한 가치가 있습니다. 다만 서랍이 앞으로 나오는 깊이와 후면 배기 여유를 반드시 계산해야 합니다.
 
 **추천: 홈플래닛 에어프라이어 5L (39,990원)**
 
 ![홈플래닛 에어프라이어 5L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/TdzJ1GTbwx9OvM5uTbeLdUyVPNrZtAZlM7NC-zcMCC5vxMi_tHTdKOezslzx0zqjR1KU4BGBfQG2Z8ZGDAbkSIh_Tz7GU5ik6PZgonSNuguJLq9Ef37ljM8TxfIwAeEDG8jr-xQigXZD8_iaOU1wDtabPhPpYop1LMLgiZagkFf_KjHdcdy5FsjREyb4ELvkiWcSHSZEkCcyVtCNkrnPNMYjdfMTEpjPo6NsCT2CDOD7vCdD_a8SvOm2ZZxil8pGj2phZxI5PintbN-JqtB4TKpwP5qDXFjGEBQo1OaPjEcY2gFvFUbWUxzm4MY9e_7pOIi-2RgH6qa14HzRYmdcMA94Z2rzhdmMPRnhAVoC8i650iBwGOkkAtH4CX9uRmLwYaypG_cBa--pWhoYIxZtcNEwX8fKpHdBgZCSv5r7AfvFo3XEVJv_-yW7XpDUAk367mH3JTxVVpWJHGiMXGasPmcLuHoo_sZWcbC8TbEzRXUezDzN_LUmZJZQM2cmdS0Y8um5iyRmBic0Vro6cB6ZJ8i7h0lSjdFIRBQVL1AuHv_FJ8pD03w0RUtDqPgKyRnZLJaTbv87OfmwY-74vw==)
 
-판매 제목에 **홈플래닛, 에어프라이어, 5L**이라고 적힌 모델입니다. 조회 가격은 39,990원이고 로켓배송 표시가 있습니다. 5L 바스켓은 1~2인분 간식과 소형 단백질을 굽기 좋은 크기이고, 4만 원 안팎의 가격이 특징입니다.
+판매 제목에 **홈플래닛, 에어프라이어, 5L**이라고 적힌 모델입니다. 조회 가격은 39,990원이고 로켓배송 표시가 있습니다. 5L 바스켓은 1–2인분 간식과 소형 단백질을 굽기 좋은 크기이고, 4만 원 안팎의 가격이 특징입니다.
 
 **알리익스프레스 대안:** ARIER 휴대용 에어프라이어 3.0L (24V, 원터치, $53.17)
 
@@ -113,15 +114,15 @@ automationBuffer: true
 <p><a href="https://link.coupang.com/a/jDxpXkTpEO" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈플래닛 에어프라이어 5L 현재 가격 보기 →</strong></a></p>
 <p><a href="https://s.click.aliexpress.com/e/_c3p906bx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ARIER 3.0L 에어프라이어 현재 가격 보기 →</strong></a></p>
 
-## 시나리오: 1~2인 매일 밥, 조리대 한 자리가 아까울 때
+## 시나리오: 1–2인 매일 밥, 조리대 한 자리가 아까울 때
 
-밥을 매일 해 먹는 1~2인 가구라면 밥솥은 '가끔 쓰는 가전'이 아니라 매일 쓰는 가전입니다. 큰 밥솥은 4~6인용이라 좁은 주방에서 자리를 많이 차지하므로, **2~3인용 소형 밥솥**이 조리대 한 칸을 쓰는 가장 현실적인 방법입니다.
+밥을 매일 해 먹는 1–2인 가구라면 밥솥은 '가끔 쓰는 가전'이 아니라 매일 쓰는 가전입니다. 큰 밥솥은 4–6인용이라 좁은 주방에서 자리를 많이 차지하므로, **2–3인용 소형 밥솥**이 조리대 한 칸을 쓰는 가장 현실적인 방법입니다.
 
-**추천: 제벤 디지털 마카롱 밥솥 2~3인용 EUR-RM300W (화이트, 42,900원)**
+**추천: 제벤 디지털 마카롱 밥솥 2–3인용 EUR-RM300W (화이트, 42,900원)**
 
-![제벤 디지털 마카롱 밥솥 2~3인용 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/pJ9VUYE13lQnRYccpBM9VyXeJdCCCkyEG5GDXWzqoY6HGwLw-FTbCpu03teR49aBEsgvtrScyzhqa310OExR27Sv28-eJwwXzxIz8jDzUZCa8dFvJe6OBN8uShlIs8it1KOfwExF1YvHqn4Ha6_TUNvF0zmiyyxyVD3KVnhrrWzh8HBEOlXeH4ARCTWcoFKe6jrs5nbzmPUFXPwHsDKYjl3JHhHHEK7f7qSF_PEnHAFEekMHAyPyXr-HAkoztgCdCDLwuSpPzdoQCN3GxeBUh6LpIkZz2jzPJc7zyp94F3AFmo6ZUB8eJ2yF6dPZNx8JdXJ78WmHFb399LjOEdV3-yLMyW7W4bGC9kWeEeGTj6JkEibSyf5fglEmzwZn4mmksjLDWyoyH-5HA-On-rHLHvWwY4mBHpt0RO1mJ8zLic5ZRbk4If_bXzN6RlWAKiCm0BTOpkuZE0AWaEaX6xTzMRalauJpb2wWfBojlFhR1FsV8a0ffHoEFAZBSs0Gvs8iYOqR5szDA1Q=)
+![제벤 디지털 마카롱 밥솥 2–3인용 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/pJ9VUYE13lQnRYccpBM9VyXeJdCCCkyEG5GDXWzqoY6HGwLw-FTbCpu03teR49aBEsgvtrScyzhqa310OExR27Sv28-eJwwXzxIz8jDzUZCa8dFvJe6OBN8uShlIs8it1KOfwExF1YvHqn4Ha6_TUNvF0zmiyyxyVD3KVnhrrWzh8HBEOlXeH4ARCTWcoFKe6jrs5nbzmPUFXPwHsDKYjl3JHhHHEK7f7qSF_PEnHAFEekMHAyPyXr-HAkoztgCdCDLwuSpPzdoQCN3GxeBUh6LpIkZz2jzPJc7zyp94F3AFmo6ZUB8eJ2yF6dPZNx8JdXJ78WmHFb399LjOEdV3-yLMyW7W4bGC9kWeEeGTj6JkEibSyf5fglEmzwZn4mmksjLDWyoyH-5HA-On-rHLHvWwY4mBHpt0RO1mJ8zLic5ZRbk4If_bXzN6RlWAKiCm0BTOpkuZE0AWaEaX6xTzMRalauJpb2wWfBojlFhR1FsV8a0ffHoEFAZBSs0Gvs8iYOqR5szDA1Q=)
 
-판매 제목에 **제벤, 디지털 마카롱 밥솥, 2~3인용, EUR-RM300W, 화이트**라고 적힌 모델입니다. 조회 가격은 42,900원이고 로켓배송 표시가 있습니다. 2~3인용(1~2컵) 소형으로, 1~2인 가구가 먹을 만큼만 짓고 보온을 길게 하지 않을 때 맞습니다.
+판매 제목에 **제벤, 디지털 마카롱 밥솥, 2–3인용, EUR-RM300W, 화이트**라고 적힌 모델입니다. 조회 가격은 42,900원이고 로켓배송 표시가 있습니다. 2–3인용(1–2컵) 소형으로, 1–2인 가구가 먹을 만큼만 짓고 보온을 길게 하지 않을 때 맞습니다.
 
 **알리익스프레스 대안:** 1.7L 전기밥솥 (단층·2단 겸용, 220V, $10.43)
 
@@ -181,18 +182,17 @@ automationBuffer: true
 
 - [컴팩트 풋프린트 대결: 이동식 에어컨·제습기·에어프라이어·밥솥·로봇청소기, 누가 바닥을 덜 먹나](/ko/blog/2026-compact-footprint-cross-category-head-to-head-guide) — 같은 소형 가전을 카테고리별로 맞대결한 글입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 가전을 한 번에 정리하는 시나리오입니다.
-- [소형 공간 대결: COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집 대형 가전 비교입니다.
+- [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집 대형 가전 비교입니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기 용량과 종류를 설명합니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 에어프라이어 구매 전 체크리스트입니다.
-
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
 | 한경희 냉풍기 4L (159,900원) | 원룸 열대야에 조용한 타워형 보조 냉방을 원한다 | 방 전체 냉방을 기대하거나 물통 관리를 피하려 한다 |
 | EXTEDRG 제습기 2.8L (116,900원) | 장마철 침실·욕실 한 곳의 습기를 잡고 싶다 | 넓은 거실 제습이나 물통 비우기가 번거롭다 |
-| 홈플래닛 에어프라이어 5L (39,990원) | 좁은 주방에서 1~2인 간식을 자주 만든다 | 서랍 열림 깊이와 후면 배기 공간이 없다 |
-| 제벤 마카롱 밥솥 2~3인용 (42,900원) | 1~2인 가구가 매일 소량 밥을 짓는다 | 4인 이상 가족이나 압력밥솥 기능을 원한다 |
+| 홈플래닛 에어프라이어 5L (39,990원) | 좁은 주방에서 1–2인 간식을 자주 만든다 | 서랍 열림 깊이와 후면 배기 공간이 없다 |
+| 제벤 마카롱 밥솥 2–3인용 (42,900원) | 1–2인 가구가 매일 소량 밥을 짓는다 | 4인 이상 가족이나 압력밥솥 기능을 원한다 |
 | 홈플래닛 무선 핸디 청소기 (27,990원) | 책상·틈새 먼지를 매일 빠르게 치운다 | 넓은 바닥 청소의 주력으로 쓰려 한다 |
 | 알리 3 in 1 미니 에어쿨러 ($6.13) | 협탁 위 미니 보조 냉방이 필요하다 | 방 냉방을 기대하거나 전원·인증을 확인하지 않았다 |
 | 알리 USB 미니 제습기 ($15.45) | 옷장·신발장 작은 공간을 보조 제습한다 | 침실 전체 제습을 기대한다 |

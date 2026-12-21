@@ -17,20 +17,22 @@ topicId: power-banks
 topicCluster: accessories
 writingProvider: picklebunny
 liveData: false
-coverImage: '/images/posts/2026-power-banks-anker-737-review/anker-737-powercore-24k-cover.jpg'
-coverImageAlt: 'Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+coverImage: >-
+  /images/posts/2026-power-banks-anker-737-review/anker-737-powercore-24k-cover.jpg
+coverImageAlt: Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 modelPickId: anker-737
 modelPickBrand: Anker
 modelPickName: 737 PowerBank (PowerCore 24K)
 pressKitGallery: >-
   https://www.google.com/search?q=Anker%20737%20PowerBank%20(PowerCore%2024K)%20press%20kit
-updatedAt: '2026-12-20T12:22:41.330Z'
+updatedAt: '2026-12-21T09:17:31.539Z'
 automationBuffer: true
 publishedAt: '2026-12-20T05:32:30.169Z'
-coverImageAltKo: 'Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/c1wrhsGAp23hz_Bdcx532pU5ZutVbMWukHYEU8bFzrkbZQ8tl0x3JYSOvxzYcbGqO0OwnbGksaTkBbh91pjKFhgMT_dp7VJUeIQoU8UOTCbGKnpzkqttcbTUwSSjum0rtcKSV_GWGZ22kbNtpXsXbQOHp5qllEjg0ek_Q_9orA6R3OOHCC0yNd9gHxkW-1vZeXl5avJgpUVg2UWVxbALoRsCZuFrzbPH60Q9kSF_MJLuL15OEnxs_926r0A8dKNhiSPvLuuxnZBsSSrX6QVOkw0hJvJYxSO0GE6oVUnYsTGoCoCyAzyVC8C1YxpkeIUFHEVCVt2EdeK0e1Rr5uT316wtyjzogUexKeLZeCaEDYG2nK2PFW3XSM5_ZxWMCrWtrG9fjs5Jx2ULDKTx1Y7KyE9solfrNr8KDRDsbJc4uaImZgbhRixmWhzEbAXNimXAygY8C-R4b3XAj-uOd9HP5mHqfc-IsNYqxyr6eVGgKopuIQBdapwEXup_OG94crIQfrKp_kY5TNTHP3lqt8DL9AMoQtUz8a2QdE-L73viH5mEIYc='
+coverImageAltKo: Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/c1wrhsGAp23hz_Bdcx532pU5ZutVbMWukHYEU8bFzrkbZQ8tl0x3JYSOvxzYcbGqO0OwnbGksaTkBbh91pjKFhgMT_dp7VJUeIQoU8UOTCbGKnpzkqttcbTUwSSjum0rtcKSV_GWGZ22kbNtpXsXbQOHp5qllEjg0ek_Q_9orA6R3OOHCC0yNd9gHxkW-1vZeXl5avJgpUVg2UWVxbALoRsCZuFrzbPH60Q9kSF_MJLuL15OEnxs_926r0A8dKNhiSPvLuuxnZBsSSrX6QVOkw0hJvJYxSO0GE6oVUnYsTGoCoCyAzyVC8C1YxpkeIUFHEVCVt2EdeK0e1Rr5uT316wtyjzogUexKeLZeCaEDYG2nK2PFW3XSM5_ZxWMCrWtrG9fjs5Jx2ULDKTx1Y7KyE9solfrNr8KDRDsbJc4uaImZgbhRixmWhzEbAXNimXAygY8C-R4b3XAj-uOd9HP5mHqfc-IsNYqxyr6eVGgKopuIQBdapwEXup_OG94crIQfrKp_kY5TNTHP3lqt8DL9AMoQtUz8a2QdE-L73viH5mEIYc=
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 항공 규정, 독립 리뷰의 실측 자료입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
@@ -182,9 +184,9 @@ Blade H1은 두께, 무게, 가격에서 737을 앞섭니다. 대신 USB-C 최�
 
 ## 관련 가이드
 
-- [삼성 T9 포터블 SSD 리뷰: 2,000 MB/s 속도, 백업용으로 가치 있을까?](/ko/blog/2026-portable-ssd-samsung-t9-review) — 삼성 T9 포터블 SSD를 실사용 관점에서 살펴봅니다. USB 3.2 Gen 2x2 속도, TBW 내구성, 실제 백업 작업 흐름, 구매 추천 대상과 건너뛰어야…
+- [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 삼성 T9 포터블 SSD를 실사용 관점에서 살펴봅니다. USB 3.2 Gen 2x2 속도, TBW 내구성, 실제 백업 작업 흐름, 구매 추천 대상과 건너뛰어야…
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
-- [휴대용 파워스테이션 구매 가이드: 캠핑·여행·정전을 위한 와트시 우선](/ko/blog/2026-portable-power-stations-buying-guide) — 여름 캠핑·로드트립·장마철 정전용 파워스테이션을 용량 우선으로 비교합니다 — 인산철 수명, 충전 시간, 3년 사이클당 비용까지 따집니다.
+- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 여름 캠핑·로드트립·장마철 정전용 파워스테이션을 용량 우선으로 비교합니다 — 인산철 수명, 충전 시간, 3년 사이클당 비용까지 따집니다.
 - [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
 ## 최종 평가

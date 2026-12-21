@@ -29,7 +29,7 @@ coverImageProvider: pixabay
 coverImageAssetId: 3571028
 coverImageSourceUrl: >-
   https://pixabay.com/get/gc01ec4bb0cf2d5d3bba37a90ebb7f893e59ad26615992ac8c97993cb316ead329af64b7e9769974baf82d5658ba6fc833999d0de80eb9e271297d4b2c6105e43_1280.jpg
-updatedAt: '2026-12-20T12:22:48.056Z'
+updatedAt: '2026-12-21T09:17:31.491Z'
 automationBuffer: true
 publishedAt: '2026-07-03T02:11:09.745Z'
 ---
@@ -252,7 +252,7 @@ USB 충전식이면 국내에서도 쓸 수 있지만, 배터리 인증·품질�
 - [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 에어컨 종류별 전기료 비교입니다.
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 선풍기와 함께 실내 공기 순환을 챙길 때 참고하세요.
 - [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 에어컨과 선풍기를 같이 쓰는 방별 구성입니다.
-- [기화식 쿨러 vs 이동식 에어컨: 건조 기후 가성비, 습도 한계, 모델 5종](/ko/blog/2026-evaporative-coolers-buying-guide) — 선풍기·쿨러·이동식 에어컨 비교입니다.
+- [냉풍기·기화식 쿨러, 2만 원 미니부터 업소용 대형까지 — 습도와 풍량으로 고르기](/ko/blog/2026-evaporative-coolers-buying-guide) — 선풍기·쿨러·이동식 에어컨 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

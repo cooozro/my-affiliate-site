@@ -25,13 +25,17 @@ imageSearchKeywords:
   - solo apartment living room summer
   - apartment fan cooling
   - small apartment essentials
-coverImage: '/images/posts/2026-summer-solo-heat-essentials-checklist/homeplanet-stand-fan-cover.jpg'
-coverImageAlt: 'Homeplanet three-speed stand fan official product photo for the solo apartment summer heat checklist'
-coverImageAltKo: '홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/sb7-nnLiqA_EP_mCsdyyhtZgE_bel9LneOO4ibCnNkfhmQlfBGBJ44beY46iDQM9WocjK3ZKxcK4yQga27aS2EFemn7zQYaG3jdphysPHOJk6WYkZ4Oe1fBi-92c6Ld4jNbFCcS1o5g80k1E0Rm5_kyeW0_c6xI3V7JymXl_Hz82_nYbecDD1ftnymUk_If5J20-STJBlrgWXxYox0r3WtVEplBch6gzqXEaGC7dHGQcx5Ccpb4bmNrwX0bwAeQ9zi7wjWlvCvvIjicmAUcZfZHhanLJSbrTQYevkdEWxaNz7ou7WlS7dg0-wAkQcDS_23OcK8GQcpktIvrFlDGVdx_-vXo_72w5JyWW7xoXd5g23kTmQMQU8mY0N3klcUC42pfn6NUBksYMAgfzD_f2weSmd7W057-r-Py4fMMPSUGwjuDJnTjE_2Hn0KvkmB8ByxjmYp4nq89on70e4gxaHyRHYYsygsnFCxZsY7QIdury0DymEwQarDTvKPiE-Zm1bjE0OZ3pgisYyUd6Afpomib-fjyK'
-updatedAt: '2026-12-20T12:22:41.374Z'
+coverImage: >-
+  /images/posts/2026-summer-solo-heat-essentials-checklist/homeplanet-stand-fan-cover.jpg
+coverImageAlt: >-
+  Homeplanet three-speed stand fan official product photo for the solo apartment
+  summer heat checklist
+coverImageAltKo: 홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/sb7-nnLiqA_EP_mCsdyyhtZgE_bel9LneOO4ibCnNkfhmQlfBGBJ44beY46iDQM9WocjK3ZKxcK4yQga27aS2EFemn7zQYaG3jdphysPHOJk6WYkZ4Oe1fBi-92c6Ld4jNbFCcS1o5g80k1E0Rm5_kyeW0_c6xI3V7JymXl_Hz82_nYbecDD1ftnymUk_If5J20-STJBlrgWXxYox0r3WtVEplBch6gzqXEaGC7dHGQcx5Ccpb4bmNrwX0bwAeQ9zi7wjWlvCvvIjicmAUcZfZHhanLJSbrTQYevkdEWxaNz7ou7WlS7dg0-wAkQcDS_23OcK8GQcpktIvrFlDGVdx_-vXo_72w5JyWW7xoXd5g23kTmQMQU8mY0N3klcUC42pfn6NUBksYMAgfzD_f2weSmd7W057-r-Py4fMMPSUGwjuDJnTjE_2Hn0KvkmB8ByxjmYp4nq89on70e4gxaHyRHYYsygsnFCxZsY7QIdury0DymEwQarDTvKPiE-Zm1bjE0OZ3pgisYyUd6Afpomib-fjyK
+updatedAt: '2026-12-21T09:17:31.565Z'
 publishedAt: '2026-07-21T02:01:11.150Z'
 automationBuffer: false
 ---
@@ -161,8 +165,8 @@ Because a “slim” tower that erases the bed-to-door lane creates tip-over and
 
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — Checked 20 December 2026 on Coupang and AliExpress. A room-by-room guide to fans, purifie…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
-- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
 ## Final Verdict
 

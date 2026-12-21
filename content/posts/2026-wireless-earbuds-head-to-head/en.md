@@ -31,7 +31,7 @@ coverImageProvider: pexels
 coverImageAssetId: 4560166
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4560166/pexels-photo-4560166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:58.002Z'
+updatedAt: '2026-12-21T09:17:31.594Z'
 publishedAt: '2026-07-13T08:28:50.000Z'
 automationBuffer: true
 ---
@@ -180,7 +180,7 @@ For workouts, an IPX5 or higher claim and a secure fit matter. Several models he
 
 ## Related guides
 
-- [Budget Wireless Earbuds: Battery, Codec, and ANC Specs Compared Across Three Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
+- [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — wireless earbud candidates by budget.
 - [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC headphone comparison continues here.

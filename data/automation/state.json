@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-21T07:20:24.268Z",
-  "nextPublishAt": "2026-12-21T09:06:49.641Z",
-  "scheduledGapHours": 1.77,
-  "publishCountToday": 4,
+  "lastPublishAt": "2026-12-21T09:17:30.886Z",
+  "nextPublishAt": "2026-12-21T22:45:00.000Z",
+  "scheduledGapHours": 1.75,
+  "publishCountToday": 5,
   "publishDateKst": "2026-12-21",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-21",
@@ -471,18 +471,24 @@
         "https://www.aipick.shop/en/blog/2026-mini-projectors-home-cinema-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-mini-projectors-home-cinema-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-monitor-light-bars-desk-lighting-buying-guide",
+      "topic": {
+        "id": "monitor-light-bars",
+        "cluster": "home-office"
+      },
+      "at": "2026-12-21T09:17:30.886Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-monitor-light-bars-desk-lighting-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-monitor-light-bars-desk-lighting-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "bluetooth-speakers",
-      "category": "audio",
-      "cluster": "audio",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-08-20T08:35:28.462Z"
-    },
     {
       "id": "bluetooth-speakers",
       "cluster": "audio",
@@ -631,13 +637,18 @@
       "id": "portable-projectors",
       "cluster": "home-entertainment",
       "at": "2026-12-21T07:20:24.280Z"
+    },
+    {
+      "id": "monitor-light-bars",
+      "cluster": "home-office",
+      "at": "2026-12-21T09:17:30.895Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-12-20",
+  "lastDailyContentAuditKst": "2026-12-21",
   "lastDailyContentAudit": {
-    "at": "2026-12-20T12:22:59.110Z",
+    "at": "2026-12-21T09:17:44.743Z",
     "postsScanned": 89,
-    "autoRepairCount": 184,
+    "autoRepairCount": 75,
     "manualReviewCount": 0
   },
   "formatDeck": [
@@ -735,18 +746,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T07:57:00.119Z",
-    "issueCount": 1,
+    "at": "2026-12-21T09:17:24.427Z",
+    "issueCount": 3,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (10min past slot, KST 2026-12-21)",
+        "severity": "error"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "6 draft(s) have publish gate issues",
         "severity": "warning"
+      },
+      {
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
       }
     ],
     "repairs": [
-      "2026-mini-projectors-home-cinema-buying-guide/en.md: publishedAt 2026-12-21T16:20:22.000Z → 2026-12-21T07:20:24.268Z",
-      "2026-mini-projectors-home-cinema-buying-guide/ko.md: publishedAt 2026-12-21T16:20:22.000Z → 2026-12-21T07:20:24.268Z"
+      "marked-slot-catch-up"
     ]
   }
 }

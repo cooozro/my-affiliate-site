@@ -20,7 +20,7 @@ coverImageAlt: HEPA air purifier in a small bedroom
 coverImageAltKo: 작은 침실의 HEPA 공기청정기
 coverImageCredit: Uploaded via admin
 coverImageProvider: admin-upload
-updatedAt: '2026-12-20T12:22:41.936Z'
+updatedAt: '2026-12-21T09:17:31.423Z'
 automationBuffer: true
 publishedAt: '2026-06-30T13:06:30.000Z'
 imageSearchKeywords:
@@ -201,10 +201,10 @@ Mini purifiers in the ₩10,000–30,000 range have small coverage and airflow, 
 
 ## Related guides
 
-- [Three Compact Air Purifiers for Small Rooms: Which One Actually Cleans the Air?](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared on CADR, filters, and noise.
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared on CADR, filters, and noise.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing winter indoor humidity and condensation.
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
-- [Which Humidifier Type Should You Choose? Ultrasonic vs Evaporative Explained](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidifier types to use alongside an air purifier.
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidifier types to use alongside an air purifier.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — where an air purifier fits in a studio shopping order.
 ## Final Verdict
 

@@ -18,17 +18,20 @@ writingMode: stable
 draft: false
 noindex: false
 liveData: false
-coverImage: '/images/posts/2026-rice-cookers-explainer/zeben-digital-rice-cooker-cover.jpg'
-coverImageAlt: 'Zeben digital macaron rice cooker EURO-RM300K official product photo for the rice cooker explainer'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImage: /images/posts/2026-rice-cookers-explainer/zeben-digital-rice-cooker-cover.jpg
+coverImageAlt: >-
+  Zeben digital macaron rice cooker EURO-RM300K official product photo for the
+  rice cooker explainer
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 imageSearchKeywords:
   - electric rice cooker
   - kitchen
   - home appliances
-coverImageAltKo: '제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ENJMrgcK0COHgz1qEFhW8Z73bql6hL75PmgRcD4pYtKDDTlZ_QBSbjPbsWMDtNq7Bx_XAU_7Ax2SLxVAIdMbr7E-0PKiLrGxSFt6EcFtW7_n8SK8FkC28Jwr3oeuSkoSA4ZUS7gF6FktzQJo6PIrKdl4NToL8d-A_gYO5_yq2qYbBXYiJU_rWM_3xc-icZ_fxNY2CB0GbVI9LL8noKare4LaQROS0X5VQbLUerLlSaHwV_bp7OkNyunVnrmojU5dYOKEp4SyYERoXXzxHLXLiXGF9JB1lSheGTGVNaDP1WjQGu4PN8EwlNgn1TwN8MNhkEIJ5UvvcfPPiUqUFbMrjba7FpEN9EhBBN-SPJZHd6v6cC8Pc5Srz3ZtbrJyBjcOSE7kb0v4MTOxx09U_Vpsiwjzz_zBPk2PJONtcs_eiPpLRMHKZ7jwhA6Lxna6Lcs22VDP-GU63qJEr5mKOH3wKcxfwahVUYedNXmvWlv6AR87byp7UXs6LI2Ob6cdKLw='
-updatedAt: '2026-12-20T12:22:41.335Z'
+coverImageAltKo: 제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/ENJMrgcK0COHgz1qEFhW8Z73bql6hL75PmgRcD4pYtKDDTlZ_QBSbjPbsWMDtNq7Bx_XAU_7Ax2SLxVAIdMbr7E-0PKiLrGxSFt6EcFtW7_n8SK8FkC28Jwr3oeuSkoSA4ZUS7gF6FktzQJo6PIrKdl4NToL8d-A_gYO5_yq2qYbBXYiJU_rWM_3xc-icZ_fxNY2CB0GbVI9LL8noKare4LaQROS0X5VQbLUerLlSaHwV_bp7OkNyunVnrmojU5dYOKEp4SyYERoXXzxHLXLiXGF9JB1lSheGTGVNaDP1WjQGu4PN8EwlNgn1TwN8MNhkEIJ5UvvcfPPiUqUFbMrjba7FpEN9EhBBN-SPJZHd6v6cC8Pc5Srz3ZtbrJyBjcOSE7kb0v4MTOxx09U_Vpsiwjzz_zBPk2PJONtcs_eiPpLRMHKZ7jwhA6Lxna6Lcs22VDP-GU63qJEr5mKOH3wKcxfwahVUYedNXmvWlv6AR87byp7UXs6LI2Ob6cdKLw=
+updatedAt: '2026-12-21T09:17:31.541Z'
 automationBuffer: true
 publishedAt: '2026-07-05T02:44:08.822Z'
 ---
@@ -231,8 +234,8 @@ IH cookers draw relatively high power, so sharing one 220V circuit with an air c
 ## Related guides
 
 - [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — how induction heating works and how to check kitchen circuit capacity.
+- [Dishwasher place settings, dB, and liters: what the numbers really tell you](/en/blog/2026-dishwashers-explainer) — how to read appliance spec sheets.
 - [Capsule vs semi-auto vs fully automatic coffee machines: brew time and upkeep](/en/blog/2026-coffee-machines-head-to-head) — coffee machine comparison for the same morning kitchen.
-- [Dishwasher Place Settings, dB, and Liters: What the Specs Actually Mean](/en/blog/2026-dishwashers-explainer) — how to read appliance spec sheets.
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — picking kitchen appliances by capacity and running cost.
 - [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — the checklist for another appliance that shares kitchen power.
 ## Key takeaways

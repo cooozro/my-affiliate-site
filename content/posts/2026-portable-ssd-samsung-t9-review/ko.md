@@ -15,7 +15,8 @@ contentProfile: model-deep-dive
 topicId: portable-ssd
 topicCluster: accessories
 writingProvider: deepseek
-coverImage: /images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-portable-ssd-cover.jpg
+coverImage: >-
+  /images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-portable-ssd-cover.jpg
 coverImageAlt: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of Samsung (Press Kit / Media Gallery)
 coverImageProvider: press-kit
@@ -23,7 +24,7 @@ modelPickId: samsung-t9
 modelPickBrand: Samsung
 modelPickName: T9 Portable SSD
 pressKitGallery: 'https://www.samsungmobilepress.com/media-assets/t9-portable-ssd'
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:39.593Z'
 publishedAt: '2026-08-27T02:00:02.665Z'
 noindex: false
 liveData: false
@@ -171,27 +172,27 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 <p><a href="https://s.click.aliexpress.com/e/_c3cO25e9" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 1TB SSD 현재 가격 보기 →</strong></a></p>
 
-### 2. ORICO 초슬림 마그네틱 포터블 SSD (최대 150MB/s, 32~128GB) — $96.76
+### 2. ORICO 초슬림 마그네틱 포터블 SSD (최대 150MB/s, 32–128GB) — $96.76
 
 ![ORICO 초슬림 마그네틱 포터블 SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sca2c7399ca394ddf95feba066cf259ads.jpg)
 
 판매 제목에 **ORICO Ultra Thin Magnetic Portable SSD, Up to 150MB/s for iPhone 18 17 Series Tablets Laptop Portable Solid State, 32GB 64GB 128GB**이라고 적힌 리스팅입니다. 표시 정가 $222.32에서 56% 할인된 $96.76으로 조회됐고, 최근 주문 수 1,551건, 평점 94.6%입니다.
 
-**장점:** 1,551건 주문의 얇은 마그네틱 SSD로, 아이폰·태블릿 뒷면에 붙여 쓰는 32~128GB 소용량 옵션입니다.
+**장점:** 1,551건 주문의 얇은 마그네틱 SSD로, 아이폰·태블릿 뒷면에 붙여 쓰는 32–128GB 소용량 옵션입니다.
 
-**한계:** 최대 150MB/s로 T9(2,000MB/s)의 10분의 1에도 못 미치고, 용량이 32~128GB로 작아 대용량 백업용이 아닙니다.
+**한계:** 최대 150MB/s로 T9(2,000MB/s)의 10분의 1에도 못 미치고, 용량이 32–128GB로 작아 대용량 백업용이 아닙니다.
 
 **추천 시나리오:** 아이폰·태블릿에 붙여 쓰는 소용량 보조 저장장치.
 
 <p><a href="https://s.click.aliexpress.com/e/_c3lAh3hT" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 마그네틱 SSD 현재 가격 보기 →</strong></a></p>
 
-### 3. Kodak X200 포터블 SSD (USB 3.1 Type-C, 256GB~2TB) — $412.89
+### 3. Kodak X200 포터블 SSD (USB 3.1 Type-C, 256GB약 2TB) — $412.89
 
 ![Kodak X200 포터블 SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S3e1c0b210fd34dfe8e60fb9c4802a7dfX.jpg)
 
 판매 제목에 **Kodak X200 Portable SSD, 2TB 1TB 512GB 256GB, USB 3.1 Type C, External Solid State Drive for PS4 Laptop MacBook PC**라고 적힌 리스팅입니다. 표시 정가 $860.19에서 52% 할인된 $412.89로 조회됐고, 최근 주문 수 397건, 평점 98.0%입니다.
 
-**장점:** 평점 98.0%의 Kodak 브랜드 포터블 SSD로, 256GB~2TB 옵션과 USB 3.1 Type-C를 표기합니다.
+**장점:** 평점 98.0%의 Kodak 브랜드 포터블 SSD로, 256GB약 2TB 옵션과 USB 3.1 Type-C를 표기합니다.
 
 **한계:** USB 3.1 Type-C(10Gbps 이하) 체급이라 T9의 2,000MB/s보다 느리고, 옵션별 가격·관부가세 확인이 필요합니다.
 
@@ -237,12 +238,11 @@ PC가 USB 3.2 Gen 2x2(20Gbps)를 지원하고 최대 속도를 원하면 T9(1TB 
 
 ## 관련 가이드
 
-- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 2026년 말 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 영상·사진을 많이 찍는 스마트폰 리뷰입니다.
-- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 외장 SSD 백업이 필요한 플래그십 폰 비교입니다.
-- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 영상·PDF를 옮겨 담을 태블릿 가이드입니다.
 - [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 음악·영상 라이브러리를 재생할 스피커입니다.
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 영상·사진을 많이 찍는 스마트폰 리뷰입니다.
+- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 영상·PDF를 옮겨 담을 태블릿 가이드입니다.
+- [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 외장 SSD 백업이 필요한 플래그십 폰 비교입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 실내 IT 기기 조합입니다.
-
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

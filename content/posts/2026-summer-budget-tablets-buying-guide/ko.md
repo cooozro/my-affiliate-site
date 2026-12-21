@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8533358
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8533358/pexels-photo-8533358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:54.668Z'
+updatedAt: '2026-12-21T09:17:31.562Z'
 publishedAt: '2026-07-08T02:58:57.557Z'
 automationBuffer: true
 ---
@@ -187,7 +187,7 @@ automationBuffer: true
 
 ## 관련 가이드
 
-- [독서와 영상 시청, 필기까지? 보급형 태블릿 디스플레이·저장공간·S펜 지원 시나리오 가이드](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 독서와 영상 감상 용도로 태블릿을 고르는 기준입니다.
+- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 독서와 영상 감상 용도로 태블릿을 고르는 기준입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 큐빅스·클라인즈·한성·주연테크 27인치 모니터 5종과 알리 휴대용 모니터 4종을 패널·주사율·가격으로…
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 태블릿과 함께 쓸 예산 스마트폰 비교입니다.
 - [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 같은 예산을 다른 카테고리와 비교했습니다.

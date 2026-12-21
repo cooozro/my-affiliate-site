@@ -20,13 +20,15 @@ imageSearchKeywords:
   - window air conditioner
   - apartment cooling
   - wall air conditioner
-updatedAt: '2026-12-20T12:22:57.455Z'
-coverImage: '/images/posts/2026-window-ac-room-scenario-guide/cuore-window-air-conditioner-cover.jpg'
-coverImageAlt: '쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진'
-coverImageAltKo: '쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/oCTOMLCR9dssuwgBoErfnWkIPbL2SBenAJeW9fOBwXG6FjUroEXZTvdc1TISi7pug8egfPbpkgF1LNvRRy5OMwwc0KZaUxMCMg1k1N2ujLfh4FJrHkSIF6qiqZR70GVtGoKDkctSK_NJgYFhQZ9B20K43C-81jA2pl02R14wBZ2-H7G35Wyg-EjKv8Y_BBTZWstUMEFnZ_jfhiUTDOfQIHWqI7pbdI5WSKZHVSIFX0dls9S5gh77sNaAjdSf-7sP7oiHTXsFuABB-G-8SUWs7NR-RAkn4qW4qMQBpD50EYY0GieW4c9u2UuZawihvtWgBgufJnKNfh-_Wdf4ETRCTz7fLLBcEMMfPMWjUKgq-1yUhD8oTwxuq_Uwc4Y50raX7dRLrDZ9yR4a7LGojZEQ1mHBmLNOgRJUkSXo7LKW1vYjpW7CLSA6OqcmcVO-lu3YOep5T9-N0phh68agt9EpIMpI5v_SR-DsgTBxJYutsdwy0Vu8nOVZ7krsqupU_fksVQ2gvAVb2jhVQ59MIlpnSfDmpgsVHDfxeH78VoCotEQ='
+updatedAt: '2026-12-21T09:17:31.589Z'
+coverImage: >-
+  /images/posts/2026-window-ac-room-scenario-guide/cuore-window-air-conditioner-cover.jpg
+coverImageAlt: 쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진
+coverImageAltKo: 쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/oCTOMLCR9dssuwgBoErfnWkIPbL2SBenAJeW9fOBwXG6FjUroEXZTvdc1TISi7pug8egfPbpkgF1LNvRRy5OMwwc0KZaUxMCMg1k1N2ujLfh4FJrHkSIF6qiqZR70GVtGoKDkctSK_NJgYFhQZ9B20K43C-81jA2pl02R14wBZ2-H7G35Wyg-EjKv8Y_BBTZWstUMEFnZ_jfhiUTDOfQIHWqI7pbdI5WSKZHVSIFX0dls9S5gh77sNaAjdSf-7sP7oiHTXsFuABB-G-8SUWs7NR-RAkn4qW4qMQBpD50EYY0GieW4c9u2UuZawihvtWgBgufJnKNfh-_Wdf4ETRCTz7fLLBcEMMfPMWjUKgq-1yUhD8oTwxuq_Uwc4Y50raX7dRLrDZ9yR4a7LGojZEQ1mHBmLNOgRJUkSXo7LKW1vYjpW7CLSA6OqcmcVO-lu3YOep5T9-N0phh68agt9EpIMpI5v_SR-DsgTBxJYutsdwy0Vu8nOVZ7krsqupU_fksVQ2gvAVb2jhVQ59MIlpnSfDmpgsVHDfxeH78VoCotEQ=
 topicCluster: air-conditioning
 automationBuffer: true
 publishedAt: '2026-07-14T07:23:04.352Z'
@@ -157,8 +159,8 @@ publishedAt: '2026-07-14T07:23:04.352Z'
 
 ## 관련 가이드
 
+- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
 - [LG LW1217ERSM 창문형 에어컨 리뷰: 12,000 BTU는 더운 방을 정말 시원하게 할까?](/ko/blog/2026-window-ac-lg-lw1217ersm-review) — 창문형 에어컨 단일 모델을 스펙과 한계로 뜯어봅니다.
-- [창문형 에어컨 vs 벽걸이 에어컨: 올여름 구매 전 7단계 체크리스트](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
 - [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 이동식과 창문형을 설치·면적·가격으로 맞대결했습니다.
 - [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — BTU와 전기요금 계산을 정리했습니다.
 - [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·듀플렉스·신일·샤오미 선풍기 5종과 알리 휴대용 4종을 풍량, 소음, 소비전력, 가격으로 비교…

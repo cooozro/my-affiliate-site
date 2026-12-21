@@ -18,13 +18,17 @@ topicCluster: accessories
 writingProvider: deepseek
 createdAt: '2026-08-26T10:41:08.478Z'
 liveData: true
-coverImage: '/images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/urbaneus-pd-power-bank-cover.jpg'
-coverImageAlt: 'Urbaneus PD 22.5W three-port 20,000mAh power bank official product photo for the power bank pre-purchase checklist'
-coverImageAltKo: '어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T12:22:41.434Z'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ='
+coverImage: >-
+  /images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/urbaneus-pd-power-bank-cover.jpg
+coverImageAlt: >-
+  Urbaneus PD 22.5W three-port 20,000mAh power bank official product photo for
+  the power bank pre-purchase checklist
+coverImageAltKo: 어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:31.610Z'
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ=
 ---
 > **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
@@ -81,8 +85,8 @@ A well-chosen 20,000mAh 65W pack with a 45W input can realistically serve 2–4 
 
 - [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — Anker 737 Power Bank (PowerCore 24K) review: 140W output, 86.4Wh carry-on limit, measured…
 - [Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?](/en/blog/2026-usb-c-hubs-caldigit-ts4-review) — We put the CalDigit TS4 Thunderbolt 4 Dock through real-world workflows — 18 ports, 98W c…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
 ## FAQ
 

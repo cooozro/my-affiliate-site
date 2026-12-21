@@ -17,15 +17,17 @@ topicCluster: household-family
 writingMode: benchmark
 draft: false
 liveData: false
-coverImage: '/images/posts/2026-family-3-5-home-essentials-scenario-guide/carrier-clwind-427l-refrigerator-cover.jpg'
-coverImageAlt: '캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진'
-coverImageAltKo: '캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진'
+coverImage: >-
+  /images/posts/2026-family-3-5-home-essentials-scenario-guide/carrier-clwind-427l-refrigerator-cover.jpg
+coverImageAlt: 캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진
+coverImageAltKo: 캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진
 imageSearchKeywords:
   - family living room home appliances
-updatedAt: '2026-12-20T12:22:48.666Z'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/TWHjmhiQ84Arb_dhTXB-g4VwpqIJoe8rSfna1h7NyKVQCJ_a349jcMRBcm4P2RxbYsjMuGE6evpF1JcDesn7JuQ9A4IO5JSsjzCEPVsaHL2hpELT-aXGYAsx3dzU5VvSnYs_r2gp2t71-M0otnaTtxRuLq38Tki-SqZqc-Q6LyhZgrv_bXpwDE7wAla67ItjPuv2tKm0BPKD_MJQcjWs57pnvIom6hi4HlZ8xqKF67kARbw-JioPQajxbumOU92DF-ooHeUIo8LBNwgHHsgChaToPy25mkq9YEa6pzlm99yVNhl-HI846-f-s9Qku8lye9qXeZRqeaRbU8ZZ-SFCZFBWTOK88sgARVNe-k7wtjXTkl1nDr80rZvnHNkUP5DmtSOc7BBV55TCZpDQOHK4PwhY8s1UnuKihuKlzogSNlWT-eKB1rfo8dZTQW2i6esx1Fn0TkjoVU4uswtWfn_S-oBJ0F_zxpgRVloreF6xVW05Tb3pg8fuJEzubrLvnRsyRfR-xuyGRZuexhtkIq7NWkGXzrk='
+updatedAt: '2026-12-21T09:17:37.066Z'
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/TWHjmhiQ84Arb_dhTXB-g4VwpqIJoe8rSfna1h7NyKVQCJ_a349jcMRBcm4P2RxbYsjMuGE6evpF1JcDesn7JuQ9A4IO5JSsjzCEPVsaHL2hpELT-aXGYAsx3dzU5VvSnYs_r2gp2t71-M0otnaTtxRuLq38Tki-SqZqc-Q6LyhZgrv_bXpwDE7wAla67ItjPuv2tKm0BPKD_MJQcjWs57pnvIom6hi4HlZ8xqKF67kARbw-JioPQajxbumOU92DF-ooHeUIo8LBNwgHHsgChaToPy25mkq9YEa6pzlm99yVNhl-HI846-f-s9Qku8lye9qXeZRqeaRbU8ZZ-SFCZFBWTOK88sgARVNe-k7wtjXTkl1nDr80rZvnHNkUP5DmtSOc7BBV55TCZpDQOHK4PwhY8s1UnuKihuKlzogSNlWT-eKB1rfo8dZTQW2i6esx1Fn0TkjoVU4uswtWfn_S-oBJ0F_zxpgRVloreF6xVW05Tb3pg8fuJEzubrLvnRsyRfR-xuyGRZuexhtkIq7NWkGXzrk=
 publishedAt: '2026-07-14T03:03:54.000Z'
 noindex: false
 automationBuffer: true
@@ -167,7 +169,7 @@ automationBuffer: true
 ## 관련 가이드
 
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 혼자 사는 집의 가전 우선순위와 비교해 보세요.
-- [소형 가전 시나리오 가이드: 좁은 집에서 자리를 줄 제품은?](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
+- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 세탁·건조 겸용과 단독 모델을 비교했습니다.
 - [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 냉장고 용량 계산과 설치 조건을 더 자세히 다룹니다.
 - [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 가족이 늘 때 로봇청소기를 추가할지 판단하는 기준입니다.

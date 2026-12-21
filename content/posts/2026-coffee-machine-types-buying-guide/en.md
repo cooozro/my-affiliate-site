@@ -1,6 +1,8 @@
 ---
 title: 'Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide'
-description: 'Capsule, semi-auto and automatic coffee machines checked on 20 December 2026, with Coupang and AliExpress picks and care notes.'
+description: >-
+  Capsule, semi-auto and automatic coffee machines checked on 20 December 2026,
+  with Coupang and AliExpress picks and care notes.
 date: '2026-09-02'
 tags:
   - coffee machines
@@ -15,15 +17,15 @@ topicId: coffee-machines
 topicCluster: kitchen
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
+updatedAt: '2026-12-21T09:17:31.466Z'
+coverImage: >-
+  /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
 coverImageAlt: Espresso pouring from a coffee machine portafilter into a white mug
 coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머신 클로즈업
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Ketut Subiyanto / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Ketut Subiyanto / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-02T01:56:55.980Z'
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on brewing method, maintenance effort and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Capsule, semi-auto or fully automatic? A coffee machine myth-busting guide
@@ -216,12 +218,11 @@ Capsule machines cost less up front but carry capsule cost per cup. Semi and ful
 
 ## Related guides
 
-- [Capsule vs semi-auto vs fully automatic coffee machines: brewing time and maintenance](/en/blog/2026-coffee-machines-head-to-head) — a head-to-head across machine types.
+- [Capsule vs semi-auto vs fully automatic coffee machines: brew time and upkeep](/en/blog/2026-coffee-machines-head-to-head) — a head-to-head across machine types.
+- [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — kitchen appliance power basics.
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — water quality for coffee.
-- [Portable vs built-in induction cooktops: wattage, circuits and pans](/en/blog/2026-induction-cooktops-buying-guide) — kitchen appliance power basics.
-- [Rice cookers explained: pressure, non-pressure, IH and electric](/en/blog/2026-rice-cookers-explainer) — another kitchen appliance comparison.
-- [Family home essentials for 3–5 person households: five scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — kitchen appliances as a household set.
-
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — kitchen appliances as a household set.
+- [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — another kitchen appliance comparison.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 610945
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/610945/pexels-photo-610945.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:51.482Z'
+updatedAt: '2026-12-21T09:17:31.529Z'
 publishedAt: '2026-07-03T07:10:50.785Z'
 automationBuffer: true
 ---
@@ -172,7 +172,7 @@ JBL의 중급 ANC 헤드폰 튠 770NC입니다. 248,110원으로 소니 WH-CH720
 - [예산 ANC 헤드폰: 10만 원 이하에서 실제 노이즈 캔슬링은 어느 정도일까?](/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC 원리와 코덱 차이를 더 자세히 설명합니다.
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 소니 WF-C700N, 갤럭시 버즈3 FE, 사운드코어 리버티 4 NC·5와 QCY·Baseus ANC…
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 오디오 예산을 다른 가전과 함께 정리했습니다.
-- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 세 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 이어폰 형태의 ANC 제품을 같은 기준으로 비교했습니다.
+- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 이어폰 형태의 ANC 제품을 같은 기준으로 비교했습니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 이동 중 오디오의 또 다른 선택지입니다.
 ## 최종 평가
 

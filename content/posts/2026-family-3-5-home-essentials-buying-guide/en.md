@@ -25,13 +25,17 @@ imageSearchKeywords:
   - family living room home appliances
   - family kitchen refrigerator
   - open living room kitchen
-coverImage: '/images/posts/2026-family-3-5-home-essentials-buying-guide/lg-trom-21kg-washing-machine-cover.jpg'
-coverImageAlt: 'LG Tromm 21kg washing machine official product photo for the family of 3-5 capacity-first buying guide'
-coverImageAltKo: 'LG전자 트롬 세탁기 21kg 공식 상품 이미지 — 3~5인 가구 용량 우선 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/aYpv2uMWeHbowzPXafJ6awZYiGCw1FHTSTQomTsikh_u0KLRdSBuZqL1f6_p41-nGjggCFDr0DJyQcbXrW7POF7Pq3qsDrNa6rJIEYv1QOWeMWDgrucpXAiLGCJ77uIXFEtOWpG1JYFpzkRftrwZWhOYw_KoEhXphUKQe6xRCIy54_EevtPM56o5iJ2K5gf_c2Ff1cqkizHvH16gmdWPji83b7BeZ-D6Xk_6c_C0kD0rVDawo0vy-JGCHxekJV5BJMsgNHmn6H10T6jpvKL9z1rYqkh4DSQvNMjqtdK0UaQq3HJm0qmKnqgZZGPV2c2tpeZACodCW280ZKlUoa0UT8rPoHMmgSA5QwTzhs1uXjacYNDgFrGb7uKhyLGXXRLpOrBhfjRkq-PjOghwOnVlDEvhBIWRpXN2vlJ2lS5muKmqKHEEA8_Vy6m-5kc5dXmMTmepoiA6L8gA0BbOzHsXTlgRwWede5VyIh_WJXYW8Bat5vYgPjkaOZeTfnqOCI1Mdu7CkYAGvEc-rZtWjUPfmVEa'
-updatedAt: '2026-12-20T12:22:41.271Z'
+coverImage: >-
+  /images/posts/2026-family-3-5-home-essentials-buying-guide/lg-trom-21kg-washing-machine-cover.jpg
+coverImageAlt: >-
+  LG Tromm 21kg washing machine official product photo for the family of 3-5
+  capacity-first buying guide
+coverImageAltKo: LG전자 트롬 세탁기 21kg 공식 상품 이미지 — 3~5인 가구 용량 우선 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/aYpv2uMWeHbowzPXafJ6awZYiGCw1FHTSTQomTsikh_u0KLRdSBuZqL1f6_p41-nGjggCFDr0DJyQcbXrW7POF7Pq3qsDrNa6rJIEYv1QOWeMWDgrucpXAiLGCJ77uIXFEtOWpG1JYFpzkRftrwZWhOYw_KoEhXphUKQe6xRCIy54_EevtPM56o5iJ2K5gf_c2Ff1cqkizHvH16gmdWPji83b7BeZ-D6Xk_6c_C0kD0rVDawo0vy-JGCHxekJV5BJMsgNHmn6H10T6jpvKL9z1rYqkh4DSQvNMjqtdK0UaQq3HJm0qmKnqgZZGPV2c2tpeZACodCW280ZKlUoa0UT8rPoHMmgSA5QwTzhs1uXjacYNDgFrGb7uKhyLGXXRLpOrBhfjRkq-PjOghwOnVlDEvhBIWRpXN2vlJ2lS5muKmqKHEEA8_Vy6m-5kc5dXmMTmepoiA6L8gA0BbOzHsXTlgRwWede5VyIh_WJXYW8Bat5vYgPjkaOZeTfnqOCI1Mdu7CkYAGvEc-rZtWjUPfmVEa
+updatedAt: '2026-12-21T09:17:31.496Z'
 publishedAt: '2026-07-17T06:30:01.360Z'
 automationBuffer: false
 ---
@@ -210,9 +214,9 @@ Tape the **install envelope** — fridge depth past counters, washer vibration c
 ## Related guides
 
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — layout-first scenarios
-- [Compact Appliances by Scenario: What Earns Space in a Small Home?](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
-- [Compact Footprint Face-Off: Portable AC vs Dehumidifier vs Air Fryer vs Robot Dock](/en/blog/2026-compact-footprint-cross-category-head-to-head-guide) — Small-apartment depth, width, and vent-clearance comparison across portable AC, dehumidif…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
+- [Compact footprint face-off: portable AC, dehumidifier, air fryer, rice cooker and robot vacuum dock](/en/blog/2026-compact-footprint-cross-category-head-to-head-guide) — Small-apartment depth, width, and vent-clearance comparison across portable AC, dehumidif…
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — Five portable Bluetooth speakers compared for summer outdoors—IP rating, battery, loudnes…
 ## Five checks before you buy
 

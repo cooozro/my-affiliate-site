@@ -15,15 +15,15 @@ topicId: noise-cancelling-headphones
 topicCluster: audio
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-noise-cancelling-headphones-anc-codecs-explainer/noise-cancelling-headphones-travel-noise-cancell-cover.jpg
+updatedAt: '2026-12-21T09:17:33.820Z'
+coverImage: >-
+  /images/posts/2026-budget-noise-cancelling-headphones-anc-codecs-explainer/noise-cancelling-headphones-travel-noise-cancell-cover.jpg
 coverImageAlt: 열린 검은색 케이스 안에 담긴 화이트 노이즈 캔슬링 헤드폰
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Sound On / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Sound On / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-01T02:36:55.338Z'
 coverImageAltKo: 열린 검은색 케이스 안에 담긴 화이트 노이즈 캔슬링 헤드폰
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 ANC 표기, 코덱, 배터리와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 예산 ANC 헤드폰: 10만 원 이하에서 실제 노이즈 캔슬링은 어느 정도일까?
@@ -248,18 +248,17 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 ## 이런 분께 추천 / 이런 분은 패스
 
-**이런 분께 추천:** 기내·출퇴근 소음을 줄이고 싶고, 4만~13만 원 예산에서 ANC 헤드폰을 고르는 분. 판매 제목의 dB·배터리 표기를 비교해 고르고 싶은 분.
+**이런 분께 추천:** 기내·출퇴근 소음을 줄이고 싶고, 4만약 13만 원 예산에서 ANC 헤드폰을 고르는 분. 판매 제목의 dB·배터리 표기를 비교해 고르고 싶은 분.
 
 **이런 분은 패스:** 개방형 사무실에서 대화까지 차단해야 한다면 예산형 ANC만으로는 부족합니다. 이어컵 압박에 민감하거나 큰 머리라면 반품이 쉬운 판매처를 고르세요. 코덱 표기에 민감한 아이폰 사용자는 LDAC 모델을 고집할 이유가 없습니다.
 
 ## 관련 가이드
 
 - [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 2026년 12월 20일 조회 기준 ANC 헤드폰 비교입니다.
-- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙 비교](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 인이어 ANC를 찾는다면 참고하세요.
-- [가성비 무선 이어버드 TOP 5](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산형 무선 이어버드 비교입니다.
+- [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 인이어 ANC를 찾는다면 참고하세요.
+- [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산형 무선 이어버드 비교입니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 휴대 스피커 기준입니다.
-- [무선 이어버드 맞대결](/ko/blog/2026-wireless-earbuds-head-to-head) — 이어버드 모델별 비교입니다.
-
+- [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 이어버드 모델별 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |

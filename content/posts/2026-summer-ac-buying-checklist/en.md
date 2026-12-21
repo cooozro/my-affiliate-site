@@ -22,7 +22,7 @@ coverImage: >-
   /images/posts/2026-summer-ac-buying-checklist/air-conditioner-buying-guide-home-appliances-cover.jpg
 coverImageAlt: portable air conditioner in a summer bedroom
 coverImageCredit: Photo by Shuaizhi Tian / Pexels
-updatedAt: '2026-12-20T12:22:41.358Z'
+updatedAt: '2026-12-21T09:17:31.558Z'
 automationBuffer: true
 publishedAt: '2026-06-28T08:36:05.216Z'
 coverImageProvider: pexels
@@ -237,10 +237,10 @@ Window type (sliding, casement, tilt) and hose diameter must match. Compare the 
 ## Related guides
 
 - [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — a direct comparison of the two types.
-- [Window AC or Wall AC: A 7-Step Pre-Purchase Checklist for Summer Heat](/en/blog/2026-window-wall-ac-checklist) — another checklist that includes wall units.
+- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — another checklist that includes wall units.
 - [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — room-by-room window AC scenarios.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — dehumidifier choices to pair with the AC.
-- [Evaporative Coolers vs Portable AC: Dry-Climate Value, Humidity Limits, and Five Models](/en/blog/2026-evaporative-coolers-buying-guide) — an alternative to portables compared.
+- [Evaporative coolers from a ₩20,000 mini to commercial units: humidity and airflow first](/en/blog/2026-evaporative-coolers-buying-guide) — an alternative to portables compared.
 ## Final Verdict
 
 | Type | Recommended product | Who should buy | Who should skip |

@@ -19,13 +19,15 @@ imageSearchKeywords:
   - budget home tech desk
   - monitor fan power bank
   - summer gadgets comparison
-coverImage: '/images/posts/2026-under-300-cross-category-head-to-head-guide/ugreen-nexode-power-bank-cover.jpg'
-coverImageAlt: '유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진'
-coverImageAltKo: '유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU='
-updatedAt: '2026-12-20T12:22:41.383Z'
+coverImage: >-
+  /images/posts/2026-under-300-cross-category-head-to-head-guide/ugreen-nexode-power-bank-cover.jpg
+coverImageAlt: 유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진
+coverImageAltKo: 유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU=
+updatedAt: '2026-12-21T09:17:31.571Z'
 publishedAt: '2026-07-20T00:05:21.473Z'
 noindex: false
 automationBuffer: false
@@ -245,7 +247,7 @@ automationBuffer: false
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 휴대 오디오 시나리오
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
 ## 최종 평가
 
 단단한 **$300 / {{krw:300}}** 천장에서 이기는 매대는 개봉이 화려한 쪽이 아니라 **반복되는 여름 마찰을 가장 많이 없애는** 쪽입니다. 교차 검증 후 편집부 기준: 밤이 비참하면 여가 오디오보다 **열 체감·밀폐 공기질**을 먼저, 평일 화면 시간이 지배하면 **책상 픽셀**을, 야외 콘센트 사이를 살면 **휴대 Wh**를 사십시오.

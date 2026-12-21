@@ -25,7 +25,7 @@ imageSearchKeywords:
   - true wireless earphones
   - TWS earbuds case
 coverImageAltKo: 책상 위의 무선 이어폰
-updatedAt: '2026-12-20T12:22:41.220Z'
+updatedAt: '2026-12-21T09:17:31.462Z'
 draft: false
 topicCluster: audio
 automationBuffer: true
@@ -247,7 +247,7 @@ Earbud-only time is how long one charge lasts, while case-included time adds the
 
 ## Related guides
 
-- [Budget Wireless Earbuds: Battery, Codec, and ANC Specs Compared Across Three Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — a narrower three-model comparison.
+- [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — a narrower three-model comparison.
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — an explainer on ANC and codecs.
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — what the next tier above ₩50,000 looks like.

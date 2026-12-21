@@ -25,17 +25,20 @@ imageSearchKeywords:
   - compact appliances small apartment
   - portable air conditioner small room
   - compact kitchen appliances
-coverImage: '/images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg'
-coverImageAlt: 'Han Kyung Hee ultra-quiet 4L evaporative cooler official product photo for the small home appliance scenarios'
-coverImageAltKo: '한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg
+coverImageAlt: >-
+  Han Kyung Hee ultra-quiet 4L evaporative cooler official product photo for the
+  small home appliance scenarios
+coverImageAltKo: 한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp
+updatedAt: '2026-12-21T09:17:31.474Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are the real space taken in a small home, the problem that space solves, maintenance difficulty and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust
@@ -183,10 +186,9 @@ Check 220V support, plug shape, KC certification or equivalent, shipping time an
 
 - [Compact footprint face-off: portable AC, dehumidifier, air fryer, rice cooker and robot vacuum dock](/en/blog/2026-compact-footprint-cross-category-head-to-head-guide) — the same compact appliances compared category by category.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — planning studio appliances in one pass.
-- [A Tiny-Closet Head-to-Head: COMFEE Countertop Dishwasher vs. BLACK+DECKER Portable Washer](/en/blog/2026-compact-dishwasher-vs-portable-washer) — large appliances compared for a tiny home.
+- [Countertop dishwasher vs mini washing machine: what fits a small studio first?](/en/blog/2026-compact-dishwasher-vs-portable-washer) — large appliances compared for a tiny home.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — dehumidifier capacity and types.
 - [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — the pre-purchase air fryer checklist.
-
 ## Final Verdict
 
 | Product | Who should buy | Who should skip |

@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 9071502
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/9071502/pexels-photo-9071502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.289Z'
+updatedAt: '2026-12-21T09:17:31.510Z'
 automationBuffer: true
 publishedAt: '2026-07-02T03:15:31.755Z'
 ---
@@ -156,7 +156,7 @@ Keep objects away from the vents. If the console sits in a closed TV cabinet, op
 - [Sixty-Five-Inch TVs for Winter Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide) — how to choose the 4K TV that connects to your console.
 - [Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65](/en/blog/2026-summer-budget-tablets-buying-guide) — tablet alternatives for light portable gaming.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — panel and refresh-rate criteria for a 27-inch console monitor.
-- [Which Budget Laptop for College: Ryzen 5 or Core i5, 16GB RAM, 300-Nit Screen?](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — budget laptops that pair with PC Game Pass.
+- [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — budget laptops that pair with PC Game Pass.
 ## Final Verdict
 
 | Scenario | Recommended product | Review concern |

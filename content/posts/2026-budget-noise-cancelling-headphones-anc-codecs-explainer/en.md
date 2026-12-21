@@ -1,6 +1,8 @@
 ---
 title: 'Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100'
-description: 'ANC depth, codecs and comfort explained, with five Coupang and four AliExpress ANC headphones checked on 20 December 2026.'
+description: >-
+  ANC depth, codecs and comfort explained, with five Coupang and four AliExpress
+  ANC headphones checked on 20 December 2026.
 date: '2026-09-01'
 tags:
   - noise cancelling headphones
@@ -15,15 +17,15 @@ topicId: noise-cancelling-headphones
 topicCluster: audio
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-budget-noise-cancelling-headphones-anc-codecs-explainer/noise-cancelling-headphones-travel-noise-cancell-cover.jpg
+updatedAt: '2026-12-21T09:17:31.449Z'
+coverImage: >-
+  /images/posts/2026-budget-noise-cancelling-headphones-anc-codecs-explainer/noise-cancelling-headphones-travel-noise-cancell-cover.jpg
 coverImageAlt: White noise-cancelling headphones inside an open black carry case
 coverImageAltKo: 열린 검은색 케이스 안에 담긴 화이트 노이즈 캔슬링 헤드폰
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Sound On / Pexels'
+coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Sound On / Pexels
 coverImageProvider: pexels
 publishedAt: '2026-09-01T02:36:55.338Z'
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on ANC figures, codecs, battery and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Budget ANC headphones: how deep noise cancellation really goes under $100
@@ -254,12 +256,11 @@ Look past the peak dB claim in the title for independent measurements or reviews
 
 ## Related guides
 
-- [Business-trip and commute ANC headphones: from Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — the ANC headphone comparison checked on 20 December 2026.
-- [Budget wireless earbuds: battery, codec and ANC specs compared](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — if you want in-ear ANC instead.
-- [Budget wireless earbuds: when LDAC and ANC beat brand names](/en/blog/2026-budget-wireless-earbuds-top5) — another budget earbud comparison.
-- [Camping, shower, picnic: pick a Bluetooth speaker by IP rating and wattage](/en/blog/2026-summer-bluetooth-speakers-guide) — for portable speakers.
-- [Wireless earbuds head-to-head](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
-
+- [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — the ANC headphone comparison checked on 20 December 2026.
+- [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — if you want in-ear ANC instead.
+- [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — another budget earbud comparison.
+- [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — for portable speakers.
+- [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
 ## Final verdict
 
 | Product | Recommended for | Skip if |

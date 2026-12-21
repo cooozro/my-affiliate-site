@@ -1,6 +1,8 @@
 ---
 title: 'CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?'
-description: 'CalDigit TS4의 18개 포트, 98W 충전, 2.5GbE 이더넷과 호환성을 정리하고 2026년 12월 20일 쿠팡 5종·알리 4종 도크와 비교합니다.'
+description: >-
+  CalDigit TS4의 18개 포트, 98W 충전, 2.5GbE 이더넷과 호환성을 정리하고 2026년 12월 20일 쿠팡 5종·알리 4종
+  도크와 비교합니다.
 date: '2026-09-09'
 tags:
   - CalDigit TS4
@@ -15,21 +17,23 @@ topicId: usb-c-hubs
 topicCluster: accessories
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: '/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-dock-official-cover.jpg'
-coverImageAlt: 'CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-modelPickId: 'caldigit-ts4'
-modelPickBrand: 'CalDigit'
-modelPickName: 'TS4 Thunderbolt 4 Dock'
-pressKitGallery: 'https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit'
+updatedAt: '2026-12-21T09:17:42.286Z'
+coverImage: >-
+  /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-dock-official-cover.jpg
+coverImageAlt: CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+modelPickId: caldigit-ts4
+modelPickBrand: CalDigit
+modelPickName: TS4 Thunderbolt 4 Dock
+pressKitGallery: >-
+  https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit
 publishedAt: '2026-09-08T17:53:58.171Z'
 automationBuffer: true
-coverImageAltKo: 'CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV'
+coverImageAltKo: CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 포트 구성, 전력 공급, 이더넷, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?
@@ -74,7 +78,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 **단점**
 
-- **가격:** 이 글의 쿠팡 조회가 기준으로 TS4 매물은 599,000~740,000원대입니다. 보급형 노트북보다 비쌀 수 있습니다.
+- **가격:** 이 글의 쿠팡 조회가 기준으로 TS4 매물은 599,000–740,000원대입니다. 보급형 노트북보다 비쌀 수 있습니다.
 - **자체 전원 어댑터:** 버스 전원을 지원하지 않아 이동 시 무게가 늘어납니다.
 - **포함 케이블 길이:** 포함된 썬더볼트 케이블이 짧아 책상 배치에 따라 더 긴 케이블을 따로 사야 할 수 있습니다.
 - **호스트 호환 확인 필요:** 구형 인텔 Mac의 썬더볼트 3 환경이나 호스트가 4년 이상 된 경우 호환성을 먼저 확인해야 합니다.
@@ -85,7 +89,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 | 기능 | CalDigit TS4 | 아트뮤 U4D110 |
 | --- | --- | --- |
-| 조회 가격 | 599,000~740,000원 | 257,000원 |
+| 조회 가격 | 599,000–740,000원 | 257,000원 |
 | 총 포트 수 | 18 | 판매 페이지 확인 |
 | 호스트 충전 | 98W | 판매 페이지 확인 |
 | 이더넷 | 2.5GbE | 판매 페이지 확인 |
@@ -239,7 +243,7 @@ TS4는 호스트에 최대 98W를 공급하므로 중간 부하에서 16인치 M
 
 ### 학생에게 CalDigit TS4가 가치가 있나요?
 
-외부 모니터 없이 단일 노트북만 쓰는 학생에게 TS4는 과한 제품입니다. 2~3만 원대 USB-C 허브로 기본을 충족할 수 있습니다. TS4는 여러 주변기기와 대형 디스플레이가 있는 고정 책상일 때 의미가 있습니다.
+외부 모니터 없이 단일 노트북만 쓰는 학생에게 TS4는 과한 제품입니다. 2–3만 원대 USB-C 허브로 기본을 충족할 수 있습니다. TS4는 여러 주변기기와 대형 디스플레이가 있는 고정 책상일 때 의미가 있습니다.
 
 ### CalDigit TS4는 얼마나 오래 사용할 수 있나요?
 
@@ -247,7 +251,7 @@ TS4는 호스트에 최대 98W를 공급하므로 중간 부하에서 16인치 M
 
 ## 구매 / 대기 / 건너뛰기
 
-**구매를 권하는 경우:** 썬더볼트 4 노트북과 고정 책상이 있고, 18개 포트와 98W 충전, 2.5GbE를 매일 쓰는 경우입니다. 이 글의 쿠팡 조회가로는 599,000~740,000원대이며, 리퍼·할인 여부를 판매 페이지에서 확인하세요.
+**구매를 권하는 경우:** 썬더볼트 4 노트북과 고정 책상이 있고, 18개 포트와 98W 충전, 2.5GbE를 매일 쓰는 경우입니다. 이 글의 쿠팡 조회가로는 599,000–740,000원대이며, 리퍼·할인 여부를 판매 페이지에서 확인하세요.
 
 **대기를 권하는 경우:** 노트북이 4년 이상 됐거나 썬더볼트 4 지원이 확실하지 않은 경우, 또는 노트북을 곧 교체할 예정이라면 다음 기기에 맞추는 것이 좋습니다.
 
@@ -261,17 +265,16 @@ TS4는 호스트에 최대 98W를 공급하므로 중간 부하에서 16인치 M
 
 ## 관련 가이드
 
-- [USB-C 허브 구매 가이드: 패스스루 전력과 포트 구성을 먼저 본다](/ko/blog/2026-usb-c-hubs-buying-guide) — 허브 선택 기준을 정리한 글입니다.
-- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 독에 연결할 모니터 비교입니다.
+- [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 허브 선택 기준을 정리한 글입니다.
+- [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 독에 붙일 외장 SSD 비교입니다.
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 책상 키보드 리뷰입니다.
-- [삼성 T9 휴대용 SSD 리뷰](/ko/blog/2026-portable-ssd-samsung-t9-review) — 독에 붙일 외장 SSD 비교입니다.
-- [화상 회의용 웹캠 5종 비교](/ko/blog/2026-webcams-remote-work-head-to-head) — 독에 꽂아 쓸 웹캠 비교입니다.
-
+- [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 독에 연결할 모니터 비교입니다.
+- [화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지](/ko/blog/2026-webcams-remote-work-head-to-head) — 독에 꽂아 쓸 웹캠 비교입니다.
 ## 최종 평가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| CalDigit TS4 (599,000~740,000원) | 18포트·98W·2.5GbE 고정 책상 | 예산이 30만 원 이하다 |
+| CalDigit TS4 (599,000–740,000원) | 18포트·98W·2.5GbE 고정 책상 | 예산이 30만 원 이하다 |
 | 칼디짓 썬더볼트5 독 (449,000원) | 최신 썬더볼트5 라인 | 호스트가 썬더볼트5를 지원하지 않는다 |
 | 칼디짓 도킹스테이션 (899,000원) | 로켓배송 칼디짓을 원한다 | 가격을 낮추고 싶다 |
 | 아트뮤 U4D110 (257,000원) | USB4·TB4 허브를 25만 원대로 | 18포트·2.5GbE가 필수다 |
@@ -280,4 +283,4 @@ TS4는 호스트에 최대 98W를 공급하므로 중간 부하에서 16인치 M
 | 알리 UGREEN 12-in-1 ($23.22) | 기본 포트 확장만 필요하다 | 40Gbps 대역폭이 필요하다 |
 | 알리 UGREEN Uno 6-in-1 ($23.51) | 가벼운 출장용 허브 | 고정 책상 메인 독이 필요하다 |
 
-CalDigit TS4는 **18개 포트, 98W 충전, 2.5GbE를 한 독에 담은 썬더볼트 4 도킹스테이션**이라는 점이 핵심 가치입니다. 2026년 12월 20일 쿠팡 조회가 기준으로 TS4 매물은 599,000~740,000원대이고, 예산을 낮추려면 아트뮤 U4D110(257,000원)이나 알리 UGREEN 멀티허브($23.22)를 보조 선택지로 두는 것이 현실적입니다.
+CalDigit TS4는 **18개 포트, 98W 충전, 2.5GbE를 한 독에 담은 썬더볼트 4 도킹스테이션**이라는 점이 핵심 가치입니다. 2026년 12월 20일 쿠팡 조회가 기준으로 TS4 매물은 599,000–740,000원대이고, 예산을 낮추려면 아트뮤 U4D110(257,000원)이나 알리 UGREEN 멀티허브($23.22)를 보조 선택지로 두는 것이 현실적입니다.

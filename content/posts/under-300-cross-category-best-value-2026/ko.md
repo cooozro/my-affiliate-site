@@ -15,13 +15,15 @@ topicId: archived-under-300-best-value
 topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
-updatedAt: '2026-12-20T12:22:41.438Z'
-coverImage: '/images/posts/under-300-cross-category-best-value-2026/samsung-bluesky-3100-air-purifier-cover.jpg'
-coverImageAlt: '삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진'
-coverImageAltKo: '삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Xek2XuhTrE77z8YMXaJAB7IeWV-ukCkjwTl5RUNpXbJK6nLBxFlsAGzKbpgjuKkBYwJHHe0jcCtjfeqSgKM5_06Nht5siX7MLG-RX6OyF4fUvEHJFbhP-es6WR7U-wOuBIA_GUA8wkr-krSr__yJHaF75O0p5nxgcz_fTBCUu_2KqB_nMNp664fXjSEmsgSs-vkozYAD4SnPGgOjveiftmx8B3wSez2W1Tc2uxUgO5nI0ksqbe6TRb4slPmO9tDd-12hvnDxLnCrjc8epnTBc79Wcor4NcmYHqGINWXKgj7fhf2-TlOXpWGMwFnY4CeNCuMo676FCAIKFb7ZtDRmaKz0MNQCswaqNP3BiwUW8ZRIqi5U2pZ0bN8d2q9-a3JwHmldvgJz833xJzW-JR9PDUmHzZ3rQNicBKRb2yTWMNwmcONdLyWLhWkK9jpsLnw-0YmQ1XvDk7gjSaK-yG05w-atRW-Z9_MApYjxbXdDdRO9XDIXYfsN4kYaobPu-eBsXpcN8PV9F_GmWoY4_JKwEUjiIA=='
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+updatedAt: '2026-12-21T09:17:31.613Z'
+coverImage: >-
+  /images/posts/under-300-cross-category-best-value-2026/samsung-bluesky-3100-air-purifier-cover.jpg
+coverImageAlt: 삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진
+coverImageAltKo: 삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/Xek2XuhTrE77z8YMXaJAB7IeWV-ukCkjwTl5RUNpXbJK6nLBxFlsAGzKbpgjuKkBYwJHHe0jcCtjfeqSgKM5_06Nht5siX7MLG-RX6OyF4fUvEHJFbhP-es6WR7U-wOuBIA_GUA8wkr-krSr__yJHaF75O0p5nxgcz_fTBCUu_2KqB_nMNp664fXjSEmsgSs-vkozYAD4SnPGgOjveiftmx8B3wSez2W1Tc2uxUgO5nI0ksqbe6TRb4slPmO9tDd-12hvnDxLnCrjc8epnTBc79Wcor4NcmYHqGINWXKgj7fhf2-TlOXpWGMwFnY4CeNCuMo676FCAIKFb7ZtDRmaKz0MNQCswaqNP3BiwUW8ZRIqi5U2pZ0bN8d2q9-a3JwHmldvgJz833xJzW-JR9PDUmHzZ3rQNicBKRb2yTWMNwmcONdLyWLhWkK9jpsLnw-0YmQ1XvDk7gjSaK-yG05w-atRW-Z9_MApYjxbXdDdRO9XDIXYfsN4kYaobPu-eBsXpcN8PV9F_GmWoY4_JKwEUjiIA==
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 publishedAt: '2026-07-28T05:24:50.271Z'
 automationBuffer: false
 ---
@@ -147,11 +149,11 @@ CADR(청정 공기 공급률)은 분당 정화되는 공기의 입방피트를 �
 
 ## 관련 가이드
 
-- [소형 공간 대결: COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 깊이·폭·실사용 용량 대결: 좁은 원룸 옷장을 위한 COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기.
-- [창문을 몇 주 동안 닫아야 할 때: 여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 닫힌 창문 속 폭염에 대비한 냉방, 제습, 수분 보충, 저열 조리까지 아우르는 종합 구매 가이드. 편집부 추천 제품과 총소유비용을 담았습니다.
+- [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 깊이·폭·실사용 용량 대결: 좁은 원룸 옷장을 위한 COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기.
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 닫힌 창문 속 폭염에 대비한 냉방, 제습, 수분 보충, 저열 조리까지 아우르는 종합 구매 가이드. 편집부 추천 제품과 총소유비용을 담았습니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 2026년 30만 원대 스마트폰 5종을 칩셋, 배터리, 디스플레이, 5G 밴드, OS 업데이트 정책 데이터로 비교했습니다. 사용 시나리오별 구매 가이드.
-- [삼성 갤럭시 Z 폴드6 심층 리뷰: 펼쳐지는 모바일 생산성의 신세대](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 편집부가 삼성 갤럭시 Z 폴드6를 실사용하며 스펙, 카메라, 배터리, 아이폰 16 Pro Max와의 차이를 분석했습니다. 업그레이드할 가치가 있을까요?
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 ## 최종 결론
 
 ### 구매 추천

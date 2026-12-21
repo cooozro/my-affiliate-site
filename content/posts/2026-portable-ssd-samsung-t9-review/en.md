@@ -17,7 +17,8 @@ contentProfile: model-deep-dive
 topicId: portable-ssd
 topicCluster: accessories
 writingProvider: deepseek
-coverImage: /images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-portable-ssd-cover.jpg
+coverImage: >-
+  /images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-portable-ssd-cover.jpg
 coverImageAlt: Samsung T9 Portable SSD official press kit product photo
 coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of Samsung (Press Kit / Media Gallery)
@@ -26,7 +27,7 @@ modelPickId: samsung-t9
 modelPickBrand: Samsung
 modelPickName: T9 Portable SSD
 pressKitGallery: 'https://www.samsungmobilepress.com/media-assets/t9-portable-ssd'
-updatedAt: '2026-12-20T14:00:00.000Z'
+updatedAt: '2026-12-21T09:17:31.534Z'
 publishedAt: '2026-08-27T02:00:02.665Z'
 noindex: false
 liveData: false
@@ -239,12 +240,11 @@ At 1TB, no. The ORICO 1TB is $463.59 and the Kodak X200 is $412.89, both above t
 
 ## Related guides
 
-- [Galaxy Z Fold6 in late 2026: 7.6-inch main screen, IP48 and S Pen weighed against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — a phone that shoots lots of video and photos.
-- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — flagship phones that need external backup.
-- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a tablet for moving video and PDFs.
 - [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a speaker for a music and video library.
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — a phone that shoots lots of video and photos.
+- [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a tablet for moving video and PDFs.
+- [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — flagship phones that need external backup.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — indoor gadgets for summer.
-
 ## Final verdict
 
 | Product | Recommended for | Skip if |

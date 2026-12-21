@@ -20,7 +20,7 @@ imageSearchKeywords:
   - dishwasher kitchen
   - compact dishwasher
   - built-in dishwasher
-updatedAt: '2026-12-20T13:00:00.000Z'
+updatedAt: '2026-12-21T09:17:36.478Z'
 coverImage: >-
   /images/posts/2026-dishwashers-explainer/dishwasher-kitchen-compact-dishwasher-cover.jpg
 coverImageAlt: 주방에 설치된 식기세척기
@@ -33,7 +33,6 @@ coverImageSourceUrl: >-
 publishedAt: '2026-07-15T01:08:30.765Z'
 automationBuffer: true
 ---
-
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 설명과 비교 기준은 수수료율이 아니라 설치 형태, 인용(플레이스 세팅), 소음·물 사용량 표기 방식, 건조 방식, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 식기세척기 플레이스·dB·리터, 이 숫자들이 실제로 말하는 것
@@ -53,7 +52,7 @@ automationBuffer: true
 
 **플레이스 세팅(place setting)**은 접시, 작은 접시, 볼, 컵, 수저를 한 벌로 묶어 만든 시험용 식기 세트의 수입니다. 국제 표준(IEC) 기준으로 시험할 때 사용하는 템플릿이라, 12세팅이라고 해서 큰 냄비나 웍을 열두 개 넣는다는 뜻이 아닙니다. 실제 적재량은 **하단 랙 높이, 3단 랙 유무, 접이식 랙**이 좌우합니다.
 
-그래서 카운터탑 모델(미닉스 미니 3인용, 삼성 Bespoke 카운터탑 6인용, 쿠쿠 더슬림 6인용)은 3~6인용이라는 표기가 작은 가구에 맞는 크기라는 뜻이고, 빌트인 12인용(LG 디오스)과 프리스탠딩 14인용(쿠쿠 스팀샷)은 접시보다 냄비·프라이팬을 넣는 하단 랙 구성이 더 중요합니다. 판매 페이지에서 랙 사진과 높이 조절 여부를 보세요.
+그래서 카운터탑 모델(미닉스 미니 3인용, 삼성 Bespoke 카운터탑 6인용, 쿠쿠 더슬림 6인용)은 3–6인용이라는 표기가 작은 가구에 맞는 크기라는 뜻이고, 빌트인 12인용(LG 디오스)과 프리스탠딩 14인용(쿠쿠 스팀샷)은 접시보다 냄비·프라이팬을 넣는 하단 랙 구성이 더 중요합니다. 판매 페이지에서 랙 사진과 높이 조절 여부를 보세요.
 
 ## 소음 dB(A)는 어느 코스의 숫자인가
 
@@ -75,7 +74,7 @@ automationBuffer: true
 
 ## 설치 형태: 카운터탑·빌트인·프리스탠딩
 
-**카운터탑**은 조리대 위에 놓는 소형 3~6인용으로, 싱크대 옆에 올리고 급수·배수 호스를 연결하는 방식이 많습니다. 미닉스 미니 3인용, 쿠쿠 더슬림 6인용, 삼성 Bespoke 카운터탑 6인용이 여기에 속합니다. 빌트인 공간이 필요 없고 이사 때 옮기기 쉽습니다.
+**카운터탑**은 조리대 위에 놓는 소형 3–6인용으로, 싱크대 옆에 올리고 급수·배수 호스를 연결하는 방식이 많습니다. 미닉스 미니 3인용, 쿠쿠 더슬림 6인용, 삼성 Bespoke 카운터탑 6인용이 여기에 속합니다. 빌트인 공간이 필요 없고 이사 때 옮기기 쉽습니다.
 
 **빌트인**은 싱크대나 조리대 아래에 빌트인 공간을 만들어 넣는 12인용 이상입니다. LG 디오스 오브제컬렉션 빌트인 12인용이 여기에 해당합니다. 주방을 새로 공사할 계획이거나 타공·배관이 가능한 자가 주택에 맞고, 렌탈·원룸처럼 공사가 안 되는 집에는 어렵습니다.
 
@@ -87,13 +86,13 @@ automationBuffer: true
 
 ![미닉스 미니 식기세척기 PRO 3인용 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/86orY3IAg9WYMOBT8yqTytX-2yEstl958ImQAjB1MzIEf3VSjJNTVTqqRfQO0LScRC-Xz8rsLM98rdqzRwUTtCvLBpGRykNtAJzUSevmbTlHIeXHoN2JDBOOSCrdyC8vH5ICKyjaYgMg6GBZxOluP-YGGlLIoOwLtIGEecSM_AckwIKhrYNh3wRBBpERlCZdxWnvxLnGIxl0mgF5ZYQ9uDBF9p71KXTwzMwefeD8af0km-cSTDc5eoYGZlfV5a8WiLBF1KkBPtca2LEz6DCp67_DzElwLnG_BFMVndR-ZThGm4qY-wOMmR0-WAH1QxTiMavodE6o8BBqTl7PK-Puyb1chB3kvMk0PGSN6A8arLxP_AqHdo9NtTZAherB0mVdM9W6pe22HteiRCQt_alQveAKDXp8lbGf9a_fmOIMw9wJ4k9mr99vibRI1KhQFcc6RVTzJy244uv-A_nVmlC0NTTv28PT_tDxIPC3rItJxw6pKvwdFeDfUjHDOHcZumDsMiwSnDy5jKzRcuBQrlWOdM4YJWPwU95woKMMT2BZgeW91F0=)
 
-판매 제목에 **미닉스, 미니 식기세척기 PRO, 3인용**이라고 적힌 카운터탑 모델입니다. 조회 가격은 329,000원이고 로켓배송 표시가 있습니다. 3인용 소형으로, 1~2인 가구나 원룸 주방에서 하루 식기를 한 번에 돌리기에 맞는 크기입니다.
+판매 제목에 **미닉스, 미니 식기세척기 PRO, 3인용**이라고 적힌 카운터탑 모델입니다. 조회 가격은 329,000원이고 로켓배송 표시가 있습니다. 3인용 소형으로, 1–2인 가구나 원룸 주방에서 하루 식기를 한 번에 돌리기에 맞는 크기입니다.
 
 **장점:** 3인용 미니 식기세척기를 329,000원에 로켓배송으로 받고, 조리대 위에 올리는 형태라 설치 공간 부담이 적습니다.
 
-**한계:** 제목에 dB·물 사용량·건조 방식이 없어 판매 페이지 확인이 필요하고, 3~4인 가구의 하루 식기·냄비에는 부족할 수 있습니다.
+**한계:** 제목에 dB·물 사용량·건조 방식이 없어 판매 페이지 확인이 필요하고, 3–4인 가구의 하루 식기·냄비에는 부족할 수 있습니다.
 
-**추천 시나리오:** 1~2인 가구가 빌트인 공사 없이 식기세척기를 처음 시작하는 경우.
+**추천 시나리오:** 1–2인 가구가 빌트인 공사 없이 식기세척기를 처음 시작하는 경우.
 
 <p><a href="https://link.coupang.com/a/jDxoCBfx8u" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 미닉스 미니 식기세척기 PRO 현재 가격 보기 →</strong></a></p>
 
@@ -101,13 +100,13 @@ automationBuffer: true
 
 ![쿠쿠 4중 입체 세척 더슬림 식기세척기 6인용 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/XhCUbbD-aPETAcqbXg-B5djvbFMDJeXLv8LTVUo3R6RPLMvi1Ldo2TEtEFdYuLLEtwrKFWFeYpK1I39jYq6xD9dkVtMDPMX3tP24gLfsRXLDkOZuOcvJe-Kn1swqvYS0Yej-H5BBfvk-qP5Gq-6i7St1_USNAtLsfbEvdjTSyn5S78Sa_6_O48mxwcSrBgdi96AnJxhkDVL8tTx7IePzv2RBtoKnl2z2Y5DP9jQ-TRhT1lkEhanjTNh2snXgep2Wd37vGLBAr-wJclYoNuAE-sT78Zc4n9tPkGOUUEM0WQDlXdeAcmaPLH9bukPG1wAwc_kMxSIVcFSi6Ln7DJmlXIIWvb3AsRhgdwaBUOVA8XRUqwzq9xa1n6YSHZ9QaMGPZ4wocd6brx5WBW7e0GlU8hiU-DNaXWVyyiwRgBMx4PeDyVTF3wsOx3qGOILLOrf_lqHO_tUjxCczL8uQkMNeLEVPu1KKAxudJXqeN3VCDND_PqrLoTlGoa480dgjZkuVaD7uMn7U5Rr1E_47Xe-2gfytxw==)
 
-판매 제목에 **쿠쿠, 4중 입체 세척, 더슬림 식기세척기, 6인용**이라고 적힌 모델입니다. 조회 가격은 332,760원이고 로켓배송 표시가 있습니다. 6인용에 4중 입체 세척을 표기해, 2~3인 가구의 하루 식기를 한 번에 돌리기 좋은 크기입니다.
+판매 제목에 **쿠쿠, 4중 입체 세척, 더슬림 식기세척기, 6인용**이라고 적힌 모델입니다. 조회 가격은 332,760원이고 로켓배송 표시가 있습니다. 6인용에 4중 입체 세척을 표기해, 2–3인 가구의 하루 식기를 한 번에 돌리기 좋은 크기입니다.
 
 **장점:** 쿠쿠 6인용 식기세척기를 332,760원에 구매하며, 4중 입체 세척이라는 세척 구조를 표기합니다.
 
 **한계:** 카운터탑인지 프리스탠딩인지와 dB·물 사용량·건조 방식은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 2~3인 가구에서 3인용보다 넉넉한 식기세척기를 합리적 가격에 원하는 경우.
+**추천 시나리오:** 2–3인 가구에서 3인용보다 넉넉한 식기세척기를 합리적 가격에 원하는 경우.
 
 <p><a href="https://link.coupang.com/a/jDxoCFmzVQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠쿠 더슬림 6인용 현재 가격 보기 →</strong></a></p>
 
@@ -121,7 +120,7 @@ automationBuffer: true
 
 **한계:** 537,240원으로 카운터탑 중 가격이 높은 편이고, dB·물 사용량·건조 방식은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 2~3인 가구에서 디자인과 브랜드를 우선하면서 빌트인 공사 없이 쓰려는 경우.
+**추천 시나리오:** 2–3인 가구에서 디자인과 브랜드를 우선하면서 빌트인 공사 없이 쓰려는 경우.
 
 <p><a href="https://link.coupang.com/a/jDxoCJtUUm" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 Bespoke 카운터탑 6인용 현재 가격 보기 →</strong></a></p>
 
@@ -181,7 +180,7 @@ automationBuffer: true
 
 **한계:** 주문 수가 7건으로 적어 검증이 어렵고, 용량·전압·배수 방식은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 조리대 위에서 작은 식기·컵을 고온으로 씻고 싶은 1~2인 가구.
+**추천 시나리오:** 조리대 위에서 작은 식기·컵을 고온으로 씻고 싶은 1–2인 가구.
 
 <p><a href="https://s.click.aliexpress.com/e/_c3wyzZqz" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 투명 미니 식기세척기 현재 가격 보기 →</strong></a></p>
 
@@ -225,7 +224,7 @@ automationBuffer: true
 
 ### 카운터탑 6인용과 빌트인 12인용 중 무엇이 물을 덜 쓰나요?
 
-한 번에 쓰는 물은 대용량 모델이 많을 수 있지만, 카운터탑 6인용은 하루에 두 번 돌리는 경우가 생깁니다. 4인 이상 가족이 하루 한 번 모아 돌리는 것과 1~2인이 작은 부하를 자주 돌리는 것을 **한 주 총사용량**으로 계산해 비교해야 합니다. 쿠팡 모델들의 정확한 리터 값은 각 판매 페이지에서 확인하세요.
+한 번에 쓰는 물은 대용량 모델이 많을 수 있지만, 카운터탑 6인용은 하루에 두 번 돌리는 경우가 생깁니다. 4인 이상 가족이 하루 한 번 모아 돌리는 것과 1–2인이 작은 부하를 자주 돌리는 것을 **한 주 총사용량**으로 계산해 비교해야 합니다. 쿠팡 모델들의 정확한 리터 값은 각 판매 페이지에서 확인하세요.
 
 ### 1년 안에 이사할 세입자도 식기세척기를 사도 되나요?
 
@@ -237,12 +236,11 @@ automationBuffer: true
 
 ## 관련 가이드
 
-- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전을 용량과 전기료 기준으로 고르는 글입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙 표기를 읽는 방법입니다.
-- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 주방 급수·정수기를 함께 보는 글입니다.
-- [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 주방 가전의 체크리스트입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 집 안 가전의 설치·용량을 비교하는 글입니다.
-
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 주방 급수·정수기를 함께 보는 글입니다.
+- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전을 용량과 전기료 기준으로 고르는 글입니다.
+- [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 주방 가전의 체크리스트입니다.
 ## 핵심 정리
 
 1. **플레이스 세팅은 시험용 식기 세트 수다.** 실제 적재량은 하단 랙 높이·3단 랙·접이식 랙이 좌우합니다.
@@ -255,10 +253,10 @@ automationBuffer: true
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| 미닉스 미니 PRO 3인용 (329,000원) | 1~2인 가구가 카운터탑으로 처음 시작한다 | 3~4인 식기·냄비를 한 번에 돌리려 하거나 dB·리터를 확인하지 않았다 |
-| 쿠쿠 더슬림 6인용 (332,760원) | 2~3인 가구가 6인용을 합리적 가격에 원한다 | 설치 형태·건조 방식을 판매 페이지에서 확인하지 않았다 |
+| 미닉스 미니 PRO 3인용 (329,000원) | 1–2인 가구가 카운터탑으로 처음 시작한다 | 3–4인 식기·냄비를 한 번에 돌리려 하거나 dB·리터를 확인하지 않았다 |
+| 쿠쿠 더슬림 6인용 (332,760원) | 2–3인 가구가 6인용을 합리적 가격에 원한다 | 설치 형태·건조 방식을 판매 페이지에서 확인하지 않았다 |
 | 삼성 Bespoke 카운터탑 6인용 (537,240원) | 디자인과 브랜드를 우선하면서 카운터탑을 원한다 | 가격이 부담되거나 빌트인 공간이 있다 |
 | LG 디오스 빌트인 12인용 (722,200원) | 자가 주택 4인 이상 가족이 대용량 빌트인을 원한다 | 빌트인 공사가 안 되거나 설치비를 계산하지 않았다 |
 | 쿠쿠 스팀샷 프리스탠딩 14인용 (504,690원) | 대가족이 빌트인 공사 없이 대용량을 원한다 | 전용 바닥 자리·배관 자리가 없다 |
 
-식기세척기는 **설치 형태 → 하루 식기 양(인용) → 건조 방식 → 소음·물 사용량 확인 → 가격** 순서로 고르면 실패가 적습니다. 1~2인은 미닉스 3인용(329,000원), 2~3인은 쿠쿠 더슬림 6인용(332,760원), 브랜드 카운터탑은 삼성 Bespoke 6인용(537,240원), 4인 이상 자가 주택은 LG 디오스 12인용(722,200원), 빌트인 없이 대용량은 쿠쿠 스팀샷 14인용(504,690원)이 기준점입니다.
+식기세척기는 **설치 형태 → 하루 식기 양(인용) → 건조 방식 → 소음·물 사용량 확인 → 가격** 순서로 고르면 실패가 적습니다. 1–2인은 미닉스 3인용(329,000원), 2–3인은 쿠쿠 더슬림 6인용(332,760원), 브랜드 카운터탑은 삼성 Bespoke 6인용(537,240원), 4인 이상 자가 주택은 LG 디오스 12인용(722,200원), 빌트인 없이 대용량은 쿠쿠 스팀샷 14인용(504,690원)이 기준점입니다.

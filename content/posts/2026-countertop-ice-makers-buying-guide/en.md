@@ -32,7 +32,7 @@ coverImageProvider: pexels
 coverImageAssetId: '11931271'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11931271/pexels-photo-11931271.jpeg?auto=compress&cs=tinysrgb&w=1280
-updatedAt: '2026-12-20T12:22:41.247Z'
+updatedAt: '2026-12-21T09:17:31.481Z'
 automationBuffer: true
 publishedAt: '2026-07-20T08:28:51.349Z'
 ---
@@ -201,11 +201,11 @@ Drain all water, dry the interior, and cover it to keep dust out. Before the nex
 
 ## Related guides
 
-- [Heat-Season Hydration: Five Water Purifiers by Countertop Fit, Filter Life, TDS, and Install Cost](/en/blog/2026-water-purifiers-buying-guide) — water and filter criteria that go with an ice maker.
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — water and filter criteria that go with an ice maker.
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — Checked 20 December 2026: Midea, Cooing, Carrier, Samsung Bespoke and LG Dios refrigerato…
 - [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — coffee machine types and common myths explained.
 - [Capsule vs semi-auto vs fully automatic coffee machines: brew time and upkeep](/en/blog/2026-coffee-machines-head-to-head) — coffee machines to pair with a home café counter.
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — how summer heat raises ice demand at home.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — how summer heat raises ice demand at home.
 ## Final Verdict
 
 | Model | Who should buy | Who should skip |

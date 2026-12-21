@@ -26,17 +26,20 @@ imageSearchKeywords:
   - portable air cooler
   - summer apartment cooling
   - water cooler fan
-coverImage: '/images/posts/2026-evaporative-coolers-buying-guide/arkin-mini-evaporative-cooler-cover.jpg'
-coverImageAlt: 'Arkin mini evaporative cooler official product photo for the evaporative cooler buying guide'
-coverImageAltKo: '아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/whlkPrvcDlUpqSvBwpDhplS87c41gMI05dnayUGXvbZ6UB6wfsV5ZpFNOzRA4C2_WPhXx1VBJVinGO9lwJK8T_TvrBjHoEdZsaaTfGHow9nevGLTObiqw7-T-QpIgpcQxDVhHvhY5WoL9Zz0EjhYMPyt4fvMQigsC6fmF7IkKT9ngdihgRa14Hnebu6vYQhdXcexlzSLGZcLge918hqsCTHgl4Ebv4l7VhCF4U-OTTZrSf4VDTh4b02soT9Fn1GGe9WgFL76dwua6A64YAJiBeBnk35R1W7XOa7eVH8Vz6pBEaSjPas853kp1uwt5OEcbG_ZWKc6f6UsJCqVeFELO5Y_z6cyHm8W8ip2IZvDBglkRZZhuslnWx8DvR79XuPu1gaQcceOYb-J_XwMMVGStT4QMGIgJ_s-BBuUB_7BYEFGg3BKWo9xpOACNoFkxQhZF25bCtl74JPIE4b6AXNtm-GtXKTuZcbxTKZaEPPXCpBiT2NVYCuEqM6X_LtfNPhw2vNU_fqmzHoZtgZ3Z4tWK9ZIuXpskZS7RpProUrNu3tw'
-updatedAt: '2026-12-20T13:00:00.000Z'
+coverImage: >-
+  /images/posts/2026-evaporative-coolers-buying-guide/arkin-mini-evaporative-cooler-cover.jpg
+coverImageAlt: >-
+  Arkin mini evaporative cooler official product photo for the evaporative
+  cooler buying guide
+coverImageAltKo: 아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/whlkPrvcDlUpqSvBwpDhplS87c41gMI05dnayUGXvbZ6UB6wfsV5ZpFNOzRA4C2_WPhXx1VBJVinGO9lwJK8T_TvrBjHoEdZsaaTfGHow9nevGLTObiqw7-T-QpIgpcQxDVhHvhY5WoL9Zz0EjhYMPyt4fvMQigsC6fmF7IkKT9ngdihgRa14Hnebu6vYQhdXcexlzSLGZcLge918hqsCTHgl4Ebv4l7VhCF4U-OTTZrSf4VDTh4b02soT9Fn1GGe9WgFL76dwua6A64YAJiBeBnk35R1W7XOa7eVH8Vz6pBEaSjPas853kp1uwt5OEcbG_ZWKc6f6UsJCqVeFELO5Y_z6cyHm8W8ip2IZvDBglkRZZhuslnWx8DvR79XuPu1gaQcceOYb-J_XwMMVGStT4QMGIgJ_s-BBuUB_7BYEFGg3BKWo9xpOACNoFkxQhZF25bCtl74JPIE4b6AXNtm-GtXKTuZcbxTKZaEPPXCpBiT2NVYCuEqM6X_LtfNPhw2vNU_fqmzHoZtgZ3Z4tWK9ZIuXpskZS7RpProUrNu3tw
+updatedAt: '2026-12-21T09:17:36.887Z'
 publishedAt: '2026-07-23T06:46:19.243Z'
 automationBuffer: true
 ---
-
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are water tank capacity, stated fan speeds and airflow, room type (closed or ventilated), noise and care, and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Evaporative coolers from a ₩20,000 mini to commercial units: humidity and airflow first
@@ -56,7 +59,7 @@ This guide compares five evaporative coolers on sale on Coupang on 20 December 2
 | Arkin mini cooler | ₩20,000 | Mini, tabletop | "Super strong" stated | Desk or camping backup |
 | 2026 10L portable FC08-26AR | ₩42,980 | 10L, portable | Energy-saving stated | Studio or small room entry |
 | Cuore 10L evaporative cooler | ₩179,000 | 10L, portable | 5 speeds, remote, natural wind | One studio or office spot |
-| HanKyoungHee tower 3.5L IA-LF1250 | ₩209,000 | 3.5L, tower, ice packs | Quiet motor, AI auto-dry | One side of a living room or bedroom |
+| Han Kyoung Hee tower 3.5L IA-LF1250 | ₩209,000 | 3.5L, tower, ice packs | Quiet motor, AI auto-dry | One side of a living room or bedroom |
 | Hwalei commercial large cooler | ₩299,000 | Commercial large | Large stated | Shop or workshop |
 | Ali swamp cooler | $36.91 | 2.11 gal, oscillation, timer | Remote, 2 ice boxes, 3 speeds | Ventilated room or terrace |
 | Ali 3-in-1 mini air cooler | $10.28 | Desktop | 6 speeds, humidifier | Desk or kitchen backup |
@@ -235,12 +238,11 @@ The Hwalei commercial large cooler (₩299,000) is for shops and workshops needi
 
 ## Related guides
 
-- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — portable and window AC, the alternative to an evaporative cooler.
 - [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — fans compared alongside evaporative coolers.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — the dehumidifier to look at on humid days instead.
-- [When Windows Stay Shut for Weeks: A Summer Heat Survival Stack](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling supplies together.
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling supplies together.
 - [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — room-by-room AC install conditions.
-
+- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — portable and window AC, the alternative to an evaporative cooler.
 ## Key takeaways
 
 1. **Humidity strongly decides performance.** On days above 60% humidity, treat it as backup and prioritise an air conditioner or dehumidifier.

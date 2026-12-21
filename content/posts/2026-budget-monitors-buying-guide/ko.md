@@ -14,10 +14,11 @@ contentProfile: buying-guide
 draft: false
 noindex: false
 liveData: false
-coverImage: /images/posts/2026-budget-monitors-buying-guide/budget-monitor-panel-ergonomics-cover.jpg
+coverImage: >-
+  /images/posts/2026-budget-monitors-buying-guide/budget-monitor-panel-ergonomics-cover.jpg
 coverImageAlt: 어두운 나무 책상 위 애플 일체형 컴퓨터 모니터와 화이트 키보드
 coverImageCredit: Photo by sebagee / Pixabay
-updatedAt: '2026-12-20T12:22:43.920Z'
+updatedAt: '2026-12-21T09:17:31.446Z'
 automationBuffer: true
 publishedAt: '2026-06-27T01:16:46.000Z'
 coverImageProvider: pixabay
@@ -192,7 +193,7 @@ FPS 게임을 자주 하거나 마우스 움직임이 부드럽게 느껴지길 
 
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 용도별로 예산 모니터를 고르는 시나리오 가이드입니다.
 - [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 책상 셋업을 맞추는 키보드 선택 기준입니다.
-- [대학생 예산 노트북, Ryzen 5 vs Core i5, 16GB RAM, 300니트 화면 중 어떤 것을 선택할까?](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 모니터와 함께 쓰는 예산 노트북 기준입니다.
+- [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 모니터와 함께 쓰는 예산 노트북 기준입니다.
 - [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 갤럭시탭 A9·A9+, 레노버 Tab 10.1, 뮤패드 K11과 알리 태블릿을 가격·저장공간·용도별로…
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 노트북과 모니터를 잇는 USB-C 허브 비교입니다.
 ## 최종 평가

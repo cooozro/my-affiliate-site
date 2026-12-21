@@ -18,13 +18,17 @@ topicCluster: air-conditioning
 writingProvider: deepseek
 createdAt: '2026-08-26T11:04:04.815Z'
 liveData: true
-coverImage: '/images/posts/portable-ac-apartment-myth-bust-2026/kartour-portable-air-conditioner-cover.jpg'
-coverImageAlt: 'Kartour Coolwin AiryGO portable air conditioner official product photo for the apartment portable AC myth-bust guide'
-coverImageAltKo: '카투어 쿨윈 에어리GO 일체형 이동식 에어컨 공식 상품 이미지 — 아파트 휴대용 에어컨 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T12:22:41.428Z'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/1c0Z_k_WVMMxWpWH1Xv04VO3T4AlZ5MkriJ1Thx56BE8dRzLG3S2LzAiH5o3fJ5m0cABa3SWwWMohRLIO4PwLiKAS50OT-inlmb3SvYUmpClpSsH3bJlAO3kI_Fged8gUU7Gf1p0qyJqxlAmRSLu_WtMEYN0mbb-rLdL4ZTux_-hQqh2EM7oyO7rPXz8UodX22tUzUdcFO3_BZVj1ce2Hfe2TSLag2ojGHreM1a2XJXBj1hDFa-n1FLt4Ntc3aRrmOBtYqq9h85aB3IGiBeeNxTCz17b6AB6IflwlhL4BQHyskI-5JakgzduVgtKNUimthGAjvLR62mYVoYGksmTG9hDS7Ib9fXHULy_ZzcA6REgNT3kcp3KsrrruQS7IEKgKvyAKsJGx1YlaCcEViuoAEUyGcjxHbAfE1eqY6NKVntubVfG6sioq8i2Ro2BU9a2kIe2qJ5zVOXQhqTdJV9SFF54YIQhL1KzQWuFMSa4VBh4m6yqm7LjyBSmOl5sugYyFndtmsmIMN7uHsI78e8P1CeYxY1-sAZiCu0u3xeDWlVWN3oCuJTO52bgIkhgvMmFQcA8xAMgmifW1Ps='
+coverImage: >-
+  /images/posts/portable-ac-apartment-myth-bust-2026/kartour-portable-air-conditioner-cover.jpg
+coverImageAlt: >-
+  Kartour Coolwin AiryGO portable air conditioner official product photo for the
+  apartment portable AC myth-bust guide
+coverImageAltKo: 카투어 쿨윈 에어리GO 일체형 이동식 에어컨 공식 상품 이미지 — 아파트 휴대용 에어컨 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:31.607Z'
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/1c0Z_k_WVMMxWpWH1Xv04VO3T4AlZ5MkriJ1Thx56BE8dRzLG3S2LzAiH5o3fJ5m0cABa3SWwWMohRLIO4PwLiKAS50OT-inlmb3SvYUmpClpSsH3bJlAO3kI_Fged8gUU7Gf1p0qyJqxlAmRSLu_WtMEYN0mbb-rLdL4ZTux_-hQqh2EM7oyO7rPXz8UodX22tUzUdcFO3_BZVj1ce2Hfe2TSLag2ojGHreM1a2XJXBj1hDFa-n1FLt4Ntc3aRrmOBtYqq9h85aB3IGiBeeNxTCz17b6AB6IflwlhL4BQHyskI-5JakgzduVgtKNUimthGAjvLR62mYVoYGksmTG9hDS7Ib9fXHULy_ZzcA6REgNT3kcp3KsrrruQS7IEKgKvyAKsJGx1YlaCcEViuoAEUyGcjxHbAfE1eqY6NKVntubVfG6sioq8i2Ro2BU9a2kIe2qJ5zVOXQhqTdJV9SFF54YIQhL1KzQWuFMSa4VBh4m6yqm7LjyBSmOl5sugYyFndtmsmIMN7uHsI78e8P1CeYxY1-sAZiCu0u3xeDWlVWN3oCuJTO52bgIkhgvMmFQcA8xAMgmifW1Ps=
 ---
 > **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 
@@ -74,8 +78,8 @@ Who should skip: renters with casement or vertical windows should skip any unit 
 
 - [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — Checked 20 December 2026: Quore, 21st Century, Carrier and Cuckoo window ACs plus AliExpr…
 - [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-- [Samsung Galaxy Z Fold6 Deep-Dive: Unfolding a New Era of Mobile Productivity](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
-- [Heatwave Blackout Home Readiness Checklist for Apartments and Families](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — Our editorial team puts the Samsung Galaxy Z Fold6 through real-world testing, comparing…
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — A practical apartment checklist for outage alerts, safe cooling, backup power, food, wate…
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family picks for 3–5 person homes — fridge capacity, washer throughput, shared TV, room a…
 ## FAQ
 

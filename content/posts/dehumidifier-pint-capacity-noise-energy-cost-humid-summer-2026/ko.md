@@ -15,13 +15,15 @@ topicId: dehumidifiers
 topicCluster: home-appliances
 writingProvider: deepseek
 createdAt: '2026-08-26T11:32:08.669Z'
-coverImage: '/images/posts/dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026/dehumidifier-duplex-11l-cover.jpg'
-coverImageAlt: '듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
-updatedAt: '2026-12-20T12:22:41.420Z'
-coverImageAltKo: '듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/MJBoGzy5CYSxoFBYMOXI948EWsIj161_EOavhHvaT7WgfV8H_Li0kcgK5J0uANB8UpgrqdhwWG3OgpbuCznZ-qPQVuBGdxzw8pCWB7DvkKjdFU77_oMEnM3NsmW-hsccEvfHwyUsMY1ZZv_KDFEwrk5PeJ4KdApxTREycyOfITMcYtUFnXPOp3XOZ1tQ576zrpPyKIUJizlEfEC-kga1pFzD_YssVbb6EdgXE_8NZzPJ6sQbFMOAc_ywRXlxPebfs7F3BfhuLLUxsASKkeVnErig6KFSPQY-6OKCTgsXT45MUwD5lhZg1ntp8EmQYYQckBjUBV_hXsZPV2eJ9H1ZYwTQBRWAGD9Nf4d5cvYe8XByr_rMGeluHrO67EQFUFQgQ5wu3tOWJCXUo5B1g4WsoaH9jfmSW5WDXNE0UjD-YgCjLPsOlMIU4Xt6lJ3OIBQY7uBn2NB9Socm9NuixPQUeopmyYPn2zh7gnAgFZUQB_WfQqaZJ5LR48wDp7nw6XEEwmos8vVzNLdcOcvq2lVNvPVT52jyAFID249F5BYV8VjLQhPN'
+coverImage: >-
+  /images/posts/dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026/dehumidifier-duplex-11l-cover.jpg
+coverImageAlt: 듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+updatedAt: '2026-12-21T09:17:31.598Z'
+coverImageAltKo: 듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/MJBoGzy5CYSxoFBYMOXI948EWsIj161_EOavhHvaT7WgfV8H_Li0kcgK5J0uANB8UpgrqdhwWG3OgpbuCznZ-qPQVuBGdxzw8pCWB7DvkKjdFU77_oMEnM3NsmW-hsccEvfHwyUsMY1ZZv_KDFEwrk5PeJ4KdApxTREycyOfITMcYtUFnXPOp3XOZ1tQ576zrpPyKIUJizlEfEC-kga1pFzD_YssVbb6EdgXE_8NZzPJ6sQbFMOAc_ywRXlxPebfs7F3BfhuLLUxsASKkeVnErig6KFSPQY-6OKCTgsXT45MUwD5lhZg1ntp8EmQYYQckBjUBV_hXsZPV2eJ9H1ZYwTQBRWAGD9Nf4d5cvYe8XByr_rMGeluHrO67EQFUFQgQ5wu3tOWJCXUo5B1g4WsoaH9jfmSW5WDXNE0UjD-YgCjLPsOlMIU4Xt6lJ3OIBQY7uBn2NB9Socm9NuixPQUeopmyYPn2zh7gnAgFZUQB_WfQqaZJ5LR48wDp7nw6XEEwmos8vVzNLdcOcvq2lVNvPVT52jyAFID249F5BYV8VjLQhPN
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 
@@ -103,10 +105,10 @@ kWh당 $0.15 기준으로 IEF 1.9 정도인 일반적인 30핀트급 모델은 �
 
 ## 관련 가이드
 
-- [Midea MAD50C1ZWS 제습기 리뷰: 50파인트 용량, 소음, 그리고 실제 하루 전기요금](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — Midea MAD50C1ZWS 50파인트 제습기의 스마트 물통 알림, 실제 소음, 하루 전기요금을 분석하고 습한 여름 방에 적합한지 판단합니다.
+- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — Midea MAD50C1ZWS 50파인트 제습기의 스마트 물통 알림, 실제 소음, 하루 전기요금을 분석하고 습한 여름 방에 적합한지 판단합니다.
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 온수매트, 카본매트, 전기요를 소비전력과 누진 전기요금, KC 안전인증, 세탁 조건으로 비교합니다. 2026년 12월 쿠팡 판매가 기준 네 모델의 강점과 한계를…
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 2026년 여름 야외용 휴대 블루투스 스피커 5종을 IP 등급, 배터리, 음량, 무게로 비교했습니다. 수영장·피크닉·여행 시나리오별 추천 가이드.
-- [폭염 정전 대비 아파트·가족 체크리스트](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
+- [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 아파트 가족을 위한 폭염 정전 대비표입니다. 공공 알림, 안전한 냉방, 예비 전력, 식품·물, 조명, 충전 우선순위를 점검합니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족을 위한 교차 카테고리 추천 — 냉장 용량, 세탁 처리량, 거실 TV, 밀폐 공기질, 무선 vs 로봇 바닥 청소를 여름 방학 생활에 맞춰 비교합니다.
 ## 최종 평가
 
