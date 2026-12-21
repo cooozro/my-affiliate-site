@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-20T23:48:29.465Z",
-  "nextPublishAt": "2026-12-21T01:39:55.891Z",
-  "scheduledGapHours": 1.86,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-21T01:51:11.423Z",
+  "nextPublishAt": "2026-12-21T04:00:43.132Z",
+  "scheduledGapHours": 2.16,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-21",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-21",
@@ -432,17 +432,24 @@
         "https://www.aipick.shop/en/blog/2026-gaming-consoles-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-gaming-consoles-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-electric-toothbrush-water-flosser-gift-buying-guide",
+      "topic": {
+        "id": "oral-care",
+        "cluster": "wellness"
+      },
+      "at": "2026-12-21T01:51:11.423Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-electric-toothbrush-water-flosser-gift-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-electric-toothbrush-water-flosser-gift-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "flagship-smartphones",
-      "category": "smartphones",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-08-17T03:13:00.869Z"
-    },
     {
       "id": "flagship-smartphones",
       "cluster": "smartphones",
@@ -593,6 +600,11 @@
       "id": "gaming-consoles",
       "cluster": "gaming",
       "at": "2026-12-20T23:48:29.471Z"
+    },
+    {
+      "id": "oral-care",
+      "cluster": "wellness",
+      "at": "2026-12-21T01:51:11.434Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-20",
@@ -697,18 +709,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T01:37:46.172Z",
-    "issueCount": 1,
+    "at": "2026-12-21T01:51:03.627Z",
+    "issueCount": 3,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-21)",
+        "severity": "error"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "9 draft(s) have publish gate issues",
         "severity": "warning"
+      },
+      {
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
       }
     ],
     "repairs": [
-      "2026-gaming-consoles-buying-guide/en.md: publishedAt 2026-12-21T08:48:27.000Z → 2026-12-20T23:48:29.465Z",
-      "2026-gaming-consoles-buying-guide/ko.md: publishedAt 2026-12-21T08:48:27.000Z → 2026-12-20T23:48:29.465Z"
+      "marked-slot-catch-up"
     ]
   }
 }

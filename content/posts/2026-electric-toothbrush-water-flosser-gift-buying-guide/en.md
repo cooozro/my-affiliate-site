@@ -5,14 +5,14 @@ title: >-
 description: >-
   Sonic vs oscillating toothbrushes and cordless water flossers compared on
   December 2026 Coupang and AliExpress prices, modes, pressure, and battery.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - electric toothbrush
   - water flosser
   - oral care
   - holiday gift
   - buying guide
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -32,7 +32,8 @@ coverImageProvider: pexels
 coverImageAssetId: '7623578'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/woman-wearing-white-shirt-brushing-teeth-in-a-white-bathroom-7623578/
-updatedAt: '2026-12-20T15:17:08.221Z'
+updatedAt: '2026-12-21T10:51:09.000Z'
+publishedAt: '2026-12-21T10:51:09.000Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, water-resistance and safety certifications, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 

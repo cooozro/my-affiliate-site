@@ -3,14 +3,14 @@ title: '연말 선물 전동 칫솔·구강세정기, 음파 vs 회전 방식과
 description: >-
   연말 선물로 전동 칫솔과 구강세정기를 고를 때 음파·회전 방식, 분당 진동, 압력 센서, 수압과 물통, 배터리를 2026년 12월
   쿠팡·알리익스프레스 가격으로 비교합니다.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - 전동칫솔
   - 구강세정기
   - 물치실
   - 연말 선물
   - 구강 관리
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -30,7 +30,8 @@ coverImageProvider: pexels
 coverImageAssetId: '7623578'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/woman-wearing-white-shirt-brushing-teeth-in-a-white-bathroom-7623578/
-updatedAt: '2026-12-20T12:22:31.299Z'
+updatedAt: '2026-12-21T10:51:09.000Z'
+publishedAt: '2026-12-21T10:51:09.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개된 제조사 스펙, 판매처 표기, 방수·안전 인증 정보와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
