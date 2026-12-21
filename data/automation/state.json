@@ -1,5 +1,5 @@
 {
-  "topicIndex": 24,
+  "topicIndex": 19,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -12,12 +12,13 @@
     "dehumidifiers",
     "wireless-earbuds",
     "power-banks",
-    "noise-cancelling-headphones"
+    "noise-cancelling-headphones",
+    "humidifiers"
   ],
-  "lastPublishAt": "2026-12-21T09:17:30.886Z",
-  "nextPublishAt": "2026-12-21T22:45:00.000Z",
-  "scheduledGapHours": 1.75,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-21T23:05:55.092Z",
+  "nextPublishAt": "2026-12-22T00:05:42.194Z",
+  "scheduledGapHours": 1,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-22",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-22",
@@ -485,22 +486,24 @@
         "https://www.aipick.shop/en/blog/2026-monitor-light-bars-desk-lighting-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-monitor-light-bars-desk-lighting-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-washing-machines-buying-guide",
+      "topic": {
+        "id": "washing-machines",
+        "cluster": "large-appliances"
+      },
+      "at": "2026-12-21T23:05:55.092Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-washing-machines-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-washing-machines-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "tablet-budget",
-      "category": "tablets",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-08-21T01:54:40.784Z"
-    },
-    {
-      "id": "tablet-budget",
-      "cluster": "tablets",
-      "at": "2026-08-22T02:33:09.051Z"
-    },
     {
       "id": "dehumidifiers",
       "category": "home-appliances",
@@ -644,6 +647,17 @@
       "category": "audio",
       "taxonomyGroup": "IT/모바일",
       "at": "2026-12-21T17:46:56.111Z"
+    },
+    {
+      "id": "washing-machines",
+      "cluster": "large-appliances",
+      "at": "2026-12-21T23:05:55.102Z"
+    },
+    {
+      "id": "humidifiers",
+      "category": "home-appliances",
+      "taxonomyGroup": "계절가전/난방·가습",
+      "at": "2026-12-21T23:05:55.668Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -654,7 +668,6 @@
     "manualReviewCount": 0
   },
   "formatDeck": [
-    "model-deep-dive",
     "head-to-head",
     "scenario-guide",
     "checklist",
@@ -686,7 +699,8 @@
     "scenario-guide",
     "buying-guide",
     "model-deep-dive",
-    "explainer"
+    "explainer",
+    "model-deep-dive"
   ],
   "metaAngleHistory": [
     {
@@ -759,23 +773,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T17:46:50.590Z",
-    "issueCount": 2,
+    "at": "2026-12-21T23:05:47.517Z",
+    "issueCount": 3,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (20min past slot, KST 2026-12-22)",
+        "severity": "error"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "6 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
-        "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 509min",
-        "severity": "warning"
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
       }
     ],
     "repairs": [
-      "2026-monitor-light-bars-desk-lighting-buying-guide/en.md: publishedAt 2026-12-21T18:17:29.000Z → 2026-12-21T09:17:30.886Z",
-      "2026-monitor-light-bars-desk-lighting-buying-guide/ko.md: publishedAt 2026-12-21T18:17:29.000Z → 2026-12-21T09:17:30.886Z"
+      "marked-slot-catch-up"
     ]
   }
 }

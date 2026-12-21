@@ -1,0 +1,38 @@
+{
+  "slug": "2026-washing-machines-buying-guide",
+  "hash": "912e514f032852dd18c2134121676daf3bec081a6a7c30442c4ea1116b16b215",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are complete, detailed, and feature exact parity with rigorous December 2026 pricing, energy efficiency filings, and clearly marked affiliate disclosures.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or low-value boilerplate; substantive reviews and real market data."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "Rich with specific Korean retail pricing, KEMCO energy filings, exact dimensions, weights, and detailed scenario-matching advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, honest affiliate and ad disclosures present near the top of both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "All figures, model numbers, and energy values match official KEMCO filings and retail listings without exaggerated health or absolute claims."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Full parity between English and Korean editions with identical structure, pricing data, tables, and no leftover draft markers."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-21T23:05:53.416Z"
+}

@@ -3,7 +3,7 @@ title: '드럼세탁기와 통돌이 세탁기: 가격·유지비·설치 공간
 description: >-
   2026년 12월 20일 쿠팡 가격과 한국에너지공단 효율 신고값으로 LG 트롬 21kg, 삼성 비스포크 AI 21kg, 삼성 AI 통버블
   19kg, 마이디어 15kg 드럼·통돌이를 비교합니다.
-date: '2026-12-20'
+date: '2026-12-22'
 tags:
   - 세탁기
   - 드럼 vs 통돌이
@@ -11,22 +11,22 @@ tags:
   - 통돌이 세탁기
   - 세탁기 용량
   - 세탁기 유지비
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: buying-guide
 topicId: washing-machines
 topicCluster: large-appliances
 writingProvider: picklebunny
-createdAt: '2026-08-26T13:29:22.318Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-washing-machines-buying-guide/washing-machine-laundry-room-cover.jpg
 coverImageAlt: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-21T17:46:50.707Z'
+updatedAt: '2026-12-22T08:05:53.000Z'
 automationBuffer: true
 coverImageAltKo: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
+publishedAt: '2026-12-22T08:05:53.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제조사 공개 스펙, 한국에너지공단 효율 신고값, 2026년 12월 20일 쿠팡·제조사 공식 판매가입니다. 세탁기 본품 가격은 판매처와 옵션에 따라 수시로 바뀝니다.
 

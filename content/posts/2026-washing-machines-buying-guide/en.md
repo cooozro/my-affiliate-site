@@ -6,7 +6,7 @@ description: >-
   Drum vs top-load washers: December 20, 2026 Korean prices, energy labels and
   specs for LG Tromm 21kg, Samsung Bespoke AI 21kg, Tongbubble 19kg and Midea
   15kg.
-date: '2026-12-20'
+date: '2026-12-22'
 tags:
   - washing machines
   - drum vs top-load
@@ -14,13 +14,12 @@ tags:
   - top-load washer
   - washer capacity
   - washer running cost
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: buying-guide
 topicId: washing-machines
 topicCluster: large-appliances
 writingProvider: picklebunny
-createdAt: '2026-08-26T13:29:22.318Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-washing-machines-buying-guide/washing-machine-laundry-room-cover.jpg
@@ -30,8 +29,9 @@ coverImageAlt: >-
 coverImageAltKo: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T15:17:07.582Z'
+updatedAt: '2026-12-22T08:05:53.000Z'
 automationBuffer: true
+publishedAt: '2026-12-22T08:05:53.000Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for washing-machine care accessories. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The full-size LG, Samsung and Midea washers discussed here were not offered through the AliExpress affiliate API on 20 December 2026 — the API returned only parts and accessories — so this edition links the verified care items and states appliance prices from Korean retail listings rather than inventing washer listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, Korea Energy Agency efficiency filings, and December 2026 retail prices — not on commission rates.
 
