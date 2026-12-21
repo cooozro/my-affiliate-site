@@ -1,39 +1,7 @@
 {
-  "status": "pending",
-  "needed": 1,
-  "publishedSlug": null,
-  "requestedAt": "2026-12-21T07:57:02.857Z",
-  "writingMode": "stable",
-  "contentProfile": "model-deep-dive",
-  "toneVariant": "myth-bust",
-  "serpKeyword": null,
-  "serpCachePath": null,
-  "benchmarkOutline": null,
-  "fallbackFrom": null,
-  "fallbackReason": null,
-  "season": "winter",
-  "seasonalEvents": [
-    "겨울·건조·난방",
-    "연말·겨울 여행"
-  ],
-  "contentPlan": "product",
-  "contentAngle": null,
-  "slugHint": null,
-  "topic": {
-    "id": "gaming-consoles",
-    "category": "gaming",
-    "angle": "console buying guide: storage, exclusive titles, subscription services, and 4K output",
-    "imageQuery": "game console living room",
-    "liveData": true,
-    "seasons": [
-      "winter"
-    ],
-    "anchorTopicIds": null,
-    "isMetaAngle": false
-  },
-  "templatePath": "docs/templates/model-deep-dive.md",
-  "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:model-deep-dive. Writing mode: stable. Tone: myth-bust. Follow docs/templates/model-deep-dive.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. Publish-ready before complete: description 50–160 chars (en+ko), \"## FAQ\" / \"## 자주 묻는 질문\" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. Cover: never copy another post cover. If no local PEXELS/PIXABAY keys, omit coverImage, push, let GHA \"Fetch missing draft covers\" run (repo Secrets), then git pull. Draft frontmatter: set createdAt to now; date = today KST (publish overwrites at go-live) — never future date on buffer drafts. Run `npm run content:integrity:repair` (or `node scripts/check-integrity.mjs {slug} --draft --repair`) — must pass with zero errors. Do NOT use `npm run content:validate` alone (published posts only). Then set status to complete.",
-  "lastError": null,
-  "unblockReason": "no-publish-eligible-drafts",
-  "note": "Publish unblock (no-publish-eligible-drafts): product topic required — buffer may exceed 6 until slot clears"
+  "status": "complete",
+  "completedAt": "2026-12-21T07:57:05.431Z",
+  "writtenSlug": null,
+  "draftCount": 6,
+  "lastError": null
 }
