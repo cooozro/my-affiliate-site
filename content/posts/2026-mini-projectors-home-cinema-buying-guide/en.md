@@ -5,14 +5,14 @@ title: >-
 description: >-
   Mini projectors compared by native resolution, ISO lumens, throw distance,
   Netflix certification, and December 2026 Coupang and AliExpress prices.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - mini projector
   - portable projector
   - home cinema
   - home theater
   - winter entertainment
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -23,14 +23,17 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-mini-projectors-home-cinema-buying-guide/projector-movie-night-wall-cover.jpg
-coverImageAlt: A couple watching a movie projected on a wall beside a Christmas tree by a mini projector
+coverImageAlt: >-
+  A couple watching a movie projected on a wall beside a Christmas tree by a
+  mini projector
 coverImageAltKo: 크리스마스트리 옆 벽에 영화를 비춘 미니 빔프로젝터를 보며 함께 앉은 커플
 coverImageCredit: Photo by Игорь Лушницкий / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '14971920'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
-updatedAt: '2026-12-20T15:17:08.545Z'
+updatedAt: '2026-12-21T16:20:22.000Z'
+publishedAt: '2026-12-21T16:20:22.000Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs (native resolution, brightness standard, throw ratio), smart features, and listing prices — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 

@@ -1,0 +1,38 @@
+{
+  "slug": "2026-mini-projectors-home-cinema-buying-guide",
+  "hash": "784426ef81612468bab9f84f742982d705d3b288978f4b3e0efec3da67a0484f",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both English and Korean editions provide substantive, well-structured mini projector buying guides with clear specifications, price data from APIs, throw ratio calculations, and proper affiliate disclosures at the top of each locale.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is original, informative, policy-safe, and avoids misleading guarantees or clickbait."
+    },
+    "originality": {
+      "ok": true,
+      "score": 98,
+      "note": "Provides concrete specs, price comparisons for Coupang and AliExpress, math formulas for throw ratios, and distinct use cases."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosures present at the very top of both English and Korean editions with transparent data source notes."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Technical claims around native resolution vs. decoding support and ANSI/ISO lumens are explained accurately and realistically."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Full parity between English and Korean editions with complete coverage, identical model listings, and zero draft artifacts."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-21T07:20:22.628Z"
+}

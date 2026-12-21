@@ -3,14 +3,14 @@ title: '미니 빔프로젝터, 4K 지원보다 네이티브 해상도·밝기·
 description: >-
   미니 빔프로젝터를 네이티브 해상도, ISO·ANSI 루멘, 투사 거리, 넷플릭스 인증, 2026년 12월 쿠팡·알리익스프레스 판매가로
   비교했습니다.
-date: '2026-12-20'
+date: '2026-12-21'
 tags:
   - 미니 빔프로젝터
   - 휴대용 프로젝터
   - 홈시네마
   - 가정용 프로젝터
   - 겨울 홈엔터테인먼트
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -28,7 +28,8 @@ coverImageProvider: pexels
 coverImageAssetId: '14971920'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
-updatedAt: '2026-12-20T15:17:08.578Z'
+updatedAt: '2026-12-21T16:20:22.000Z'
+publishedAt: '2026-12-21T16:20:22.000Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙(네이티브 해상도·밝기 단위·투사비), 스마트 기능, 판매가입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 

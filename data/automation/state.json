@@ -13,10 +13,10 @@
     "wireless-earbuds",
     "power-banks"
   ],
-  "lastPublishAt": "2026-12-21T04:12:19.377Z",
-  "nextPublishAt": "2026-12-21T07:05:59.818Z",
-  "scheduledGapHours": 2.89,
-  "publishCountToday": 3,
+  "lastPublishAt": "2026-12-21T07:20:24.268Z",
+  "nextPublishAt": "2026-12-21T09:06:49.641Z",
+  "scheduledGapHours": 1.77,
+  "publishCountToday": 4,
   "publishDateKst": "2026-12-21",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-21",
@@ -458,16 +458,24 @@
         "https://www.aipick.shop/en/blog/2026-garment-steamers-handheld-irons-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-garment-steamers-handheld-irons-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-mini-projectors-home-cinema-buying-guide",
+      "topic": {
+        "id": "portable-projectors",
+        "cluster": "home-entertainment"
+      },
+      "at": "2026-12-21T07:20:24.268Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-mini-projectors-home-cinema-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-mini-projectors-home-cinema-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "window-ac",
-      "cluster": "air-conditioning",
-      "at": "2026-08-19T10:07:51.444Z"
-    },
     {
       "id": "bluetooth-speakers",
       "category": "audio",
@@ -618,6 +626,11 @@
       "id": "garment-steamers",
       "cluster": "laundry-care",
       "at": "2026-12-21T04:12:19.389Z"
+    },
+    {
+      "id": "portable-projectors",
+      "cluster": "home-entertainment",
+      "at": "2026-12-21T07:20:24.280Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-20",
@@ -722,17 +735,17 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T04:12:08.762Z",
+    "at": "2026-12-21T07:20:14.699Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-21)",
+        "message": "Publish ready but no post went live (14min past slot, KST 2026-12-21)",
         "severity": "error"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "8 draft(s) have publish gate issues",
+        "message": "7 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
@@ -743,8 +756,8 @@
     ],
     "repairs": [
       "marked-slot-catch-up",
-      "2026-electric-toothbrush-water-flosser-gift-buying-guide/en.md: publishedAt 2026-12-21T10:51:09.000Z → 2026-12-21T01:51:11.423Z",
-      "2026-electric-toothbrush-water-flosser-gift-buying-guide/ko.md: publishedAt 2026-12-21T10:51:09.000Z → 2026-12-21T01:51:11.423Z"
+      "2026-garment-steamers-handheld-irons-buying-guide/en.md: publishedAt 2026-12-21T13:12:16.000Z → 2026-12-21T04:12:19.377Z",
+      "2026-garment-steamers-handheld-irons-buying-guide/ko.md: publishedAt 2026-12-21T13:12:16.000Z → 2026-12-21T04:12:19.377Z"
     ]
   }
 }
