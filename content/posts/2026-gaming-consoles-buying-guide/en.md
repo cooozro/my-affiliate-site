@@ -29,7 +29,7 @@ coverImageCredit: >-
 coverImageProvider: pexels
 updatedAt: '2026-12-21T08:48:27.000Z'
 automationBuffer: true
-publishedAt: '2026-12-21T08:48:27.000Z'
+publishedAt: '2026-12-20T23:48:29.465Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for console storage, accessories and one third-party console bundle. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. On 20 December 2026 the AliExpress Affiliate API did not return first-party or official-store listings for the PS5 Slim, PS5 Pro, Xbox Series X or Switch 2 consoles themselves — searches returned mostly parts, cases and repair items — so this guide links only the verified storage cards, accessories and one clearly labelled third-party Switch 2 bundle that were actually listed, and does not invent console listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, manufacturer announcements and retailer listings — not on commission rates.
 
