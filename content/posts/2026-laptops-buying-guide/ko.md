@@ -18,9 +18,9 @@ noindex: false
 liveData: false
 coverImage: >-
   /images/posts/2026-laptops-buying-guide/laptop-desk-workspace-student-laptop-cover.jpg
-coverImageAlt: 실내의 노트북
+coverImageAlt: 분홍색 배경의 식탁에서 노트북을 함께 보는 학생과 어른
 coverImageCredit: Photo by Ahmet Kurt / Pexels
-coverImageAltKo: 실내의 노트북
+coverImageAltKo: 분홍색 배경의 식탁에서 노트북을 함께 보는 학생과 어른
 imageSearchKeywords:
   - laptop desk workspace
   - student laptop

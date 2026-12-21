@@ -30,6 +30,7 @@ pressKitGallery: >-
   https://www.google.com/search?q=Ecovacs%20DEEBOT%20X8%20PRO%20OMNI%20press%20kit
 updatedAt: '2026-12-20T12:22:30.481Z'
 automationBuffer: true
+coverImageAltKo: 에코백스 디봇 X8 프로 옴니 로봇 청소기 마루 바닥 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 독립 리뷰의 실측 결과, 실제 소유자 평판입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
@@ -62,7 +63,7 @@ automationBuffer: true
 
 ## 디자인과 설치: 98mm 높이, 4L 물통 두 개, 10mm 리프팅
 
-![연출된 카테고리 예시 이미지: 마루 바닥의 로봇청소기 (실제 제품 사진 아님)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-1-c03388.jpg)
+![연출된 카테고리 예시 이미지: 마루 바닥의 로봇청소기 (실제 제품 사진 아님)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/deebot-x8-robot-vacuum-floor-detail-1.jpg)
 
 *연출된 카테고리 예시 이미지(실제 제품 사진 아님). 사진: Jens Mahnke / Pexels*
 
@@ -74,7 +75,7 @@ automationBuffer: true
 
 ## 핵심 성능: 오즈모 롤러는 실제로 잘 닦나
 
-![연출된 카테고리 예시 이미지: 거실 바닥을 청소하는 로봇청소기 (실제 제품 사진 아님)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-2-e67edb.jpg)
+![연출된 카테고리 예시 이미지: 거실 바닥을 청소하는 로봇청소기 (실제 제품 사진 아님)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/deebot-x8-robot-vacuum-living-detail-2.jpg)
 
 *연출된 카테고리 예시 이미지(실제 제품 사진 아님). 사진: Kindel Media / Pexels*
 

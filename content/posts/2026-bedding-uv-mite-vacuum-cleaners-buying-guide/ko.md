@@ -21,9 +21,7 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-bedding-uv-mite-vacuum-cleaners-buying-guide/sunlit-white-bedding-linen-cover.jpg
-coverImageAlt: >-
-  A bedding vacuum ready for sunlit white linen bedding crumpled on a bed in a
-  quiet bedroom
+coverImageAlt: 침구 청소기로 관리할 햇살 드는 조용한 침실 침대 위 구겨진 흰 린넨 침구
 coverImageAltKo: 침구 청소기로 관리할 햇살 드는 조용한 침실 침대 위 구겨진 흰 린넨 침구
 coverImageCredit: Photo by cottonbro studio / Pexels
 coverImageProvider: pexels

@@ -25,7 +25,7 @@ imageSearchKeywords:
   - portable ac air fryer
 coverImage: >-
   /images/posts/2026-compact-footprint-cross-category-head-to-head-guide/compact-apartment-kitchen-cover.jpg
-coverImageAlt: compact apartment kitchen with portable ac and small counter appliances
+coverImageAlt: 이동식 에어컨과 소형 조리대 가전이 있는 컴팩트 아파트 주방
 coverImageAltKo: 이동식 에어컨과 소형 조리대 가전이 있는 컴팩트 아파트 주방
 coverImageCredit: Photo by Sidekick Visuals / Pexels
 coverImageProvider: pexels

@@ -21,7 +21,7 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-garment-steamers-handheld-irons-buying-guide/handheld-steamer-white-shirt-cover.jpg
-coverImageAlt: A person steaming a white T-shirt on a hanger with a handheld garment steamer
+coverImageAlt: 옷걸이에 걸린 흰 티셔츠를 핸디형 스팀다리미로 다리는 모습
 coverImageAltKo: 옷걸이에 걸린 흰 티셔츠를 핸디형 스팀다리미로 다리는 모습
 coverImageCredit: Photo by Ron Lach / Pexels
 coverImageProvider: pexels

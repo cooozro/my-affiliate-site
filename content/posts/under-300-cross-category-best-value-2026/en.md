@@ -18,7 +18,7 @@ topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
 updatedAt: '2026-12-20T12:22:41.436Z'
-coverImage: /images/posts/under-300-cross-category-best-value-2026/cover-3184292.jpg
+coverImage: /images/posts/under-300-cross-category-best-value-2026/under-300-monitor-air-purifier-power-bank-cover.jpg
 coverImageAlt: >-
   Home desk with budget monitor air purifier and power bank under 300 value
   setup

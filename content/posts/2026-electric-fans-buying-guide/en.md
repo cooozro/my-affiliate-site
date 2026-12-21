@@ -22,8 +22,8 @@ imageSearchKeywords:
   - tower fan
   - summer cooling
 coverImage: /images/posts/2026-electric-fans-buying-guide/electric-fan-desk-fan-cover.jpg
-coverImageAlt: electric fan in an apartment room
-coverImageAltKo: 원룸의 선풍기
+coverImageAlt: Electric fan blowing ribbons against a bright blue summer sky
+coverImageAltKo: 푸른 하늘과 햇빛을 향해 돌아가는 선풍기 날개
 coverImageCredit: Photo by Bru-nO / Pixabay
 coverImageProvider: pixabay
 coverImageAssetId: 3571028

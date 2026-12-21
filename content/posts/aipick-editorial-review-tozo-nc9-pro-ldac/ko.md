@@ -9,9 +9,9 @@ contentProfile: editorial
 shareTop: true
 shareBottom: true
 publishedAt: '2026-10-01T13:16:17.531Z'
-coverImage: /images/posts/aipick-editorial-review-tozo-nc9-pro-ldac/tozo-nc9-pro.jpg
-coverImageAlt: TOZO NC9 Pro
-coverImageAltKo: TOZO NC9 Pro
+coverImage: /images/posts/aipick-editorial-review-tozo-nc9-pro-ldac/tozo-nc9-pro-wireless-earbuds-cover.jpg
+coverImageAlt: 스마트 디스플레이가 켜진 TOZO NC9 Pro 무선 이어폰 충전 케이스와 보호 필름을 붙인 이어폰 낱개
+coverImageAltKo: 스마트 디스플레이가 켜진 TOZO NC9 Pro 무선 이어폰 충전 케이스와 보호 필름을 붙인 이어폰 낱개
 coverImageProvider: manual-body
 title: '[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남'
 description: '[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석'

@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-budget-monitors-scenario-guide/budget-computer-monitor-desk-setup-cover.jpg
-coverImageAlt: 'computer monitor'
-coverImageAltKo: '모니터'
+coverImageAlt: Wide computer monitor with an RGB keyboard, boom arm and speakers on a blue-lit gaming desk
+coverImageAltKo: 파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Maurício Mascaro / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-09-07T01:30:06.658Z'

@@ -23,8 +23,8 @@ imageSearchKeywords:
   - home tech desk
 coverImage: >-
   /images/posts/2026-under-300-cross-category-buying-guide/budget-home-tech-gadgets-desk-cover.jpg
-coverImageAlt: budget tech gadgets on a desk
-coverImageAltKo: 책상 위 가성비 테크 기기
+coverImageAlt: Laptop, tablet and smartphone lined up on a wooden desk — ₩300,000 budget tech comparison cover
+coverImageAltKo: 나무 테이블 위 맥북 노트북과 태블릿, 스마트폰 — 30만 원 예산 테크 기기 대표 이미지
 coverImageCredit: Photo by Tranmautritam / Pexels
 coverImageSourceUrl: 'https://www.pexels.com/photo/4158/'
 updatedAt: '2026-12-20T12:22:55.220Z'

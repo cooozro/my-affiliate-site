@@ -16,7 +16,7 @@ topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
 updatedAt: '2026-12-20T12:22:41.438Z'
-coverImage: /images/posts/under-300-cross-category-best-value-2026/cover-3184292.jpg
+coverImage: /images/posts/under-300-cross-category-best-value-2026/under-300-monitor-air-purifier-power-bank-cover.jpg
 coverImageAlt: 30만 원대 모니터·공기청정기·보조배터리가 놓인 책상 위 홈오피스
 coverImageAltKo: 30만 원대 모니터·공기청정기·보조배터리가 놓인 책상 위 홈오피스
 coverImageProvider: pexels

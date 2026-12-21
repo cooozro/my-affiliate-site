@@ -18,7 +18,7 @@ topicCluster: audio
 writingProvider: deepseek
 liveData: false
 coverImage: >-
-  /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-1.webp
+  /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp
 coverImageAlt: Sony 소니 SRS-XG500 포터블 파티 블루투스 스피커 — 편집부 리뷰용 제품 컷
 coverImageAltKo: Sony 소니 SRS-XG500 포터블 파티 블루투스 스피커 — 편집부 리뷰용 제품 컷
 coverImageCredit: Sony SRS-XG500 product photo (official product / editorial review asset)
@@ -51,7 +51,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 이 글은 SRS-XG500의 **소니 공개 스펙**과 현재 판매 상황을 정리하고, 2026년 12월 20일 쿠팡에서 판매 중인 경쟁 스피커 5종(JBL CHARGE6, 소니 SRS-XE300, 소니 SRS-ULT30, 보스 사운드링크 플렉스 2, XG500 전용 케이스)과 같은 날 알리익스프레스에서 조회한 포터블 스피커 4종을 비교합니다. 실제로 들어 본 척하는 단계가 아니라 공개 스펙·판매 페이지 기준의 점검입니다.
 
-![Sony SRS-XG500 포터블 파티 블루투스 스피커 (공식 제품 이미지)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-1.webp)
+![Sony SRS-XG500 포터블 파티 블루투스 스피커 (공식 제품 이미지)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp)
 
 ## 한눈에 보는 소니 SRS-XG500 공개 스펙
 
@@ -84,7 +84,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 - **국내 정식 판매가 드뭅니다.** 2026년 12월 20일 쿠팡에서는 본체 없이 전용 케이스만 조회됐고, 구매하려면 재고·중고·해외 구매를 확인해야 합니다.
 - **IP66은 잠수용이 아닙니다.** 물속에 담그거나 소금물·모래가 새지 않게 관리해야 하고, 30시간 배터리도 볼륨·모드 조건에 따라 달라집니다.
 
-![Sony SRS-XG500 후면·상단 포트 구성 (공식 제품 이미지)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-2.webp)
+![Sony SRS-XG500 휴대용 스피커 후면·상단 포트 구성 (공식 제품 이미지)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-2.webp)
 
 ## 이런 분께 추천 / 이런 분은 패스
 

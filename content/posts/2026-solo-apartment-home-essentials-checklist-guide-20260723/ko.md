@@ -23,9 +23,7 @@ imageSearchKeywords:
   - small apartment fan purifier
 coverImage: >-
   /images/posts/2026-solo-apartment-home-essentials-checklist-guide-20260723/solo-apartment-cover.jpg
-coverImageAlt: >-
-  solo apartment living room with electric fan air purifier and compact
-  essentials
+coverImageAlt: 선풍기와 공기청정기가 있는 1인 원룸 거실
 coverImageAltKo: 선풍기와 공기청정기가 있는 1인 원룸 거실
 coverImageCredit: Photo by Pixabay / Pexels
 coverImageProvider: pexels

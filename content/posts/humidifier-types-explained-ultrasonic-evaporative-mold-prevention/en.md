@@ -21,8 +21,8 @@ topicCluster: home-appliances
 writingProvider: deepseek
 coverImage: >-
   /images/posts/humidifier-types-explained-ultrasonic-evaporative-mold-prevention/humidifier-ultrasonic-evaporative-mold-clean-cover.jpg
-coverImageAlt: humidifier in a home interior
-coverImageAltKo: 실내의 가습기
+coverImageAlt: Wood-grain ultrasonic humidifier releasing a plume of mist with a purple accent light
+coverImageAltKo: 분무구에서 물안개가 피어오르는 나무 무늬 초음파 가습기
 coverImageCredit: Photo by asundermeier / Pixabay
 coverImageProvider: pixabay
 updatedAt: '2026-12-20T14:00:00.000Z'

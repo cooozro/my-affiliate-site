@@ -23,7 +23,7 @@ imageSearchKeywords:
   - open living room kitchen
 coverImage: >-
   /images/posts/2026-family-3-5-home-essentials-buying-guide/family-living-room-appliances-cover.jpg
-coverImageAlt: family living room and kitchen with refrigerator and shared seating
+coverImageAlt: 냉장고가 보이는 가족형 거실·주방
 coverImageAltKo: 냉장고가 보이는 가족형 거실·주방
 coverImageCredit: Photo by Viaceslav Kat / Pexels
 coverImageProvider: pexels

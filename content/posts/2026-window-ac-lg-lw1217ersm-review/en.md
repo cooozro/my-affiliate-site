@@ -41,7 +41,7 @@ The LG LW1217ERSM is a **12,000 BTU window air conditioner** sold in the North A
 
 One thing to flag first: searching Coupang for `LG LW1217ERSM` on 20 December 2026 returns only compatible filters, not the unit itself. The model is a **115V North American product** rather than a domestically distributed Korean model. Running it in Korea requires a 115V transformer and checking window-frame fit, so this article also presents four Coupang window units that install and receive service in Korea as-is.
 
-![Apartment exterior wall with rows of LG LW1217ERSM-class window air conditioners (staged image)](/images/posts/2026-window-ac-lg-lw1217ersm-review/body-1-ada10e.jpg)
+![Apartment exterior wall with rows of LG LW1217ERSM-class window air conditioners (staged image)](/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-lw1217ersm-window-ac-exterior-detail-1.jpg)
 
 ## LG LW1217ERSM specs at a glance
 
@@ -65,7 +65,7 @@ The LW1217ERSM rests on the window sill and seals the sides with accordion panel
 
 The digital panel is readable from across the room, and the remote controls mode, fan speed, and temperature. The front-loading washable mesh filter is easy to maintain for nightly summer use or pet homes. The model is known to have no built-in Wi-Fi or app control, so smartphone scheduling or voice-assistant integration requires a different unit or an AC-rated smart plug.
 
-![Apartment building exterior with window air conditioners like the LG LW1217ERSM (staged image)](/images/posts/2026-window-ac-lg-lw1217ersm-review/body-2-155a80.jpg)
+![Apartment building exterior with window air conditioners like the LG LW1217ERSM (staged image)](/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-lw1217ersm-window-ac-building-detail-2.jpg)
 
 ## Core performance: how far does 12,000 BTU reach?
 

@@ -20,8 +20,8 @@ createdAt: '2026-08-26T10:41:17.039Z'
 liveData: true
 coverImage: >-
   /images/posts/power-bank-buying-checklist-capacity-speed-ports-safety-2026/power-bank-usb-c-fast-charging-cover.jpg
-coverImageAlt: portable power bank
-coverImageAltKo: 보조배터리
+coverImageAlt: White USB-C power bank with blue braided charging cables
+coverImageAltKo: 흰색 보조배터리와 파란색 USB 충전 케이블
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Markus Winkler / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-12-20T12:22:41.431Z'

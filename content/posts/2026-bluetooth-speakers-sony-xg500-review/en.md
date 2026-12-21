@@ -20,7 +20,7 @@ topicCluster: audio
 writingProvider: deepseek
 liveData: false
 coverImage: >-
-  /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-1.webp
+  /images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp
 coverImageAlt: >-
   Sony SRS-XG500 portable party Bluetooth speaker — product photo for editorial
   review
@@ -55,7 +55,7 @@ The Sony SRS-XG500 is a large portable party speaker Sony launched in 2021. It h
 
 This article sets out the XG500's **Sony published specs** and current availability, then compares it with five rival speakers on Coupang on 20 December 2026 (JBL CHARGE6, Sony SRS-XE300, Sony SRS-ULT30, Bose SoundLink Flex 2 and an XG500 case) plus four portable speakers from AliExpress the same day. This is **a public-spec and listing check, not a listening test**.
 
-![Sony SRS-XG500 portable party Bluetooth speaker (official product image)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-1.webp)
+![Sony SRS-XG500 portable party Bluetooth speaker (official product image)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-srs-xg500-party-bluetooth-speaker-cover.webp)
 
 ## Sony SRS-XG500 public specs at a glance
 

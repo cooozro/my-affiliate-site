@@ -17,7 +17,7 @@ topicId: flagship-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
-coverImage: /images/posts/2026-flagship-smartphone-deep-dive/press-cover-45e5e9ce0c.jpg
+coverImage: /images/posts/2026-flagship-smartphone-deep-dive/flagship-smartphone-upgrade-comparison-cover.jpg
 coverImageAlt: flagship smartphone on a desk for editorial comparison
 coverImageAltKo: 편집부 비교용 책상 위 플래그십 스마트폰
 coverImageCredit: Official press image courtesy of Apple (Press Kit / Media Gallery)

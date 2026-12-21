@@ -11,10 +11,10 @@ tags:
   - methodology
   - tech reviews
   - buying guides
-coverImage: /images/posts/welcome/cover.jpg
-coverImageAlt: Laptop and notebook on a desk
+coverImage: /images/posts/welcome/tech-review-methodology-cover.jpg
+coverImageAlt: A woman's silhouette overlaid with blue and red binary code and monitor graphics — tech product review methodology
 coverImageCredit: Photo by fauxels / Pexels
-coverImageAltKo: 책상 위 노트북과 메모
+coverImageAltKo: 파란 디지털 코드 화면과 겹쳐 보이는 여성의 실루엣 — 기술 리뷰 방법론 대표 이미지
 publishedAt: '2026-07-06T05:14:06.874Z'
 updatedAt: '2026-07-06T06:40:00.000Z'
 ---

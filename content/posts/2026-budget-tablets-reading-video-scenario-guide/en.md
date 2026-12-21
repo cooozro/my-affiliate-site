@@ -21,8 +21,8 @@ writingProvider: deepseek
 liveData: false
 coverImage: >-
   /images/posts/2026-budget-tablets-reading-video-scenario-guide/budget-tablet-reading-video-budget-tablet-cover.jpg
-coverImageAlt: tablet on a desk for reading
-coverImageAltKo: 책상 위의 태블릿
+coverImageAlt: Student using a tablet in a kickstand case at a white desk with potted plants
+coverImageAltKo: 화분이 놓인 하얀 책상에서 거치대에 세운 태블릿을 보는 학생
 coverImageCredit: Photo by Ksenia Chernaya / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-12-20T14:00:00.000Z'

@@ -17,10 +17,11 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-budget-monitors-scenario-guide/budget-computer-monitor-desk-setup-cover.jpg
-coverImageAlt: '모니터'
+coverImageAlt: 파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Maurício Mascaro / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-09-07T01:30:06.658Z'
+coverImageAltKo: 파란 조명 아래 와이드 모니터와 RGB 키보드, 마이크를 갖춘 게이밍 책상
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 패널, 해상도, 주사율, 거치와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.

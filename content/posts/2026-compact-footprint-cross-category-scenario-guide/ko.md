@@ -25,7 +25,7 @@ imageSearchKeywords:
   - compact kitchen appliances
 coverImage: >-
   /images/posts/2026-compact-footprint-cross-category-scenario-guide/compact-kitchen-appliances-cover.jpg
-coverImageAlt: compact kitchen appliances and portable AC in a space-saving apartment layout
+coverImageAlt: 이동식 에어컨과 소형 가전을 배치한 공간 절약형 아파트
 coverImageAltKo: 이동식 에어컨과 소형 가전을 배치한 공간 절약형 아파트
 coverImageCredit: Photo by Max Vakhtbovych / Pexels
 coverImageProvider: pexels

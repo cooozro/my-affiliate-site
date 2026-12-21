@@ -23,8 +23,8 @@ imageSearchKeywords:
 updatedAt: '2026-12-20T12:22:50.267Z'
 coverImage: >-
   /images/posts/2026-induction-cooktops-buying-guide/induction-cooktop-kitchen-portable-induction-bur-cover.jpg
-coverImageAlt: 실내의 induction cooktop kitchen
-coverImageAltKo: 실내의 induction cooktop kitchen
+coverImageAlt: 나무 조리대 위 휴대용 인덕션에 올린 냄비와 찜기
+coverImageAltKo: 나무 조리대 위 휴대용 인덕션에 올린 냄비와 찜기
 coverImageCredit: Photo by Mikhail Nilov / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 8093961

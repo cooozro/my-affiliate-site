@@ -16,9 +16,9 @@ draft: false
 noindex: false
 liveData: false
 coverImage: /images/posts/2026-webcams-checklist/webcams-remote-work-cover.jpg
-coverImageAlt: webcam in a home interior
+coverImageAlt: Remote worker on a video call at a wooden desk with a laptop webcam and tablet
 coverImageCredit: Photo by Diva Plavalaguna / Pexels
-coverImageAltKo: 실내의 웹캠
+coverImageAltKo: 노트북 내장 웹캠으로 화상 회의를 하는 재택근무 책상
 imageSearchKeywords:
   - webcams
   - remote work

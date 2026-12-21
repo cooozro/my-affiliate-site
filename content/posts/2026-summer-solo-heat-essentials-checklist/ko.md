@@ -23,7 +23,7 @@ imageSearchKeywords:
   - small apartment essentials
 coverImage: >-
   /images/posts/2026-summer-solo-heat-essentials-checklist/solo-apartment-summer-fan-cover.jpg
-coverImageAlt: solo apartment living room with electric fan for summer cooling
+coverImageAlt: 여름 냉방용 선풍기가 있는 1인 아파트 거실
 coverImageAltKo: 여름 냉방용 선풍기가 있는 1인 아파트 거실
 coverImageCredit: Photo by Vecislavas Popa / Pexels
 coverImageProvider: pexels

@@ -30,6 +30,7 @@ pressKitGallery: >-
 updatedAt: '2026-12-20T12:22:41.330Z'
 automationBuffer: true
 publishedAt: '2026-12-20T05:32:30.169Z'
+coverImageAltKo: Anker 737 파워뱅크(PowerCore 24K) 편집부 딥다이브용 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 항공 규정, 독립 리뷰의 실측 자료입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
@@ -60,7 +61,7 @@ Anker 737 파워뱅크(PowerCore 24K, 모델 A1289)는 2022년 말에 나온 140
 
 ## 디자인과 휴대: 630g짜리 벽돌을 들고 다니는 이유
 
-![연출된 카테고리 예시 이미지: 가방 옆에 놓인 대용량 보조배터리 (실제 제품 사진 아님)](/images/posts/2026-power-banks-anker-737-review/body-1-c95bb6.jpg)
+![연출된 카테고리 예시 이미지: 가방 옆에 놓인 대용량 보조배터리 (실제 제품 사진 아님)](/images/posts/2026-power-banks-anker-737-review/anker-737-power-bank-bag-detail-1.jpg)
 
 *연출된 카테고리 예시 이미지(실제 제품 사진 아님). 사진: aiiapromogifts / Pixabay*
 
@@ -72,7 +73,7 @@ Anker 737 파워뱅크(PowerCore 24K, 모델 A1289)는 2022년 말에 나온 140
 
 ## 핵심 성능: 140W는 실제로 어디까지 나오나
 
-![연출된 카테고리 예시 이미지: 보조배터리와 노트북 (실제 제품 사진 아님)](/images/posts/2026-power-banks-anker-737-review/body-2-da14ed.jpg)
+![연출된 카테고리 예시 이미지: 보조배터리와 노트북 (실제 제품 사진 아님)](/images/posts/2026-power-banks-anker-737-review/anker-737-power-bank-laptop-detail-2.jpg)
 
 *연출된 카테고리 예시 이미지(실제 제품 사진 아님). 사진: Xiong Yan / Unsplash*
 

@@ -11,9 +11,9 @@ updatedAt: '2026-08-11T04:24:25.075Z'
 automationBuffer: false
 robots: 'noindex, nofollow'
 createdAt: '2026-08-11T04:24:25.075Z'
-coverImage: /images/posts/adsense-seo-checklist/seo-internal-cover.jpg
-coverImageAlt: 실내의 SEO
-coverImageAltKo: 실내의 SEO
+coverImage: /images/posts/adsense-seo-checklist/adsense-approval-seo-checklist-cover.jpg
+coverImageAlt: 철로 위에 선 서울교통공사 전동차 — 애드센스 SEO 점검 글의 내부 대표 이미지
+coverImageAltKo: 철로 위에 선 서울교통공사 전동차 — 애드센스 SEO 점검 글의 내부 대표 이미지
 coverImageCredit: Photo by 스마트랜스 / Pixabay
 coverImageProvider: pixabay
 coverImageAssetId: 5969381

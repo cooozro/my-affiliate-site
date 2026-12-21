@@ -67,7 +67,7 @@ Two details in older write-ups need correcting before we go further. First, the 
 
 The figures above cross-check Elgato's product page, the Elgato Help Centre technical specifications (updated 22 May 2026), Elgato's Facecam 4K comparison table, and Korean retailer listings read on 20 December 2026. As of that date there is effectively no new stock in Korea, and buying a new unit at list price on a major marketplace such as Coupang is difficult.
 
-![Staged category example image: a 4K webcam mounted on a desk setup (not a photo of the actual product)](/images/posts/2026-webcams-elgato-facecam-pro-review/body-2-20f20e.jpg)
+![Staged category example image: a 4K webcam mounted on a desk setup (not a photo of the actual product)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-webcam-desk-detail-2.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by cuncon / Pixabay*
 
@@ -77,7 +77,7 @@ The Facecam Pro is not a 65 g webcam you clip on and forget. The body weighs abo
 
 Two omissions stand out: there is no built-in microphone and no physical privacy shutter in the box. To cover the lens you have to turn video off in Camera Hub, unplug the cable, or buy a separate cap. Streamers who already own a dedicated microphone and desk lighting will not mind; anyone trying to finish a meeting with just a laptop will be buying extra gear.
 
-![Staged category example image: a creator desk with lighting and a camera mount (not a photo of the actual product)](/images/posts/2026-webcams-elgato-facecam-pro-review/body-1-8aae89.jpg)
+![Staged category example image: a creator desk with lighting and a camera mount (not a photo of the actual product)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-creator-desk-detail-1.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by FlanellKamerasFilm / Pixabay*
 

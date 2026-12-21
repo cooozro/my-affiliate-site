@@ -21,8 +21,8 @@ imageSearchKeywords:
   - USB-C storage
 coverImage: >-
   /images/posts/2026-portable-ssd-explainer/portable-ssd-external-drive-cover.jpg
-coverImageAlt: 실내의 portable ssd
-coverImageAltKo: 실내의 portable ssd
+coverImageAlt: 나무 책상 위 SanDisk 휴대용 SSD와 USB 케이블
+coverImageAltKo: 나무 책상 위 SanDisk 휴대용 SSD와 USB 케이블
 coverImageCredit: Photo by Avinash Kumar / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 13595074

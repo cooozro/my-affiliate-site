@@ -21,8 +21,8 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-monitor-light-bars-desk-lighting-buying-guide/monitor-desk-lamp-night-workspace-cover.jpg
-coverImageAlt: A warm desk lamp lighting a keyboard and monitor on a desk at night
-coverImageAltKo: 밤에 책상 위 모니터와 키보드를 비추는 따뜻한 데스크 램프
+coverImageAlt: 밤에 책상 위 모니터와 키보드를 비추는 따뜻한 모니터 조명 데스크 램프
+coverImageAltKo: 밤에 책상 위 모니터와 키보드를 비추는 따뜻한 모니터 조명 데스크 램프
 coverImageCredit: Photo by juliane Monari / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '30768272'

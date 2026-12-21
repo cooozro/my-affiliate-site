@@ -18,10 +18,11 @@ createdAt: '2026-08-26T10:41:08.478Z'
 liveData: true
 coverImage: >-
   /images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/power-bank-usb-c-charging-cover.jpg
-coverImageAlt: 보조배터리
+coverImageAlt: 나무 난간 옆에서 스마트폰으로 뉴스를 보는 손 — 보조배터리 구매 전 체크리스트 대표 이미지
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Stanley Ng / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-12-20T12:22:41.435Z'
+coverImageAltKo: 나무 난간 옆에서 스마트폰으로 뉴스를 보는 손 — 보조배터리 구매 전 체크리스트 대표 이미지
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 

@@ -26,8 +26,8 @@ imageSearchKeywords:
   - water cooler fan
 coverImage: >-
   /images/posts/2026-evaporative-coolers-buying-guide/evaporative-cooler-cover.jpg
-coverImageAlt: 실내에 놓인 evaporative cooler 선풍기형 냉풍기
-coverImageAltKo: 실내에 놓인 evaporative cooler 선풍기형 냉풍기
+coverImageAlt: 흰 벽 앞에서 종이 상자를 옮기는 사람들 — 냉풍기 구매 가이드 대표 이미지
+coverImageAltKo: 흰 벽 앞에서 종이 상자를 옮기는 사람들 — 냉풍기 구매 가이드 대표 이미지
 coverImageCredit: Photo by Kindel Media / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '4506270'

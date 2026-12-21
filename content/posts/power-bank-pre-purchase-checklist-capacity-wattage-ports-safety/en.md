@@ -20,8 +20,8 @@ createdAt: '2026-08-26T10:41:08.478Z'
 liveData: true
 coverImage: >-
   /images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/power-bank-usb-c-charging-cover.jpg
-coverImageAlt: portable power bank
-coverImageAltKo: 보조배터리
+coverImageAlt: Hand holding a smartphone showing news on a wooden rail — cover for a power bank pre-purchase checklist
+coverImageAltKo: 나무 난간 옆에서 스마트폰으로 뉴스를 보는 손 — 보조배터리 구매 전 체크리스트 대표 이미지
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Stanley Ng / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-12-20T12:22:41.434Z'

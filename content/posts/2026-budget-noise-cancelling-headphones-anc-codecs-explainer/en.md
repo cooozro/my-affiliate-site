@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-budget-noise-cancelling-headphones-anc-codecs-explainer/noise-cancelling-headphones-travel-noise-cancell-cover.jpg
-coverImageAlt: 'noise-cancelling headphones on a desk'
-coverImageAltKo: '책상 위의 스마트폰'
+coverImageAlt: White noise-cancelling headphones inside an open black carry case
+coverImageAltKo: 열린 검은색 케이스 안에 담긴 화이트 노이즈 캔슬링 헤드폰
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Sound On / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-09-01T02:36:55.338Z'

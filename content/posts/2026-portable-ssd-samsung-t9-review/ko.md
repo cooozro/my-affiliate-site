@@ -15,8 +15,8 @@ contentProfile: model-deep-dive
 topicId: portable-ssd
 topicCluster: accessories
 writingProvider: deepseek
-coverImage: /images/posts/2026-portable-ssd-samsung-t9-review/press-detail-400afe1a54.jpg
-coverImageAlt: Samsung T9 Portable SSD 공식 프레스킷 제품컷
+coverImage: /images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-portable-ssd-cover.jpg
+coverImageAlt: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of Samsung (Press Kit / Media Gallery)
 coverImageProvider: press-kit
 modelPickId: samsung-t9
@@ -28,6 +28,7 @@ publishedAt: '2026-08-27T02:00:02.665Z'
 noindex: false
 liveData: false
 automationBuffer: true
+coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 속도(인터페이스), 용량, 내구성·보증, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -37,7 +38,7 @@ automationBuffer: true
 
 이 글은 실제로 며칠 써 본 척하는 대신, **삼성 공개 스펙과 쿠팡 판매 페이지 기준으로** T9의 강점·한계·조건별 속도를 정리합니다. 2026년 12월 20일 쿠팡에서 조회한 경쟁 외장 SSD 5종(T9 1TB, T7 Shield, 샌디스크 E61, Crucial X9 4TB, 삼성 P9 USB4)과 같은 날 알리익스프레스에서 조회한 4종(ORICO 1TB, ORICO 마그네틱, Kodak X200, ORICO USB4 인클로저)을 비교합니다.
 
-![삼성 T9 포터블 SSD처럼 책상 위에서 쓰는 외장 SSD (연출 이미지)](/images/posts/2026-portable-ssd-samsung-t9-review/body-1-c0f5b1.jpg)
+![삼성 T9 포터블 SSD처럼 책상 위에서 쓰는 외장 SSD (연출 이미지)](/images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-ssd-desk-detail-1.jpg)
 
 ## 한눈에 보는 삼성 T9 포터블 SSD 공개 스펙
 
@@ -66,7 +67,7 @@ automationBuffer: true
 - **가격대가 1TB 390,000원, 4TB 1,635,000원**으로, 같은 용량의 10Gbps 제품(샌디스크 E61 302,480원, Crucial X9 4TB 330,000원)보다 비쌉니다.
 - **순차 속도는 USB 3.2 Gen 2x2 조건의 수치**이며, 실제 체감은 케이블·포트·파일 크기·열에 따라 달라집니다.
 
-![삼성 T9 포터블 SSD 크기 비교용 연출 이미지](/images/posts/2026-portable-ssd-samsung-t9-review/body-2-bb8696.jpg)
+![삼성 T9 포터블 SSD 크기 비교용 연출 이미지](/images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-ssd-size-detail-2.jpg)
 
 ## 이런 분께 추천 / 이런 분은 패스
 

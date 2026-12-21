@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-product-photo-keychron-q1-pro-me-cover.jpg
-coverImageAlt: 'Keychron Q1 Pro product cut for editorial deep-dive review (stock photo illustration) — Keychron Q1 Pro product mechanical keyboard'
-coverImageAltKo: 'Keychron 키크론 Q1 Pro 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — Keychron Q1 Pro product'
+coverImageAlt: Keychron Q1 Pro mechanical keyboard product cut for an editorial deep-dive review (stock photo illustration)
+coverImageAltKo: Keychron 키크론 Q1 Pro 기계식 키보드 제품 컷 (스톡 일러스트 사진) — 편집부 딥다이브 리뷰
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by RobbyFo / Pixabay'
 coverImageProvider: pixabay
 modelPickId: 'keychron-q1-pro'
@@ -37,7 +37,7 @@ The **Keychron Q1 Pro** is not a new model, but it keeps coming up in 2026 compa
 
 ## Why the Keychron Q1 Pro keeps coming up
 
-![Keychron Q1 Pro editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/body-1-2a3b9c.jpg)
+![Keychron Q1 Pro editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-keyboard-detail-1.jpg)
 
 The Q1 Pro represents a **"pre-built custom"**: an aluminium housing, gasket mount, hot-swap sockets, double-shot OSA PBT keycaps and a top-right knob in one board, with both wired and wireless (Bluetooth and 2.4GHz) support. Its 75% layout keeps arrows and function keys but has no number pad. If your office work is mostly spreadsheet entry, budget for a separate numpad.
 

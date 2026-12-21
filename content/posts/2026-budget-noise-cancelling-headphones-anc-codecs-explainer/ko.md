@@ -17,10 +17,11 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-budget-noise-cancelling-headphones-anc-codecs-explainer/noise-cancelling-headphones-travel-noise-cancell-cover.jpg
-coverImageAlt: '책상 위의 스마트폰'
+coverImageAlt: 열린 검은색 케이스 안에 담긴 화이트 노이즈 캔슬링 헤드폰
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Sound On / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-09-01T02:36:55.338Z'
+coverImageAltKo: 열린 검은색 케이스 안에 담긴 화이트 노이즈 캔슬링 헤드폰
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 ANC 표기, 코덱, 배터리와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.

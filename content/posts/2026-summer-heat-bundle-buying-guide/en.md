@@ -21,8 +21,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T14:00:00.000Z'
 coverImage: /images/posts/2026-summer-heat-bundle-buying-guide/electric-fan-room-cover.jpg
-coverImageAlt: electric fan
-coverImageAltKo: 선풍기
+coverImageAlt: Elderly man wiping sweat beside an electric fan in a brick room during a heat wave
+coverImageAltKo: 폭염의 벽돌방에서 선풍기 바람을 쐬며 땀을 닦는 노인
 coverImageCredit: Photo by zeng jinwen / Pexels
 imageSearchKeywords:
   - electric fan room

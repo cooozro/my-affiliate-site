@@ -18,7 +18,7 @@ topicCluster: audio
 writingProvider: deepseek
 liveData: false
 coverImage: >-
-  /images/posts/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/press-cover-8aa5d58b1d.jpg
+  /images/posts/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/jbl-flip-7-ue-boom-4-sony-srs-xe300-cover.jpg
 coverImageAlt: JBL Flip 7 휴대용 스피커 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of JBL (Press Kit / Media Gallery)
 coverImageProvider: press-kit
@@ -28,6 +28,7 @@ coverImageSourceUrl: >-
   https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69f217e6/JBL_Flip_7_Blue_Box_Image_1605x1605px.png?sw=535&sh=535
 automationBuffer: true
 publishedAt: '2026-08-17T03:04:42.008Z'
+coverImageAltKo: JBL Flip 7 휴대용 스피커 공식 프레스킷 제품컷
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 출력과 음색, 방수·방진 등급, 배터리 시간, 무게와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 

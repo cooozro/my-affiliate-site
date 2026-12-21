@@ -18,13 +18,13 @@ contentProfile: explainer
 topicId: electric-blankets
 topicCluster: home-appliances
 writingProvider: deepseek
-coverImage: /images/posts/electric-blanket-safety-timers-wash-care-2026/cover-1037995.jpg
+coverImage: /images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-safety-cover.jpg
 coverImageProvider: pexels
 coverImageAssetId: 1037995
 coverImageSourceUrl: 'https://www.pexels.com/photo/1037995/'
 coverImageCredit: Pexels
-coverImageAlt: Folded bedding and warm blanket on a tidy bed
-coverImageAltKo: 정돈된 침대 위 접힌 이불과 따뜻한 담요
+coverImageAlt: Folded bedding and a warm electric blanket on a tidy bed
+coverImageAltKo: 정돈된 침대 위 전기장판과 접힌 이불, 따뜻한 담요
 updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-08-08T04:24:35.467Z'
 liveData: false

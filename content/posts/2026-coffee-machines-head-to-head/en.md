@@ -18,13 +18,13 @@ noindex: false
 liveData: false
 coverImage: >-
   /images/posts/2026-coffee-machines-head-to-head/espresso-coffee-machine-kitchen-coffee-maker-cover.jpg
-coverImageAlt: espresso coffee machine kitchen in a home interior
+coverImageAlt: Gastroback espresso coffee machine with a steel milk pitcher on a kitchen counter
 coverImageCredit: Photo by valverdesupport / Pexels
 imageSearchKeywords:
   - espresso coffee machine kitchen
   - coffee maker
   - home appliances
-coverImageAltKo: 실내의 espresso coffee machine kitchen
+coverImageAltKo: 주방 조리대 위 가스트로백 에스프레소 머신과 스테인리스 피처
 coverImageProvider: pexels
 coverImageAssetId: 19651262
 coverImageSourceUrl: >-

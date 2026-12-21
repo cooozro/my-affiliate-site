@@ -20,8 +20,8 @@ noindex: false
 liveData: true
 coverImage: >-
   /images/posts/2026-solo-apartment-home-essentials-checklist-guide/small-apartment-studio-essentials-cover.jpg
-coverImageAlt: small apartment
-coverImageAltKo: small apartment
+coverImageAlt: 파란 목조 주택 앞마당에서 소풍을 준비하는 여성들 — 1인 아파트 필수 가전 체크리스트 대표 이미지
+coverImageAltKo: 파란 목조 주택 앞마당에서 소풍을 준비하는 여성들 — 1인 아파트 필수 가전 체크리스트 대표 이미지
 imageSearchKeywords:
   - small apartment
   - studio essentials

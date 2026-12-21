@@ -20,9 +20,9 @@ writingProvider: deepseek
 createdAt: '2026-08-26T13:27:23.066Z'
 liveData: true
 coverImage: >-
-  /images/posts/2026-flagship-smartphones-galaxy-s26-ultra-iphone-17-pro-pixel-10-pro-head-to-head/press-cover-27827bbed3.jpg
-coverImageAlt: budget smartphone on a desk
-coverImageAltKo: 책상 위의 스마트폰
+  /images/posts/2026-flagship-smartphones-galaxy-s26-ultra-iphone-17-pro-pixel-10-pro-head-to-head/galaxy-s26-ultra-iphone-17-pro-pixel-10-pro-cover.jpg
+coverImageAlt: Three flagship smartphones on a desk for comparison
+coverImageAltKo: 책상 위에 놓인 플래그십 스마트폰 비교 이미지
 coverImageCredit: Official press image courtesy of Apple (Press Kit / Media Gallery)
 coverImageProvider: press-kit
 updatedAt: '2026-12-20T12:22:41.282Z'

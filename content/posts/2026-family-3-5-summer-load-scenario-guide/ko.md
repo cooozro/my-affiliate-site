@@ -25,9 +25,7 @@ imageSearchKeywords:
   - living room air purifier vacuum
 coverImage: >-
   /images/posts/2026-family-3-5-summer-load-scenario-guide/family-living-room-cover.jpg
-coverImageAlt: >-
-  family living room with refrigerator television air purifier and cordless
-  vacuum
+coverImageAlt: 냉장고·TV·공기청정기·무선청소기가 보이는 가족 거실
 coverImageAltKo: 냉장고·TV·공기청정기·무선청소기가 보이는 가족 거실
 coverImageCredit: Photo by Vecislavas Popa / Pexels
 coverImageProvider: pexels

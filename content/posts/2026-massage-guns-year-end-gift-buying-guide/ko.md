@@ -21,7 +21,7 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-massage-guns-year-end-gift-buying-guide/massage-gun-gym-recovery-cover.jpg
-coverImageAlt: A woman using a massage gun for muscle recovery in a gym
+coverImageAlt: 헬스장에서 마사지건으로 근육을 풀고 있는 여성
 coverImageAltKo: 헬스장에서 마사지건으로 근육을 풀고 있는 여성
 coverImageCredit: Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels

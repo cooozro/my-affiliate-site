@@ -25,7 +25,7 @@ imageSearchKeywords:
 updatedAt: '2026-12-20T13:00:00.000Z'
 coverImage: >-
   /images/posts/2026-heatwave-blackout-home-readiness-checklist/portable-power-station-cover.jpg
-coverImageAlt: portable power station and power bank carried for apartment blackout readiness
+coverImageAlt: 아파트 정전 대비용 휴대용 파워스테이션과 보조배터리
 coverImageAltKo: 아파트 정전 대비용 휴대용 파워스테이션과 보조배터리
 coverImageCredit: Photo by Amar Preciado / Pexels
 coverImageProvider: pexels

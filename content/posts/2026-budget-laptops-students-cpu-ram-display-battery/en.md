@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-budget-laptops-students-cpu-ram-display-battery/student-laptop-on-desk-cover.jpg
-coverImageAlt: 'laptop on a workspace desk'
-coverImageAltKo: '책상의 노트북'
+coverImageAlt: Student writing in a notebook beside an open laptop on a desk
+coverImageAltKo: 책상에 노트북을 두고 노트를 쓰는 학생
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by khezez  | خزاز / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-08-29T02:59:34.854Z'

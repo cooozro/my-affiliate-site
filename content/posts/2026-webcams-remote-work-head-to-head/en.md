@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-webcams-remote-work-head-to-head/webcam-home-office-setup-cover.jpg
-coverImageAlt: 'webcam'
-coverImageAltKo: '웹캠'
+coverImageAlt: Man in a suit holding a smartphone with wireless signal graphics beside smart-home camera tiles — webcam comparison cover
+coverImageAltKo: 스마트폰 무선 제어 그래픽과 홈 카메라 화면 — 화상 회의용 웹캠 비교 대표 이미지
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by geralt / Pixabay'
 coverImageProvider: pixabay
 publishedAt: '2026-09-05T01:20:47.504Z'

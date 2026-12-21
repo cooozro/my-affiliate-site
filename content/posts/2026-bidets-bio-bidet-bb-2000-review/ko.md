@@ -25,6 +25,7 @@ modelPickBrand: 'Bio Bidet'
 modelPickName: 'BB-2000 Bliss'
 pressKitGallery: 'https://www.google.com/search?q=Bio%20Bidet%20BB-2000%20Bliss%20press%20kit'
 publishedAt: '2026-09-03T05:55:59.447Z'
+coverImageAltKo: Bio Bidet 바이오비데 BB-2000 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — Bio Bidet BB-2000 Bliss
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 방수 등급, 온열 변좌, 건조, 설치 조건과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
@@ -35,7 +36,7 @@ publishedAt: '2026-09-03T05:55:59.447Z'
 
 ## 이 리뷰는 누구를 위한 것인가
 
-![Bio Bidet BB-2000 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진 — 실제 제품 실사진이 아님)](/images/posts/2026-bidets-bio-bidet-bb-2000-review/body-1-132b07.jpg)
+![바이오 비데 BB-2000 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진 — 실제 제품 실사진이 아님)](/images/posts/2026-bidets-bio-bidet-bb-2000-review/bio-bidet-bb-2000-bidet-seat-detail-1.jpg)
 
 따뜻한 변좌와 물 세척, 온풍 건조를 모두 원하고, 길쭉한(엘롱게이티드) 변기에 맞는 비데 시트를 찾는 분을 위한 글입니다. 리모컨 없이 측면 패널로 조작하는 방식을 선호하는지, 리모컨이 있어야 하는지도 함께 봐야 합니다. BB-2000 블리스는 미국 시장에서 판매되는 모델로 알려져 있어, 국내에서 쓰려면 전원(변압기)·보증·부품 조달 조건을 먼저 확인해야 합니다.
 

@@ -21,7 +21,7 @@ writingProvider: picklebunny
 liveData: false
 coverImage: /images/posts/2026-gan-charger-65w-100w-guide/usb-c-chargers-cables-cover.jpg
 coverImageAlt: USB 충전기와 충전 케이블이 놓인 밝은 테이블
-coverImageAltKo: 밝은 테이블 위에 놓인 USB 충전기와 충전 케이블
+coverImageAltKo: USB 충전기와 충전 케이블이 놓인 밝은 테이블
 coverImageCredit: Photo by kaboompics / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '5208826'

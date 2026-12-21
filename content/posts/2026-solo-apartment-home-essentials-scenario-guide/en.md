@@ -21,7 +21,7 @@ liveData: false
 coverImage: >-
   /images/posts/2026-solo-apartment-home-essentials-scenario-guide/small-apartment-living-room-essentials-cover.jpg
 coverImageAlt: compact living room in a small apartment with everyday essentials
-coverImageAltKo: 일상 필수품이 있는 소형 아파트 거실
+coverImageAltKo: 1인 원룸의 일상 필수품이 놓인 소형 아파트 거실
 coverImageCredit: Photo by Max Vakhtbovycn / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 5824496

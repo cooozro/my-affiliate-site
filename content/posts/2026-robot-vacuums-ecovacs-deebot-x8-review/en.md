@@ -65,7 +65,7 @@ The table cross-checks Ecovacs' Korean, US and Canadian product pages with Danaw
 
 ## Design and installation: 98mm height, two 4L tanks, 10mm mop lift
 
-![Staged category example image: a robot vacuum on a hardwood floor (not a photo of the actual product)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-1-c03388.jpg)
+![Staged category example image: a robot vacuum on a hardwood floor (not a photo of the actual product)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/deebot-x8-robot-vacuum-floor-detail-1.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by Jens Mahnke / Pexels*
 
@@ -77,7 +77,7 @@ The mop lifts 10mm. That is enough to avoid wet streaks when it crosses a rug, b
 
 ## Core performance: how well does the OZMO Roller actually mop?
 
-![Staged category example image: a robot vacuum cleaning a living-room floor (not a photo of the actual product)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/body-2-e67edb.jpg)
+![Staged category example image: a robot vacuum cleaning a living-room floor (not a photo of the actual product)](/images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/deebot-x8-robot-vacuum-living-detail-2.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by Kindel Media / Pexels*
 

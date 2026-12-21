@@ -11,10 +11,10 @@ tags:
   - 방법론
   - 기술 리뷰
   - 구매 가이드
-coverImage: /images/posts/welcome/cover.jpg
-coverImageAlt: 책상 위 노트북과 메모
+coverImage: /images/posts/welcome/tech-review-methodology-cover.jpg
+coverImageAlt: 파란 디지털 코드 화면과 겹쳐 보이는 여성의 실루엣 — 기술 리뷰 방법론 대표 이미지
 coverImageCredit: Photo by fauxels / Pexels
-coverImageAltKo: 책상 위 노트북과 메모
+coverImageAltKo: 파란 디지털 코드 화면과 겹쳐 보이는 여성의 실루엣 — 기술 리뷰 방법론 대표 이미지
 publishedAt: '2026-07-06T05:14:06.874Z'
 updatedAt: '2026-07-16T05:41:30.000Z'
 ---

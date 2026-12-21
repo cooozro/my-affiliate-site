@@ -20,8 +20,8 @@ topicCluster: home-appliances
 writingProvider: picklebunny
 liveData: false
 coverImage: /images/posts/2026-winter-heating-mats-guide/cozy-bed-blanket-winter-cover.jpg
-coverImageAlt: 겨울 침실 나무 침대 위에 걸쳐 놓은 무늬 담요와 침구
-coverImageAltKo: 겨울 침실 나무 침대 위에 걸쳐 놓은 무늬 담요와 침구
+coverImageAlt: 겨울 침실 나무 침대 위 무늬 담요 — 온수매트·전기요 난방매트 가이드 대표 이미지
+coverImageAltKo: 겨울 침실 나무 침대 위 무늬 담요 — 온수매트·전기요 난방매트 가이드 대표 이미지
 coverImageCredit: Photo by Pavel Danilyuk / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '7055750'

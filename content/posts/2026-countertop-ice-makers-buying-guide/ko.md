@@ -22,9 +22,7 @@ imageSearchKeywords:
   - nugget ice maker
 coverImage: >-
   /images/posts/2026-countertop-ice-makers-buying-guide/countertop-ice-maker-kitchen-cover.jpg
-coverImageAlt: >-
-  clear ice cubes from a countertop ice maker with condensation on a dark
-  kitchen surface
+coverImageAlt: 카운터톱 제빙기에서 나온 듯한 투명 얼음 큐브와 어두운 주방 표면의 물방울
 coverImageAltKo: 카운터톱 제빙기에서 나온 듯한 투명 얼음 큐브와 어두운 주방 표면의 물방울
 coverImageCredit: Photo by Towfiqu barbhuiya / Pexels
 coverImageProvider: pexels

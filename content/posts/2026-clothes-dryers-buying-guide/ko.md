@@ -23,8 +23,8 @@ imageSearchKeywords:
 updatedAt: '2026-12-20T13:00:00.000Z'
 coverImage: >-
   /images/posts/2026-clothes-dryers-buying-guide/clothes-dryer-laundry-room-laundry-dryer-applian-cover.jpg
-coverImageAlt: 실내의 clothes dryer laundry room
-coverImageAltKo: 실내의 clothes dryer laundry room
+coverImageAlt: 하얀 벽 앞 빨랫줄에 널린 빨래와 그림 담요 — 의류건조기 가이드 대표 이미지
+coverImageAltKo: 하얀 벽 앞 빨랫줄에 널린 빨래와 그림 담요 — 의류건조기 가이드 대표 이미지
 coverImageCredit: Photo by Peggy_Marco / Pixabay
 coverImageProvider: pixabay
 coverImageAssetId: 2290940

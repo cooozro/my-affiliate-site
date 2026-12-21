@@ -21,7 +21,7 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-space-heaters-ceramic-oil-ptc-buying-guide/sunlit-radiator-cozy-home-cover.jpg
-coverImageAlt: A white radiator warming a sunlit wall in a cozy home interior
+coverImageAlt: 햇살이 드는 아늑한 집 안 벽에 설치된 흰색 라디에이터
 coverImageAltKo: 햇살이 드는 아늑한 집 안 벽에 설치된 흰색 라디에이터
 coverImageCredit: Photo by Daniel Wells / Pexels
 coverImageProvider: pexels

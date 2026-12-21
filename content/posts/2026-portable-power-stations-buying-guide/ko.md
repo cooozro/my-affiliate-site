@@ -24,7 +24,7 @@ imageSearchKeywords:
   - camping electricity battery
 coverImage: >-
   /images/posts/2026-portable-power-stations-buying-guide/portable-power-station-camping-cover.jpg
-coverImageAlt: portable power station with a solar panel in an outdoor camping setting
+coverImageAlt: 야외 캠핑 환경의 태양광 패널과 휴대용 파워스테이션
 coverImageAltKo: 야외 캠핑 환경의 태양광 패널과 휴대용 파워스테이션
 coverImageCredit: Photo by Amar Preciado / Pexels
 coverImageProvider: pexels

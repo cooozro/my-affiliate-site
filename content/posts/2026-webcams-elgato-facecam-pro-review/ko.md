@@ -29,6 +29,7 @@ modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
 updatedAt: '2026-12-20T15:17:08.092Z'
 automationBuffer: true
+coverImageAltKo: Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 제품 컷 (스톡 사진, 실제 제품 사진 아님)
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 제조사 기술 문서, 독립 리뷰입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
@@ -63,7 +64,7 @@ automationBuffer: true
 
 표의 수치는 엘가토 제품 페이지, 엘가토 고객지원 기술 사양 문서(2026년 5월 22일 갱신), 엘가토의 페이스캠 4K 비교표, 2026년 12월 20일 국내 판매처 표시를 대조한 것입니다. 2026년 12월 20일 기준 국내 신품 재고는 사실상 없고, 쿠팡 같은 주요 오픈마켓에서 새 제품을 정가로 사기는 어렵습니다.
 
-![연출된 카테고리 예시 이미지: 책상 위에 설치한 4K 웹캠 (실제 제품 사진 아님)](/images/posts/2026-webcams-elgato-facecam-pro-review/body-2-20f20e.jpg)
+![연출된 카테고리 예시 이미지: 책상 위에 설치한 4K 웹캠 (실제 제품 사진 아님)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-webcam-desk-detail-2.jpg)
 
 *연출된 카테고리 예시 이미지(실제 제품 실사진 아님). 사진: cuncon / Pixabay*
 
@@ -73,7 +74,7 @@ automationBuffer: true
 
 아쉬운 점은 두 가지입니다. 내장 마이크가 없고, 물리적 프라이버시 셔터도 기본 구성품에 없습니다. 렌즈를 가리려면 카메라 허브에서 영상을 끄거나 케이블을 빼거나 별도 커버를 써야 합니다. 이미 전용 마이크와 데스크 조명을 쓰는 스트리머에게는 큰 문제가 아니지만, 노트북 하나로 회의를 마치려는 사람에게는 추가 구매가 생깁니다.
 
-![연출된 카테고리 예시 이미지: 조명과 카메라 마운트를 갖춘 크리에이터 책상 (실제 제품 사진 아님)](/images/posts/2026-webcams-elgato-facecam-pro-review/body-1-8aae89.jpg)
+![연출된 카테고리 예시 이미지: 조명과 카메라 마운트를 갖춘 크리에이터 책상 (실제 제품 사진 아님)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-creator-desk-detail-1.jpg)
 
 *연출된 카테고리 예시 이미지(실제 제품 실사진 아님). 사진: FlanellKamerasFilm / Pixabay*
 

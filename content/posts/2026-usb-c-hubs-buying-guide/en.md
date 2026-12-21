@@ -22,8 +22,8 @@ imageSearchKeywords:
   - laptop adapter ports
 coverImage: >-
   /images/posts/2026-usb-c-hubs-buying-guide/usb-c-hub-laptop-usb-c-dock-cover.jpg
-coverImageAlt: laptop in a home interior
-coverImageAltKo: 실내의 노트북
+coverImageAlt: Anker USB-C hub with an attached cable on a dark desk
+coverImageAltKo: 어두운 책상 위에 놓인 Anker USB-C 허브와 연결 케이블
 coverImageCredit: Photo by Anzor Dukaev / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 30708285

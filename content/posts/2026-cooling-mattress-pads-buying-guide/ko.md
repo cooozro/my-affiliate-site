@@ -24,8 +24,8 @@ imageSearchKeywords:
   - mattress topper bedroom
 coverImage: >-
   /images/posts/2026-cooling-mattress-pads-buying-guide/cooling-mattress-pad-bed-cover.jpg
-coverImageAlt: cooling mattress pad on a bed with white bedding in a bright bedroom
-coverImageAltKo: 밝은 침실의 흰 침구를 얹은 냉각 매트리스 패드 침대
+coverImageAlt: 밝은 침실 침대 위 흰 침구를 얹은 냉감패드와 쿨매트
+coverImageAltKo: 밝은 침실 침대 위 흰 침구를 얹은 냉감패드와 쿨매트
 coverImageCredit: Photo by Viktorya Sergeeva / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '8801681'

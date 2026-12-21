@@ -18,7 +18,7 @@ liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-4-dock-product-photo-ca-cover.jpg
 coverImageAlt: 'CalDigit TS4 Thunderbolt 4 dock for laptop — editorial product photo'
-coverImageAltKo: 'CalDigit 캘디짓 TS4 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — CalDigit TS4 Thunderbolt 4'
+coverImageAltKo: 노트북용 CalDigit TS4 Thunderbolt 4 독 제품 사진
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by viarami / Pixabay'
 coverImageProvider: pixabay
 modelPickId: 'caldigit-ts4'
@@ -37,7 +37,7 @@ If your laptop has Thunderbolt 4 or USB4 and you are tired of plugging and unplu
 
 ## Who this review is for
 
-![CalDigit TS4 editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/body-1-9b3e95.jpg)
+![CalDigit TS4 editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-dock-detail-1.jpg)
 
 This is for someone who sits at one desk most of the day and leaves an external monitor, webcam, microphone and external SSD plugged in, wanting to **connect the laptop with a single cable**. For someone who travels daily and needs the lightest hub, the TS4 is overkill. Many people do fine with an inexpensive USB-C hub, so ask first whether 18 ports are genuinely needed.
 

@@ -18,7 +18,7 @@ imageSearchKeywords:
   - laundry
 coverImage: >-
   /images/posts/2026-washing-machines-scenario-guide/front-load-washing-machine-laundry-cover.jpg
-coverImageAlt: white front load washing machine in a laundry room
+coverImageAlt: 세탁실에 있는 흰색 전면형 세탁기
 coverImageAltKo: 세탁실에 있는 흰색 전면형 세탁기
 coverImageCredit: Photo by PlanetCare / Unsplash
 coverImageSourceUrl: 'https://unsplash.com/photos/symELidEVhs'

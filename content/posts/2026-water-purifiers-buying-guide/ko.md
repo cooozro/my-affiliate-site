@@ -22,7 +22,7 @@ imageSearchKeywords:
   - dispenser
 coverImage: >-
   /images/posts/2026-water-purifiers-buying-guide/kitchen-water-purifier-dispenser-cover.jpg
-coverImageAlt: countertop water purifier dispenser in a summer kitchen
+coverImageAlt: 여름 주방의 정수기 디스펜서
 coverImageAltKo: 여름 주방의 정수기 디스펜서
 coverImageCredit: Photo by Bluewater Sweden / Unsplash
 updatedAt: '2026-12-20T13:00:00.000Z'

@@ -20,13 +20,13 @@ noindex: false
 liveData: false
 coverImage: >-
   /images/posts/2026-rice-cookers-explainer/electric-rice-cooker-kitchen-cover.jpg
-coverImageAlt: electric rice cooker in a home interior
+coverImageAlt: Bright white kitchen with a stainless steel oven and dishwasher — electric rice cooker explainer cover
 coverImageCredit: Photo by Curtis Adams / Pexels
 imageSearchKeywords:
   - electric rice cooker
   - kitchen
   - home appliances
-coverImageAltKo: 실내의 electric rice cooker
+coverImageAltKo: 흰색 가구와 스테인리스 오븐이 있는 현대적인 주방 — 전기밥솥 리뷰 대표 이미지
 coverImageProvider: pexels
 coverImageAssetId: 4682110
 coverImageSourceUrl: >-

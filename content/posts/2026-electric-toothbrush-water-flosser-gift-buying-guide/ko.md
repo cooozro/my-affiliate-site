@@ -21,9 +21,7 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-electric-toothbrush-water-flosser-gift-buying-guide/woman-brushing-teeth-bathroom-cover.jpg
-coverImageAlt: >-
-  A woman in a white shirt rinsing a toothbrush at a bathroom sink in soft
-  daylight
+coverImageAlt: 밝은 욕실 세면대에서 칫솔을 헹구는 흰 셔츠 차림의 여성
 coverImageAltKo: 밝은 욕실 세면대에서 칫솔을 헹구는 흰 셔츠 차림의 여성
 coverImageCredit: Photo by Miriam Alonso / Pexels
 coverImageProvider: pexels

@@ -23,8 +23,8 @@ writingProvider: picklebunny
 liveData: false
 coverImage: >-
   /images/posts/2026-mini-projectors-home-cinema-buying-guide/projector-movie-night-wall-cover.jpg
-coverImageAlt: A couple watching a movie projected on a wall next to a Christmas tree
-coverImageAltKo: 크리스마스트리 옆 벽에 비친 영화를 함께 보고 있는 커플
+coverImageAlt: A couple watching a movie projected on a wall beside a Christmas tree by a mini projector
+coverImageAltKo: 크리스마스트리 옆 벽에 영화를 비춘 미니 빔프로젝터를 보며 함께 앉은 커플
 coverImageCredit: Photo by Игорь Лушницкий / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '14971920'

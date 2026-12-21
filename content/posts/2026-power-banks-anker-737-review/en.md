@@ -65,7 +65,7 @@ The table cross-checks Anker's US and EU product pages, Anker support documents,
 
 ## Design and everyday carry: a 630 g brick you carry on purpose
 
-![Staged category example image: a large power bank beside a bag (not a photo of the actual product)](/images/posts/2026-power-banks-anker-737-review/body-1-c95bb6.jpg)
+![Staged category example image: a large power bank beside a bag (not a photo of the actual product)](/images/posts/2026-power-banks-anker-737-review/anker-737-power-bank-bag-detail-1.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by aiiapromogifts / Pixabay*
 
@@ -77,7 +77,7 @@ The box includes one 0.6m USB-A to USB-C cable. The USB-A port delivers up to 18
 
 ## Core performance: where the 140W actually goes
 
-![Staged category example image: a power bank and a laptop (not a photo of the actual product)](/images/posts/2026-power-banks-anker-737-review/body-2-da14ed.jpg)
+![Staged category example image: a power bank and a laptop (not a photo of the actual product)](/images/posts/2026-power-banks-anker-737-review/anker-737-power-bank-laptop-detail-2.jpg)
 
 *Staged category example image (not a photo of the actual product). Photo by Xiong Yan / Unsplash*
 

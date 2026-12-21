@@ -18,10 +18,11 @@ createdAt: '2026-08-26T10:41:17.039Z'
 liveData: true
 coverImage: >-
   /images/posts/power-bank-buying-checklist-capacity-speed-ports-safety-2026/power-bank-usb-c-fast-charging-cover.jpg
-coverImageAlt: 보조배터리
+coverImageAlt: 흰색 보조배터리와 파란색 USB 충전 케이블
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Markus Winkler / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-12-20T12:22:41.432Z'
+coverImageAltKo: 흰색 보조배터리와 파란색 USB 충전 케이블
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 

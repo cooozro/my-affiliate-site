@@ -20,12 +20,12 @@ noindex: false
 liveData: false
 coverImage: >-
   /images/posts/2026-laptops-buying-guide/laptop-desk-workspace-student-laptop-cover.jpg
-coverImageAlt: laptop in a home interior
+coverImageAlt: Student and adult looking at a laptop together at a table against a pink background
 coverImageCredit: Photo by Ahmet Kurt / Pexels
 imageSearchKeywords:
   - laptop desk workspace
   - student laptop
-coverImageAltKo: 실내의 노트북
+coverImageAltKo: 분홍색 배경의 식탁에서 노트북을 함께 보는 학생과 어른
 coverImageProvider: pexels
 coverImageAssetId: 35745699
 coverImageSourceUrl: >-

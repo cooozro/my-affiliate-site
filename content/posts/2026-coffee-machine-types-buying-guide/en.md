@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
-coverImageAlt: 'coffee machine kitchen espresso'
-coverImageAltKo: 'coffee machine kitchen espresso'
+coverImageAlt: Espresso pouring from a coffee machine portafilter into a white mug
+coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머신 클로즈업
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Ketut Subiyanto / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-09-02T01:56:55.980Z'

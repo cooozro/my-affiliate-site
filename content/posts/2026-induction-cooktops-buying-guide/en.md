@@ -23,8 +23,8 @@ imageSearchKeywords:
 updatedAt: '2026-12-20T12:22:41.300Z'
 coverImage: >-
   /images/posts/2026-induction-cooktops-buying-guide/induction-cooktop-kitchen-portable-induction-bur-cover.jpg
-coverImageAlt: induction cooktop kitchen in a home interior
-coverImageAltKo: 실내의 induction cooktop kitchen
+coverImageAlt: Portable induction cooktop with a pot and a bamboo steamer on a wooden counter
+coverImageAltKo: 나무 조리대 위 휴대용 인덕션에 올린 냄비와 찜기
 coverImageCredit: Photo by Mikhail Nilov / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 8093961

@@ -19,7 +19,7 @@ topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
 coverImage: >-
-  /images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/press-cover-9ae65cb9fd.jpg
+  /images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-foldable-smartphone-cover.jpg
 coverImageAlt: Samsung Galaxy Z Fold6 official press kit foldable smartphone product photo
 coverImageAltKo: 삼성 갤럭시 Z 폴드6 공식 프레스킷 폴더블 스마트폰 제품컷
 coverImageCredit: Official press image courtesy of Samsung (Press Kit / Media Gallery)
@@ -50,7 +50,7 @@ The Galaxy Z Fold6 is Samsung's 2024 foldable flagship. By December 2026 the Fol
 
 This review does not pretend to be a hands-on diary. It uses only **Samsung's published specifications and what the Coupang listings state** to lay out the Fold6's strengths and limits. It also includes five Fold6-related items on Coupang — the unlocked phone plus cases, film and a charger — and four compatible accessories on AliExpress, all checked on 20 December 2026.
 
-![A foldable phone like the Galaxy Z Fold6 shown opened (illustrative image)](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/body-1-9f7a20.jpg)
+![A foldable phone like the Galaxy Z Fold6 shown opened (illustrative image)](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-foldable-opened-detail-1.jpg)
 
 ## Galaxy Z Fold6 public specs at a glance
 
@@ -83,7 +83,7 @@ At launch the US 256GB price was $1,899.99. On Coupang, checked on 20 December 2
 - **IP48 is not IP68.** Submersion is not covered, and the hinge and folding crease need care against dust and crease wear.
 - As a **2024 chip and camera generation**, it trails 2026 flagships. Check the listing or Samsung's update policy for which AI features are supported.
 
-![Galaxy Z Fold6 official product shot](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/body-2-9f19aa.jpg)
+![Galaxy Z Fold6 official product shot](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-product-shot-detail-2.jpg)
 
 ## Who should buy, who should skip
 

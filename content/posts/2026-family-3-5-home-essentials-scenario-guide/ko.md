@@ -19,8 +19,8 @@ draft: false
 liveData: false
 coverImage: >-
   /images/posts/2026-family-3-5-home-essentials-scenario-guide/family-living-room-home-appliances-cover.jpg
-coverImageAlt: family living room home
-coverImageAltKo: family living room home
+coverImageAlt: 분수대 옆에 앉아 스마트폰을 보는 가족 — 3~5인 가족 가전 시나리오 대표 이미지
+coverImageAltKo: 분수대 옆에 앉아 스마트폰을 보는 가족 — 3~5인 가족 가전 시나리오 대표 이미지
 imageSearchKeywords:
   - family living room home appliances
 updatedAt: '2026-12-20T12:22:48.666Z'

@@ -17,8 +17,8 @@ writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
 coverImage: /images/posts/2026-budget-wireless-earbuds-spec-comparison/budget-wireless-earbuds-desk-case-cover.jpg
-coverImageAlt: 'wireless earbuds on a desk'
-coverImageAltKo: '책상 위의 무선 이어폰'
+coverImageAlt: White wireless earbuds and charging case on a glossy black surface with red light
+coverImageAltKo: 검은 윤기 나는 바닥 위 무선 이어버드와 충전 케이스, 옆에 놓인 이어폰
 coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by HS Studio By Hussnain / Pexels'
 coverImageProvider: pexels
 publishedAt: '2026-09-07T05:33:56.614Z'

@@ -26,6 +26,7 @@ modelPickName: 'TS4 Thunderbolt 4 Dock'
 pressKitGallery: 'https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit'
 publishedAt: '2026-09-08T17:53:58.171Z'
 automationBuffer: true
+coverImageAltKo: 노트북용 CalDigit TS4 Thunderbolt 4 독 제품 사진
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 포트 구성, 전력 공급, 이더넷, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
@@ -36,7 +37,7 @@ automationBuffer: true
 
 ## 이 리뷰는 누구를 위한 것인가
 
-![CalDigit TS4 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진 — 실제 제품 실사진이 아님)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/body-1-9b3e95.jpg)
+![CalDigit 캘디짓 TS4 썬더볼트 4 독 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진 — 실제 제품 실사진이 아님)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-dock-detail-1.jpg)
 
 한 책상에 앉아 대부분의 시간을 보내고, 외부 모니터·웹캠·마이크·외장 SSD를 늘 꽂아 둔 채 **케이블 하나로 노트북을 연결하고 싶은 분**을 위한 글입니다. 반대로 매일 이동하며 가장 가벼운 허브가 필요한 분에게는 TS4가 과합니다. 저렴한 USB-C 허브로 충분한 경우도 많으니, 18개 포트가 실제로 필요한지부터 따져 보세요.
 

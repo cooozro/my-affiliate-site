@@ -21,7 +21,7 @@ imageSearchKeywords:
   - summer gadgets comparison
 coverImage: >-
   /images/posts/2026-under-300-cross-category-head-to-head-guide/budget-home-tech-desk-cover.jpg
-coverImageAlt: budget monitor fan power bank and speaker gadgets on a shared home desk
+coverImageAlt: 책상 위 가성비 모니터 선풍기 보조배터리 스피커 홈테크
 coverImageAltKo: 책상 위 가성비 모니터 선풍기 보조배터리 스피커 홈테크
 coverImageCredit: Photo by fauxels / Pexels
 coverImageProvider: pexels

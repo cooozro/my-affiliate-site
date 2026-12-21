@@ -9,9 +9,9 @@ contentProfile: editorial
 shareTop: true
 shareBottom: true
 publishedAt: '2026-09-30T13:15:44.026Z'
-coverImage: /images/posts/tozo-s8-aura/TOZOS8Aura.webp
-coverImageAlt: 'TOZO S8 오라Aura 스마트워치 완벽 분석: 애플·갤럭시 플래그십 및 가성비 라이벌 모델과의 정면 비교, 과연 승자는'
-coverImageAltKo: 'TOZO S8 오라Aura 스마트워치 완벽 분석: 애플·갤럭시 플래그십 및 가성비 라이벌 모델과의 정면 비교, 과연 승자는'
+coverImage: /images/posts/tozo-s8-aura/tozo-s8-aura-smartwatch-cover.webp
+coverImageAlt: TOZO S8 Aura smartwatch with a two-tone metal link strap and rose-gold bezel
+coverImageAltKo: 메탈 스트랩과 로즈골드 베젤의 TOZO S8 Aura 스마트워치 제품 컷
 coverImageProvider: manual-body
 title: >-
   TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and

@@ -18,12 +18,12 @@ topicCluster: cross-cutting
 writingProvider: deepseek
 coverImage: >-
   /images/posts/2026-compact-dishwasher-vs-portable-washer/compact-dishwasher-small-apartment-cover.jpg
-coverImageAlt: 식기세척기
+coverImageAlt: 스테인리스 조작 패널이 보이는 카운터탑 식기세척기 전면 클로즈업
 coverImageCredit: Photo by AS Photography / Pexels
 coverImageProvider: pexels
 updatedAt: '2026-12-20T14:00:00.000Z'
 publishedAt: '2026-08-14T01:37:15.074Z'
-coverImageAltKo: 식기세척기
+coverImageAltKo: 스테인리스 조작 패널이 보이는 카운터탑 식기세척기 전면 클로즈업
 imageSearchKeywords:
   - countertop dishwasher
   - portable washer

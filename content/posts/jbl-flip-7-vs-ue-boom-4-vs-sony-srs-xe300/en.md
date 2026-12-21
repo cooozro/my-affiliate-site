@@ -19,7 +19,7 @@ topicCluster: audio
 writingProvider: deepseek
 liveData: false
 coverImage: >-
-  /images/posts/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/press-cover-8aa5d58b1d.jpg
+  /images/posts/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300/jbl-flip-7-ue-boom-4-sony-srs-xe300-cover.jpg
 coverImageAlt: JBL Flip 7 official press kit portable speaker photo
 coverImageAltKo: JBL Flip 7 휴대용 스피커 공식 프레스킷 제품컷
 coverImageCredit: Official press image courtesy of JBL (Press Kit / Media Gallery)

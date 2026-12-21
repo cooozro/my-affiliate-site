@@ -18,9 +18,9 @@ draft: false
 noindex: false
 liveData: false
 coverImage: /images/posts/2026-air-fryers-checklist/air-fryer-kitchen-cover.jpg
-coverImageAlt: air fryer in a home interior
+coverImageAlt: Chopped vegetables, a kettle and a hand blender on a kitchen counter — cover for an air fryer checklist
 coverImageCredit: Photo by Phenyo Deluxe / Pexels
-coverImageAltKo: 실내의 air fryer
+coverImageAltKo: 썰어 둔 채소와 스테인리스 전기포트가 놓인 주방 조리대 — 에어프라이어 체크리스트 대표 이미지
 imageSearchKeywords:
   - air fryer
   - kitchen

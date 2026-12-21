@@ -21,8 +21,8 @@ imageSearchKeywords:
 updatedAt: '2026-12-20T12:22:52.667Z'
 coverImage: >-
   /images/posts/2026-refrigerators-buying-guide/modern-refrigerator-kitchen-cover.jpg
-coverImageAlt: modern refrigerator kitchen
-coverImageAltKo: modern refrigerator kitchen
+coverImageAlt: 주방의 열린 냉장고 안을 들여다보는 사람
+coverImageAltKo: 주방의 열린 냉장고 안을 들여다보는 사람
 coverImageCredit: Photo by Pew Nguyen / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 36671734

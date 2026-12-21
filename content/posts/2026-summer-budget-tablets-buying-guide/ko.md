@@ -17,9 +17,9 @@ draft: false
 noindex: false
 liveData: false
 coverImage: /images/posts/2026-summer-budget-tablets-buying-guide/tablet-on-desk-cover.jpg
-coverImageAlt: 책상 위 태블릿
+coverImageAlt: 종이와 컵 옆 나무 책상 위에 놓인 검은색 태블릿
 coverImageCredit: Photo by Hanna Pad / Pexels
-coverImageAltKo: 책상 위 태블릿
+coverImageAltKo: 종이와 컵 옆 나무 책상 위에 놓인 검은색 태블릿
 imageSearchKeywords:
   - budget tablet
   - android tablet reading
