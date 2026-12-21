@@ -19,16 +19,16 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: >-
-  /images/posts/2026-window-wall-ac-checklist/window-air-conditioner-unit-window-air-condition-cover.jpg
-coverImageAlt: window air conditioner in a summer bedroom
-coverImageAltKo: 여름 침실의 창문형 에어컨
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by FOX ^.ᆽ.^= ∫ / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-window-wall-ac-checklist/samsung-bespoke-windowfit-ac-cover.jpg'
+coverImageAlt: 'Samsung Bespoke WindFree WindowFit air conditioner official product photo for the window and wall-mounted AC checklist'
+coverImageAltKo: '삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 updatedAt: '2026-12-20T14:00:00.000Z'
 publishedAt: '2026-08-28T06:53:41.458Z'
 noindex: false
 automationBuffer: true
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw'
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on coverage area, installation type, efficiency and power, and installation cost — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
@@ -38,7 +38,7 @@ The most common mistake before buying a summer air conditioner is **picking the 
 
 The seven steps below are the order to check before choosing between a window and a wall air conditioner. It also covers three window units found on Coupang on 20 December 2026 (LG Whisen Objet Edge 16.5 m², Samsung BESPOKE Wind-Free Window-fit 19.2 m² and Cuckoo Inspure 19.3 m²) and two wall units (LG Whisen 6-pyeong and Carries inverter 6-pyeong), plus four AliExpress window-kit and exhaust parts the same day.
 
-![A window air conditioner installed in a summer bedroom (illustrative image)](/images/posts/2026-window-wall-ac-checklist/window-air-conditioner-unit-window-air-condition-cover.jpg)
+![LG inverter wall-mounted air conditioner official product photo — window vs wall AC checklist detail](/images/posts/2026-window-wall-ac-checklist/wall-mounted-air-conditioner-detail-1.jpg)
 
 ## The seven-step pre-purchase checklist
 

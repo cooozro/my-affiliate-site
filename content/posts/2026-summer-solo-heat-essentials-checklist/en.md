@@ -25,15 +25,12 @@ imageSearchKeywords:
   - solo apartment living room summer
   - apartment fan cooling
   - small apartment essentials
-coverImage: >-
-  /images/posts/2026-summer-solo-heat-essentials-checklist/solo-apartment-summer-fan-cover.jpg
-coverImageAlt: solo apartment living room with electric fan for summer cooling
-coverImageAltKo: 여름 냉방용 선풍기가 있는 1인 아파트 거실
-coverImageCredit: Photo by Vecislavas Popa / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '1571460'
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1280
+coverImage: '/images/posts/2026-summer-solo-heat-essentials-checklist/homeplanet-stand-fan-cover.jpg'
+coverImageAlt: 'Homeplanet three-speed stand fan official product photo for the solo apartment summer heat checklist'
+coverImageAltKo: '홈플래닛 3단 풍속 베이직 스탠드 선풍기 공식 상품 이미지 — 1인 원룸 폭염 체크리스트 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/sb7-nnLiqA_EP_mCsdyyhtZgE_bel9LneOO4ibCnNkfhmQlfBGBJ44beY46iDQM9WocjK3ZKxcK4yQga27aS2EFemn7zQYaG3jdphysPHOJk6WYkZ4Oe1fBi-92c6Ld4jNbFCcS1o5g80k1E0Rm5_kyeW0_c6xI3V7JymXl_Hz82_nYbecDD1ftnymUk_If5J20-STJBlrgWXxYox0r3WtVEplBch6gzqXEaGC7dHGQcx5Ccpb4bmNrwX0bwAeQ9zi7wjWlvCvvIjicmAUcZfZHhanLJSbrTQYevkdEWxaNz7ou7WlS7dg0-wAkQcDS_23OcK8GQcpktIvrFlDGVdx_-vXo_72w5JyWW7xoXd5g23kTmQMQU8mY0N3klcUC42pfn6NUBksYMAgfzD_f2weSmd7W057-r-Py4fMMPSUGwjuDJnTjE_2Hn0KvkmB8ByxjmYp4nq89on70e4gxaHyRHYYsygsnFCxZsY7QIdury0DymEwQarDTvKPiE-Zm1bjE0OZ3pgisYyUd6Afpomib-fjyK'
 updatedAt: '2026-12-20T12:22:41.374Z'
 publishedAt: '2026-07-21T02:01:11.150Z'
 automationBuffer: false

@@ -11,6 +11,142 @@ const VISION_CANDIDATE_LIMIT = Number(process.env.IMAGE_VISION_CANDIDATE_LIMIT ?
 const REASON_REJECT_PATTERN =
   /\b(vacuum|robot vacuum|clock|watch|wristwatch|airplane|aircraft|tablet|laptop|bedroom|wrong|unrelated|snow|snowy|winter|blizzard|ice|ski|cold weather|musician|busker|guitar|concert|street performer|crowd|headphones|earbuds|earphone)\b/i;
 
+/** Words too generic to prove a stock photo is about the post's product. */
+const TOPIC_GENERIC_TOKENS = new Set([
+  "review",
+  "reviews",
+  "guide",
+  "guides",
+  "best",
+  "top",
+  "buying",
+  "checklist",
+  "explainer",
+  "scenario",
+  "scenarios",
+  "head",
+  "comparison",
+  "compare",
+  "photo",
+  "photos",
+  "image",
+  "stock",
+  "product",
+  "products",
+  "home",
+  "tech",
+  "appliance",
+  "appliances",
+  "budget",
+  "cheap",
+  "affordable",
+  "summer",
+  "winter",
+  "spring",
+  "fall",
+  "new",
+  "the",
+  "and",
+  "for",
+  "with",
+  "from",
+  "this",
+  "that",
+  "your",
+  "vs",
+  "how",
+  "what",
+  "why",
+]);
+
+function escapeTopicRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function topicTermHit(blob, term) {
+  const t = String(term ?? "").toLowerCase().trim();
+  if (!t) return false;
+  if (t.length <= 3) {
+    return new RegExp(`(?:^|[^a-z0-9])${escapeTopicRegExp(t)}(?:$|[^a-z0-9])`).test(blob);
+  }
+  if (blob.includes(t)) return true;
+  if (t.endsWith("s") && blob.includes(t.slice(0, -1))) return true;
+  return blob.includes(`${t}s`);
+}
+
+function productKeywordTokens(ctx = {}) {
+  const tokens = new Set();
+  const add = (source) => {
+    for (const raw of String(source ?? "").toLowerCase().split(/[^a-z0-9]+/)) {
+      if (raw.length < 2) continue;
+      if (TOPIC_GENERIC_TOKENS.has(raw)) continue;
+      if (/^20\d{2}$/.test(raw)) continue;
+      tokens.add(raw);
+    }
+  };
+  for (const keyword of ctx.productKeywords ?? []) add(keyword);
+  // Korean-only keyword lists (e.g. raw tags) produce no Latin tokens — fall
+  // back to the English slug so the gate still checks the product subject.
+  if (tokens.size === 0 && ctx.slug) add(ctx.slug);
+  return [...tokens];
+}
+
+/**
+ * Deterministic topic-match gate that always runs (no API key needed).
+ * A candidate passes only when its provider alt/tags avoid negative/forbidden
+ * subjects AND mention at least one required product anchor (when the post has
+ * anchors) as well as at least one concrete product keyword token (when known).
+ * This is what stops off-topic stock photos (e.g. a camera for a keyboard post)
+ * from being selected even when OpenAI vision is off.
+ *
+ * @param {string} metadata — provider alt/tags (never the search query)
+ * @param {{ productKeywords?: string[], requiredAnchors?: string[], negativeTags?: string[], forbiddenSubjects?: string[] }} ctx
+ * @returns {{ ok: boolean, matchedAnchors: string[], matchedTokens: string[], reason: string }}
+ */
+export function evaluateTopicMatch(metadata, ctx = {}) {
+  const blob = String(metadata ?? "").toLowerCase().trim();
+  if (!blob) {
+    return { ok: false, matchedAnchors: [], matchedTokens: [], reason: "empty metadata" };
+  }
+
+  const negatives = [...(ctx.negativeTags ?? []), ...(ctx.forbiddenSubjects ?? [])];
+  for (const term of negatives) {
+    const t = String(term ?? "").toLowerCase().trim();
+    if (t.length < 3) continue;
+    if (topicTermHit(blob, t)) {
+      return { ok: false, matchedAnchors: [], matchedTokens: [], reason: `forbidden:${t}` };
+    }
+  }
+
+  const anchors = [...new Set((ctx.requiredAnchors ?? []).map((a) => String(a ?? "").toLowerCase().trim()).filter(Boolean))];
+  const matchedAnchors = anchors.filter((a) => topicTermHit(blob, a));
+  if (anchors.length > 0 && matchedAnchors.length === 0) {
+    return {
+      ok: false,
+      matchedAnchors,
+      matchedTokens: [],
+      reason: `no product anchor (${anchors.slice(0, 4).join(", ")}) in alt/tags`,
+    };
+  }
+
+  const tokens = productKeywordTokens(ctx);
+  const matchedTokens = tokens.filter((t) => topicTermHit(blob, t));
+  if (tokens.length > 0 && matchedTokens.length === 0) {
+    return {
+      ok: false,
+      matchedAnchors,
+      matchedTokens,
+      reason: `no product keyword (${tokens.slice(0, 4).join(", ")}) in alt/tags`,
+    };
+  }
+
+  return { ok: true, matchedAnchors, matchedTokens, reason: "topic-match" };
+}
+
+export function passesTopicMatch(metadata, ctx = {}) {
+  return evaluateTopicMatch(metadata, ctx).ok;
+}
+
 export function visionSelectionEnabled() {
   const optedIn = /^(1|true|yes)$/i.test(String(process.env.IMAGE_VISION ?? "").trim());
   return optedIn && Boolean(process.env.OPENAI_API_KEY?.trim());

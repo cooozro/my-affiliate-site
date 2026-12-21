@@ -18,13 +18,12 @@ contentProfile: explainer
 topicId: electric-blankets
 topicCluster: home-appliances
 writingProvider: deepseek
-coverImage: /images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-safety-cover.jpg
-coverImageProvider: pexels
-coverImageAssetId: 1037995
-coverImageSourceUrl: 'https://www.pexels.com/photo/1037995/'
-coverImageCredit: Pexels
-coverImageAlt: Folded bedding and a warm electric blanket on a tidy bed
-coverImageAltKo: 정돈된 침대 위 전기장판과 접힌 이불, 따뜻한 담요
+coverImage: '/images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-hanil-official-cover.jpg'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/hdN01n8g0mrpgB4_hekSypb9TOf_u57KCz-KCfBInGYu9wKhray-Mb2s6_nVID1Rpci311-TzGLh9ieRZotSvrcfwXP5ry7QXwYq6i_nK747PJEvIaKncy5dm_I7nrMXZ_G7diEsieQklfzmcw7gloafzVRDC2wJzLqSXLoiPTZWtAEqETi_6zs58tGi0xxtEqWI7aqaMfUbvOE354UkgYp4fqdTzQutxbBCGO8iZupp8QEVMS_24VJAZes3lLAHVfKycq715ZSnV-iFboAeNMsNcueilGEDJjkVE0kefNfeFcnoNXCzyrLPbL3JvHMv0QkbNAE_xAfn-tFYG0RmC_eU1J3woWCLx09tvTzaiqtge6Qaq64yzgmpBbX2nTAex3WvlYcLQ6s7NtIGeJKP1Y3jMNeKXQ9_7jM8Um_eCDel4u0xEtZVWE4-umRLrl7yHeMYr-tC6xaFvw-FLsiizmUx_-hFTQQOMpI-iVpiKzg_oj7Cp0GNT1Cfjk4_ZNPXKxXhDSVL-uC0jf_LX3wwOnrVpyCSbyQbi2abySomRFVWIBKF6sbATA_zHNibBi5BMzMwtA6HCYhrOfbBvfNnqwYsfi2yWVS5R4Jx82C3G0k='
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageAlt: 'HanilMedical carbon heating electric blanket official product photo for the electric blanket safety and care guide'
+coverImageAltKo: '한일의료기 탄소열선 고급 전기요 공식 상품 이미지 — 전기장판 안전·타이머·세탁 가이드 대표 사진'
 updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-08-08T04:24:35.467Z'
 liveData: false

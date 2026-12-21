@@ -11,12 +11,14 @@ tags:
   - 방법론
   - 기술 리뷰
   - 구매 가이드
-coverImage: /images/posts/welcome/tech-review-methodology-cover.jpg
-coverImageAlt: 파란 디지털 코드 화면과 겹쳐 보이는 여성의 실루엣 — 기술 리뷰 방법론 대표 이미지
-coverImageCredit: Photo by fauxels / Pexels
-coverImageAltKo: 파란 디지털 코드 화면과 겹쳐 보이는 여성의 실루엣 — 기술 리뷰 방법론 대표 이미지
+coverImage: '/images/posts/welcome/tech-review-methodology-desk-cover.jpg'
+coverImageAlt: '노트북과 체크리스트 노트가 놓인 작업 책상 — 제품 리뷰 방법론 대표 사진'
+coverImageCredit: 'Photo by Jakub Zerdzicki / Pexels'
+coverImageAltKo: '노트북과 체크리스트 노트가 놓인 작업 책상 — 제품 리뷰 방법론 대표 사진'
 publishedAt: '2026-07-06T05:14:06.874Z'
 updatedAt: '2026-07-16T05:41:30.000Z'
+coverImageProvider: 'pexels'
+coverImageSourceUrl: 'https://images.pexels.com/photos/33266805/pexels-photo-33266805.jpeg?auto=compress&cs=tinysrgb&w=1600'
 ---
 AI Pick & Report는 스마트폰, 오디오 기기, 소비자 전자제품에 대한 심층 가이드를 발행합니다. **이 글은 특정 제품 리뷰가 아닙니다.** 편집부가 주제를 고르고, 스펙을 조사하고, 추천을 구성하는 방식을 설명한 페이지입니다. 다른 글을 읽기 전에 한 번 훑어 보시면, 이 사이트가 어떤 기준으로 쓰였는지 감이 잡히실 것입니다.
 

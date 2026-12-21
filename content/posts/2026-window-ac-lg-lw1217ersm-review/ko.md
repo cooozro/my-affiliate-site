@@ -17,11 +17,10 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: >-
-  /images/posts/2026-window-ac-lg-lw1217ersm-review/window-air-conditioner-apartment-product-lg-wind-cover.jpg
-coverImageAlt: LG LG LW1217ERSM 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — 여름 침실의 창문형 에어컨
-coverImageCredit: Photo by Victor  de Dompablo / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-whisen-window-air-conditioner-cover.jpg'
+coverImageAlt: 'LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: lg-lw1217ersm
 modelPickBrand: LG
 modelPickName: LW1217ERSM
@@ -29,7 +28,8 @@ pressKitGallery: 'https://www.lgnewsroom.com/'
 updatedAt: '2026-12-20T12:22:57.260Z'
 publishedAt: '2026-08-19T10:07:51.424Z'
 automationBuffer: true
-coverImageAltKo: LG LG LW1217ERSM 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — 여름 침실의 창문형 에어컨
+coverImageAltKo: 'LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA='
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 적용 면적, 설치 조건, 소음, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·평점·주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -39,7 +39,7 @@ LG LW1217ERSM은 북미 시장에서 판매되는 **12,000 BTU 창문형 에어�
 
 먼저 짚을 점이 있습니다. 2026년 12월 20일 쿠팡에서 `LG LW1217ERSM`을 검색하면 본체가 아니라 호환 필터만 조회됩니다. 이 모델은 국내 정식 유통 모델이 아닌 **북미향 115V 제품**이기 때문입니다. 국내에서 쓰려면 115V 변압기와 창틀 호환을 별도로 확인해야 하고, 이 글에서는 국내에서 바로 설치·A/S가 가능한 쿠팡 창문형 4종을 함께 제시합니다.
 
-![LG LW1217ERSM 같은 창문형 에어컨 실외기가 줄지어 설치된 아파트 외벽 (연출 이미지)](/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-lw1217ersm-window-ac-exterior-detail-1.jpg)
+![삼성전자 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형 에어컨 비교 상세 컷](/images/posts/2026-window-ac-lg-lw1217ersm-review/window-ac-samsung-bespoke-detail-1.jpg)
 
 ## 한눈에 보는 LG LW1217ERSM 스펙
 
@@ -63,7 +63,7 @@ LW1217ERSM은 창틀에 본체를 올리고 측면 아코디언 패널로 양옆
 
 디지털 패널은 방 건너편에서도 읽기 쉬운 편이고, 리모컨으로 모드·팬 속도·온도를 조절할 수 있습니다. 세척 가능한 메시 필터는 전면에서 꺼내는 방식이라 여름에 매일 밤 켜는 집이나 반려동물이 있는 집에서 관리가 쉽습니다. 다만 내장 Wi-Fi나 앱 제어는 없는 모델로 알려져 있어, 스마트폰 예약이나 음성 비서 연동을 원하면 별도 스마트 플러그나 다른 제품을 봐야 합니다.
 
-![LG LW1217ERSM과 같은 창문형 에어컨이 설치된 아파트 외벽 전경 (연출 이미지)](/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-lw1217ersm-window-ac-building-detail-2.jpg)
+![위닉스 19.1㎡ 인버터 창문형 에어컨 공식 상품 이미지 — 창문형 에어컨 비교 상세 컷](/images/posts/2026-window-ac-lg-lw1217ersm-review/window-ac-winix-detail-2.jpg)
 
 ## 핵심 성능: 12,000 BTU로 어느 방까지 시원한가
 

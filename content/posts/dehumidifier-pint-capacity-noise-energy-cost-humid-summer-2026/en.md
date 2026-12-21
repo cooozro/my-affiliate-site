@@ -19,13 +19,13 @@ topicId: dehumidifiers
 topicCluster: home-appliances
 writingProvider: deepseek
 createdAt: '2026-08-26T11:32:08.669Z'
-coverImage: >-
-  /images/posts/dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026/dehumidifier-humid-summer-room-home-dehumidifier-cover.jpg
-coverImageAlt: home dehumidifier in a humid room
-coverImageAltKo: 습한 실내의 제습기
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Michelle-Maria / Pixabay
-coverImageProvider: pixabay
+coverImage: '/images/posts/dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026/dehumidifier-duplex-11l-cover.jpg'
+coverImageAlt: 'Duplex 11L home dehumidifier official product photo for the dehumidifier capacity, noise and energy cost guide'
+coverImageAltKo: '듀플렉스 11L 가정용 제습기 공식 상품 이미지 — 제습기 하루 제습량·소음·전기요금 스펙 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 updatedAt: '2026-12-20T12:22:41.418Z'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/MJBoGzy5CYSxoFBYMOXI948EWsIj161_EOavhHvaT7WgfV8H_Li0kcgK5J0uANB8UpgrqdhwWG3OgpbuCznZ-qPQVuBGdxzw8pCWB7DvkKjdFU77_oMEnM3NsmW-hsccEvfHwyUsMY1ZZv_KDFEwrk5PeJ4KdApxTREycyOfITMcYtUFnXPOp3XOZ1tQ576zrpPyKIUJizlEfEC-kga1pFzD_YssVbb6EdgXE_8NZzPJ6sQbFMOAc_ywRXlxPebfs7F3BfhuLLUxsASKkeVnErig6KFSPQY-6OKCTgsXT45MUwD5lhZg1ntp8EmQYYQckBjUBV_hXsZPV2eJ9H1ZYwTQBRWAGD9Nf4d5cvYe8XByr_rMGeluHrO67EQFUFQgQ5wu3tOWJCXUo5B1g4WsoaH9jfmSW5WDXNE0UjD-YgCjLPsOlMIU4Xt6lJ3OIBQY7uBn2NB9Socm9NuixPQUeopmyYPn2zh7gnAgFZUQB_WfQqaZJ5LR48wDp7nw6XEEwmos8vVzNLdcOcvq2lVNvPVT52jyAFID249F5BYV8VjLQhPN'
 ---
 > **Transparency:** This report is a cross-checked guide based on manufacturer-published specs and open user-review data. It is not a hands-on review of a physical unit public listings and manufacturer spec sheets in-house.
 

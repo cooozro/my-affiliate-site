@@ -23,15 +23,12 @@ imageSearchKeywords:
   - laundry dryer appliance
   - heat pump dryer
 updatedAt: '2026-12-20T13:00:00.000Z'
-coverImage: >-
-  /images/posts/2026-clothes-dryers-buying-guide/clothes-dryer-laundry-room-laundry-dryer-applian-cover.jpg
-coverImageAlt: Laundry and a cartoon-print blanket hung on clotheslines against a weathered white wall — clothes dryer guide cover
-coverImageAltKo: 하얀 벽 앞 빨랫줄에 널린 빨래와 그림 담요 — 의류건조기 가이드 대표 이미지
-coverImageCredit: Photo by Peggy_Marco / Pixabay
-coverImageProvider: pixabay
-coverImageAssetId: 2290940
-coverImageSourceUrl: >-
-  https://pixabay.com/get/gb16f43c24b53d7070d3ebd6ce599ba1991b13d74ffe2e9dc3240569f073795d1993c6326531131a31d07b51f4d0396eed98dcf94f822e4f64a46efc95c40598a_1280.jpg
+coverImage: '/images/posts/2026-clothes-dryers-buying-guide/winix-inverter-4kg-clothes-dryer-cover.jpg'
+coverImageAlt: 'Winix inverter compact 4kg clothes dryer official product photo for the clothes dryer buying guide'
+coverImageAltKo: '위닉스 인버터 컴팩트 건조기 4kg 공식 상품 이미지 — 의류건조기 구매 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/LdPm7t_5D7BseKXvLcfrnPXijZ74_4T-6uXy6j-bYQ5WxxVfEaDam_e46QRdU5qYTb5tms356yiwH_uxrRRRmGdeA1juXXpZglYMhrwp9dL4svCJmM0G8zVsKysYMf485e7nINXxr3G-1fV2a77UWcYYifxa1rUOSZ5osC8GyRxOd3cU18Hn5Q7MbhTf_Hv1cuWUX2aplavGD3H7GoyoHqKxIv16xyGk5VMsxclK-gkU-d4cL1cabcnyuuMN8VUVCQ-VXGsfWyRTprR_BPVt7F2Nt0e33L0YJ2LL-EvdrKWfTMzl-ISVua-4yVYVLcEemqGlQ11bWa0exvVHk6PJUGx-tcb9suTr1aAzZo6_bSlfzAXlzQZv6TGKRvVTDQCVOVwjs6zZvoFkIpqXB4TEchjFFC7LES7DLhB4i_LKCeyAsMP2WbYQAMKpQtdQl7MVUcXzMVpMcOsCFphL94e1cEZt7Djqex3hWzZQ2lNps6I-KNRzJKybmuerTIYMhoNiHodwhE4zbGYUes45nCifw-_r'
 publishedAt: '2026-07-15T06:38:55.823Z'
 automationBuffer: true
 ---

@@ -21,15 +21,15 @@ liveData: false
 imageSearchKeywords:
   - budget gadgets
   - home tech desk
-coverImage: >-
-  /images/posts/2026-under-300-cross-category-buying-guide/budget-home-tech-gadgets-desk-cover.jpg
-coverImageAlt: Laptop, tablet and smartphone lined up on a wooden desk — ₩300,000 budget tech comparison cover
-coverImageAltKo: 나무 테이블 위 맥북 노트북과 태블릿, 스마트폰 — 30만 원 예산 테크 기기 대표 이미지
-coverImageCredit: Photo by Tranmautritam / Pexels
-coverImageSourceUrl: 'https://www.pexels.com/photo/4158/'
+coverImage: '/images/posts/2026-under-300-cross-category-buying-guide/27-inch-qhd-gaming-monitor-cover.jpg'
+coverImageAlt: '27-inch QHD 165Hz gaming monitor official product photo for the under-300,000-won cross-category comparison guide'
+coverImageAltKo: '큐빅스 이트로이 27인치 QHD 165Hz 게이밍 모니터 공식 상품 이미지 — 30만 원 한도 교차 비교 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/4352LP9GjKsJwiKT46t_SghT4QNEbI-tg7i2mjwJk9lhk7eQjVNL8FWoOnhNY7EjdeDwvUeRh4F9YqleZbBsz4UnoG6Pe5Ifr5Oj7FeebxqNMF-5Q2npQISEE5jZ7q13VJyBpvA0HsxxR7t2ZwOIOdlrExCEsGzK5ZYYxDfHBe0pJCDIVqWu9AEq3rK5mVr6l8r5ua8vld43wPSkt2l1VTNQ8gSsmxBs3rR4Kf1mS32uRwgyIlFT_4HLHP9qDPRPph83n7F1Kd2uZEofIZ82MbgbrGexb5jW4WYnvZiNldXmeIA59pHqBI6r2d4tNFUOvV9-oLUJvRvZMs_6P-4LjDEj9kvVspzQM9XEy05sApllQKind_pACsY0qmY-AKi9I3XxfCxF1lRxoDhv0FYQyTxHT6qbIc4TqZxzHJ296yAw3eZ3kRCl46Jp0saaZ7zJDeeLiNs6ejTdnZbl5sallir52IaQ0xNblyvukdx9ZrnmlvyylbV5WBSBfwhUdd6UAbuBHQ9dNrZ3sFwbPkrRWrqsR3MMMyPw'
 updatedAt: '2026-12-20T12:22:55.220Z'
 publishedAt: '2026-07-11T13:27:19.499Z'
 automationBuffer: true
+coverImageProvider: 'coupang-partners'
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on the perceived value each category returns around ₩300,000 — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 

@@ -17,18 +17,16 @@ topicId: air-fryers
 draft: false
 noindex: false
 liveData: false
-coverImage: /images/posts/2026-air-fryers-checklist/air-fryer-kitchen-cover.jpg
-coverImageAlt: Chopped vegetables, a kettle and a hand blender on a kitchen counter — cover for an air fryer checklist
-coverImageCredit: Photo by Phenyo Deluxe / Pexels
-coverImageAltKo: 썰어 둔 채소와 스테인리스 전기포트가 놓인 주방 조리대 — 에어프라이어 체크리스트 대표 이미지
+coverImage: '/images/posts/2026-air-fryers-checklist/homeplanet-air-fryer-5l-cover.jpg'
+coverImageAlt: 'Homeplanet 5L air fryer official product photo on a white background for the air fryer checklist'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageAltKo: '흰 배경에 놓인 홈플래닛 5L 에어프라이어 공식 상품 이미지 — 에어프라이어 체크리스트 대표 사진'
 imageSearchKeywords:
   - air fryer
   - kitchen
   - home appliances
-coverImageProvider: pexels
-coverImageAssetId: 1370082
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/1370082/pexels-photo-1370082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ygcJGOCP1CxPEAd0ykUwWgrtxo2rheeE2bGAozaI7Nyh8WkxXbt0oA-pfbPMJYQPB0foA3Bfl0Nd6X6HWgYAOiXIyl4RvWUvNlq3dsK7nAr_lf4acjqQN317di3pk1Ri8RqFWgChSL__-9BvrPpHxvpXWrknznCrf08y8BRIQ3GpZKVxD-S3GGgKT8Oglu054h3c_teK_JYw8q0G1glOJKXBUO4tpbKttvg01ySX2WQaViWGtE4AZg-rJ-pjjRKMuxN6gY9k6QB_SiSriPOqjFv3tefidSBJDFE7hBkmYY_fDt6d7ykDXdjhcYxi679VDIuj7UDH5PQwiJQVmIELgbRkRAIhXV0BiBgimXZuOGK4yKnyD9DDc8Zt6inADWamv8kPpF2BCknanI_lQh8yg5HSgy9VShj1ErAzuuHrwDyN8CUBSJ15nWC0qxrSa6xlidTvn-1_ey9ulxtOEDgwORS4GJe2Jejxfr3eiKnO_Su-D16jKzg0b9bpfsOxcj-0wL3I1U0ik1mBiVz8tXmJn9SerQ=='
 updatedAt: '2026-12-20T12:22:41.165Z'
 automationBuffer: true
 publishedAt: '2026-07-04T06:43:31.577Z'

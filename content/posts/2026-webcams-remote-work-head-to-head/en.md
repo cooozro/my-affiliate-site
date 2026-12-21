@@ -16,12 +16,13 @@ topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-webcams-remote-work-head-to-head/webcam-home-office-setup-cover.jpg
-coverImageAlt: Man in a suit holding a smartphone with wireless signal graphics beside smart-home camera tiles — webcam comparison cover
-coverImageAltKo: 스마트폰 무선 제어 그래픽과 홈 카메라 화면 — 화상 회의용 웹캠 비교 대표 이미지
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by geralt / Pixabay'
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-webcams-remote-work-head-to-head/logitech-brio-100-webcam-cover.jpg'
+coverImageAlt: 'Logitech Brio 100 webcam official product photo for the video call webcam comparison'
+coverImageAltKo: '로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 publishedAt: '2026-09-05T01:20:47.504Z'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/cJAX4k6gUwANMX5NcNZBUKYbnGQe3WbTeKTV--0bbc5OIFj1SFSrS2HsCVbTyblOeyNtTG5W52JyB42oU552Uil5d1cxyCCiICB0mRbwptFOUXNKF9g69M2z5yJFD1_-TyN5LeGHRqclluR7vEaKeQO5faqEIbMUw7-WtUfLxmIGpuCKdFSK5J4joXQMCHXljiXvdubki6SR4A_kkeO64JRzvSZ30BCqhZrgSZBiHKiG0WJ3sa7QUXqb75l9pHd0PsoPAQm-SM4L0rcBJCUPgTSeH3hdqbZGLTyRW1QPbQYliO_J4lq79DUtmqw39Ao3HUbqAwpWrOa_f1iXSttk9kinPQfH91_AkYOf0wHb-bogaRaRapj6Ad7jBZp_PBcNpPmtouXsNulzNzfb1PuM940mAE2AZjwLuPFKWlRfH5MOoyveBmqlZwMDCFrHnJw6tfkwvRtolG9mVFNQnZD3GGYf9Q-27NpYWYzpXXZLgpkK9INxS7f0hebMnTr7C95-1Lyv76dHyRBmJA49aIfYU4o7pQ=='
 ---
 
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on resolution, autofocus, microphone and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.

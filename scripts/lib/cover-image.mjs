@@ -9,7 +9,6 @@ import {
   CURATED_SLUG_ASSETS,
   resolveImageContext,
   scoreImageRelevance,
-  passesProductAltGate,
   passesVacuumTypeAltGate,
   isRobotVacuumAsset,
   vacuumTopicMode,
@@ -19,6 +18,8 @@ import {
   SPEAKER_TEXT_MIN_SCORE,
 } from "./image-query.mjs";
 import {
+  evaluateTopicMatch,
+  passesTopicMatch,
   pickVisionWinner,
   rankCandidatesWithVision,
   verifyDownloadedImage,
@@ -77,12 +78,16 @@ export function hashSlug(slug, salt = "") {
   return parseInt(hex.slice(0, 8), 16);
 }
 
+/** Circular fallback order when a provider fails or returns no matching photo. */
+export const IMAGE_PROVIDER_FALLBACK_ORDER = ["unsplash", "pexels", "pixabay"];
+
 export function availableImageProviders() {
-  const providers = [];
-  if (process.env.PEXELS_API_KEY?.trim()) providers.push("pexels");
-  if (process.env.PIXABAY_API_KEY?.trim()) providers.push("pixabay");
-  if (unsplashAccessKey()) providers.push("unsplash");
-  return providers;
+  const hasKey = {
+    unsplash: Boolean(unsplashAccessKey()),
+    pexels: Boolean(process.env.PEXELS_API_KEY?.trim()),
+    pixabay: Boolean(process.env.PIXABAY_API_KEY?.trim()),
+  };
+  return IMAGE_PROVIDER_FALLBACK_ORDER.filter((provider) => hasKey[provider]);
 }
 
 export function pickImageProvider(slug) {
@@ -127,11 +132,11 @@ function candidateIsUsed(registry, candidate) {
   });
 }
 
-function passesAnchorWithSearchQuery(altText, searchQuery, anchors) {
-  if (!anchors?.length) return true;
-  if (passesProductAltGate(altText, anchors)) return true;
-  const query = String(searchQuery ?? "").toLowerCase();
-  return anchors.every((anchor) => query.includes(String(anchor).toLowerCase()));
+function candidateAltText(candidate) {
+  return (
+    String(candidate?.providerAlt ?? candidate?.relevanceText ?? "").trim() ||
+    String(candidate?.searchQuery ?? "")
+  );
 }
 
 function focusModelFromCtx(ctx) {
@@ -156,9 +161,12 @@ function rankText(candidates, ctx) {
       const altText =
         String(candidate.providerAlt ?? candidate.relevanceText ?? "").trim() ||
         String(candidate.searchQuery ?? "");
+      // Deterministic topic-match gate (always on, no vision key required):
+      // the provider's own alt/tags must name the post's product, not just match
+      // the search query text.
       if (
         !(
-          passesAnchorWithSearchQuery(altText, candidate.searchQuery, anchors) &&
+          passesTopicMatch(altText, ctx) &&
           passesVacuumTypeAltGate(altText, ctx.topicId, ctx.slug)
         )
       ) {
@@ -386,14 +394,17 @@ function dedupeCandidates(candidates) {
  * Search both providers across queries; return text-ranked unused pool.
  */
 async function collectCandidatePool(slug, ctx, registry, options) {
-  const providers = allProviders(options.provider);
+  const available = allProviders(options.provider);
+  const providers = options.onlyProvider
+    ? available.filter((provider) => provider === options.onlyProvider)
+    : available;
   const pageOffsets = options.forceRefresh
     ? [0, 1, 2, 3, 4, 5, 6, 7, 8]
     : [0, 1, 2, 3];
 
   const raw = [];
 
-  if (!options.skipCurated) {
+  if (!options.skipCurated && (!options.onlyProvider || options.onlyProvider === "pexels")) {
     raw.push(...(await fetchCuratedCandidates(slug)));
   }
 
@@ -457,10 +468,26 @@ async function collectCandidatePool(slug, ctx, registry, options) {
 async function pickWinnerFromPool(pool, ctx, registry, slug, options) {
   if (pool.length === 0) return null;
 
-  // Default: rank by provider alt/tags from Pexels / Pixabay / Unsplash.
-  // OpenAI vision is opt-in only (IMAGE_VISION=1) — not used for image picking.
+  // Topic-match gate runs even when OpenAI vision is off: drop any candidate
+  // whose own alt/tags do not name the post's product.
+  const topicPool = pool.filter((candidate) => {
+    const result = evaluateTopicMatch(candidateAltText(candidate), ctx);
+    if (!result.ok) {
+      console.warn(
+        `  topic-mismatch rejected ${candidate.provider}:${candidate.assetId} (${result.reason})`,
+      );
+      return false;
+    }
+    return true;
+  });
+  if (topicPool.length === 0) {
+    console.warn(`  stock APIs: no candidate passed topic-match gate for ${slug}`);
+    return null;
+  }
+
+  // OpenAI vision is opt-in (IMAGE_VISION=1); text topic-match always applies.
   if (visionSelectionEnabled()) {
-    const visionRanked = await rankCandidatesWithVision(pool, ctx);
+    const visionRanked = await rankCandidatesWithVision(topicPool, ctx);
     let winner = pickVisionWinner(visionRanked);
 
     if (!winner) {
@@ -471,10 +498,14 @@ async function pickWinnerFromPool(pool, ctx, registry, slug, options) {
         provider: undefined,
         skipCurated: true,
       });
-      const extra = widerPool.filter((c) => !pool.some((p) => p.assetKey === c.assetKey));
+      const extra = widerPool.filter(
+        (c) =>
+          !topicPool.some((p) => p.assetKey === c.assetKey) &&
+          passesTopicMatch(candidateAltText(c), ctx),
+      );
       if (extra.length > 0) {
         const extraRanked = await rankCandidatesWithVision(
-          [...pool.slice(0, 6), ...extra].slice(0, 14),
+          [...topicPool.slice(0, 6), ...extra].slice(0, 14),
           ctx,
         );
         winner = pickVisionWinner(extraRanked);
@@ -490,7 +521,7 @@ async function pickWinnerFromPool(pool, ctx, registry, slug, options) {
     : speakerMode
       ? SPEAKER_TEXT_MIN_SCORE
       : Math.min(DEFAULT_TEXT_MIN_SCORE, 4);
-  const strongText = pool.filter((c) => c.textScore >= minText);
+  const strongText = topicPool.filter((c) => c.textScore >= minText);
   const winner = strongText[0] ?? null;
   if (winner) {
     console.log(
@@ -602,9 +633,173 @@ export async function tryOfficialCoverFirst(slug, queryOrContext, options = {}) 
   return null;
 }
 
+const AFFILIATE_IMAGE_PROVIDERS = [
+  {
+    hostSuffix: "ads-partners.coupang.com",
+    provider: "coupang-partners",
+    credit: "쿠팡 파트너스 공식 상품 이미지",
+  },
+  {
+    hostSuffix: "aliexpress-media.com",
+    provider: "aliexpress-affiliate",
+    credit: "알리익스프레스 공식 상품 이미지",
+  },
+];
+
+function affiliateProviderForUrl(url) {
+  let host;
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return null;
+  }
+  return (
+    AFFILIATE_IMAGE_PROVIDERS.find(
+      (entry) => host === entry.hostSuffix || host.endsWith(`.${entry.hostSuffix}`),
+    ) ?? null
+  );
+}
+
 /**
- * Fetch a cover image: official press-kit first, then Pexels / Pixabay / Unsplash.
- * Ranking uses each provider's alt/tags — not OpenAI vision.
+ * Extract official Coupang / AliExpress product image URLs from markdown or HTML body.
+ * These are the affiliate API product shots already embedded in a post body.
+ */
+export function extractAffiliateProductImages(markdown) {
+  const text = String(markdown ?? "");
+  const out = [];
+  const seen = new Set();
+  const push = (alt, url) => {
+    const cleanUrl = String(url ?? "").trim();
+    if (!cleanUrl || seen.has(cleanUrl)) return;
+    const meta = affiliateProviderForUrl(cleanUrl);
+    if (!meta) return;
+    seen.add(cleanUrl);
+    out.push({
+      url: cleanUrl,
+      alt: String(alt ?? "").trim(),
+      provider: meta.provider,
+      credit: meta.credit,
+    });
+  };
+  for (const m of text.matchAll(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g)) {
+    push(m[1], m[2]);
+  }
+  for (const m of text.matchAll(/<img\b[^>]*>/gi)) {
+    const tag = m[0];
+    const src = tag.match(/\bsrc\s*=\s*["']([^"']+)["']/i)?.[1];
+    const alt = tag.match(/\balt\s*=\s*["']([^"']*)["']/i)?.[1];
+    if (src) push(alt, src);
+  }
+  return out;
+}
+
+/** Read official affiliate product images from a post's ko/en markdown body. */
+export function readAffiliateProductImagesForSlug(slug, rootDir = process.cwd()) {
+  const out = [];
+  const seen = new Set();
+  for (const locale of ["ko", "en"]) {
+    const filePath = path.join(rootDir, "content", "posts", slug, `${locale}.md`);
+    if (!fs.existsSync(filePath)) continue;
+    const raw = fs.readFileSync(filePath, "utf8");
+    const body = raw.startsWith("---")
+      ? raw.replace(/^---[\s\S]*?\n---\s*/, "")
+      : raw;
+    for (const item of extractAffiliateProductImages(body)) {
+      if (seen.has(item.url)) continue;
+      seen.add(item.url);
+      out.push(item);
+    }
+  }
+  return out;
+}
+
+/**
+ * Last-resort cover fallback: when all stock providers fail or return only
+ * off-topic photos, download the first official Coupang / AliExpress product
+ * image already present in the post body.
+ *
+ * @param {string} slug
+ * @param {ReturnType<typeof resolveImageContext> | Record<string, unknown>} queryOrContext
+ * @param {{ rootDir?: string, affiliateImageUrl?: string }} [options]
+ */
+export async function fetchAffiliateBodyCover(slug, queryOrContext, options = {}) {
+  const ctx = resolveImageContext(slug, queryOrContext);
+  const rootDir = workRoot(options);
+  const candidates = [];
+  if (options.affiliateImageUrl) {
+    const meta = affiliateProviderForUrl(options.affiliateImageUrl);
+    if (meta) {
+      candidates.push({
+        url: options.affiliateImageUrl,
+        alt: "",
+        provider: meta.provider,
+        credit: meta.credit,
+      });
+    }
+  }
+  candidates.push(...readAffiliateProductImagesForSlug(slug, rootDir));
+  if (candidates.length === 0) return null;
+
+  const filename = buildCoverFilename(ctx.productKeywords, slug);
+  const alts = buildCoverAlts(ctx);
+  let registry = syncImageRegistryFromPosts();
+
+  for (const candidate of candidates) {
+    try {
+      const downloaded = await downloadToSlug(slug, candidate.url, filename, rootDir);
+      if (
+        isImageUsed(registry, {
+          hash: downloaded.hash,
+          contentHash: hashImageContent(downloaded.buffer),
+        })
+      ) {
+        fs.unlinkSync(
+          path.join(rootDir, "public", downloaded.relativePath.replace(/^\//, "")),
+        );
+        continue;
+      }
+      const assetId = downloaded.hash.slice(0, 12);
+      registerUsedImage(registry, {
+        slug,
+        url: candidate.url,
+        assetKey: assetKey(candidate.provider, assetId),
+        hash: downloaded.hash,
+        contentHash: hashImageContent(downloaded.buffer),
+        provider: candidate.provider,
+      });
+      saveImageRegistry(registry);
+      registry = loadImageRegistry();
+
+      const altKo =
+        /[\uAC00-\uD7A3]/.test(candidate.alt) && candidate.alt.replace(/\s+/g, "").length >= 8
+          ? candidate.alt.slice(0, 180)
+          : alts.ko;
+
+      console.log(
+        `Cover image fallback (affiliate product shot): ${slug} via ${candidate.provider}`,
+      );
+      return {
+        coverImage: downloaded.relativePath,
+        coverImageAlt: alts.en,
+        coverImageAltKo: altKo,
+        coverImageCredit: candidate.credit,
+        coverImageProvider: candidate.provider,
+        coverImageAssetId: assetId,
+        coverImageSourceUrl: candidate.url,
+        imageSearchKeywords: Array.isArray(ctx.imageSearchKeywords) ? ctx.imageSearchKeywords : [],
+      };
+    } catch (error) {
+      console.warn(`Affiliate cover fallback failed for ${slug}: ${error.message}`);
+    }
+  }
+  return null;
+}
+
+/**
+ * Fetch a cover image: official press-kit first, then stock providers in circular
+ * fallback order (Unsplash → Pexels → Pixabay), then the post body's official
+ * Coupang / AliExpress product image when every stock route fails or is off-topic.
+ * Ranking uses each provider's alt/tags + the deterministic topic-match gate.
  */
 export async function fetchCoverImage(slug, queryOrContext, options = {}) {
   if (!options.skipOfficial) {
@@ -619,9 +814,8 @@ export async function fetchCoverImage(slug, queryOrContext, options = {}) {
   const providers = allProviders(options.provider);
   if (providers.length === 0) {
     console.warn(
-      "No image API keys set — add PEXELS_API_KEY, PIXABAY_API_KEY, and/or UNSPLASH_ACCESS_KEY",
+      "No image API keys set — trying affiliate product image fallback from the post body",
     );
-    return null;
   }
 
   if (options.forceRefresh) {
@@ -647,21 +841,35 @@ export async function fetchCoverImage(slug, queryOrContext, options = {}) {
   }
   console.log(`  stock APIs: ${providers.join(", ")}`);
 
-  const { pool, lastError } = await collectCandidatePool(slug, ctx, registry, options);
-
-  if (pool.length === 0) {
-    console.warn(`No viable candidates for ${slug}`);
-    if (lastError) console.warn(lastError.message);
-    return null;
+  // Circular provider fallback: Unsplash → Pexels → Pixabay. Move to the next
+  // provider when one errors, returns nothing, or only offers off-topic photos.
+  let winner = null;
+  let lastError = null;
+  for (const provider of providers) {
+    const { pool, lastError: providerError } = await collectCandidatePool(
+      slug,
+      ctx,
+      registry,
+      { ...options, onlyProvider: provider },
+    );
+    if (providerError) lastError = providerError;
+    if (pool.length === 0) {
+      console.warn(`Provider ${provider}: no viable candidates for ${slug} — trying next provider`);
+      continue;
+    }
+    console.log(`  text-ranked pool (${provider}): ${pool.length} unused candidate(s)`);
+    winner = await pickWinnerFromPool(pool, ctx, registry, slug, options);
+    if (winner) break;
+    console.warn(
+      `Provider ${provider}: no topic-matched image for ${slug} — trying next provider`,
+    );
   }
-
-  console.log(`  text-ranked pool: ${pool.length} unused candidate(s)`);
-
-  const winner = await pickWinnerFromPool(pool, ctx, registry, slug, options);
 
   if (!winner) {
     console.warn(`No stock API image met the relevance bar for ${slug}`);
     if (lastError) console.warn(lastError.message);
+    const affiliate = await fetchAffiliateBodyCover(slug, ctx, options);
+    if (affiliate) return affiliate;
     return null;
   }
 
@@ -768,14 +976,57 @@ export async function fetchAdditionalImages(slug, queryOrContext, options = {}) 
     return [];
   }
 
-  const { pool } = await collectCandidatePool(slug, ctx, registry, {
-    ...options,
-    skipCurated: options.skipCurated ?? true,
-  });
+  let pool = [];
+  for (const provider of providers) {
+    const { pool: providerPool } = await collectCandidatePool(slug, ctx, registry, {
+      ...options,
+      skipCurated: options.skipCurated ?? true,
+      onlyProvider: provider,
+    });
+    pool = providerPool;
+    if (pool.length > 0) break;
+  }
 
   if (pool.length === 0) {
-    console.warn(`No body-image candidates for ${slug}`);
-    return [];
+    console.warn(`No body-image candidates for ${slug} — trying affiliate product shots`);
+    const affiliateImages = readAffiliateProductImagesForSlug(slug, rootDir);
+    const fallbackResults = [];
+    for (const candidate of affiliateImages.slice(0, count)) {
+      try {
+        const filename = buildBodyFilename(ctx, fallbackResults.length + 1);
+        const downloaded = await downloadToSlug(slug, candidate.url, filename, rootDir);
+        const assetId = downloaded.hash.slice(0, 12);
+        registerUsedImage(registry, {
+          slug,
+          url: candidate.url,
+          assetKey: assetKey(candidate.provider, assetId),
+          hash: downloaded.hash,
+          contentHash: hashImageContent(downloaded.buffer),
+          provider: candidate.provider,
+        });
+        saveImageRegistry(registry);
+        const altKo =
+          /[\uAC00-\uD7A3]/.test(candidate.alt) && candidate.alt.replace(/\s+/g, "").length >= 8
+            ? candidate.alt.slice(0, 180)
+            : localeAlts.ko;
+        fallbackResults.push({
+          path: downloaded.relativePath,
+          credit: candidate.credit,
+          provider: candidate.provider,
+          assetId,
+          sourceUrl: candidate.url,
+          searchQuery: "affiliate-body-fallback",
+          providerAlt: candidate.alt,
+          relevanceText: candidate.alt,
+          altEn: localeAlts.en,
+          altKo,
+          alt: { en: localeAlts.en, ko: altKo },
+        });
+      } catch (error) {
+        console.warn(`Affiliate body image fallback failed for ${slug}: ${error.message}`);
+      }
+    }
+    return fallbackResults;
   }
 
   const results = [];

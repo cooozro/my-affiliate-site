@@ -16,10 +16,10 @@ contentProfile: checklist
 topicId: bidets
 draft: false
 noindex: false
-coverImage: /images/posts/2026-bidets-checklist/modern-bathroom-toilet-seat-cover.jpg
-coverImageAlt: modern bathroom with a toilet seat cover
-coverImageAltKo: 현대적인 욕실의 변기 시트 커버
-coverImageCredit: Photo by Curology / Unsplash
+coverImage: '/images/posts/2026-bidets-checklist/homeplanet-ipx5-bidet-cover.jpg'
+coverImageAlt: 'Homeplanet No-filter IPX5 touch bidet official product photo for the bidet buying checklist'
+coverImageAltKo: '홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 imageSearchKeywords:
   - bidet
   - toilet seat
@@ -28,6 +28,8 @@ updatedAt: '2026-12-20T12:22:41.181Z'
 liveData: false
 automationBuffer: true
 publishedAt: '2026-07-10T05:25:29.985Z'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_27o9SqVbWa7cQ20D6JGCx6sQgmV6356x7ko0zE197BJGqrlI77d9XEEHsvwm0-g_naJivWFDrVUqSKq7HYSSTHYb8EfM9eolIqJYoYt3mIeqoITYZwZKTjgnbdt2iTveReTmXOXEkiOnZUUjqumHEejQ6qxBNRDAO0K7prdJoBnm9xThMXjGn49PBLMcnc1q9LlLETAPFOvhNgSOYdbQSPkMtkQbvV6VspCDVScdcD09bwkkv0qBzQVef5mlZD_P3EZDNTaUWkEnZuwRny3nQicI2I32fSR0sUfwq6P4ieNTOzh3h3CBmw1_yzOUvAePpsCxCAoE6E5rb8s0s4SC6SfFFYQw2gx_uuyHEWcx_Kop3Wi2__KOecp2JvaozousUKjkl78OC5sbbIRIPLoA3cmTiw0Qwzc0OMeV19K3gVWIIc-_VO5XkRJqpCLU5iv6GGYVX6WoojNFrhmN24U9m_4TZoh6MyxOA8kW3kKunqrw0DzAtKLbv1LoRvukiPof5Onwk='
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The checks and comparison criteria are toilet fit, water supply connection, IP rating, drying and heated-seat power, controls and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 

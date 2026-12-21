@@ -17,14 +17,11 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: >-
-  /images/posts/2026-window-ac-lg-lw1217ersm-review/window-air-conditioner-apartment-product-lg-wind-cover.jpg
-coverImageAlt: >-
-  LG LW1217ERSM product cut for editorial deep-dive review (stock photo
-  illustration) — window air conditioner in a summer bedroom
-coverImageAltKo: LG LG LW1217ERSM 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — 여름 침실의 창문형 에어컨
-coverImageCredit: Photo by Victor  de Dompablo / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-whisen-window-air-conditioner-cover.jpg'
+coverImageAlt: 'LG Whisen Objet Collection Edge window air conditioner official product photo for the LG LW1217ERSM review'
+coverImageAltKo: 'LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 공식 상품 이미지 — LG LW1217ERSM 창문형 에어컨 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: lg-lw1217ersm
 modelPickBrand: LG
 modelPickName: LW1217ERSM
@@ -32,6 +29,7 @@ pressKitGallery: 'https://www.lgnewsroom.com/'
 updatedAt: '2026-12-20T12:22:57.219Z'
 publishedAt: '2026-08-19T10:07:51.424Z'
 automationBuffer: true
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA='
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on coverage, installation conditions, noise, and price — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
@@ -41,7 +39,7 @@ The LG LW1217ERSM is a **12,000 BTU window air conditioner** sold in the North A
 
 One thing to flag first: searching Coupang for `LG LW1217ERSM` on 20 December 2026 returns only compatible filters, not the unit itself. The model is a **115V North American product** rather than a domestically distributed Korean model. Running it in Korea requires a 115V transformer and checking window-frame fit, so this article also presents four Coupang window units that install and receive service in Korea as-is.
 
-![Apartment exterior wall with rows of LG LW1217ERSM-class window air conditioners (staged image)](/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-lw1217ersm-window-ac-exterior-detail-1.jpg)
+![Samsung Bespoke WindFree WindowFit air conditioner official product photo — window AC comparison detail](/images/posts/2026-window-ac-lg-lw1217ersm-review/window-ac-samsung-bespoke-detail-1.jpg)
 
 ## LG LW1217ERSM specs at a glance
 
@@ -65,7 +63,7 @@ The LW1217ERSM rests on the window sill and seals the sides with accordion panel
 
 The digital panel is readable from across the room, and the remote controls mode, fan speed, and temperature. The front-loading washable mesh filter is easy to maintain for nightly summer use or pet homes. The model is known to have no built-in Wi-Fi or app control, so smartphone scheduling or voice-assistant integration requires a different unit or an AC-rated smart plug.
 
-![Apartment building exterior with window air conditioners like the LG LW1217ERSM (staged image)](/images/posts/2026-window-ac-lg-lw1217ersm-review/lg-lw1217ersm-window-ac-building-detail-2.jpg)
+![Winix 19.1 sqm inverter window air conditioner official product photo — window AC comparison detail](/images/posts/2026-window-ac-lg-lw1217ersm-review/window-ac-winix-detail-2.jpg)
 
 ## Core performance: how far does 12,000 BTU reach?
 

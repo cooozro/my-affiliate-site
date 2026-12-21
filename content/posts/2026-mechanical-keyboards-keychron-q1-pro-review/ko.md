@@ -16,17 +16,18 @@ topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-product-photo-keychron-q1-pro-me-cover.jpg
-coverImageAlt: Keychron 키크론 Q1 Pro 기계식 키보드 제품 컷 (스톡 일러스트 사진) — 편집부 딥다이브 리뷰
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by RobbyFo / Pixabay'
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-official-cover.jpg'
+coverImageAlt: 'Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: 'keychron-q1-pro'
 modelPickBrand: 'Keychron'
 modelPickName: 'Q1 Pro'
 pressKitGallery: 'https://www.google.com/search?q=Keychron%20Q1%20Pro%20press%20kit'
 publishedAt: '2026-09-09T00:57:59.835Z'
 automationBuffer: true
-coverImageAltKo: Keychron 키크론 Q1 Pro 기계식 키보드 제품 컷 (스톡 일러스트 사진) — 편집부 딥다이브 리뷰
+coverImageAltKo: 'Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Op_dckNXdf4MP-92OlEguVyqUuGd6woa50zQx8O7eXZ1pH8oD0-n7EeQvspWpus2eYjbG75IJQKc-QQQgY1zdiShRLYEtktZEPkZvZ78O9NEfI8rLDKqcoipgG_sG4WbJqXgfRqmOmS0ZS0jdmUWOgThnXXmojfYEHreiAM1pLRB_AiuGJlnDmjfwvBA7bEBAClvwRkviIUsjVIeYBOfvXtIZ1UdPJpc7q_o5e03aDM4Kalddd-Qz5yvY1jtC79ZDM0Nwe6G9rCt4EB_p2d8kpHK4LLp5JsQKCQCjwoVVa56Ux2xqo1n3bnPsxRjsbXoYvZUZk08etkypt-hQTyTk5iIn6p9K24dxrWwU_Og8UzKLA8TUMYVSh7LvJM8K-T10vyvFsPJX6CW37x12QVdPIWrTZfyghxVE5ijAHQ6gQMwnQCgcQ0uQH8azuZ6YsV4ZETQL93w0doWlC-MlsyCCwri2BHU9-WtIk2Rd_94_frWFVn2tCcr4cupc2YyTRFnMvnisanCQOEMf-t2Pm8xkoXipm7vFJQfdV9SpQDLJDQ-Py3i'
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 가스켓 마운트, 무선 연결, QMK/VIA, 빌드 품질과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
@@ -37,7 +38,7 @@ coverImageAltKo: Keychron 키크론 Q1 Pro 기계식 키보드 제품 컷 (스�
 
 ## 키크론 Q1 Pro가 다시 주목받는 이유
 
-![Keychron 키크론 Q1 Pro 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진 — 실제 제품 실사진이 아님)](/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-keyboard-detail-1.jpg)
+![Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 상세 컷](/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-keyboard-detail-1.jpg)
 
 Q1 Pro는 **"조립 없이 쓰는 프리빌트 커스텀"**을 대표하는 모델입니다. 알루미늄 하우징, 가스켓 마운트, 핫스왑 소켓, 더블샷 OSA PBT 키캡, 우측 상단 노브를 한 제품에 담았고, 유선과 무선(블루투스·2.4GHz)을 모두 지원합니다. 75% 배열이라 방향키와 펑션 키는 있지만 넘버패드는 없습니다. 스프레드시트 입력이 많은 사무실이라면 별도 넘버패드가 필요할 수 있습니다.
 

@@ -16,16 +16,16 @@ topicId: meta-window-ac
 topicCluster: air-conditioning
 writingProvider: deepseek
 liveData: false
-coverImage: >-
-  /images/posts/2026-window-wall-ac-checklist/window-air-conditioner-unit-window-air-condition-cover.jpg
-coverImageAlt: 여름 침실의 창문형 에어컨
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by FOX ^.ᆽ.^= ∫ / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-window-wall-ac-checklist/samsung-bespoke-windowfit-ac-cover.jpg'
+coverImageAlt: '삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 updatedAt: '2026-12-20T14:00:00.000Z'
 publishedAt: '2026-08-28T06:53:41.458Z'
 noindex: false
 automationBuffer: true
-coverImageAltKo: 여름 침실의 창문형 에어컨
+coverImageAltKo: '삼성 BESPOKE 무풍 윈도우핏 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 대표 사진'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw'
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 적용 면적, 설치 방식, 냉방 효율·전기, 설치비입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
@@ -35,7 +35,7 @@ coverImageAltKo: 여름 침실의 창문형 에어컨
 
 아래 7단계는 창문형 에어컨과 벽걸이 에어컨을 결정하기 전에 확인할 순서입니다. 그리고 2026년 12월 20일 쿠팡에서 조회한 창문형 3종(LG 휘센 오브제컬렉션 엣지 16.5㎡, 삼성 BESPOKE 무풍 윈도우핏 19.2㎡, 쿠쿠 인스퓨어 19.3㎡)과 벽걸이 2종(LG 휘센 벽걸이 6평, 캐리어 인버터 6평), 같은 날 알리익스프레스에서 조회한 창문 키트·배기 부품 4종을 함께 담았습니다.
 
-![여름 침실 창문에 설치된 창문형 에어컨 예시](/images/posts/2026-window-wall-ac-checklist/window-air-conditioner-unit-window-air-condition-cover.jpg)
+![LG전자 인버터 벽걸이 에어컨 공식 상품 이미지 — 창문형·벽걸이 에어컨 체크리스트 상세 컷](/images/posts/2026-window-wall-ac-checklist/wall-mounted-air-conditioner-detail-1.jpg)
 
 ## 구매 전 7단계 체크리스트
 

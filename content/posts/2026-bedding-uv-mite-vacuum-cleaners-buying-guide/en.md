@@ -22,16 +22,12 @@ topicId: bedding-vacuums
 topicCluster: home-cleaning
 writingProvider: picklebunny
 liveData: false
-coverImage: >-
-  /images/posts/2026-bedding-uv-mite-vacuum-cleaners-buying-guide/sunlit-white-bedding-linen-cover.jpg
-coverImageAlt: >-
-  A bedding vacuum ready for sunlit white linen bedding crumpled on a bed in a
-  quiet bedroom
-coverImageAltKo: 침구 청소기로 관리할 햇살 드는 조용한 침실 침대 위 구겨진 흰 린넨 침구
-coverImageCredit: Photo by cottonbro studio / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '4045542'
-coverImageSourceUrl: 'https://www.pexels.com/photo/bed-bedroom-morning-home-4045542/'
+coverImage: '/images/posts/2026-bedding-uv-mite-vacuum-cleaners-buying-guide/panasonic-uv-bedding-vacuum-cover.jpg'
+coverImageAlt: 'Panasonic UV sanitizing bedding vacuum MC-DC10W official product photo for the bedding vacuum buying guide'
+coverImageAltKo: '파나소닉 UV 살균 침구 청소기 MC-DC10W 공식 상품 이미지 — 침구 청소기 구매 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/JKY7qW-5PX7UQg-4JLE9J8PeNt0_UnmJqc1wwvTA-NcQNwmevAOLVJoKkfLUD8Mf1AZ3FSl4pNhsxzUNzdm74u6tWYZAEL0ORv0qEWnMgvtEuSv35fo0-_QGqAqFYg8rSMLoU1dfWt9-p5ZB9KYfzDE2jowD_j13IKADGV4Fzl-uu3n0vc9nIzZTR6y1Ke-jtRK7Un7i4tSmFLC_GzDI2mHRpX3WV7c6Ac3iQ8u7hE5fnhSOFLgIiLuqiWbfaHbTTsk9YIMVz8dTeElcEWDcZ4TvM_N8rfR4Z236kXOwYDJFCmByfo15fAFSr-jLfONAcb3cDYdWFlNUq7AE-EiygJYEr5OR88pQ7cR1plqlp6kVCUFW3HIUUunwO2JXcYmGd6-o_ojv0xNPdPk4hq8ZgJNZHuMyV9oJzRSekVXhWxGulOGpJ5pDwJeum4J6OXf_LmPk5CtbeiA4i7HrHqikp_l6x1NIH0unx0F9AaA-lZcnqBPfqTTSo0Dg3vTSXz-RqrtZEg9cnd7K8PdO5JeUHe9ERb1j7Vc='
 updatedAt: '2026-12-20T21:22:38.000Z'
 publishedAt: '2026-12-20T12:22:39.827Z'
 ---

@@ -14,24 +14,21 @@ contentProfile: buying-guide
 draft: false
 noindex: false
 liveData: false
-coverImage: >-
-  /images/posts/2026-budget-power-banks-guide/portable-power-bank-usb-c-power-bank-cover.jpg
-coverImageAlt: portable power bank on a travel desk
-coverImageCredit: Photo by ready made / Pexels
+coverImage: '/images/posts/2026-budget-power-banks-guide/pantone-pd-power-bank-cover.jpg'
+coverImageAlt: 'Pantone PD 22.5W power bank with built-in cable, 10,000mAh, official product photo for the carry-on power bank guide'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 updatedAt: '2026-12-20T12:22:41.207Z'
 topicId: meta-power-banks
 topicCluster: power
 automationBuffer: true
 publishedAt: '2026-06-25T12:06:58.000Z'
-coverImageProvider: pexels
-coverImageAssetId: 3921707
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/3921707/pexels-photo-3921707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/VJ7afgWE9j0pEryXVHCKPTAGboZK7nVdemQgpQm-9m6WXYYMkB3MGGsQn2C-lJMaBTsTt7n34skvSARRCyopUEDMEPx8CufMU_oi8QE8GwMr-5fLFBbDeH2_yvkCHZuxQVBdIxOgkzS7P5IrjUzytiOA22IX4Q11jb0pigu496Qbvi0reuiLtiMVpYWPEG71nRmKmIa4GY5l2zUYWUVbIM4CpXfO6IhM92abbOx9MeCvruq59rRwuMvPDVgxWgeEhbNqM2RBHH3DiF-2OVQMfPrTc60TnIYQCvKRlTIbrXYR3GMM2_ijUeLmpKQBGpQSzVt2OqESGblZB5R2EowJ0Zzf1oouLyqxKxawDUfIa2CaoY9a7qKTpBXQdSyO0vCkIF3WsjNvlKP0Rwj5yuHAoKn3_sJLsojHMqUsEITPDL7A_PQXLd2u6sF-BL4QsQEaenAAq941VfQPoKwqcwHORXCVWhy2vyVufeMWYuNc8AJMRVQitn8oE46I-HNQzQKC7vuOmOBK7zu3J2yOa56QI_xqn8oIhodoFYV3MDknfar5ow=='
 imageSearchKeywords:
   - portable power bank
   - USB-C power bank
   - phone charging battery pack
-coverImageAltKo: 책상 위의 보조배터리
+coverImageAltKo: '팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진'
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on capacity in watt-hours, USB-C PD output and port layout, included cables, and airline carry-on rules — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 

@@ -40,7 +40,7 @@ The Samsung T9 Portable SSD lists up to **2,000 MB/s sequential read and write**
 
 This review does not pretend to be a multi-day hands-on diary. It lays out the T9's strengths, limits and speed-by-port using **Samsung's published specs and Coupang listing data**. It compares five portable SSDs on Coupang on 20 December 2026 (T9 1TB, T7 Shield, SanDisk E61, Crucial X9 4TB and Samsung P9 USB4) with four AliExpress items the same day (ORICO 1TB, ORICO magnetic, Kodak X200 and an ORICO USB4 enclosure).
 
-![An external SSD used on a desk, like the Samsung T9 Portable SSD (illustrative image)](/images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-ssd-desk-detail-1.jpg)
+![Samsung T7 Shield portable external SSD official product photo — portable SSD comparison detail](/images/posts/2026-portable-ssd-samsung-t9-review/portable-ssd-samsung-t7-shield-detail-1.jpg)
 
 ## Samsung T9 Portable SSD public specs at a glance
 
@@ -69,7 +69,7 @@ This review does not pretend to be a multi-day hands-on diary. It lays out the T
 - **Priced at ₩390,000 for 1TB and ₩1,635,000 for 4TB**, above 10Gbps rivals such as SanDisk E61 (₩302,480) and Crucial X9 4TB (₩330,000).
 - **Sequential speed assumes USB 3.2 Gen 2x2**, and real feel depends on cable, port, file size and heat.
 
-![Illustrative size comparison image for Samsung T9 Portable SSD](/images/posts/2026-portable-ssd-samsung-t9-review/samsung-t9-ssd-size-detail-2.jpg)
+![SanDisk Extreme Portable E61 external SSD official product photo — portable SSD size comparison detail](/images/posts/2026-portable-ssd-samsung-t9-review/portable-ssd-sandisk-extreme-detail-2.jpg)
 
 ## Who should buy, who should skip
 

@@ -19,14 +19,11 @@ topicId: power-banks
 topicCluster: accessories
 writingProvider: picklebunny
 liveData: false
-coverImage: >-
-  /images/posts/2026-power-banks-anker-737-review/anker-737-powerbank-powercore-24k-product-photo--cover.jpg
-coverImageAlt: >-
-  Anker 737 Power Bank (PowerCore 24K) product-cut illustration for an editorial
-  review (stock photo, not the actual product)
-coverImageAltKo: 'Anker 737 파워뱅크(PowerCore 24K) 편집부 딥다이브용 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)'
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Egor Komarov / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-power-banks-anker-737-review/anker-737-powercore-24k-cover.jpg'
+coverImageAlt: 'Anker 737 PowerCore 24K power bank official product photo for the Anker 737 review'
+coverImageAltKo: 'Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: anker-737
 modelPickBrand: Anker
 modelPickName: 737 PowerBank (PowerCore 24K)
@@ -35,6 +32,7 @@ pressKitGallery: >-
 updatedAt: '2026-12-20T12:22:41.329Z'
 automationBuffer: true
 publishedAt: '2026-12-20T05:32:30.169Z'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/c1wrhsGAp23hz_Bdcx532pU5ZutVbMWukHYEU8bFzrkbZQ8tl0x3JYSOvxzYcbGqO0OwnbGksaTkBbh91pjKFhgMT_dp7VJUeIQoU8UOTCbGKnpzkqttcbTUwSSjum0rtcKSV_GWGZ22kbNtpXsXbQOHp5qllEjg0ek_Q_9orA6R3OOHCC0yNd9gHxkW-1vZeXl5avJgpUVg2UWVxbALoRsCZuFrzbPH60Q9kSF_MJLuL15OEnxs_926r0A8dKNhiSPvLuuxnZBsSSrX6QVOkw0hJvJYxSO0GE6oVUnYsTGoCoCyAzyVC8C1YxpkeIUFHEVCVt2EdeK0e1Rr5uT316wtyjzogUexKeLZeCaEDYG2nK2PFW3XSM5_ZxWMCrWtrG9fjs5Jx2ULDKTx1Y7KyE9solfrNr8KDRDsbJc4uaImZgbhRixmWhzEbAXNimXAygY8C-R4b3XAj-uOd9HP5mHqfc-IsNYqxyr6eVGgKopuIQBdapwEXup_OG94crIQfrKp_kY5TNTHP3lqt8DL9AMoQtUz8a2QdE-L73viH5mEIYc='
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product order and comparison criteria are based on published specs, flight rules, and independent test data — not on commission rates.
 

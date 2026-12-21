@@ -26,14 +26,12 @@ imageSearchKeywords:
   - portable air cooler
   - summer apartment cooling
   - water cooler fan
-coverImage: >-
-  /images/posts/2026-evaporative-coolers-buying-guide/evaporative-cooler-cover.jpg
-coverImageAlt: Two people carrying cardboard moving boxes in a bright room — evaporative cooler buying guide cover
-coverImageAltKo: 흰 벽 앞에서 종이 상자를 옮기는 사람들 — 냉풍기 구매 가이드 대표 이미지
-coverImageCredit: Photo by Kindel Media / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '4506270'
-coverImageSourceUrl: 'https://images.pexels.com/photos/4506270/pexels-photo-4506270.jpeg'
+coverImage: '/images/posts/2026-evaporative-coolers-buying-guide/arkin-mini-evaporative-cooler-cover.jpg'
+coverImageAlt: 'Arkin mini evaporative cooler official product photo for the evaporative cooler buying guide'
+coverImageAltKo: '아르킨 미니 냉풍기 공식 상품 이미지 — 냉풍기·기화식 쿨러 구매 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/whlkPrvcDlUpqSvBwpDhplS87c41gMI05dnayUGXvbZ6UB6wfsV5ZpFNOzRA4C2_WPhXx1VBJVinGO9lwJK8T_TvrBjHoEdZsaaTfGHow9nevGLTObiqw7-T-QpIgpcQxDVhHvhY5WoL9Zz0EjhYMPyt4fvMQigsC6fmF7IkKT9ngdihgRa14Hnebu6vYQhdXcexlzSLGZcLge918hqsCTHgl4Ebv4l7VhCF4U-OTTZrSf4VDTh4b02soT9Fn1GGe9WgFL76dwua6A64YAJiBeBnk35R1W7XOa7eVH8Vz6pBEaSjPas853kp1uwt5OEcbG_ZWKc6f6UsJCqVeFELO5Y_z6cyHm8W8ip2IZvDBglkRZZhuslnWx8DvR79XuPu1gaQcceOYb-J_XwMMVGStT4QMGIgJ_s-BBuUB_7BYEFGg3BKWo9xpOACNoFkxQhZF25bCtl74JPIE4b6AXNtm-GtXKTuZcbxTKZaEPPXCpBiT2NVYCuEqM6X_LtfNPhw2vNU_fqmzHoZtgZ3Z4tWK9ZIuXpskZS7RpProUrNu3tw'
 updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-07-23T06:46:19.243Z'
 automationBuffer: true

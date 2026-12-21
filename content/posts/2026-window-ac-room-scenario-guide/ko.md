@@ -21,15 +21,12 @@ imageSearchKeywords:
   - apartment cooling
   - wall air conditioner
 updatedAt: '2026-12-20T12:22:57.455Z'
-coverImage: >-
-  /images/posts/2026-window-ac-room-scenario-guide/window-air-conditioner-apartment-cooling-cover.jpg
-coverImageAlt: 원룸의 창문형 에어컨
-coverImageAltKo: 원룸의 창문형 에어컨
-coverImageCredit: Photo by Sueda Dilli / Pexels
-coverImageProvider: pexels
-coverImageAssetId: 37189731
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/37189731/pexels-photo-37189731.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImage: '/images/posts/2026-window-ac-room-scenario-guide/cuore-window-air-conditioner-cover.jpg'
+coverImageAlt: '쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진'
+coverImageAltKo: '쿠오레 실외기 없는 창문형 에어컨 CWA-63E 공식 상품 이미지 — 방별 창문형 에어컨 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/oCTOMLCR9dssuwgBoErfnWkIPbL2SBenAJeW9fOBwXG6FjUroEXZTvdc1TISi7pug8egfPbpkgF1LNvRRy5OMwwc0KZaUxMCMg1k1N2ujLfh4FJrHkSIF6qiqZR70GVtGoKDkctSK_NJgYFhQZ9B20K43C-81jA2pl02R14wBZ2-H7G35Wyg-EjKv8Y_BBTZWstUMEFnZ_jfhiUTDOfQIHWqI7pbdI5WSKZHVSIFX0dls9S5gh77sNaAjdSf-7sP7oiHTXsFuABB-G-8SUWs7NR-RAkn4qW4qMQBpD50EYY0GieW4c9u2UuZawihvtWgBgufJnKNfh-_Wdf4ETRCTz7fLLBcEMMfPMWjUKgq-1yUhD8oTwxuq_Uwc4Y50raX7dRLrDZ9yR4a7LGojZEQ1mHBmLNOgRJUkSXo7LKW1vYjpW7CLSA6OqcmcVO-lu3YOep5T9-N0phh68agt9EpIMpI5v_SR-DsgTBxJYutsdwy0Vu8nOVZ7krsqupU_fksVQ2gvAVb2jhVQ59MIlpnSfDmpgsVHDfxeH78VoCotEQ='
 topicCluster: air-conditioning
 automationBuffer: true
 publishedAt: '2026-07-14T07:23:04.352Z'

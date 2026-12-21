@@ -16,17 +16,18 @@ topicCluster: accessories
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-4-dock-product-photo-ca-cover.jpg
-coverImageAlt: 'CalDigit TS4 Thunderbolt 4 dock for laptop — editorial product photo'
-coverImageAltKo: 노트북용 CalDigit TS4 Thunderbolt 4 독 제품 사진
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by viarami / Pixabay'
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-dock-official-cover.jpg'
+coverImageAlt: 'CalDigit TS4 Thunderbolt 4 docking station official product photo for the CalDigit TS4 review'
+coverImageAltKo: 'CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: 'caldigit-ts4'
 modelPickBrand: 'CalDigit'
 modelPickName: 'TS4 Thunderbolt 4 Dock'
 pressKitGallery: 'https://www.google.com/search?q=CalDigit%20TS4%20Thunderbolt%204%20Dock%20press%20kit'
 publishedAt: '2026-09-08T17:53:58.171Z'
 automationBuffer: true
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV'
 ---
 
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on port mix, host power, Ethernet and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
@@ -37,7 +38,7 @@ If your laptop has Thunderbolt 4 or USB4 and you are tired of plugging and unplu
 
 ## Who this review is for
 
-![CalDigit TS4 editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-dock-detail-1.jpg)
+![Artmu U4D110 Thunderbolt 4 dock official product photo — Thunderbolt 4 docking station comparison detail](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-dock-detail-1.jpg)
 
 This is for someone who sits at one desk most of the day and leaves an external monitor, webcam, microphone and external SSD plugged in, wanting to **connect the laptop with a single cable**. For someone who travels daily and needs the lightest hub, the TS4 is overkill. Many people do fine with an inexpensive USB-C hub, so ask first whether 18 ports are genuinely needed.
 

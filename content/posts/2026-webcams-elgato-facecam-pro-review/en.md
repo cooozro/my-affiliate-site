@@ -19,20 +19,18 @@ topicCluster: peripherals
 writingProvider: picklebunny
 createdAt: '2026-09-09T01:05:37.399Z'
 liveData: false
-coverImage: >-
-  /images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-product-photo-elgato-facecam--cover.jpg
-coverImageAlt: >-
-  Elgato Facecam Pro webcam product cut for an editorial review (stock photo
-  illustration, not the actual product) — 4K streaming camera
-coverImageAltKo: 'Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 제품 컷 (스톡 사진, 실제 제품 사진 아님)'
-coverImageCredit: Photo by cuncon / Pixabay
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-4k-webcam-cover.jpg'
+coverImageAlt: 'Elgato Facecam 4K webcam official product photo for the Elgato Facecam Pro review'
+coverImageAltKo: '엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
 updatedAt: '2026-12-21T07:20:15.368Z'
 automationBuffer: true
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA=='
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for 4K and 1080p webcam alternatives. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. On 20 December 2026 the AliExpress Affiliate API did not return the Elgato Facecam Pro, the Facecam 4K, or the Logitech Brio 4K themselves — searches returned only mounts, cases and unrelated accessories — so this guide links the verified webcams that were actually listed and does not invent listings for the Elgato or Logitech models. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, manufacturer documents, and independent reviews — not on commission rates.
 
@@ -67,9 +65,9 @@ Two details in older write-ups need correcting before we go further. First, the 
 
 The figures above cross-check Elgato's product page, the Elgato Help Centre technical specifications (updated 22 May 2026), Elgato's Facecam 4K comparison table, and Korean retailer listings read on 20 December 2026. As of that date there is effectively no new stock in Korea, and buying a new unit at list price on a major marketplace such as Coupang is difficult.
 
-![Staged category example image: a 4K webcam mounted on a desk setup (not a photo of the actual product)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-webcam-desk-detail-2.jpg)
+![Logitech Brio 4K webcam official product photo — webcam comparison detail](/images/posts/2026-webcams-elgato-facecam-pro-review/webcam-logitech-brio-4k-detail-2.jpg)
 
-*Staged category example image (not a photo of the actual product). Photo by cuncon / Pixabay*
+*Official product image via Coupang Partners API*
 
 ## Design and mounting: a 240 g slab with a 1/4-inch thread
 
@@ -77,9 +75,9 @@ The Facecam Pro is not a 65 g webcam you clip on and forget. The body weighs abo
 
 Two omissions stand out: there is no built-in microphone and no physical privacy shutter in the box. To cover the lens you have to turn video off in Camera Hub, unplug the cable, or buy a separate cap. Streamers who already own a dedicated microphone and desk lighting will not mind; anyone trying to finish a meeting with just a laptop will be buying extra gear.
 
-![Staged category example image: a creator desk with lighting and a camera mount (not a photo of the actual product)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-creator-desk-detail-1.jpg)
+![AOC AC410 4K 60fps webcam official product photo — creator webcam detail](/images/posts/2026-webcams-elgato-facecam-pro-review/webcam-aoc-ac410-detail-1.jpg)
 
-*Staged category example image (not a photo of the actual product). Photo by FlanellKamerasFilm / Pixabay*
+*Official product image via Coupang Partners API*
 
 Elgato Camera Hub is arguably half the product. It gives manual control over exposure, shutter speed, ISO and white balance, plus average, center-weighted and spot exposure metering and selectable autofocus metering areas. Digital pan, tilt and zoom (ePTZ) and background blur live in the same app. Settings are stored in the camera's built-in memory, so you can move the camera from a work laptop by day to a desktop by night without losing the white balance or crop. One caveat: background blur on Windows requires an NVIDIA RTX 20-series GPU or better.
 

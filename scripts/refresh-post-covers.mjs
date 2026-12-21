@@ -156,10 +156,9 @@ async function refreshSlug(slug, { includePublished }) {
 async function main() {
   loadEnvLocal();
   if (availableImageProviders().length === 0) {
-    console.error(
-      "Set PEXELS_API_KEY, PIXABAY_API_KEY, and/or UNSPLASH_ACCESS_KEY in .env.local",
+    console.warn(
+      "No stock image API keys set — falling back to official Coupang / AliExpress product images in each post body.",
     );
-    process.exit(1);
   }
 
   const { slugs, includePublished } = parseArgs(process.argv.slice(2));

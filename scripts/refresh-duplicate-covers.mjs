@@ -17,7 +17,7 @@ import {
   saveImageRegistry,
   syncImageRegistryFromPosts,
 } from "./lib/used-images.mjs";
-import { ensureImageApiEnv, printImageApiKeyHelp } from "./lib/image-api-env.mjs";
+import { ensureImageApiEnv } from "./lib/image-api-env.mjs";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 
@@ -127,8 +127,9 @@ async function refreshSlug(slug) {
 async function main() {
   ensureImageApiEnv();
   if (availableImageProviders().length === 0) {
-    printImageApiKeyHelp();
-    process.exit(1);
+    console.warn(
+      "No stock image API keys set — falling back to official Coupang / AliExpress product images in each post body.",
+    );
   }
 
   syncImageRegistryFromPosts();

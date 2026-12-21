@@ -16,12 +16,13 @@ topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-webcams-remote-work-head-to-head/webcam-home-office-setup-cover.jpg
-coverImageAlt: 스마트폰 무선 제어 그래픽과 홈 카메라 화면 — 화상 회의용 웹캠 비교 대표 이미지
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by geralt / Pixabay'
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-webcams-remote-work-head-to-head/logitech-brio-100-webcam-cover.jpg'
+coverImageAlt: '로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 publishedAt: '2026-09-05T01:20:47.504Z'
-coverImageAltKo: 스마트폰 무선 제어 그래픽과 홈 카메라 화면 — 화상 회의용 웹캠 비교 대표 이미지
+coverImageAltKo: '로지텍 BRIO 100 웹캠 공식 상품 이미지 — 화상 회의용 웹캠 5종 비교 대표 사진'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/cJAX4k6gUwANMX5NcNZBUKYbnGQe3WbTeKTV--0bbc5OIFj1SFSrS2HsCVbTyblOeyNtTG5W52JyB42oU552Uil5d1cxyCCiICB0mRbwptFOUXNKF9g69M2z5yJFD1_-TyN5LeGHRqclluR7vEaKeQO5faqEIbMUw7-WtUfLxmIGpuCKdFSK5J4joXQMCHXljiXvdubki6SR4A_kkeO64JRzvSZ30BCqhZrgSZBiHKiG0WJ3sa7QUXqb75l9pHd0PsoPAQm-SM4L0rcBJCUPgTSeH3hdqbZGLTyRW1QPbQYliO_J4lq79DUtmqw39Ao3HUbqAwpWrOa_f1iXSttk9kinPQfH91_AkYOf0wHb-bogaRaRapj6Ad7jBZp_PBcNpPmtouXsNulzNzfb1PuM940mAE2AZjwLuPFKWlRfH5MOoyveBmqlZwMDCFrHnJw6tfkwvRtolG9mVFNQnZD3GGYf9Q-27NpYWYzpXXZLgpkK9INxS7f0hebMnTr7C95-1Lyv76dHyRBmJA49aIfYU4o7pQ=='
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 해상도, 오토포커스, 마이크, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.

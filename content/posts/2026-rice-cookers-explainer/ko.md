@@ -16,19 +16,16 @@ writingMode: stable
 draft: false
 noindex: false
 liveData: false
-coverImage: >-
-  /images/posts/2026-rice-cookers-explainer/electric-rice-cooker-kitchen-cover.jpg
-coverImageAlt: 흰색 가구와 스테인리스 오븐이 있는 현대적인 주방 — 전기밥솥 리뷰 대표 이미지
-coverImageCredit: Photo by Curtis Adams / Pexels
+coverImage: '/images/posts/2026-rice-cookers-explainer/zeben-digital-rice-cooker-cover.jpg'
+coverImageAlt: '제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 imageSearchKeywords:
   - electric rice cooker
   - kitchen
   - home appliances
-coverImageAltKo: 흰색 가구와 스테인리스 오븐이 있는 현대적인 주방 — 전기밥솥 리뷰 대표 이미지
-coverImageProvider: pexels
-coverImageAssetId: 4682110
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/4682110/pexels-photo-4682110.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImageAltKo: '제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이미지 — 전기밥솥 퍼지 로직 가이드 대표 사진'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ENJMrgcK0COHgz1qEFhW8Z73bql6hL75PmgRcD4pYtKDDTlZ_QBSbjPbsWMDtNq7Bx_XAU_7Ax2SLxVAIdMbr7E-0PKiLrGxSFt6EcFtW7_n8SK8FkC28Jwr3oeuSkoSA4ZUS7gF6FktzQJo6PIrKdl4NToL8d-A_gYO5_yq2qYbBXYiJU_rWM_3xc-icZ_fxNY2CB0GbVI9LL8noKare4LaQROS0X5VQbLUerLlSaHwV_bp7OkNyunVnrmojU5dYOKEp4SyYERoXXzxHLXLiXGF9JB1lSheGTGVNaDP1WjQGu4PN8EwlNgn1TwN8MNhkEIJ5UvvcfPPiUqUFbMrjba7FpEN9EhBBN-SPJZHd6v6cC8Pc5Srz3ZtbrJyBjcOSE7kb0v4MTOxx09U_Vpsiwjzz_zBPk2PJONtcs_eiPpLRMHKZ7jwhA6Lxna6Lcs22VDP-GU63qJEr5mKOH3wKcxfwahVUYedNXmvWlv6AR87byp7UXs6LI2Ob6cdKLw='
 updatedAt: '2026-12-20T12:22:52.868Z'
 automationBuffer: true
 publishedAt: '2026-07-05T02:44:08.822Z'

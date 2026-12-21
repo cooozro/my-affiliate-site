@@ -18,15 +18,12 @@ topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: true
 updatedAt: '2026-12-20T12:22:41.436Z'
-coverImage: /images/posts/under-300-cross-category-best-value-2026/under-300-monitor-air-purifier-power-bank-cover.jpg
-coverImageAlt: >-
-  Home desk with budget monitor air purifier and power bank under 300 value
-  setup
-coverImageAltKo: 30만 원대 모니터·공기청정기·보조배터리가 놓인 책상 위 홈오피스
-coverImageProvider: pexels
-coverImageAssetId: 3184292
-coverImageSourceUrl: 'https://www.pexels.com/photo/3184292/'
-coverImageCredit: Pexels
+coverImage: '/images/posts/under-300-cross-category-best-value-2026/samsung-bluesky-3100-air-purifier-cover.jpg'
+coverImageAlt: 'Samsung Blue Sky 3100 air purifier official product photo for the under-300,000-won best value comparison'
+coverImageAltKo: '삼성전자 블루스카이 3100 공기청정기 공식 상품 이미지 — 30만 원 최고 가치 비교 대표 사진'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Xek2XuhTrE77z8YMXaJAB7IeWV-ukCkjwTl5RUNpXbJK6nLBxFlsAGzKbpgjuKkBYwJHHe0jcCtjfeqSgKM5_06Nht5siX7MLG-RX6OyF4fUvEHJFbhP-es6WR7U-wOuBIA_GUA8wkr-krSr__yJHaF75O0p5nxgcz_fTBCUu_2KqB_nMNp664fXjSEmsgSs-vkozYAD4SnPGgOjveiftmx8B3wSez2W1Tc2uxUgO5nI0ksqbe6TRb4slPmO9tDd-12hvnDxLnCrjc8epnTBc79Wcor4NcmYHqGINWXKgj7fhf2-TlOXpWGMwFnY4CeNCuMo676FCAIKFb7ZtDRmaKz0MNQCswaqNP3BiwUW8ZRIqi5U2pZ0bN8d2q9-a3JwHmldvgJz833xJzW-JR9PDUmHzZ3rQNicBKRb2yTWMNwmcONdLyWLhWkK9jpsLnw-0YmQ1XvDk7gjSaK-yG05w-atRW-Z9_MApYjxbXdDdRO9XDIXYfsN4kYaobPu-eBsXpcN8PV9F_GmWoY4_JKwEUjiIA=='
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 publishedAt: '2026-07-28T05:24:50.271Z'
 automationBuffer: false
 ---

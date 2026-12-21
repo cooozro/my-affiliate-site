@@ -16,17 +16,18 @@ topicCluster: peripherals
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-product-photo-keychron-q1-pro-me-cover.jpg
-coverImageAlt: Keychron Q1 Pro mechanical keyboard product cut for an editorial deep-dive review (stock photo illustration)
-coverImageAltKo: Keychron 키크론 Q1 Pro 기계식 키보드 제품 컷 (스톡 일러스트 사진) — 편집부 딥다이브 리뷰
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by RobbyFo / Pixabay'
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-official-cover.jpg'
+coverImageAlt: 'Keychron Q1 Pro QMK/VIA mechanical keyboard official product photo for the Keychron Q1 Pro review'
+coverImageAltKo: 'Keychron Q1 Pro QMK/VIA 기계식 키보드 공식 상품 이미지 — 키크론 Q1 Pro 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: 'keychron-q1-pro'
 modelPickBrand: 'Keychron'
 modelPickName: 'Q1 Pro'
 pressKitGallery: 'https://www.google.com/search?q=Keychron%20Q1%20Pro%20press%20kit'
 publishedAt: '2026-09-09T00:57:59.835Z'
 automationBuffer: true
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/Op_dckNXdf4MP-92OlEguVyqUuGd6woa50zQx8O7eXZ1pH8oD0-n7EeQvspWpus2eYjbG75IJQKc-QQQgY1zdiShRLYEtktZEPkZvZ78O9NEfI8rLDKqcoipgG_sG4WbJqXgfRqmOmS0ZS0jdmUWOgThnXXmojfYEHreiAM1pLRB_AiuGJlnDmjfwvBA7bEBAClvwRkviIUsjVIeYBOfvXtIZ1UdPJpc7q_o5e03aDM4Kalddd-Qz5yvY1jtC79ZDM0Nwe6G9rCt4EB_p2d8kpHK4LLp5JsQKCQCjwoVVa56Ux2xqo1n3bnPsxRjsbXoYvZUZk08etkypt-hQTyTk5iIn6p9K24dxrWwU_Og8UzKLA8TUMYVSh7LvJM8K-T10vyvFsPJX6CW37x12QVdPIWrTZfyghxVE5ijAHQ6gQMwnQCgcQ0uQH8azuZ6YsV4ZETQL93w0doWlC-MlsyCCwri2BHU9-WtIk2Rd_94_frWFVn2tCcr4cupc2YyTRFnMvnisanCQOEMf-t2Pm8xkoXipm7vFJQfdV9SpQDLJDQ-Py3i'
 ---
 
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on gasket mount, wireless connection, QMK/VIA, build quality and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
@@ -37,7 +38,7 @@ The **Keychron Q1 Pro** is not a new model, but it keeps coming up in 2026 compa
 
 ## Why the Keychron Q1 Pro keeps coming up
 
-![Keychron Q1 Pro editorial deep-dive product cut (stock photo illustration, not a photo of the actual product)](/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-keyboard-detail-1.jpg)
+![Keychron Q1 Pro QMK/VIA mechanical keyboard official product photo — detail shot](/images/posts/2026-mechanical-keyboards-keychron-q1-pro-review/keychron-q1-pro-keyboard-detail-1.jpg)
 
 The Q1 Pro represents a **"pre-built custom"**: an aluminium housing, gasket mount, hot-swap sockets, double-shot OSA PBT keycaps and a top-right knob in one board, with both wired and wireless (Bluetooth and 2.4GHz) support. Its 75% layout keeps arrows and function keys but has no number pad. If your office work is mostly spreadsheet entry, budget for a separate numpad.
 

@@ -11,12 +11,14 @@ tags:
   - methodology
   - tech reviews
   - buying guides
-coverImage: /images/posts/welcome/tech-review-methodology-cover.jpg
-coverImageAlt: A woman's silhouette overlaid with blue and red binary code and monitor graphics — tech product review methodology
-coverImageCredit: Photo by fauxels / Pexels
-coverImageAltKo: 파란 디지털 코드 화면과 겹쳐 보이는 여성의 실루엣 — 기술 리뷰 방법론 대표 이미지
+coverImage: '/images/posts/welcome/tech-review-methodology-desk-cover.jpg'
+coverImageAlt: 'Workspace desk with a laptop and checklist notebook — cover for the product review methodology page'
+coverImageCredit: 'Photo by Jakub Zerdzicki / Pexels'
+coverImageAltKo: '노트북과 체크리스트 노트가 놓인 작업 책상 — 제품 리뷰 방법론 대표 사진'
 publishedAt: '2026-07-06T05:14:06.874Z'
 updatedAt: '2026-07-06T06:40:00.000Z'
+coverImageProvider: 'pexels'
+coverImageSourceUrl: 'https://images.pexels.com/photos/33266805/pexels-photo-33266805.jpeg?auto=compress&cs=tinysrgb&w=1600'
 ---
 AI Pick & Report publishes in-depth guides for smartphones, audio gear, and consumer electronics. **This page is not a product review** — it is a quick look at how we choose topics, research specifications, and structure recommendations. If you skim this first, the rest of the site should feel easier to navigate.
 

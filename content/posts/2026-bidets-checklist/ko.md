@@ -14,10 +14,10 @@ contentProfile: checklist
 topicId: bidets
 draft: false
 noindex: false
-coverImage: /images/posts/2026-bidets-checklist/modern-bathroom-toilet-seat-cover.jpg
-coverImageAlt: 현대적인 욕실의 변기 시트 커버
-coverImageCredit: Photo by Curology / Unsplash
-coverImageAltKo: 현대적인 욕실의 변기 시트 커버
+coverImage: '/images/posts/2026-bidets-checklist/homeplanet-ipx5-bidet-cover.jpg'
+coverImageAlt: '홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageAltKo: '홈플래닛 No필터 IPX5 터치 비데 공식 상품 이미지 — 비데 구매 전 7가지 체크리스트 대표 사진'
 imageSearchKeywords:
   - bidet
   - toilet seat
@@ -26,6 +26,8 @@ updatedAt: '2026-12-20T12:22:41.183Z'
 liveData: false
 automationBuffer: true
 publishedAt: '2026-07-10T05:25:29.985Z'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/ryXyYALDin0r0tihr_27o9SqVbWa7cQ20D6JGCx6sQgmV6356x7ko0zE197BJGqrlI77d9XEEHsvwm0-g_naJivWFDrVUqSKq7HYSSTHYb8EfM9eolIqJYoYt3mIeqoITYZwZKTjgnbdt2iTveReTmXOXEkiOnZUUjqumHEejQ6qxBNRDAO0K7prdJoBnm9xThMXjGn49PBLMcnc1q9LlLETAPFOvhNgSOYdbQSPkMtkQbvV6VspCDVScdcD09bwkkv0qBzQVef5mlZD_P3EZDNTaUWkEnZuwRny3nQicI2I32fSR0sUfwq6P4ieNTOzh3h3CBmw1_yzOUvAePpsCxCAoE6E5rb8s0s4SC6SfFFYQw2gx_uuyHEWcx_Kop3Wi2__KOecp2JvaozousUKjkl78OC5sbbIRIPLoA3cmTiw0Qwzc0OMeV19K3gVWIIc-_VO5XkRJqpCLU5iv6GGYVX6WoojNFrhmN24U9m_4TZoh6MyxOA8kW3kKunqrw0DzAtKLbv1LoRvukiPof5Onwk='
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 체크 항목과 비교 기준은 수수료율이 아니라 변기 규격, 급수 연결, 방수 등급(IPX), 냉각·건조 기능, 조작 방식과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 

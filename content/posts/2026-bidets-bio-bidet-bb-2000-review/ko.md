@@ -16,16 +16,17 @@ topicCluster: home-appliances
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T15:30:00.000Z'
-coverImage: /images/posts/2026-bidets-bio-bidet-bb-2000-review/bio-bidet-bb-2000-bliss-product-photo-bio-bidet--cover.jpg
-coverImageAlt: 'Bio Bidet 바이오비데 BB-2000 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — Bio Bidet BB-2000 Bliss'
-coverImageCredit: '연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Andrea Piacquadio / Pexels'
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-bidets-bio-bidet-bb-2000-review/american-standard-aqua-bidet-cover.jpg'
+coverImageAlt: '아메리칸스탠다드 아쿠아 IPX7 방수 비데 공식 상품 이미지 — 바이오 비데 BB-2000 리뷰 대표 비교 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: 'bio-bidet-bb-2000'
 modelPickBrand: 'Bio Bidet'
 modelPickName: 'BB-2000 Bliss'
 pressKitGallery: 'https://www.google.com/search?q=Bio%20Bidet%20BB-2000%20Bliss%20press%20kit'
 publishedAt: '2026-09-03T05:55:59.447Z'
-coverImageAltKo: Bio Bidet 바이오비데 BB-2000 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진) — Bio Bidet BB-2000 Bliss
+coverImageAltKo: '아메리칸스탠다드 아쿠아 IPX7 방수 비데 공식 상품 이미지 — 바이오 비데 BB-2000 리뷰 대표 비교 사진'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/MCN7YVyRUANZ8gZzMOlVGR7ds1VbLydqQ9DEyNNgTfM5pAY3xgEHlT10kUJXsaVF-W4hNG4CPkaylozKHr263GwvtwAJh5iZ5zfFYUszTaZ_SdJXfzmTaygvWozHH75xh7nu25gJdAFLme58zy6HK7FZ6-1VbnnAZynfW_bpiaLF0obbX-BoEuMUMGmHXjRdlfkTR9MdoedHxeikQ0mR5mqZCuLOiEBZRKLZ3kloCVnWWdlTcdY3RBg_VnYOHSPYfcnDyiPc2Io7e-x2YhGhyJsCGEsYb8LHvXktALtusgAc5Bpkc5iEfddeFXdtTQB5N0MGd5sdI5U_E2ELy49g37c9a4uvmw9xhCeHk3H1y9BULxBAnTfiCVbLaskmKGRvdA5N8uWqKbcaaEIIM-K4RQ-nb2IR4Wa_M3EtogB5sgRlDSNuY9eGjdRLbrmG7LVsNC3jrkHn_mN8-rJEcghNRPMjrABnpcI7XhuNG8HTXnTXrleIbCFN-SL6sc6SLlxcpuBTiSGhLcDby267PSeRZr_RD434yL05'
 ---
 
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 방수 등급, 온열 변좌, 건조, 설치 조건과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
@@ -36,7 +37,7 @@ coverImageAltKo: Bio Bidet 바이오비데 BB-2000 편집부 딥다이브용 제
 
 ## 이 리뷰는 누구를 위한 것인가
 
-![바이오 비데 BB-2000 편집부 딥다이브용 제품 컷 (스톡 일러스트 사진 — 실제 제품 실사진이 아님)](/images/posts/2026-bidets-bio-bidet-bb-2000-review/bio-bidet-bb-2000-bidet-seat-detail-1.jpg)
+![블루밍 올터치 리모컨 방수비데 공식 상품 이미지 — 비데 비교 상세 컷](/images/posts/2026-bidets-bio-bidet-bb-2000-review/bidet-official-detail-1.jpg)
 
 따뜻한 변좌와 물 세척, 온풍 건조를 모두 원하고, 길쭉한(엘롱게이티드) 변기에 맞는 비데 시트를 찾는 분을 위한 글입니다. 리모컨 없이 측면 패널로 조작하는 방식을 선호하는지, 리모컨이 있어야 하는지도 함께 봐야 합니다. BB-2000 블리스는 미국 시장에서 판매되는 모델로 알려져 있어, 국내에서 쓰려면 전원(변압기)·보증·부품 조달 조건을 먼저 확인해야 합니다.
 

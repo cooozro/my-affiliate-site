@@ -18,7 +18,7 @@ import {
   pickImageProvider,
 } from "./lib/cover-image.mjs";
 import { buildCoverAlts, resolveImageContext } from "./lib/image-query.mjs";
-import { ensureImageApiEnv, printImageApiKeyHelp } from "./lib/image-api-env.mjs";
+import { ensureImageApiEnv } from "./lib/image-api-env.mjs";
 
 const ROOT = process.cwd();
 const POSTS_DIR = path.join(ROOT, "content", "posts");
@@ -81,8 +81,9 @@ async function main() {
   }
 
   if (availableImageProviders().length === 0) {
-    printImageApiKeyHelp();
-    process.exit(1);
+    console.warn(
+      "No stock image API keys set — will fall back to the post body's official Coupang / AliExpress product image.",
+    );
   }
 
   const enMeta = readPostMeta(slug, "en");

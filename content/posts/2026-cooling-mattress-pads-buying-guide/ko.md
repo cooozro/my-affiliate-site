@@ -22,15 +22,12 @@ imageSearchKeywords:
   - cooling mattress pad bed
   - bedroom summer bed
   - mattress topper bedroom
-coverImage: >-
-  /images/posts/2026-cooling-mattress-pads-buying-guide/cooling-mattress-pad-bed-cover.jpg
-coverImageAlt: 밝은 침실 침대 위 흰 침구를 얹은 냉감패드와 쿨매트
-coverImageAltKo: 밝은 침실 침대 위 흰 침구를 얹은 냉감패드와 쿨매트
-coverImageCredit: Photo by Viktorya Sergeeva / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '8801681'
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/8801681/pexels-photo-8801681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImage: '/images/posts/2026-cooling-mattress-pads-buying-guide/inhand-cooling-mattress-pad-cover.jpg'
+coverImageAlt: '인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진'
+coverImageAltKo: '인핸드 쿨잠 여름 냉감패드 공식 상품 이미지 — 냉감패드·쿨매트 구매 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/2QizGFDznyeOq7Rk2YzahoDcTE2s0T14ITrxga-EJSt-v3f1wIFNVhZUgsu3b-7PH3t8M_39SIzbrWnvAcERBv-tkln2bUHSrGJbEjuujTdcn2WZjdTvOzFvwMd92Kxaz9lHIH1gXmFzq4K7qoEGLbWeteyT7LrHk70LRjME27K4HZPAww2Z_XbPKufAQqHDQO8fpAXB7x-H2VxK2w4Nd0s5QObsuZblPbmejHo9J3naFmtCJbuzOMe4S1HDQ6T_PVAvgEasYwYSnS7pglZGOd97MPZE-PYXMa_Xx8xra26FiGgaRhNkhsB2ZjjqFLVYcoD_ymplkktHNLWRpQZp6I42ijoFvKNIPpmBmrsjMyB4F7nHR4At5__p7v_j2Ixj4G0t7EUz6vLZ4kFdzctYNZ0d74RzNCSjNqtcxEVD7Uib_WKDGC_X5cxWgN4ufAaSBTc-v5lIpH4lCScQ330gSzCPjiRnn9APSs_ptsvtnE8KKlby3VSZ9IuFuJq4nKvpkcIW5AQC2l25m7-4owLkO2LIpmx0ejbIcg=='
 updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-07-18T03:46:35.985Z'
 automationBuffer: true

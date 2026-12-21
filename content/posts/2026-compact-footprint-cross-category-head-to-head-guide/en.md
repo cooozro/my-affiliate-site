@@ -25,15 +25,12 @@ imageSearchKeywords:
   - compact appliances small kitchen
   - small apartment appliances
   - portable ac air fryer
-coverImage: >-
-  /images/posts/2026-compact-footprint-cross-category-head-to-head-guide/compact-apartment-kitchen-cover.jpg
-coverImageAlt: compact apartment kitchen with portable ac and small counter appliances
-coverImageAltKo: 이동식 에어컨과 소형 조리대 가전이 있는 컴팩트 아파트 주방
-coverImageCredit: Photo by Sidekick Visuals / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '2724749'
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImage: '/images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg'
+coverImageAlt: 'Oreum Company 13 sqm mini portable air conditioner official product photo for the compact footprint head-to-head'
+coverImageAltKo: '오름컴퍼니 13㎡ 미니 이동식 에어컨 공식 상품 이미지 — 컴팩트 풋프린트 교차 비교 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A=='
 updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
 automationBuffer: true

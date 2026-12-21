@@ -48,7 +48,7 @@ automationBuffer: true
 
 이 글은 실제로 며칠 써 본 척하는 대신, **삼성 공개 스펙과 쿠팡 판매 페이지에 적힌 사실만으로** 폴드6의 강점과 한계를 정리합니다. 2026년 12월 20일 쿠팡에서 조회한 폴드6 자급제와 전용 케이스·필름·충전기 5종, 알리익스프레스의 폴드6 호환 액세서리 4종을 함께 담았습니다.
 
-![갤럭시 Z 폴드6와 같은 폴더블 폰을 펼친 모습 (연출 이미지)](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-foldable-opened-detail-1.jpg)
+![삼성 갤럭시 Z 폴드6 자급제 공식 상품 이미지 — 폴더블 스마트폰 상세 컷](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-samsung-official-detail-1.jpg)
 
 ## 한눈에 보는 갤럭시 Z 폴드6 공개 스펙
 
@@ -81,7 +81,7 @@ automationBuffer: true
 - **IP48은 IP68이 아닙니다.** 물속에 담그는 사용은 보증되지 않고, 힌지·폴딩 부위는 접힘 주름과 먼지 유입에 신경 써야 합니다.
 - **2024년 세대의 칩셋·카메라**이므로, 2026년 말 신세대 플래그십과 성능·카메라 경쟁에서는 한 세대 이상 뒤처집니다. 최신 AI 기능 지원 범위는 소프트웨어 업데이트 정책에 따라 판매 페이지·삼성 안내에서 확인해야 합니다.
 
-![갤럭시 Z 폴드6 공식 제품 컷](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-product-shot-detail-2.jpg)
+![갤럭시 Z 폴드6용 맥세이프 무선충전 케이스 공식 상품 이미지 — 폴드6 액세서리 상세 컷](/images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-magsafe-case-detail-2.jpg)
 
 ## 이런 분께 추천 / 이런 분은 패스
 

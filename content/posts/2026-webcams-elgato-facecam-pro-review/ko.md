@@ -18,18 +18,18 @@ topicCluster: peripherals
 writingProvider: picklebunny
 createdAt: '2026-09-09T01:05:37.399Z'
 liveData: false
-coverImage: >-
-  /images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-product-photo-elgato-facecam--cover.jpg
-coverImageAlt: 'Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 제품 컷 (스톡 사진, 실제 제품 사진 아님)'
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by cuncon / Pixabay
-coverImageProvider: pixabay
+coverImage: '/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-4k-webcam-cover.jpg'
+coverImageAlt: '엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
 updatedAt: '2026-12-20T15:17:08.092Z'
 automationBuffer: true
-coverImageAltKo: Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 제품 컷 (스톡 사진, 실제 제품 사진 아님)
+coverImageAltKo: '엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA=='
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 제조사 기술 문서, 독립 리뷰입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
@@ -64,9 +64,9 @@ coverImageAltKo: Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 
 
 표의 수치는 엘가토 제품 페이지, 엘가토 고객지원 기술 사양 문서(2026년 5월 22일 갱신), 엘가토의 페이스캠 4K 비교표, 2026년 12월 20일 국내 판매처 표시를 대조한 것입니다. 2026년 12월 20일 기준 국내 신품 재고는 사실상 없고, 쿠팡 같은 주요 오픈마켓에서 새 제품을 정가로 사기는 어렵습니다.
 
-![연출된 카테고리 예시 이미지: 책상 위에 설치한 4K 웹캠 (실제 제품 사진 아님)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-webcam-desk-detail-2.jpg)
+![로지텍 웹캠 BRIO 4K 공식 상품 이미지 — 웹캠 비교 상세 컷](/images/posts/2026-webcams-elgato-facecam-pro-review/webcam-logitech-brio-4k-detail-2.jpg)
 
-*연출된 카테고리 예시 이미지(실제 제품 실사진 아님). 사진: cuncon / Pixabay*
+*쿠팡 파트너스 API 공식 상품 이미지*
 
 ## 디자인과 설치: 240g의 각진 본체, 1/4인치 나사산
 
@@ -74,9 +74,9 @@ coverImageAltKo: Elgato 엘가토 페이스캠 프로 편집부 딥다이브용 
 
 아쉬운 점은 두 가지입니다. 내장 마이크가 없고, 물리적 프라이버시 셔터도 기본 구성품에 없습니다. 렌즈를 가리려면 카메라 허브에서 영상을 끄거나 케이블을 빼거나 별도 커버를 써야 합니다. 이미 전용 마이크와 데스크 조명을 쓰는 스트리머에게는 큰 문제가 아니지만, 노트북 하나로 회의를 마치려는 사람에게는 추가 구매가 생깁니다.
 
-![연출된 카테고리 예시 이미지: 조명과 카메라 마운트를 갖춘 크리에이터 책상 (실제 제품 사진 아님)](/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-pro-creator-desk-detail-1.jpg)
+![AOC AC410 4K 60FPS 웹캠 공식 상품 이미지 — 크리에이터 웹캠 상세 컷](/images/posts/2026-webcams-elgato-facecam-pro-review/webcam-aoc-ac410-detail-1.jpg)
 
-*연출된 카테고리 예시 이미지(실제 제품 실사진 아님). 사진: FlanellKamerasFilm / Pixabay*
+*쿠팡 파트너스 API 공식 상품 이미지*
 
 엘가토 카메라 허브(Camera Hub)는 이 카메라의 절반이라고 해도 될 만큼 중요합니다. 노출·셔터 속도·ISO·화이트밸런스를 수동으로 잡을 수 있고, 평균·중앙 중점·스팟 노출 측정과 오토포커스 측정 영역도 고를 수 있습니다. 프레이밍용 확대·축소(디지털 ePTZ)와 배경 흐림도 앱에서 다룹니다. 설정은 카메라 내장 메모리에 저장되므로, 낮에는 업무용 노트북에, 밤에는 데스크톱에 꽂아도 같은 화이트밸런스와 크롭을 그대로 쓸 수 있습니다. 다만 윈도우에서 배경 흐림 기능을 쓰려면 엔비디아 RTX 20 시리즈 이상 그래픽카드가 필요합니다.
 

@@ -18,16 +18,14 @@ topicCluster: cross-cutting
 writingProvider: deepseek
 liveData: false
 updatedAt: '2026-12-20T14:00:00.000Z'
-coverImage: /images/posts/2026-summer-heat-bundle-buying-guide/electric-fan-room-cover.jpg
-coverImageAlt: 폭염의 벽돌방에서 선풍기 바람을 쐬며 땀을 닦는 노인
-coverImageAltKo: 폭염의 벽돌방에서 선풍기 바람을 쐬며 땀을 닦는 노인
-coverImageCredit: Photo by zeng jinwen / Pexels
+coverImage: '/images/posts/2026-summer-heat-bundle-buying-guide/cuisin-airforest-bladeless-fan-cover.jpg'
+coverImageAlt: '쿠진 에어포레스트 BLDC 무날개 헤파필터 선풍기 공식 상품 이미지 — 폭염 대비 냉방·제습 가전 묶음 가이드 대표 사진'
+coverImageAltKo: '쿠진 에어포레스트 BLDC 무날개 헤파필터 선풍기 공식 상품 이미지 — 폭염 대비 냉방·제습 가전 묶음 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 imageSearchKeywords:
   - electric fan room
-coverImageProvider: pexels
-coverImageAssetId: 17958126
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/17958126/pexels-photo-17958126.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/5LVZSh3I8d-PvLpr5PSD4zn_vSkBrys6DLIM-tKs3VS5AcwQ0mlx9hFXKKUWw8EbIYjBjInX2IfaRmgMPMZZ_jXmhdXzTzYbYQ1ipxWMpHIWlfVlPO-yaqgrKrWHqhcyJqdSVtNPEioA5SO1N6kgaUHrtrSS5M20PR2tBwLv_8mlMVuKFgfVlD3-03VZ4NhAEfg7Br3s_DsApe_1JAoq5vAGAoSwtfRaBXsL-H-UxXaw-6SqMc-xqhlzxZsb50OMUF8J7AgbqIgG_N5XCZFmcpYkqWxy0up1mNw5QlwyghNEAv8Fz82YJeFpnM2YMqWXz_lRYc6kOpLTl7NdyRW9N3c9SASpzfdMggrwkhwysbL0KXHKdPvvR571VEzUfFjkjC6UkNLcoAEIsAIaLP-3H33-o6y5DhS9r7oHuE0Z9rB3KrONnX-iFBZTjApbb01-Aw5mW0jkJHP2e7sxRAR-gMpf3LlInU740Krg5_ERTg0iTNFONEun_UcamEKEJReJu0uxkUMYGJRcppAJbZxu5O4XpVaKV1Y='
 publishedAt: '2026-08-11T08:04:01.612Z'
 automationBuffer: true
 ---

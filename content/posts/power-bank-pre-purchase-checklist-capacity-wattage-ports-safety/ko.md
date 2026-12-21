@@ -16,13 +16,13 @@ topicCluster: accessories
 writingProvider: deepseek
 createdAt: '2026-08-26T10:41:08.478Z'
 liveData: true
-coverImage: >-
-  /images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/power-bank-usb-c-charging-cover.jpg
-coverImageAlt: 나무 난간 옆에서 스마트폰으로 뉴스를 보는 손 — 보조배터리 구매 전 체크리스트 대표 이미지
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Stanley Ng / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/power-bank-pre-purchase-checklist-capacity-wattage-ports-safety/urbaneus-pd-power-bank-cover.jpg'
+coverImageAlt: '어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 updatedAt: '2026-12-20T12:22:41.435Z'
-coverImageAltKo: 나무 난간 옆에서 스마트폰으로 뉴스를 보는 손 — 보조배터리 구매 전 체크리스트 대표 이미지
+coverImageAltKo: '어반어스 PD 22.5W 3포트 20000mAh 보조배터리 공식 상품 이미지 — 보조배터리 구매 전 체크리스트 대표 사진'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ='
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 

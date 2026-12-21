@@ -16,13 +16,13 @@ topicCluster: air-conditioning
 writingProvider: deepseek
 createdAt: '2026-08-26T11:04:04.815Z'
 liveData: true
-coverImage: >-
-  /images/posts/portable-ac-apartment-myth-bust-2026/portable-air-conditioner-apartment-window-portab-cover.jpg
-coverImageAlt: 원룸의 이동식 에어컨
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Rafael Gonzales / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/portable-ac-apartment-myth-bust-2026/kartour-portable-air-conditioner-cover.jpg'
+coverImageAlt: '카투어 쿨윈 에어리GO 일체형 이동식 에어컨 공식 상품 이미지 — 아파트 휴대용 에어컨 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 updatedAt: '2026-12-20T12:22:41.430Z'
-coverImageAltKo: 원룸의 이동식 에어컨
+coverImageAltKo: '카투어 쿨윈 에어리GO 일체형 이동식 에어컨 공식 상품 이미지 — 아파트 휴대용 에어컨 가이드 대표 사진'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/1c0Z_k_WVMMxWpWH1Xv04VO3T4AlZ5MkriJ1Thx56BE8dRzLG3S2LzAiH5o3fJ5m0cABa3SWwWMohRLIO4PwLiKAS50OT-inlmb3SvYUmpClpSsH3bJlAO3kI_Fged8gUU7Gf1p0qyJqxlAmRSLu_WtMEYN0mbb-rLdL4ZTux_-hQqh2EM7oyO7rPXz8UodX22tUzUdcFO3_BZVj1ce2Hfe2TSLag2ojGHreM1a2XJXBj1hDFa-n1FLt4Ntc3aRrmOBtYqq9h85aB3IGiBeeNxTCz17b6AB6IflwlhL4BQHyskI-5JakgzduVgtKNUimthGAjvLR62mYVoYGksmTG9hDS7Ib9fXHULy_ZzcA6REgNT3kcp3KsrrruQS7IEKgKvyAKsJGx1YlaCcEViuoAEUyGcjxHbAfE1eqY6NKVntubVfG6sioq8i2Ro2BU9a2kIe2qJ5zVOXQhqTdJV9SFF54YIQhL1KzQWuFMSa4VBh4m6yqm7LjyBSmOl5sugYyFndtmsmIMN7uHsI78e8P1CeYxY1-sAZiCu0u3xeDWlVWN3oCuJTO52bgIkhgvMmFQcA8xAMgmifW1Ps='
 ---
 > **투명성 고지:** 이 리포트는 제조사 공개 스펙 및 오픈된 사용자 리뷰 데이터를 기반으로 교차 분석한 가이드이며, 직접 실물 기기를 테스트한 리뷰가 아닙니다.
 

@@ -17,11 +17,10 @@ topicId: power-banks
 topicCluster: accessories
 writingProvider: picklebunny
 liveData: false
-coverImage: >-
-  /images/posts/2026-power-banks-anker-737-review/anker-737-powerbank-powercore-24k-product-photo--cover.jpg
-coverImageAlt: 'Anker 737 파워뱅크(PowerCore 24K) 편집부 딥다이브용 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)'
-coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Egor Komarov / Pexels
-coverImageProvider: pexels
+coverImage: '/images/posts/2026-power-banks-anker-737-review/anker-737-powercore-24k-cover.jpg'
+coverImageAlt: 'Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
 modelPickId: anker-737
 modelPickBrand: Anker
 modelPickName: 737 PowerBank (PowerCore 24K)
@@ -30,7 +29,8 @@ pressKitGallery: >-
 updatedAt: '2026-12-20T12:22:41.330Z'
 automationBuffer: true
 publishedAt: '2026-12-20T05:32:30.169Z'
-coverImageAltKo: Anker 737 파워뱅크(PowerCore 24K) 편집부 딥다이브용 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)
+coverImageAltKo: 'Anker 737 파워뱅크 PowerCore 24K 공식 상품 이미지 — 140W·86.4Wh 리뷰 대표 제품 컷'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/c1wrhsGAp23hz_Bdcx532pU5ZutVbMWukHYEU8bFzrkbZQ8tl0x3JYSOvxzYcbGqO0OwnbGksaTkBbh91pjKFhgMT_dp7VJUeIQoU8UOTCbGKnpzkqttcbTUwSSjum0rtcKSV_GWGZ22kbNtpXsXbQOHp5qllEjg0ek_Q_9orA6R3OOHCC0yNd9gHxkW-1vZeXl5avJgpUVg2UWVxbALoRsCZuFrzbPH60Q9kSF_MJLuL15OEnxs_926r0A8dKNhiSPvLuuxnZBsSSrX6QVOkw0hJvJYxSO0GE6oVUnYsTGoCoCyAzyVC8C1YxpkeIUFHEVCVt2EdeK0e1Rr5uT316wtyjzogUexKeLZeCaEDYG2nK2PFW3XSM5_ZxWMCrWtrG9fjs5Jx2ULDKTx1Y7KyE9solfrNr8KDRDsbJc4uaImZgbhRixmWhzEbAXNimXAygY8C-R4b3XAj-uOd9HP5mHqfc-IsNYqxyr6eVGgKopuIQBdapwEXup_OG94crIQfrKp_kY5TNTHP3lqt8DL9AMoQtUz8a2QdE-L73viH5mEIYc='
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 항공 규정, 독립 리뷰의 실측 자료입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 

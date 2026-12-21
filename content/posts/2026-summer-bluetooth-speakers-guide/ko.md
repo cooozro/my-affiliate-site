@@ -13,17 +13,14 @@ tags:
 contentProfile: buying-guide
 draft: false
 liveData: false
-coverImage: >-
-  /images/posts/2026-summer-bluetooth-speakers-guide/bluetooth-speaker-portable-audio-outdoor-tech-cover.jpg
-coverImageAlt: 여름 야외의 블루투스 스피커
-coverImageCredit: Photo by phamtu1509 / Pixabay
-coverImageProvider: pixabay
-coverImageAssetId: 1822629
-coverImageSourceUrl: >-
-  https://pixabay.com/get/g81ffd1485e67d1e44ac2c1451e2b2e4ee4fceeac6e4d6c495cd661ecdbb866f84f12e6c7a374408a9af265c66ba1f0b26e1bc12a68b3bbeee212070c0d2f404e_1280.jpg
+coverImage: '/images/posts/2026-summer-bluetooth-speakers-guide/bose-soundlink-flex-2-speaker-cover.jpg'
+coverImageAlt: '보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt'
 updatedAt: '2026-12-20T12:22:41.362Z'
 publishedAt: '2026-06-30T08:14:30.000Z'
-coverImageAltKo: 여름 야외의 블루투스 스피커
+coverImageAltKo: '보스 사운드링크 플렉스 2 휴대용 블루투스 스피커 공식 상품 이미지 — 여름 아웃도어 블루투스 스피커 가이드 대표 사진'
 noindex: false
 automationBuffer: true
 ---

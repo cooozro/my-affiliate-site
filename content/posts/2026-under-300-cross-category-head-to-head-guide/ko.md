@@ -19,15 +19,12 @@ imageSearchKeywords:
   - budget home tech desk
   - monitor fan power bank
   - summer gadgets comparison
-coverImage: >-
-  /images/posts/2026-under-300-cross-category-head-to-head-guide/budget-home-tech-desk-cover.jpg
-coverImageAlt: 책상 위 가성비 모니터 선풍기 보조배터리 스피커 홈테크
-coverImageAltKo: 책상 위 가성비 모니터 선풍기 보조배터리 스피커 홈테크
-coverImageCredit: Photo by fauxels / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '3183150'
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1280
+coverImage: '/images/posts/2026-under-300-cross-category-head-to-head-guide/ugreen-nexode-power-bank-cover.jpg'
+coverImageAlt: '유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진'
+coverImageAltKo: '유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 공식 상품 이미지 — 30만 원대 교차 비교 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU='
 updatedAt: '2026-12-20T12:22:41.383Z'
 publishedAt: '2026-07-20T00:05:21.473Z'
 noindex: false

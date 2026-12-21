@@ -11,14 +11,12 @@ updatedAt: '2026-08-11T04:24:25.075Z'
 automationBuffer: false
 robots: 'noindex, nofollow'
 createdAt: '2026-08-11T04:24:25.075Z'
-coverImage: /images/posts/adsense-seo-checklist/adsense-approval-seo-checklist-cover.jpg
-coverImageAlt: 철로 위에 선 서울교통공사 전동차 — 애드센스 SEO 점검 글의 내부 대표 이미지
-coverImageAltKo: 철로 위에 선 서울교통공사 전동차 — 애드센스 SEO 점검 글의 내부 대표 이미지
-coverImageCredit: Photo by 스마트랜스 / Pixabay
-coverImageProvider: pixabay
-coverImageAssetId: 5969381
-coverImageSourceUrl: >-
-  https://pixabay.com/get/g85ef579b984b82c768d846434d2889bb43f353c8c4712ed7dcccab2be1f95b76fbdadd3caa0822449d9352f1b23a554d1b5095efdb4aa83fb1a6fd5228b0d2b6_1280.jpg
+coverImage: '/images/posts/adsense-seo-checklist/adsense-seo-analytics-cover.jpg'
+coverImageAlt: '모니터의 분석 차트를 보며 메모하는 사람 — 애드센스 승인 SEO 체크리스트 대표 사진'
+coverImageAltKo: '모니터의 분석 차트를 보며 메모하는 사람 — 애드센스 승인 SEO 체크리스트 대표 사진'
+coverImageCredit: 'Photo by Vitaly Gariev / Pexels'
+coverImageProvider: 'pexels'
+coverImageSourceUrl: 'https://images.pexels.com/photos/30535623/pexels-photo-30535623.jpeg?auto=compress&cs=tinysrgb&w=1600'
 imageSearchKeywords:
   - SEO
   - internal

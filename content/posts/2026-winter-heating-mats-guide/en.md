@@ -19,13 +19,12 @@ topicId: heating-mats
 topicCluster: home-appliances
 writingProvider: picklebunny
 liveData: false
-coverImage: /images/posts/2026-winter-heating-mats-guide/cozy-bed-blanket-winter-cover.jpg
-coverImageAlt: A patterned blanket draped over a wooden bed in a winter bedroom
-coverImageAltKo: 겨울 침실 나무 침대 위 무늬 담요 — 온수매트·전기요 난방매트 가이드 대표 이미지
-coverImageCredit: Photo by Pavel Danilyuk / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '7055750'
-coverImageSourceUrl: 'https://www.pexels.com/photo/crumpled-blanket-over-a-bed-7055750/'
+coverImage: '/images/posts/2026-winter-heating-mats-guide/kyungdong-navien-water-heating-mat-cover.jpg'
+coverImageAlt: 'Kyungdong Navien Sleep Mat water heating mat EMW520-QS official product photo for the winter heating mat buying guide'
+coverImageAltKo: '경동나비엔 숙면매트 온수 슬림 EMW520-QS 공식 상품 이미지 — 겨울 난방매트 구매 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/j3LALMCrEbsrOkYojwnxAC8Icq0N22mdZ6SwQHHkfl63eEPjV3-coGMYtOHINjjQyWaA474mDS8sHZV6rlD26549QB74CgBlK-U4AoHYzl45n4LeoXGrbt_PFLYV25J1k5e97KjtqkV4XboXoECtxvuk-BArhUwnqn4DWvhQ_LRVRlaM8RjmLDsLKDUZ1y71hi6P9g0NsC9vODh0e7zZp_Ca5wZOcwff_xPRmfokEblnf41DQg8zDHk2WCdPy5cwWouVBCaYkgx31KdBUQydzfb8QlCwiuNOU3O1Le2-CalhGr53PEEAbiuQK_IrMep17HosTAtgWTVOPKcuR6X7o4DaKgXaLQn9bQgIZwted8jC9JHbPjM886Zh9dl12F8Nfo-9MZYazPjY-S1uLMYONXc_Orb9GPJp5Mx_Z4FHAD4JfDHjeWEqle8guboFpgkBFZxJC0Tqs3txwNVGs7uQSf-FwfHJYvbUY5rw2M1sbgkpqlsp2zyc2VjD5R1J1KM2aaYZjjjEf-4='
 publishedAt: '2026-12-20T08:02:08.791Z'
 updatedAt: '2026-12-20T17:02:07.000Z'
 ---

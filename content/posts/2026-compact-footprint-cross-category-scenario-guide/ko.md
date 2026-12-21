@@ -23,14 +23,12 @@ imageSearchKeywords:
   - compact appliances small apartment
   - portable air conditioner small room
   - compact kitchen appliances
-coverImage: >-
-  /images/posts/2026-compact-footprint-cross-category-scenario-guide/compact-kitchen-appliances-cover.jpg
-coverImageAlt: 이동식 에어컨과 소형 가전을 배치한 공간 절약형 아파트
-coverImageAltKo: 이동식 에어컨과 소형 가전을 배치한 공간 절약형 아파트
-coverImageCredit: Photo by Max Vakhtbovych / Pexels
-coverImageProvider: pexels
-coverImageAssetId: '6980571'
-coverImageSourceUrl: 'https://images.pexels.com/photos/6980571/pexels-photo-6980571.jpeg'
+coverImage: '/images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg'
+coverImageAlt: '한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진'
+coverImageAltKo: '한경희 초저소음 냉풍기 4L 공식 상품 이미지 — 좁은 집 가전 시나리오 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp'
 updatedAt: '2026-12-20T13:00:00.000Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 automationBuffer: true

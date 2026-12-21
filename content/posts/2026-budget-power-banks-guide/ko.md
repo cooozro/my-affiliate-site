@@ -14,24 +14,21 @@ contentProfile: buying-guide
 draft: false
 noindex: false
 liveData: false
-coverImage: >-
-  /images/posts/2026-budget-power-banks-guide/portable-power-bank-usb-c-power-bank-cover.jpg
-coverImageAlt: 책상 위의 보조배터리
-coverImageCredit: Photo by ready made / Pexels
+coverImage: '/images/posts/2026-budget-power-banks-guide/pantone-pd-power-bank-cover.jpg'
+coverImageAlt: '팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진'
+coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 updatedAt: '2026-12-20T12:22:44.509Z'
 topicId: meta-power-banks
 topicCluster: power
 automationBuffer: true
 publishedAt: '2026-06-25T12:06:58.000Z'
-coverImageProvider: pexels
-coverImageAssetId: 3921707
-coverImageSourceUrl: >-
-  https://images.pexels.com/photos/3921707/pexels-photo-3921707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+coverImageProvider: 'coupang-partners'
+coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/VJ7afgWE9j0pEryXVHCKPTAGboZK7nVdemQgpQm-9m6WXYYMkB3MGGsQn2C-lJMaBTsTt7n34skvSARRCyopUEDMEPx8CufMU_oi8QE8GwMr-5fLFBbDeH2_yvkCHZuxQVBdIxOgkzS7P5IrjUzytiOA22IX4Q11jb0pigu496Qbvi0reuiLtiMVpYWPEG71nRmKmIa4GY5l2zUYWUVbIM4CpXfO6IhM92abbOx9MeCvruq59rRwuMvPDVgxWgeEhbNqM2RBHH3DiF-2OVQMfPrTc60TnIYQCvKRlTIbrXYR3GMM2_ijUeLmpKQBGpQSzVt2OqESGblZB5R2EowJ0Zzf1oouLyqxKxawDUfIa2CaoY9a7qKTpBXQdSyO0vCkIF3WsjNvlKP0Rwj5yuHAoKn3_sJLsojHMqUsEITPDL7A_PQXLd2u6sF-BL4QsQEaenAAq941VfQPoKwqcwHORXCVWhy2vyVufeMWYuNc8AJMRVQitn8oE46I-HNQzQKC7vuOmOBK7zu3J2yOa56QI_xqn8oIhodoFYV3MDknfar5ow=='
 imageSearchKeywords:
   - portable power bank
   - USB-C power bank
   - phone charging battery pack
-coverImageAltKo: 책상 위의 보조배터리
+coverImageAltKo: '팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh 공식 상품 이미지 — 기내 반입 보조배터리 가이드 대표 사진'
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 용량(Wh), USB-C PD 출력과 포트 구성, 케이블 포함 여부, 기내 반입 기준입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
