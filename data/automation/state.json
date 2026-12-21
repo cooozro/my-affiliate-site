@@ -1,5 +1,5 @@
 {
-  "topicIndex": 28,
+  "topicIndex": 24,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -11,7 +11,8 @@
     "tablet-budget",
     "dehumidifiers",
     "wireless-earbuds",
-    "power-banks"
+    "power-banks",
+    "noise-cancelling-headphones"
   ],
   "lastPublishAt": "2026-12-21T09:17:30.886Z",
   "nextPublishAt": "2026-12-21T22:45:00.000Z",
@@ -490,11 +491,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "bluetooth-speakers",
-      "cluster": "audio",
-      "at": "2026-08-21T01:52:46.232Z"
-    },
-    {
       "id": "tablet-budget",
       "category": "tablets",
       "taxonomyGroup": "IT/모바일",
@@ -642,6 +638,12 @@
       "id": "monitor-light-bars",
       "cluster": "home-office",
       "at": "2026-12-21T09:17:30.895Z"
+    },
+    {
+      "id": "noise-cancelling-headphones",
+      "category": "audio",
+      "taxonomyGroup": "IT/모바일",
+      "at": "2026-12-21T17:46:56.111Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
