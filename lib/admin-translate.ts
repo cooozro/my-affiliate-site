@@ -29,10 +29,10 @@ export async function translateManualPostKoToEn(input: {
     tags: input.tagsKo,
   });
   return {
-    titleEn: result.titleEn,
-    descriptionEn: result.descriptionEn,
-    bodyEn: result.bodyEn,
-    tagsEn: result.tagsEn,
+    titleEn: result.titleEn ?? "",
+    descriptionEn: result.descriptionEn ?? "",
+    bodyEn: result.bodyEn ?? "",
+    tagsEn: result.tagsEn ?? [],
     provider: result.provider,
     model: result.model,
   };
@@ -60,10 +60,10 @@ export async function translateManualPostEnToKo(input: {
     tags: input.tagsEn,
   });
   return {
-    titleKo: result.titleKo,
-    descriptionKo: result.descriptionKo,
-    bodyKo: result.bodyKo,
-    tagsKo: result.tagsKo,
+    titleKo: result.titleKo ?? "",
+    descriptionKo: result.descriptionKo ?? "",
+    bodyKo: result.bodyKo ?? "",
+    tagsKo: result.tagsKo ?? [],
     provider: result.provider,
     model: result.model,
   };

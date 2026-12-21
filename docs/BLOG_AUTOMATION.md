@@ -75,6 +75,43 @@ Rotating pool in `scripts/automation/topics.mjs` (season-first via `scripts/lib/
 - peripherals (keyboards, webcams, monitors)
 - smart-home, wearables, home-appliances
 
+## Admin dashboard (aipick.shop/admin)
+
+- **Posts sort**: (1) pending publish-queue drafts at the top, in the exact order
+  `publish-draft.mjs` will pick them (`scripts/lib/publish-queue.mjs` mirrors the
+  daily quota — 4 new + 1 legacy/day — and topic-diversity/taxonomy spread);
+  (2) published posts newest first; (3) other drafts; (4) admin-only special
+  reports (`aipick-seo-precision-report`, `adsense-seo-checklist`) at the bottom.
+- **Auto refresh**: `/api/admin/posts` is `force-dynamic` + `no-store` (GitHub raw
+  reads + live GA4, no cache). The dashboard polls `/api/admin/posts/probe`
+  (latest `main` SHA, 1 GitHub API call) every 30s and on tab focus/visibility,
+  and silently reloads only when `main` changed (publish commit, admin save…).
+- **Summary cards**: draft buffer count, published post count, today's publishes,
+  next slot (KST), latest publish time + latest published post.
+- **Per-post performance**: GA4 page views (7d/28d) and `affiliate_click` events
+  per post (header cards, Top posts, Low-performing posts, topic performance,
+  and a per-row column in Posts). Live GA4 is used when
+  `GA4_PROPERTY_ID` + `GOOGLE_SERVICE_ACCOUNT_JSON` are set; otherwise the last
+  committed snapshot is shown.
+
+## Performance feedback loop (GA4 → writing module)
+
+1. Public blog pages fire a GA4 `affiliate_click` event on Coupang Partners /
+   AliExpress link clicks (`components/google-analytics.tsx`).
+2. `post-performance-daily.yml` (07:00 KST + manual dispatch) runs
+   `npm run performance:collect` → `data/automation/post-performance.json` and
+   `data/automation/performance-feedback.md` (per-post views 7d/28d, affiliate
+   clicks, top/low posts, topic performance, writer feedback text).
+3. Writing module consumes it:
+   - topic picker (`scripts/automation/topics.mjs` + `season-topics.mjs`) adds a
+     small performance bonus for proven topics and penalizes zero-view topics;
+   - `prompts.mjs` / `writer-system-prompt.mjs` / `run-cursor-replenish.mjs`
+     inject the `PERFORMANCE FEEDBACK` section (structure/CTA guidance; never
+     quote traffic numbers in the article body).
+
+Secrets: `GA4_PROPERTY_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON` (also needed on Vercel
+for the live admin GA widgets).
+
 ## Setup (one-time)
 
 ### 1. GitHub Secrets

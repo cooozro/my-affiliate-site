@@ -138,7 +138,8 @@ export function scoreTopicForSeason(topic, date = new Date()) {
  * @param {Date} [date]
  */
 export function pickSeasonalTopic(topics, usedIds, date = new Date(), options = {}) {
-  const { lightSeason = false, evergreenBlend = 0.38 } = options;
+  const { lightSeason = false, evergreenBlend = 0.38, performanceScores = null } = options;
+  const perfBonus = (topic) => Number(performanceScores?.[topic.id] ?? 0) || 0;
   const available = topics.filter((t) => !usedIds.has(t.id));
   const pool = available.length > 0 ? available : topics;
 
@@ -147,7 +148,7 @@ export function pickSeasonalTopic(topics, usedIds, date = new Date(), options = 
     const rankedEg = evergreen
       .map((topic) => ({
         topic,
-        score: scoreTopicForSeason(topic, date),
+        score: scoreTopicForSeason(topic, date) + perfBonus(topic),
       }))
       .sort((a, b) => b.score - a.score || a.topic.id.localeCompare(b.topic.id));
     const tier = rankedEg.filter(
@@ -161,9 +162,10 @@ export function pickSeasonalTopic(topics, usedIds, date = new Date(), options = 
   const ranked = pool
     .map((topic) => ({
       topic,
-      score: lightSeason
-        ? Math.min(scoreTopicForSeason(topic, date), 6)
-        : scoreTopicForSeason(topic, date),
+      score:
+        (lightSeason
+          ? Math.min(scoreTopicForSeason(topic, date), 6)
+          : scoreTopicForSeason(topic, date)) + perfBonus(topic),
     }))
     .sort((a, b) => {
       if (b.score !== a.score) return b.score - a.score;

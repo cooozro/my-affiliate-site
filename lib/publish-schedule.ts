@@ -3,7 +3,7 @@
 /** 4 new posts per KST day + up to 1 legacy draft/day while legacy drafts remain. */
 export const MAX_PUBLISH_PER_DAY = 4;
 export const MAX_LEGACY_PUBLISH_PER_DAY = 1;
-export const TARGET_DRAFT_COUNT = 1;
+export const TARGET_DRAFT_COUNT = 6;
 export const KST_DAY_START_HOUR = 6;
 export const MIN_PUBLISH_GAP_MINUTES = 52;
 export const MAX_PUBLISH_GAP_MINUTES = 180;

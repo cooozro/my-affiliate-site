@@ -1,14 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState, type ChangeEvent } from "react";
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type ChangeEvent,
+} from "react";
 import Link from "next/link";
 import {
   adminPreviewLocale,
   isAdminPinnedPost,
   isAdminPublishBlocked,
-  isAutomationBufferDraft,
 } from "@/lib/admin-only-posts";
-import { TARGET_DRAFT_COUNT } from "@/lib/publish-schedule";
 import { AdminHtmlEditorModal } from "@/components/admin/admin-html-editor-modal";
 
 type AdminPostRow = {
@@ -22,17 +26,26 @@ type AdminPostRow = {
   createdAt?: string;
   hasEn: boolean;
   hasKo: boolean;
+  liveData?: boolean;
+  automationBuffer?: boolean;
+  manualOrigin?: boolean;
   coverImage?: string;
   coverFilename?: string;
   coverImageAlt?: string;
   coverImageAltKo?: string;
   coverPreviewUrl?: string;
-  coverImageProvider?: string;
   coverStatus: "ok" | "missing" | "flagged" | "no-meta" | "github-only";
   coverFlagReason?: string;
   coverImageProvider?: string;
   coverImageAssetId?: string | number;
-  manualOrigin?: boolean;
+  publishQueueRank?: number;
+  publishQueueStatus?: "next" | "queued" | "deferred";
+  publishQueueNote?: string;
+  deferredUntil?: string | null;
+  views7d?: number;
+  views28d?: number;
+  affiliateClicks7d?: number;
+  affiliateClicks28d?: number;
 };
 
 function adminWrittenDateLabel(post: AdminPostRow): string {
@@ -43,16 +56,19 @@ function adminWrittenDateLabel(post: AdminPostRow): string {
   return raw.slice(0, 10);
 }
 
-function bufferDraftSlugs(posts: AdminPostRow[]): string[] {
+function queueDraftList(posts: AdminPostRow[]): AdminPostRow[] {
   return posts
-    .filter((post) => isAutomationBufferDraft(post))
+    .filter(
+      (post) =>
+        typeof post.publishQueueRank === "number" ||
+        post.publishQueueStatus === "deferred",
+    )
     .sort((a, b) => {
-      const ta = new Date(a.createdAt ?? a.date).getTime();
-      const tb = new Date(b.createdAt ?? b.date).getTime();
-      return ta - tb;
-    })
-    .slice(0, TARGET_DRAFT_COUNT)
-    .map((post) => post.slug);
+      const ra = a.publishQueueRank ?? Number.MAX_SAFE_INTEGER;
+      const rb = b.publishQueueRank ?? Number.MAX_SAFE_INTEGER;
+      if (ra !== rb) return ra - rb;
+      return a.slug.localeCompare(b.slug);
+    });
 }
 
 type PostFilter = "all" | "cover-issues";
@@ -62,6 +78,75 @@ type GaSummary = {
   sessions7d: number;
   pageViews7d: number;
   activeUsers28d: number;
+};
+
+type PostPerformanceView = {
+  generatedAt?: string | null;
+  generatedAtKst?: string | null;
+  source?: string;
+  connected?: boolean;
+  error?: string | null;
+  liveError?: string | null;
+  propertyIdMasked?: string | null;
+  dateRanges?: { week: string; month: string };
+  totals?: {
+    views7d: number;
+    views28d: number;
+    activeUsers7d: number;
+    sessions7d: number;
+    affiliateClicks7d: number;
+    affiliateClicks28d: number;
+  };
+  localeSplit?: { enViews7d: number; koViews7d: number };
+  topPosts?: Array<{
+    slug: string;
+    title: string;
+    titleKo?: string;
+    topicId?: string;
+    views7d: number;
+    views28d: number;
+    activeUsers7d?: number;
+    affiliateClicks7d?: number;
+    affiliateClicks28d?: number;
+  }>;
+  lowPosts?: Array<{
+    slug: string;
+    title: string;
+    titleKo?: string;
+    topicId?: string;
+    views7d: number;
+    views28d: number;
+    ageDays?: number | null;
+    zeroViews28d?: boolean;
+  }>;
+  topicPerformance?: Array<{
+    topicId: string;
+    posts: number;
+    views7d: number;
+    views28d: number;
+    avgViews7d?: number;
+    avgViews28d: number;
+    affiliateClicks28d?: number;
+  }>;
+  feedback?: {
+    hasTraffic?: boolean;
+    text?: string;
+    bestLocale?: string | null;
+    highViewsNoClicks?: string[];
+    clickLeaders?: string[];
+  } | null;
+};
+
+type PublishQueueItem = {
+  slug: string;
+  rank: number | null;
+  status: "next" | "queued" | "deferred";
+  legacyDraft: boolean;
+  dayOffset: number | null;
+  deferredUntil: string | null;
+  note: string;
+  title?: string;
+  topicId?: string;
 };
 
 type AutomationStatus = {
@@ -86,6 +171,23 @@ type AutomationStatus = {
   publishCountToday: number;
   maxPublishPerDay: number;
   lastPublishAt: string | null;
+  lastPublishAtKst?: string | null;
+  latestPublished?: {
+    slug: string;
+    title: string;
+    publishedAt: string;
+    publishedAtKst: string;
+  } | null;
+  publishQueue?: PublishQueueItem[];
+  queueQuota?: {
+    todayKst: string;
+    dailyCap: number;
+    publishedToday: number;
+    legacyToday: number;
+    newQuotaLeft: number;
+    legacyQuotaLeft: number;
+    legacyRemaining: boolean;
+  } | null;
   stateSource: "github" | "bundle";
   healthIssues: Array<{ code: string; message: string; severity: string }>;
   manualReviewQueue: Array<{
@@ -119,10 +221,14 @@ type AutomationStatus = {
 export function AdminDashboard() {
   const [posts, setPosts] = useState<AdminPostRow[]>([]);
   const [analytics, setAnalytics] = useState<GaSummary | null>(null);
+  const [performance, setPerformance] = useState<PostPerformanceView | null>(null);
   const [automation, setAutomation] = useState<AutomationStatus | null>(null);
   const [loading, setLoading] = useState(true);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [lastRefreshedAt, setLastRefreshedAt] = useState<string | null>(null);
+  const [refreshBusy, setRefreshBusy] = useState(false);
+  const [autoRefresh, setAutoRefresh] = useState(true);
   const [mutations, setMutations] = useState<{
     mode: "github" | "local";
     githubConfigured: boolean;
@@ -143,6 +249,10 @@ export function AdminDashboard() {
   const [imageVersion, setImageVersion] = useState(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const publishTriggerRef = useRef(false);
+  const fingerprintRef = useRef<string | null>(null);
+  const loadSeqRef = useRef(0);
+  const autoRefreshRef = useRef(true);
+  const probeCountRef = useRef(0);
 
   async function maybeTriggerOverduePublish(
     slotOverdue: boolean,
@@ -171,10 +281,28 @@ export function AdminDashboard() {
     }
   }
 
-  async function loadData() {
-    setLoading(true);
+  const loadData = useCallback(async (options: { silent?: boolean } = {}) => {
+    const silent = options.silent === true;
+    const seq = ++loadSeqRef.current;
+    if (!silent) setLoading(true);
     setError("");
-    const response = await fetch("/api/admin/posts", { credentials: "same-origin" });
+
+    let response: Response;
+    try {
+      response = await fetch("/api/admin/posts", {
+        credentials: "same-origin",
+        cache: "no-store",
+        headers: { "Cache-Control": "no-cache" },
+      });
+    } catch {
+      if (seq === loadSeqRef.current) {
+        setError("네트워크 오류로 어드민 데이터를 불러오지 못했습니다.");
+        setLoading(false);
+      }
+      return;
+    }
+    if (seq !== loadSeqRef.current) return;
+
     if (!response.ok) {
       let detail = `HTTP ${response.status}`;
       try {
@@ -194,13 +322,20 @@ export function AdminDashboard() {
     const data = (await response.json()) as {
       posts: AdminPostRow[];
       analytics: GaSummary | null;
+      performance?: PostPerformanceView | null;
       automation: AutomationStatus;
       coverApisReady?: boolean;
       mutations?: { mode: "github" | "local"; githubConfigured: boolean };
+      fingerprint?: string | null;
+      refreshedAt?: string;
     };
+    if (seq !== loadSeqRef.current) return;
     setPosts(data.posts);
     setAnalytics(data.analytics);
+    setPerformance(data.performance ?? null);
     setAutomation(data.automation);
+    if (data.fingerprint) fingerprintRef.current = data.fingerprint;
+    setLastRefreshedAt(data.refreshedAt ?? new Date().toISOString());
     void maybeTriggerOverduePublish(
       data.automation.slotOverdue,
       data.automation.schedulerPaused,
@@ -208,11 +343,64 @@ export function AdminDashboard() {
     setCoverApisReady(data.coverApisReady ?? true);
     setMutations(data.mutations ?? null);
     setLoading(false);
-  }
+  }, []);
+
+  const checkForUpdates = useCallback(async () => {
+    if (document.visibilityState === "hidden") return;
+    try {
+      const response = await fetch("/api/admin/posts/probe", {
+        credentials: "same-origin",
+        cache: "no-store",
+        headers: { "Cache-Control": "no-cache" },
+      });
+      if (!response.ok) return;
+      const probe = (await response.json()) as {
+        fingerprint?: string | null;
+      };
+      const current = fingerprintRef.current;
+      const next = probe.fingerprint ?? null;
+      probeCountRef.current += 1;
+      if (next && next !== current) {
+        await loadData({ silent: true });
+      } else if (!next && probeCountRef.current % 4 === 0) {
+        // Probe unavailable (no GitHub API) — fall back to a periodic silent reload.
+        await loadData({ silent: true });
+      }
+    } catch {
+      /* ignore — next poll retries */
+    }
+  }, [loadData]);
 
   useEffect(() => {
+    // Initial load on mount — external data fetch, not derived state.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     void loadData();
-  }, []);
+  }, [loadData]);
+
+  useEffect(() => {
+    autoRefreshRef.current = autoRefresh;
+  }, [autoRefresh]);
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      if (autoRefreshRef.current) void checkForUpdates();
+    }, 30_000);
+    const onFocus = () => {
+      if (autoRefreshRef.current) void checkForUpdates();
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === "visible" && autoRefreshRef.current) {
+        void checkForUpdates();
+      }
+    };
+    window.addEventListener("focus", onFocus);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("focus", onFocus);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
+  }, [checkForUpdates]);
 
   async function copyReportMarkdown(slug: string, locale: "en" | "ko") {
     setCopyBusy(slug);
@@ -307,7 +495,7 @@ export function AdminDashboard() {
     setMessage(
       `${action === "publish" ? "Published" : action === "draft" ? "Moved to draft" : "Deleted"}: ${slug}.${deployNote}`,
     );
-    await loadData();
+    await loadData({ silent: true });
   }
 
   async function runCoverUpload(slug: string, file: File) {
@@ -361,7 +549,7 @@ export function AdminDashboard() {
           : p,
       ),
     );
-    await loadData();
+    await loadData({ silent: true });
   }
 
   function openCoverUpload(slug: string) {
@@ -417,11 +605,12 @@ export function AdminDashboard() {
         : `커버 삭제: ${slug}.${deployNote}`,
     );
     setImageVersion((v) => v + 1);
-    await loadData();
+    await loadData({ silent: true });
   }
 
   const coverIssueCount = posts.filter((p) => p.coverStatus !== "ok").length;
-  const pinnedBufferSlugs = bufferDraftSlugs(posts);
+  const queueDrafts = queueDraftList(posts);
+  const pinnedBufferSlugs = queueDrafts.map((post) => post.slug);
   const visiblePosts =
     postFilter === "cover-issues"
       ? posts.filter((p) => p.coverStatus !== "ok")
@@ -436,6 +625,25 @@ export function AdminDashboard() {
     return <p className="text-sm text-muted-foreground">Loading admin...</p>;
   }
 
+  const lastRefreshedLabel = lastRefreshedAt
+    ? new Intl.DateTimeFormat("ko-KR", {
+        timeZone: "Asia/Seoul",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false,
+      }).format(new Date(lastRefreshedAt))
+    : null;
+
+  async function manualRefresh() {
+    setRefreshBusy(true);
+    try {
+      await loadData({ silent: true });
+    } finally {
+      setRefreshBusy(false);
+    }
+  }
+
   return (
     <div className="space-y-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -445,13 +653,34 @@ export function AdminDashboard() {
             Traffic overview and post management for aipick.shop
           </p>
         </div>
-        <button
-          type="button"
-          onClick={() => void logout()}
-          className="rounded-lg border border-border px-3 py-2 text-sm transition hover:bg-muted"
-        >
-          Log out
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-xs text-muted-foreground">
+            {lastRefreshedLabel ? `마지막 갱신 ${lastRefreshedLabel} KST` : ""}
+            {autoRefresh ? " · 30초 자동 확인" : " · 자동 확인 꺼짐"}
+          </span>
+          <button
+            type="button"
+            onClick={() => setAutoRefresh((v) => !v)}
+            className={`rounded-lg border px-3 py-2 text-xs transition hover:bg-muted ${autoRefresh ? "border-emerald-500/50 text-emerald-700 dark:text-emerald-300" : "border-border"}`}
+          >
+            {autoRefresh ? "자동 갱신 ON" : "자동 갱신 OFF"}
+          </button>
+          <button
+            type="button"
+            disabled={refreshBusy}
+            onClick={() => void manualRefresh()}
+            className="rounded-lg border border-border px-3 py-2 text-xs transition hover:bg-muted disabled:opacity-40"
+          >
+            {refreshBusy ? "확인 중…" : "지금 새로고침"}
+          </button>
+          <button
+            type="button"
+            onClick={() => void logout()}
+            className="rounded-lg border border-border px-3 py-2 text-sm transition hover:bg-muted"
+          >
+            Log out
+          </button>
+        </div>
       </div>
 
       {mutations?.mode === "github" && !mutations.githubConfigured ? (
@@ -490,15 +719,128 @@ export function AdminDashboard() {
             is already installed on the public site.
           </p>
         )}
+
+        <div className="mt-6 border-t border-border pt-4">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-base font-semibold">글별 성과 지표 (GA4 조회수 · 제휴 클릭)</h3>
+            <p className="text-xs text-muted-foreground">
+              {performance?.connected
+                ? `${performance.source === "ga4-live" ? "실시간 GA4" : "저장 스냅샷"}${performance.propertyIdMasked ? ` · property ${performance.propertyIdMasked}` : ""}${performance.generatedAtKst ? ` · 기준 ${performance.generatedAtKst}` : ""}${performance.dateRanges ? ` · ${performance.dateRanges.week} / ${performance.dateRanges.month}` : ""}`
+                : "성과 데이터 없음"}
+            </p>
+          </div>
+
+          {performance?.connected ? (
+            <div className="space-y-4">
+              <div className="grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
+                <MetricCard label="블로그 조회 (7d)" value={performance.totals?.views7d ?? 0} />
+                <MetricCard label="블로그 조회 (28d)" value={performance.totals?.views28d ?? 0} />
+                <MetricCard label="제휴 클릭 (7d)" value={performance.totals?.affiliateClicks7d ?? 0} />
+                <MetricCard label="제휴 클릭 (28d)" value={performance.totals?.affiliateClicks28d ?? 0} />
+              </div>
+
+              <div className="grid gap-4 lg:grid-cols-2">
+                <div className="rounded-lg border border-border bg-background p-4 text-sm">
+                  <p className="font-medium">인기 글 TOP (조회 7일 / 28일)</p>
+                  {(performance.topPosts ?? []).filter((p) => p.views7d > 0 || p.views28d > 0).length > 0 ? (
+                    <ol className="mt-2 space-y-2">
+                      {(performance.topPosts ?? [])
+                        .filter((p) => p.views7d > 0 || p.views28d > 0)
+                        .map((p, index) => (
+                          <li key={p.slug} className="flex flex-wrap items-baseline justify-between gap-2 border-b border-border/40 pb-1 last:border-0">
+                            <span className="min-w-0 flex-1 truncate">
+                              <span className="mr-1 text-xs text-muted-foreground">{index + 1}.</span>
+                              {p.titleKo || p.title || p.slug}
+                              <span className="ml-1 font-mono text-[10px] text-muted-foreground">{p.slug}</span>
+                            </span>
+                            <span className="whitespace-nowrap text-xs tabular-nums">
+                              <strong className="text-foreground">{p.views7d}</strong> / {p.views28d}
+                              {(p.affiliateClicks28d ?? 0) > 0 ? (
+                                <span className="ml-1 text-emerald-600 dark:text-emerald-400">클릭 {p.affiliateClicks28d}</span>
+                              ) : null}
+                            </span>
+                          </li>
+                        ))}
+                    </ol>
+                  ) : (
+                    <p className="mt-2 text-xs text-muted-foreground">아직 블로그 조회 데이터가 없습니다.</p>
+                  )}
+                </div>
+
+                <div className="rounded-lg border border-border bg-background p-4 text-sm">
+                  <p className="font-medium">저성과 글 (개선 필요 · 28일 조회 낮은 순)</p>
+                  {(performance.lowPosts ?? []).length > 0 ? (
+                    <ul className="mt-2 space-y-2">
+                      {(performance.lowPosts ?? []).slice(0, 8).map((p) => (
+                        <li key={p.slug} className="flex flex-wrap items-baseline justify-between gap-2 border-b border-border/40 pb-1 last:border-0">
+                          <span className="min-w-0 flex-1 truncate">
+                            {p.titleKo || p.title || p.slug}
+                            <span className="ml-1 font-mono text-[10px] text-muted-foreground">{p.slug}</span>
+                          </span>
+                          <span className="whitespace-nowrap text-xs tabular-nums text-muted-foreground">
+                            7d {p.views7d} / 28d <strong className={p.views28d === 0 ? "text-red-600 dark:text-red-400" : "text-foreground"}>{p.views28d}</strong>
+                            {typeof p.ageDays === "number" ? <span className="ml-1">({p.ageDays}일)</span> : null}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mt-2 text-xs text-muted-foreground">발행 3일 이상 된 글이 없거나 데이터가 없습니다.</p>
+                  )}
+                </div>
+              </div>
+
+              {(performance.topicPerformance ?? []).length > 0 ? (
+                <div className="rounded-lg border border-border bg-background p-4 text-sm">
+                  <p className="font-medium">주제별 성과 (평균 28일 조회)</p>
+                  <div className="mt-2 flex flex-wrap gap-2 text-xs">
+                    {(performance.topicPerformance ?? []).slice(0, 8).map((t) => (
+                      <span key={t.topicId} className="rounded-full border border-border px-2 py-1 text-muted-foreground">
+                        {t.topicId} · {t.posts}편 · 평균 {t.avgViews28d}
+                      </span>
+                    ))}
+                  </div>
+                  <p className="mt-2 text-[11px] text-muted-foreground">
+                    이 지표는 글작성 모듈(주제 선정 가중치 · 프롬프트 · CTA 개선)에 자동 피드백됩니다.
+                    {performance.feedback?.bestLocale ? ` 우세 언어: ${performance.feedback.bestLocale.toUpperCase()}` : ""}
+                  </p>
+                </div>
+              ) : null}
+
+              {performance.feedback?.text ? (
+                <details className="rounded-lg border border-border bg-background p-4 text-xs">
+                  <summary className="cursor-pointer font-medium text-foreground">
+                    글작성 모듈 피드백 요약 보기
+                  </summary>
+                  <pre className="mt-2 whitespace-pre-wrap font-sans text-xs text-muted-foreground">
+                    {performance.feedback.text}
+                  </pre>
+                </details>
+              ) : null}
+            </div>
+          ) : (
+            <p className="text-sm text-muted-foreground">
+              글별 성과 지표를 불러오지 못했습니다.
+              {performance?.error ? ` (${performance.error})` : ""} — Vercel 환경변수/Secrets·GitHub Actions Secrets에{" "}
+              <code className="rounded bg-muted px-1 py-0.5 text-xs">GA4_PROPERTY_ID</code>와{" "}
+              <code className="rounded bg-muted px-1 py-0.5 text-xs">GOOGLE_SERVICE_ACCOUNT_JSON</code>이 필요합니다.
+              작업 스케줄러(<code className="rounded bg-muted px-1 py-0.5 text-xs">post-performance-daily.yml</code>)가 매일 스냅샷을 갱신합니다.
+            </p>
+          )}
+        </div>
       </section>
 
       {automation ? (
         <section className="rounded-xl border border-border bg-surface p-5">
           <h2 className="mb-3 text-lg font-semibold">발행 스케줄 · 임시글 보관함</h2>
-          <div className="grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
             <MetricCard
               label="임시글 보관함"
               value={automation.draftLabel}
+            />
+            <MetricCard
+              label="발행 글 수"
+              value={automation.operationsBrief.publishedPostCount}
             />
             <MetricCard
               label="오늘 발행"
@@ -509,7 +851,30 @@ export function AdminDashboard() {
               value={automation.nextPublishAtKst ?? "미정"}
             />
             <MetricCard label="다음 간격" value={automation.gapLabel} />
+            <MetricCard
+              label="최근 발행 (KST)"
+              value={
+                automation.lastPublishAtKst ??
+                automation.latestPublished?.publishedAtKst ??
+                "—"
+              }
+            />
           </div>
+          {automation.latestPublished ? (
+            <p className="mt-3 text-xs text-muted-foreground">
+              최근 발행 글:{" "}
+              <strong className="text-foreground">
+                {automation.latestPublished.title}
+              </strong>{" "}
+              ({automation.latestPublished.slug}) · {automation.latestPublished.publishedAtKst}
+            </p>
+          ) : null}
+          {automation.queueQuota ? (
+            <p className="mt-1 text-xs text-muted-foreground">
+              오늘({automation.queueQuota.todayKst}) 발행 {automation.queueQuota.publishedToday}편 / 상한 {automation.queueQuota.dailyCap} · 남은 신규 슬롯 {automation.queueQuota.newQuotaLeft} · legacy 슬롯 {automation.queueQuota.legacyQuotaLeft}{" "}
+              (아래 Posts 최상단 순서 = publish-draft.mjs 실제 선택 순서)
+            </p>
+          ) : null}
           {automation.schedulerPaused ? (
             <p className="mt-3 rounded-lg border border-violet-500/40 bg-violet-500/10 px-4 py-3 text-sm font-medium text-violet-800 dark:text-violet-200">
               스케줄러 중단됨 — 자동 발행·임시글 보충 없음. Selahim MONITOR에서
@@ -624,31 +989,53 @@ export function AdminDashboard() {
               배지 글을 Preview로 검토한 뒤 발행 여부를 판단하세요.
             </p>
           )}
-          {pinnedBufferSlugs.length > 0 ? (
+          {queueDrafts.length > 0 ? (
             <div className="mt-4 rounded-lg border border-border/70 bg-background p-4 text-sm">
-              <p className="font-medium">임시글 보관함 · 사람 검토 대기</p>
+              <p className="font-medium">임시글 보관함 · 발행 예정 순서 (publish-draft.mjs 선택 순)</p>
               <p className="mt-1 text-xs text-muted-foreground">
-                자동 발행 전 Preview로 확인하세요. Draft 배지 글만 여기 표시됩니다.
+                #1이 다음 발행 후보입니다. 자동 발행 전 Preview로 확인하세요.
+                보류(publishAfter) 글은 순번 뒤에 표시됩니다.
               </p>
               <ul className="mt-3 space-y-2">
-                {pinnedBufferSlugs.map((slug) => {
-                  const post = posts.find((p) => p.slug === slug);
-                  return (
-                    <li
-                      key={slug}
-                      className="flex flex-wrap items-center justify-between gap-2 border-b border-border/40 pb-2 last:border-0 last:pb-0"
-                    >
-                      <span className="font-medium">{post?.titleKo || post?.titleEn || slug}</span>
-                      <span className="text-xs text-muted-foreground">{slug}</span>
-                      <a
-                        href={`/admin/preview/${slug}`}
-                        className="text-xs text-blue-600 underline dark:text-blue-400"
+                {queueDrafts.map((post) => (
+                  <li
+                    key={post.slug}
+                    className="flex flex-wrap items-center justify-between gap-2 border-b border-border/40 pb-2 last:border-0 last:pb-0"
+                  >
+                    <span className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
+                      <span
+                        className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                          typeof post.publishQueueRank === "number"
+                            ? post.publishQueueRank === 1
+                              ? "bg-emerald-500/20 text-emerald-700 dark:text-emerald-300"
+                              : "bg-sky-500/15 text-sky-700 dark:text-sky-300"
+                            : "bg-amber-500/15 text-amber-700 dark:text-amber-300"
+                        }`}
                       >
-                        Preview
-                      </a>
-                    </li>
-                  );
-                })}
+                        {typeof post.publishQueueRank === "number"
+                          ? `#${post.publishQueueRank}`
+                          : "보류"}
+                      </span>
+                      <span className="font-medium">
+                        {post.titleKo || post.titleEn || post.slug}
+                      </span>
+                      <span className="font-mono text-[10px] text-muted-foreground">
+                        {post.slug}
+                      </span>
+                      {post.publishQueueNote ? (
+                        <span className="text-[11px] text-muted-foreground">
+                          · {post.publishQueueNote}
+                        </span>
+                      ) : null}
+                    </span>
+                    <a
+                      href={`/admin/preview/${post.slug}`}
+                      className="text-xs text-blue-600 underline dark:text-blue-400"
+                    >
+                      Preview
+                    </a>
+                  </li>
+                ))}
               </ul>
             </div>
           ) : null}
@@ -814,6 +1201,7 @@ export function AdminDashboard() {
                 <th className="px-3 py-2 font-medium">Slug</th>
                 <th className="px-3 py-2 font-medium">Title (EN)</th>
                 <th className="px-3 py-2 font-medium">Status</th>
+                <th className="px-3 py-2 font-medium">성과 7d / 28d</th>
                 <th className="px-3 py-2 font-medium">작성일</th>
                 <th className="px-3 py-2 font-medium">Locales</th>
                 <th className="px-3 py-2 font-medium">Actions</th>
@@ -857,6 +1245,39 @@ export function AdminDashboard() {
                     >
                       {post.draft ? "Draft" : "Published"}
                     </span>
+                    )}
+                    {typeof post.publishQueueRank === "number" ? (
+                      <span
+                        className={`ml-1 inline-flex rounded-full px-2 py-1 text-xs font-medium ${
+                          post.publishQueueRank === 1
+                            ? "bg-emerald-500/20 text-emerald-700 dark:text-emerald-300"
+                            : "bg-sky-500/15 text-sky-700 dark:text-sky-300"
+                        }`}
+                        title={post.publishQueueNote}
+                      >
+                        발행 예정 #{post.publishQueueRank}
+                      </span>
+                    ) : post.publishQueueStatus === "deferred" ? (
+                      <span className="ml-1 inline-flex rounded-full bg-amber-500/15 px-2 py-1 text-xs font-medium text-amber-700 dark:text-amber-300">
+                        발행 보류
+                      </span>
+                    ) : null}
+                  </td>
+                  <td className="px-3 py-3 text-muted-foreground">
+                    {post.draft ? (
+                      <span className="text-xs">—</span>
+                    ) : (
+                      <div className="text-xs leading-snug tabular-nums">
+                        <span className="font-medium text-foreground">
+                          {(post.views7d ?? 0).toLocaleString()}
+                        </span>{" / "}
+                        {(post.views28d ?? 0).toLocaleString()}
+                        {(post.affiliateClicks28d ?? 0) > 0 ? (
+                          <span className="ml-1 text-[10px] text-emerald-600 dark:text-emerald-400">
+                            클릭 {post.affiliateClicks28d}
+                          </span>
+                        ) : null}
+                      </div>
                     )}
                   </td>
                   <td className="px-3 py-3 text-muted-foreground">
@@ -1009,7 +1430,7 @@ export function AdminDashboard() {
               {visiblePosts.length === 0 ? (
                 <tr>
                   <td
-                    colSpan={7}
+                    colSpan={8}
                     className="px-3 py-8 text-center text-muted-foreground"
                   >
                     {postFilter === "cover-issues"

@@ -28,6 +28,7 @@
     "automation:distribute": "node scripts/automation/distributor.mjs distribute",
     "automation:index-on-push": "node scripts/automation/distributor.mjs on-push",
     "automation:index-backfill": "node scripts/automation/distributor.mjs backfill-missing",
+    "performance:collect": "node scripts/automation/post-performance.mjs",
     "guardian:check-boundary": "node scripts/lib/guardian/check-boundary.mjs",
     "guardian:check-render-boundary": "node scripts/render-guardian-check.mjs",
     "guardian:smoke-test": "node scripts/guardian-smoke-test.mjs",

@@ -3,8 +3,14 @@ import {
   canAccessAdmin,
   getAdminSessionFromCookies,
 } from "@/lib/admin-auth";
-import { getAdminAnalytics, getAutomationStatus, getAdminPosts, coverApisReady, createManualPost } from "@/lib/admin-actions";
-import { isServerlessRuntime } from "@/lib/posts-admin";
+import {
+  createManualPost,
+  getAdminDashboardData,
+} from "@/lib/admin-actions";
+
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+export const fetchCache = "force-no-store";
 
 async function requireAdmin(request: Request) {
   const hasSession = await getAdminSessionFromCookies();
@@ -20,20 +26,10 @@ export async function GET(request: Request) {
   }
 
   try {
-    const [posts, analytics, automation] = await Promise.all([
-      getAdminPosts(),
-      getAdminAnalytics(),
-      getAutomationStatus(),
-    ]);
-
-    return NextResponse.json({
-      posts,
-      analytics,
-      automation,
-      coverApisReady: coverApisReady(),
-      mutations: {
-        mode: isServerlessRuntime() ? "github" : "local",
-        githubConfigured: Boolean(process.env.GITHUB_TOKEN?.trim()),
+    const data = await getAdminDashboardData();
+    return NextResponse.json(data, {
+      headers: {
+        "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0",
       },
     });
   } catch (error) {

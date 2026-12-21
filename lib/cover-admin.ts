@@ -383,7 +383,17 @@ export async function enrichPostsWithCover(
 
   for (const post of posts) {
     try {
-      const data = await readPostDataForAdmin(post.slug);
+      // Rows from listPostsForAdmin/Live already parsed these frontmatter files —
+      // reuse them instead of re-fetching every post over GitHub.
+      const data = post.coverMetaLoaded
+        ? ({
+            coverImage: post.coverImage,
+            coverImageProvider: post.coverImageProvider,
+            coverImageAssetId: post.coverImageAssetId,
+            coverImageAlt: post.coverImageAlt,
+            coverImageAltKo: post.coverImageAltKo,
+          } as Record<string, unknown>)
+        : await readPostDataForAdmin(post.slug);
       const cover = await assessCoverFromData(post.slug, data);
       enriched.push({
         ...post,

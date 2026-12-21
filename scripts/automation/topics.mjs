@@ -29,6 +29,7 @@ import {
   wouldViolateTaxonomyGroupSpread,
 } from "../lib/topic-diversity.mjs";
 import { topicSupportsModelDeepDive } from "../lib/popular-model-picks.mjs";
+import { getTopicPerformanceScores } from "../lib/post-performance.mjs";
 
 export const POST_TOPICS = PRODUCT_TOPICS;
 
@@ -72,15 +73,15 @@ function formatBlockedFn(topic, contentProfile, coverage, clusterCoverage) {
   );
 }
 
-function pickFromCandidates(candidates, recentlyUsed, roadmapPhase) {
+function pickFromCandidates(candidates, recentlyUsed, roadmapPhase, performanceScores = null) {
   const fresh = candidates.filter((t) => !recentlyUsed.has(t.id));
   const pool = fresh.length > 0 ? fresh : candidates;
 
   if (roadmapPhase !== "format-rotation") {
-    return pickSeasonalTopic(pool, recentlyUsed, new Date(), { lightSeason: true });
+    return pickSeasonalTopic(pool, recentlyUsed, new Date(), { lightSeason: true, performanceScores });
   }
 
-  return pickSeasonalTopic(pool, recentlyUsed, new Date());
+  return pickSeasonalTopic(pool, recentlyUsed, new Date(), { performanceScores });
 }
 
 /**
@@ -95,6 +96,14 @@ export function pickTopic(state, options = {}) {
   const coverage = getTopicFormatCoverage();
   const clusterCoverage = getClusterFormatCoverage();
   const roadmapPhase = getRoadmapPhase(coverage);
+  const performanceScores = getTopicPerformanceScores(process.cwd());
+  if (Object.keys(performanceScores).length > 0) {
+    console.log(
+      `Topic performance bias (GA4): ${Object.entries(performanceScores)
+        .map(([id, score]) => `${id}${score >= 0 ? "+" : ""}${score}`)
+        .join(", ")}`,
+    );
+  }
 
   console.log(
     `Content roadmap: ${roadmapPhase} — ${describeRoadmapPhase(roadmapPhase, coverage)}`,
@@ -194,7 +203,7 @@ export function pickTopic(state, options = {}) {
     );
   }
 
-  let topic = pickFromCandidates(candidates, recentlyUsed, roadmapPhase);
+  let topic = pickFromCandidates(candidates, recentlyUsed, roadmapPhase, performanceScores);
 
   const violation = wouldViolateTopicDiversity(topic, topicHistory);
   if (violation.blocked) {
@@ -214,7 +223,7 @@ export function pickTopic(state, options = {}) {
       roadmapPhase,
     );
     if (fallback.length > 0) {
-      topic = pickFromCandidates(fallback, recentlyUsed, roadmapPhase);
+      topic = pickFromCandidates(fallback, recentlyUsed, roadmapPhase, performanceScores);
     }
   }
 

@@ -6,9 +6,12 @@ import {
   formatSkeletonForPrompt,
   PROMPT_DIVERSITY_RULE,
 } from "../lib/variants/section-skeletons.mjs";
+import { loadPerformancePromptSection } from "../lib/post-performance.mjs";
 
 export function buildGenerationPrompt(topic, year, contentProfile = "buying-guide", options = {}) {
   const templatePath = getTemplatePath(contentProfile);
+  const performanceSection =
+    options.performanceSection ?? loadPerformancePromptSection(process.cwd());
   const season = getCurrentSeason();
   const events = getActiveSeasonalEvents()
     .map((e) => e.label)
@@ -56,7 +59,7 @@ Writing mode: ${writingMode}
 Template: ${templatePath}
 Year context: ${year}
 Season priority (KST): ${season}${events ? ` — active events: ${events}` : ""}
-${benchmarkSection}${modelPickSection}${skeletonSection}
+${benchmarkSection}${modelPickSection}${skeletonSection}${performanceSection}
 
 MANDATORY RULES (violations = rejection):
 1. Google Content Guidelines: original, helpful, people-first. No copied manufacturer marketing copy. Verifiable specs with clear methodology. No clickbait. Title must match body.
@@ -74,6 +77,7 @@ MANDATORY RULES (violations = rejection):
 11. Publish integrity gate (auto-checked before draft save & LIVE): no calendar year (20xx) in titles; EN titles must not start with How to / Stop / Why you / What to / When to; no hangul-latin typos in Korean (e.g. 백그ra운드); no Hanja/CJK ideographs in Korean (use Hangul only — e.g. 과대 not 誇大, 독창적 not 독찴적); ≥3 Related guides links to published slugs only; ≥3 tags; ≥4 H2 sections (head-to-head ≥3); locale-correct internal links (/en/ in en.md, /ko/ in ko.md); no duplicate H2 headings; no draft/preview URLs in body.
 12. FAQ: include ## FAQ / ## 자주 묻는 질문 with 3–5 pairs. Questions = beginner-curious (natural Korean/English), NOT templates like "어떤 사용자에게 가장 잘 맞나요" or "체크리스트의 ○○은 왜 구매 전에". Answers = warm editorial team voice, 4–6 sentences, easy examples.
 13. Quality (AdSense review): KO ≥4500 chars (prefer 6500+); name ≥3 current retail models and ≥2 brands when the topic is a product roundup; mention 3-year total cost of ownership where it changes the bill. Do NOT stamp identical H2 labels such as "Models this report shortlists" or canned phrases (Editorial read / Review concern / Analysis takeaway) on every post — paraphrase. Skip/risk or comparison table + FAQ with H3 questions still required. No ad slots.
+13b. Performance feedback (when a PERFORMANCE FEEDBACK section is present above): mirror what already earns views only in structure/depth — sharper comparison table, fresher verified prices, decision-focused FAQ, and a concrete who-should-buy verdict with clear affiliate CTA context. For low-performing angles, change the angle instead of cloning the outline. Never paste traffic numbers or GA metrics into the article body; stay AdSense-safe (no hard-sell, no fake urgency).
 
 ${topic.liveData ? `Use these placeholders in body where prices/dates appear:
 - {{today}} or {{today_locale}} for dates

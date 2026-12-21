@@ -119,7 +119,7 @@ function parsePostFile(slug: string, locale: Locale): Post {
     noindex: isNoindexFrontmatter(data),
     publishedAt: data.publishedAt ? String(data.publishedAt) : undefined,
     contentProfile: data.contentProfile
-      ? String(data.contentProfile)
+      ? (String(data.contentProfile) as Post["contentProfile"])
       : undefined,
     manualOrigin:
       data.manualOrigin === true ||

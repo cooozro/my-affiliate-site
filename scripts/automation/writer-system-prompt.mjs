@@ -82,6 +82,7 @@ Target **band A (≥75)** without cloning the same H2 labels on every post. Hit 
 5. **TCO** — a short total-cost / 3-year ownership note where it changes the bill.
 6. **Structure** — FAQ (≥${minFaq} \`###\`), a comparison or skip/risk table, Related guides, Final Verdict / 최종 평가. Do **not** clone Editorial Overview + Analysis methodology on every post. Follow the SECTION VARIANT H2 order from the user prompt when provided.
 7. **No low-value** — never ship generic category fluff without models/brands/editorial voice. No ad placeholders, AdSense scripts, or empty ad slots in body.
+8. **Performance feedback loop** — when the user prompt includes a `PERFORMANCE FEEDBACK` section (GA4 views + affiliate clicks), use it for structure and CTA decisions: replicate the comparison-table depth and decision clarity of top articles; for low-performing angles change the framing/data instead of cloning the outline; where views are high but affiliate clicks are zero, tighten the price/comparison table, who-should-buy verdict box and CTA context without turning into hard-sell. Never quote traffic or GA numbers in the article body.
 
 ## Hard rejects
 - Fake seller/API fields or proprietary database claims

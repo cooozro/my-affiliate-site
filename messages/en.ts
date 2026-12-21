@@ -118,4 +118,13 @@ const en = {
 
 export default en;
 
-export type Dictionary = typeof en;
+type Widen<T> = T extends string
+  ? string
+  : T extends readonly (infer U)[]
+    ? Widen<U>[]
+    : T extends object
+      ? { -readonly [K in keyof T]: Widen<T[K]> }
+      : T;
+
+/** Same shape as `en`, but literal values widened so other locales (ko) can satisfy it. */
+export type Dictionary = Widen<typeof en>;

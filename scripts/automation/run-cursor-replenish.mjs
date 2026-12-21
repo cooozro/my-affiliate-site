@@ -68,6 +68,7 @@ import {
   getRoadmapPhase,
 } from "../lib/content-roadmap.mjs";
 import { getTopicFormatCoverage } from "../lib/topic-coverage.mjs";
+import { loadPerformancePromptSection } from "../lib/post-performance.mjs";
 
 function buildCursorPrompt(request) {
   const topic = request.topic ?? {};
@@ -79,6 +80,7 @@ function buildCursorPrompt(request) {
   const coverage = getTopicFormatCoverage();
   const roadmapPhase = getRoadmapPhase(coverage);
   const roadmapNote = describeRoadmapPhase(roadmapPhase, coverage);
+  const performanceSection = loadPerformancePromptSection(process.cwd());
 
   const benchmarkBlock =
     writingMode === "benchmark" && request.benchmarkOutline
@@ -116,6 +118,7 @@ ${benchmarkBlock}
 - liveData: ${topic.liveData ? "true — use {{today}}, {{today_locale}}, {{usd_krw_rate}}, {{krw:29.99}}" : "false"}
 
 Follow ${templatePath} for section structure.
+${performanceSection ? `\n${performanceSection}\nUse the performance feedback to sharpen the comparison table, FAQ and CTA context (never quote traffic numbers in the article).\n` : ""}
 
 Content requirements (each locale):
 - Meet minimum length for profile ${contentProfile}

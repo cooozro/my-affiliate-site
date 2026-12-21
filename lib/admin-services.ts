@@ -19,6 +19,7 @@ function getToken(): string {
 async function githubRequest(path: string, init: RequestInit = {}) {
   const response = await fetch(`${GITHUB_API}/repos/${getRepo()}/contents/${path}`, {
     ...init,
+    cache: "no-store",
     headers: {
       Authorization: `Bearer ${getToken()}`,
       Accept: "application/vnd.github+json",
@@ -347,6 +348,7 @@ async function getGoogleAccessToken(scopes: string[]) {
       grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
       assertion: jwt,
     }),
+    cache: "no-store",
   });
 
   if (!response.ok) return null;
@@ -380,6 +382,7 @@ export async function fetchGaSummary(): Promise<GaSummary | null> {
           "Content-Type": "application/json",
         },
         body: JSON.stringify(body),
+        cache: "no-store",
       },
     );
     if (!response.ok) return null;
@@ -425,6 +428,47 @@ export async function tryReadGithubJson(
     const message = error instanceof Error ? error.message : String(error);
     if (message.includes("404")) return null;
     console.warn(`tryReadGithubJson(${filePath}):`, message);
+    return null;
+  }
+}
+
+/**
+ * Latest main commit SHA — cheap change fingerprint for admin auto-refresh.
+ * Public repo, so the token is optional (uses token when present).
+ */
+export async function fetchGithubMainSha(): Promise<{
+  sha: string;
+  committedAt: string | null;
+} | null> {
+  const token = process.env.GITHUB_TOKEN?.trim();
+  const request = async (withAuth: boolean) => {
+    const response = await fetch(`${GITHUB_API}/repos/${getRepo()}/commits/main`, {
+      headers: {
+        Accept: "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        ...(withAuth && token ? { Authorization: `Bearer ${token}` } : {}),
+      },
+      cache: "no-store",
+    });
+    if (!response.ok) return null;
+    const data = (await response.json()) as {
+      sha?: string;
+      commit?: { committer?: { date?: string }; author?: { date?: string } };
+    };
+    if (!data.sha) return null;
+    return {
+      sha: data.sha,
+      committedAt:
+        data.commit?.committer?.date ?? data.commit?.author?.date ?? null,
+    };
+  };
+  try {
+    const authed = await request(true);
+    if (authed) return authed;
+    // Invalid/expired token → public repo still readable unauthenticated.
+    if (token) return await request(false);
+    return null;
+  } catch {
     return null;
   }
 }

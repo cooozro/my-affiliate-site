@@ -3,8 +3,15 @@ import "server-only";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { sortAdminPostRows } from "@/lib/admin-only-posts";
-import { listGithubDirectory, readGithubFile } from "@/lib/admin-services";
+import {
+  LEGACY_DRAFT_FALLBACK_SLUGS,
+  sortAdminPostRows,
+} from "@/lib/admin-only-posts";
+import {
+  listGithubDirectory,
+  readGithubFile,
+  readGithubFilePublic,
+} from "@/lib/admin-services";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 
@@ -24,6 +31,35 @@ export type AdminPostRow = {
   automationBuffer?: boolean;
   /** true = human-written in admin — excluded from scheduler write/publish counts */
   manualOrigin?: boolean;
+  /** Publish-queue metadata parsed from frontmatter (used for queue simulation + filters). */
+  tags?: string[];
+  legacyDraft?: boolean;
+  publishAfter?: string | null;
+  scheduledPublishDate?: string | null;
+  topicId?: string | null;
+  topicCluster?: string | null;
+  contentAngle?: string | null;
+  category?: string | null;
+  contentProfile?: string | null;
+  /** createdAt, or mtime fallback for drafts missing createdAt (matches listDrafts). */
+  queueCreatedAt?: string;
+  /** Cover metadata parsed in the same pass — avoids re-reading GitHub per row. */
+  coverImage?: string;
+  coverImageProvider?: string;
+  coverImageAssetId?: string | number;
+  coverImageAlt?: string;
+  coverImageAltKo?: string;
+  coverMetaLoaded?: boolean;
+  /** Filled by lib/admin-publish-queue.ts */
+  publishQueueRank?: number;
+  publishQueueStatus?: "next" | "queued" | "deferred";
+  publishQueueNote?: string;
+  deferredUntil?: string | null;
+  /** Per-post GA4 metrics (admin dashboard only) */
+  views7d?: number;
+  views28d?: number;
+  affiliateClicks7d?: number;
+  affiliateClicks28d?: number;
 };
 
 function sortAdminRows(rows: AdminPostRow[]): AdminPostRow[] {
@@ -58,144 +94,153 @@ export function writePostFile(
   return filePath;
 }
 
+function optionalString(value: unknown): string | undefined {
+  if (value === null || value === undefined) return undefined;
+  const text = String(value).trim();
+  return text || undefined;
+}
+
+function buildAdminRowFromData(
+  slug: string,
+  input: {
+    enData?: Record<string, unknown>;
+    koData?: Record<string, unknown>;
+    hasEn: boolean;
+    hasKo: boolean;
+    createdFallback?: string;
+  },
+): AdminPostRow {
+  const en = input.enData ?? {};
+  const ko = input.koData ?? {};
+  const primary = input.hasEn ? en : ko;
+
+  const draft = Boolean(primary.draft);
+  const automationBuffer =
+    typeof primary.automationBuffer === "boolean"
+      ? primary.automationBuffer
+      : undefined;
+  const legacyFlag = primary.legacyDraft;
+  const legacyDraft =
+    legacyFlag === true ||
+    (legacyFlag !== false && LEGACY_DRAFT_FALLBACK_SLUGS.has(slug));
+  const manualOrigin =
+    primary.manualOrigin === true ||
+    primary.writingProvider === "manual" ||
+    (typeof primary.manualOrigin === "string" && primary.manualOrigin === "true");
+
+  const tags = Array.isArray(primary.tags)
+    ? primary.tags.map((tag) => String(tag))
+    : undefined;
+  const coverImage = optionalString(primary.coverImage);
+  const coverImageProvider = optionalString(primary.coverImageProvider);
+  const coverImageAssetId =
+    typeof primary.coverImageAssetId === "string" ||
+    typeof primary.coverImageAssetId === "number"
+      ? primary.coverImageAssetId
+      : undefined;
+
+  const createdAt = optionalString(primary.createdAt);
+  const updatedAt = optionalString(primary.updatedAt);
+  const date = String(primary.date ?? "");
+  const queueCreatedAt =
+    createdAt ??
+    (draft
+      ? input.createdFallback
+      : date || undefined);
+
+  return {
+    slug,
+    titleEn: String(en.title ?? ko.title ?? slug),
+    titleKo: String(ko.title ?? en.title ?? slug),
+    draft,
+    date,
+    updatedAt,
+    publishedAt: optionalString(primary.publishedAt),
+    createdAt,
+    hasEn: input.hasEn,
+    hasKo: input.hasKo,
+    liveData: Boolean(primary.liveData),
+    automationBuffer,
+    manualOrigin: manualOrigin || undefined,
+    tags,
+    legacyDraft: legacyDraft || undefined,
+    publishAfter: optionalString(primary.publishAfter) ?? null,
+    scheduledPublishDate: optionalString(primary.scheduledPublishDate) ?? null,
+    topicId: optionalString(primary.topicId) ?? null,
+    topicCluster: optionalString(primary.topicCluster) ?? null,
+    contentAngle: optionalString(primary.contentAngle) ?? null,
+    category: optionalString(primary.category) ?? null,
+    contentProfile: optionalString(primary.contentProfile) ?? null,
+    queueCreatedAt,
+    coverImage,
+    coverImageProvider,
+    coverImageAssetId,
+    coverImageAlt: optionalString(primary.coverImageAlt),
+    coverImageAltKo: optionalString(primary.coverImageAltKo),
+    coverMetaLoaded: true,
+  };
+}
+
 export function listPostsForAdmin(): AdminPostRow[] {
-  const rows = listSlugDirs()
-    .map((slug) => {
-      const enPath = path.join(POSTS_DIR, slug, "en.md");
-      const koPath = path.join(POSTS_DIR, slug, "ko.md");
-      const hasEn = fs.existsSync(enPath);
-      const hasKo = fs.existsSync(koPath);
+  const rows: AdminPostRow[] = [];
 
-      let titleEn = slug;
-      let titleKo = slug;
-      let draft = false;
-      let date = "";
-      let updatedAt: string | undefined;
-      let publishedAt: string | undefined;
-      let createdAt: string | undefined;
-      let liveData = false;
-      let automationBuffer: boolean | undefined;
-      let manualOrigin: boolean | undefined;
+  for (const slug of listSlugDirs()) {
+    const enPath = path.join(POSTS_DIR, slug, "en.md");
+    const koPath = path.join(POSTS_DIR, slug, "ko.md");
+    const hasEn = fs.existsSync(enPath);
+    const hasKo = fs.existsSync(koPath);
+    if (!hasEn && !hasKo) continue;
 
-      if (hasEn) {
-        const en = readPostFile(slug, "en");
-        titleEn = String(en.data.title ?? slug);
-        draft = Boolean(en.data.draft);
-        date = String(en.data.date ?? "");
-        updatedAt = en.data.updatedAt ? String(en.data.updatedAt) : undefined;
-        publishedAt = en.data.publishedAt
-          ? String(en.data.publishedAt)
-          : undefined;
-        createdAt = en.data.createdAt ? String(en.data.createdAt) : undefined;
-        liveData = Boolean(en.data.liveData);
-        if (typeof en.data.automationBuffer === "boolean") {
-          automationBuffer = en.data.automationBuffer;
-        }
-        if (en.data.manualOrigin === true || en.data.writingProvider === "manual") {
-          manualOrigin = true;
-        }
-      }
+    const enData = hasEn ? readPostFile(slug, "en").data : undefined;
+    const koData = hasKo ? readPostFile(slug, "ko").data : undefined;
+    let createdFallback: string | undefined;
+    try {
+      createdFallback = fs.statSync(enPath).mtime.toISOString();
+    } catch {
+      createdFallback = undefined;
+    }
 
-      if (hasKo) {
-        const ko = readPostFile(slug, "ko");
-        titleKo = String(ko.data.title ?? slug);
-        if (!hasEn) {
-          draft = Boolean(ko.data.draft);
-          date = String(ko.data.date ?? "");
-          if (typeof ko.data.automationBuffer === "boolean") {
-            automationBuffer = ko.data.automationBuffer;
-          }
-        }
-      }
-
-      return {
-        slug,
-        titleEn,
-        titleKo,
-        draft,
-        date,
-        updatedAt,
-        publishedAt,
-        createdAt,
+    rows.push(
+      buildAdminRowFromData(slug, {
+        enData: enData as Record<string, unknown> | undefined,
+        koData: koData as Record<string, unknown> | undefined,
         hasEn,
         hasKo,
-        liveData,
-        automationBuffer,
-        manualOrigin,
-      };
-    })
-    .filter((row) => row.hasEn || row.hasKo);
+        createdFallback,
+      }),
+    );
+  }
+
   return sortAdminRows(rows);
 }
 
 async function buildAdminRowFromGithub(slug: string): Promise<AdminPostRow | null> {
-  let titleEn = slug;
-  let titleKo = slug;
-  let draft = false;
-  let date = "";
-  let updatedAt: string | undefined;
-  let publishedAt: string | undefined;
-  let createdAt: string | undefined;
-  let liveData = false;
-  let automationBuffer: boolean | undefined;
-  let manualOrigin: boolean | undefined;
-  let hasEn = false;
-  let hasKo = false;
+  let enData: Record<string, unknown> | undefined;
+  let koData: Record<string, unknown> | undefined;
 
-  for (const locale of ["en", "ko"] as const) {
-    try {
-      const { content } = await readGithubFile(`content/posts/${slug}/${locale}.md`);
-      const { data } = matter(content);
-      hasEn = locale === "en" ? true : hasEn;
-      hasKo = locale === "ko" ? true : hasKo;
-
-      if (locale === "en") {
-        titleEn = String(data.title ?? slug);
-        draft = Boolean(data.draft);
-        date = String(data.date ?? "");
-        updatedAt = data.updatedAt ? String(data.updatedAt) : undefined;
-        publishedAt = data.publishedAt ? String(data.publishedAt) : undefined;
-        createdAt = data.createdAt ? String(data.createdAt) : undefined;
-        liveData = Boolean(data.liveData);
-        if (typeof data.automationBuffer === "boolean") {
-          automationBuffer = data.automationBuffer;
-        }
-        if (data.manualOrigin === true || data.writingProvider === "manual") {
-          manualOrigin = true;
-        }
-      }
-      if (locale === "ko") {
-        titleKo = String(data.title ?? slug);
-        if (!hasEn) {
-          draft = Boolean(data.draft);
-          date = String(data.date ?? "");
-          if (typeof data.automationBuffer === "boolean") {
-            automationBuffer = data.automationBuffer;
-          }
-        }
-      }
-    } catch {
-      /* locale missing on GitHub */
-    }
+  // Public raw read (no API rate-limit) with authenticated fallback.
+  try {
+    const { content } = await readGithubFilePublic(`content/posts/${slug}/en.md`);
+    enData = matter(content).data as Record<string, unknown>;
+  } catch {
+    /* locale missing on GitHub */
+  }
+  try {
+    const { content } = await readGithubFilePublic(`content/posts/${slug}/ko.md`);
+    koData = matter(content).data as Record<string, unknown>;
+  } catch {
+    /* locale missing on GitHub */
   }
 
-  if (!hasEn && !hasKo) return null;
+  if (!enData && !koData) return null;
 
-  return {
-    slug,
-    titleEn,
-    titleKo,
-    draft,
-    date,
-    updatedAt,
-    publishedAt,
-    createdAt,
-    hasEn,
-    hasKo,
-    liveData,
-    automationBuffer,
-    manualOrigin,
-  };
+  return buildAdminRowFromData(slug, {
+    enData,
+    koData,
+    hasEn: Boolean(enData),
+    hasKo: Boolean(koData),
+    createdFallback: undefined,
+  });
 }
 
 /** Live GitHub main — avoids stale Vercel bundle after admin delete. */
@@ -208,9 +253,9 @@ export async function listPostsForAdminLive(): Promise<AdminPostRow[]> {
         .map((entry) => entry.name ?? entry.path.split("/").pop() ?? "")
         .filter(Boolean);
 
-      // Batch reads to finish faster; fall back below on rate-limit / API errors.
+      // Batch raw reads — fast and does not burn GitHub API rate limit.
       const rows: AdminPostRow[] = [];
-      const batchSize = 8;
+      const batchSize = 24;
       for (let i = 0; i < slugs.length; i += batchSize) {
         const batch = slugs.slice(i, i + batchSize);
         const built = await Promise.all(

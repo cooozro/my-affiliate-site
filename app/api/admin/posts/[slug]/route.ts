@@ -26,11 +26,12 @@ async function requireAdmin(request: Request) {
 }
 
 function bustPublicPostCaches(slug: string) {
-  revalidateTag(AIPICK_POSTS_CACHE_TAG);
+  revalidateTag(AIPICK_POSTS_CACHE_TAG, { expire: 0 });
   revalidatePath("/en");
   revalidatePath("/ko");
   revalidatePath(`/en/blog/${slug}`);
   revalidatePath(`/ko/blog/${slug}`);
+  revalidatePath("/admin");
 }
 
 export async function PATCH(request: Request, context: RouteContext) {

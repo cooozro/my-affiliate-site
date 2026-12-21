@@ -11,6 +11,7 @@ import {
   commitPostChanges,
   deletePostOnGithub,
   fetchGaSummary,
+  fetchGithubMainSha,
   readGithubFile,
   tryReadGithubJson,
   writeGithubFile,
@@ -19,6 +20,7 @@ import {
   assertGithubAdminConfigured,
   deletePostLocally,
   draftPostLocally,
+  isServerlessRuntime,
   listPostsForAdminLive,
   publishPostLocally,
   readPostFile,
@@ -38,6 +40,7 @@ import {
 import {
   isAdminPublishBlocked,
   isAutomationBufferDraft,
+  sortAdminPostRows,
 } from "@/lib/admin-only-posts";
 import {
   filterHealthIssuesForAdmin,
@@ -48,6 +51,25 @@ import {
 import matter from "gray-matter";
 import { markdownBodyToHtml } from "@/lib/markdown-to-html";
 import { notifySelahimAipickSync } from "@/lib/selahim-sync";
+
+export type AdminPublishQueueItem = {
+  slug: string;
+  rank: number | null;
+  status: "next" | "queued" | "deferred";
+  legacyDraft: boolean;
+  dayOffset: number | null;
+  deferredUntil: string | null;
+  note: string;
+  title?: string;
+  topicId?: string;
+};
+
+export type AdminLatestPublished = {
+  slug: string;
+  title: string;
+  publishedAt: string;
+  publishedAtKst: string;
+};
 
 export type AutomationStatus = {
   mode: "publish-only";
@@ -71,6 +93,18 @@ export type AutomationStatus = {
   publishCountToday: number;
   maxPublishPerDay: number;
   lastPublishAt: string | null;
+  lastPublishAtKst: string | null;
+  latestPublished: AdminLatestPublished | null;
+  publishQueue: AdminPublishQueueItem[];
+  queueQuota: {
+    todayKst: string;
+    dailyCap: number;
+    publishedToday: number;
+    legacyToday: number;
+    newQuotaLeft: number;
+    legacyQuotaLeft: number;
+    legacyRemaining: boolean;
+  } | null;
   stateSource: "github" | "bundle";
   healthIssues: Array<{ code: string; message: string; severity: string }>;
   manualReviewQueue: Array<{
@@ -310,8 +344,8 @@ async function revalidateManualReviewQueue(
       });
       if (result.ok || result.exempt || result.neverPublish) continue;
 
-      let issues = integrityIssuesFlat(result).filter(
-        (issue) => !isManualReviewNoiseIssue(issue),
+      const issues = integrityIssuesFlat(result).filter(
+        (issue: string) => !isManualReviewNoiseIssue(issue),
       );
       if (issues.length === 0) continue;
 
@@ -329,13 +363,318 @@ function isSchedulerPausedFromState(state: Record<string, unknown>): boolean {
   return state.schedulerPaused === true;
 }
 
-export async function getAutomationStatus(): Promise<AutomationStatus> {
-  const { state, source: stateSource } = await loadAutomationState();
+type PreloadedAdminContext = {
+  posts?: AdminPostRow[];
+  state?: Record<string, unknown>;
+  stateSource?: "github" | "bundle";
+};
+
+function kstDateTimeString(iso: string | null | undefined): string | null {
+  if (!iso) return null;
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return null;
+  return new Intl.DateTimeFormat("ko-KR", {
+    timeZone: "Asia/Seoul",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(date);
+}
+
+/** Predict the exact order publish-draft.mjs will pick pending drafts. */
+export async function computeAdminPublishQueue(
+  posts: AdminPostRow[],
+  state: Record<string, unknown>,
+): Promise<{
+  entries: AdminPublishQueueItem[];
+  todayKst: string;
+  dailyCap: number;
+  publishedToday: number;
+  legacyToday: number;
+  newToday: number;
+  newQuotaLeft: number;
+  legacyQuotaLeft: number;
+  legacyRemaining: boolean;
+}> {
+  const mod = await import("../scripts/lib/publish-queue.mjs");
+  const descriptors = posts.map((post) => ({
+    slug: post.slug,
+    draft: post.draft,
+    title: post.titleEn,
+    titleKo: post.titleKo,
+    tags: post.tags ?? [],
+    topicId: post.topicId ?? null,
+    topicCluster: post.topicCluster ?? null,
+    contentAngle: post.contentAngle ?? null,
+    category: post.category ?? null,
+    contentProfile: post.contentProfile ?? null,
+    automationBuffer: post.automationBuffer,
+    manualOrigin: post.manualOrigin,
+    legacyDraft: post.legacyDraft,
+    publishAfter: post.publishAfter ?? null,
+    scheduledPublishDate: post.scheduledPublishDate ?? null,
+    createSortKey: post.queueCreatedAt,
+    hasEn: post.hasEn,
+    hasKo: post.hasKo,
+    publishedAt: post.publishedAt ?? null,
+    date: post.date,
+  }));
+  return mod.computePublishQueue(descriptors, state ?? {}) as unknown as {
+    entries: AdminPublishQueueItem[];
+    todayKst: string;
+    dailyCap: number;
+    publishedToday: number;
+    legacyToday: number;
+    newToday: number;
+    newQuotaLeft: number;
+    legacyQuotaLeft: number;
+    legacyRemaining: boolean;
+  };
+}
+
+function applyAdminPublishQueue(
+  posts: AdminPostRow[],
+  queue: { entries: AdminPublishQueueItem[] },
+): AdminPostRow[] {
+  const bySlug = new Map(queue.entries.map((entry) => [entry.slug, entry]));
+  const withQueue = posts.map((post) => {
+    const entry = bySlug.get(post.slug);
+    if (!entry) return post;
+    return {
+      ...post,
+      publishQueueRank: entry.rank ?? undefined,
+      publishQueueStatus: entry.status,
+      publishQueueNote: entry.note,
+      deferredUntil: entry.deferredUntil ?? undefined,
+    };
+  });
+  return sortAdminPostRows(withQueue);
+}
+
+export type AdminPerformanceView = {
+  generatedAt?: string | null;
+  generatedAtKst?: string | null;
+  source?: string;
+  connected?: boolean;
+  error?: string | null;
+  liveError?: string | null;
+  affiliateEventError?: string | null;
+  propertyIdMasked?: string | null;
+  dateRanges?: { week: string; month: string };
+  totals?: {
+    views7d: number;
+    views28d: number;
+    activeUsers7d: number;
+    sessions7d: number;
+    affiliateClicks7d: number;
+    affiliateClicks28d: number;
+  };
+  localeSplit?: { enViews7d: number; koViews7d: number };
+  posts?: Record<
+    string,
+    {
+      slug: string;
+      views7d: number;
+      views28d: number;
+      viewsEn7d?: number;
+      viewsKo7d?: number;
+      activeUsers7d?: number;
+      sessions7d?: number;
+      affiliateClicks7d?: number;
+      affiliateClicks28d?: number;
+    }
+  >;
+  topPosts?: Array<{
+    slug: string;
+    title: string;
+    titleKo?: string;
+    topicId?: string;
+    views7d: number;
+    views28d: number;
+    activeUsers7d?: number;
+    affiliateClicks7d?: number;
+    affiliateClicks28d?: number;
+    ageDays?: number | null;
+  }>;
+  lowPosts?: Array<{
+    slug: string;
+    title: string;
+    titleKo?: string;
+    topicId?: string;
+    views7d: number;
+    views28d: number;
+    ageDays?: number | null;
+    zeroViews28d?: boolean;
+  }>;
+  topicPerformance?: Array<{
+    topicId: string;
+    posts: number;
+    views7d: number;
+    views28d: number;
+    avgViews7d?: number;
+    avgViews28d: number;
+    affiliateClicks28d?: number;
+  }>;
+  feedback?: {
+    hasTraffic?: boolean;
+    text?: string;
+    topTopics?: Array<{ topicId: string; posts: number; avgViews28d: number; views28d: number }>;
+    lowTopics?: Array<{ topicId: string; posts: number }>;
+    highViewsNoClicks?: string[];
+    clickLeaders?: string[];
+    bestLocale?: string | null;
+  } | null;
+};
+
+async function fetchGaPostMetricsSafe(): Promise<Record<string, unknown>> {
+  try {
+    const mod = await import("../scripts/lib/ga-post-metrics.mjs");
+    return (await mod.fetchGaPostMetrics()) as Record<string, unknown>;
+  } catch (error) {
+    return {
+      connected: false,
+      error: error instanceof Error ? error.message : String(error),
+      pages7d: [],
+      pages28d: [],
+      affiliate7d: [],
+      affiliate28d: [],
+    };
+  }
+}
+
+async function loadStoredPerformanceSnapshot(): Promise<AdminPerformanceView | null> {
+  let raw: Record<string, unknown> | null = null;
+  if (usesRemotePostStore()) {
+    raw = await tryReadGithubJson("data/automation/post-performance.json");
+  }
+  if (!raw) {
+    raw = readLocalJson(
+      path.join(process.cwd(), "data", "automation", "post-performance.json"),
+    );
+  }
+  return raw ? (raw as unknown as AdminPerformanceView) : null;
+}
+
+async function buildAdminPerformanceView(
+  posts: AdminPostRow[],
+  liveGa: Record<string, unknown>,
+): Promise<AdminPerformanceView> {
+  const { buildPostPerformanceSnapshot } = await import(
+    "../scripts/lib/post-performance.mjs"
+  );
+  if (liveGa?.connected) {
+    const descriptors = posts.map((post) => ({
+      slug: post.slug,
+      title: post.titleEn,
+      titleKo: post.titleKo,
+      draft: post.draft,
+      publishedAt: post.publishedAt ?? null,
+      date: post.date ?? null,
+      topicId: post.topicId ?? null,
+      topicCluster: post.topicCluster ?? null,
+      contentAngle: post.contentAngle ?? null,
+      category: post.category ?? null,
+      contentProfile: post.contentProfile ?? null,
+      tags: post.tags ?? [],
+      manualOrigin: post.manualOrigin,
+      legacyDraft: post.legacyDraft,
+    }));
+    return buildPostPerformanceSnapshot({
+      ga: liveGa as never,
+      posts: descriptors,
+      source: "ga4-live",
+    }) as unknown as AdminPerformanceView;
+  }
+
+  const stored = await loadStoredPerformanceSnapshot();
+  if (stored) {
+    return {
+      ...stored,
+      source: stored.source === "ga4-live" ? "stored-snapshot" : stored.source,
+      liveError: (liveGa?.error as string | undefined) ?? null,
+    };
+  }
+
+  return {
+    generatedAt: null,
+    generatedAtKst: null,
+    source: "unavailable",
+    connected: false,
+    error: (liveGa?.error as string | undefined) ?? "GA4 not configured",
+    liveError: (liveGa?.error as string | undefined) ?? null,
+    propertyIdMasked: null,
+    dateRanges: { week: "7daysAgo ~ today", month: "28daysAgo ~ today" },
+    totals: {
+      views7d: 0,
+      views28d: 0,
+      activeUsers7d: 0,
+      sessions7d: 0,
+      affiliateClicks7d: 0,
+      affiliateClicks28d: 0,
+    },
+    localeSplit: { enViews7d: 0, koViews7d: 0 },
+    posts: {},
+    topPosts: [],
+    lowPosts: [],
+    topicPerformance: [],
+    feedback: null,
+  };
+}
+
+function attachPostPerformance(
+  posts: AdminPostRow[],
+  performance: AdminPerformanceView,
+): AdminPostRow[] {
+  const metrics = performance.posts ?? {};
+  return posts.map((post) => {
+    const m = metrics[post.slug];
+    if (!m) return post;
+    return {
+      ...post,
+      views7d: m.views7d ?? 0,
+      views28d: m.views28d ?? 0,
+      affiliateClicks7d: m.affiliateClicks7d ?? 0,
+      affiliateClicks28d: m.affiliateClicks28d ?? 0,
+    };
+  });
+}
+
+export async function getAutomationStatus(
+  preloaded?: PreloadedAdminContext,
+): Promise<AutomationStatus> {
+  const loadedState = preloaded?.state
+    ? { state: preloaded.state, source: preloaded.stateSource ?? "bundle" }
+    : await loadAutomationState();
+  const state = loadedState.state;
+  const stateSource = loadedState.source;
   const schedulerPaused = isSchedulerPausedFromState(state);
   const schedule = previewPublishSchedule(state);
 
-  const posts = await listPostsForAdminLive();
+  const posts = preloaded?.posts ?? (await listPostsForAdminLive());
   const draftCount = countAutomationDrafts(posts);
+
+  const queue = await computeAdminPublishQueue(posts, state);
+
+  const latestPublishedRow = [...posts]
+    .filter((post) => !post.draft && !isAdminPublishBlocked(post.slug))
+    .sort((a, b) => {
+      const ta = new Date(a.publishedAt ?? a.date ?? 0).getTime();
+      const tb = new Date(b.publishedAt ?? b.date ?? 0).getTime();
+      return (Number.isNaN(tb) ? 0 : tb) - (Number.isNaN(ta) ? 0 : ta);
+    })[0];
+  const latestPublished: AdminLatestPublished | null = latestPublishedRow
+    ? {
+        slug: latestPublishedRow.slug,
+        title: latestPublishedRow.titleKo || latestPublishedRow.titleEn || latestPublishedRow.slug,
+        publishedAt: latestPublishedRow.publishedAt ?? latestPublishedRow.date ?? "",
+        publishedAtKst: kstDateTimeString(latestPublishedRow.publishedAt ?? latestPublishedRow.date) ?? "",
+      }
+    : null;
+  const lastPublishAt =
+    typeof state.lastPublishAt === "string" ? state.lastPublishAt : null;
 
   const request = await loadCursorDraftRequest();
   const cursorDraftPending =
@@ -476,8 +815,19 @@ export async function getAutomationStatus(): Promise<AutomationStatus> {
     slotOverdue: schedulerPaused ? false : schedule.slotOverdue,
     publishCountToday: schedule.publishCountToday,
     maxPublishPerDay: schedule.dailyCap,
-    lastPublishAt:
-      typeof state.lastPublishAt === "string" ? state.lastPublishAt : null,
+    lastPublishAt,
+    lastPublishAtKst: kstDateTimeString(lastPublishAt),
+    latestPublished,
+    publishQueue: queue.entries,
+    queueQuota: {
+      todayKst: queue.todayKst,
+      dailyCap: queue.dailyCap,
+      publishedToday: queue.publishedToday,
+      legacyToday: queue.legacyToday,
+      newQuotaLeft: queue.newQuotaLeft,
+      legacyQuotaLeft: queue.legacyQuotaLeft,
+      legacyRemaining: queue.legacyRemaining,
+    },
     stateSource,
     healthIssues,
     manualReviewQueue,
@@ -497,7 +847,10 @@ function kstDateString(): string {
 
 export async function getAdminPosts() {
   const posts = await listPostsForAdminLive();
-  return enrichPostsWithCover(posts);
+  const { state } = await loadAutomationState();
+  const queue = await computeAdminPublishQueue(posts, state);
+  const queued = applyAdminPublishQueue(posts, queue);
+  return enrichPostsWithCover(queued);
 }
 
 export async function getAdminAnalytics() {
@@ -506,6 +859,73 @@ export async function getAdminAnalytics() {
 
 export function getAdminAutomationStatus() {
   return getAutomationStatus();
+}
+
+function fallbackFingerprint(
+  posts: AdminPostRow[],
+  automation: AutomationStatus,
+): string {
+  const head = posts[0]?.slug ?? "";
+  return [
+    posts.length,
+    automation.publishCountToday,
+    automation.lastPublishAt ?? "",
+    automation.draftCount,
+    automation.latestPublished?.slug ?? "",
+    head,
+  ].join("|");
+}
+
+/** Single request payload for /api/admin/posts (no cache, live GitHub + GA4). */
+export async function getAdminDashboardData() {
+  const [rawPosts, automationState, analytics, liveGa, mainSha] =
+    await Promise.all([
+      listPostsForAdminLive(),
+      loadAutomationState(),
+      fetchGaSummary(),
+      fetchGaPostMetricsSafe(),
+      fetchGithubMainSha(),
+    ]);
+
+  const { state, source: stateSource } = automationState;
+  const queue = await computeAdminPublishQueue(rawPosts, state);
+  const queued = applyAdminPublishQueue(rawPosts, queue);
+  const covered = (await enrichPostsWithCover(queued)) as AdminPostRow[];
+  const performance = await buildAdminPerformanceView(covered, liveGa);
+  const posts = attachPostPerformance(covered, performance);
+  const automation = await getAutomationStatus({
+    posts,
+    state,
+    stateSource,
+  });
+  const fingerprint = mainSha?.sha ?? fallbackFingerprint(posts, automation);
+
+  return {
+    posts,
+    analytics,
+    performance,
+    automation,
+    coverApisReady: coverApisReady(),
+    mutations: {
+      mode: (isServerlessRuntime() ? "github" : "local") as "github" | "local",
+      githubConfigured: Boolean(process.env.GITHUB_TOKEN?.trim()),
+    },
+    fingerprint,
+    mainSha: mainSha?.sha ?? null,
+    mainCommittedAt: mainSha?.committedAt ?? null,
+    refreshedAt: new Date().toISOString(),
+  };
+}
+
+/** Lightweight change probe for admin auto-refresh (1 GitHub API call). */
+export async function getAdminProbe() {
+  const mainSha = await fetchGithubMainSha();
+  return {
+    fingerprint: mainSha?.sha ?? null,
+    mainSha: mainSha?.sha ?? null,
+    committedAt: mainSha?.committedAt ?? null,
+    checkedAt: new Date().toISOString(),
+  };
 }
 
 async function materializePostRootForValidation(slug: string): Promise<string> {

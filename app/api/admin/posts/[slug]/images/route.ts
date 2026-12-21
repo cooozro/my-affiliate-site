@@ -70,7 +70,6 @@ export async function POST(request: Request, context: RouteContext) {
       return NextResponse.json({
         ok: true,
         kind: "cover",
-        coverImage: result.coverImage,
         webPath: result.coverImage,
         ...result,
       });
