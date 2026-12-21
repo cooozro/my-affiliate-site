@@ -13,6 +13,7 @@
 
 import fs from "fs";
 import path from "path";
+import { pathToFileURL } from "url";
 import matter from "gray-matter";
 import { loadEnvFile, logGa4EnvStatus } from "../lib/load-env.mjs";
 import { fetchGaPostMetrics } from "../lib/ga-post-metrics.mjs";
@@ -22,9 +23,7 @@ import {
   PERFORMANCE_SNAPSHOT_PATH,
 } from "../lib/post-performance.mjs";
 
-const ROOT = process.cwd();
-
-function readPostDescriptors(root) {
+export function readPostDescriptors(root = process.cwd()) {
   const postsDir = path.join(root, "content", "posts");
   if (!fs.existsSync(postsDir)) return [];
   const posts = [];
@@ -66,25 +65,32 @@ function readPostDescriptors(root) {
   return posts;
 }
 
-async function main() {
-  loadEnvFile(ROOT);
-  logGa4EnvStatus();
-  const dryRun = process.argv.includes("--dry-run");
+/**
+ * @param {{ root?: string, dryRun?: boolean, ga?: Record<string, unknown> }} [options]
+ * @returns {Promise<{ ok: boolean, snapshot?: Record<string, unknown>, error?: string }>}
+ */
+export async function collectPostPerformance(options = {}) {
+  const root = options.root ?? process.cwd();
+  const dryRun = options.dryRun === true;
 
-  const posts = readPostDescriptors(ROOT);
-  const ga = await fetchGaPostMetrics();
-  const snapshot = buildPostPerformanceSnapshot({ ga, posts, source: "ga4-live" });
+  const posts = readPostDescriptors(root);
+  const ga = options.ga ?? (await fetchGaPostMetrics());
+  const snapshot = buildPostPerformanceSnapshot({
+    ga,
+    posts,
+    source: "ga4-live",
+  });
 
   if (!snapshot.connected) {
-    console.error(
-      `Post performance collection failed: ${snapshot.error ?? "GA4 not connected"} — keeping previous snapshot.`,
-    );
-    process.exitCode = 1;
-    return;
+    return {
+      ok: false,
+      snapshot,
+      error: snapshot.error ?? "GA4 not connected",
+    };
   }
 
-  const snapshotPath = path.join(ROOT, PERFORMANCE_SNAPSHOT_PATH);
-  const feedbackPath = path.join(ROOT, PERFORMANCE_FEEDBACK_PATH);
+  const snapshotPath = path.join(root, PERFORMANCE_SNAPSHOT_PATH);
+  const feedbackPath = path.join(root, PERFORMANCE_FEEDBACK_PATH);
   if (!dryRun) {
     fs.mkdirSync(path.dirname(snapshotPath), { recursive: true });
     fs.writeFileSync(snapshotPath, `${JSON.stringify(snapshot, null, 2)}\n`, "utf8");
@@ -94,7 +100,25 @@ async function main() {
       "utf8",
     );
   }
+  return { ok: true, snapshot };
+}
 
+async function main() {
+  const root = process.cwd();
+  loadEnvFile(root);
+  logGa4EnvStatus();
+  const dryRun = process.argv.includes("--dry-run");
+
+  const result = await collectPostPerformance({ root, dryRun });
+  if (!result.ok || !result.snapshot) {
+    console.error(
+      `Post performance collection failed: ${result.error ?? "GA4 not connected"} — keeping previous snapshot.`,
+    );
+    process.exitCode = 1;
+    return;
+  }
+
+  const snapshot = result.snapshot;
   console.log(
     `Post performance ${dryRun ? "(dry-run) " : ""}updated: ${PERFORMANCE_SNAPSHOT_PATH} / ${PERFORMANCE_FEEDBACK_PATH}`,
   );
@@ -113,7 +137,13 @@ async function main() {
   }
 }
 
-main().catch((error) => {
-  console.error(error instanceof Error ? error.message : String(error));
-  process.exit(1);
-});
+const invokedDirectly =
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+
+if (invokedDirectly) {
+  main().catch((error) => {
+    console.error(error instanceof Error ? error.message : String(error));
+    process.exit(1);
+  });
+}

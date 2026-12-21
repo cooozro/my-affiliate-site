@@ -98,10 +98,17 @@ Rotating pool in `scripts/automation/topics.mjs` (season-first via `scripts/lib/
 
 1. Public blog pages fire a GA4 `affiliate_click` event on Coupang Partners /
    AliExpress link clicks (`components/google-analytics.tsx`).
-2. `post-performance-daily.yml` (07:00 KST + manual dispatch) runs
-   `npm run performance:collect` → `data/automation/post-performance.json` and
+2. Snapshot collection: `npm run performance:collect` writes
+   `data/automation/post-performance.json` and
    `data/automation/performance-feedback.md` (per-post views 7d/28d, affiliate
-   clicks, top/low posts, topic performance, writer feedback text).
+   clicks, top/low posts, topic performance, writer feedback text). It runs:
+   - daily at 07:00 KST via `.github/workflows/post-performance-daily.yml`
+     (cron `0 22 * * *` + manual dispatch); if that workflow file is not yet in
+     the repo, add it from the owner-side admin (GitHub App tokens cannot push
+     workflow files);
+   - as part of `npm run seo-audit:update` (`seo-audit-daily.yml`, Selahim
+     dispatch) — it already has `GA4_PROPERTY_ID` + `GOOGLE_SERVICE_ACCOUNT_JSON`;
+   - manually: `npm run performance:collect` with GA4 env set.
 3. Writing module consumes it:
    - topic picker (`scripts/automation/topics.mjs` + `season-topics.mjs`) adds a
      small performance bonus for proven topics and penalizes zero-view topics;

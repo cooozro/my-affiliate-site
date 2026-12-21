@@ -18,6 +18,7 @@ import { fetchGaReportBundle } from "./seo-audit/ga-report.mjs";
 import { buildSeoAuditMarkdown } from "./seo-audit/report-builder.mjs";
 import { writeSeoAuditDraft } from "./seo-audit/draft-writer.mjs";
 import { SEO_AUDIT_REPORT_JSON, SEO_AUDIT_SLUG } from "./seo-audit/constants.mjs";
+import { collectPostPerformance } from "../automation/post-performance.mjs";
 
 /** Reuse the last committed GA snapshot when live GA is unavailable (e.g. local run without keys). */
 function loadCachedGa(root) {
@@ -83,6 +84,27 @@ async function main() {
       `JSON-LD: ${analysis.averages.jsonLdReadiness}%, ` +
       `defense: ${analysis.averages.qualityDefense}%`,
   );
+
+  // Same GA4 credentials: refresh the per-post performance snapshot + writer
+  // feedback files (data/automation/post-performance.json / performance-feedback.md).
+  if (meta.connected) {
+    try {
+      const perf = await collectPostPerformance({ root });
+      if (perf.ok && perf.snapshot) {
+        console.log(
+          `[Performance] snapshot updated — views 7d ${perf.snapshot.totals.views7d}, 28d ${perf.snapshot.totals.views28d}; affiliate_click 7d ${perf.snapshot.totals.affiliateClicks7d}`,
+        );
+      } else {
+        console.warn(`[Performance] snapshot skipped — ${perf.error ?? "GA4 not connected"}`);
+      }
+    } catch (error) {
+      console.warn(
+        `[Performance] snapshot failed (non-fatal): ${error instanceof Error ? error.message : String(error)}`,
+      );
+    }
+  } else {
+    console.warn("[Performance] snapshot skipped — GA4 not connected");
+  }
 }
 
 main().catch((error) => {
