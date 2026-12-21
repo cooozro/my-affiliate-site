@@ -19,18 +19,22 @@ topicCluster: peripherals
 writingProvider: picklebunny
 createdAt: '2026-09-09T01:05:37.399Z'
 liveData: false
-coverImage: '/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-4k-webcam-cover.jpg'
-coverImageAlt: 'Elgato Facecam 4K webcam official product photo for the Elgato Facecam Pro review'
-coverImageAltKo: '엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+coverImage: >-
+  /images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-4k-webcam-cover.jpg
+coverImageAlt: >-
+  Elgato Facecam 4K webcam official product photo for the Elgato Facecam Pro
+  review
+coverImageAltKo: 엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
-updatedAt: '2026-12-21T07:20:15.368Z'
+updatedAt: '2026-12-21T07:57:00.806Z'
 automationBuffer: true
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA=='
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA==
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for 4K and 1080p webcam alternatives. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. On 20 December 2026 the AliExpress Affiliate API did not return the Elgato Facecam Pro, the Facecam 4K, or the Logitech Brio 4K themselves — searches returned only mounts, cases and unrelated accessories — so this guide links the verified webcams that were actually listed and does not invent listings for the Elgato or Logitech models. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved through the AliExpress Affiliate API on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, manufacturer documents, and independent reviews — not on commission rates.
 

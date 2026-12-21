@@ -735,29 +735,18 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T07:20:14.699Z",
-    "issueCount": 3,
+    "at": "2026-12-21T07:57:00.119Z",
+    "issueCount": 1,
     "issues": [
       {
-        "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (14min past slot, KST 2026-12-21)",
-        "severity": "error"
-      },
-      {
         "code": "draft-integrity-issues",
-        "message": "7 draft(s) have publish gate issues",
+        "message": "6 draft(s) have publish gate issues",
         "severity": "warning"
-      },
-      {
-        "code": "all-drafts-blocked-at-slot",
-        "message": "Every queued draft failed publish gates — repair drafts or replenish",
-        "severity": "error"
       }
     ],
     "repairs": [
-      "marked-slot-catch-up",
-      "2026-garment-steamers-handheld-irons-buying-guide/en.md: publishedAt 2026-12-21T13:12:16.000Z → 2026-12-21T04:12:19.377Z",
-      "2026-garment-steamers-handheld-irons-buying-guide/ko.md: publishedAt 2026-12-21T13:12:16.000Z → 2026-12-21T04:12:19.377Z"
+      "2026-mini-projectors-home-cinema-buying-guide/en.md: publishedAt 2026-12-21T16:20:22.000Z → 2026-12-21T07:20:24.268Z",
+      "2026-mini-projectors-home-cinema-buying-guide/ko.md: publishedAt 2026-12-21T16:20:22.000Z → 2026-12-21T07:20:24.268Z"
     ]
   }
 }
