@@ -4,6 +4,7 @@ import crypto from "crypto";
 import {
   buildCoverAlts,
   buildCoverFilename,
+  buildBodyFilename,
   BLOCKED_ASSET_IDS,
   CURATED_SLUG_ASSETS,
   resolveImageContext,
@@ -758,6 +759,7 @@ export async function fetchAdditionalImages(slug, queryOrContext, options = {}) 
   const prefix = options.filenamePrefix ?? "body";
   const ctx = resolveImageContext(slug, queryOrContext);
   const rootDir = workRoot(options);
+  const localeAlts = buildCoverAlts(ctx);
   let registry = syncImageRegistryFromPosts();
 
   const providers = allProviders(options.provider);
@@ -790,7 +792,12 @@ export async function fetchAdditionalImages(slug, queryOrContext, options = {}) 
     if (!winner) break;
     usedKeys.add(winner.assetKey);
 
-    const filename = `${prefix}-${i + 1}-${hashSlug(slug, `body:${i}`).toString(16).slice(0, 6)}.jpg`;
+    // Keyword-based filename (no hash): body-{keyword}-N.jpg
+    const builtBodyName = buildBodyFilename(ctx, i + 1);
+    const filename =
+      prefix && prefix !== "body"
+        ? builtBodyName.replace(/^body-/, `${prefix}-`)
+        : builtBodyName;
     try {
       const downloaded = await downloadToSlug(slug, winner.imageUrl, filename, rootDir);
       if (
@@ -820,6 +827,15 @@ export async function fetchAdditionalImages(slug, queryOrContext, options = {}) 
         `Body image ${i + 1}: ${slug} via ${winner.provider} id=${winner.assetId}`,
       );
 
+      // Locale-specific alt text: EN uses the provider's English description when
+      // usable, KO never copies raw English — it is built from the Korean subject.
+      const providerAlt = String(winner.providerAlt ?? winner.relevanceText ?? "").trim();
+      const altEn =
+        providerAlt && !/[\uAC00-\uD7A3]/.test(providerAlt) && providerAlt.split(/\s+/).length >= 3
+          ? providerAlt.slice(0, 180)
+          : localeAlts.en;
+      const altKo = `${localeAlts.ko} 상세 컷`.slice(0, 180);
+
       results.push({
         path: downloaded.relativePath,
         credit: winner.credit,
@@ -827,8 +843,11 @@ export async function fetchAdditionalImages(slug, queryOrContext, options = {}) 
         assetId: winner.assetId,
         sourceUrl: winner.imageUrl,
         searchQuery: winner.searchQuery,
-        providerAlt: winner.providerAlt ?? winner.relevanceText ?? "",
+        providerAlt,
         relevanceText: winner.relevanceText ?? winner.providerAlt ?? "",
+        altEn,
+        altKo,
+        alt: { en: altEn, ko: altKo },
       });
     } catch (error) {
       console.warn(`Body image download failed: ${error.message}`);

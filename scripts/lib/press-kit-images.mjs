@@ -342,6 +342,72 @@ function hashSlug(slug, salt = "") {
   return crypto.createHash("sha256").update(`${slug}:${salt}`).digest("hex").slice(0, 10);
 }
 
+function slugifyPart(value) {
+  return String(value ?? "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+function trimAtWordBoundary(slug, maxLen) {
+  const words = String(slug ?? "").split("-").filter(Boolean);
+  const picked = [];
+  let len = 0;
+  for (const word of words) {
+    const nextLen = len + (picked.length > 0 ? 1 : 0) + word.length;
+    if (nextLen > maxLen) break;
+    picked.push(word);
+    len = nextLen;
+  }
+  return picked.length > 0 ? picked.join("-") : (words[0] ?? "").slice(0, maxLen);
+}
+
+/**
+ * Build a keyword-based press-kit filename: {brand-model}-{role}.jpg
+ * (e.g. samsung-galaxy-z-fold-6-cover.jpg). No hash suffixes.
+ * @param {{ brand?: string, modelName?: string, name?: string }} model
+ * @param {string} role
+ * @param {number} [index] 0-based occurrence for the same role
+ */
+export function buildPressKitFilename(model, role = "detail", index = 0) {
+  const brand = slugifyPart(model?.brand ?? "");
+  const rawName = slugifyPart(model?.modelName ?? model?.name ?? "");
+  const base =
+    brand && rawName.startsWith(`${brand}-`)
+      ? rawName
+      : [brand, rawName].filter(Boolean).join("-");
+  const trimmed = trimAtWordBoundary(base || "model", 46) || "model";
+  const rolePart = slugifyPart(role) || "detail";
+  const suffix = index > 0 ? `-${index + 1}` : "";
+  return `${trimmed}-${rolePart}${suffix}.jpg`;
+}
+
+/**
+ * Build locale-specific alt text for a press-kit image.
+ * @param {'en' | 'ko'} locale
+ * @param {{ brand?: string, modelName?: string, modelNameKo?: string }} entry
+ * @param {{ role?: string, altHint?: string, altHintKo?: string }} img
+ */
+export function buildPressKitAlt(locale, entry, img = {}) {
+  const role = img?.role ?? "detail";
+  if (locale === "ko") {
+    const hint = String(img?.altHintKo ?? "").trim();
+    if (hint) return hint.slice(0, 180);
+    const brand = entry?.brand ?? "제조사";
+    const modelName = entry?.modelNameKo || entry?.modelName || "";
+    const roleKo =
+      role === "cover" ? "대표 제품컷" : role === "lifestyle" ? "라이프스타일 컷" : "상세 제품컷";
+    return `${brand} ${modelName} 공식 프레스킷 ${roleKo}`.replace(/\s+/g, " ").trim().slice(0, 180);
+  }
+  const hint = String(img?.altHint ?? "").trim();
+  if (hint) return hint.slice(0, 180);
+  const brand = entry?.brand ?? "Manufacturer";
+  const modelName = entry?.modelName ?? "";
+  const roleEn =
+    role === "cover" ? "cover product photo" : role === "lifestyle" ? "lifestyle photo" : "detail product photo";
+  return `${brand} ${modelName} official press kit ${roleEn}`.replace(/\s+/g, " ").trim().slice(0, 180);
+}
+
 function cachePath(rootDir) {
   return path.join(rootDir, "data/automation/press-kit-cache.json");
 }
@@ -605,11 +671,20 @@ export async function fetchPressKitImages(slug, model, options = {}) {
   const out = [];
   const credit = buildPressKitCredit(entry);
   const creditKo = buildPressKitCreditKo(entry);
+  const roleCounts = new Map();
+  const usedFilenames = new Set();
 
   for (let i = 0; i < usable.length && out.length < count; i++) {
     const img = usable[i];
     const role = img.role ?? "detail";
-    const filename = `press-${role}-${hashSlug(slug, img.url)}.jpg`;
+    let roleIndex = roleCounts.get(role) ?? 0;
+    let filename = buildPressKitFilename(entry, role, roleIndex);
+    while (usedFilenames.has(filename)) {
+      roleIndex += 1;
+      filename = buildPressKitFilename(entry, role, roleIndex);
+    }
+    roleCounts.set(role, roleIndex + 1);
+    usedFilenames.add(filename);
     const relativePathJpg = `/images/posts/${slug}/${filename}`;
     const destPath = path.join(rootDir, "public", relativePathJpg.replace(/^\//, ""));
 
@@ -636,12 +711,8 @@ export async function fetchPressKitImages(slug, model, options = {}) {
       saveImageRegistry(registry);
       registry = loadImageRegistry();
 
-      const altEn =
-        img.altHint ??
-        `${entry.brand} ${entry.modelName} official press kit product photo`;
-      const altKo =
-        img.altHintKo ??
-        `${entry.brand} ${entry.modelNameKo ?? entry.modelName} 공식 프레스킷 제품컷`;
+      const altEn = buildPressKitAlt("en", entry, img);
+      const altKo = buildPressKitAlt("ko", entry, img);
 
       console.log(`Press-kit image: ${slug} ← ${img.url.slice(0, 90)}…`);
 

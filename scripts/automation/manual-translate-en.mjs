@@ -6,6 +6,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { translatePostFields } from "./free-translate.mjs";
+import { buildCoverAlts, resolveImageContext } from "../lib/image-query.mjs";
 
 const slug = (process.env.SLUG || "").trim();
 if (!slug) {
@@ -53,9 +54,24 @@ enData.enTranslationPending = false;
 enData.translationProvider = result.provider;
 enData.translationModel = result.model;
 if (enData.coverImage) {
-  enData.coverImageAlt = titleEn;
+  // Never copy the translated title into alt text — build a locale-specific alt
+  // from the product keywords / tags, and keep the Korean alt consistent.
+  const alts = buildCoverAlts(
+    resolveImageContext(slug, {
+      title: titleEn,
+      tags: tagsEn.length >= 3 ? tagsEn : tagsKo,
+      topicId: koData.topicId,
+      topicCluster: koData.topicCluster,
+      imageSearchKeywords: koData.imageSearchKeywords,
+      modelPick: koData.modelPick,
+    }),
+  );
+  enData.coverImageAlt = alts.en;
+  enData.coverImageAltKo =
+    String(koData.coverImageAltKo ?? "").trim() ||
+    String(koData.coverImageAlt ?? "").trim() ||
+    alts.ko;
 }
-delete enData.coverImageAltKo;
 
 fs.mkdirSync(path.dirname(enPath), { recursive: true });
 fs.writeFileSync(enPath, matter.stringify(`${bodyEn.trim()}\n`, enData), "utf8");

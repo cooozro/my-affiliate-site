@@ -66,6 +66,7 @@ import {
   stripBrokenImageRefs,
   stripCoverDuplicatesFromBody,
 } from "../draft-image-integrity.mjs";
+import { auditImageSeoForPost } from "../image-seo-gate.mjs";
 
 export const INTEGRITY_PHASES = ["draft", "publish"];
 
@@ -783,6 +784,13 @@ export function verifyPostIntegrity(root, slug, options = {}) {
 
   const qualityIssues = auditPostForPublish(root, slug);
   for (const message of qualityIssues) {
+    addError(bucket, message);
+  }
+
+  // Image SEO gate — filename hash/generic ban + locale-correct alt text
+  // (language, length, core keyword, no title copy). Applies to draft and publish.
+  const imageSeo = auditImageSeoForPost(root, slug);
+  for (const message of imageSeo.errors) {
     addError(bucket, message);
   }
 

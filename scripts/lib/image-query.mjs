@@ -1408,26 +1408,80 @@ export function primaryImageKeyword(productKeywords) {
   return primary || "product";
 }
 
+/** Max characters for the slug stem (without "-cover.jpg"). */
+export const COVER_FILENAME_MAX_STEM = 64;
+
 /**
+ * Slugify text and cut at a word boundary (never mid-word) within maxLen.
+ * @param {string} text
+ * @param {number} maxLen
+ */
+export function slugifyWordBoundary(text, maxLen) {
+  const words = String(text ?? "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .split("-")
+    .filter(Boolean);
+  if (words.length === 0) return "";
+
+  const picked = [];
+  let len = 0;
+  for (const word of words) {
+    const nextLen = len + (picked.length > 0 ? 1 : 0) + word.length;
+    if (nextLen > maxLen) break;
+    picked.push(word);
+    len = nextLen;
+  }
+  if (picked.length > 0) return picked.join("-");
+  // Single token longer than maxLen: hard-cut only this token.
+  return words[0].slice(0, Math.max(1, maxLen));
+}
+
+/**
+ * Build a keyword-based cover filename, truncating at word boundaries.
  * @param {string[]} productKeywords
  * @param {string} slug
  */
 export function buildCoverFilename(productKeywords, slug) {
-  const slugified = primaryImageKeyword(productKeywords)
+  const stemBudget = COVER_FILENAME_MAX_STEM - "-cover".length;
+  const fromKeywords = slugifyWordBoundary(primaryImageKeyword(productKeywords), stemBudget);
+  if (fromKeywords && fromKeywords !== "product") {
+    return `${fromKeywords}-cover.jpg`;
+  }
+
+  // Fallback: keep the trailing whole words of the slug (drop year tokens).
+  const slugWords = String(slug ?? "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")
-    .slice(0, 48);
+    .split("-")
+    .filter((w) => w && !/^20\d{2}$/.test(w));
+  const picked = [];
+  let len = 0;
+  for (let i = slugWords.length - 1; i >= 0; i -= 1) {
+    const word = slugWords[i];
+    const nextLen = len + (picked.length > 0 ? 1 : 0) + word.length;
+    if (nextLen > stemBudget) break;
+    picked.unshift(word);
+    len = nextLen;
+  }
+  return `${picked.join("-") || "product"}-cover.jpg`;
+}
 
-  if (slugified) return `${slugified}-cover.jpg`;
-
-  const fallback = slug
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(-50);
-
-  return `${fallback || "cover"}-cover.jpg`;
+/**
+ * Build a keyword-based in-body filename: body-{keyword}-N.jpg (no hash).
+ * @param {{ productKeywords?: string[], slug?: string }} ctx
+ * @param {number} index 1-based image index
+ */
+export function buildBodyFilename(ctx, index) {
+  const keywords = ctx?.productKeywords ?? [];
+  const keyword = slugifyWordBoundary(
+    primaryImageKeyword(keywords) || ctx?.slug || "detail",
+    28,
+  );
+  const safeKeyword = keyword && keyword !== "product" ? keyword : "detail";
+  return `body-${safeKeyword}-${Math.max(1, Number(index) || 1)}.jpg`;
 }
 
 const CLUSTER_ALT_SCENES = {
@@ -1442,6 +1496,27 @@ const CLUSTER_ALT_SCENES = {
   wearables: { en: "during an outdoor workout", ko: "야외 운동" },
   tablets: { en: "on a desk for reading", ko: "책상 위" },
   "floor-care": { en: "on a hardwood floor", ko: "마루 바닥" },
+  kitchen: { en: "on a kitchen counter", ko: "주방 조리대" },
+  laundry: { en: "in a laundry room", ko: "세탁실" },
+  comfort: { en: "in a bedroom", ko: "침실" },
+};
+
+/** Korean category fallback subjects when keyword mapping is unavailable. */
+const KO_CLUSTER_SUBJECTS = {
+  "air-quality": "공기 관리 가전",
+  "air-conditioning": "냉방 가전",
+  audio: "오디오 기기",
+  "audio-portable": "휴대용 스피커",
+  smartphones: "스마트폰",
+  computing: "컴퓨터 주변기기",
+  power: "충전 기기",
+  "smart-home": "스마트 홈 가전",
+  wearables: "웨어러블 기기",
+  tablets: "태블릿",
+  "floor-care": "바닥 청소 가전",
+  kitchen: "주방 가전",
+  laundry: "세탁·건조 가전",
+  comfort: "침실 가전",
 };
 
 /**
@@ -1486,11 +1561,39 @@ export function altSubjectEn(productKeywords) {
   return raw.split(/\s+/).slice(0, 4).join(" ");
 }
 
+/** Korean tag fallback — first meaningful Hangul tag (never returns Latin-only text). */
+function koTagFallback(tags, productKeywords) {
+  const list = Array.isArray(tags) ? tags : [];
+  for (const tag of list) {
+    const value = String(tag ?? "").trim();
+    if (!value) continue;
+    if (!/[\uAC00-\uD7A3]/.test(value)) continue;
+    if (value.length < 2 || value.length > 24) continue;
+    return value;
+  }
+  return "";
+}
+
 /**
+ * Korean subject for alt text. Never returns raw English: unmapped keywords fall
+ * back to a Korean tag or category label.
  * @param {string[]} productKeywords
+ * @param {{ tags?: string[], topicCluster?: string, slug?: string, topicId?: string }} [ctx]
  */
-export function altSubjectKo(productKeywords) {
-  return mapKeywordToKo(altSubjectEn(productKeywords));
+export function altSubjectKo(productKeywords, ctx = {}) {
+  const keywords = productKeywords ?? [];
+  const enSubject = altSubjectEn(keywords);
+  const mapped =
+    mapKeywordToKo(enSubject) ??
+    mapKeywordToKo(primaryImageKeyword(keywords)) ??
+    mapKeywordToKo(keywords.join(" "));
+  if (mapped) return mapped;
+
+  const fromTag = koTagFallback(ctx.tags, keywords);
+  if (fromTag) return fromTag;
+
+  const cluster = ctx.topicCluster ?? inferClusterFromKeywords(keywords);
+  return KO_CLUSTER_SUBJECTS[cluster] ?? "생활 가전";
 }
 
 function resolveAltScene(ctx) {
@@ -1523,12 +1626,22 @@ export function buildCoverAlt(locale, ctx) {
   const keywords = ctx.productKeywords ?? [];
 
   if (locale === "ko") {
-    const subject = altSubjectKo(keywords);
+    const subject = altSubjectKo(keywords, {
+      ...ctx,
+      topicCluster: ctx.topicCluster ?? inferClusterFromKeywords(keywords),
+    });
     if (scene?.ko) return `${scene.ko}의 ${subject}`;
     return subject;
   }
 
-  const subject = altSubjectEn(keywords);
+  let subject = altSubjectEn(keywords);
+  if (/[\uAC00-\uD7A3]/.test(subject)) {
+    // Never leak Korean product tags into English alt text.
+    const englishTag = (Array.isArray(ctx.tags) ? ctx.tags : [])
+      .map((t) => String(t ?? "").trim())
+      .find((t) => t && /[A-Za-z]{3,}/.test(t) && !/[\uAC00-\uD7A3]/.test(t));
+    subject = englishTag || "tech product";
+  }
   if (scene?.en) return `${subject} ${scene.en}`;
   return subject;
 }
@@ -1550,31 +1663,71 @@ export function buildCoverAlts(ctx) {
   };
 }
 
-function mapKeywordToKo(keyword) {
-  const k = keyword.toLowerCase();
-  if (k.includes("air purifier") || k.includes("hepa")) return "HEPA 공기청정기";
-  if (k.includes("dehumidifier")) return "제습기";
-  if (k.includes("portable") && k.includes("air")) return "이동식 에어컨";
-  if (k.includes("window") && k.includes("air")) return "창문형 에어컨";
-  if (k.includes("air conditioner")) return "에어컨";
-  if (k.includes("earbuds") || k.includes("earphone")) return "무선 이어폰";
-  if (k.includes("smartphone") || k.includes("phone")) return "스마트폰";
-  if (k.includes("keyboard")) return "기계식 키보드";
-  if (k.includes("monitor")) return "모니터";
-  if (k.includes("power bank")) return "보조배터리";
-  if (k.includes("bluetooth speaker")) return "블루투스 스피커";
-  if (k.includes("webcam")) return "웹캠";
-  if (k.includes("tablet")) return "태블릿";
-  if (k.includes("fitness") || k.includes("tracker")) return "피트니스 트래커";
-  if (k.includes("robot") && k.includes("vacuum")) return "로봇 청소기";
-  if (k.includes("vacuum")) return "무선 청소기";
-  if (k.includes("fan")) return "선풍기";
-  if (k.includes("humidifier")) return "가습기";
-  if (k.includes("laptop")) return "노트북";
-  if (k.includes("dishwasher")) return "식기세척기";
-  if (k.includes("washing machine") || k.includes("washer")) return "휴대용 세탁기";
-  if (k.includes("laundry")) return "소형 세탁 가전";
-  return keyword;
+/** Ordered English → Korean subject mapping (longest/most specific first). */
+const KO_SUBJECT_RULES = [
+  [/noise[- ]cancelling headphones|headphones?/, "노이즈 캔슬링 헤드폰"],
+  [/earbuds?|earphones?/, "무선 이어폰"],
+  [/bluetooth speaker|portable speaker|speaker/, "블루투스 스피커"],
+  [/smartwatch|fitness tracker|smart band|tracker/, "스마트워치"],
+  [/air fryer/, "에어프라이어"],
+  [/clothes dryer|dryer/, "의류건조기"],
+  [/coffee machine|coffee maker|espresso/, "커피 머신"],
+  [/induction cooktop|cooktop|induction/, "인덕션"],
+  [/rice cooker/, "전기밥솥"],
+  [/water purifier/, "정수기"],
+  [/ice maker/, "제빙기"],
+  [/mattress pad|cooling mat|heated mat|electric blanket/, "전기장판"],
+  [/power station/, "파워스테이션"],
+  [/portable ssd|external ssd|\bssd\b/, "휴대용 SSD"],
+  [/power bank/, "보조배터리"],
+  [/usb[- ]?c hub|\bhub\b|dock/, "USB-C 허브"],
+  [/webcam/, "웹캠"],
+  [/projector/, "미니 빔프로젝터"],
+  [/air purifier|hepa/, "HEPA 공기청정기"],
+  [/dehumidifier/, "제습기"],
+  [/humidifier/, "가습기"],
+  [/portable.*air|portable ac/, "이동식 에어컨"],
+  [/window.*air|window ac/, "창문형 에어컨"],
+  [/air conditioner|\bac\b/, "에어컨"],
+  [/robot vacuum|robot cleaner/, "로봇 청소기"],
+  [/vacuum/, "무선 청소기"],
+  [/mechanical keyboard|keyboard/, "기계식 키보드"],
+  [/computer monitor|\bmonitor\b/, "컴퓨터 모니터"],
+  [/laptop|notebook/, "노트북"],
+  [/tablet|ipad/, "태블릿"],
+  [/smartphone|\bphone\b/, "스마트폰"],
+  [/electric fan|\bfan\b/, "선풍기"],
+  [/evaporative cooler|air cooler/, "냉풍기"],
+  [/space heater|radiator|heater/, "난방 히터"],
+  [/compact dishwasher|countertop dishwasher|dishwasher/, "식기세척기"],
+  [/washing machine|washer/, "세탁기"],
+  [/laundry/, "세탁 가전"],
+  [/garment steamer|steamer/, "스팀 다리미"],
+  [/massage gun/, "마사지건"],
+  [/electric toothbrush|toothbrush/, "전동칫솔"],
+  [/water flosser|flosser/, "구강세정기"],
+  [/bidet/, "비데"],
+  [/action camera/, "액션캠"],
+  [/security camera|home camera/, "홈 카메라"],
+  [/refrigerator|fridge/, "냉장고"],
+  [/game console|console/, "게임 콘솔"],
+  [/router/, "공유기"],
+];
+
+/**
+ * Map an English product keyword to a Korean subject.
+ * Returns null when unmapped (callers must not fall back to raw English).
+ * @param {string} keyword
+ * @returns {string | null}
+ */
+export function mapKeywordToKo(keyword) {
+  const k = String(keyword ?? "").trim().toLowerCase();
+  if (!k) return null;
+  if (/[\uAC00-\uD7A3]/.test(k)) return keyword.trim();
+  for (const [re, ko] of KO_SUBJECT_RULES) {
+    if (re.test(k)) return ko;
+  }
+  return null;
 }
 
 /**
