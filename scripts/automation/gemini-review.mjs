@@ -14,14 +14,16 @@
  *
  * CLI:
  *   node scripts/automation/gemini-review.mjs <slug> [--force] [--json]
+ *   node scripts/automation/gemini-review.mjs --all-drafts [--json]
  *
  * Library:
- *   import { ensureGeminiReview } from "./gemini-review.mjs";
+ *   import { ensureGeminiReview, ensureQueuedDraftReviews } from "./gemini-review.mjs";
  */
 
 import path from "path";
 import { fileURLToPath } from "url";
 import { geminiGenerate, extractJsonObject, hasGeminiApiKey } from "./gemini-client.mjs";
+import { listDrafts, isNeverPublishSlug, isDraftDeferred } from "./posts-fs.mjs";
 import {
   REVIEW_PROMPT_VERSION,
   buildReviewPayload,
@@ -258,19 +260,101 @@ export async function ensureGeminiReview(root, slug, options = {}) {
   return { ...record, ok: record.verdict === "pass", cached: false };
 }
 
+/**
+ * Ensure every queued draft has a current Gemini review in the cache.
+ *
+ * Publish slots only review the single candidate they pick, so replenished
+ * drafts used to sit with no review (and a "Gemini review missing" warning)
+ * until their slot. publish-slot calls this on every run; fresh cached
+ * reviews cost no API calls, only new/changed drafts are sent to Gemini.
+ * Best-effort per draft: one failure never aborts the rest.
+ */
+export async function ensureQueuedDraftReviews(root, options = {}) {
+  const drafts = Array.isArray(options.drafts) ? options.drafts : listDrafts();
+  const results = [];
+  let reviewed = 0;
+  let cached = 0;
+  let passed = 0;
+  let failed = 0;
+
+  for (const draft of drafts) {
+    const slug = typeof draft === "string" ? draft : draft?.slug;
+    if (!slug || isNeverPublishSlug(slug)) continue;
+    let deferred = false;
+    try {
+      deferred = isDraftDeferred(slug);
+    } catch {
+      deferred = false;
+    }
+    if (deferred) continue;
+
+    let result;
+    try {
+      result = await ensureGeminiReview(root, slug, { force: false });
+    } catch (error) {
+      result = {
+        ok: false,
+        verdict: "error",
+        slug,
+        summary: error instanceof Error ? error.message : String(error),
+      };
+    }
+    const entry = {
+      slug,
+      ok: result.ok === true,
+      verdict: result.verdict ?? "error",
+      cached: result.cached === true,
+      summary: result.summary ?? "",
+      model: result.model ?? null,
+      keyRole: result.keyRole ?? null,
+      error: result.error ?? null,
+    };
+    results.push(entry);
+    if (entry.cached) cached += 1;
+    else reviewed += 1;
+    if (entry.ok) {
+      passed += 1;
+      if (!entry.cached) {
+        console.log(
+          `Gemini pre-review PASS: ${slug}${entry.model ? ` (${entry.model}, ${entry.keyRole ?? "?"} key)` : ""}`,
+        );
+      }
+    } else {
+      failed += 1;
+      console.error(
+        `Gemini pre-review ${String(entry.verdict).toUpperCase()}: ${slug} — ${entry.summary || entry.error || "review rejected the draft"}`,
+      );
+    }
+  }
+
+  return { total: results.length, reviewed, cached, passed, failed, results };
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const flags = args.filter((a) => a.startsWith("--"));
   const positional = args.filter((a) => !a.startsWith("--"));
   const slug = positional[0];
+  const root = process.cwd();
+
+  if (flags.includes("--all-drafts")) {
+    const summary = await ensureQueuedDraftReviews(root);
+    if (flags.includes("--json")) {
+      console.log(JSON.stringify(summary, null, 2));
+    } else {
+      console.log(
+        `Gemini pre-review: ${summary.total} draft(s) — ${summary.passed} pass, ${summary.failed} fail (${summary.reviewed} reviewed, ${summary.cached} cached)`,
+      );
+    }
+    process.exit(summary.failed > 0 ? 1 : 0);
+  }
+
   if (!slug) {
     console.error(
-      "Usage: node scripts/automation/gemini-review.mjs <slug> [--force] [--json]",
+      "Usage: node scripts/automation/gemini-review.mjs <slug> [--force] [--json] | --all-drafts [--json]",
     );
     process.exit(1);
   }
-
-  const root = process.cwd();
   const result = await ensureGeminiReview(root, slug, {
     force: flags.includes("--force"),
   });

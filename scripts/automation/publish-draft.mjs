@@ -51,7 +51,7 @@ import {
 } from "./state.mjs";
 import { buildPublishedFrontmatter } from "../lib/publish-frontmatter.mjs";
 import { isSchedulerPaused } from "../lib/scheduler-control.mjs";
-import { ensureGeminiReview } from "./gemini-review.mjs";
+import { ensureGeminiReview, ensureQueuedDraftReviews } from "./gemini-review.mjs";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.aipick.shop";
 
@@ -212,6 +212,25 @@ export async function publishOneDraft(options = {}) {
     }
   } catch (error) {
     console.error(`Automation health check failed (non-fatal): ${error.message}`);
+  }
+
+  // Pre-review every queued draft (real Gemini call, hash-cached) so the
+  // publish gate never has to wait on a first-time review at slot time and
+  // drafts show a real verdict instead of "Gemini review missing".
+  // Fresh caches cost no API calls; failures are non-fatal here.
+  if (drafts.length > 0) {
+    try {
+      const preReview = await ensureQueuedDraftReviews(process.cwd(), { drafts });
+      if (preReview.reviewed > 0 || preReview.failed > 0) {
+        console.log(
+          `Gemini pre-review: ${preReview.total} queued draft(s) — ${preReview.passed} pass, ${preReview.failed} fail (${preReview.reviewed} reviewed, ${preReview.cached} cached)`,
+        );
+      }
+    } catch (error) {
+      console.warn(
+        `Gemini pre-review skipped (non-fatal): ${error instanceof Error ? error.message : String(error)}`,
+      );
+    }
   }
 
   await ensureDraftReplenishQueued(null);

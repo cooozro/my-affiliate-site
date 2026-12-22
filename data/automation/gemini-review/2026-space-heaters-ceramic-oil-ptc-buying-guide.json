@@ -1,0 +1,38 @@
+{
+  "slug": "2026-space-heaters-ceramic-oil-ptc-buying-guide",
+  "hash": "5e0f5341426711aa749bea5df573f15b053e1111e7eaabfb70f051a04c819742",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, substantive guides comparing winter space heaters using concrete specs, exact KEPCO and dollar running costs, safety disclaimers, and clear affiliate disclosures.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited or deceptive content. The content is educational, clear about specs, and includes safety warnings."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "High originality with detailed formulas, exact KEPCO tier math, specific model comparisons, and practical scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosures present at the very beginning of both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are carefully caveated (e.g. max ceiling usage vs real bills, noting missing specs or zero orders on AliExpress listings)."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Complete parity between EN and KO editions with identical table structures, model selections, and thorough translations."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "fallback",
+  "reviewedAt": "2026-12-22T00:47:14.134Z"
+}

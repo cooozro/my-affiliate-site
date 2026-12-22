@@ -5,6 +5,8 @@
  * - Fallback key:  GEMINI_FALLBACK_API_KEY  (used automatically when the primary key
  *   fails or hits 429 quota/rate limits)
  * - Preferred model: gemini-3.5-flash-lite (gemini-2.5-flash is retired)
+ * - Fallback order skips retired gemini-2.5-flash-lite (404 on generateContent)
+ *   and puts gemini-3.1-flash-lite next (verified live when 3.5 is 503).
  *
  * No paid providers are called here. Free-tier Gemini only.
  */
@@ -14,7 +16,6 @@ export const GEMINI_PREFERRED_MODEL = "gemini-3.5-flash-lite";
 
 /** Secondary models tried only if the preferred model is unavailable for a key. */
 const GEMINI_FALLBACK_MODELS = [
-  "gemini-2.5-flash-lite",
   "gemini-3.1-flash-lite",
   "gemini-3.6-flash",
 ];

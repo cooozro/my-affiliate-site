@@ -1,0 +1,38 @@
+{
+  "slug": "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026",
+  "hash": "118c76a5657a851a3ac00c9a850e76d3b0d3442e5c6fc78b68c5cf1239bc6638",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides an in-depth, well-researched, and balanced 2026 TV comparison guide (OLED vs QLED) with concrete regional pricing, lab stats, and clear affiliate disclosures in both English and Korean. Parity and policy compliance are fully met.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Completely policy-safe; transparent sourcing of prices and specs without sensationalism or prohibited claims."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "High value content featuring real 2026 model comparisons, specific measurements from reputable labs, price baselines, and scenario guides."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, upfront affiliate disclosures are present in both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are carefully qualified with specific dates, stores, and model numbers (e.g., distinguishing US QN90H and Korean QNH80)."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions match in structure, depth, and information integrity."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "fallback",
+  "reviewedAt": "2026-12-22T00:47:07.527Z"
+}

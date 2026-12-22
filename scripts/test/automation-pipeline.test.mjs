@@ -16,6 +16,20 @@ const schedule = await import("../lib/publish-schedule.mjs");
 const completion = await import("../lib/post-completion.mjs");
 const cache = await import("../lib/gemini-review-cache.mjs");
 const review = await import("../automation/gemini-review.mjs");
+const geminiClient = await import("../automation/gemini-client.mjs");
+
+// Gemini model fallback order: retired 2.5-flash-lite (404) removed,
+// live 3.1-flash-lite directly after the 3.5-flash-lite preferred model.
+{
+  const prevModel = process.env.GEMINI_MODEL;
+  delete process.env.GEMINI_MODEL;
+  const candidates = geminiClient.geminiModelCandidates();
+  if (prevModel === undefined) delete process.env.GEMINI_MODEL;
+  else process.env.GEMINI_MODEL = prevModel;
+  assert.equal(candidates[0], "gemini-3.5-flash-lite");
+  assert.equal(candidates[1], "gemini-3.1-flash-lite");
+  assert.ok(!candidates.includes("gemini-2.5-flash-lite"), "retired 2.5-flash-lite must be gone");
+}
 
 // ---------- 1. schedule: everyday publish + caps ----------
 assert.equal(schedule.MAX_PUBLISH_PER_DAY, 4);
@@ -49,9 +63,13 @@ for (let i = 0; i < 500; i += 1) {
   const state = { publishCountToday: 4, dailyPublishCap: 4, nextPublishAt: null, scheduledGapHours: null };
   schedule.scheduleNextPublishAfterSuccess(state);
   const next = new Date(state.nextPublishAt);
-  // Next KST day's first slot: 06:52–09:00 KST → 2026-12-20T21:52Z .. 2026-12-21T00:00Z
-  assert.ok(next.getTime() >= new Date("2026-12-20T21:52:00Z").getTime(), `next=${state.nextPublishAt}`);
-  assert.ok(next.getTime() <= new Date("2026-12-21T00:00:00Z").getTime(), `next=${state.nextPublishAt}`);
+  // Next KST day's first slot: 06:00 KST anchor + 52–180 min (date-relative, not fixed).
+  const kstNow = new Date(Date.now() + 9 * 3600_000);
+  const anchorUtc =
+    Date.UTC(kstNow.getUTCFullYear(), kstNow.getUTCMonth(), kstNow.getUTCDate() + 1, 6, 0, 0) -
+    9 * 3600_000;
+  assert.ok(next.getTime() >= anchorUtc + 52 * 60_000 - 1000, `next=${state.nextPublishAt}`);
+  assert.ok(next.getTime() <= anchorUtc + 180 * 60_000 + 1000, `next=${state.nextPublishAt}`);
 }
 
 // With a legacy slot (cap 5) the 4th publish still schedules a 5th slot today (52–180 min later)
@@ -241,6 +259,21 @@ const second = await review.ensureGeminiReview(root, slug);
 assert.equal(second.ok, true);
 assert.equal(second.cached, true);
 assert.equal(calls.length, beforeCalls, "cache hit must not call the API again");
+
+// ---------- 5. ensureQueuedDraftReviews: reviews uncached drafts, skips cached/never-publish ----------
+fs.rmSync(fsPath, { force: true });
+const queue = await review.ensureQueuedDraftReviews(root, {
+  drafts: [{ slug }, { slug: "welcome" }],
+});
+assert.equal(queue.total, 1, "never-publish slug is skipped");
+assert.equal(queue.reviewed, 1);
+assert.equal(queue.passed, 1);
+assert.equal(queue.failed, 0);
+assert.ok(fs.existsSync(fsPath));
+const again = await review.ensureQueuedDraftReviews(root, { drafts: [{ slug }] });
+assert.equal(again.reviewed, 0);
+assert.equal(again.cached, 1);
+assert.equal(again.passed, 1);
 
 globalThis.fetch = originalFetch;
 if (originalPrimary === undefined) delete process.env.GEMINI_API_KEY;

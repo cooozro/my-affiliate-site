@@ -137,10 +137,15 @@ export function runAutomationHealthCheck(options = {}) {
       misleadingFutureDates.push({ slug: draft.slug, date: displayDate });
     }
     try {
+      // Match Pass 1 of publish-draft: the Gemini review is generated on
+      // demand (and pre-reviewed in publish-slot), so a missing cache entry
+      // is not an integrity defect. Without this the health check printed
+      // "publish blocked — Gemini review missing" for every new draft.
       const draftIssues = validatePostFiles(draft.slug, {
         phase: "publish",
         state,
         applyRepair: true,
+        skipGeminiReview: true,
       });
       if (draftIssues.length > 0) {
         blockedDrafts.push({ slug: draft.slug, issues: draftIssues });

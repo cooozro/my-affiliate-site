@@ -1,0 +1,38 @@
+{
+  "slug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
+  "hash": "3d8e47d23a489296b9dff1357735024159232cefb3175da856f9c40866e2f1b8",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The Ecovacs DEEBOT X8 PRO OMNI review is comprehensive, well-researched, substantive, and includes proper affiliate disclosures in both EN and KO editions with strong localization and pricing parity.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, doorway styles, or policy violations. Natural phrasing and transparent context."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "High editorial value with concrete models, spec sheets, expert review citations (TechRadar, RTINGS, Vacuum Wars), and exact local retail prices."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, policy-compliant affiliate disclosures are prominently featured near the top of both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are carefully attributed to manufacturer specs or independent test results with explicit dates and context."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions are fully complete, matching in content, structured format, tables, and affiliate disclosures without drafts or stubs."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "fallback",
+  "reviewedAt": "2026-12-22T00:46:30.195Z"
+}

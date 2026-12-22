@@ -36,7 +36,7 @@ Drafts land as `draft: true` under `content/posts/` and appear in admin **임시
 | Gap between publishes | **Random 52–180 minutes** (minimum 52 min enforced even if two runs overlap) |
 | First slot of KST day | **06:00 KST** anchor + **52–180 min** random |
 | Daily cap | **4 new posts/day** + **1 legacy draft/day** while unpublished `legacyDraft: true` drafts remain (max 5/day); back to **4/day** once they are all published |
-| Gemini review gate | Before publish: both `en.md` + `ko.md` must be finished editions (no stub) and pass the Gemini review (`GEMINI_API_KEY` → `GEMINI_FALLBACK_API_KEY`, model `gemini-3.5-flash-lite`). Cache: `data/automation/gemini-review/<slug>.json` (hash of both editions) |
+| Gemini review gate | Before publish: both `en.md` + `ko.md` must be finished editions (no stub) and pass the Gemini review (`GEMINI_API_KEY` → `GEMINI_FALLBACK_API_KEY`, model `gemini-3.5-flash-lite`, fallback `gemini-3.1-flash-lite`). Cache: `data/automation/gemini-review/<slug>.json` (hash of both editions). publish-slot pre-reviews every queued draft (`ensureQueuedDraftReviews`, CLI `--all-drafts`) so queued drafts carry a real verdict before their slot; fresh caches cost no API calls |
 
 `data/automation/state.json` stores `nextPublishAt` (UTC ISO). Admin shows the next slot in KST.
 
