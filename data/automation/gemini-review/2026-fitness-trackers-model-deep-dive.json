@@ -1,0 +1,38 @@
+{
+  "slug": "2026-fitness-trackers-model-deep-dive",
+  "hash": "f106aec66f2cb703a586cbeb61e38203a8572a96ce8a4d310f9ae04878e78695",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The Fitbit Charge 6 deep-dive article is substantive, well-structured, features clear affiliate disclosures in both locales, and maintains complete parity between the English and Korean editions without AdSense or E-E-A-T risks.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Clean commercial review of consumer tech hardware; no prohibited topics, misleading health guarantees, or doorway spam."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Offers concrete specs, pricing contexts, specific comparison models (Xiaomi Band 9, TOZO), winter usage scenarios, and practical buying advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Prominent, honest affiliate disclosures are correctly placed at the very top of both EN and KO editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Realistic claims regarding optical wrist heart-rate limits, subscription tiers, and software compatibility; appropriately avoids medical-grade guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Complete parity between en.md and ko.md, covering the exact same structure, spec tables, comparisons, and FAQ items without placeholders."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-22T06:52:25.560Z"
+}
