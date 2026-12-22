@@ -3000,6 +3000,51 @@
       "contentHash": "b733ea1d046140ccccc16c4f1bca16cf68263a5ae3709d0c7e4f75a27a8d0c49",
       "provider": "pexels",
       "registeredAt": "2026-12-22T05:45:14.448Z"
+    },
+    {
+      "slug": "2026-coffee-machines-model-deep-dive",
+      "url": "https://images.pexels.com/photos/2067438/pexels-photo-2067438.jpeg",
+      "assetKey": "pexels:2067438",
+      "hash": "d2473f539c5463a79554576c5bf3f66df7b065c79d8c67ebc9f2b97d4cbd3d63",
+      "contentHash": "d2473f539c5463a79554576c5bf3f66df7b065c79d8c67ebc9f2b97d4cbd3d63",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T07:51:29.887Z"
+    },
+    {
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "url": "https://images.pexels.com/photos/41038236/pexels-photo-41038236.jpeg",
+      "assetKey": "pexels:41038236",
+      "hash": null,
+      "contentHash": null,
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T07:52:36.877Z"
+    },
+    {
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "url": "https://images.pexels.com/photos/8841524/pexels-photo-8841524.jpeg",
+      "assetKey": "pexels:8841524",
+      "hash": "276212e4e48a00b5330c609826ee1e7a672b6cc3470635ce69052c36d9fe8268",
+      "contentHash": "276212e4e48a00b5330c609826ee1e7a672b6cc3470635ce69052c36d9fe8268",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T07:53:20.042Z"
+    },
+    {
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "url": "https://images.pexels.com/photos/34755247/pexels-photo-34755247.jpeg",
+      "assetKey": "pexels:34755247",
+      "hash": "2f5359d45e846f2984eeec6e75ccff7da8e644a7c10ff9efa9a8eac6f4aec7d6",
+      "contentHash": "2f5359d45e846f2984eeec6e75ccff7da8e644a7c10ff9efa9a8eac6f4aec7d6",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T07:53:26.079Z"
+    },
+    {
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "url": "https://images.pexels.com/photos/6249948/pexels-photo-6249948.jpeg",
+      "assetKey": "pexels:6249948",
+      "hash": "5429a0b5e5e06085eb9ad003ddf637e693024edf722a3380a70c5d04710b32f2",
+      "contentHash": "5429a0b5e5e06085eb9ad003ddf637e693024edf722a3380a70c5d04710b32f2",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T07:53:26.540Z"
     }
   ]
 }

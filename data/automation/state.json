@@ -1,5 +1,5 @@
 {
-  "topicIndex": 16,
+  "topicIndex": 21,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -16,7 +16,8 @@
     "humidifiers",
     "budget-smartphones",
     "fitness-trackers",
-    "coffee-machines"
+    "coffee-machines",
+    "electric-blankets"
   ],
   "lastPublishAt": "2026-12-22T07:47:31.142Z",
   "nextPublishAt": "2026-12-22T21:58:00.000Z",
@@ -560,11 +561,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "noise-cancelling-headphones",
-      "cluster": "audio",
-      "at": "2026-09-01T02:36:55.367Z"
-    },
-    {
       "id": "coffee-machines",
       "cluster": "kitchen",
       "at": "2026-09-02T01:56:55.990Z"
@@ -713,6 +709,12 @@
       "id": "budget-smartphones",
       "cluster": "smartphones",
       "at": "2026-12-22T07:47:31.150Z"
+    },
+    {
+      "id": "electric-blankets",
+      "category": "home-appliances",
+      "taxonomyGroup": "계절가전/난방·가습",
+      "at": "2026-12-22T07:47:47.965Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-22",
@@ -856,6 +858,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 coffee machine types buying guide 후기",
       "at": "2026-12-22T06:56:03.894Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "electric-blankets",
+      "toneVariant": "case-study",
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 coffee machine types buying guide 후기",
+      "at": "2026-12-22T07:54:08.276Z"
     }
   ],
   "modelPickHistory": [
