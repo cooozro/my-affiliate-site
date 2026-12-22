@@ -41,6 +41,8 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/12786598/pexels-photo-12786598.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 updatedAt: '2026-12-22T23:33:03.368Z'
 ---
+> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
+
 ## Editorial Overview
 
 > AI Pick & Report compares **five unrelated product lanes against one hard cap — about $300 (roughly {{krw:300}})** using manufacturer datasheets and public list prices verified {{today}}. Winter dryness, sealed radiators, year-end travel, and laptop-only work often fight for the same cart. Figures are cross-checked against published specs; we do not operate a private retailer database. Full sourcing standards live on [/about](/en/about).

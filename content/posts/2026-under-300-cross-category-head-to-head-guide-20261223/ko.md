@@ -37,6 +37,8 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/12786598/pexels-photo-12786598.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 updatedAt: '2026-12-22T23:33:03.419Z'
 ---
+> **제휴 고지:** 이 글의 리테일 링크를 통해 구매하면 AI Pick & Report에 수수료가 발생할 수 있습니다. 모델 선정은 공개 스펙과 표시 가격 기준이며 수수료와 무관합니다.
+
 ## 편집부 개요
 
 > AI Pick & Report는 **하드 캡 약 30만 원(미화 기준 약 {{krw:300}})** 안에서 **서로 다른 다섯 제품군**을 제조사 사양과 공개 정가로 {{today}} 기준 대조합니다. 겨울 건조, 밀폐 난방, 연말 여행, 노트북만 쓰는 재택이 한 장바구니를 두고 경쟁할 때가 많습니다. 수치는 공개 스펙과 교차 검증했으며, 비공개 판매자 API는 쓰지 않습니다. 출처 기준은 [/about](/ko/about)에 있습니다.
