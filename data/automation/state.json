@@ -832,6 +832,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 budget fitness trackers buying guide 비교",
       "at": "2026-12-22T05:45:53.469Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "coffee-machines",
+      "toneVariant": "case-study",
+      "slug": "2026-coffee-machines-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 coffee machine types buying guide 후기",
+      "at": "2026-12-22T06:56:03.894Z"
     }
   ],
   "modelPickHistory": [
