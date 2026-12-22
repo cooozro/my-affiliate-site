@@ -20,10 +20,10 @@
     "electric-blankets",
     "laptops"
   ],
-  "lastPublishAt": "2026-12-22T07:47:31.142Z",
-  "nextPublishAt": "2026-12-22T21:58:00.000Z",
-  "scheduledGapHours": 0.97,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-22T22:11:37.075Z",
+  "nextPublishAt": "2026-12-22T23:17:01.246Z",
+  "scheduledGapHours": 1.09,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-23",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-23",
@@ -556,16 +556,24 @@
         "https://www.aipick.shop/en/blog/2026-budget-smartphones-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-budget-smartphones-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
+      "topic": {
+        "id": "robot-vacuums",
+        "cluster": "floor-care"
+      },
+      "at": "2026-12-22T22:11:37.075Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-robot-vacuums-ecovacs-deebot-x8-review",
+        "https://www.aipick.shop/ko/blog/2026-robot-vacuums-ecovacs-deebot-x8-review"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "bidets",
-      "cluster": "home-appliances",
-      "at": "2026-09-03T05:55:59.458Z"
-    },
     {
       "id": "fitness-trackers",
       "cluster": "wearables",
@@ -717,6 +725,11 @@
       "category": "computing",
       "taxonomyGroup": "IT/PC",
       "at": "2026-12-22T14:52:37.712Z"
+    },
+    {
+      "id": "robot-vacuums",
+      "cluster": "floor-care",
+      "at": "2026-12-22T22:11:37.084Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-22",
@@ -727,7 +740,6 @@
     "manualReviewCount": 0
   },
   "formatDeck": [
-    "head-to-head",
     "scenario-guide",
     "checklist",
     "buying-guide"
@@ -759,7 +771,8 @@
     "buying-guide",
     "model-deep-dive",
     "explainer",
-    "model-deep-dive"
+    "model-deep-dive",
+    "head-to-head"
   ],
   "metaAngleHistory": [
     {
@@ -791,6 +804,11 @@
       "id": "under-300-cross-category",
       "type": "price-tier-cross",
       "at": "2026-12-20T08:02:09.159Z"
+    },
+    {
+      "id": "under-300-cross-category",
+      "type": "price-tier-cross",
+      "at": "2026-12-22T22:11:37.536Z"
     }
   ],
   "roadmapPhase": "format-rotation",
@@ -887,10 +905,18 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T20:45:29.275Z",
-    "issueCount": 0,
-    "issues": [],
-    "repairs": []
+    "at": "2026-12-22T22:11:33.750Z",
+    "issueCount": 1,
+    "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (13min past slot, KST 2026-12-23)",
+        "severity": "error"
+      }
+    ],
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-22T05:14:07.128Z",

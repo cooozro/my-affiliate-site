@@ -3,20 +3,19 @@ title: '에코백스 디봇 X8 프로 옴니 리뷰: 오즈모 롤러와 18,000P
 description: >-
   에코백스 디봇 X8 프로 옴니를 2026년 12월 국내 최저가, 18,000Pa, 오즈모 롤러, 스테이션 유지비, 2026년 신형
   T90·X11 프로 옴니와 비교했습니다.
-date: '2026-12-20'
+date: '2026-12-23'
 tags:
   - 에코백스 디봇 X8 PRO OMNI
   - 로봇 청소기 리뷰
   - 아파트 로봇 청소기
   - 자동 비움 로봇 청소기
   - 스마트 홈 바닥 청소
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: model-deep-dive
 topicId: robot-vacuums
 topicCluster: floor-care
 writingProvider: picklebunny
-createdAt: '2026-08-26T13:30:12.440Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/ecovacs-deebot-x8-pro-omni-product-photo-ecovacs-cover.jpg
@@ -28,9 +27,10 @@ modelPickBrand: Ecovacs
 modelPickName: DEEBOT X8 PRO OMNI
 pressKitGallery: >-
   https://www.google.com/search?q=Ecovacs%20DEEBOT%20X8%20PRO%20OMNI%20press%20kit
-updatedAt: '2026-12-20T12:22:30.481Z'
+updatedAt: '2026-12-22T22:11:35.478Z'
 automationBuffer: true
-coverImageAltKo: 에코백스 디봇 X8 프로 옴니 로봇 청소기 마루 바닥 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)
+coverImageAltKo: '에코백스 디봇 X8 프로 옴니 로봇 청소기 마루 바닥 제품 컷 일러스트(스톡 사진, 실제 제품 사진 아님)'
+publishedAt: '2026-12-22T22:11:35.478Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 독립 리뷰의 실측 결과, 실제 소유자 평판입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 

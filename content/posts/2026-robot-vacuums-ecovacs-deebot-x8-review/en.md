@@ -3,20 +3,19 @@ title: 'Ecovacs DEEBOT X8 PRO OMNI Review: Is the OZMO Roller Still Worth It?'
 description: >-
   Ecovacs DEEBOT X8 PRO OMNI review: 18,000Pa suction, OZMO Roller mopping, OMNI
   station costs, December 2026 prices, and the 2026 T90/X11 lineup compared.
-date: '2026-12-20'
+date: '2026-12-23'
 tags:
   - Ecovacs DEEBOT X8 PRO OMNI
   - robot vacuum review
   - apartment robot vacuum
   - self-emptying robot vacuum
   - smart home floor care
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: model-deep-dive
 topicId: robot-vacuums
 topicCluster: floor-care
 writingProvider: picklebunny
-createdAt: '2026-08-26T13:30:12.440Z'
 liveData: false
 coverImage: >-
   /images/posts/2026-robot-vacuums-ecovacs-deebot-x8-review/ecovacs-deebot-x8-pro-omni-product-photo-ecovacs-cover.jpg
@@ -31,8 +30,9 @@ modelPickBrand: Ecovacs
 modelPickName: DEEBOT X8 PRO OMNI
 pressKitGallery: >-
   https://www.google.com/search?q=Ecovacs%20DEEBOT%20X8%20PRO%20OMNI%20press%20kit
-updatedAt: '2026-12-20T12:22:30.439Z'
+updatedAt: '2026-12-22T22:11:35.478Z'
 automationBuffer: true
+publishedAt: '2026-12-22T22:11:35.478Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for DEEBOT X8 PRO OMNI-compatible consumables. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The DEEBOT X8 PRO OMNI robot itself was not offered on AliExpress through the affiliate API on 20 December 2026 — only parts and accessories were returned — so this guide links the consumables it verified and does not invent a robot listing. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, independent tests, and owner reports — not on commission rates.
 
