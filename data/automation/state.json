@@ -15,10 +15,10 @@
     "noise-cancelling-headphones",
     "humidifiers"
   ],
-  "lastPublishAt": "2026-12-21T23:05:55.092Z",
-  "nextPublishAt": "2026-12-22T00:05:42.194Z",
-  "scheduledGapHours": 1,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-22T00:14:53.027Z",
+  "nextPublishAt": "2026-12-22T02:41:50.007Z",
+  "scheduledGapHours": 2.45,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-22",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-22",
@@ -499,17 +499,24 @@
         "https://www.aipick.shop/en/blog/2026-washing-machines-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-washing-machines-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-gaming-consoles-model-deep-dive",
+      "topic": {
+        "id": "gaming-consoles",
+        "cluster": "gaming"
+      },
+      "at": "2026-12-22T00:14:53.027Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-gaming-consoles-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-gaming-consoles-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "dehumidifiers",
-      "category": "home-appliances",
-      "taxonomyGroup": "계절가전/냉방",
-      "at": "2026-08-26T11:27:17.264Z"
-    },
     {
       "id": "wireless-earbuds",
       "category": "audio",
@@ -658,6 +665,11 @@
       "category": "home-appliances",
       "taxonomyGroup": "계절가전/난방·가습",
       "at": "2026-12-21T23:05:55.668Z"
+    },
+    {
+      "id": "gaming-consoles",
+      "cluster": "gaming",
+      "at": "2026-12-22T00:14:53.034Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -773,27 +785,34 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-21T23:05:47.517Z",
-    "issueCount": 3,
+    "at": "2026-12-22T00:14:47.121Z",
+    "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (20min past slot, KST 2026-12-22)",
-        "severity": "error"
+        "message": "Publish ready but no post went live (9min past slot, KST 2026-12-22)",
+        "severity": "warning"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "6 draft(s) have publish gate issues",
+        "message": "5 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
         "code": "all-drafts-blocked-at-slot",
         "message": "Every queued draft failed publish gates — repair drafts or replenish",
         "severity": "error"
+      },
+      {
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 5/6",
+        "severity": "info"
       }
     ],
     "repairs": [
-      "marked-slot-catch-up"
+      "marked-slot-catch-up",
+      "2026-washing-machines-buying-guide/en.md: publishedAt 2026-12-22T08:05:53.000Z → 2026-12-21T23:05:55.092Z",
+      "2026-washing-machines-buying-guide/ko.md: publishedAt 2026-12-22T08:05:53.000Z → 2026-12-21T23:05:55.092Z"
     ]
   }
 }

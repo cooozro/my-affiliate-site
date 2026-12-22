@@ -3,14 +3,14 @@ title: '플레이스테이션 5 프로: 저장공간, 4K 레이트레이싱, PS 
 description: >-
   플레이스테이션 5 프로 스펙·SSD 여유·독점작·PS 플러스 요금·4K 출력을 {{today_ko}} 기준으로 교차 검증. Xbox 시리즈
   X 대비 사기·대기·패스.
-date: '2026-12-21'
+date: '2026-12-22'
 tags:
   - 플레이스테이션 5 프로
   - PS5 프로
   - 게임 콘솔
   - PS 플러스
   - 4K 게임
-draft: true
+draft: false
 noindex: false
 contentProfile: model-deep-dive
 topicId: gaming-consoles
@@ -21,7 +21,6 @@ modelPickId: ps5-pro
 modelPickBrand: Sony
 modelPickName: PlayStation 5 Pro
 pressKitGallery: 'https://www.sony.com/'
-createdAt: '2026-12-21T09:20:00.000Z'
 imageSearchKeywords:
   - Sony PlayStation 5 Pro product photo
   - Sony PlayStation 5 Pro game console living room product photo
@@ -37,7 +36,8 @@ coverImageProvider: pexels
 coverImageAssetId: 19969450
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19969450/pexels-photo-19969450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-21T09:21:00.860Z'
+updatedAt: '2026-12-22T09:14:51.000Z'
+publishedAt: '2026-12-22T09:14:51.000Z'
 ---
 ## 편집부 개요
 

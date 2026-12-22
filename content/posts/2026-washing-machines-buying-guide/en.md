@@ -31,7 +31,7 @@ coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 
 coverImageProvider: pexels
 updatedAt: '2026-12-22T08:05:53.000Z'
 automationBuffer: true
-publishedAt: '2026-12-22T08:05:53.000Z'
+publishedAt: '2026-12-21T23:05:55.092Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for washing-machine care accessories. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The full-size LG, Samsung and Midea washers discussed here were not offered through the AliExpress affiliate API on 20 December 2026 — the API returned only parts and accessories — so this edition links the verified care items and states appliance prices from Korean retail listings rather than inventing washer listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs, Korea Energy Agency efficiency filings, and December 2026 retail prices — not on commission rates.
 

@@ -1,0 +1,38 @@
+{
+  "slug": "2026-gaming-consoles-model-deep-dive",
+  "hash": "72365ff81249633cb4c4cfd5786256e9f6f5e5fa186bc3eac322d1c207e5e8c1",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides a balanced, helpful, and realistic assessment of the PS5 Pro. It avoids marketing hype, clearly outlines the total cost of ownership (including subscriptions and accessories), and provides actionable advice for different user scenarios.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is editorial, objective, and avoids prohibited claims or spammy tactics."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides specific buying advice based on user scenarios (storage, TV specs, subscription costs) rather than generic specs."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear editorial context provided regarding costs and value."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are framed as editorial analysis rather than absolute guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions are complete and maintain consistent structure and tone."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.1-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-22T00:14:51.157Z"
+}
