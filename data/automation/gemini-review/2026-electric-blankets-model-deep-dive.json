@@ -1,0 +1,38 @@
+{
+  "slug": "2026-electric-blankets-model-deep-dive",
+  "hash": "a1b65af12836ba06e00e5203d895fee5ac31e927c963b0a226f209f1a4f6d5c9",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article pair is comprehensive, substantive, and properly balanced with prices, specs, safety contexts, and clear affiliate disclosures at the top of both locales. Locale parity and claims are solid.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or low-value filler. Original review style."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Concrete specs, cost math, user scenarios, and comparisons provided."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure present at the top of both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Realistic figures used for electricity calculations; safety limitations and ETL context correctly explained."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions match structure, depth, tables, and internal linking closely."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-22T14:52:34.343Z"
+}
