@@ -1,5 +1,5 @@
 {
-  "topicIndex": 26,
+  "topicIndex": 35,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -14,7 +14,8 @@
     "power-banks",
     "noise-cancelling-headphones",
     "humidifiers",
-    "budget-smartphones"
+    "budget-smartphones",
+    "fitness-trackers"
   ],
   "lastPublishAt": "2026-12-22T02:52:53.560Z",
   "nextPublishAt": "2026-12-22T05:00:01.507Z",
@@ -532,11 +533,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "portable-ssd",
-      "cluster": "accessories",
-      "at": "2026-08-27T02:00:02.702Z"
-    },
-    {
       "id": "window-ac",
       "cluster": "air-conditioning",
       "at": "2026-08-28T06:53:41.481Z"
@@ -683,6 +679,12 @@
       "category": "smartphones",
       "taxonomyGroup": "IT/모바일",
       "at": "2026-12-22T02:57:22.649Z"
+    },
+    {
+      "id": "fitness-trackers",
+      "category": "wearables",
+      "taxonomyGroup": "IT/모바일",
+      "at": "2026-12-22T05:18:36.579Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -793,6 +795,17 @@
       "fallbackReason": "SERP provider \"serper\" is not configured (SERPER_API_KEY missing)",
       "keyword": "2026 humidifier types buying guide 구매가이드",
       "at": "2026-12-22T02:57:22.610Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "budget-smartphones",
+      "toneVariant": "data-driven",
+      "slug": "2026-budget-smartphones-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 best budget smartphones under a price tier with chipset, camera, and battery analysis buying guide 분석",
+      "at": "2026-12-22T05:18:36.540Z"
     }
   ],
   "modelPickHistory": [
