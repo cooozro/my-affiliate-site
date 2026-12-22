@@ -1,16 +1,16 @@
 {
   "status": "pending",
-  "needed": 3,
+  "needed": 1,
   "publishedSlug": "2026-washing-machines-buying-guide",
   "requestedAt": "2026-12-21T23:05:55.686Z",
   "writingMode": "stable",
   "contentProfile": "model-deep-dive",
-  "toneVariant": "checklist-hook",
-  "serpKeyword": "2026 humidifier types buying guide 구매가이드",
+  "toneVariant": "data-driven",
+  "serpKeyword": "2026 best budget smartphones under a price tier with chipset, camera, and battery analysis buying guide 분석",
   "serpCachePath": null,
   "benchmarkOutline": null,
   "fallbackFrom": "benchmark",
-  "fallbackReason": "SERP provider \"serper\" is not configured (SERPER_API_KEY missing)",
+  "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
   "season": "winter",
   "seasonalEvents": [
     "겨울·건조·난방",
@@ -20,27 +20,21 @@
   "contentAngle": null,
   "slugHint": null,
   "topic": {
-    "id": "humidifiers",
-    "category": "home-appliances",
-    "angle": "humidifier types: ultrasonic vs evaporative, tank size, and mold prevention",
-    "imageQuery": "ultrasonic humidifier bedroom",
-    "liveData": false,
+    "id": "budget-smartphones",
+    "category": "smartphones",
+    "angle": "best budget smartphones under a price tier with chipset, camera, and battery analysis",
+    "imageQuery": "smartphone comparison desk",
+    "liveData": true,
     "seasons": [
+      "fall",
+      "spring",
       "winter"
     ],
     "anchorTopicIds": null,
     "isMetaAngle": false
   },
   "templatePath": "docs/templates/model-deep-dive.md",
-  "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:model-deep-dive. Writing mode: stable. Tone: checklist-hook. Follow docs/templates/model-deep-dive.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. Publish-ready before complete: description 50–160 chars (en+ko), \"## FAQ\" / \"## 자주 묻는 질문\" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. Cover: never copy another post cover. If no local PEXELS/PIXABAY keys, omit coverImage, push, let GHA \"Fetch missing draft covers\" run (repo Secrets), then git pull. Draft frontmatter: set createdAt to now; date = today KST (publish overwrites at go-live) — never future date on buffer drafts. Run `npm run content:integrity:repair` (or `node scripts/check-integrity.mjs {slug} --draft --repair`) — must pass with zero errors. Do NOT use `npm run content:validate` alone (published posts only). Then set status to complete.",
-  "lastError": "cursor: Cursor agent run failed: run run-bd882135-3d43-4ba9-9c9b-781e04bf2aac — 1s — status=error",
-  "lastAttemptAt": "2026-12-22T00:14:57.681Z",
-  "lastFailure": {
-    "at": "2026-12-22T00:14:57.681Z",
-    "message": "cursor: Cursor agent run failed: run run-bd882135-3d43-4ba9-9c9b-781e04bf2aac — 1s — status=error",
-    "reason": "provider-error",
-    "provider": "cursor"
-  },
-  "refreshedAt": "2026-12-22T02:52:53.840Z",
-  "note": "Pending replenish still needed (buffer empty)."
+  "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:model-deep-dive. Writing mode: stable. Tone: data-driven. Follow docs/templates/model-deep-dive.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. Publish-ready before complete: description 50–160 chars (en+ko), \"## FAQ\" / \"## 자주 묻는 질문\" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. Cover: never copy another post cover. If no local PEXELS/PIXABAY keys, omit coverImage, push, let GHA \"Fetch missing draft covers\" run (repo Secrets), then git pull. Draft frontmatter: set createdAt to now; date = today KST (publish overwrites at go-live) — never future date on buffer drafts. Run `npm run content:integrity:repair` (or `node scripts/check-integrity.mjs {slug} --draft --repair`) — must pass with zero errors. Do NOT use `npm run content:validate` alone (published posts only). Then set status to complete.",
+  "lastError": null,
+  "requeuedAt": "2026-12-22T02:57:22.808Z"
 }

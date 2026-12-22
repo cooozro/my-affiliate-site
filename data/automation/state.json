@@ -1,5 +1,5 @@
 {
-  "topicIndex": 19,
+  "topicIndex": 26,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -13,7 +13,8 @@
     "wireless-earbuds",
     "power-banks",
     "noise-cancelling-headphones",
-    "humidifiers"
+    "humidifiers",
+    "budget-smartphones"
   ],
   "lastPublishAt": "2026-12-22T02:52:53.560Z",
   "nextPublishAt": "2026-12-22T05:00:01.507Z",
@@ -531,12 +532,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "power-banks",
-      "category": "accessories",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-08-26T12:15:55.126Z"
-    },
-    {
       "id": "portable-ssd",
       "cluster": "accessories",
       "at": "2026-08-27T02:00:02.702Z"
@@ -682,6 +677,12 @@
       "id": "space-heaters",
       "cluster": "home-heating",
       "at": "2026-12-22T02:52:53.568Z"
+    },
+    {
+      "id": "budget-smartphones",
+      "category": "smartphones",
+      "taxonomyGroup": "IT/모바일",
+      "at": "2026-12-22T02:57:22.649Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -781,6 +782,17 @@
       "fallbackReason": null,
       "keyword": null,
       "at": "2026-12-21T09:21:21.773Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "humidifiers",
+      "toneVariant": "checklist-hook",
+      "slug": "2026-humidifiers-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "SERP provider \"serper\" is not configured (SERPER_API_KEY missing)",
+      "keyword": "2026 humidifier types buying guide 구매가이드",
+      "at": "2026-12-22T02:57:22.610Z"
     }
   ],
   "modelPickHistory": [
