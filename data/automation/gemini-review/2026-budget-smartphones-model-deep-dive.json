@@ -1,0 +1,38 @@
+{
+  "slug": "2026-budget-smartphones-model-deep-dive",
+  "hash": "4cf9dc71263718783a8ce62f726847f717ceeef0b3a863bd46ffd9b8123a0417",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article is a substantive, policy-safe model deep-dive on the Samsung Galaxy A17 5G with excellent English and Korean locale parity, clear affiliate disclosures, and realistic technical evaluations.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or doorway-style padding. Honest smartphone review."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides concrete specs, SKU distinctions, 3-year ownership cost breakdowns, and clear buying advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure present at the very top of both EN and KO editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims align with published Samsung specs and realistic limitations of budget Exynos chips and camera hardware."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Complete parity in structure, tone, specs, and localization between en.md and ko.md."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-22T05:40:56.613Z"
+}

@@ -6,14 +6,13 @@ description: >-
   Levoit Classic 300S specs, 6L tank runtime, Vesync smart controls, and
   mold-safe cleaning vs evaporative rivals—checked 22 December 2026.
 date: '2026-12-22'
-createdAt: '2026-12-22T02:55:00.000Z'
 tags:
   - Levoit Classic 300S
   - humidifier
   - ultrasonic humidifier
   - winter dryness
   - home appliances
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: humidifiers
@@ -35,15 +34,14 @@ coverImage: >-
 coverImageAlt: >-
   Ultrasonic humidifier bedroom scene for Levoit Classic 300S editorial
   deep-dive (staged stock photo, not the actual unit)
-coverImageAltKo: >-
-  레보이트 클래식 300S 편집부 딥다이브용 침실 초음파 가습기 스톡 예시 이미지(실제
-  제품 실물 아님)
+coverImageAltKo: 레보이트 클래식 300S 편집부 딥다이브용 침실 초음파 가습기 스톡 예시 이미지(실제 제품 실물 아님)
 coverImageCredit: Photo by cottonbro studio / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 6941312
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/6941312/pexels-photo-6941312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T02:56:59.732Z'
+updatedAt: '2026-12-22T05:40:57.427Z'
+publishedAt: '2026-12-22T05:40:57.427Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
 

@@ -4,14 +4,13 @@ description: >-
   레보이트 클래식 300S 스펙, 6L 통 가동 시간, 베센크 앱, 곰팡이 예방 세척과 증발식 대안 비교 — 2026년 12월 22일 공개
   자료 검증.
 date: '2026-12-22'
-createdAt: '2026-12-22T02:55:00.000Z'
 tags:
   - 레보이트 클래식 300S
   - 가습기
   - 초음파 가습기
   - 겨울 건조
   - 생활가전
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: humidifiers
@@ -30,18 +29,15 @@ imageSearchKeywords:
 automationBuffer: true
 coverImage: >-
   /images/posts/2026-humidifiers-model-deep-dive/levoit-classic-300s-product-photo-levoit-classic-300s-cover.jpg
-coverImageAlt: >-
-  레보이트 클래식 300S 편집부 딥다이브용 침실 초음파 가습기 스톡 예시 이미지(실제
-  제품 실물 아님)
-coverImageAltKo: >-
-  레보이트 클래식 300S 편집부 딥다이브용 침실 초음파 가습기 스톡 예시 이미지(실제
-  제품 실물 아님)
+coverImageAlt: 레보이트 클래식 300S 편집부 딥다이브용 침실 초음파 가습기 스톡 예시 이미지(실제 제품 실물 아님)
+coverImageAltKo: 레보이트 클래식 300S 편집부 딥다이브용 침실 초음파 가습기 스톡 예시 이미지(실제 제품 실물 아님)
 coverImageCredit: Photo by cottonbro studio / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 6941312
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/6941312/pexels-photo-6941312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T02:56:59.767Z'
+updatedAt: '2026-12-22T05:40:57.427Z'
+publishedAt: '2026-12-22T05:40:57.427Z'
 ---
 > **제휴 고지:** 본문 쇼핑몰 링크를 통해 구매하면 소액 수수료가 발생할 수 있습니다. 제품 선택은 공개 스펙·표기 가격 기준이며 수수료와 무관합니다.
 

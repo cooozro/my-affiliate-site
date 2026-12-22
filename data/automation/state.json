@@ -17,10 +17,10 @@
     "budget-smartphones",
     "fitness-trackers"
   ],
-  "lastPublishAt": "2026-12-22T02:52:53.560Z",
-  "nextPublishAt": "2026-12-22T05:00:01.507Z",
-  "scheduledGapHours": 2.12,
-  "publishCountToday": 3,
+  "lastPublishAt": "2026-12-22T05:41:00.003Z",
+  "nextPublishAt": "2026-12-22T07:36:27.276Z",
+  "scheduledGapHours": 1.92,
+  "publishCountToday": 4,
   "publishDateKst": "2026-12-22",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-22",
@@ -527,16 +527,24 @@
         "https://www.aipick.shop/en/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide",
         "https://www.aipick.shop/ko/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-humidifiers-model-deep-dive",
+      "topic": {
+        "id": "humidifiers",
+        "cluster": "home-appliances"
+      },
+      "at": "2026-12-22T05:41:00.003Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-humidifiers-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-humidifiers-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "window-ac",
-      "cluster": "air-conditioning",
-      "at": "2026-08-28T06:53:41.481Z"
-    },
     {
       "id": "laptops",
       "cluster": "computing",
@@ -685,6 +693,11 @@
       "category": "wearables",
       "taxonomyGroup": "IT/모바일",
       "at": "2026-12-22T05:18:36.579Z"
+    },
+    {
+      "id": "humidifiers",
+      "cluster": "home-appliances",
+      "at": "2026-12-22T05:41:00.013Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -822,22 +835,22 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T05:13:58.839Z",
+    "at": "2026-12-22T05:40:44.037Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (13min past slot, KST 2026-12-22)",
+        "message": "Publish ready but no post went live (40min past slot, KST 2026-12-22)",
         "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 4/6",
+        "message": "Draft buffer 5/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 368min",
+        "message": "Cursor replenish pending 394min",
         "severity": "warning"
       }
     ],

@@ -1,46 +1,38 @@
 {
   "slug": "2026-humidifiers-model-deep-dive",
-  "hash": "b87c9e661df09b41d14060746eb3d7418254ff19e92f3052040a85fd71bdd070",
+  "hash": "986251392a72dce7b7bd451d5694e8cffef17784afee621ffddc0f2f15a36b7d",
   "promptVersion": "2026-12-20.1",
-  "verdict": "fail",
-  "summary": "Both editions lack the required affiliate disclosure near the top of the body, which violates the strict affiliate disclosure editorial requirement.",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, well-structured, have clear affiliate disclosures, and maintain strict locale parity with realistic specs, cleaning advice, and cost breakdowns.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Policy-safe, balanced model review with clear disclosures on spec checking vs physical testing."
+      "note": "No prohibited content, deceptive practices, or low-value template text. Safe for AdSense."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Rich in concrete specs, pricing bands, maintenance math, and real-world scenarios."
+      "note": "Provides concrete specs, runtime mathematics, 3-year cost projections, and direct comparisons."
     },
     "affiliateDisclosure": {
-      "ok": false,
-      "score": 0,
-      "note": "Missing the mandatory clear affiliate/ad disclosure near the top in both locales."
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure present at the top of both EN and KO editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Claims are carefully framed around manufacturer specs and general operating principles."
+      "score": 100,
+      "note": "Claims are carefully framed around manufacturer specifications and published real-world factors rather than absolute guarantees."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Complete and accurate translation/adaptation across both English and Korean editions."
+      "note": "Complete content parity between English and Korean editions with matching tables, headings, and structure."
     }
   },
-  "issues": [
-    {
-      "severity": "error",
-      "category": "affiliateDisclosure",
-      "locale": "both",
-      "detail": "Both EN and KO editions are missing a clear affiliate or ad disclosure near the top of the article body.",
-      "quote": ""
-    }
-  ],
+  "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-22T05:14:06.207Z"
+  "reviewedAt": "2026-12-22T05:40:50.232Z"
 }
