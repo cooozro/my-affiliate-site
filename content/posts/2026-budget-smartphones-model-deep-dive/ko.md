@@ -54,7 +54,7 @@ publishedAt: '2026-12-22T07:47:29.601Z'
 
 ## 한눈에 보는 스펙
 
-![Samsung 갤럭시 Z 폴드6 편집부 리뷰용 디테일 컷 (스톡 일러스트 사진)](/images/posts/2026-budget-smartphones-model-deep-dive/body-samsung-galaxy-a17-5g-budget-2.jpg)
+![Samsung 갤럭시 A17 5G 편집부 리뷰용 디테일 컷 (스톡 일러스트 사진)](/images/posts/2026-budget-smartphones-model-deep-dive/body-samsung-galaxy-a17-5g-budget-2.jpg)
 
 *연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by MOHI SYED / Pexels*
 
@@ -77,7 +77,7 @@ publishedAt: '2026-12-22T07:47:29.601Z'
 
 ## 디자인과 실사용
 
-![Samsung 갤럭시 Z 폴드6 실사용 라이프스타일 장면 (스톡 일러스트 사진)](/images/posts/2026-budget-smartphones-model-deep-dive/body-samsung-galaxy-a17-5g-budget-1.jpg)
+![Samsung 갤럭시 A17 5G 실사용 라이프스타일 장면 (스톡 일러스트 사진)](/images/posts/2026-budget-smartphones-model-deep-dive/body-samsung-galaxy-a17-5g-budget-1.jpg)
 
 *연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Jakub Zerdzicki / Pexels*
 
