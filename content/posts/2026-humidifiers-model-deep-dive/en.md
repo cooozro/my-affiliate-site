@@ -45,6 +45,8 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/6941312/pexels-photo-6941312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 updatedAt: '2026-12-22T02:56:59.732Z'
 ---
+> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
+
 ## Editorial Overview
 
 The **Levoit Classic 300S** is one of the most searched smart ultrasonic humidifiers for bedrooms and nurseries when heating systems drag indoor relative humidity below comfortable levels. This deep-dive centers on that single SKU: published tank size, coverage claims, Vesync app behavior, and the cleaning routines that separate comfortable winter air from musty mist.

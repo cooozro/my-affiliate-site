@@ -29,7 +29,7 @@ coverImageAlt: >-
 coverImageAltKo: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-22T08:05:53.000Z'
+updatedAt: '2026-12-21T23:05:55.092Z'
 automationBuffer: true
 publishedAt: '2026-12-21T23:05:55.092Z'
 ---
