@@ -2957,6 +2957,49 @@
       "contentHash": "e394edce3e2968aed4d100ea5cb2b5d1202a250d28e01d3aeca48b7df524290f",
       "provider": "pexels",
       "registeredAt": "2026-12-22T05:18:09.119Z"
+    },
+    {
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-22T05:44:02.095Z"
+    },
+    {
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/4908538/pexels-photo-4908538.jpeg",
+      "assetKey": "pexels:4908538",
+      "hash": "81c8387ecb79437341ca64c2c690eec58cae9dd28ede48dd7cff85c827ca83c9",
+      "contentHash": "81c8387ecb79437341ca64c2c690eec58cae9dd28ede48dd7cff85c827ca83c9",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T05:44:52.958Z"
+    },
+    {
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-22T05:44:53.006Z"
+    },
+    {
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/40600305/pexels-photo-40600305.jpeg",
+      "assetKey": "pexels:40600305",
+      "hash": "8908f2285f14a5deb1c1de8b88e462456b1fb660551321069068c39ab9edc0b0",
+      "contentHash": "8908f2285f14a5deb1c1de8b88e462456b1fb660551321069068c39ab9edc0b0",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T05:45:14.344Z"
+    },
+    {
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/4379294/pexels-photo-4379294.jpeg",
+      "assetKey": "pexels:4379294",
+      "hash": "b733ea1d046140ccccc16c4f1bca16cf68263a5ae3709d0c7e4f75a27a8d0c49",
+      "contentHash": "b733ea1d046140ccccc16c4f1bca16cf68263a5ae3709d0c7e4f75a27a8d0c49",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T05:45:14.448Z"
     }
   ]
 }

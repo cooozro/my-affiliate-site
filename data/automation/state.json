@@ -1,5 +1,5 @@
 {
-  "topicIndex": 35,
+  "topicIndex": 16,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -15,7 +15,8 @@
     "noise-cancelling-headphones",
     "humidifiers",
     "budget-smartphones",
-    "fitness-trackers"
+    "fitness-trackers",
+    "coffee-machines"
   ],
   "lastPublishAt": "2026-12-22T05:41:00.003Z",
   "nextPublishAt": "2026-12-22T07:36:27.276Z",
@@ -546,11 +547,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "laptops",
-      "cluster": "computing",
-      "at": "2026-08-29T02:59:34.878Z"
-    },
-    {
       "id": "budget-smartphones",
       "cluster": "smartphones",
       "at": "2026-08-31T01:59:00.309Z"
@@ -698,6 +694,12 @@
       "id": "humidifiers",
       "cluster": "home-appliances",
       "at": "2026-12-22T05:41:00.013Z"
+    },
+    {
+      "id": "coffee-machines",
+      "category": "kitchen",
+      "taxonomyGroup": "주방가전/소형주방",
+      "at": "2026-12-22T05:45:53.526Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -819,6 +821,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 best budget smartphones under a price tier with chipset, camera, and battery analysis buying guide 분석",
       "at": "2026-12-22T05:18:36.540Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "fitness-trackers",
+      "toneVariant": "myth-bust",
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 budget fitness trackers buying guide 비교",
+      "at": "2026-12-22T05:45:53.469Z"
     }
   ],
   "modelPickHistory": [
