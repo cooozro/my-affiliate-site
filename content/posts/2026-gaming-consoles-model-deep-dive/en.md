@@ -2,7 +2,7 @@
 title: 'PlayStation 5 Pro: storage, 4K ray tracing, and whether PS Plus tilts the math'
 description: >-
   PlayStation 5 Pro specs, SSD headroom, exclusives, PS Plus tiers, and 4K TV
-  output cross-checked on {{today}} — buy, wait, or skip vs Xbox Series X.
+  output cross-checked on December 22, 2026 — buy, wait, or skip vs Xbox Series X.
 date: '2026-12-22'
 tags:
   - PlayStation 5 Pro
@@ -38,8 +38,8 @@ coverImageProvider: pexels
 coverImageAssetId: 19969450
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19969450/pexels-photo-19969450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T09:14:51.000Z'
-publishedAt: '2026-12-22T09:14:51.000Z'
+updatedAt: '2026-12-22T00:14:51.000Z'
+publishedAt: '2026-12-22T00:14:51.000Z'
 ---
 ## Editorial Overview
 

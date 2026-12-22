@@ -1,7 +1,7 @@
 ---
 title: '플레이스테이션 5 프로: 저장공간, 4K 레이트레이싱, PS 플러스까지 포함한 선택'
 description: >-
-  플레이스테이션 5 프로 스펙·SSD 여유·독점작·PS 플러스 요금·4K 출력을 {{today_ko}} 기준으로 교차 검증. Xbox 시리즈
+  플레이스테이션 5 프로 스펙·SSD 여유·독점작·PS 플러스 요금·4K 출력을 2026년 12월 22일 기준으로 교차 검증. Xbox 시리즈
   X 대비 사기·대기·패스.
 date: '2026-12-22'
 tags:
@@ -36,8 +36,8 @@ coverImageProvider: pexels
 coverImageAssetId: 19969450
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19969450/pexels-photo-19969450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T09:14:51.000Z'
-publishedAt: '2026-12-22T09:14:51.000Z'
+updatedAt: '2026-12-22T00:14:51.000Z'
+publishedAt: '2026-12-22T00:14:51.000Z'
 ---
 ## 편집부 개요
 
