@@ -809,12 +809,12 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T02:52:50.529Z",
+    "at": "2026-12-22T05:13:58.839Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-22)",
+        "message": "Publish ready but no post went live (13min past slot, KST 2026-12-22)",
         "severity": "error"
       },
       {
@@ -824,12 +824,26 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 226min",
+        "message": "Cursor replenish pending 368min",
         "severity": "warning"
       }
     ],
     "repairs": [
       "marked-slot-catch-up"
     ]
+  },
+  "lastPublishSkipReason": {
+    "at": "2026-12-22T05:14:07.128Z",
+    "reason": "gemini-review",
+    "triedSlugs": [
+      "2026-humidifiers-model-deep-dive"
+    ],
+    "deferredSkipped": 0,
+    "integritySkipped": 0,
+    "geminiSkipped": 1,
+    "diversitySkipped": 0,
+    "quotaSkipped": 3,
+    "publishableCount": 4,
+    "publishEligibleCount": 3
   }
 }
