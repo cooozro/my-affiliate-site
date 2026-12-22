@@ -1,10 +1,9 @@
 ---
 title: '핏빗 차지 6: 심박 존·수면 단계·구글 핏—가성비 트래커 미신 어디까지 사실일까?'
 description: >-
-  핏빗 차지 6 스펙, GPS 심박 한계, 수면 분류, 프리미엄 비용, 구글 앱 연동을 {{today}} 기준 겨울 실내 운동 관점에서
+  핏빗 차지 6 스펙, GPS 심박 한계, 수면 분류, 프리미엄 비용, 구글 앱 연동을 2026년 12월 23일 기준 겨울 실내 운동 관점에서
   정리했습니다.
-date: '2026-12-22'
-createdAt: '2026-12-22T05:45:00.000Z'
+date: '2026-12-23'
 tags:
   - 핏빗 차지 6
   - 피트니스 트래커
@@ -12,7 +11,7 @@ tags:
   - 수면 추적
   - 구글 핏
   - 겨울 운동
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: fitness-trackers
@@ -33,19 +32,16 @@ imageSearchKeywords:
 automationBuffer: true
 coverImage: >-
   /images/posts/2026-fitness-trackers-model-deep-dive/fitbit-charge-6-product-photo-fitbit-charge-6-fitness-cover.jpg
-coverImageAlt: >-
-  핏빗 차지 6 피트니스 트래커 편집부 딥다이브용 손목 밴드 스톡 예시 이미지(실제
-  제품 실물 아님)
-coverImageAltKo: >-
-  핏빗 차지 6 피트니스 트래커 편집부 딥다이브용 손목 밴드 스톡 예시 이미지(실제
-  제품 실물 아님)
+coverImageAlt: 핏빗 차지 6 피트니스 트래커 편집부 딥다이브용 손목 밴드 스톡 예시 이미지(실제 제품 실물 아님)
+coverImageAltKo: 핏빗 차지 6 피트니스 트래커 편집부 딥다이브용 손목 밴드 스톡 예시 이미지(실제 제품 실물 아님)
 coverImageCredit: Photo by Ketut Subiyanto / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 4908538
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4908538/pexels-photo-4908538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 pressKitGallery: 'https://www.google.com/search?q=Fitbit%20Charge%206%20press%20kit'
-updatedAt: '2026-12-22T05:45:16.118Z'
+updatedAt: '2026-12-22T23:29:34.673Z'
+publishedAt: '2026-12-22T23:29:34.673Z'
 ---
 > **제휴 고지:** 이 글의 리테일 링크를 통해 구매하면 AI Pick & Report에 수수료가 발생할 수 있습니다. 모델 선정은 공개 스펙과 표시 가격 기준이며 수수료와 무관합니다.
 

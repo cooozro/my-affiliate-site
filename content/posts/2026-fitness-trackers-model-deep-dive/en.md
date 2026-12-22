@@ -4,9 +4,8 @@ title: >-
   Tracker Myths Still Stick?
 description: >-
   Fitbit Charge 6 specs, GPS heart-rate limits, sleep staging, Premium cost, and
-  Google app pairing checked {{today}} for winter indoor training.
-date: '2026-12-22'
-createdAt: '2026-12-22T05:45:00.000Z'
+  Google app pairing checked December 23, 2026 for winter indoor training.
+date: '2026-12-23'
 tags:
   - Fitbit Charge 6
   - fitness tracker
@@ -14,7 +13,7 @@ tags:
   - sleep tracking
   - Google Fit
   - winter fitness
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: fitness-trackers
@@ -38,16 +37,15 @@ coverImage: >-
 coverImageAlt: >-
   Fitbit Charge 6 fitness tracker wrist band for editorial deep-dive review
   (staged stock photo, not the actual unit)
-coverImageAltKo: >-
-  핏빗 차지 6 피트니스 트래커 편집부 딥다이브용 손목 밴드 스톡 예시 이미지(실제
-  제품 실물 아님)
+coverImageAltKo: 핏빗 차지 6 피트니스 트래커 편집부 딥다이브용 손목 밴드 스톡 예시 이미지(실제 제품 실물 아님)
 coverImageCredit: Photo by Ketut Subiyanto / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 4908538
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4908538/pexels-photo-4908538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 pressKitGallery: 'https://www.google.com/search?q=Fitbit%20Charge%206%20press%20kit'
-updatedAt: '2026-12-22T05:45:16.077Z'
+updatedAt: '2026-12-22T23:29:34.673Z'
+publishedAt: '2026-12-22T23:29:34.673Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
 

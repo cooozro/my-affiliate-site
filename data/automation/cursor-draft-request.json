@@ -121,5 +121,7 @@
   "lastFailure": {
     "at": "2026-12-22T22:15:06.536Z",
     "message": "Draft \"2026-meta-under-300-cross-category-head-to-head\" would fail publish slot:\n  • 2026-meta-under-300-cross-category-head-to-head: Gemini review missing — run \"node scripts/automation/gemini-review.mjs 2026-meta-under-300-cross-category-head-to-head\" (publish-slot runs it automatically)"
-  }
+  },
+  "refreshedAt": "2026-12-22T23:29:36.882Z",
+  "note": "Pending replenish still needed (buffer empty)."
 }

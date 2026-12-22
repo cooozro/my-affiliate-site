@@ -1,0 +1,38 @@
+{
+  "slug": "2026-meta-under-300-cross-category-head-to-head",
+  "hash": "b4897854e29cd8d3d067e47551cc4596d75f36ab96163e46a57fd25cbef653aa",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are high quality, highly substantive, cross-category comparison guides containing concrete data points, metrics (CADR/$, CFM/W, Wh/$), and explicit affiliate/ad disclosures at the top. Full parity and no AdSense policy violations detected.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is original, highly structured, analytical, and completely free of spammy tactics or prohibited topics."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Exceptional E-E-A-T depth with real engineering and economic concepts applied across disparate product categories (CFM/W, CADR/$, Wh/$)."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear editorial overview disclaimer included near the top of both EN and KO editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are framed using manufacturer specs, TCO logic, and standard performance metrics without hyperbolic guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions match closely in structure, tables, and analytical depth."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-22T23:29:33.539Z"
+}

@@ -20,10 +20,10 @@
     "electric-blankets",
     "laptops"
   ],
-  "lastPublishAt": "2026-12-22T22:11:37.075Z",
-  "nextPublishAt": "2026-12-22T23:17:01.246Z",
-  "scheduledGapHours": 1.09,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-22T23:29:36.241Z",
+  "nextPublishAt": "2026-12-23T00:35:57.850Z",
+  "scheduledGapHours": 1.11,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-23",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-23",
@@ -569,16 +569,24 @@
         "https://www.aipick.shop/en/blog/2026-robot-vacuums-ecovacs-deebot-x8-review",
         "https://www.aipick.shop/ko/blog/2026-robot-vacuums-ecovacs-deebot-x8-review"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "topic": {
+        "id": "fitness-trackers",
+        "cluster": "wearables"
+      },
+      "at": "2026-12-22T23:29:36.241Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-fitness-trackers-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-fitness-trackers-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "fitness-trackers",
-      "cluster": "wearables",
-      "at": "2026-09-04T02:16:59.764Z"
-    },
     {
       "id": "webcams",
       "cluster": "peripherals",
@@ -730,6 +738,11 @@
       "id": "robot-vacuums",
       "cluster": "floor-care",
       "at": "2026-12-22T22:11:37.084Z"
+    },
+    {
+      "id": "fitness-trackers",
+      "cluster": "wearables",
+      "at": "2026-12-22T23:29:36.252Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-22",
@@ -916,12 +929,12 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T22:11:33.750Z",
+    "at": "2026-12-22T23:29:29.274Z",
     "issueCount": 1,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (13min past slot, KST 2026-12-23)",
+        "message": "Publish ready but no post went live (12min past slot, KST 2026-12-23)",
         "severity": "error"
       }
     ],
