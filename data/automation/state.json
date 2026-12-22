@@ -18,10 +18,10 @@
     "fitness-trackers",
     "coffee-machines"
   ],
-  "lastPublishAt": "2026-12-22T05:41:00.003Z",
-  "nextPublishAt": "2026-12-22T07:36:27.276Z",
-  "scheduledGapHours": 1.92,
-  "publishCountToday": 4,
+  "lastPublishAt": "2026-12-22T07:47:31.142Z",
+  "nextPublishAt": "2026-12-22T21:58:00.000Z",
+  "scheduledGapHours": 0.97,
+  "publishCountToday": 5,
   "publishDateKst": "2026-12-22",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-22",
@@ -541,16 +541,24 @@
         "https://www.aipick.shop/en/blog/2026-humidifiers-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-humidifiers-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-budget-smartphones-model-deep-dive",
+      "topic": {
+        "id": "budget-smartphones",
+        "cluster": "smartphones"
+      },
+      "at": "2026-12-22T07:47:31.142Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-budget-smartphones-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-budget-smartphones-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "budget-smartphones",
-      "cluster": "smartphones",
-      "at": "2026-08-31T01:59:00.309Z"
-    },
     {
       "id": "noise-cancelling-headphones",
       "cluster": "audio",
@@ -700,13 +708,18 @@
       "category": "kitchen",
       "taxonomyGroup": "주방가전/소형주방",
       "at": "2026-12-22T05:45:53.526Z"
+    },
+    {
+      "id": "budget-smartphones",
+      "cluster": "smartphones",
+      "at": "2026-12-22T07:47:31.150Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-12-21",
+  "lastDailyContentAuditKst": "2026-12-22",
   "lastDailyContentAudit": {
-    "at": "2026-12-21T09:17:44.743Z",
-    "postsScanned": 89,
-    "autoRepairCount": 75,
+    "at": "2026-12-22T07:47:45.322Z",
+    "postsScanned": 94,
+    "autoRepairCount": 42,
     "manualReviewCount": 0
   },
   "formatDeck": [
@@ -859,21 +872,23 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T06:52:15.963Z",
+    "at": "2026-12-22T07:47:25.345Z",
     "issueCount": 2,
     "issues": [
       {
-        "code": "low-draft-buffer",
-        "message": "Draft buffer 5/6",
-        "severity": "info"
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (10min past slot, KST 2026-12-22)",
+        "severity": "error"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 466min",
+        "message": "Cursor replenish pending 521min",
         "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-22T05:14:07.128Z",

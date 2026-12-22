@@ -21,7 +21,7 @@ coverImage: >-
 coverImageAlt: 마루 바닥의 로봇 청소기
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Andrey Matveev / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-21T09:17:32.167Z'
+updatedAt: '2026-12-22T07:47:32.275Z'
 automationBuffer: true
 publishedAt: '2026-09-08T01:45:57.258Z'
 noindex: false

@@ -42,5 +42,7 @@
   "lastFailure": {
     "at": "2026-12-22T06:56:04.133Z",
     "message": "Draft \"2026-coffee-machines-model-deep-dive\" would fail publish slot:\n  • 2026-coffee-machines-model-deep-dive: Gemini review missing — run \"node scripts/automation/gemini-review.mjs 2026-coffee-machines-model-deep-dive\" (publish-slot runs it automatically)"
-  }
+  },
+  "refreshedAt": "2026-12-22T07:47:31.604Z",
+  "note": "Pending replenish still needed (buffer empty)."
 }

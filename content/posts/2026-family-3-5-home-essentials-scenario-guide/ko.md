@@ -23,7 +23,7 @@ coverImageAlt: 캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 �
 coverImageAltKo: 캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진
 imageSearchKeywords:
   - family living room home appliances
-updatedAt: '2026-12-21T09:17:37.066Z'
+updatedAt: '2026-12-22T07:47:37.392Z'
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-

@@ -27,7 +27,7 @@ coverImageAltKo: 제벤 디지털 마카롱 밥솥 EURO-RM300K 공식 상품 이
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/ENJMrgcK0COHgz1qEFhW8Z73bql6hL75PmgRcD4pYtKDDTlZ_QBSbjPbsWMDtNq7Bx_XAU_7Ax2SLxVAIdMbr7E-0PKiLrGxSFt6EcFtW7_n8SK8FkC28Jwr3oeuSkoSA4ZUS7gF6FktzQJo6PIrKdl4NToL8d-A_gYO5_yq2qYbBXYiJU_rWM_3xc-icZ_fxNY2CB0GbVI9LL8noKare4LaQROS0X5VQbLUerLlSaHwV_bp7OkNyunVnrmojU5dYOKEp4SyYERoXXzxHLXLiXGF9JB1lSheGTGVNaDP1WjQGu4PN8EwlNgn1TwN8MNhkEIJ5UvvcfPPiUqUFbMrjba7FpEN9EhBBN-SPJZHd6v6cC8Pc5Srz3ZtbrJyBjcOSE7kb0v4MTOxx09U_Vpsiwjzz_zBPk2PJONtcs_eiPpLRMHKZ7jwhA6Lxna6Lcs22VDP-GU63qJEr5mKOH3wKcxfwahVUYedNXmvWlv6AR87byp7UXs6LI2Ob6cdKLw=
-updatedAt: '2026-12-21T09:17:40.191Z'
+updatedAt: '2026-12-22T07:47:40.912Z'
 automationBuffer: true
 publishedAt: '2026-07-05T02:44:08.822Z'
 ---

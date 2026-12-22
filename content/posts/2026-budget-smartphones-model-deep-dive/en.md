@@ -6,14 +6,13 @@ description: >-
   Galaxy A17 5G deep-dive on Exynos 1330, 50 MP camera, 5,000 mAh battery, and
   six-year security updates in the under-$300 tier.
 date: '2026-12-22'
-createdAt: '2026-12-22T05:20:00.000Z'
 tags:
   - Galaxy A17 5G
   - budget smartphones
   - Samsung
   - Android
   - winter travel
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: budget-smartphones
@@ -36,15 +35,14 @@ coverImage: >-
 coverImageAlt: >-
   Budget Android smartphone on a desk for Galaxy A17 5G editorial deep-dive
   (staged stock photo, not the actual unit)
-coverImageAltKo: >-
-  갤럭시 A17 5G 편집부 딥다이브용 책상 위 스마트폰 스톡 예시 이미지(실제 제품
-  실물 아님)
+coverImageAltKo: 갤럭시 A17 5G 편집부 딥다이브용 책상 위 스마트폰 스톡 예시 이미지(실제 제품 실물 아님)
 coverImageCredit: Photo by Dr Failov / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 41017655
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41017655/pexels-photo-41017655.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T05:18:10.532Z'
+updatedAt: '2026-12-22T07:47:29.601Z'
+publishedAt: '2026-12-22T07:47:29.601Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
 

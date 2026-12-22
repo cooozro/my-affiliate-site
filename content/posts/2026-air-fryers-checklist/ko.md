@@ -26,7 +26,7 @@ imageSearchKeywords:
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/ygcJGOCP1CxPEAd0ykUwWgrtxo2rheeE2bGAozaI7Nyh8WkxXbt0oA-pfbPMJYQPB0foA3Bfl0Nd6X6HWgYAOiXIyl4RvWUvNlq3dsK7nAr_lf4acjqQN317di3pk1Ri8RqFWgChSL__-9BvrPpHxvpXWrknznCrf08y8BRIQ3GpZKVxD-S3GGgKT8Oglu054h3c_teK_JYw8q0G1glOJKXBUO4tpbKttvg01ySX2WQaViWGtE4AZg-rJ-pjjRKMuxN6gY9k6QB_SiSriPOqjFv3tefidSBJDFE7hBkmYY_fDt6d7ykDXdjhcYxi679VDIuj7UDH5PQwiJQVmIELgbRkRAIhXV0BiBgimXZuOGK4yKnyD9DDc8Zt6inADWamv8kPpF2BCknanI_lQh8yg5HSgy9VShj1ErAzuuHrwDyN8CUBSJ15nWC0qxrSa6xlidTvn-1_ey9ulxtOEDgwORS4GJe2Jejxfr3eiKnO_Su-D16jKzg0b9bpfsOxcj-0wL3I1U0ik1mBiVz8tXmJn9SerQ==
-updatedAt: '2026-12-21T09:17:31.860Z'
+updatedAt: '2026-12-22T07:47:31.985Z'
 automationBuffer: true
 publishedAt: '2026-07-04T06:43:31.577Z'
 ---

@@ -1,0 +1,38 @@
+{
+  "slug": "2026-coffee-machines-model-deep-dive",
+  "hash": "3662b08a416e59ab0f41e2aa00799aad13f6a3e9b262fa524498752aea67ac12",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides a comprehensive, balanced, and helpful review of the Breville Barista Express Impress. It includes clear maintenance advice, cost comparisons, and realistic expectations for potential buyers. Both English and Korean versions are well-structured and maintain parity.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is original, informative, and avoids spammy or deceptive tactics."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides specific, actionable advice regarding maintenance, cost-benefit analysis, and usage scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear disclosure present at the top of both language editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are grounded in realistic usage scenarios and manufacturer specifications."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions are complete and mirror each other perfectly."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.1-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-22T07:47:28.815Z"
+}

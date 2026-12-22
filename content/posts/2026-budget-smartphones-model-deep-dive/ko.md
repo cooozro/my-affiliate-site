@@ -2,14 +2,13 @@
 title: '갤럭시 A17 5G: 엑시노스 1330·배터리·카메라가 작년 A시리즈를 넘을까?'
 description: '갤럭시 A17 5G 딥다이브—엑시노스 1330, 5천 배터리, 5천만 화소 카메라, 6년 보안 업데이트를 30만 원대 예산에서 검증했습니다.'
 date: '2026-12-22'
-createdAt: '2026-12-22T05:20:00.000Z'
 tags:
   - 갤럭시 A17 5G
   - 가성비 스마트폰
   - 삼성
   - 안드로이드
   - 겨울 여행
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: budget-smartphones
@@ -29,18 +28,15 @@ imageSearchKeywords:
 automationBuffer: true
 coverImage: >-
   /images/posts/2026-budget-smartphones-model-deep-dive/samsung-galaxy-a17-5g-product-photo-samsung-galaxy-a17-5g-cover.jpg
-coverImageAlt: >-
-  갤럭시 A17 5G 편집부 딥다이브용 책상 위 스마트폰 스톡 예시 이미지(실제 제품
-  실물 아님)
-coverImageAltKo: >-
-  갤럭시 A17 5G 편집부 딥다이브용 책상 위 스마트폰 스톡 예시 이미지(실제 제품
-  실물 아님)
+coverImageAlt: 갤럭시 A17 5G 편집부 딥다이브용 책상 위 스마트폰 스톡 예시 이미지(실제 제품 실물 아님)
+coverImageAltKo: 갤럭시 A17 5G 편집부 딥다이브용 책상 위 스마트폰 스톡 예시 이미지(실제 제품 실물 아님)
 coverImageCredit: Photo by Dr Failov / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 41017655
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41017655/pexels-photo-41017655.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T05:18:10.570Z'
+updatedAt: '2026-12-22T07:47:29.601Z'
+publishedAt: '2026-12-22T07:47:29.601Z'
 ---
 > **제휴 고지:** 본문 쇼핑몰 링크를 통해 구매하면 소액 수수료가 발생할 수 있습니다. 제품 선택은 공개 스펙·표기 가격 기준이며 수수료와 무관합니다.
 
