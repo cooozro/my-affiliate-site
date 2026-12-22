@@ -12,6 +12,7 @@ import {
   readGithubFile,
   readGithubFilePublic,
 } from "@/lib/admin-services";
+import { buildPublishedFrontmatter } from "../scripts/lib/publish-frontmatter.mjs";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 
@@ -296,14 +297,10 @@ export function publishPostLocally(slug: string) {
     if (!fs.existsSync(filePath)) continue;
 
     const { data, content } = readPostFile(slug, locale);
-    const next: Record<string, unknown> = {
-      ...data,
-      draft: false,
-      date: publishDate,
+    const next = buildPublishedFrontmatter(data, locale, {
+      publishDate,
       updatedAt,
-      publishedAt: updatedAt,
-    };
-    delete next.createdAt;
+    }) as Record<string, unknown>;
     writePostFile(slug, locale, next, content);
   }
 }

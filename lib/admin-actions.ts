@@ -51,6 +51,7 @@ import {
 import matter from "gray-matter";
 import { markdownBodyToHtml } from "@/lib/markdown-to-html";
 import { notifySelahimAipickSync } from "@/lib/selahim-sync";
+import { buildPublishedFrontmatter } from "../scripts/lib/publish-frontmatter.mjs";
 
 export type AdminPublishQueueItem = {
   slug: string;
@@ -1011,14 +1012,10 @@ export async function publishPost(slug: string) {
     const updatedAt = new Date().toISOString();
     await commitPostChanges(slug, `admin: publish ${slug}`, (locale, data, content) => {
       const repaired = repairModelDeepDiveBody(data, content, locale);
-      const next: Record<string, unknown> = {
-        ...data,
-        draft: false,
-        date: publishDate,
+      const next = buildPublishedFrontmatter(data, locale, {
+        publishDate,
         updatedAt,
-        publishedAt: updatedAt,
-      };
-      delete next.createdAt;
+      }) as Record<string, unknown>;
       return { data: next, content: repaired.body };
     });
     void notifySelahimAipickSync({ slug, refillBuffer: false });

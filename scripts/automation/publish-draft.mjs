@@ -45,11 +45,11 @@ import {
 } from "../lib/publish-schedule.mjs";
 import {
   kstDateString,
-  kstNow,
   loadState,
   resetDailyCounters,
   saveState,
 } from "./state.mjs";
+import { buildPublishedFrontmatter } from "../lib/publish-frontmatter.mjs";
 import { isSchedulerPaused } from "../lib/scheduler-control.mjs";
 import { ensureGeminiReview } from "./gemini-review.mjs";
 
@@ -157,19 +157,16 @@ function publishSlug(slug) {
       `Refusing to publish never-publish slug: ${slug} (admin/internal only)`,
     );
   }
+  // date = KST calendar day, timestamps = real UTC instants.
   const publishDate = kstDateString();
-  const updatedAt = kstNow().toISOString();
+  const updatedAt = new Date().toISOString();
 
   for (const locale of ["en", "ko"]) {
     const { data, content } = readPost(slug, locale);
-    const next = {
-      ...data,
-      draft: false,
-      date: publishDate,
+    const next = buildPublishedFrontmatter(data, locale, {
+      publishDate,
       updatedAt,
-      publishedAt: updatedAt,
-    };
-    delete next.createdAt;
+    });
     writePost(slug, locale, next, content);
   }
 }
