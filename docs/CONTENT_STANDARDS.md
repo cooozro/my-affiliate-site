@@ -42,6 +42,22 @@ Run before commit: `npm run content:validate`
 - No keyword stuffing; write for readers first
 - Use `liveData: true` + placeholders when prices/dates must stay current (see below)
 
+## 3b. SERP top-ranking structure (2026-12-21 Google page 1–2 benchmark)
+
+Editorial results (shopping malls filtered out) share these reader-value signals; the writer prompt (`scripts/automation/writer-system-prompt.mjs` + `prompts.mjs`, source `scripts/lib/guardian/serp-insight.mjs`) requires them:
+
+- **Quick answer first** — 3-line takeaway or at-a-glance table right after the intro (not a cloned "Editorial Overview" label)
+- **Checked-on date + source footnote under every comparison/TCO table** — use `{{today}}` / `{{today_ko}}` placeholders when `liveData: true`
+- **Decision order** — what to decide first → second → third (e.g. station → mop → sensors → home layout)
+- **Situation → pick → why table** — maps real home situations to a model and a one-line reason
+- **Why roundups disagree** — short editorial judgment paragraph on test conditions, station tier and price snapshot
+- **Weakness + "skip if" per model**, plus a **common mistakes (3–4)** section or H3 cluster
+- **Worked cost math** — formula + assumptions for 1-year/3-year running cost, naming the price source and date
+- **Dated third-party check** — consumer-agency test, certification or public standard with release date
+- **No invented hands-on testing** — say "verified against published specs (checked <date>)"
+
+The benchmark outline synthesizer no longer inserts an "Analysis methodology" H2 (that belongs on `/about`); it adds *How to choose by use case* and *Common mistakes and who should skip* instead.
+
 ## 4. Content policy automation
 
 - **Writing & publish gate:** `scripts/lib/content-policy.mjs` + `scripts/lib/publish-integrity.mjs`

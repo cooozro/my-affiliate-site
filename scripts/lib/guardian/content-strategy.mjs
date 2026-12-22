@@ -186,6 +186,14 @@ export function formatOutlineForPrompt(outline) {
     }
   }
 
+  if (outline.serpPatterns?.signals?.length) {
+    lines.push("");
+    lines.push(
+      "SERP editorial patterns (reader-value cues — use the pattern, never the prose): " +
+        outline.serpPatterns.signals.join("; "),
+    );
+  }
+
   if (outline.serpSources?.length) {
     lines.push("");
     lines.push(

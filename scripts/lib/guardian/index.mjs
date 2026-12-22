@@ -88,3 +88,12 @@ export {
 } from "./serp-benchmark.mjs";
 
 export { getSerpProvider, listSerpProviders } from "./serp-providers.mjs";
+
+export {
+  SERP_INSIGHT_VERSION,
+  SERP_ALIGNMENT_MIN_SIGNALS,
+  SERP_EVIDENCE_GUIDE,
+  SERP_EVIDENCE_USER_RULES,
+  extractSerpPatterns,
+  auditSerpAlignment,
+} from "./serp-insight.mjs";

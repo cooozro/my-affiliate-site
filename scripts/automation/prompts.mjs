@@ -7,6 +7,7 @@ import {
   PROMPT_DIVERSITY_RULE,
 } from "../lib/variants/section-skeletons.mjs";
 import { loadPerformancePromptSection } from "../lib/post-performance.mjs";
+import { SERP_EVIDENCE_USER_RULES } from "../lib/guardian/serp-insight.mjs";
 
 export function buildGenerationPrompt(topic, year, contentProfile = "buying-guide", options = {}) {
   const templatePath = getTemplatePath(contentProfile);
@@ -34,6 +35,11 @@ ${modelPick.rival ? `- One short rival comparison only: ${modelPick.rival.brand}
 `
       : "";
 
+  const benchmarkPatterns =
+    benchmarkOutline?.serpPatterns?.signals?.length
+      ? `\nSERP editorial patterns (reader-value cues seen in top results — use the pattern, never the prose): ${benchmarkOutline.serpPatterns.signals.join("; ")}\n`
+      : "";
+
   const benchmarkSection =
     writingMode === "benchmark" && benchmarkOutline
       ? `\nBENCHMARK OUTLINE (outline-first — paraphrase all headings, never copy SERP text):\n` +
@@ -43,7 +49,8 @@ ${modelPick.rival ? `- One short rival comparison only: ${modelPick.rival.brand}
             return `## ${s.h2}${h3 ? `\n${h3}` : ""}`;
           })
           .join("\n") +
-        `\nTone variant: ${toneVariant ?? benchmarkOutline.toneVariant ?? "editorial"}\n`
+        `\nTone variant: ${toneVariant ?? benchmarkOutline.toneVariant ?? "editorial"}\n` +
+        benchmarkPatterns
       : "";
 
   const skeletonSection = skeleton
@@ -78,6 +85,8 @@ MANDATORY RULES (violations = rejection):
 12. FAQ: include ## FAQ / ## 자주 묻는 질문 with 3–5 pairs. Questions = beginner-curious (natural Korean/English), NOT templates like "어떤 사용자에게 가장 잘 맞나요" or "체크리스트의 ○○은 왜 구매 전에". Answers = warm editorial team voice, 4–6 sentences, easy examples.
 13. Quality (AdSense review): KO ≥4500 chars (prefer 6500+); name ≥3 current retail models and ≥2 brands when the topic is a product roundup; mention 3-year total cost of ownership where it changes the bill. Do NOT stamp identical H2 labels such as "Models this report shortlists" or canned phrases (Editorial read / Review concern / Analysis takeaway) on every post — paraphrase. Skip/risk or comparison table + FAQ with H3 questions still required. No ad slots.
 13b. Performance feedback (when a PERFORMANCE FEEDBACK section is present above): mirror what already earns views only in structure/depth — sharper comparison table, fresher verified prices, decision-focused FAQ, and a concrete who-should-buy verdict with clear affiliate CTA context. For low-performing angles, change the angle instead of cloning the outline. Never paste traffic numbers or GA metrics into the article body; stay AdSense-safe (no hard-sell, no fake urgency).
+
+${SERP_EVIDENCE_USER_RULES}
 
 ${topic.liveData ? `Use these placeholders in body where prices/dates appear:
 - {{today}} or {{today_locale}} for dates

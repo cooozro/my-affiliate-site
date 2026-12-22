@@ -12,6 +12,7 @@ import {
   filterAndRankSerpItems,
   summarizeSerpDomains,
 } from "./serp-filters.mjs";
+import { extractSerpPatterns } from "./serp-insight.mjs";
 
 export const SERP_DAILY_QUOTA = 100;
 export const MAX_SERP_PAGES = 3;
@@ -372,11 +373,12 @@ export function synthesizeUniqueOutline({
     sourceHeadings.flatMap((s) => s.h3).filter(Boolean),
   );
 
-  const selectedH2 = pooledH2.slice(0, 6);
+  // 5 SERP-derived sections + 2 reader-value sections stay inside the 7-section cap.
+  const selectedH2 = pooledH2.slice(0, 5);
   if (selectedH2.length < 3) {
     selectedH2.push(
-      `Editorial overview: ${String(topicAngle).split(":")[0].trim()}`,
-      "Analysis methodology",
+      `Quick answer: ${String(topicAngle).split(":")[0].trim()}`,
+      "How to choose by use case",
       "What to verify before you buy",
       "Related guides",
     );
@@ -395,10 +397,18 @@ export function synthesizeUniqueOutline({
     };
   });
 
-  if (!sections.some((s) => /methodology|방법론|method/i.test(s.h2))) {
+  // Top editorial posts do not carry an "Analysis methodology" H2 (that lives on /about).
+  // Replace it with the reader-value sections SERP page 1–2 posts share.
+  if (!sections.some((s) => /how to choose|by use case|선택 기준|고르는 순서/i.test(s.h2))) {
     sections.splice(Math.min(2, sections.length), 0, {
-      h2: "Analysis methodology",
-      h3: ["Sources we use", "How we compare models"],
+      h2: "How to choose by use case",
+      h3: ["Decide the order: what to settle first", "Situation → pick → why"],
+    });
+  }
+  if (!sections.some((s) => /mistake|실수|skip|비추천|who should/i.test(s.h2))) {
+    sections.push({
+      h2: "Common mistakes and who should skip",
+      h3: ["Most common buying mistakes", "Skip these models if..."],
     });
   }
 
@@ -474,6 +484,7 @@ export async function getSerpData(keyword, { forceRefresh = false, maxPages = 1 
     itemCount: items.length,
     filterStats: stats,
     domains: summarizeSerpDomains(items),
+    serpPatterns: extractSerpPatterns(items, sourceHeadings),
     items: items.map((item) => ({
       title: item.title,
       link: item.link,
@@ -527,6 +538,7 @@ export async function prepareBenchmarkOutline(
     toneVariant,
     topicAngle: topic.angle ?? topic.id,
   });
+  outline = { ...outline, serpPatterns: serpData.serpPatterns ?? null };
 
   let validation = validateOutlineOriginality(outline, serpData.sourceHeadings ?? []);
   if (!validation.ok) {
@@ -560,6 +572,7 @@ export async function prepareBenchmarkOutline(
       ...outline,
       keyword: searchKeyword,
       baseKeyword,
+      serpPatterns: serpData.serpPatterns ?? outline.serpPatterns ?? null,
       serpSources: serpData.items.slice(0, 10).map((item) => ({
         title: item.title,
         url: item.link,

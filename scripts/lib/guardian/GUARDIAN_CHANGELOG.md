@@ -4,6 +4,17 @@ All changes under `scripts/lib/guardian/` require owner approval before commit.
 
 Record **impact on other modules** when proposing a change.
 
+## 2026-12-21 — SERP page 1–2 reader-value module (owner directive: 구글 SERP 벤치마크 반영)
+
+**Approved:** 형님(구주형 님) 이메일 지시 2026-12-21 21:36 KST — 셀라힘 v2 수익용·승인용 글쓰기 모듈과 aipick 글쓰기 모듈 고도화.
+
+**Added:**
+
+- `scripts/lib/guardian/serp-insight.mjs` — `SERP_EVIDENCE_GUIDE`, `SERP_EVIDENCE_USER_RULES`, `extractSerpPatterns()`, `auditSerpAlignment()`. Captures the 10 reader-value signals shared by Google page 1–2 editorial results (quick answer, dated table footnote, decision order, situation→pick table, why roundups disagree, weakness/skip-if, common mistakes, worked cost math, dated third-party check, no fake experience).
+- `serp-benchmark.mjs` — stores `serpPatterns` in the cache payload/outline; `synthesizeUniqueOutline()` no longer inserts an `Analysis methodology` H2 (that lives on /about) and instead adds `How to choose by use case` and `Common mistakes and who should skip`.
+
+**Impact:** `scripts/automation/writer-system-prompt.mjs`, `scripts/automation/prompts.mjs`, `scripts/lib/guardian/content-strategy.mjs` (prompt text only). No existing gate is relaxed; integrity/publish gates unchanged. No API breaks — existing exports keep their signatures; `guardian/index.mjs` adds new exports.
+
 ## 2026-12-20 — Both-locale completion gate + Gemini pre-publish review gate (owner-approved)
 
 **Approved:** 형님 승인 2026-12-20 11:16 KST (aipick 자동발행 파이프라인: 하루 4편 + 옛 초안 1편, 52–180분 랜덤 텀, 제미나이 검수).

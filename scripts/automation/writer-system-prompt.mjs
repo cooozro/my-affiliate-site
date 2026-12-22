@@ -14,6 +14,7 @@ import {
   REVIEW_FORMAT_GUIDE,
   TITLE_STYLE_GUIDE,
 } from "../lib/guardian/editorial-standards.mjs";
+import { SERP_EVIDENCE_GUIDE } from "../lib/guardian/serp-insight.mjs";
 
 const ROOT = process.cwd();
 const MAX_STANDARDS_CHARS = 12_000;
@@ -69,6 +70,8 @@ ${METHODOLOGY_BLOCK_KO}
 ## CONTENT_STANDARDS.md (authoritative)
 ${standards}
 
+${SERP_EVIDENCE_GUIDE}
+
 ## Profile template (${templatePath}) — required blocks, vary section order
 ${template}
 
@@ -93,6 +96,8 @@ Target **band A (≥75)** without cloning the same H2 labels on every post. Hit 
 - Thin FAQ or template FAQ questions
 - Missing named models/brands (triggers \`generic-no-models\` AdSense flag)
 - In-article Analysis methodology / 분석 방법론 stump (belongs on /about)
+- Comparison/TCO table without a check-date + source footnote (use liveData placeholders when liveData: true)
+- A "quick answer" block that copies the pipeline's "Editorial Overview" label verbatim instead of answering the pick question
 
 Write original, people-first, AdSense-approval-ready editorial content (heuristic A-tier). English primary; Korean is a faithful full translation, not a summary.`;
 }
