@@ -3062,6 +3062,23 @@
       "contentHash": "a9b995830a68ef4678bc13c92cf21015e5b5b0972d75df28ea37037f9945c3b3",
       "provider": "pexels",
       "registeredAt": "2026-12-22T22:14:26.713Z"
+    },
+    {
+      "slug": "2026-under-300-cross-category-head-to-head-guide-20261223",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-22T23:32:47.985Z"
+    },
+    {
+      "slug": "2026-under-300-cross-category-head-to-head-guide-20261223",
+      "url": "https://images.pexels.com/photos/12786598/pexels-photo-12786598.jpeg",
+      "assetKey": "pexels:12786598",
+      "hash": "a92909f65aea5d6538375b90662e204696348863f61317ccfc0f4d097c59a1ac",
+      "contentHash": "a92909f65aea5d6538375b90662e204696348863f61317ccfc0f4d097c59a1ac",
+      "provider": "pexels",
+      "registeredAt": "2026-12-22T23:33:01.982Z"
     }
   ]
 }
