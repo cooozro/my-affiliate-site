@@ -15,10 +15,10 @@
     "noise-cancelling-headphones",
     "humidifiers"
   ],
-  "lastPublishAt": "2026-12-22T00:14:53.027Z",
-  "nextPublishAt": "2026-12-22T02:41:50.007Z",
-  "scheduledGapHours": 2.45,
-  "publishCountToday": 2,
+  "lastPublishAt": "2026-12-22T02:52:53.560Z",
+  "nextPublishAt": "2026-12-22T05:00:01.507Z",
+  "scheduledGapHours": 2.12,
+  "publishCountToday": 3,
   "publishDateKst": "2026-12-22",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-22",
@@ -512,17 +512,24 @@
         "https://www.aipick.shop/en/blog/2026-gaming-consoles-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-gaming-consoles-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-space-heaters-ceramic-oil-ptc-buying-guide",
+      "topic": {
+        "id": "space-heaters",
+        "cluster": "home-heating"
+      },
+      "at": "2026-12-22T02:52:53.560Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide",
+        "https://www.aipick.shop/ko/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "wireless-earbuds",
-      "category": "audio",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-08-26T11:52:04.115Z"
-    },
     {
       "id": "power-banks",
       "category": "accessories",
@@ -670,6 +677,11 @@
       "id": "gaming-consoles",
       "cluster": "gaming",
       "at": "2026-12-22T00:14:53.034Z"
+    },
+    {
+      "id": "space-heaters",
+      "cluster": "home-heating",
+      "at": "2026-12-22T02:52:53.568Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-21",
@@ -785,34 +797,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T00:14:47.121Z",
-    "issueCount": 4,
+    "at": "2026-12-22T02:52:50.529Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (9min past slot, KST 2026-12-22)",
-        "severity": "warning"
-      },
-      {
-        "code": "draft-integrity-issues",
-        "message": "5 draft(s) have publish gate issues",
-        "severity": "warning"
-      },
-      {
-        "code": "all-drafts-blocked-at-slot",
-        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-22)",
         "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 5/6",
+        "message": "Draft buffer 4/6",
         "severity": "info"
+      },
+      {
+        "code": "stale-cursor-replenish",
+        "message": "Cursor replenish pending 226min",
+        "severity": "warning"
       }
     ],
     "repairs": [
-      "marked-slot-catch-up",
-      "2026-washing-machines-buying-guide/en.md: publishedAt 2026-12-22T08:05:53.000Z → 2026-12-21T23:05:55.092Z",
-      "2026-washing-machines-buying-guide/ko.md: publishedAt 2026-12-22T08:05:53.000Z → 2026-12-21T23:05:55.092Z"
+      "marked-slot-catch-up"
     ]
   }
 }

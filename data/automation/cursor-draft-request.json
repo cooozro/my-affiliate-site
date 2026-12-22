@@ -1,6 +1,6 @@
 {
   "status": "pending",
-  "needed": 2,
+  "needed": 3,
   "publishedSlug": "2026-washing-machines-buying-guide",
   "requestedAt": "2026-12-21T23:05:55.686Z",
   "writingMode": "stable",
@@ -41,6 +41,6 @@
     "reason": "provider-error",
     "provider": "cursor"
   },
-  "refreshedAt": "2026-12-22T00:14:53.379Z",
+  "refreshedAt": "2026-12-22T02:52:53.840Z",
   "note": "Pending replenish still needed (buffer empty)."
 }

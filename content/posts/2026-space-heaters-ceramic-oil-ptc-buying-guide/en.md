@@ -5,14 +5,14 @@ title: >-
 description: >-
   PTC fan heaters, a wall-mounted bathroom heater, and oil radiators compared on
   December 2026 Coupang and AliExpress prices, wattage, and safety.
-date: '2026-12-20'
+date: '2026-12-22'
 tags:
   - space heater
   - PTC ceramic heater
   - oil-filled radiator
   - winter heating
   - buying guide
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -29,7 +29,8 @@ coverImageCredit: Photo by Daniel Wells / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '36864512'
 coverImageSourceUrl: 'https://www.pexels.com/photo/sunlit-radiator-in-a-cozy-home-interior-36864512/'
-updatedAt: '2026-12-20T15:17:08.864Z'
+updatedAt: '2026-12-22T02:52:51.869Z'
+publishedAt: '2026-12-22T02:52:51.869Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs, safety-certification data, and running-cost math — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
 

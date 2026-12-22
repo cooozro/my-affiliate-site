@@ -3,14 +3,14 @@ title: '세라믹·PTC·오일, 겨울 공간 히터는 소비전력과 안전�
 description: >-
   세라믹 PTC 온풍기부터 욕실 벽걸이 히터, 미니 오일 라디에이터까지 2026년 12월 쿠팡·알리익스프레스 판매가와 소비전력, KC 인증,
   전기요금 계산으로 비교했습니다.
-date: '2026-12-20'
+date: '2026-12-22'
 tags:
   - 공간 히터
   - PTC 히터
   - 오일 라디에이터
   - 미니 온풍기
   - 겨울 난방
-draft: true
+draft: false
 manualOrigin: true
 automationBuffer: true
 noindex: false
@@ -27,7 +27,8 @@ coverImageCredit: Photo by Daniel Wells / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '36864512'
 coverImageSourceUrl: 'https://www.pexels.com/photo/sunlit-radiator-in-a-cozy-home-interior-36864512/'
-updatedAt: '2026-12-20T15:17:08.897Z'
+updatedAt: '2026-12-22T02:52:51.869Z'
+publishedAt: '2026-12-22T02:52:51.869Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, KC 안전인증 정보, 설치 환경의 전기요금 계산입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
