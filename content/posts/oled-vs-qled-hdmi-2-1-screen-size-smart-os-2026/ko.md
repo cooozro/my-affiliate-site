@@ -25,7 +25,7 @@ coverImage: >-
 coverImageAlt: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-23T14:47:59.920Z'
+updatedAt: '2026-12-23T20:30:04.913Z'
 automationBuffer: true
 coverImageAltKo: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
 ---

@@ -1,38 +1,38 @@
 {
   "slug": "2026-solo-apartment-home-essentials-head-to-head-guide",
-  "hash": "a2cb9a4a411ab536a5c9856a44c00c33af6e1e7d3350e9ebb92dff4456e65229",
+  "hash": "15e9fe5546275e7bf9df0b9bcac32b99e24a458fc4c19396d24891fa84cbb781",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article pairs English and Korean editions with robust E-E-A-T, specific model comparisons, concrete metrics, clear affiliate disclosures in both locales, and no AdSense policy violations.",
+  "summary": "The article provides a practical, well-structured guide for solo apartment dwellers. It avoids generic filler by focusing on specific constraints like outlet loads, floor space, and filter maintenance. Both English and Korean editions are consistent, policy-safe, and include clear affiliate disclosu",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited content, deceptive tactics, or doorway-style spam. High-utility comparative advice for small spaces."
+      "note": "Content is original, helpful, and avoids prohibited tactics."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Rich in concrete scenarios, named appliance classes, amp loads, CADR formulas, filter TCO, and studio space constraints."
+      "note": "Provides actionable advice based on real-world constraints (e.g., outlet capacity, floor space, filter costs)."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear and prominent affiliate disclosures are present at the very top of both the English and Korean editions."
+      "note": "Clear disclosure present at the top of both editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Balanced, realistic claims grounded in published product specs and physics (e.g. circulators redistribute heat rather than acting as AC)."
+      "note": "Claims are grounded in technical specs and logical scenarios rather than marketing hype."
     },
     "localeParity": {
       "ok": true,
-      "score": 95,
-      "note": "Both editions are complete, structurally aligned, cover identical categories and scenarios, and use appropriate localized retail partners (AliExpress for EN, Coupang for KO)."
+      "score": 100,
+      "note": "Both editions are complete and mirror each other perfectly."
     }
   },
   "issues": [],
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.1-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-23T14:48:14.338Z"
+  "reviewedAt": "2026-12-23T20:30:12.728Z"
 }

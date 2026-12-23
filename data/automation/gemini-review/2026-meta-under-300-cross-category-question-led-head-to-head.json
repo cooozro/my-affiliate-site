@@ -1,38 +1,38 @@
 {
   "slug": "2026-meta-under-300-cross-category-question-led-head-to-head",
-  "hash": "3198530aaad5536a85e02f1e60cf0e027425510bf73f8db0e1ec11a50b3498ca",
+  "hash": "eb852fa29cc97cc412c3ed0a6f7cae2818747aad50f4c591cc4da8ec8f477cd7",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article provides a unique, data-driven cross-category comparison under a $300 budget. It is well-structured, includes necessary affiliate disclosures in both languages, and maintains high E-E-A-T by focusing on efficiency metrics (CADR/$, CFM/W, Wh/$) rather than generic marketing claims.",
+  "summary": "Both EN and KO editions are comprehensive, structurally identical, include clear affiliate disclosures, and avoid prohibited AdSense or safety risks while providing structured comparative analysis.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
-      "score": 95,
-      "note": "Content is original, helpful, and avoids spammy tactics. The cross-category approach is a creative way to provide value."
+      "score": 100,
+      "note": "No prohibited topics, deceptive tactics, or doorway-style thin content. Policy-safe."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Excellent use of efficiency metrics and scenario-based buying advice. Provides real value to readers managing a limited budget."
+      "note": "Provides substantive cross-category budgeting logic, formulas (CADR/$, CFM/W, Wh/$), and scenario tables."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosure present at the top of both English and Korean editions."
+      "note": "Clear affiliate disclosures are present at the top of both EN and KO editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 90,
-      "note": "Claims are grounded in technical specs (CADR, CFM, Wh). The use of 'about' and 'approx.' correctly reflects the volatility of market prices."
+      "score": 95,
+      "note": "Claims are logical, reference general specs and verified structures, and avoid absolute guarantees."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete, mirror each other perfectly, and use appropriate locale-specific formatting."
+      "note": "High parity between EN and KO editions with matched sections, tables, and localized affiliate products."
     }
   },
   "issues": [],
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-23T14:48:12.688Z"
+  "reviewedAt": "2026-12-23T20:30:10.572Z"
 }

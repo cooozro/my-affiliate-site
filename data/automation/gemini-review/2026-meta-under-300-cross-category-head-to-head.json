@@ -1,38 +1,38 @@
 {
   "slug": "2026-meta-under-300-cross-category-head-to-head",
-  "hash": "291d4c6ea31be30f397f3b97b17d9b6fdc50b78cec285e020b5cb53025af3356",
+  "hash": "978c538b7e255a4283296998b2d03698986b006ccd1dd2524c879f461c27f47c",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article provides an original, highly structured cross-category comparison under a $300 budget with clear metrics, data hooks, and proper affiliate disclosures in both English and Korean editions.",
+  "summary": "Both EN and KO editions are comprehensive, policy-safe, feature clear affiliate disclosures, and maintain excellent parity with precise cross-category comparisons and efficiency metrics.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited content, deceptive practices, or doorway-style spam; clear, substantive category analysis."
+      "note": "Content is substantive, highly structured, and provides realistic consumer guidance without spammy tactics."
     },
     "originality": {
       "ok": true,
-      "score": 95,
-      "note": "Concrete efficiency units (CADR/$, CFM/W, Wh/$) and realistic scenario matrices provide strong E-E-A-T value."
+      "score": 100,
+      "note": "Exceptional use of cross-category efficiency ratios (CADR/$, CFM/W, Wh/$) and concrete scenarios."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Affiliate disclosure is present at the top of both English and Korean articles."
+      "note": "Clear, policy-compliant affiliate disclosures are present at the top of both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Claims are qualified with public specifications, approximate prices, and scenario limitations."
+      "score": 100,
+      "note": "No exaggerated, absolute, or medically unverifiable claims; figures and specs match across text and tables."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Complete parity between English and Korean editions, covering the exact same structured tables and advice."
+      "note": "Full structural and content parity between en.md and ko.md, cleanly localized for dates and currency."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-23T04:27:27.663Z"
+  "reviewedAt": "2026-12-23T20:30:14.109Z"
 }

@@ -23,10 +23,10 @@
   "lastPublishAt": "2026-12-23T04:27:30.482Z",
   "nextPublishAt": "2026-12-23T22:27:00.000Z",
   "scheduledGapHours": 1.45,
-  "publishCountToday": 5,
-  "publishDateKst": "2026-12-23",
+  "publishCountToday": 0,
+  "publishDateKst": "2026-12-24",
   "writeCountToday": 0,
-  "writeDateKst": "2026-12-23",
+  "writeDateKst": "2026-12-24",
   "history": [
     {
       "action": "publish",
@@ -1066,17 +1066,22 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-23T14:47:59.790Z",
-    "issueCount": 2,
+    "at": "2026-12-23T20:30:04.838Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "draft-integrity-issues",
-        "message": "2 draft(s) have publish gate issues",
+        "message": "1 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 5/6",
+        "severity": "info"
+      },
+      {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 996min",
+        "message": "Cursor replenish pending 1338min",
         "severity": "warning"
       }
     ],

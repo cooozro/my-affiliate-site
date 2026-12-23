@@ -34,7 +34,7 @@ coverImageProvider: pexels
 coverImageAssetId: 7019013
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7019013/pexels-photo-7019013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-23T14:48:08.868Z'
+updatedAt: '2026-12-23T20:30:05.356Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
@@ -301,19 +301,19 @@ updatedAt: '2026-12-23T14:48:08.868Z'
 
 ![유파 좌석식 선풍기 35cm(14인치) (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/3xtyxCUhsp3zlKOz35Ixq0FlSXaOXQwjnFIttH-4gQZ87Mf0qqgqKEecagJEzpFLtj12JIKqBvHsbG6ORxl9fsfa1Jekv25gqHc9dlyanv_26PIIXsRj42x6VfU42IcBdpmYjHAArQ1Gyg19UPNUcDU0xX6LrNRmKDamzELFgFGQ58yFZISoBBf73EOf1sCyLoHyO9wImQd9L3Lh1Kte6o43Cult2cyXuQz1qgLFKfNBNdhFbb89s9qfCz9eHA0mL5ywcEI82FiIzcmZ6-dH3Xa47sTcqlsd51RjY05v7wkt9LY7u_CVbbCmBXhsg7po5qdZGIUgpRrQvrgvKzLu8h0DSgaor7pbEz3dniTM4_twguo4ZfnsDDPkiw6l5c4S_aOkmM3PW-64kWGTBmXkxwtlMkoYONydoBaLJqSXBkgoRPeBstchiz3wPd7ruRQjBfuentGp6-8ZCfVBSUiX8UuXP8JR8Iiw_jvab3M38wDdNYAKauDXR-ogh5Ttr6Y0p0Bqk42114f4M9KnwJnVqAw=)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=8057359659&amp;itemId=2740681609&amp;vendorItemId=70730741202&amp;traceid=V0-153-20455254bd4e3f1c&amp;requestid=20261223234807692158352184&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8057359659&itemId=2740681609&vendorItemId=70730741202&traceid=V0-153-20455254bd4e3f1c&requestid=20261223234807692158352184&token=31850C%7CMIXED&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ### 2. 슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 — 126,800원
 
 ![슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/TNWCzTmQ1VxNqV3OTEe-cdpZYw5SnecZV9c1SSb86G1_82FweJCNbkuTwHDvIf9vwSDUUeFqWwdGhGSDSN2YtlGw9C2J4K5prFc9VHS3-Bt-d8gJ_14Zb7CmPV71O8Ups2qb98ewUbLKZoCXh6VhBK8ZZT4ltwSb5fymt1SBp0-wfN46kbIdn5qgqYCb_UVh3PuCYjjiAHJD0WGcwKMV0sSyTNjUQg0rZfzOp9VNz-UcwrlJTECtkxsHqlF-3hJ9drwEtoHj5cDyOvWAvdhvAo0G8a9r0Wzm0KPU6E6ZGk5zq06ArHeHpF8tsFWpMeAAiuhZfVh_qqrb765B6osLNFxtezemk8jmxTMdPxITgfMrNEy1RdOMAgr1yXLnRAhXDrJPYPnCDcEdAnZzBdB5Cm4aKldWAxrBzz92xQ2AWGaB3CC6HRs1qRM1Ukq8kLNacIkrEMjNXfNi9WllwAttkbQkAdihVuc1wv2EjjEm0M4dwVptqEOSOkMKgzQHCA4La5XBvHwuGSdkE_MIJ_vUQxZouADmAvw=)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=9422538717&amp;itemId=28006362164&amp;vendorItemId=94096733501&amp;traceid=V0-153-5e2fe819d276453e&amp;clickBeacon=de1116a0-fedf-11f1-aef8-a1219e90482c%7E3&amp;requestid=20261223234808173024442205&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9422538717&itemId=28006362164&vendorItemId=94096733501&traceid=V0-153-5e2fe819d276453e&clickBeacon=de1116a0-fedf-11f1-aef8-a1219e90482c%7E3&requestid=20261223234808173024442205&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ### 3. 비파노 노이즈 캔슬링 귀걸이형 무선 블루투스 이어폰 버튼식, 블랙, BX-17 — 49,800원
 
 ![비파노 노이즈 캔슬링 귀걸이형 무선 블루투스 이어폰 버튼식, 블랙, BX-17 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/ZUtW4ZVg8xRcahIwZdsnbDXmIFwBZZtkv_RG5k6kgsSvuuqc1iT-nZQC5IxlDze7EPu1Eh3_pu-eDUUvU_y6r5r0J3TjV6y39iGpUHkxNoPSzSYOSl-_sucLwAuIxn05e1mXcpE1Fgj1hIrbg9Cupas-kneXe2a9BKqXwQ9CytST2NCrLCQdjZqey54rwn8EeNy4S6LVpfS_uANrlWmkADXLUzjafVf6LGlQMVmyMDcln6bag3ed2XsxLcyZWpAnCzaKjf6__7e0PR1U8RMXq-ZNLilnOXBk7ASsnm7gOcbeWuUIGpTlHaJM8VyElXS8P3oVV8I0EXmFjtvaTQE7rjQ-GqeXpgCaqNjbjICUHMOraoUrMApCOjPMbRZcFZ_CjPrtW0tuO2hl9y8O9fgWRQmbSVbFY4gtqMbd0jo7x5XORv-mdhskYUEJ3ymC83MbDUi-45skZ6T8g12CeV4KsuftbKjYucj9FpmNO_2NDuhAhFwKwj9e3L30kupk8i_7_ekYkFydcatVM-bZguFGeVHZIf6Uo0na)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=8367195611&amp;itemId=24176206077&amp;vendorItemId=87636197218&amp;traceid=V0-153-aa9334f14b151cf6&amp;clickBeacon=de60bd40-fedf-11f1-9914-cee0f698d8e5%7E3&amp;requestid=20261223234808698237087640&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8367195611&itemId=24176206077&vendorItemId=87636197218&traceid=V0-153-aa9334f14b151cf6&clickBeacon=de60bd40-fedf-11f1-9914-cee0f698d8e5%7E3&requestid=20261223234808698237087640&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
