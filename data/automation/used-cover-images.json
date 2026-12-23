@@ -3175,6 +3175,23 @@
       "contentHash": "dfad91c94f89e0259f20e8025bfc3a23b89cd91fb141d77060bea4bf812dcfed",
       "provider": "coupang-partners",
       "registeredAt": "2026-12-23T03:21:53.080Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-question-led-head-to-head",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-23T04:30:55.198Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-question-led-head-to-head",
+      "url": "https://images.pexels.com/photos/38815826/pexels-photo-38815826.jpeg",
+      "assetKey": "pexels:38815826",
+      "hash": "d0684d1472a60a62a9e2b65c21a6401dc08d764f578e2835bfcb46e7dfb1fbfe",
+      "contentHash": "d0684d1472a60a62a9e2b65c21a6401dc08d764f578e2835bfcb46e7dfb1fbfe",
+      "provider": "pexels",
+      "registeredAt": "2026-12-23T04:31:11.957Z"
     }
   ]
 }
