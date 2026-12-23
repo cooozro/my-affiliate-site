@@ -3096,6 +3096,23 @@
       "contentHash": "50a2ed68f94c2ec7a4d0b32a7d72ccf388173e88bdcfc02239e00d9da1c13559",
       "provider": "pexels",
       "registeredAt": "2026-12-23T00:50:24.813Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-head-to-head",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-23T00:55:05.830Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-head-to-head",
+      "url": "https://images.pexels.com/photos/6987728/pexels-photo-6987728.jpeg",
+      "assetKey": "pexels:6987728",
+      "hash": "8f7539625ee41a0d8b2994a0f606e0e3c1ac56855ec77607e8edd0dd6e996c77",
+      "contentHash": "8f7539625ee41a0d8b2994a0f606e0e3c1ac56855ec77607e8edd0dd6e996c77",
+      "provider": "pexels",
+      "registeredAt": "2026-12-23T00:55:17.572Z"
     }
   ]
 }
