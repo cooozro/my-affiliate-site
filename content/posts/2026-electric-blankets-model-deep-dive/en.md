@@ -5,15 +5,14 @@ title: >-
 description: >-
   Sunbeam Microplush specs, 10-hour auto-off, detachable controller wash care,
   and pad vs blanket cost—checked 22 December 2026.
-date: '2026-12-22'
-createdAt: '2026-12-22T07:50:00.000Z'
+date: '2026-12-23'
 tags:
   - Sunbeam Microplush
   - electric blanket
   - heated bedding
   - winter heating
   - home appliances
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: electric-blankets
@@ -29,16 +28,14 @@ imageSearchKeywords:
   - electric blanket bed product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-22T07:53:28.765Z'
+updatedAt: '2026-12-23T02:35:22.054Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
 coverImageAlt: >-
   Sunbeam Microplush Heated Blanket product cut for editorial deep-dive review
   (stock photo illustration) — Sunbeam Microplush Heated Blanket in a home
   interior
-coverImageAltKo: >-
-  선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품
-  실물 사진이 아님)
+coverImageAltKo: 선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품 실물 사진이 아님)
 coverImageCredit: Photo by Julia M Cameron / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 8841524
@@ -46,6 +43,7 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/8841524/pexels-photo-8841524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 pressKitGallery: >-
   https://www.google.com/search?q=Sunbeam%20Microplush%20Heated%20Blanket%20press%20kit
+publishedAt: '2026-12-23T02:35:22.054Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
 

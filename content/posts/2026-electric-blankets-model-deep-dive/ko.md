@@ -1,15 +1,14 @@
 ---
 title: '선빔 마이크로플러시 전기담요: 겨울에 실제로 중요한 ETL·타이머·10단 난방과 세탁 규칙'
 description: '선빔 마이크로플러시 스펙, 10시간 자동 차단, 분리형 조절기 세탁, 매트 대비 유지비 — 2026년 12월 22일 공개 자료 검증.'
-date: '2026-12-22'
-createdAt: '2026-12-22T07:50:00.000Z'
+date: '2026-12-23'
 tags:
   - 선빔 마이크로플러시
   - 전기담요
   - 난방 침구
   - 겨울 난방
   - 생활가전
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: electric-blankets
@@ -25,15 +24,11 @@ imageSearchKeywords:
   - electric blanket bed product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-22T07:53:28.800Z'
+updatedAt: '2026-12-23T02:35:22.054Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
-coverImageAlt: >-
-  선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품
-  실물 사진이 아님)
-coverImageAltKo: >-
-  선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품
-  실물 사진이 아님)
+coverImageAlt: 선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품 실물 사진이 아님)
+coverImageAltKo: 선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품 실물 사진이 아님)
 coverImageCredit: Photo by Julia M Cameron / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 8841524
@@ -41,6 +36,7 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/8841524/pexels-photo-8841524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 pressKitGallery: >-
   https://www.google.com/search?q=Sunbeam%20Microplush%20Heated%20Blanket%20press%20kit
+publishedAt: '2026-12-23T02:35:22.054Z'
 ---
 > **제휴 고지:** 본문 쇼핑몰 링크를 통해 구매하면 소액 수수료가 발생할 수 있습니다. 제품 선택은 공개 스펙·표기 가격 기준이며 수수료와 무관합니다.
 

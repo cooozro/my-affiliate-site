@@ -1,0 +1,38 @@
+{
+  "slug": "2026-meta-solo-apartment-essentials-head-to-head",
+  "hash": "057861872bf7c1e5be015eb22bfe6a7af4d88aaae00eacf4e61e4497272a83e0",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, structurally identical, include proper affiliate disclosures, and avoid prohibited AdSense or unsubstantiated claim issues.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is practical, helpful, substantive, and free of policy violations or doorway tactics."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Offers concrete comparisons, model names, sizing math (CADR/room volume), and actionable solo-apartment scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear disclosure is prominently placed at the very beginning of both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are realistic, qualified by public spec references, and avoid absolute medical or performance guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "High parity between EN and KO editions with corresponding titles, tables, structures, and links."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-23T02:35:21.351Z"
+}

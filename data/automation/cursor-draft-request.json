@@ -1,6 +1,6 @@
 {
   "status": "pending",
-  "needed": 1,
+  "needed": 2,
   "publishedSlug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
   "requestedAt": "2026-12-22T22:11:37.551Z",
   "writingMode": "benchmark",
@@ -115,5 +115,7 @@
   "templatePath": "docs/templates/head-to-head.md",
   "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:head-to-head. Writing mode: benchmark. Tone: data-driven. Follow docs/templates/head-to-head.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. CROSS-CATEGORY ANGLE (price-tier-cross): Under $300 cross-category / 30만 원대 교차 카테고리. Cover multiple product categories in ONE article — anchor categories: budget-monitors, electric-fans, power-banks, bluetooth-speakers, air-purifiers. Do NOT write a single-product deep dive; each section compares categories for this household/price/capacity theme. Suggested slug: 2026-under-300-cross-category-head-to-head-guide. Frontmatter: contentAngle: under-300-cross-category, topicId: meta-under-300-cross-category. Use the benchmark outline in this request (outline-first). Paraphrase all sections; never copy SERP text. Publish-ready before complete: description 50–160 chars (en+ko), \"## FAQ\" / \"## 자주 묻는 질문\" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. Cover: never copy another post cover. If no local PEXELS/PIXABAY keys, omit coverImage, push, let GHA \"Fetch missing draft covers\" run (repo Secrets), then git pull. Draft frontmatter: set createdAt to now; date = today KST (publish overwrites at go-live) — never future date on buffer drafts. Run `npm run content:integrity:repair` (or `node scripts/check-integrity.mjs {slug} --draft --repair`) — must pass with zero errors. Do NOT use `npm run content:validate` alone (published posts only). Then set status to complete.",
   "lastError": null,
-  "requeuedAt": "2026-12-23T00:55:44.557Z"
+  "requeuedAt": "2026-12-23T00:55:44.557Z",
+  "refreshedAt": "2026-12-23T02:35:24.000Z",
+  "note": "Pending replenish still needed (buffer empty)."
 }
