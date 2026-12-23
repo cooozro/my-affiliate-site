@@ -30,13 +30,13 @@ imageSearchKeywords:
 automationBuffer: true
 coverImage: >-
   /images/posts/2026-coffee-machines-model-deep-dive/breville-barista-express-impress-espresso-machine-kitchen-cover.jpg
-coverImageAlt: 브레빌 바리스타 익스프레스 임프레스 편집부 딥다이브용 주방 반자동 에스프레소 머신 스톡 예시 이미지(실제 제품 실물 아님)
-coverImageAltKo: 브레빌 바리스타 익스프레스 임프레스 편집부 딥다이브용 주방 반자동 에스프레소 머신 스톡 예시 이미지(실제 제품 실물 아님)
-coverImageCredit: Photo by Chevanon Photography / Pexels
+coverImageAlt: 주방 나무 조리대 위 스테인리스 브레빌 바리스타 에스프레소 머신(내장 그라인더·압력 게이지·스팀 완드·우유 피처) 편집부 딥다이브용 스톡 예시 이미지(실제 제품 실물 아님)
+coverImageAltKo: 주방 나무 조리대 위 스테인리스 브레빌 바리스타 에스프레소 머신(내장 그라인더·압력 게이지·스팀 완드·우유 피처) 편집부 딥다이브용 스톡 예시 이미지(실제 제품 실물 아님)
+coverImageCredit: Photo by Nathan Baldwin / Pexels
 coverImageProvider: pexels
-coverImageAssetId: 2067438
+coverImageAssetId: 9399040
 coverImageSourceUrl: >-
-  https://images.pexels.com/photos/2067438/pexels-photo-2067438.jpeg?auto=compress&cs=tinysrgb&w=1200
+  https://images.pexels.com/photos/9399040/pexels-photo-9399040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 updatedAt: '2026-12-23T00:47:12.898Z'
 publishedAt: '2026-12-23T00:47:12.898Z'
 ---

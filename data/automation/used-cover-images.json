@@ -3113,6 +3113,15 @@
       "contentHash": "8f7539625ee41a0d8b2994a0f606e0e3c1ac56855ec77607e8edd0dd6e996c77",
       "provider": "pexels",
       "registeredAt": "2026-12-23T00:55:17.572Z"
+    },
+    {
+      "slug": "2026-coffee-machines-model-deep-dive",
+      "url": "https://images.pexels.com/photos/9399040/pexels-photo-9399040.jpeg",
+      "assetKey": "pexels:9399040",
+      "hash": "eb4ff980a77632b7e1d3028eb7ccb1bfffa632b5e8f95442ce4ac4cb972b9bbb",
+      "contentHash": "eb4ff980a77632b7e1d3028eb7ccb1bfffa632b5e8f95442ce4ac4cb972b9bbb",
+      "provider": "pexels",
+      "registeredAt": "2026-12-23T01:00:07.931Z"
     }
   ]
 }
