@@ -3,8 +3,7 @@ title: '브레빌 바리스타 익스프레스 임프레스: 캡슐을 그만두
 description: >-
   브레빌 바리스타 익스프레스 임프레스 스펙, 임프레스 탬핑 보조, 스팀 완드 한계, 3년 원두·캡슐 비용 비교—2026년 12월 22일 기준
   공개 자료 대조.
-date: '2026-12-22'
-createdAt: '2026-12-22T06:55:00.000Z'
+date: '2026-12-23'
 tags:
   - 브레빌 바리스타 익스프레스 임프레스
   - 반자동 커피머신
@@ -12,7 +11,7 @@ tags:
   - 우유 거품
   - 디스케일
   - 겨울 주방
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: coffee-machines
@@ -38,7 +37,8 @@ coverImageProvider: pexels
 coverImageAssetId: 2067438
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/2067438/pexels-photo-2067438.jpeg?auto=compress&cs=tinysrgb&w=1200
-updatedAt: '2026-12-22T06:55:44.979Z'
+updatedAt: '2026-12-23T00:47:12.898Z'
+publishedAt: '2026-12-23T00:47:12.898Z'
 ---
 > **제휴 고지:** AI Pick & Report는 본문의 판매처 링크를 통해 구매가 이루어질 때 수수료를 받을 수 있습니다. 모델 선택은 공개 스펙과 표시 가격을 기준으로 하며 수수료와 무관합니다.
 

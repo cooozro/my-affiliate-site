@@ -1,0 +1,38 @@
+{
+  "slug": "2026-under-300-cross-category-head-to-head-guide-20261223",
+  "hash": "ae9a39f17c948c76b502e04cb71bd3576500ed4a065f4d92c0ca4ec47c0001c8",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides a high-value, cross-category comparison guide for a $300 budget. It uses specific metrics (CADR/$, CFM/W, Wh/$) to help users prioritize purchases based on daily friction. Both English and Korean editions are well-structured, policy-compliant, and include necessary disclosures.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is original, helpful, and avoids spammy or deceptive tactics. It provides genuine utility for budget-conscious consumers."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "The approach of comparing disparate product categories using specific efficiency metrics is unique and provides high value to the reader."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure is present at the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are grounded in technical specifications and logical ownership math. No absolute or medical guarantees are made."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions are complete, mirror each other perfectly in structure and content, and contain no leftover draft markers."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.1-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-23T00:47:11.891Z"
+}

@@ -5,8 +5,7 @@ title: >-
 description: >-
   Breville Barista Express Impress specs, Impress puck prep, steam milk limits,
   and 3-year bean-vs-capsule cost—checked 22 December 2026.
-date: '2026-12-22'
-createdAt: '2026-12-22T06:55:00.000Z'
+date: '2026-12-23'
 tags:
   - Breville Barista Express Impress
   - semi-automatic coffee machine
@@ -14,7 +13,7 @@ tags:
   - milk frothing
   - descaling
   - winter kitchen
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: coffee-machines
@@ -42,7 +41,8 @@ coverImageProvider: pexels
 coverImageAssetId: 2067438
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/2067438/pexels-photo-2067438.jpeg?auto=compress&cs=tinysrgb&w=1200
-updatedAt: '2026-12-22T06:55:44.946Z'
+updatedAt: '2026-12-23T00:47:12.898Z'
+publishedAt: '2026-12-23T00:47:12.898Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
 

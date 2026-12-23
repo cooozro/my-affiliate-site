@@ -20,10 +20,10 @@
     "electric-blankets",
     "laptops"
   ],
-  "lastPublishAt": "2026-12-22T23:29:36.241Z",
-  "nextPublishAt": "2026-12-23T00:35:57.850Z",
-  "scheduledGapHours": 1.11,
-  "publishCountToday": 2,
+  "lastPublishAt": "2026-12-23T00:47:14.438Z",
+  "nextPublishAt": "2026-12-23T02:23:51.539Z",
+  "scheduledGapHours": 1.61,
+  "publishCountToday": 3,
   "publishDateKst": "2026-12-23",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-23",
@@ -582,16 +582,24 @@
         "https://www.aipick.shop/en/blog/2026-fitness-trackers-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-fitness-trackers-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-coffee-machines-model-deep-dive",
+      "topic": {
+        "id": "coffee-machines",
+        "cluster": "kitchen"
+      },
+      "at": "2026-12-23T00:47:14.438Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-coffee-machines-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-coffee-machines-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "webcams",
-      "cluster": "peripherals",
-      "at": "2026-09-05T01:20:47.518Z"
-    },
     {
       "id": "budget-monitors",
       "cluster": "displays",
@@ -743,6 +751,11 @@
       "id": "fitness-trackers",
       "cluster": "wearables",
       "at": "2026-12-22T23:29:36.252Z"
+    },
+    {
+      "id": "coffee-machines",
+      "cluster": "kitchen",
+      "at": "2026-12-23T00:47:14.449Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-22",
@@ -945,13 +958,23 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-22T23:29:29.274Z",
-    "issueCount": 1,
+    "at": "2026-12-23T00:47:08.984Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (12min past slot, KST 2026-12-23)",
+        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-23)",
         "severity": "error"
+      },
+      {
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 5/6",
+        "severity": "info"
+      },
+      {
+        "code": "stale-cursor-replenish",
+        "message": "Cursor replenish pending 155min",
+        "severity": "warning"
       }
     ],
     "repairs": [
