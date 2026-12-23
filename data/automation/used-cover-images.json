@@ -3192,6 +3192,23 @@
       "contentHash": "d0684d1472a60a62a9e2b65c21a6401dc08d764f578e2835bfcb46e7dfb1fbfe",
       "provider": "pexels",
       "registeredAt": "2026-12-23T04:31:11.957Z"
+    },
+    {
+      "slug": "2026-solo-apartment-home-essentials-head-to-head-guide",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-23T07:03:34.770Z"
+    },
+    {
+      "slug": "2026-solo-apartment-home-essentials-head-to-head-guide",
+      "url": "https://images.pexels.com/photos/7019013/pexels-photo-7019013.jpeg",
+      "assetKey": "pexels:7019013",
+      "hash": "e6ffa414785fb23af0ff3da29fd7548ad2b4b27e0d60b42a367835a53acef5b9",
+      "contentHash": "e6ffa414785fb23af0ff3da29fd7548ad2b4b27e0d60b42a367835a53acef5b9",
+      "provider": "pexels",
+      "registeredAt": "2026-12-23T07:03:49.900Z"
     }
   ]
 }
