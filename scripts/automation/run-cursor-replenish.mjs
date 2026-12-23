@@ -7,6 +7,7 @@
 import fs from "fs";
 import path from "path";
 import { fetchCoverImage } from "./fetch-image.mjs";
+import { enrichPostWithAffiliateProducts } from "../lib/affiliate-products.mjs";
 
 /** Lazy-load so a missing SDK never crashes the process before lastError is recorded. */
 async function loadCursorSdk() {
@@ -127,6 +128,12 @@ Content requirements (each locale):
 - Spec + open-review cross-check only (methodology lives on /about; no seller API claims)
 - Related guides section with /en/blog/ or /ko/blog/ internal links — **only** these published slugs: ${publishedSlugs}
 - Varied title (avoid formulaic "2026 가성비 X TOP 5")
+
+Affiliate links & official product images (DO NOT INVENT):
+- Never write Coupang Partners / AliExpress URLs, tracking tags, or official product image URLs yourself.
+- The pipeline injections run right after you finish: verified Coupang Partners (KO) / AliExpress (EN) listings with official partner-API product images, sponsored links and a top affiliate disclosure.
+- You may keep one top disclosure blockquote; the pipeline replaces it with the partner-specific wording when listings are added.
+- Write honest buying context (who should buy, what to check) but no fake "sponsored" blocks and no invented prices from sellers' private APIs.
 
 After writing posts:
 1. Run \`node scripts/check-integrity.mjs {slug} --draft --repair\` — must pass with zero errors before marking complete
@@ -604,6 +611,17 @@ async function main() {
     if (!topicCheck.ok) {
       rejectReplenishOverwrite(slug, topicCheck.reason);
       return;
+    }
+
+    const affiliate = await enrichPostWithAffiliateProducts(slug, { rootDir: process.cwd() });
+    if (affiliate.status === "enriched") {
+      console.log(
+        `Affiliate products injected: ${slug} — ${Object.entries(affiliate.locales ?? {})
+          .map(([locale, r]) => `${locale}:${r.count}`)
+          .join(", ")}`,
+      );
+    } else {
+      console.log(`Affiliate enrichment: ${slug} — ${affiliate.status}${affiliate.errors?.length ? ` (${affiliate.errors.join(", ")})` : ""}`);
     }
 
     const coverOk = await ensureCoverImage(slug, request.topic);

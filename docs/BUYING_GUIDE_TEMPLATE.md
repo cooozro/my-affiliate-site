@@ -102,7 +102,7 @@ Korean: `## 최종 평가`, `### 이런 분께 추천`, `### 이런 분은 패�
 
 - Write **EN** as a natural US/UK tech review publication.
 - **KO** mirrors EN structure and claims; avoid Korea-only angles unless the EN version includes them.
-- Informative, trustworthy, helpful — no hype, no affiliate CTAs.
+- Informative, trustworthy, helpful — no hype. Affiliate listings are injected by the pipeline from the official Coupang Partners / AliExpress APIs (with a top disclosure); writers never invent merchant links.
 
 ---
 

@@ -796,15 +796,21 @@ export async function fetchAffiliateBodyCover(slug, queryOrContext, options = {}
 }
 
 /**
- * Fetch a cover image: official press-kit first, then stock providers in circular
- * fallback order (Unsplash → Pexels → Pixabay), then the post body's official
- * Coupang / AliExpress product image when every stock route fails or is off-topic.
+ * Fetch a cover image: official press-kit first, then the post body's official
+ * Coupang / AliExpress product image (the owner's 2026-12-21 rule: official
+ * partner product photos before stock), then stock providers in circular
+ * fallback order (Unsplash → Pexels → Pixabay).
  * Ranking uses each provider's alt/tags + the deterministic topic-match gate.
  */
 export async function fetchCoverImage(slug, queryOrContext, options = {}) {
   if (!options.skipOfficial) {
     const official = await tryOfficialCoverFirst(slug, queryOrContext, options);
     if (official) return official;
+  }
+
+  if (!options.skipAffiliateBody) {
+    const affiliate = await fetchAffiliateBodyCover(slug, queryOrContext, options);
+    if (affiliate) return affiliate;
   }
 
   const ctx = resolveImageContext(slug, queryOrContext);
@@ -868,8 +874,6 @@ export async function fetchCoverImage(slug, queryOrContext, options = {}) {
   if (!winner) {
     console.warn(`No stock API image met the relevance bar for ${slug}`);
     if (lastError) console.warn(lastError.message);
-    const affiliate = await fetchAffiliateBodyCover(slug, ctx, options);
-    if (affiliate) return affiliate;
     return null;
   }
 

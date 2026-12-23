@@ -1,8 +1,10 @@
-# Buying Guide — AdSense-Optimized Review Format
+# Buying Guide — Review Format
 
 Use for **`contentProfile: buying-guide`**. **English is primary**; Korean (`ko.md`) is a faithful translation.
 
 See also: `docs/CONTENT_STANDARDS.md`, `scripts/lib/editorial-standards.mjs`.
+
+Monetization: the pipeline injects verified Coupang Partners (KO) / AliExpress (EN) listings, official product images and a top affiliate disclosure. Writers never invent merchant links or image URLs.
 
 ## Section order
 

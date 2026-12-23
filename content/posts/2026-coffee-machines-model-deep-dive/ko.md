@@ -29,18 +29,22 @@ imageSearchKeywords:
   - product photography kitchen lifestyle
 automationBuffer: true
 coverImage: >-
-  /images/posts/2026-coffee-machines-model-deep-dive/breville-barista-express-impress-espresso-machine-kitchen-cover.jpg
-coverImageAlt: 주방 나무 조리대 위 스테인리스 브레빌 바리스타 에스프레소 머신(내장 그라인더·압력 게이지·스팀 완드·우유 피처) 편집부 딥다이브용 스톡 예시 이미지(실제 제품 실물 아님)
-coverImageAltKo: 주방 나무 조리대 위 스테인리스 브레빌 바리스타 에스프레소 머신(내장 그라인더·압력 게이지·스팀 완드·우유 피처) 편집부 딥다이브용 스톡 예시 이미지(실제 제품 실물 아님)
-coverImageCredit: Photo by Nathan Baldwin / Pexels
-coverImageProvider: pexels
-coverImageAssetId: 9399040
+  /images/posts/2026-coffee-machines-model-deep-dive/breville-barista-express-impress-product-photo-breville-cover.jpg
+coverImageAlt: >-
+  브레빌 바리스타 익스프레스 임프레스 커피머신 — 쿠팡 파트너스 공식 상품 이미지 (Breville Barista Express
+  Impress)
+coverImageAltKo: >-
+  브레빌 바리스타 익스프레스 임프레스 커피머신 — 쿠팡 파트너스 공식 상품 이미지 (Breville Barista Express
+  Impress)
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageAssetId: 39f6fe2e633b
 coverImageSourceUrl: >-
-  https://images.pexels.com/photos/9399040/pexels-photo-9399040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-23T00:47:12.898Z'
+  https://ads-partners.coupang.com/image1/l-1EfJkab9bJ8HUXl4MT_Bu4EW0UHKSb5WwH4VrJm6dRJIN8pglNh7qccI8XXtKMxqtq4L_DI10qXCnH_C4Pr7kzEIjvs45_KdrLnfLmuKvktXDEOLSGibHHZeMInR0KCY6JozmORSUatFe8qdXSqZ1CUJhm3MmTRoyHI-dS9jh2nB_PMmsKyp9c0qWC_8xbLJ-TJogMTT69rWRu62b2bk2eILRJNlJ1bBmNyC68Mu1UfYBGB1y7Zv47MBOwkc4VF3SHLSpyO0E-zNG_zE-m3TsZqUEvJnSROTsg4WvVOlz4I0ZMwyAArsik4V0f88kStL2nvpOm5YFHTbl_sV71K-QJbs_mY0QOK0edujtFLfC0hx79EEjslOvw74bl4cCn4WrQ2XeRhBQl-pykdlHOgIw4ErgcL0w5dykScexP6jdFyIeB3xhDyl_GEnCViXu7QXTCTH1-5GayDMqcXe7WTigCY8LAq-xXJQUnqCWhxaVgeNuLbkXxZKTQhu42tWlVvZ7fW9KnRMHrKxsqoO8q
+updatedAt: '2026-12-23T03:21:46.793Z'
 publishedAt: '2026-12-23T00:47:12.898Z'
 ---
-> **제휴 고지:** AI Pick & Report는 본문의 판매처 링크를 통해 구매가 이루어질 때 수수료를 받을 수 있습니다. 모델 선택은 공개 스펙과 표시 가격을 기준으로 하며 수수료와 무관합니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 ## 편집부 개요
 
@@ -174,6 +178,22 @@ publishedAt: '2026-12-23T00:47:12.898Z'
 | 적합 | 바리스타식 튜닝 | 기술 부담 줄인 반복 라떼 |
 
 전체 벤치마크는 [캡슐·반자동·완전자동 헤드투헤드](/ko/blog/2026-coffee-machines-head-to-head), 유형·관리 순서는 [커피머신 유형 가이드](/ko/blog/2026-coffee-machine-types-buying-guide)를 보세요.
+
+## 구매 정보: Breville Barista Express Impress
+
+아래 목록은 2026년 12월 23일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. 브레빌 바리스타 익스프레스 임프레스 커피머신 — 1,187,500원
+
+![브레빌 바리스타 익스프레스 임프레스 커피머신 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/l-1EfJkab9bJ8HUXl4MT_Bu4EW0UHKSb5WwH4VrJm6dRJIN8pglNh7qccI8XXtKMxqtq4L_DI10qXCnH_C4Pr7kzEIjvs45_KdrLnfLmuKvktXDEOLSGibHHZeMInR0KCY6JozmORSUatFe8qdXSqZ1CUJhm3MmTRoyHI-dS9jh2nB_PMmsKyp9c0qWC_8xbLJ-TJogMTT69rWRu62b2bk2eILRJNlJ1bBmNyC68Mu1UfYBGB1y7Zv47MBOwkc4VF3SHLSpyO0E-zNG_zE-m3TsZqUEvJnSROTsg4WvVOlz4I0ZMwyAArsik4V0f88kStL2nvpOm5YFHTbl_sV71K-QJbs_mY0QOK0edujtFLfC0hx79EEjslOvw74bl4cCn4WrQ2XeRhBQl-pykdlHOgIw4ErgcL0w5dykScexP6jdFyIeB3xhDyl_GEnCViXu7QXTCTH1-5GayDMqcXe7WTigCY8LAq-xXJQUnqCWhxaVgeNuLbkXxZKTQhu42tWlVvZ7fW9KnRMHrKxsqoO8q)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=7883629673&amp;itemId=21566227350&amp;vendorItemId=88618178912&amp;traceid=V0-153-989ec4b1f19a4d12&amp;requestid=20261223122145401297899447&amp;token=31850C%7CGM&amp;pt=0&amp;slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. 브레빌 바리스타 익스프레스 임프레스 화이트 커피머신 — 1,187,500원
+
+![브레빌 바리스타 익스프레스 임프레스 화이트 커피머신 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/vssQpvGbJpyglbeWvvDHoqcgc64zn2PX047QAbPIL2ACZUVmkSTFKagNMGp2NWPJ0F-Adzt9f3lds6YxaRR0Al3rccyTfv1f0tdeVoAG450ngITgJ-XShEISdPNz0GWHOC2gF972F4TuGnTQWswMTO98AcZpxDf3ty1xO965kFxvxddDVmbb-b75sItjWLHmJmi7kJK05guFmmL_-LWee0QrcpSeZbZC06Zl1hepmH7e398BHoQ8U4A8bKDuVlT2ME0RjE8xxGz4mWKSGme_iVDG5vKWAReIJ0c7iB30PWPDxKtMkhonw1bZWXxZ_sEgnsQz9xxfQOY0s7GAqcKov3Fb7MvS-NRnv5CK5bUMri-MNG_G3zZm1MNIJ6NJe5mHlpd2cGYvMBW_VE3jQhH1uk9nfihJdXMCf91vY3z0yPusrGmXrTUJtWkzVKUyodgUZ-XoIkVQtlYsZh-Jo9H5RzbZTYhDrW6BOUzPTwROQf-1hprGHzQ0KCbgI9TwyKE1-3OSXu20FfyS6EugJjjRLg==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=7885199127&amp;itemId=21573677469&amp;vendorItemId=88625397129&amp;traceid=V0-153-ee5df10835fa260b&amp;requestid=20261223122145401297899447&amp;token=31850C%7CGM&amp;pt=0&amp;slot=5" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

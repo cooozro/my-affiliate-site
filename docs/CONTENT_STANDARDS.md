@@ -11,18 +11,26 @@ Absolute rules for every article. Agents and authors must follow these before pu
 
 Reference: [Google Search Essentials](https://developers.google.com/search/docs/essentials)
 
-## 2. AdSense approval safety (mandatory)
+## 2. Editorial & monetization safety (mandatory)
 
 **Do NOT include in markdown:**
 
 - Ad placeholders (`<!-- ad-break -->`, “광고 영역”, empty ad divs)
 - AdSense / `googlesyndication` script snippets in posts
-- Fake “sponsored” blocks or excessive commercial CTAs before approval
+- Invented retailer links, tracking parameters, coupon codes, or product image URLs
+- Hard-sell hype or fake urgency
+
+**Affiliate links & official images (aipick.shop is a Coupang Partners / AliExpress monetized desk):**
+
+- Affiliate links are injected **only by the pipeline** from the official Coupang Partners Open API (KO pages) and AliExpress affiliate product query API (EN pages). Writers never type merchant URLs themselves.
+- Every affiliate link must use the partner-issued URL host (`link.coupang.com`, `s.click.aliexpress.com`) with `target="_blank" rel="sponsored nofollow noopener"`.
+- A clear affiliate disclosure sits at the top of **both** locales whenever affiliate links are present.
+- Product photos come from the partner API's official image CDN first; manufacturer press-kit images next; copyright-safe stock (Pexels/Pixabay/Unsplash) only when neither is available, and the photo must match the topic.
 
 **Do include:**
 
 - At least **one real image** per published post (`coverImage` or inline `![alt](url)`)
-- Proper **image alt text** and **photographer credit** (Pexels/Unsplash license)
+- Proper **image alt text** and **credit** (partner API official image / press kit / stock license)
 - About, Contact, Privacy pages (already on site)
 - Substantive body (**EN ≥ 5,000 UTF-8 bytes**, **KO ≥ 2,500 characters** per published post)
 

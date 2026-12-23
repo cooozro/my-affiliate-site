@@ -135,6 +135,44 @@ try {
   assert.match(picked.coverImage, /\/images\/posts\/2026-air-fryers-checklist\/[a-z0-9-]+-cover\.jpg$/);
   assert.ok(fs.existsSync(path.join(tmpA, "public", picked.coverImage.replace(/^\//, ""))));
 
+  // --- 3b. Official partner body image wins over stock (2026-12-21 owner rule) ---
+  const tmpA2 = makeTempRoot();
+  process.chdir(tmpA2);
+  fs.mkdirSync(path.join(tmpA2, "content/posts/2026-air-fryers-checklist"), { recursive: true });
+  fs.writeFileSync(
+    path.join(tmpA2, "content/posts/2026-air-fryers-checklist/ko.md"),
+    [
+      "---",
+      "title: test",
+      "---",
+      "",
+      "![홈플래닛 에어프라이어 5L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/test-air-fryer.jpg)",
+      "",
+    ].join("\n"),
+    "utf8",
+  );
+  globalThis.fetch = async (input) => {
+    const url = String(input);
+    if (url.startsWith("https://ads-partners.coupang.com/image1/test-air-fryer.jpg")) {
+      // Flip one content byte so the shared used-image registry treats it as a new asset.
+      const distinct = Buffer.from(JPEG_B);
+      distinct[100] ^= 0xff;
+      return new Response(distinct, { status: 200 });
+    }
+    return searchResponse(url);
+  };
+  const officialFirst = await fetchCoverImage(
+    "2026-air-fryers-checklist",
+    {
+      title: "Air Fryer Checklist: Basket Size, Wattage, Coating and Cleanup",
+      tags: ["air fryer", "checklist", "kitchen"],
+    },
+    { rootDir: tmpA2, skipOfficial: true },
+  );
+  assert.ok(officialFirst, "official partner image should be chosen before stock");
+  assert.equal(officialFirst.coverImageProvider, "coupang-partners");
+  globalThis.fetch = async (input) => searchResponse(String(input));
+
   // --- 4. End-to-end: all providers fail → official Coupang product image from body ---
   const tmpB = makeTempRoot();
   process.chdir(tmpB);

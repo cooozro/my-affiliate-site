@@ -3148,6 +3148,33 @@
       "contentHash": "44dbccd12938403c75287d18c42370238872da727d483739407d15ea4b8759f3",
       "provider": "pexels",
       "registeredAt": "2026-12-23T02:46:30.000Z"
+    },
+    {
+      "slug": "2026-coffee-machines-model-deep-dive",
+      "url": "https://ads-partners.coupang.com/image1/l-1efjkab9bj8huxl4mt_bu4ew0uhksb5wwh4vrjm6drjin8pglnh7qcci8xxtkmxqtq4l_di10qxcnh_c4pr7kzeijvs45_kdrlnflmukvktxdeolsgibhhzeminr0kcy6jozmorsuatfe8qdxsqz1cujhm3mmtroyhi-ds9jh2nb_pmmskyp9c0qwc_8xblj-tjogmtt69rwru62b2bk2eilrjnlj1bbmnyc68mu1ufybgb1y7zv47mbowkc4vf3shlspyo0e-zng_ze-m3tszquevjnsrotsg4wvvolz4i0zmwyaarsik4v0f88kstl2nvpom5yfhtbl_sv71k-qjbs_my0qok0edujtflfc0hx79eejslovw74bl4ccn4wrq2xerhbql-pykdlhogiw4ergcl0w5dykscexp6jdfyieb3xhdyl_gencvixu7qxtcth1-5gaydmqcxe7wtigcy8laq-xxjqunqcwhxavgenulbkxxzktqhu42twlvvz7fw9knrmhrkxsqoo8q",
+      "assetKey": "coupang-partners:39f6fe2e633b",
+      "hash": "39f6fe2e633bb8aa6bd85b377ebc71a17bb30d5924ff555efc45a210037fb71e",
+      "contentHash": "39f6fe2e633bb8aa6bd85b377ebc71a17bb30d5924ff555efc45a210037fb71e",
+      "provider": "coupang-partners",
+      "registeredAt": "2026-12-23T03:21:46.790Z"
+    },
+    {
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/s9f20130c61a64e8eba4f6e17ca907aef7.jpg",
+      "assetKey": "aliexpress-affiliate:5d07d7723418",
+      "hash": "5d07d7723418e8b9a28ce0faafb400d0722536f39c3c350e9783649505264e45",
+      "contentHash": "9725379867da4353791f05e6adf303ba78af10f36c50660ff79484efd96615c5",
+      "provider": "aliexpress-affiliate",
+      "registeredAt": "2026-12-23T03:21:50.589Z"
+    },
+    {
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "url": "https://ads-partners.coupang.com/image1/8oucakjebsjv1ez48neeccg-qg4dlierk78wf-1rfj2nbe394jxsli7wxu7oldq_s-2lczebbkb9vum5sexcjrwgcx85p8gsj5olskw5ugbobblosengk-lkeerdyn-eua6jjl0rkrk8ibiq8obimjgbbpmgjx0hxh6tqyuq0mmhqipmejupdnh8vjjwulio2-bd4lajeibs-opkuy-4g7-gypqloqbykf8o8zgqpxtt9jeze7yjiq9o8fnxnirp78uzuqcsvbwc0woaatm8yc27ie-meslfk9bhjzd-me4lvmp8archppiqvsdmztexcmehjvr0ed8cfbekk9man81xycwuzbjo1h86u2bonoiqel9qwkq0issyidlzk7digyh8tj082mtgijz-dknchzmcl6kwln-uaevfpxhh3izeqrdxar09a3gwox7sg8pm9faiyn1x9fihv8aqthzb5jqpt3vts66cjxyz4gm1fvba82njx6f-2epwweqap39ot5tyxfvxnkbfqtm9bjgxhg_jhtgtbe_het5bny785rsxhw==",
+      "assetKey": "coupang-partners:dfad91c94f89",
+      "hash": "dfad91c94f89e0259f20e8025bfc3a23b89cd91fb141d77060bea4bf812dcfed",
+      "contentHash": "dfad91c94f89e0259f20e8025bfc3a23b89cd91fb141d77060bea4bf812dcfed",
+      "provider": "coupang-partners",
+      "registeredAt": "2026-12-23T03:21:53.080Z"
     }
   ]
 }

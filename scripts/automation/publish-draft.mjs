@@ -52,6 +52,10 @@ import {
 import { buildPublishedFrontmatter } from "../lib/publish-frontmatter.mjs";
 import { isSchedulerPaused } from "../lib/scheduler-control.mjs";
 import { ensureGeminiReview, ensureQueuedDraftReviews } from "./gemini-review.mjs";
+import {
+  affiliateKeyStatus,
+  enrichPostWithAffiliateProducts,
+} from "../lib/affiliate-products.mjs";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.aipick.shop";
 
@@ -212,6 +216,29 @@ export async function publishOneDraft(options = {}) {
     }
   } catch (error) {
     console.error(`Automation health check failed (non-fatal): ${error.message}`);
+  }
+
+  // Inject verified Coupang Partners / AliExpress product listings BEFORE the
+  // Gemini pre-review so its content hash covers the final body. No-op when
+  // partner keys are absent or a draft already has affiliate links.
+  if (affiliateKeyStatus().any && drafts.length > 0) {
+    for (const draft of drafts) {
+      try {
+        const enriched = await enrichPostWithAffiliateProducts(draft.slug, {
+          rootDir: process.cwd(),
+        });
+        if (enriched.status === "enriched") {
+          const counts = Object.entries(enriched.locales ?? {})
+            .map(([locale, r]) => `${locale}:${r.count}`)
+            .join(", ");
+          console.log(`Affiliate products injected: ${draft.slug} (${counts})`);
+        }
+      } catch (error) {
+        console.warn(
+          `Affiliate enrichment failed for ${draft.slug} (non-fatal): ${error instanceof Error ? error.message : String(error)}`,
+        );
+      }
+    }
   }
 
   // Pre-review every queued draft (real Gemini call, hash-cached) so the

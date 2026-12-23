@@ -4,6 +4,24 @@ All changes under `scripts/lib/guardian/` require owner approval before commit.
 
 Record **impact on other modules** when proposing a change.
 
+## 2026-12-23 — Affiliate monetization gate (owner directive: 에픽 제휴 링크·공식 이미지 누락 원인 조치)
+
+**Approved:** 형님(구주형 님) 이메일 지시 2026-12-23 12:03 KST — 에픽(aipick.shop) 발행글에 쿠팡·알리 제휴 링크/이미지가 붙지 않는 원인 파악·조치 및 글 구조 개선.
+
+**Added:**
+
+- `scripts/lib/affiliate-products.mjs` — official Coupang Partners Open API (KO) / AliExpress affiliate product query API (EN) client, relevance filter, deterministic insertion of a `Where to buy / 구매 정보` section with partner-issued links + official product images + top disclosure, and `auditAffiliateMonetization()`.
+- `scripts/automation/publish-draft.mjs` + `scripts/automation/run-cursor-replenish.mjs` — enrich drafts before Gemini pre-review / cover fetch; cover selection now prefers the official partner product photo (after manufacturer press kit) over stock (`scripts/lib/cover-image.mjs`).
+- `.env.example` — affiliate key names; GitHub Actions wiring of the six secrets is kept in a follow-up patch (the connected GitHub App / PAT cannot push workflow-file edits).
+
+**Changed:** `scripts/lib/guardian/publish-integrity.mjs` (`verifyPostIntegrity`) now calls `auditAffiliateMonetization()`:
+
+- publish phase with partner keys configured: a candidate with 0 Coupang/AliExpress links, or links without a top disclosure or `rel="sponsored"`, is blocked;
+- draft phase: zero links is only a warning (enrichment runs after the writer);
+- without partner keys nothing is blocked (fail-open until GitHub Secrets are added).
+
+**Impact:** existing publisher gate behaviour is unchanged for posts that already carry proper partner links (94 existing posts re-checked offline). No gate is relaxed.
+
 ## 2026-12-21 — SERP page 1–2 reader-value module (owner directive: 구글 SERP 벤치마크 반영)
 
 **Approved:** 형님(구주형 님) 이메일 지시 2026-12-21 21:36 KST — 셀라힘 v2 수익용·승인용 글쓰기 모듈과 aipick 글쓰기 모듈 고도화.

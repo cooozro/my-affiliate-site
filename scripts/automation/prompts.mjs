@@ -70,7 +70,7 @@ ${benchmarkSection}${modelPickSection}${skeletonSection}${performanceSection}
 
 MANDATORY RULES (violations = rejection):
 1. Google Content Guidelines: original, helpful, people-first. No copied manufacturer marketing copy. Verifiable specs with clear methodology. No clickbait. Title must match body.
-2. AdSense-safe: NO ad placeholders, NO "sponsored" blocks, NO AdSense/script mentions, NO affiliate-heavy CTAs. Pure informational editorial tone.
+2. Editorial safety: NO ad placeholders, NO AdSense/script mentions, NO invented retailer/affiliate URLs or tracking tags, NO hard-sell hype. The pipeline injects verified Coupang Partners (KO) / AliExpress (EN) listings with official product images and a top disclosure after you finish — do not write those links yourself.
 3. Policy: NO guaranteed Google rankings, clickbait, fake urgency, or misleading seller/API claims. See scripts/lib/content-policy.mjs.
 4. SEO: unique title & description (description 50-160 chars — this is the meta description), semantic ##/### heading tree, comparison tables where useful, natural keywords only. Meet minimum body length for profile. No keyword stuffing. Bodies are Markdown that render to the site's semantic HTML (do not emit raw HTML tags). Rotate H2 order versus other posts on this site — the template is a required-block checklist, not a cloned spine.
 5. Titles: do NOT reuse "2026 가성비 X TOP 5 — …" or "Best Budget X TOP 5 — …" templates. Rotate formats (question, scenario, myth-bust, number hook). EN and KO titles should feel independently written.
