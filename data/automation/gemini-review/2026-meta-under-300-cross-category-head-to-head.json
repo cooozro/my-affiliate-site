@@ -1,38 +1,38 @@
 {
   "slug": "2026-meta-under-300-cross-category-head-to-head",
-  "hash": "b4897854e29cd8d3d067e47551cc4596d75f36ab96163e46a57fd25cbef653aa",
+  "hash": "291d4c6ea31be30f397f3b97b17d9b6fdc50b78cec285e020b5cb53025af3356",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "Both EN and KO editions are high quality, highly substantive, cross-category comparison guides containing concrete data points, metrics (CADR/$, CFM/W, Wh/$), and explicit affiliate/ad disclosures at the top. Full parity and no AdSense policy violations detected.",
+  "summary": "The article provides an original, highly structured cross-category comparison under a $300 budget with clear metrics, data hooks, and proper affiliate disclosures in both English and Korean editions.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is original, highly structured, analytical, and completely free of spammy tactics or prohibited topics."
+      "note": "No prohibited content, deceptive practices, or doorway-style spam; clear, substantive category analysis."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Exceptional E-E-A-T depth with real engineering and economic concepts applied across disparate product categories (CFM/W, CADR/$, Wh/$)."
+      "note": "Concrete efficiency units (CADR/$, CFM/W, Wh/$) and realistic scenario matrices provide strong E-E-A-T value."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear editorial overview disclaimer included near the top of both EN and KO editions."
+      "note": "Affiliate disclosure is present at the top of both English and Korean articles."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 100,
-      "note": "Claims are framed using manufacturer specs, TCO logic, and standard performance metrics without hyperbolic guarantees."
+      "score": 95,
+      "note": "Claims are qualified with public specifications, approximate prices, and scenario limitations."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both English and Korean editions match closely in structure, tables, and analytical depth."
+      "note": "Complete parity between English and Korean editions, covering the exact same structured tables and advice."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-22T23:29:33.539Z"
+  "reviewedAt": "2026-12-23T04:27:27.663Z"
 }

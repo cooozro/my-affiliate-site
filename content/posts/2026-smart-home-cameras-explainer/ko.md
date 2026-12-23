@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 16423102
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/16423102/pexels-photo-16423102.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T07:47:41.510Z'
+updatedAt: '2026-12-23T04:27:46.821Z'
 automationBuffer: true
 publishedAt: '2026-07-08T07:17:54.698Z'
 ---

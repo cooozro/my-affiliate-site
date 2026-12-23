@@ -25,7 +25,7 @@ coverImage: >-
 coverImageAlt: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
 coverImageAltKo: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
-updatedAt: '2026-12-22T07:47:43.374Z'
+updatedAt: '2026-12-23T04:27:49.924Z'
 publishedAt: '2026-07-10T05:30:48.298Z'
 automationBuffer: true
 coverImageProvider: coupang-partners

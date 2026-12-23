@@ -30,7 +30,7 @@ imageSearchKeywords:
   - small apartment
   - studio essentials
   - compact home
-updatedAt: '2026-12-22T07:47:41.656Z'
+updatedAt: '2026-12-23T04:27:47.040Z'
 publishedAt: '2026-07-11T08:43:16.000Z'
 automationBuffer: true
 ---

@@ -24,7 +24,7 @@ imageSearchKeywords:
   - electric blanket bed product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-23T03:21:50.591Z'
+updatedAt: '2026-12-23T04:27:39.257Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
 coverImageAlt: >-
@@ -197,13 +197,13 @@ publishedAt: '2026-12-23T02:35:22.054Z'
 
 ![EXTEDRG 전기담요 플란넬 온열 담요 워셔블 대형 소파 무릎담요 덮는 전기이불, 152×127cm, 아이보리 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/mrFK78AT2MU-b2ctmqPShOyKImCAMDi7Yg6kyPvjahDwSSc7HFiqa39AM2k_-snPQtkMJVIXHcPndCrMablH7ApIO3Ua0fsslDiTNyfyzvXlGjb6DR0QtJ51XjNGr3gDsDmuOtcZkqkhZ8FJV1OLM23qXgyegVJ1ox-OUKjO-1YFC7tgI1t61KBDYpV9vqtbbWTUhhi7y-Bhc1dlCaEPZbMPefLP-j5riTh8e_jAwRJdVrFp0YvIzu4kH74EV7wpVwZ42Mc35H4A-jRGSNKquSMJ3V8dE-25vmDKbSHml_33fR9kFntt1reHV8PnnbkKNDolqSfV8h63P7dCw3MTM8srv6yiNuKzDd56KbUDyFZbkHiROVbBPY3Y3GQ5NQxnwbtcQ6PQmDLag08NXBcVnGHXit9D4HNZUn3jP-3Dg27cE8cc8v2ofQpMVjU_nEyQURqB9yYVLDxseRbg4GPAG0mOa0BoTYJMMVMX-YR-16byiajsy0ZbmLuDRzr3c7wdUZ7iNqKPZKfMGGFPiM6wMOulcGnz61U=)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=9794330179&amp;itemId=29325635158&amp;vendorItemId=96239989789&amp;traceid=V0-153-736be9dc3ddb586a&amp;clickBeacon=fdfbb7f0-fe7f-11f1-a44d-231059b725d4%7E3&amp;requestid=20261223122150022132344815&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9794330179&itemId=29325635158&vendorItemId=96239989789&traceid=V0-153-736be9dc3ddb586a&clickBeacon=fdfbb7f0-fe7f-11f1-a44d-231059b725d4%7E3&requestid=20261223122150022132344815&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ### 2. Voltmate 전기요 와이드 립 플란넬 물세탁 전기매트 워셔블 전기담요 극세사 원단, 베이지, 130*180cm — 69,800원
 
 ![Voltmate 전기요 와이드 립 플란넬 물세탁 전기매트 워셔블 전기담요 극세사 원단, 베이지, 130*180cm (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/Bkc3J2wuTGY6XZ3YBvVP27O1KnM4ePd5rSbTN07SEXFedUvz6h9tubFZHXopY0wq_Vcw4J-mYzhx2UPqswBEeNud-357ZEKhSvewlra5mh2kWXyD2nv36Dl138Wk-3K6XCtF7IpPulAflO3tRCkgKMIdDOzUpyCGSFGvCCa0vQHIcBkNjpC010HQsa2Df6N8bCjbWocRNy9c_bs7_va7qA6V6WjRWrSUN4gS091K9sW2kyPELlIiGIhAREyGOdOlbRCBHiFW2cy0xdU5YGTm1ts8EdldQ21KYx20HUcZR3_G7m35ZVoj4uyFHK7041lO4ZnVYL4cCfkz5rcxfGCHz9NtXHDRuRQZETL6sZG6xtxe7FZfWm5hYosW_NW_R-L9Hpt_ELsTlPDNNKDEV93q_wbq2q8DoZaYD3ArfTTI5Jh-TJqpT1MWwifHe44GIXGWbMAFLrS5aFE1Ft7n3pqv8WEo4QYrhdzJebTOEhJg4pioyy_mm_bS8UUfh_tk_IQGhW9wgnDDQ4UsWixFxgXB6il9YzZoTmQ=)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=9012021202&amp;itemId=27079142766&amp;vendorItemId=96185619196&amp;traceid=V0-153-c9e7a62e92e117a3&amp;clickBeacon=fdfbb7f0-fe7f-11f1-b1de-fd9e21081c27%7E3&amp;requestid=20261223122150022132344815&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9012021202&itemId=27079142766&vendorItemId=96185619196&traceid=V0-153-c9e7a62e92e117a3&clickBeacon=fdfbb7f0-fe7f-11f1-b1de-fd9e21081c27%7E3&requestid=20261223122150022132344815&token=31850C%7CMIXED&pt=1&slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

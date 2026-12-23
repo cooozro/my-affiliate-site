@@ -27,7 +27,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8566426
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8566426/pexels-photo-8566426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-22T07:47:41.212Z'
+updatedAt: '2026-12-23T04:27:46.381Z'
 automationBuffer: true
 publishedAt: '2026-07-02T01:23:30.000Z'
 ---

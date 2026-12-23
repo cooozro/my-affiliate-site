@@ -22,7 +22,7 @@ coverImageAlt: 세탁실에 있는 흰색 전면형 세탁기
 coverImageAltKo: 세탁실에 있는 흰색 전면형 세탁기
 coverImageCredit: Photo by PlanetCare / Unsplash
 coverImageSourceUrl: 'https://unsplash.com/photos/symELidEVhs'
-updatedAt: '2026-12-22T07:47:43.230Z'
+updatedAt: '2026-12-23T04:27:49.703Z'
 automationBuffer: true
 publishedAt: '2026-07-10T07:11:46.885Z'
 ---

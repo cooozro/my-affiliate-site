@@ -40,7 +40,7 @@ coverImageAssetId: dfad91c94f89
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/8ouCaKjeBsJV1EZ48nEeCCG-Qg4DLIErK78wf-1rfj2nBe394jXSLI7Wxu7OLdQ_S-2LcZebBkb9VUm5SEXCJRWgcX85p8gSj5oLSKW5ugBobbLOSengk-LKEerdyn-eUa6jjl0rkRk8iBIq8ObimJGBbPMgJX0hxh6TQYUQ0MMhQIpMeJUpdNH8VJJWulIO2-Bd4laJEibs-OPkUy-4g7-GYPQlOQBykF8O8zGqPXtt9JeZE7yjIq9O8FnXnirp78UzuQcsvBWc0wOAATM8Yc27Ie-meSLfK9bHJzd-me4LvMP8aRChPPIqVsDMzTEXCMEHJvr0Ed8CfbekK9man81xycWuZBjo1h86u2BonoiQEl9qwKq0iSSyiDlzk7DIGYH8tJ082MTgIjZ-dknChZmcl6kwlN-UaEvFpXhh3izeQrdXar09a3GwOx7sg8pm9fAIYN1X9fiHV8aQTHzB5JQPt3VTs66CjXyz4gm1FVBa82NjX6f-2ePwWEQaP39OT5TYXFVxnKBFQtm9Bjgxhg_jHtgtbE_Het5BnY785RSxHw==
 pressKitGallery: 'https://www.google.com/search?q=Fitbit%20Charge%206%20press%20kit'
-updatedAt: '2026-12-23T03:21:53.081Z'
+updatedAt: '2026-12-23T04:27:40.370Z'
 publishedAt: '2026-12-22T23:29:34.673Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
@@ -198,13 +198,13 @@ publishedAt: '2026-12-22T23:29:34.673Z'
 
 ![핏빗 차지6 피트니스 트래커 스마트워치 (관부가세포함_미국정품) (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/8ouCaKjeBsJV1EZ48nEeCCG-Qg4DLIErK78wf-1rfj2nBe394jXSLI7Wxu7OLdQ_S-2LcZebBkb9VUm5SEXCJRWgcX85p8gSj5oLSKW5ugBobbLOSengk-LKEerdyn-eUa6jjl0rkRk8iBIq8ObimJGBbPMgJX0hxh6TQYUQ0MMhQIpMeJUpdNH8VJJWulIO2-Bd4laJEibs-OPkUy-4g7-GYPQlOQBykF8O8zGqPXtt9JeZE7yjIq9O8FnXnirp78UzuQcsvBWc0wOAATM8Yc27Ie-meSLfK9bHJzd-me4LvMP8aRChPPIqVsDMzTEXCMEHJvr0Ed8CfbekK9man81xycWuZBjo1h86u2BonoiQEl9qwKq0iSSyiDlzk7DIGYH8tJ082MTgIjZ-dknChZmcl6kwlN-UaEvFpXhh3izeQrdXar09a3GwOx7sg8pm9fAIYN1X9fiHV8aQTHzB5JQPt3VTs66CjXyz4gm1FVBa82NjX6f-2ePwWEQaP39OT5TYXFVxnKBFQtm9Bjgxhg_jHtgtbE_Het5BnY785RSxHw==)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=9077647404&amp;itemId=26665193561&amp;vendorItemId=95805144891&amp;traceid=V0-153-ff685196fadc938a&amp;requestid=20261223122152486098064918&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9077647404&itemId=26665193561&vendorItemId=95805144891&traceid=V0-153-ff685196fadc938a&requestid=20261223122152486098064918&token=31850C%7CMIXED&pt=0&slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ### 2. 핏빗 차지6 스마트워치 피트니스 트래커 운동 심박수 GPS 건강 수면 — 210,000원
 
 ![핏빗 차지6 스마트워치 피트니스 트래커 운동 심박수 GPS 건강 수면 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/KWX-KQ6J8vcS8fAcKcB9KGJqstiXD35f4sLGx_0Ii2QptZEHA0J1p_f1uFoEGlFCYF41-k19DN63Wt_EaxB0L0WUbH3i8s0s6coQK_zAh7zgVOl7K3khXVo-e9Z2AvRKjLSwf9JJIeROHL9WraKpmR0U7ItcuXk57cWnctBDiUOLl3DKZ8MkHryiyIg9_ojHPoKz1JMn_aJ2oTFpTdW_URWRCJ861-xS6cOgsStBhYIBwbADeAfbWqVXkMia6Dm8s5tm0GdrgQeeKj3Q3Mv8yh90Rh-W3_glXm9bTx-tibcvI_uIot1Bnz8H-4flAqrvT22qyJgx0UvFv90-IXfcmaxEussiJTuyjr7ciNeyPvJZP9yO29JvWBuzsa3cfDkI_YANSp2YVlcdvVyy08X4tYqZ9ZSZ4JrD8bdkJ-_9wFpherHfzEyaZk06ncoFz0fMZkgVe1KXzapq49Y94akUni_o5H5EKjFhdtl5hrak4IdaNX36SKoNegLQdG6UxvZkJGaE6U7VD-2Rrg_F9Ye6682LwCAg10W4XzpxxCrUn1-x1Tg=)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=7637043530&amp;itemId=20768619102&amp;vendorItemId=95335178106&amp;traceid=V0-153-c6c7138e9814cede&amp;requestid=20261223122152486098064918&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=9" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=7637043530&itemId=20768619102&vendorItemId=95335178106&traceid=V0-153-c6c7138e9814cede&requestid=20261223122152486098064918&token=31850C%7CMIXED&pt=0&slot=9" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

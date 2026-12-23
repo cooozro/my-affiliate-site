@@ -28,7 +28,7 @@ coverImageAltKo: 큐빅스 이트로이 27인치 QHD 165Hz 게이밍 모니터 �
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/4352LP9GjKsJwiKT46t_SghT4QNEbI-tg7i2mjwJk9lhk7eQjVNL8FWoOnhNY7EjdeDwvUeRh4F9YqleZbBsz4UnoG6Pe5Ifr5Oj7FeebxqNMF-5Q2npQISEE5jZ7q13VJyBpvA0HsxxR7t2ZwOIOdlrExCEsGzK5ZYYxDfHBe0pJCDIVqWu9AEq3rK5mVr6l8r5ua8vld43wPSkt2l1VTNQ8gSsmxBs3rR4Kf1mS32uRwgyIlFT_4HLHP9qDPRPph83n7F1Kd2uZEofIZ82MbgbrGexb5jW4WYnvZiNldXmeIA59pHqBI6r2d4tNFUOvV9-oLUJvRvZMs_6P-4LjDEj9kvVspzQM9XEy05sApllQKind_pACsY0qmY-AKi9I3XxfCxF1lRxoDhv0FYQyTxHT6qbIc4TqZxzHJ296yAw3eZ3kRCl46Jp0saaZ7zJDeeLiNs6ejTdnZbl5sallir52IaQ0xNblyvukdx9ZrnmlvyylbV5WBSBfwhUdd6UAbuBHQ9dNrZ3sFwbPkrRWrqsR3MMMyPw
-updatedAt: '2026-12-22T07:47:42.660Z'
+updatedAt: '2026-12-23T04:27:48.578Z'
 publishedAt: '2026-07-11T13:27:19.499Z'
 automationBuffer: true
 coverImageProvider: coupang-partners

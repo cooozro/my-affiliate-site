@@ -2,7 +2,8 @@
 title: 'Living alone in a small flat: which five appliance lanes beat a bigger couch?'
 description: >-
   Cross-category head-to-head for solo studios — fans, purifiers, earbuds, air
-  fryers, and robot vacs on footprint, winter load, and filter math ({{today}}).
+  fryers, and robot vacs on footprint, winter load, and filter math (December
+  23,…
 date: '2026-12-23'
 tags:
   - solo apartment
@@ -16,25 +17,23 @@ topicId: meta-solo-apartment-essentials-head-to-head
 topicCluster: household-solo
 writingMode: benchmark
 toneVariant: question-led
-draft: true
+draft: false
 liveData: true
-createdAt: '2026-12-23T01:00:00.000Z'
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment home
   - compact home appliances
-updatedAt: '2026-12-23T00:55:21.080Z'
+updatedAt: '2026-12-23T04:27:43.421Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-head-to-head/small-apartment-living-room-essentials-studio-apartment-cover.jpg
-coverImageAlt: >-
-  Compact studio living room with everyday essentials for a one-person apartment
-coverImageAltKo: >-
-  1인 원룸 일상 필수품이 놓인 소형 아파트 거실 인테리어
+coverImageAlt: Compact studio living room with everyday essentials for a one-person apartment
+coverImageAltKo: 1인 원룸 일상 필수품이 놓인 소형 아파트 거실 인테리어
 coverImageCredit: Photo by Max Vakhtbovych / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 6987728
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/6987728/pexels-photo-6987728.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-23T04:27:29.005Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
 
