@@ -3139,6 +3139,15 @@
       "contentHash": "e1ecebd05321d95f8175ca062f77fee7e1cbe1a9614e9c33831031fac487e693",
       "provider": "pexels",
       "registeredAt": "2026-12-23T02:39:08.836Z"
+    },
+    {
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "url": "https://images.pexels.com/photos/6980665/pexels-photo-6980665.jpeg",
+      "assetKey": "pexels:6980665",
+      "hash": "44dbccd12938403c75287d18c42370238872da727d483739407d15ea4b8759f3",
+      "contentHash": "44dbccd12938403c75287d18c42370238872da727d483739407d15ea4b8759f3",
+      "provider": "pexels",
+      "registeredAt": "2026-12-23T02:46:30.000Z"
     }
   ]
 }

@@ -27,13 +27,13 @@ automationBuffer: true
 updatedAt: '2026-12-23T02:35:22.054Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
-coverImageAlt: 선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품 실물 사진이 아님)
-coverImageAltKo: 선빔 마이크로플러시 전기담요 편집부 딥다이브용 침실 스톡 예시 이미지(실제 제품 실물 사진이 아님)
-coverImageCredit: Photo by Julia M Cameron / Pexels
+coverImageAlt: 네이비 패널 벽과 따뜻한 펜던트 조명이 있는 현대식 침실 침대 위에 펼쳐진 크림색 고밀도 플러시 담요 — 선빔 마이크로플러시 전기담요 편집부 딥다이브용 스톡 예시 이미지(실제 전기담요 제품 실물 아님)
+coverImageAltKo: 네이비 패널 벽과 따뜻한 펜던트 조명이 있는 현대식 침실 침대 위에 펼쳐진 크림색 고밀도 플러시 담요 — 선빔 마이크로플러시 전기담요 편집부 딥다이브용 스톡 예시 이미지(실제 전기담요 제품 실물 아님)
+coverImageCredit: Photo by Max Vakhtbovych / Pexels
 coverImageProvider: pexels
-coverImageAssetId: 8841524
+coverImageAssetId: 6980665
 coverImageSourceUrl: >-
-  https://images.pexels.com/photos/8841524/pexels-photo-8841524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+  https://images.pexels.com/photos/6980665/pexels-photo-6980665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 pressKitGallery: >-
   https://www.google.com/search?q=Sunbeam%20Microplush%20Heated%20Blanket%20press%20kit
 publishedAt: '2026-12-23T02:35:22.054Z'
