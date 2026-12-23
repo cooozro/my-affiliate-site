@@ -30,14 +30,19 @@ Use for **`contentProfile: model-deep-dive`**. One **named retail model** per ar
 - Credit: “Official press image courtesy of {Brand} (Press Kit / Media Gallery)”.
 - Frontmatter may include `pressKitGallery` linking to the public media page.
 
-**Priority 2 — Stock fallback** (Pexels/Pixabay)
+**Priority 2 — Official partner product photo** (Coupang Partners KO / AliExpress EN)
 
-- When no press-kit direct URL is curated yet, use category product-cut stock with ALT naming the focus model.
+- The pipeline queries the official affiliate APIs and injects a **Where to buy / 구매 정보** section with partner-issued links and official product images (checked date + price note).
+- This official product photo is used for the cover and body figure before any stock photo when available.
+
+**Priority 3 — Stock fallback** (Pexels/Pixabay)
+
+- Only when no press-kit or official partner product photo exists: use category product-cut stock with ALT naming the focus model.
 - Credit discloses stock source.
 
 **Body**: pipeline adds **1–2 figures** with descriptive **ALT** (EN+KO) and credit captions — reduces visual fatigue between long text blocks.
 
-Do not invent image URLs in LLM output — the automation module injects paths under `/images/posts/{slug}/`.
+Do not invent image URLs or merchant links in writer output — the automation module injects official product images, affiliate links and the disclosure.
 
 ## Rules
 

@@ -31,22 +31,22 @@ imageSearchKeywords:
   - product photography kitchen lifestyle
 automationBuffer: true
 coverImage: >-
-  /images/posts/2026-coffee-machines-model-deep-dive/breville-barista-express-impress-espresso-machine-kitchen-cover.jpg
+  /images/posts/2026-coffee-machines-model-deep-dive/breville-barista-express-impress-product-photo-breville-cover.jpg
 coverImageAlt: >-
-  Stainless steel Breville Barista espresso machine with built-in bean grinder,
-  pressure gauge, steam wand and milk jug on a wooden kitchen counter for
-  Breville Barista Express Impress editorial deep-dive (staged stock photo, not
-  the actual unit)
-coverImageAltKo: 주방 나무 조리대 위 스테인리스 브레빌 바리스타 에스프레소 머신(내장 그라인더·압력 게이지·스팀 완드·우유 피처) 편집부 딥다이브용 스톡 예시 이미지(실제 제품 실물 아님)
-coverImageCredit: Photo by Nathan Baldwin / Pexels
-coverImageProvider: pexels
-coverImageAssetId: 9399040
+  Breville Barista Express Impress espresso coffee machine official Coupang
+  Partners product photo
+coverImageAltKo: >-
+  브레빌 바리스타 익스프레스 임프레스 커피머신 — 쿠팡 파트너스 공식 상품 이미지 (Breville Barista Express
+  Impress)
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
+coverImageAssetId: 39f6fe2e633b
 coverImageSourceUrl: >-
-  https://images.pexels.com/photos/9399040/pexels-photo-9399040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-23T00:47:12.898Z'
+  https://ads-partners.coupang.com/image1/l-1EfJkab9bJ8HUXl4MT_Bu4EW0UHKSb5WwH4VrJm6dRJIN8pglNh7qccI8XXtKMxqtq4L_DI10qXCnH_C4Pr7kzEIjvs45_KdrLnfLmuKvktXDEOLSGibHHZeMInR0KCY6JozmORSUatFe8qdXSqZ1CUJhm3MmTRoyHI-dS9jh2nB_PMmsKyp9c0qWC_8xbLJ-TJogMTT69rWRu62b2bk2eILRJNlJ1bBmNyC68Mu1UfYBGB1y7Zv47MBOwkc4VF3SHLSpyO0E-zNG_zE-m3TsZqUEvJnSROTsg4WvVOlz4I0ZMwyAArsik4V0f88kStL2nvpOm5YFHTbl_sV71K-QJbs_mY0QOK0edujtFLfC0hx79EEjslOvw74bl4cCn4WrQ2XeRhBQl-pykdlHOgIw4ErgcL0w5dykScexP6jdFyIeB3xhDyl_GEnCViXu7QXTCTH1-5GayDMqcXe7WTigCY8LAq-xXJQUnqCWhxaVgeNuLbkXxZKTQhu42tWlVvZ7fW9KnRMHrKxsqoO8q
+updatedAt: '2026-12-23T03:21:46.793Z'
 publishedAt: '2026-12-23T00:47:12.898Z'
 ---
-> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 23 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 ## Editorial Overview
 
@@ -180,6 +180,22 @@ The **Philips 2200 Series** (EP2220 / EP2231 class with LatteGo optional) is the
 | Best if… | You want barista-style tuning | You want repeatable lattes with less technique |
 
 This is not a full head-to-head benchmark; for five-machine timing and Coupang price snapshots, see our [capsule vs semi-auto vs fully automatic head-to-head](/en/blog/2026-coffee-machines-head-to-head). For category myths and care order, see the [coffee machine types buying guide](/en/blog/2026-coffee-machine-types-buying-guide).
+
+## Where to buy: Breville Barista Express Impress
+
+These listings were returned by the AliExpress affiliate APIs on 23 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. Conical Grinder Burr Replacement for Breville/Sage Barista Express Impress Espresso Touch BES870/875/876/860 Coffee Machine — $73.34
+
+![Conical Grinder Burr Replacement for Breville/Sage Barista Express Impress Espresso Touch BES870/875/876/860 Coffee Machine — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Scad0808c1cb34bf0a1879b74f7a6b9e7O.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mKKcLBNEigDGC5dHleRFgCGD8SKVkW8wDLpLTM21lSJZjtQxkAMyLUUoxUEMTxInRXKlmmaMJg3MreLvEbVlcKTOx1CUkI8FD09qq7fpZaAP5Shh7r3rGOyyXEZDZVPYBbqUwPZdrxbUxyhrTWy5EwCHjp5j3cgqZltvnxd3rloYSNEwE7W4aTPYvacuMw90QXFahsuhuOoFH4I2pV2YNLoefTQ1uRlPg9syTpDhiMhalLqgHnRbg8LUuydxapdrjo8Qf4ASMARp2q75uic5ZSleY4G2wkC25p7pysHZD8VCzDRCEqIGJKG5tSbjxIHSSOlOlDbcFXNusINBEsVsPJSAafPaGVmTj7hR96Stbdl3eJQTrKnLKaXxr0ByYdVf2JwCh8FRPckrhWE7Qa5jHLNQyzB148Z3zbIPaCFW78mQsIZ1VRwYTHl1XqteYxbYcmESerFc97XHVPsIlhaz8UzdIHYXNQ0pbToce1lEdbLoZaxVpbqLyRfCtRkItLaKidARj0eHf9xDpnnzqbVG1KpSZ0iRFCI9kgL8ZJq59qcpySk7wij96OvKzMcFsohcxxGUB1dWWjSKsYV4vuvJtDxMI0RfYq1JzKPSykEbEvM1vRGOkWqlOBgoHwDu23Te5WBQWV4YUszqXKo8QRAEGbDQVt4qocH1DOvvzi9v2ykMK2V0XyZFRAFEb5zDCKodX7QSbQhQpICwG" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. 54mm Coffee Bottomless Portafilter Double Spout For Breville Sage 870 875 878 879 Espresso Machine Accessories Barista Tool Gift — $13.50
+
+![54mm Coffee Bottomless Portafilter Double Spout For Breville Sage 870 875 878 879 Espresso Machine Accessories Barista Tool Gift — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S04a62a693f3249adbab52618e3e8b54aj.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kJtK5JnZC2644zfY2m5ukJs6LYRNdCQvbbdoquYkkThQd3neIUrYPJMPpdHnPIrE5AdvcYxoxXaNYnD9yWcpcOC44lZ1kIIQphbrfAaOVrQKOxQYckCq4HjYtBXHV51Bq0hJwhJYv4uzw98S3kOjyWpyvVNcRes27wymRPIjxGdIJswdoGH21wSKHMa5lATLIazsGWT9m7JRG5hCrkzqBmUFZ2uNXQl2J006YovNojiEvGonLS7fdligHJphtgSQWFiwiI7xzyRe85gD2UI8iXBvw37rZ76NPKZmuPLTrQTPaJ05fbYF8oBhdFTIkIrCANev8x0YDswZLq01kfhdXLYFdMZ2xekd7HD2vRkcLUfDuc1YaRUjSDsKPnBjboNyEgHjkYDTcj7EmY2swvVMxR4LPUyoTeMWpHlnd9RNqNo6NAV4BxptUDY6ymbTrNUg4ZO7hkuWnElzpMUNkblCKFPKLOU9PIhClQ2LrYfIY3GepfYedR8xno4hAuLvWdi39LKkKlAUuQ1ntpkbQ2FDo9BFLvgqGQYhPtaZ8JBNuXd1HRB86v3AAsa3vRPYDQ3kPzDkb5Hx9xqcBAqECWgaPv6pltg5nrSU7DCiXMeE5t95R8zCkgt1IsdTOG5QBGxoqcC4mKd9Ryi5QDiCKgOcsVNatYWmahNb0zjKGSSwyLpSPdStbl2uw7BTZMfv5W4lVTkAmQwlnO030" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

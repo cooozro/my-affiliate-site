@@ -13,7 +13,8 @@ When `data/automation/cursor-draft-request.json` has `"status": "pending"`:
 1. Read `topic`, `contentProfile`, `templatePath`, and `instructions` in that file.
 2. Write **one** bilingual draft (`en.md` + `ko.md`, `draft: true`) per `docs/CONTENT_STANDARDS.md` and the profile template in `docs/templates/` (see `contentProfile`).
 3. Set frontmatter `createdAt` to the current ISO timestamp (actual 작성일 for admin sort). On **drafts**, set `date` to **today's KST calendar day** (or omit) — publish automation overwrites `date` at go-live. Do **not** set future `date` on buffer drafts; use `publishAfter: YYYY-MM-DD` only when explicitly deferring publication.
-4. Set frontmatter `contentProfile` to match the request (buying-guide | head-to-head | scenario-guide | explainer | checklist).
+4. Set frontmatter `contentProfile` to match the request (buying-guide | head-to-head | scenario-guide | explainer | checklist | model-deep-dive).
+4b. **Affiliate links & official images — do NOT invent:** never write Coupang Partners / AliExpress URLs, tracking tags, or official product image URLs. `run-cursor-replenish.mjs` queries the official partner APIs right after you finish and injects verified listings, official product images and the top affiliate disclosure (KO→Coupang, EN→AliExpress). Keep buying context honest; no fake sponsored blocks.
 5. Use `scripts/lib/editorial-standards.mjs` — no fake seller API claims. **Season-first:** frame the angle for current KST season/events in the request.
 6. **Cover image** — never copy another post's cover file or frontmatter.
    - **Local keys set** (`.env`): `npm run content:image -- --slug={slug}`

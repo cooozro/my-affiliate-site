@@ -28,25 +28,27 @@ imageSearchKeywords:
   - electric blanket bed product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-23T02:35:22.054Z'
+updatedAt: '2026-12-23T03:21:50.591Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
 coverImageAlt: >-
-  Cream high-pile plush blanket spread over a bed in a contemporary bedroom
-  with navy paneled wall, warm pendant lamps and window blinds for Sunbeam
-  Microplush heated blanket editorial deep-dive (stock photo, not the actual
-  unit)
-coverImageAltKo: 네이비 패널 벽과 따뜻한 펜던트 조명이 있는 현대식 침실 침대 위에 펼쳐진 크림색 고밀도 플러시 담요 — 선빔 마이크로플러시 전기담요 편집부 딥다이브용 스톡 예시 이미지(실제 전기담요 제품 실물 아님)
-coverImageCredit: Photo by Max Vakhtbovych / Pexels
-coverImageProvider: pexels
-coverImageAssetId: 6980665
+  Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric Blanket, 50" x 60", 4
+  Heat Settings, 4-Hour Auto Shut-Off, Warming Throw — official AliExpress
+  listing image
+coverImageAltKo: >-
+  전기담요 알리익스프레스 공식 상품 이미지: Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric
+  Blanket, 50" x 60", 4 Heat Settings, 4-Hour Auto Shut-Off, Warming Throw
+  (Sunbeam Microplush Heated Blanket)
+coverImageCredit: 알리익스프레스 공식 상품 이미지
+coverImageProvider: aliexpress-affiliate
+coverImageAssetId: 5d07d7723418
 coverImageSourceUrl: >-
-  https://images.pexels.com/photos/6980665/pexels-photo-6980665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+  https://ae-pic-a1.aliexpress-media.com/kf/S9f20130c61a64e8eba4f6e17ca907aef7.jpg
 pressKitGallery: >-
   https://www.google.com/search?q=Sunbeam%20Microplush%20Heated%20Blanket%20press%20kit
 publishedAt: '2026-12-23T02:35:22.054Z'
 ---
-> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 23 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 ## Editorial Overview
 
@@ -190,6 +192,22 @@ The **Beautyrest Heated Mattress Pad** is the clean under-sheet contrast: **elas
 | Best if… | You want a giftable plush layer | You want even heat that stays put |
 
 This is not a full head-to-head benchmark; for certification vocabulary and timer shopping across mat types, see our [electric blanket safety marks and wash care explainer](/en/blog/electric-blanket-safety-timers-wash-care-2026). For non-wired winter surfaces, see the [winter heating mats buying guide](/en/blog/2026-winter-heating-mats-guide).
+
+## Where to buy: Sunbeam Microplush Heated Blanket
+
+These listings were returned by the AliExpress affiliate APIs on 23 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric Blanket, 50" x 60", 4 Heat Settings, 4-Hour Auto Shut-Off, Warming Throw — $50.96
+
+![Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric Blanket, 50" x 60", 4 Heat Settings, 4-Hour Auto Shut-Off, Warming Throw — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S9f20130c61a64e8eba4f6e17ca907aef7.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oqmnNjxrBJZCynP1Ddjgp1AvGoHXaQgH0L1jNkm8fy0CrakMyRjqjEXM2pB7dZA61CWTUCzP4R0fqXx082MeLyjIFExAIch2RVJLmZVwROi62BTKN0vFQj0KO8Kee9LibLSR1RfrDnVl4EPu9FRnVzFq95ePqUu2IStSH7Xy39m85kGBijUC61GXj00sr7QBuJTD6CCgQdPDAAH5zRdoawjAh99P8wphzQIsHwTkkkXEXjGdX0JCOqWOEG0vd9qykJmjDOjH0HWpeszGMf1MuK4t9QXFcujbNYPi0ILvKigKKt8y0Pvf4Z0exRt54IuWuE8PsXWwJxpZwAkYlm5EWus3m3qkT9E9B7WZcbenPH3cHlLXzDTEYJmzlT0eXjkgp7TLmxQTIut9nh769s5O6QvmWh9xV6Xw7kDJgniZ6wtO5xiou4uXWgf8u1MgMBKAtR0jlo3tJRUxEEN1v8484dLfy9KtNpymABNDujbYTGDBN0lUYOTkmLAR3aCrUOFlohAxL1HR216jTrjHTh808wUlbUacUIpb5GBGOtmQcu3dEHmvHMASVAbpcIYkoyrD75IKatyeD6ywbfi2r3uUEvPoP8PZ4WB151cwRqPAYcF1g5Hh6O70I0GI6tcOemofq1CeNbzgZb6c0whlv4FBTQ7fs62GoBbHhxc983vZ2OKBwiucpGNuGzJMjq0y5PXcn83a77WV80B9O" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. Microplush Electric Therapy Heating Pad Winter Warmer Electric Blanket for Pain Relief Shoulder Neck Back Heating Shawl — $104.04
+
+![Microplush Electric Therapy Heating Pad Winter Warmer Electric Blanket for Pain Relief Shoulder Neck Back Heating Shawl — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sc74148efcb8548888017ed926f331278V.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k9quKn7EF32ETgJh8q1HMdbwKY58JjhHdOGHQm6kU8co32etakgI5oMPFxNjv7enrl1fzI4AOXz7y3yiNEj0U5COjCtbV2OxtKFSg9S1sE5EJ2M0tQ87VrPxV295CslWslsPqQ8dl9hzCv5UnOOTd4bxw5z7c3ZdRkpBecLGhP8zfX42D8X6t5oilSJjBVOKh2oNszYuHLj43dg9fUz8wcPJG2nHZ5qrE0hk1QB2GQg4whbGfDc1NboWijxpBRqhaKDI5OMJRQOWKJ88lWq2K88j9WQWBQvwIMVwtVZaSfuPncTrnE8u96Q3cKh7MfD4wtGjLh7m6PgiV0UGMYwqGwDIbUeQVsPhfc2PYcWgmVzR24ixyUTmtM1UlELsTWBbUPvgkL5bA2H70CiDWGrGTBs5it9z30ixPKRmaECPzbXlvoTui1dd3tkyG9Kw4JygUWjiqpcE3oeOSOxzJzEGWGTPL2i8OzUCbSL0oyw0OQObtyFESFu9K12eBFU0X9TBpbVwrLV5PWon4sEFT3vq1aqV9YUjVKKZ6Bc7PN7pnVj7WD7sJfX0A9HPLrYW5V7CewrTl9ZyPHEi4jUROoRgD5GR9Rt6uy9EliIvNukD8NhNQV8OP2dPKCn6EUQLX09jZn5TXBMfiTras26peexwD2ypLLNK0lu6SsFOzALsGDLv0rlJRCQje2VlqeZV0jhCGWBAZRwue6d9S" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

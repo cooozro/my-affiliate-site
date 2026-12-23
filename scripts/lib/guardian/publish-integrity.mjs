@@ -67,6 +67,7 @@ import {
   stripCoverDuplicatesFromBody,
 } from "../draft-image-integrity.mjs";
 import { auditImageSeoForPost } from "../image-seo-gate.mjs";
+import { auditAffiliateMonetization } from "../affiliate-products.mjs";
 
 export const INTEGRITY_PHASES = ["draft", "publish"];
 
@@ -792,6 +793,18 @@ export function verifyPostIntegrity(root, slug, options = {}) {
   const imageSeo = auditImageSeoForPost(root, slug);
   for (const message of imageSeo.errors) {
     addError(bucket, message);
+  }
+
+  // Affiliate monetization gate — once partner API keys are configured, a
+  // publish candidate must carry official Coupang Partners / AliExpress links
+  // with a top disclosure and rel="sponsored". Draft phase only warns because
+  // the pipeline injects partner listings after the writer finishes.
+  const affiliate = auditAffiliateMonetization(root, slug, phase);
+  for (const message of affiliate.errors) {
+    addError(bucket, message);
+  }
+  for (const message of affiliate.warnings) {
+    addWarning(bucket, message);
   }
 
   const blockWarnings = phase === "publish";

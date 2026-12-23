@@ -89,7 +89,7 @@ Target **band A (≥75)** without cloning the same H2 labels on every post. Hit 
 
 ## Hard rejects
 - Fake seller/API fields or proprietary database claims
-- Ad placeholders, AdSense scripts, sponsored filler
+- Ad placeholders, AdSense scripts, fake sponsored filler, invented affiliate/retailer URLs (the pipeline injects official Coupang Partners / AliExpress listings after writing)
 - Formulaic TOP-5 title templates
 - Hanja/CJK ideographs in Korean; hangul-latin typos
 - Draft/preview URLs or unpublished slugs in Related guides

@@ -24,21 +24,27 @@ imageSearchKeywords:
   - electric blanket bed product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-23T02:35:22.054Z'
+updatedAt: '2026-12-23T03:21:50.591Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
-coverImageAlt: 네이비 패널 벽과 따뜻한 펜던트 조명이 있는 현대식 침실 침대 위에 펼쳐진 크림색 고밀도 플러시 담요 — 선빔 마이크로플러시 전기담요 편집부 딥다이브용 스톡 예시 이미지(실제 전기담요 제품 실물 아님)
-coverImageAltKo: 네이비 패널 벽과 따뜻한 펜던트 조명이 있는 현대식 침실 침대 위에 펼쳐진 크림색 고밀도 플러시 담요 — 선빔 마이크로플러시 전기담요 편집부 딥다이브용 스톡 예시 이미지(실제 전기담요 제품 실물 아님)
-coverImageCredit: Photo by Max Vakhtbovych / Pexels
-coverImageProvider: pexels
-coverImageAssetId: 6980665
+coverImageAlt: >-
+  전기담요 알리익스프레스 공식 상품 이미지: Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric
+  Blanket, 50" x 60", 4 Heat Settings, 4-Hour Auto Shut-Off, Warming Throw
+  (Sunbeam Microplush Heated Blanket)
+coverImageAltKo: >-
+  전기담요 알리익스프레스 공식 상품 이미지: Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric
+  Blanket, 50" x 60", 4 Heat Settings, 4-Hour Auto Shut-Off, Warming Throw
+  (Sunbeam Microplush Heated Blanket)
+coverImageCredit: 알리익스프레스 공식 상품 이미지
+coverImageProvider: aliexpress-affiliate
+coverImageAssetId: 5d07d7723418
 coverImageSourceUrl: >-
-  https://images.pexels.com/photos/6980665/pexels-photo-6980665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+  https://ae-pic-a1.aliexpress-media.com/kf/S9f20130c61a64e8eba4f6e17ca907aef7.jpg
 pressKitGallery: >-
   https://www.google.com/search?q=Sunbeam%20Microplush%20Heated%20Blanket%20press%20kit
 publishedAt: '2026-12-23T02:35:22.054Z'
 ---
-> **제휴 고지:** 본문 쇼핑몰 링크를 통해 구매하면 소액 수수료가 발생할 수 있습니다. 제품 선택은 공개 스펙·표기 가격 기준이며 수수료와 무관합니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 ## 편집부 개요
 
@@ -182,6 +188,22 @@ publishedAt: '2026-12-23T02:35:22.054Z'
 | 적합 | 선물형 담요 레이어 | 고정된 균일 난방 |
 
 전체 벤치마크는 아닙니다. 인증·타이머 용어는 [전기장판 안전·타이머·세탁 설명 가이드](/ko/blog/electric-blanket-safety-timers-wash-care-2026), 비전기 겨울 매트는 [겨울 난방 매트 구매 가이드](/ko/blog/2026-winter-heating-mats-guide)를 참고하세요.
+
+## 구매 정보: Sunbeam Microplush Heated Blanket
+
+아래 목록은 2026년 12월 23일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. EXTEDRG 전기담요 플란넬 온열 담요 워셔블 대형 소파 무릎담요 덮는 전기이불, 152×127cm, 아이보리 — 155,800원
+
+![EXTEDRG 전기담요 플란넬 온열 담요 워셔블 대형 소파 무릎담요 덮는 전기이불, 152×127cm, 아이보리 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/mrFK78AT2MU-b2ctmqPShOyKImCAMDi7Yg6kyPvjahDwSSc7HFiqa39AM2k_-snPQtkMJVIXHcPndCrMablH7ApIO3Ua0fsslDiTNyfyzvXlGjb6DR0QtJ51XjNGr3gDsDmuOtcZkqkhZ8FJV1OLM23qXgyegVJ1ox-OUKjO-1YFC7tgI1t61KBDYpV9vqtbbWTUhhi7y-Bhc1dlCaEPZbMPefLP-j5riTh8e_jAwRJdVrFp0YvIzu4kH74EV7wpVwZ42Mc35H4A-jRGSNKquSMJ3V8dE-25vmDKbSHml_33fR9kFntt1reHV8PnnbkKNDolqSfV8h63P7dCw3MTM8srv6yiNuKzDd56KbUDyFZbkHiROVbBPY3Y3GQ5NQxnwbtcQ6PQmDLag08NXBcVnGHXit9D4HNZUn3jP-3Dg27cE8cc8v2ofQpMVjU_nEyQURqB9yYVLDxseRbg4GPAG0mOa0BoTYJMMVMX-YR-16byiajsy0ZbmLuDRzr3c7wdUZ7iNqKPZKfMGGFPiM6wMOulcGnz61U=)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=9794330179&amp;itemId=29325635158&amp;vendorItemId=96239989789&amp;traceid=V0-153-736be9dc3ddb586a&amp;clickBeacon=fdfbb7f0-fe7f-11f1-a44d-231059b725d4%7E3&amp;requestid=20261223122150022132344815&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. Voltmate 전기요 와이드 립 플란넬 물세탁 전기매트 워셔블 전기담요 극세사 원단, 베이지, 130*180cm — 69,800원
+
+![Voltmate 전기요 와이드 립 플란넬 물세탁 전기매트 워셔블 전기담요 극세사 원단, 베이지, 130*180cm (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/Bkc3J2wuTGY6XZ3YBvVP27O1KnM4ePd5rSbTN07SEXFedUvz6h9tubFZHXopY0wq_Vcw4J-mYzhx2UPqswBEeNud-357ZEKhSvewlra5mh2kWXyD2nv36Dl138Wk-3K6XCtF7IpPulAflO3tRCkgKMIdDOzUpyCGSFGvCCa0vQHIcBkNjpC010HQsa2Df6N8bCjbWocRNy9c_bs7_va7qA6V6WjRWrSUN4gS091K9sW2kyPELlIiGIhAREyGOdOlbRCBHiFW2cy0xdU5YGTm1ts8EdldQ21KYx20HUcZR3_G7m35ZVoj4uyFHK7041lO4ZnVYL4cCfkz5rcxfGCHz9NtXHDRuRQZETL6sZG6xtxe7FZfWm5hYosW_NW_R-L9Hpt_ELsTlPDNNKDEV93q_wbq2q8DoZaYD3ArfTTI5Jh-TJqpT1MWwifHe44GIXGWbMAFLrS5aFE1Ft7n3pqv8WEo4QYrhdzJebTOEhJg4pioyy_mm_bS8UUfh_tk_IQGhW9wgnDDQ4UsWixFxgXB6il9YzZoTmQ=)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&amp;pageKey=9012021202&amp;itemId=27079142766&amp;vendorItemId=96185619196&amp;traceid=V0-153-c9e7a62e92e117a3&amp;clickBeacon=fdfbb7f0-fe7f-11f1-b1de-fd9e21081c27%7E3&amp;requestid=20261223122150022132344815&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
