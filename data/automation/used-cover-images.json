@@ -3122,6 +3122,23 @@
       "contentHash": "eb4ff980a77632b7e1d3028eb7ccb1bfffa632b5e8f95442ce4ac4cb972b9bbb",
       "provider": "pexels",
       "registeredAt": "2026-12-23T01:00:07.931Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-head-to-head",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-23T02:38:53.993Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-head-to-head",
+      "url": "https://images.pexels.com/photos/20391382/pexels-photo-20391382.jpeg",
+      "assetKey": "pexels:20391382",
+      "hash": "e1ecebd05321d95f8175ca062f77fee7e1cbe1a9614e9c33831031fac487e693",
+      "contentHash": "e1ecebd05321d95f8175ca062f77fee7e1cbe1a9614e9c33831031fac487e693",
+      "provider": "pexels",
+      "registeredAt": "2026-12-23T02:39:08.836Z"
     }
   ]
 }
