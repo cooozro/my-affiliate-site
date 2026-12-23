@@ -1050,12 +1050,17 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-23T06:59:13.755Z",
-    "issueCount": 1,
+    "at": "2026-12-23T14:47:59.790Z",
+    "issueCount": 2,
     "issues": [
       {
+        "code": "draft-integrity-issues",
+        "message": "2 draft(s) have publish gate issues",
+        "severity": "warning"
+      },
+      {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 527min",
+        "message": "Cursor replenish pending 996min",
         "severity": "warning"
       }
     ],
