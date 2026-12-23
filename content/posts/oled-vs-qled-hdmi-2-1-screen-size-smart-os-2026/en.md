@@ -3,7 +3,7 @@ title: 'OLED vs QLED, HDMI 2.1, Screen Size, and Smart OS: A TV Room Match Guide
 description: >-
   December 2026: LG OLED evo C6 vs Samsung Neo QLED QN90H (Korea QNH80) on
   measured brightness, HDMI 2.1, viewing distance, smart OS and prices.
-date: '2026-12-20'
+date: '2026-12-24'
 tags:
   - OLED vs QLED
   - TV buying guide
@@ -12,13 +12,12 @@ tags:
   - smart TV OS
   - LG OLED C6
   - Samsung Neo QLED
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: head-to-head
 topicId: television
 topicCluster: large-appliances
 writingProvider: picklebunny
-createdAt: '2026-09-08T18:24:58.097Z'
 liveData: false
 coverImage: >-
   /images/posts/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026/oled-tv-living-room-comparison-cover.jpg
@@ -26,8 +25,9 @@ coverImageAlt: Staged living-room TV illustration (not a photo of the actual pro
 coverImageAltKo: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-20T12:22:30.643Z'
+updatedAt: '2026-12-23T22:38:58.487Z'
 automationBuffer: true
+publishedAt: '2026-12-23T22:38:58.487Z'
 ---
 > **AliExpress affiliate disclosure:** This guide includes AliExpress affiliate links for HDMI 2.1 cables, a TV wall mount and a soundbar. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The 65-inch LG and Samsung TVs discussed here were not offered through the AliExpress affiliate API on 20 December 2026, so this edition links the verified accessories and quotes TV prices from Korean and US retail listings rather than inventing listings. Prices, original prices, discount percentages, buyer ratings, order counts, store names, and product images are the AliExpress USD listing data retrieved on 20 December 2026, and they change often. Product selection and comparison criteria are based on published specs and independent reviews — not on commission rates.
 

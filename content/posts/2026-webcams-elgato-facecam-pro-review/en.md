@@ -31,7 +31,7 @@ modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
-updatedAt: '2026-12-23T20:30:05.040Z'
+updatedAt: '2026-12-23T22:38:53.832Z'
 automationBuffer: true
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA==

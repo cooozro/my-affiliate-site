@@ -3,7 +3,7 @@ title: 'OLED vs QLED, HDMI 2.1, 화면 크기와 스마트 OS: 거실 TV 매칭 
 description: >-
   2026년 12월 LG OLED evo C6와 삼성 Neo QLED QN90H(QNH80)를 밝기 실측, HDMI 2.1, 시청 거리,
   webOS·Tizen, 국내 가격으로 비교한 거실 TV 선택 가이드.
-date: '2026-12-20'
+date: '2026-12-24'
 tags:
   - OLED vs QLED
   - TV 구매 가이드
@@ -12,22 +12,22 @@ tags:
   - 스마트 TV OS
   - LG OLED C6
   - 삼성 Neo QLED
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: head-to-head
 topicId: television
 topicCluster: large-appliances
 writingProvider: picklebunny
-createdAt: '2026-09-08T18:24:58.097Z'
 liveData: false
 coverImage: >-
   /images/posts/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026/oled-tv-living-room-comparison-cover.jpg
 coverImageAlt: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: Photo by HONG SON / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-23T20:30:04.913Z'
+updatedAt: '2026-12-23T22:38:58.487Z'
 automationBuffer: true
 coverImageAltKo: 거실에 놓인 TV 연출 이미지(실제 제품 사진 아님)
+publishedAt: '2026-12-23T22:38:58.487Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제조사 공개 스펙, RTINGS·TechRadar·Tom's Guide·PCMag·Expert Reviews의 공개 리뷰와 실측, 2026년 12월 20일 쿠팡·국내 판매처 가격입니다. TV와 주변기기 가격은 판매처와 옵션에 따라 수시로 바뀝니다.
 

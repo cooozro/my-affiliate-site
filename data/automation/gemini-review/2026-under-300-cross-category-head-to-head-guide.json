@@ -1,0 +1,53 @@
+{
+  "slug": "2026-under-300-cross-category-head-to-head-guide",
+  "hash": "6179124bcf39b521f82b58979a05045910b1338ab2698a5c3c30771643191602",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "fail",
+  "summary": "Both EN and KO editions contain critical product mismatches in the affiliate product recommendation sections. The EN edition lists a triple-screen laptop extender ($380+) and a tower fan ($43) instead of matching the $300 cross-category items discussed in the article body. The KO edition mixes AliEx",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 90,
+      "note": "Affiliate disclosure is present and clear, but product selection mismatch creates a low-value user experience."
+    },
+    "originality": {
+      "ok": true,
+      "score": 85,
+      "note": "The cross-category comparison framework and metric ratios (CADR/$, CFM/W, Wh/$) are substantive and helpful."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Affiliate disclosures appear at the top of both EN and KO editions."
+    },
+    "claimAccuracy": {
+      "ok": false,
+      "score": 50,
+      "note": "Major product and pricing mismatches: EN links to a $380 triple-screen monitor in a guide capped at $300. KO mixes AliExpress intro/context with Coupang API links and prices exceeding the stated 300,000 KRW limit."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 90,
+      "note": "Both editions are complete and cover the same core structure and tables."
+    }
+  },
+  "issues": [
+    {
+      "severity": "error",
+      "category": "claimAccuracy",
+      "locale": "en",
+      "detail": "The first featured product in the buy section is a triple-screen laptop monitor priced at $380.17, which contradicts the article's strict $300 cap.",
+      "quote": "13 14 Inch PC Dual Screen LCD Computer 3 Display Portable Foldable Laptop Monitor Extender — $380.17"
+    },
+    {
+      "severity": "error",
+      "category": "claimAccuracy",
+      "locale": "ko",
+      "detail": "The third featured product (LG PuriCare 360 Hit) is priced at 357,710 KRW, exceeding the stated 300,000 KRW article cap.",
+      "quote": "LG전자 퓨리케어 360도 Hit 공기청정기 62㎡ — 357,710원"
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-23T22:38:57.431Z"
+}

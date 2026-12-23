@@ -20,27 +20,14 @@
     "electric-blankets",
     "laptops"
   ],
-  "lastPublishAt": "2026-12-23T04:27:30.482Z",
-  "nextPublishAt": "2026-12-23T22:27:00.000Z",
-  "scheduledGapHours": 1.45,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-23T22:39:01.552Z",
+  "nextPublishAt": "2026-12-24T00:46:17.169Z",
+  "scheduledGapHours": 2.12,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-24",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-24",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-flagship-smartphones-galaxy-z-fold-6-review",
-      "topic": {
-        "id": "flagship-smartphones",
-        "cluster": "smartphones"
-      },
-      "at": "2026-08-13T02:51:56.951Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review",
-        "https://www.aipick.shop/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review"
-      ]
-    },
     {
       "action": "write",
       "slug": "2026-compact-dishwasher-vs-portable-washer",
@@ -622,16 +609,24 @@
         "https://www.aipick.shop/en/blog/2026-meta-solo-apartment-essentials-head-to-head",
         "https://www.aipick.shop/ko/blog/2026-meta-solo-apartment-essentials-head-to-head"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026",
+      "topic": {
+        "id": "television",
+        "cluster": "large-appliances"
+      },
+      "at": "2026-12-23T22:39:01.552Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026",
+        "https://www.aipick.shop/ko/blog/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "robot-vacuums",
-      "cluster": "floor-care",
-      "at": "2026-09-08T01:45:57.273Z"
-    },
     {
       "id": "usb-c-hubs",
       "cluster": "accessories",
@@ -784,6 +779,11 @@
       "category": "cross-cutting",
       "cluster": "household-solo",
       "at": "2026-12-23T04:27:30.496Z"
+    },
+    {
+      "id": "television",
+      "cluster": "large-appliances",
+      "at": "2026-12-23T22:39:01.563Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1077,26 +1077,29 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-23T20:30:04.838Z",
+    "at": "2026-12-23T22:38:53.529Z",
     "issueCount": 3,
     "issues": [
       {
-        "code": "draft-integrity-issues",
-        "message": "1 draft(s) have publish gate issues",
-        "severity": "warning"
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-24)",
+        "severity": "error"
       },
       {
-        "code": "low-draft-buffer",
-        "message": "Draft buffer 5/6",
-        "severity": "info"
+        "code": "draft-integrity-issues",
+        "message": "2 draft(s) have publish gate issues",
+        "severity": "warning"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1338min",
+        "message": "Cursor replenish pending 1467min",
         "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up",
+      "uniquified-stale-slug-hint:2026-under-300-cross-category-head-to-head-guide→2026-under-300-cross-category-head-to-head-guide-20261224"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-22T05:14:07.128Z",
