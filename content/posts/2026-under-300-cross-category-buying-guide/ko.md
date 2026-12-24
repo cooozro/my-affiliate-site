@@ -70,27 +70,15 @@ coverImageProvider: coupang-partners
 
 ### 2. 신일 스탠드형 선풍기 30cm(12인치) SIF-1214CPNK — 49,900원
 
-![신일 스탠드형 선풍기 30cm 12인치 SIF-1214CPNK (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/gKMwj_QptSSOK8cvgPBnj0rvgtj2U2jllzLyjyKgAs8QxU5KNTLDdbAKa51Q4yPwaCEKSezxBENI4CZWJK4oSt6GDkbhWnkTKe2lSBrZLNuW9mTkewI5Ye0c2DtSu6OBojw2PYSt8hS538WZwgFRiwyLrBG1Mcq3YZkQPyNJ0QGxNkNWjGk4lGawcjILaRNGRJB54Ws_9riM_DwsyATkC9FuqmESTbGKEUM8AvJ8Kv0_Rr9udpvZtnUcc8qEX9Vqn5uyifZDqoiLx8Mga_MqGfqIBrCkEYg__XUstAsn7fpIIV3v0Dr3gS_RgqkacBYOzY4PR_1AwKwcxAqcvgqGmCdgnneCDS3dwciOBVA-mAzI_w36cuRkOujgh68voJm0_15zuMXGOW8GOZUpxEcg_vs-1ZMzN8gl9Mo6IiwvoSOyOM5MapYi3XjqUXwP5v6hQ1tHqZgZ4wAAizEQT00cakBtfTXKi7J1K9fgNVeOSi43vJqbV0qlYiPyIDDFl5prqLL9g-8s2ANI)
-
 30만 원 예산에서 선풍기는 남는 돈이 가장 큰 카테고리입니다. 12인치 스탠드형 국내 브랜드 모델이 49,900원으로, 예산의 6분의 1 수준입니다. 높이 조절이 되어 침대 옆이나 책상 위로 바람을 보낼 수 있고, 날개·받침대 같은 부품을 구하기 쉬운 점이 최대 강점입니다. 다만 선풍기는 바닥 면적을 차지하고 겨울철 보관 공간이 필요합니다.
-
-<p><a href="https://link.coupang.com/a/jDreHazqi4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 신일 SIF-1214CPNK 현재 가격 보기 →</strong></a></p>
 
 ### 3. 유그린 넥소드 릴케이블 PD 165W 보조배터리 20000mAh PB726 — 89,520원
 
-![유그린 넥소드 릴케이블 165W 20000mAh 보조배터리 PB726 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU=)
-
 판매 제목에 PD PPS 165W 출력과 20000mAh 용량, 릴 케이블 일체형이 적힌 보조배터리입니다. 89,520원으로 30만 원 예산의 3분의 1 이하이면서, 노트북·태블릿·스마트폰을 함께 충전하는 고출력 보조배터리로 쓸 수 있습니다. 케이블이 내장된 릴 방식이라 가방에서 케이블을 따로 찾지 않아도 됩니다. 다만 165W 출력은 기기와 케이블이 PD 규격을 지원할 때 나오므로, 내 노트북의 USB-C 충전 전압을 확인하세요.
-
-<p><a href="https://link.coupang.com/a/jDreIvaG9Q" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 유그린 PB726 현재 가격 보기 →</strong></a></p>
 
 ### 4. 보스 사운드링크 플렉스 2 블루투스 스피커 — 179,000원
 
-![보스 사운드링크 플렉스 2 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt)
-
 보스의 휴대용 방수 블루투스 스피커 사운드링크 플렉스 2입니다. 179,000원으로 30만 원 예산 안에서 브랜드 휴대 스피커를 고르는 선택지입니다. 야외·욕실·주방처럼 물이 튀는 곳에 두기 좋고, 동영상 감상이나 캠핑에서 저음과 음량을 원하는 사람에게 적합합니다. 같은 예산에서 출력 수치만 보면 다른 제품이 유리할 수 있으므로, 브랜드 음색과 휴대성을 우선할 때 고르세요.
-
-<p><a href="https://link.coupang.com/a/jDreJQyXUy" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 보스 사운드링크 플렉스 2 현재 가격 보기 →</strong></a></p>
 
 ### 5. 삼성전자 블루스카이 3100 공기청정기 33.1㎡ — 199,000원
 
@@ -104,43 +92,23 @@ coverImageProvider: coupang-partners
 
 ### 1. 27인치 4K IPS 모니터 (144Hz·165Hz 표기) — $163.11
 
-![27인치 4K IPS 게이밍 모니터 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6a87fd279113467ea6b7da2adbacd0fea.jpg)
-
 판매 제목에 27인치, 4K IPS, 144Hz·165Hz 표기가 있는 모니터입니다. 가격은 $163.11, 할인 표시 15%입니다. **주의:** 조회 시점 평점이 없고 주문 수가 0건인 신규 리스팅입니다. 판매 제목의 주사율·해상도 표기가 한 제목에 섞여 있어 사양을 단정하기 어렵고, 국내 전원 플러그·어댑터·보증 조건을 확인해야 합니다. 검증된 리뷰가 쌓일 때까지는 쿠팡의 국내 브랜드 모니터가 안전합니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4WpUahB" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 27인치 4K 모니터 현재 가격 보기 →</strong></a></p>
 
 ### 2. TOPK 4인치 USB 미니 휴대용 선풍기 — $9.77
 
-![TOPK 4인치 USB 미니 휴대용 선풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6d35988cb2af4cc090d51ee76d237d74X.jpg)
-
 평점 97.0%, 주문 수 13,111건의 미니 선풍기입니다. 판매 제목에 3단 풍속, 조용한 책상용, 360도 각도 조절이 적혀 있습니다. 책상 위나 침대 옆, 캠핑에서 쓰는 보조 기류로 1만 원 이하 가격이 장점입니다. 방 전체를 순환시키는 스탠드형을 대신하지는 못합니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3NKA2Vn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TOPK 미니 선풍기 현재 가격 보기 →</strong></a></p>
 
 ### 3. Baseus 100W 20000mAh PD 보조배터리 — $64.86
 
-![Baseus 100W 20000mAh PD 보조배터리 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S92f818da7218483b83ffc321cc59232dP.jpg)
-
 평점 97.6%, 주문 수 6,116건의 대용량 보조배터리입니다. 판매 제목에 100W PD 고속 충전과 20000mAh가 적혀 있어 노트북·스마트폰 충전에 쓸 수 있습니다. 가격은 $64.86로 쿠팡 유그린 제품보다 출력은 낮지만 달러 기준 단가가 낮습니다. 다만 해외 직구 제품은 국내 A/S가 어렵고, 인증 표기(예: KC)를 확인하는 편이 안전합니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4mj2smv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Baseus 100W 보조배터리 현재 가격 보기 →</strong></a></p>
 
 ### 4. Ortizan 40W 방수 블루투스 스피커 — $32.53
 
-![Ortizan 40W 방수 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
-
 평점 96.8%, 주문 수 4,647건의 휴대용 스피커입니다. 판매 제목에 40W 출력, 30시간 재생, IP7 방수, 블루투스 5.3이 적혀 있습니다. 3만 원대 가격에 출력과 방수 표기를 원하는 야외·샤워용으로 매력적입니다. 다만 출력·재생 시간은 판매자 표기 기준이므로 실제 음질은 후기를 참고하고, 브랜드 음색을 원한다면 쿠팡의 보스 모델이 낫습니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3u8XAX7" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Ortizan 40W 스피커 현재 가격 보기 →</strong></a></p>
 
 ### 5. TINSOL HEPA 미니 공기청정기 — $19.39
 
-![TINSOL HEPA 필터 음이온 미니 공기청정기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S8a4907d9de814442b91d93cb433872a4h.jpg)
-
 평점 89.5%, 주문 수 463건의 미니 공기청정기입니다. 판매 제목에 HEPA 필터와 음이온 방식으로 냄새·먼지를 줄인다고 적혀 있습니다. 2만 원 이하 가격으로 책상·작은 방 보조용으로 쓸 만하지만, 33㎡급 거실 공기청정기를 대신하지는 못하고 평점이 90% 아래입니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3OxSA7L" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TINSOL 미니 공기청정기 현재 가격 보기 →</strong></a></p>
 
 ## 같은 돈을 어디에 먼저 쓸까 — 상황별 배분
 
@@ -175,14 +143,7 @@ W는 보조배터리가 한 번에 내보낼 수 있는 출력입니다. 165W �
 
 저음과 음량 숫자만 보면 40W 표기 제품이 유리해 보이지만, 출력은 판매자 표기 기준이고 음색·마감·방수 등급은 제품마다 다릅니다. 야외에서 크게 듣는 용도라면 Ortizan 40W, 브랜드 음색과 마감을 원한다면 보스 사운드링크 플렉스 2를 고르세요.
 
-## 관련 가이드
-
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 예산으로 넓힐 때의 우선순위를 다룹니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 같은 예산을 원룸 생활에 맞춰 배분하는 방법은 이 글에서 이어집니다.
-- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 27인치 QHD 모니터를 고를 때의 기준을 더 자세히 다룹니다.
-- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 스탠드형·서큘레이터·탁상형을 비교했습니다.
-- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 20000mAh·PD 출력을 고르는 법을 정리했습니다.
-## 최종 평가
+## 30만 원 예산 최종 판단표: 한 카테고리냐 두 카테고리냐
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -193,3 +154,11 @@ W는 보조배터리가 한 번에 내보낼 수 있는 출력입니다. 165W �
 | 삼성 블루스카이 3100 (199,000원) | 30만 원 안쪽에 33.1㎡ 공기청정기를 원한다 | 넓은 거실을 한 대로 맡기려 하거나 필터 교체 단가를 확인하지 않았다 |
 
 30만 원은 한 카테고리에 몰아 상위 사양을 얻거나, 두 카테고리에 나눠 생활 편의를 얻는 데 쓰는 예산입니다. 모니터·공기청정기처럼 체감이 큰 카테고리를 먼저 고르고, 선풍기·미니 가전·알리익스프레스 대안으로 남은 예산을 채우세요. 가격은 2026년 12월 20일 조회 기준이므로 결제 전 판매 페이지에서 최종 금액을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide)
+- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide)
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide)

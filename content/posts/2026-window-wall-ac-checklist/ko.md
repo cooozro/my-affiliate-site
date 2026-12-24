@@ -71,8 +71,6 @@ coverImageSourceUrl: >-
 
 ### 1. LG전자 16.5㎡ 휘센 오브제컬렉션 엣지 창문형 에어컨 방문설치 — 1,155,000원
 
-![LG 휘센 오브제컬렉션 엣지 창문형 에어컨 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/v8Tl3jqOQZOpJyqlvxGHPXFfBS-qJ_q_OpR81VdOkjNB8SMg-Pg8VwxfsteLiLsBHIVAjL-KVxiypdoADJhUTyWy3XxbeZUoTmCpMB8WZfdPkppzeq7Fns7Hf7lGyTcjd1zLKfZtuqXtdUWYcptOEwk9A6nduZKUToTxF6yRV-nZT7CLdHLHmzBTMdROyxK46n_r5wXZZqVLyRd7n8KZwqyVpH63VrUi12JSlukNPIsnj-weSnHbQcdVxxk_HHonwnO6xhyxCthXzfVISI3kTENAWQgmIVRkOn0a5un5P3f7p8QdWnr1X23iipRM6kEC3S7E6FceQMgtyxV9gU4i8bl8yJUvFN5te3oQYY5RXQlrfbggRyyFxrbVCydytSrrPEvh7HuBTFBDYy_cHfg25a12VA5DlLIF-iMERMJbE6KHx-TGOuxtjLCWunnbxfBiKpPrKyq85nH_kqoGcEeP48agcEI185Gnzfa4a7hF1LxSmn_m_mQ0tgl5EQDl79yLcZpSDzWk3nMlppUBfLwEETU=)
-
 판매 제목에 **LG전자, 16.5㎡, 휘센 오브제컬렉션 엣지, 창문형 에어컨, 방문설치**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 1,155,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** LG 브랜드의 방문설치 창문형으로, 16.5㎡ 적용 면적과 LG 서비스망을 표기합니다.
@@ -81,11 +79,7 @@ coverImageSourceUrl: >-
 
 **추천 시나리오:** LG 서비스·방문설치를 중시하고 16.5㎡ 이하 방에 창문형을 설치하려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzauBV3uu" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 휘센 창문형 에어컨 현재 가격 보기 →</strong></a></p>
-
 ### 2. 삼성전자 19.2㎡(5.8평) BESPOKE 무풍 윈도우핏 에어컨 AW06C7155TWAZ 방문설치 — 707,870원
-
-![삼성 BESPOKE 무풍 윈도우핏 에어컨 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw)
 
 판매 제목에 **삼성전자, 19.2㎡(5.8평), BESPOKE 무풍, 윈도우핏 에어컨, AW06C7155TWAZ, 방문설치**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 707,870원이고 로켓배송 표시가 있습니다.
 
@@ -94,8 +88,6 @@ coverImageSourceUrl: >-
 **한계:** 707,870원으로 70만 원대이고, 무풍 윈도우핏은 창호 구조·설치 조건에 따라 시공 가능 여부가 갈리므로 방문 상담이 필요합니다.
 
 **추천 시나리오:** 실외기 없이 19㎡ 안팎 방을 무풍 냉방으로 설치하려는 경우.
-
-<p><a href="https://link.coupang.com/a/jDzauHFPz2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 무풍 윈도우핏 현재 가격 보기 →</strong></a></p>
 
 ### 3. 쿠쿠 19.3㎡(5.86평) 인스퓨어 프리미엄 창문형 에어컨 슬림형 방문설치 — 560,000원
 
@@ -127,8 +119,6 @@ coverImageSourceUrl: >-
 
 ### 5. 캐리어 인버터 18.7㎡(6평형) 벽걸이형 에어컨 방문설치 — 408,380원
 
-![캐리어 인버터 6평 벽걸이 에어컨 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/0-KnqWdbtcxnMSqc01zb8RP4-7uYOrf6pXiH6tRyBlThTkZbCQK6p8HhQfUWX0o65s3DnuNsDyOFdrwSSPdfJFM9Gz4Fci_ilRXjZe8JgSB8PnJ-dVN7ACsG3ITI_gNIyaVUr43b1IOMtgjWbHqa4A34z1nYYDOLABU4kyUM_iab5TMQph75i1SEISCJ-pwJ8eEHP5hncxpIEFrtkUSCX85Zzjv1YQZEU5XB9xRUjva2lg_VIRHBPbhzkc1sIH9BaTuLGc-oxYBWEBvJCTT4l_RI7ex6AolxJTEHcle8J7HkkQPm47YPFp7YxVUjVo4sIYR6IhT-FzV9z-1YfO7r257Q9YUpOSEqaenHTJdzH9RvL_WOMsSS50Pbh7nnGrsTC0eoMDwLcUAFmr_F9HrX2HMh7wsuZIJnXoOJWqSTmuwNpKtYXi2zP-kop1DtyygkghMNIq2acbqtn9ulMMtZS7d8Tn8WnNM6d9YJ-h10A5YVqQGXIW3a3dw-bvGu9bg01a1PPBRcGcASENLekyjjpQVt)
-
 판매 제목에 **캐리어, 인버터, 18.7㎡(6평형), 벽걸이형 에어컨, 방문설치**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 408,380원이고 로켓배송 표시가 있습니다.
 
 **장점:** 18.7㎡(6평형) 인버터 벽걸이에 방문설치와 로켓배송을 표기해, 설치 포함 조건을 비교하기 좋습니다.
@@ -137,15 +127,11 @@ coverImageSourceUrl: >-
 
 **추천 시나리오:** 6평 방을 벽걸이 인버터로 방문설치하면서 로켓배송을 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzauXvzno" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 캐리어 6평 벽걸이 에어컨 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 창문 키트·배기 부품 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 완제품 창문형 에어컨보다 **이동식 에어컨용 창문 키트, 창 씰, 배기 덕트**가 저렴하게 있습니다. 아래 4종은 달러 표시 가격이며, 국내 창틀·배기구 규격과 호환되는지 주문 전에 확인하세요.
 
 ### 1. Portable Window Kit Slide Plate (조절식 창문 어댑터·배기 호스 연결구) — $18.73
-
-![Portable Window Kit Slide Plate (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sf38d4d3ecdbe40e8a6cea19f7c0d45ee5.jpg)
 
 판매 제목에 **Newest Portable Window Kit Slide Plate Adjustable Adaptor Wind Shield Exhaust Hose Tube Connector Air Conditioner Accessories**라고 적힌 리스팅입니다. 표시 정가 $39.03에서 52% 할인된 $18.73으로 조회됐고, 최근 주문 수 1,699건, 평점 98.0%입니다.
 
@@ -155,11 +141,7 @@ coverImageSourceUrl: >-
 
 **추천 시나리오:** 이동식 에어컨을 창문에 연결해 배기할 때 저렴한 창문 키트가 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3wJF79L" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 창문 키트 현재 가격 보기 →</strong></a></p>
-
 ### 2. AirLock 창문 씰 (이동식 에어컨용 400cm, 지퍼·접착식) — $8.57
-
-![AirLock 창문 씰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/H1046ced27075460cb162456b90f8e9b82.jpg)
 
 판매 제목에 **Promotion! AirLock Window Seal for Portable Air Conditioner, 400 Cm Flexible Cloth Sealing Plate Window Seal with Zip and Adhesive**라고 적힌 리스팅입니다. 표시 가격 $8.57(할인 0%, 최근 주문 수 901건, 평점 75.0%)로 조회됐습니다.
 
@@ -169,11 +151,7 @@ coverImageSourceUrl: >-
 
 **추천 시나리오:** 이동식 에어컨과 함께 창문 틈을 임시로 막는 저가 보조 용품.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3vyt5Pr" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 AirLock 창문 씰 현재 가격 보기 →</strong></a></p>
-
 ### 3. 2/3PCS Portable AC Window Kit Slide Plate (조절식 창문 키트) — $19.61
-
-![2/3PCS Portable AC Window Kit Slide Plate (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6584d9cbaea846edac43cffa6f637f0al.jpg)
 
 판매 제목에 **2/3PCS Portable Air Conditioner Window Kit Slide Plate Adjustable Adaptor Wind Shield Exhaust Hose Tube Connector Accessories**라고 적힌 리스팅입니다. 표시 정가 $58.74에서 66% 할인된 $19.61로 조회됐고, 최근 주문 수 1,635건, 평점 92.5%입니다.
 
@@ -183,11 +161,7 @@ coverImageSourceUrl: >-
 
 **추천 시나리오:** 이동식 에어컨용 창문 키트를 여분까지 준비하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2JsXijx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 2/3PCS 창문 키트 현재 가격 보기 →</strong></a></p>
-
 ### 4. 15CM Flat Mouth Joint Exhaust Duct (이동식 에어컨용 평구 배기 덕트) — $38.14
-
-![15CM Flat Mouth Joint Exhaust Duct (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S30a9ca461bd14c30bac80e8df2e63bd2b.jpg)
 
 판매 제목에 **15CM Flat Mouth Joint Exhaust Duct Portable Mobile Air Conditioner Window Duct Pipe Hose Interface Connector Flat Nozzle**이라고 적힌 리스팅입니다. 표시 정가 $81.15에서 53% 할인된 $38.14로 조회됐고, 최근 주문 수 2,793건, 평점 93.8%입니다.
 
@@ -196,8 +170,6 @@ coverImageSourceUrl: >-
 **한계:** 15cm 규격이 본체 배기구와 맞는지, 길이·재질·열 내구성을 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 이동식 에어컨 배기 호스를 연장하거나 창문 평구 연결구가 필요할 때.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4VzFoXx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 15CM 배기 덕트 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -221,14 +193,7 @@ coverImageSourceUrl: >-
 
 창문 키트·배기 덕트는 배기구 지름과 창틀 규격이 맞아야 합니다. 15cm 평구 덕트($38.14)나 조절식 창문 키트($18.73)는 이동식 에어컨용으로 많이 쓰이지만, 국내 미닫이창·창문형 에어컨 본체와 호환되는지 판매 페이지의 치수를 확인하고 여유 있게 주문하세요.
 
-## 관련 가이드
-
-- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 창문형 에어컨·제습기·선풍기 조합입니다.
-- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 여름철 냉방과 함께 쓰는 공기청정기입니다.
-- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — 냉방과 함께 쓰는 제습기 상세 비교입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 습한 여름철 냉방 효율을 돕는 제습기입니다.
-- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 에어컨과 함께 겨울 건조를 관리하는 기준입니다.
-## 최종 평가
+## 창문형 vs 벽걸이 최종 판단표: 체크리스트를 한 표로
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -239,4 +204,12 @@ coverImageSourceUrl: >-
 | 캐리어 인버터 벽걸이 6평 (408,380원) | 로켓배송·방문설치로 6평 벽걸이를 원한다 | 기본설치 포함 범위·추가 비용을 확인하지 않았다 |
 | 알리 창문 키트 ($18.73) | 이동식 에어컨 배기용 저가 창문 키트가 필요하다 | 국내 창틀·배기구 호환을 확인하지 않았다 |
 
-창문형 vs 벽걸이 결정은 **면적 계산 → 창틀·실외기 조건 → 설치비 → 전기·소음** 순서로 확인하면 실패가 적습니다. 수도권 자가·아파트에서 실외기 자리가 있으면 **LG 벽걸이 6평(305,000원)·캐리어 벽걸이 6평(408,380원)**, 실외기 없이 원룸·오피스텔에 설치하려면 **쿠쿠 인스퓨어 창문형 19.3㎡(560,000원)·삼성 무풍 윈도우핏 19.2㎡(707,870원)·LG 휘센 창문형 16.5㎡(1,155,000원)** 순으로 비교해 보세요. 창문 키트·배기 부품은 알리익스프레스에서 $8.57약 $38.14로 보조할 수 있습니다.
+창문형 vs 벽걸이 결정은 **면적 계산 → 창틀·실외기 조건 → 설치비 → 전기·소음** 순서로 확인하면 실패가 적습니다. 수도권 자가·아파트에서 실외기 자리가 있으면 **LG 벽걸이 6평(305,000원)·캐리어 벽걸이 6평(408,380원)**, 실외기 없이 원룸·오피스텔에 설치하려면 **쿠쿠 인스퓨어 창문형 19.3㎡(560,000원)·삼성 무풍 윈도우핏 19.2㎡(707,870원)·LG 휘센 창문형 16.5㎡(1,155,000원)** 순으로 비교해 보세요. 창문 키트·배기 부품은 알리익스프레스에서 약 $8.57~$38.14로 보조할 수 있습니다.
+
+**함께 읽으면 좋은 글**
+
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide)
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head)
+- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review)
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide)
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)

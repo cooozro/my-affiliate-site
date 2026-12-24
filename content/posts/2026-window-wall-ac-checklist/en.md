@@ -44,7 +44,7 @@ The seven steps below are the order to check before choosing between a window an
 
 ![LG inverter wall-mounted air conditioner official product photo — window vs wall AC checklist detail](/images/posts/2026-window-wall-ac-checklist/wall-mounted-air-conditioner-detail-1.jpg)
 
-## The seven-step pre-purchase checklist
+## Seven checks to run before choosing window or wall
 
 1. **Calculate the room area (m²) and cooling capacity first.**
    **Why it matters:** an undersized unit never cools the room, runs at high output constantly and raises power bills and noise. Compare the coverage in the listing (LG window 16.5 m², Samsung Window-fit 19.2 m², Cuckoo 19.3 m², wall 6-pyeong 18.7 m²) with the real floor area. This comes first of the seven steps.
@@ -76,8 +76,6 @@ The seven steps below are the order to check before choosing between a window an
 
 ### 1. LG 16.5 m² Whisen Objet Collection Edge window air conditioner with visit install — ₩1,155,000
 
-![LG Whisen Objet Collection Edge window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/v8Tl3jqOQZOpJyqlvxGHPXFfBS-qJ_q_OpR81VdOkjNB8SMg-Pg8VwxfsteLiLsBHIVAjL-KVxiypdoADJhUTyWy3XxbeZUoTmCpMB8WZfdPkppzeq7Fns7Hf7lGyTcjd1zLKfZtuqXtdUWYcptOEwk9A6nduZKUToTxF6yRV-nZT7CLdHLHmzBTMdROyxK46n_r5wXZZqVLyRd7n8KZwqyVpH63VrUi12JSlukNPIsnj-weSnHbQcdVxxk_HHonwnO6xhyxCthXzfVISI3kTENAWQgmIVRkOn0a5un5P3f7p8QdWnr1X23iipRM6kEC3S7E6FceQMgtyxV9gU4i8bl8yJUvFN5te3oQYY5RXQlrfbggRyyFxrbVCydytSrrPEvh7HuBTFBDYy_cHfg25a12VA5DlLIF-iMERMJbE6KHx-TGOuxtjLCWunnbxfBiKpPrKyq85nH_kqoGcEeP48agcEI185Gnzfa4a7hF1LxSmn_m_mQ0tgl5EQDl79yLcZpSDzWk3nMlppUBfLwEETU=)
-
 The listing reads **LG, 16.5 m², Whisen Objet Collection Edge, window air conditioner, visit install**. The price checked on 20 December 2026 is ₩1,155,000 with Rocket Delivery.
 
 **Strengths:** an LG-brand window unit with visit installation, a stated 16.5 m² coverage and LG service.
@@ -86,11 +84,7 @@ The listing reads **LG, 16.5 m², Whisen Objet Collection Edge, window air condi
 
 **Best scenario:** a room up to 16.5 m² where LG service and visit installation matter.
 
-<p><a href="https://link.coupang.com/a/jDzauBV3uu" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the LG Whisen window AC on Coupang →</strong></a></p>
-
 ### 2. Samsung 19.2 m² (5.8-pyeong) BESPOKE Wind-Free Window-fit air conditioner AW06C7155TWAZ with visit install — ₩707,870
-
-![Samsung BESPOKE Wind-Free Window-fit air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/kM1NXtAKbJR9w9OgkFhIEJnjnWx5X0Noh1VH9yBG3cZANyspXKBcBZqI8D0NH598a_tmPkhceWdXmLs1_f1FM1cB59joEOX4lcA5uw5gDps5igQuZl_5sw5v6-D6z1Fv8nG-iDzTbF-snPb4xVnX5UTHnhESCLLfGc3YwBL2ggCO23_0B5GGf49qIvrwKbdwESzfYoCO6aKjctPaszX_hkwvGGQwmiVfWiUgfZwuDs0vSsor-NbYrTFkLk_ClKYO6NfFxCU7-Ejzr8j9LpCA-uS0XhWesMfqXZrSYG611IAJvsdCtq5M-5g5tNdwpJllQLi3hV9OCArYo39jZU_f9h4zDDvvnpHCSBrABqkf9_UmLHIM2aXPVULb7_viMH4YKF7ytxkVgIF3LA17_veIsMoUNwj8lbQtGrLxDe1P0fDCmCA-joOvY2nHqDSVCoRruXbuDQzNS4AA2EPrtuWQeg98FdE1RiTrt5lKboCdiekIWNbYZXZxbGPHXgCb0jnfWi_6BFbL4N2OQ5ZPh8a6uRzw)
 
 The listing reads **Samsung, 19.2 m² (5.8 pyeong), BESPOKE Wind-Free, Window-fit air conditioner, AW06C7155TWAZ, visit install**. The price checked on 20 December 2026 is ₩707,870 with Rocket Delivery.
 
@@ -100,15 +94,13 @@ The listing reads **Samsung, 19.2 m² (5.8 pyeong), BESPOKE Wind-Free, Window-fi
 
 **Best scenario:** cooling a room around 19 m² without an outdoor unit using Wind-Free airflow.
 
-<p><a href="https://link.coupang.com/a/jDzauHFPz2" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung Wind-Free Window-fit on Coupang →</strong></a></p>
-
 ### 3. Cuckoo 19.3 m² (5.86-pyeong) Inspure Premium slim window air conditioner with visit install — ₩560,000
 
 ![Cuckoo Inspure Premium slim window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/TMY5w_Ow5Wn1cXS-TEgMznADVDzIdL7KakT9DZr1fPacroPRwuUjZ9mM5pAum7cooooNTpskLbS_PqaBva19cRSNCiYXFuYgAdSeDuKepBf68-BTZXkIp5gils9JO1D2oT4U_ZPbGha1wUXyqYY6H0jsf6m7qp_GQcKixxDkHHamB3sbEp92xtxtXfL46swFvEmjGtNDb4LvI7c4cMI77_U4v783bMmboliEbp3rGcYJ755-cEkUlbcu7kxmaoH-nAmV36q7YRn7pxNU97vRHCw8yCawFFQ1i49O8GX-UzkSnCYvH5yLcDGTxMzDyeiETHWYGiHsldhUhiBy4XOHUcbpIME4qnbTYT_g2VHOG6Yj6xw7uPLcS3IqdDQXrbMo6EQLzOx0BOAg8fhpJ89P3Pk307krbXSTpWmyf_ufx7l4cyue31r6_byWPrW9wFtA9sHAZQe7QpGzwc6s_GcitGG8S2bb1a2ZF27KgGsU4KR9Z4JVbYfQA49rov-ot0vu3caGjnQsi11pB-uG8z5bwOsGdg==)
 
 The listing reads **Cuckoo, 19.3 m² (5.86 pyeong), Inspure, Premium, window air conditioner, slim, visit install**. The price checked on 20 December 2026 is ₩560,000 with Rocket Delivery.
 
-**Strengths:** 19.3 m² coverage, slim window type and visit installation at the lowest price among the three window units (₩560,000).
+**Strengths:** 19.3 m² coverage, slim window type and visit installation the cheapest of the three window units (₩560,000).
 
 **Limits:** still needs window-frame width and type checks; check noise, efficiency grade and what installation includes.
 
@@ -122,7 +114,7 @@ The listing reads **Cuckoo, 19.3 m² (5.86 pyeong), Inspure, Premium, window air
 
 The listing reads **LG, inverter, latest, wall air conditioner, home, 6-pyeong, fast install, Seoul-area install, SQ06EZ1WBS, standard piping**. The price checked on 20 December 2026 is ₩305,000.
 
-**Strengths:** the lowest price in this comparison (₩305,000), LG inverter, 6-pyeong and fast Seoul-area installation listed.
+**Strengths:** the cheapest unit in this comparison (₩305,000), with LG inverter, 6-pyeong and fast Seoul-area installation listed.
 
 **Limits:** no Rocket Delivery badge, Seoul-area condition, and outdoor unit, piping and basic install must be checked or extra costs appear.
 
@@ -132,8 +124,6 @@ The listing reads **LG, inverter, latest, wall air conditioner, home, 6-pyeong, 
 
 ### 5. Carries inverter 18.7 m² (6-pyeong) wall air conditioner with visit install — ₩408,380
 
-![Carries inverter 6-pyeong wall air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0-KnqWdbtcxnMSqc01zb8RP4-7uYOrf6pXiH6tRyBlThTkZbCQK6p8HhQfUWX0o65s3DnuNsDyOFdrwSSPdfJFM9Gz4Fci_ilRXjZe8JgSB8PnJ-dVN7ACsG3ITI_gNIyaVUr43b1IOMtgjWbHqa4A34z1nYYDOLABU4kyUM_iab5TMQph75i1SEISCJ-pwJ8eEHP5hncxpIEFrtkUSCX85Zzjv1YQZEU5XB9xRUjva2lg_VIRHBPbhzkc1sIH9BaTuLGc-oxYBWEBvJCTT4l_RI7ex6AolxJTEHcle8J7HkkQPm47YPFp7YxVUjVo4sIYR6IhT-FzV9z-1YfO7r257Q9YUpOSEqaenHTJdzH9RvL_WOMsSS50Pbh7nnGrsTC0eoMDwLcUAFmr_F9HrX2HMh7wsuZIJnXoOJWqSTmuwNpKtYXi2zP-kop1DtyygkghMNIq2acbqtn9ulMMtZS7d8Tn8WnNM6d9YJ-h10A5YVqQGXIW3a3dw-bvGu9bg01a1PPBRcGcASENLekyjjpQVt)
-
 The listing reads **Carries, inverter, 18.7 m² (6-pyeong), wall air conditioner, visit install**. The price checked on 20 December 2026 is ₩408,380 with Rocket Delivery.
 
 **Strengths:** an 18.7 m² (6-pyeong) inverter wall unit with visit installation and Rocket Delivery.
@@ -142,15 +132,11 @@ The listing reads **Carries, inverter, 18.7 m² (6-pyeong), wall air conditioner
 
 **Best scenario:** a 6-pyeong room wanting a wall inverter with visit install and Rocket Delivery.
 
-<p><a href="https://link.coupang.com/a/jDzauXvzno" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Carries 6-pyeong wall AC on Coupang →</strong></a></p>
-
 ## Four window kits and exhaust parts on AliExpress (checked 20 December 2026)
 
 AliExpress has mostly **portable-AC window kits, seals and exhaust ducts** rather than complete window air conditioners. Prices are in dollars; check compatibility with Korean window frames and exhaust-port diameters before ordering.
 
 ### 1. Portable Window Kit Slide Plate (adjustable window adapter and hose connector) — $18.73
-
-![Portable Window Kit Slide Plate (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf38d4d3ecdbe40e8a6cea19f7c0d45ee5.jpg)
 
 The listing reads **Newest Portable Window Kit Slide Plate Adjustable Adaptor Wind Shield Exhaust Hose Tube Connector Air Conditioner Accessories**. It was 52% off the $39.03 list at $18.73, with 1,699 recent orders and a 98.0% rating.
 
@@ -160,11 +146,7 @@ The listing reads **Newest Portable Window Kit Slide Plate Adjustable Adaptor Wi
 
 **Best scenario:** a cheap window kit for exhausting a portable air conditioner.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3wJF79L" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the window kit on AliExpress →</strong></a></p>
-
 ### 2. AirLock window seal (portable AC, 400cm, zip and adhesive) — $8.57
-
-![AirLock window seal (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/H1046ced27075460cb162456b90f8e9b82.jpg)
 
 The listing reads **Promotion! AirLock Window Seal for Portable Air Conditioner, 400 Cm Flexible Cloth Sealing Plate Window Seal with Zip and Adhesive**. It was $8.57 (0% off, 901 recent orders, 75.0% rating).
 
@@ -174,11 +156,7 @@ The listing reads **Promotion! AirLock Window Seal for Portable Air Conditioner,
 
 **Best scenario:** a low-cost temporary seal around a portable AC hose.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3vyt5Pr" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the AirLock window seal on AliExpress →</strong></a></p>
-
 ### 3. 2/3PCS Portable AC Window Kit Slide Plate (adjustable) — $19.61
-
-![2/3PCS Portable AC Window Kit Slide Plate (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6584d9cbaea846edac43cffa6f637f0al.jpg)
 
 The listing reads **2/3PCS Portable Air Conditioner Window Kit Slide Plate Adjustable Adaptor Wind Shield Exhaust Hose Tube Connector Accessories**. It was 66% off the $58.74 list at $19.61, with 1,635 recent orders and a 92.5% rating.
 
@@ -188,11 +166,7 @@ The listing reads **2/3PCS Portable Air Conditioner Window Kit Slide Plate Adjus
 
 **Best scenario:** a portable AC window kit with spares.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2JsXijx" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 2/3PCS window kit on AliExpress →</strong></a></p>
-
 ### 4. 15CM Flat Mouth Joint Exhaust Duct (portable AC exhaust duct) — $38.14
-
-![15CM Flat Mouth Joint Exhaust Duct (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S30a9ca461bd14c30bac80e8df2e63bd2b.jpg)
 
 The listing reads **15CM Flat Mouth Joint Exhaust Duct Portable Mobile Air Conditioner Window Duct Pipe Hose Interface Connector Flat Nozzle**. It was 53% off the $81.15 list at $38.14, with 2,793 recent orders and a 93.8% rating.
 
@@ -201,8 +175,6 @@ The listing reads **15CM Flat Mouth Joint Exhaust Duct Portable Mobile Air Condi
 **Limits:** check whether the 15cm spec fits your unit's port, and length, material and heat resistance.
 
 **Best scenario:** extending a portable AC hose or adding a flat window connector.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4VzFoXx" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 15CM exhaust duct on AliExpress →</strong></a></p>
 
 ## FAQ
 
@@ -226,14 +198,7 @@ It varies. The LG wall unit (₩305,000) lists "Seoul-area install" and the Carr
 
 Window kits and ducts need matching hose diameter and frame size. The 15cm flat-mouth duct ($38.14) and adjustable window kit ($18.73) are widely used with portable ACs, but check the dimensions on the listing against Korean sliding windows and your unit's port.
 
-## Related guides
-
-- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — a window AC, dehumidifier and fan stack.
-- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — a purifier to use alongside summer cooling.
-- [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — a detailed dehumidifier comparison to pair with cooling.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — a dehumidifier that helps cooling in humid summer air.
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — winter dryness care alongside cooling.
-## Final verdict
+## Window vs wall AC final call: the checklist in one table
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
@@ -245,3 +210,11 @@ Window kits and ducts need matching hose diameter and frame size. The 15cm flat-
 | AliExpress window kit ($18.73) | A cheap window kit for a portable AC exhaust | Korean frame and port compatibility are unchecked |
 
 Choose by **area → window or outdoor-unit space → installation cost → power and noise**. With outdoor-unit space in a Seoul-area home, compare **LG wall 6-pyeong (₩305,000) and Carries wall 6-pyeong (₩408,380)**; without an outdoor unit in a studio, compare **Cuckoo Inspure 19.3 m² (₩560,000), Samsung Wind-Free Window-fit 19.2 m² (₩707,870) and LG Whisen 16.5 m² (₩1,155,000)**. Window kits and exhaust parts on AliExpress ($8.57–$38.14) cover the extras.
+
+**Further reading**
+
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide)
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head)
+- [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review)
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)
