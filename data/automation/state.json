@@ -1093,29 +1093,21 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-23T22:38:53.529Z",
-    "issueCount": 3,
+    "at": "2026-12-24T00:44:39.192Z",
+    "issueCount": 2,
     "issues": [
       {
-        "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (11min past slot, KST 2026-12-24)",
-        "severity": "error"
-      },
-      {
-        "code": "draft-integrity-issues",
-        "message": "2 draft(s) have publish gate issues",
-        "severity": "warning"
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 3/6",
+        "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1467min",
+        "message": "Cursor replenish pending 1593min",
         "severity": "warning"
       }
     ],
-    "repairs": [
-      "marked-slot-catch-up",
-      "uniquified-stale-slug-hint:2026-under-300-cross-category-head-to-head-guide→2026-under-300-cross-category-head-to-head-guide-20261224"
-    ]
+    "repairs": []
   },
   "lastPublishSkipReason": {
     "at": "2026-12-22T05:14:07.128Z",
