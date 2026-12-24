@@ -1198,13 +1198,18 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T06:50:18.766Z",
-    "issueCount": 3,
+    "at": "2026-12-24T08:22:17.970Z",
+    "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (182min past slot, KST 2026-12-24)",
+        "message": "Publish ready but no post went live (14min past slot, KST 2026-12-24)",
         "severity": "error"
+      },
+      {
+        "code": "draft-integrity-issues",
+        "message": "1 draft(s) have publish gate issues",
+        "severity": "warning"
       },
       {
         "code": "low-draft-buffer",
@@ -1213,7 +1218,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1958min",
+        "message": "Cursor replenish pending 2050min",
         "severity": "warning"
       }
     ],
@@ -1222,15 +1227,17 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-24T03:57:52.691Z",
-    "reason": "daily-quota",
-    "triedSlugs": [],
+    "at": "2026-12-24T08:22:26.908Z",
+    "reason": "integrity-gate",
+    "triedSlugs": [
+      "2026-television-model-deep-dive"
+    ],
     "deferredSkipped": 0,
-    "integritySkipped": 0,
+    "integritySkipped": 1,
     "geminiSkipped": 0,
     "diversitySkipped": 0,
     "quotaSkipped": 1,
-    "publishableCount": 1,
+    "publishableCount": 2,
     "publishEligibleCount": 1
   }
 }
