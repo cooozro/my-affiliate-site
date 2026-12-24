@@ -17,10 +17,10 @@ Treat this as a **required-block checklist**. Paraphrase headings and rotate ord
 5. Comparison table
 6. Product sections (named models)
 7. Scenario / skip-risk matrix
-8. **FAQ** / **자주 묻는 질문** — ≥3 `###` Q&A pairs (buying-specific; not template filler)
-9. **Related guides** / **관련 가이드**
+8. **FAQ** / **자주 묻는 질문** — the one fixed heading; ≥3 `###` Q&A pairs (buying-specific; not template filler)
+9. Links to related guides, heading specific to this category
 10. Pre-purchase checks (numbered list, ≥3 items)
-11. **Final Verdict** / **최종 평가** — Who should buy / Who should skip
+11. A closing buy/skip summary, heading phrased for this category and moment
 
 ## AdSense depth (mandatory)
 
@@ -34,12 +34,12 @@ Treat this as a **required-block checklist**. Paraphrase headings and rotate ord
 
 After Strengths / Weaknesses: `**Analysis takeaway:**` / `**분석 요약:**`
 
-## Related guides
+## Related-guide links
 
 Do **not** add the publication tagline in markdown — `article-layout.tsx` injects it automatically.
 
-## Final Verdict
+## Closing summary
 
 Two-column tables: Model | Buy if / Skip if.
 
-Korean: `## 최종 평가`, `### 이런 분께 추천`, `### 이런 분은 패스`
+Paraphrase these headings per article (name the category or reader situation); only the FAQ heading stays fixed.
