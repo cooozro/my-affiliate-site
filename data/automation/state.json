@@ -1,5 +1,5 @@
 {
-  "topicIndex": 1,
+  "topicIndex": 18,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -20,7 +20,8 @@
     "electric-blankets",
     "laptops",
     "smart-home-cameras",
-    "television"
+    "television",
+    "dishwashers"
   ],
   "lastPublishAt": "2026-12-24T06:50:22.993Z",
   "nextPublishAt": "2026-12-24T08:07:42.867Z",
@@ -646,11 +647,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "massage-guns",
-      "cluster": "wellness",
-      "at": "2026-12-20T10:12:19.154Z"
-    },
-    {
       "id": "bedding-vacuums",
       "cluster": "home-cleaning",
       "at": "2026-12-20T12:22:39.839Z"
@@ -806,6 +802,12 @@
       "id": "smart-home-cameras",
       "cluster": "smart-home",
       "at": "2026-12-24T06:50:23.005Z"
+    },
+    {
+      "id": "dishwashers",
+      "category": "kitchen",
+      "taxonomyGroup": "주방가전/소형주방",
+      "at": "2026-12-24T06:54:54.201Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1169,6 +1171,17 @@
       "fallbackReason": null,
       "keyword": null,
       "at": "2026-12-24T04:01:14.226Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "television",
+      "toneVariant": "data-driven",
+      "slug": "2026-television-model-deep-dive",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": null,
+      "at": "2026-12-24T06:54:54.135Z"
     }
   ],
   "modelPickHistory": [

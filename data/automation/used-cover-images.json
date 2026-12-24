@@ -3294,6 +3294,23 @@
       "contentHash": "c4e0310b0302811b817c65897387cb916c749cd7e3360be6f9b8ff24a7de443b",
       "provider": "pexels",
       "registeredAt": "2026-12-24T04:00:38.448Z"
+    },
+    {
+      "slug": "2026-television-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T06:53:29.286Z"
+    },
+    {
+      "slug": "2026-television-model-deep-dive",
+      "url": "https://images.pexels.com/photos/9807277/pexels-photo-9807277.jpeg",
+      "assetKey": "pexels:9807277",
+      "hash": "f64c43ed93464bc2b59cd188a3d354a2d0e4ad854ff638be57092d5960d852ce",
+      "contentHash": "f64c43ed93464bc2b59cd188a3d354a2d0e4ad854ff638be57092d5960d852ce",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T06:53:47.382Z"
     }
   ]
 }
