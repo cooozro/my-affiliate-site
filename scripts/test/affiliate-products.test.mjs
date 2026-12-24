@@ -527,4 +527,213 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.equal(again.status, "already_present");
 }
 
+// ── 11. EN washing-machines / refrigerators off-intent guard (live 2026-12-25) ──
+{
+  // Products the 2026-12-25 publish-slot run (51684491605, commit 2773910f)
+  // re-injected into the two EN deep-dives after PR #28 had removed the same
+  // mismatch, plus the neighbouring junk the bare EN queries return.
+  const WASH_PRODUCTS = [
+    { name: "For Detergent Drawer Box for Midea for LittleSwan, Washing Machine Laundry Soap Liquid Dispenser Tray" },
+    { name: "Replacement Drain Pump Motor PX-2-35 for LittleSwan, Midea, TCL, Galanz, Haier Washing Machine" },
+    { name: "Waterproof Washing Machine Cover Front Load Dust Cover Sun Protection" },
+    { name: "Washing Machine Cleaner Tablets 12 Pcs Descaler Drum Cleaning" },
+    { name: "Mini Foldable Washing Machine Ultrasonic Turbine USB Portable Bucket Washer" },
+    { name: "Washing Machine Anti Vibration Pad Shock Absorber Feet 4 Pcs" },
+    { name: "Fully Automatic Washing Machine 10kg Front Load Drum Washer for Home" },
+    { name: "12KG Fully Automatic Washing Machine Household Large Capacity Front Load" },
+  ];
+  const washPicked = selectRelevantProducts(WASH_PRODUCTS, "fully automatic washing machine", {
+    blockedTerms: topicBlockedTerms("washing-machines"),
+  });
+  assert.deepEqual(
+    washPicked.map((p) => p.name),
+    [WASH_PRODUCTS[6].name, WASH_PRODUCTS[7].name],
+    "washing-machines: only full-size main washers survive; parts, detergent drawers, covers and mini gadgets are blocked",
+  );
+
+  // Model mode (Samsung Bespoke AI Grande WF80H21BDW): a part title that names
+  // the model code and Samsung is rejected by the guard, the real unit passes.
+  const washModelOpts = {
+    modelMode: true,
+    brandTokens: ["samsung", "삼성", "삼성전자"],
+    modelTokens: ["bespoke", "ai", "grande", "wf80h21bdw"],
+    codeTokens: ["wf80h21bdw"],
+    categoryTerms: ["washing machine", "drum washing machine", "fully automatic washing machine"],
+  };
+  const washModelProducts = [
+    { name: "Drain Pump Motor for Samsung Washing Machine WF80H21BDW Replacement" },
+    { name: "Samsung Bespoke AI Grande WF80H21BDW Washing Machine Dust Cover" },
+    { name: "Samsung 21kg Bespoke AI Grande WF80H21BDW Front Load Washing Machine" },
+  ];
+  assert.equal(
+    selectRelevantProducts(washModelProducts, "Samsung fully automatic washing machine", washModelOpts).length,
+    3,
+    "precondition: without the guard the model-code part titles would pass",
+  );
+  const washModelPicked = selectRelevantProducts(washModelProducts, "Samsung fully automatic washing machine", {
+    ...washModelOpts,
+    blockedTerms: topicBlockedTerms("washing-machines"),
+  });
+  assert.deepEqual(
+    washModelPicked.map((p) => p.name),
+    [washModelProducts[2].name],
+    "washing-machines model mode: brand+model-code parts are blocked, the main unit stays",
+  );
+
+  const FRIDGE_PRODUCTS = [
+    { name: "Refrigerator Peptide Box with 12/15 Compartments for Insulin Glp1 Vial Storage, with Removable Foam Padding" },
+    { name: "In Stock 100% Genuine Pokemon Card Props PTCG Collect 151 Travel Card Set Cards Refrigerator Magnet Gem Pack Custom Gifts Toys" },
+    { name: "Refrigerator Organizer Bins Stackable Clear Storage Box for Fridge" },
+    { name: "Mini Fridge 4L Portable Car Refrigerator Skincare Cosmetic Cooler" },
+    { name: "Refrigerator Thermometer Digital Fridge Freezer Temperature Gauge" },
+    { name: "Refrigerator Door Seal Gasket Replacement Strip" },
+    { name: "French Door Refrigerator 500L Four Door Inverter Compressor Stainless Steel" },
+    { name: "Samsung 4-Door French Door Refrigerator 900L Family Hub Energy Grade 1" },
+  ];
+  const fridgePicked = selectRelevantProducts(FRIDGE_PRODUCTS, "french door refrigerator", {
+    blockedTerms: topicBlockedTerms("refrigerators"),
+  });
+  assert.deepEqual(
+    fridgePicked.map((p) => p.name),
+    [FRIDGE_PRODUCTS[6].name, FRIDGE_PRODUCTS[7].name],
+    "refrigerators: only main French-door refrigerators survive; peptide box, Pokemon magnet, organizers and mini fridges are blocked",
+  );
+
+  // Brief-required EN category phrases (bare "washing machine" / "refrigerator"
+  // are what produced the 2026-12-25 mismatches).
+  const washQ = buildAffiliateQueries({ title: "x", topicId: "washing-machines", tags: [] }, "en");
+  assert.deepEqual(washQ.primary, ["fully automatic washing machine"]);
+  const fridgeQ = buildAffiliateQueries({ title: "x", topicId: "refrigerators", tags: [] }, "en");
+  assert.deepEqual(fridgeQ.primary, ["french door refrigerator"]);
+  const modelWashQ = buildAffiliateQueries(
+    { modelPickBrand: "Samsung", modelPickName: "Bespoke AI Grande WF80H21BDW", topicId: "washing-machines", title: "x", tags: [] },
+    "en",
+  );
+  assert.deepEqual(modelWashQ.fallback, ["fully automatic washing machine"]);
+  const modelFridgeQ = buildAffiliateQueries(
+    { modelPickBrand: "Samsung", modelPickName: "Bespoke 4-Door RF29BB8600", topicId: "refrigerators", title: "x", tags: [] },
+    "en",
+  );
+  assert.deepEqual(modelFridgeQ.fallback, ["french door refrigerator"]);
+}
+
+// ── 12. No relevant EN main unit → untouched EN + publish gate blocks (safe defer) ──
+{
+  // Replays the 2026-12-25 state after removing the mismatched Where to buy
+  // sections: KO already carries Coupang links, EN is empty, and AliExpress only
+  // answers with the two junk listings. The draft must stay without an EN
+  // Where to buy block, and the publish-phase gate must refuse the EN edition
+  // (publish-draft.mjs: integrity gate → next draft / skipped with integrity-gate).
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-washing-"));
+  const slug = "2026-washing-machines-model-deep-dive";
+  const dir = path.join(root, "content", "posts", slug);
+  fs.mkdirSync(dir, { recursive: true });
+  const disclosureEn =
+    "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often.";
+  const en = [
+    "---",
+    "title: 'Samsung Bespoke AI Grande WF80H21BDW: 21 kg Front-Load Noise, Smart Cycles, and Winter Laundry Math'",
+    "description: 'Samsung WF80H21BDW 21 kg drum washer specs checked 24 December 2026.'",
+    "contentProfile: model-deep-dive",
+    "topicId: washing-machines",
+    "modelPickBrand: Samsung",
+    "modelPickName: Bespoke AI Grande WF80H21BDW",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    disclosureEn,
+    "",
+    "## Why the WF80H21BDW matters",
+    "",
+    "Body text.",
+    "",
+    "## FAQ",
+    "",
+    "### Is it a drum washer?",
+    "",
+    "Yes.",
+    "",
+  ].join("\n");
+  const ko = [
+    "---",
+    "title: '삼성 비스포크 AI 그란데 WF80H21BDW: 21kg 드럼 세탁기'",
+    "description: '삼성 WF80H21BDW 21kg 드럼 세탁기 스펙 정리.'",
+    "contentProfile: model-deep-dive",
+    "topicId: washing-machines",
+    "modelPickBrand: Samsung",
+    "modelPickName: Bespoke AI Grande WF80H21BDW",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴 링크가 포함되어 있으며 수수료를 받을 수 있습니다.",
+    "",
+    "## 구매 정보: Samsung Bespoke AI Grande WF80H21BDW",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+    "",
+    "## 자주 묻는 질문",
+    "",
+    "### 드럼 세탁기인가요?",
+    "",
+    "네.",
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+  fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+  const aliRow = (id, title) => ({
+    product_id: id,
+    product_title: title,
+    promotion_link: `https://s.click.aliexpress.com/e/_junk-${id}`,
+    product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/junk-${id}.jpg`,
+    target_sale_price: "15.02",
+    target_sale_price_currency: "USD",
+  });
+  const JUNK = [
+    aliRow("1", "For Detergent Drawer Box for Midea for LittleSwan, Washing Machine Laundry Soap Liquid Dispenser Tray"),
+    aliRow("2", "Replacement Drain Pump Motor PX-2-35 for LittleSwan, Midea, TCL, Galanz, Haier Washing Machine"),
+  ];
+  const seenQueries = [];
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    if (u.includes("api-gateway.coupang.com")) {
+      return jsonResponse({ rCode: "0", data: { productData: [] } });
+    }
+    if (u.includes("api-sg.aliexpress.com")) {
+      seenQueries.push(new URL(u).searchParams.get("keywords"));
+      return jsonResponse({ resp_result: { resp_code: 200, result: { products: JUNK } } });
+    }
+    return new Response("not found", { status: 404 });
+  };
+
+  const out = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl,
+    now: new Date("2026-12-25T01:30:10Z"),
+  });
+  assert.equal(out.locales.ko.status, "already_present");
+  assert.equal(out.locales.en.status, "no_relevant_products");
+  assert.equal(out.status, "no_relevant_products");
+  assert.ok(seenQueries.includes("fully automatic washing machine"), "EN fallback must use the main-unit query");
+  assert.ok(!seenQueries.includes("washing machine"), "bare \"washing machine\" must not be queried any more");
+
+  const enAfter = fs.readFileSync(path.join(dir, "en.md"), "utf8");
+  assert.equal(countAffiliateLinks(enAfter), 0, "EN draft must stay link-free when only junk is returned");
+  assert.ok(!enAfter.includes("Where to buy"), "no Where to buy block may be written for junk products");
+  assert.ok(enAfter.includes("> **Affiliate disclosure:**"), "top disclosure stays in place");
+  assert.ok(enAfter.includes("draft: true"));
+
+  const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+  assert.deepEqual(draftGate.errors, []);
+  assert.ok(draftGate.warnings.some((w) => /en\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+
+  const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+  assert.equal(publishGate.errors.length, 1, "only the EN edition blocks at publish");
+  assert.match(publishGate.errors[0], /en\.md: no Coupang Partners \/ AliExpress affiliate link/);
+  assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
+}
+
 console.log("affiliate-products.test.mjs: all tests passed");

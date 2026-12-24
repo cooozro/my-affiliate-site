@@ -225,11 +225,73 @@ const TOPIC_BLOCKED_TERMS = {
     "headrest", "car roof", "flip-down", "suv", "vehicle", "for bus", "for rv",
     "nintendo", "switch oled", "for switch",
   ],
+  // Live evidence (2026-12-25 publish-slot run 51684491605, 2773910f): the bare
+  // EN query "washing machine" re-injected a third-party detergent drawer box
+  // and a replacement drain-pump motor into the Samsung WF80H21BDW deep-dive
+  // after PR #28 had removed the same mismatch.
+  "washing-machines": [
+    // pressure / car washers and "washer" look-alikes
+    "pressure washer", "high pressure", "high-pressure", "car wash", "car washing",
+    "car washer", "karcher", "lavor", "nilfisk", "parkside", "foam cannon", "foam gun",
+    "washer lance",
+    // spare parts and repair components
+    "replacement", "spare part", "repair part", "repair", "parts", "used",
+    "drain pump", "pump motor", "pump", "motor", "valve", "gasket", "door seal",
+    "hose", "pipe", "nozzle", "filter", "pcb", "board", "bearing", "belt", "clutch",
+    "shock absorber", "suspension", "damper", "leveling", "coupling", "switch",
+    "sensor", "thermostat", "heater", "capacitor", "inlet", "outlet", "drain",
+    // detergent drawer / dispenser and consumables
+    "detergent drawer", "drawer box", "dispenser drawer", "dispenser tray", "drawer tray",
+    "soap dispenser", "laundry soap", "liquid dispenser", "dispenser",
+    "detergent", "softener", "bleach", "cleaner tablet", "cleaning tablet", "descaler",
+    "lint catcher", "lint trap", "lint filter", "hair catcher", "tablet", "pod", "powder",
+    "sheet",
+    // covers, mats, storage helpers and other accessories
+    "cover", "protective", "waterproof", "dust cover", "anti vibration", "anti-vibration",
+    "vibration pad", "mat", "cushion", "rack", "holder", "basket", "organizer", "storage",
+    "container", "box", "bag", "mesh", "laundry ball", "pet hair", "sticker", "toy",
+    "trolley", "stand", "shelf",
+    // other machine classes and mini gadgets (not a full-size household washer)
+    "mini", "portable", "foldable", "folding", "collapsible", "bucket", "turbine",
+    "ultrasonic", "usb", "manual", "hand crank", "pedal", "spin dryer", "spin-dryer",
+    "shoe", "sneaker", "sock", "underwear", "dishwasher", "sterilizer", "ultraviolet",
+    "commercial", "industrial", "laundromat",
+  ],
+  // Live evidence (2026-12-25 publish-slot run 51684491605, 2773910f): the bare
+  // EN query "refrigerator" re-injected a peptide/insulin vial box and a
+  // Pokemon card refrigerator magnet into the Samsung RF29BB8600 deep-dive.
+  refrigerators: [
+    // medication / lab / skincare boxes
+    "peptide", "insulin", "glp-1", "glp1", "ozempic", "vial", "vials", "syringe",
+    "medicine", "medication", "drug", "vaccine", "lab", "laboratory",
+    "skincare", "cosmetic", "beauty", "makeup", "serum", "cream",
+    // magnets, toys, cards and stickers
+    "magnet", "magnets", "pokemon", "ptcg", "card", "cards", "card props", "props",
+    "blind box", "figure", "doll", "toy", "toys", "sticker", "keychain", "ornament", "gift",
+    // organizers, containers, racks and covers
+    "organizer", "storage", "container", "box", "basket", "bin", "bins", "rack", "shelf",
+    "holder", "tray", "divider", "dispenser", "egg", "jar", "liner", "mat",
+    "cover", "dust cover", "handle", "opener", "bag", "mesh",
+    // deodorisers, monitors and spare parts
+    "deodorizer", "deodorant", "odor", "odour", "baking soda", "charcoal", "freshener",
+    "thermometer", "hygrometer", "gauge",
+    "replacement", "spare part", "repair part", "repair", "parts", "used",
+    "thermostat", "valve", "hinge", "motor", "board", "pcb", "refrigerant",
+    "freon", "gasket", "door seal", "seal strip", "filter",
+    // NOTE: "compressor" stays allowed — "Inverter Compressor" is a main-unit
+    // feature line in genuine French-door refrigerator titles.
+    // other machine classes and mini / peltier boxes
+    "mini", "car fridge", "car refrigerator", "portable", "cooler", "wine cooler",
+    "wine fridge", "beverage cooler", "cosmetic fridge", "skincare fridge", "camping",
+    "travel", "commercial", "industrial", "display cabinet", "showcase", "ice cream",
+    "chest freezer",
+  ],
 };
 
 const TOPIC_CATEGORY_TERMS = {
   television: { ko: ["TV", "텔레비전", "스마트TV"], en: ["tv", "television", "oled", "qled"] },
   refrigerators: { ko: ["냉장고"], en: ["refrigerator", "fridge"] },
+  "washing-machines": { ko: ["세탁기"], en: ["washing machine", "drum washing machine"] },
   bidets: { ko: ["비데"], en: ["bidet"] },
   "water-purifiers": { ko: ["정수기"], en: ["water purifier", "purifier"] },
   dishwashers: { ko: ["식기세척기"], en: ["dishwasher"] },
@@ -276,7 +338,15 @@ const TOPIC_SEARCH_QUERIES = {
   "space-heaters": { ko: "스페이스 히터", en: "space heater" },
   "rice-cookers": { ko: "전기밥솥", en: "electric rice cooker" },
   "induction-cooktops": { ko: "인덕션", en: "induction cooktop" },
-  "washing-machines": { ko: "세탁기", en: "washing machine" },
+  // EN category queries reworked after the 2026-12-25 publish-slot incident
+  // (run 51684491605): the bare "washing machine" / "refrigerator" queries
+  // returned a detergent drawer part, a drain-pump motor, a peptide vial box
+  // and a Pokemon magnet. These phrases describe full main appliances only
+  // (accessories rarely say "fully automatic" or "french door"). They were not
+  // re-probed against the live API in this change; if AliExpress returns no
+  // main unit, the EN edition stays link-free and the publish gate defers it.
+  // TOPIC_BLOCKED_TERMS stays as the second line of defence.
+  "washing-machines": { ko: "세탁기", en: "fully automatic washing machine" },
   "cordless-vacuums": { ko: "무선청소기", en: "cordless stick vacuum" },
   laptops: { ko: "노트북", en: "laptop" },
   webcams: { ko: "웹캠", en: "webcam" },
@@ -294,7 +364,7 @@ const TOPIC_SEARCH_QUERIES = {
   // bare "smart TV" / "dishwasher" return accessories and unrelated items,
   // while these return real TV sets and real built-in dishwashers.
   television: { ko: "스마트 TV", en: "Smart TV 55 inch 4K" },
-  refrigerators: { ko: "냉장고", en: "refrigerator" },
+  refrigerators: { ko: "냉장고", en: "french door refrigerator" },
   bidets: { ko: "비데", en: "bidet toilet seat" },
   "water-purifiers": { ko: "정수기", en: "water purifier" },
   dishwashers: { ko: "식기세척기", en: "built-in dishwasher" },
