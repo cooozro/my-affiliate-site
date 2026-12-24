@@ -66,8 +66,6 @@ The listing title names noise cancelling. At ₩68,600 it is the cheapest of the
 
 ## 2. Anker Soundcore Liberty 5 (A3957) — ₩99,900
 
-![Anker Soundcore Liberty 5 noise-cancelling wireless earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/GuFEopWWsm45On3KGoAebTovIrlnsgjAksFdAhmWIUoYujWQST1Vx_KYDVsiO9kCCa_A5qQB9zDOd2qTfDq4Jv6OTISUov2FBEXWACf39723VI9eDltWavuDJspNPyhz0U8SmjQC7dkgC5ONFP1Z8ylCa-U5Ko44_iu4o_Kl7rjoS_hE4HvmuZ73xCh0Q3IiA1yMP8sjMQ1r6XxNzrMoJWzknhtVHzn7GAUHisQBwfNQCbIm0px27NiYV1QhGEB0zZ-85sEA3x0RORhOQjueURzLk50Whon3Hk0iaNYRswT3rgFOYCHh_UorrQ2-jE04FOg2u8kk96X0-nkeTmQACxOxxg53XjcvSvMZqypLYwNYtRORLnGGSOku9nUtwXblj9gNvBI38egcpvX7wqF-1GRC7AeyyXn9s4N3KAdRivApC9nP6xFVedjrYV-8uZist8jPJ_m7dvhH4-oU7t-wV3XcHwqHgLok8Ar9O4Z8s7skZTXOL_iXlTlpiKbFbxUYzL8SDNsJ4XVQfEF_GrY3314zjNdCwmQ=)
-
 The Soundcore Liberty 5, registered under model A3957. At ₩99,900 it costs about ₩30,000 more than the Liberty 4 NC, and is worth comparing when you want ANC from Anker's newer line under ₩100,000. Listed in black.
 
 **Strengths:** ANC earbuds under ₩100,000, Soundcore app, domestic service.
@@ -76,11 +74,7 @@ The Soundcore Liberty 5, registered under model A3957. At ₩99,900 it costs abo
 
 **Recommended scenario:** Buyers wanting Anker's newer ANC earbuds under ₩100,000.
 
-<p><a href="https://link.coupang.com/a/jDrgTYjwwC" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Soundcore Liberty 5 on Coupang →</strong></a></p>
-
 ## 3. Sony WF-C700N — ₩132,790.0
-
-![Sony WF-C700N noise-cancelling wireless Bluetooth earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/HF8nG3rQ-tVcDVmgHIyw8jIurvAOxl7iAxIpKZT5Vbce5q2T2gzV_gEjyKIENiFiHw1L_EICLJYfpqLyE42CHwABkaIu7GsWiW4uG4dctbg7Wdp-LrHgX9KMpAAQrsEGmsKguaVg-K-10qTMcSqKFpMqt5oaIgFytLXv66HZTalXwjFgowxk0558NE9IsYEvgBsqfJfIZYZaYaQNEUhdbyM-wScI9ovjDCf3uMwT4nwSMciB9badkCJORnuax3RBW67PM2q5I5dr3hcltETpxIHDz6g5YMVBmSOMdlsC-jQksuno9pEyig6y6ui-xiHKWt6pkws55hUEP9TxJP-0TmBAMK0VS3HvM-e2S3UZwwNORzt0jdphSPo6JsoH7TpU0NEagYONrR1S-TiQT5B03pmTbFLrVLjtnNHGyASunHOoH_f4NDJP4XyGen3SQgLW3WTqsVNw4pQ3oA4aalijjn71pbiEzitIEq5yyhqq9eO9LnNIAtXq83VRW2Q7N5dKIDre8cJj1ZKna04QpQQRiAaHylokFOgBLXlbpdP4NWPKhFU=)
 
 Sony's noise-cancelling wireless Bluetooth earbuds, WF-C700N. At ₩132,790 it sits in the upper half of the Coupang group here. Known as Sony's entry ANC earbud line, it suits buyers prioritizing Sony branding, fit, and app integration.
 
@@ -89,8 +83,6 @@ Sony's noise-cancelling wireless Bluetooth earbuds, WF-C700N. At ₩132,790 it s
 **Limits:** Three to five times the price of AliExpress ANC earbuds, and simpler features than current ANC flagships. Check battery and codecs on the listing.
 
 **Recommended scenario:** Buyers prioritizing Sony branding and fit with ANC under ₩130,000.
-
-<p><a href="https://link.coupang.com/a/jDrgPXUsUu" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Sony WF-C700N on Coupang →</strong></a></p>
 
 ## 4. Samsung Galaxy Buds3 FE — ₩134,740
 
@@ -112,35 +104,19 @@ All four listings come from the AliExpress affiliate API with ratings above 95% 
 
 ### 1. QCY MeloBuds N70 adaptive ANC earbuds (LDAC, 50 hours) — $45.90
 
-![QCY MeloBuds N70 adaptive ANC LDAC wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S3b48a73adbf5451a8bf88e81333c1564q.jpg)
-
 The QCY MeloBuds N70 carries a 95.3% rating and 5,983 orders. Its title lists adaptive ANC, Bluetooth 6.0, LDAC hi-res audio, six mics, wireless charging, 50 hours, and IPX5. Price was $45.90 against a listed $113.21. Attractive for commuters wanting LDAC, wireless charging, and 50 hours in the ₩60,000 range. Domestic service is unavailable; check reviews for how adaptive ANC feels.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3VZf0Xj" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the QCY MeloBuds N70 on AliExpress →</strong></a></p>
 
 ### 2. QCY T13 ANC earbuds (Bluetooth 5.3, 30 hours) — $23.19
 
-![QCY T13 ANC active noise-cancelling wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5fdfcad8a1a24f919f7734a805f46c84l.jpg)
-
 The QCY T13 ANC carries a 99.1% rating and 5,319 orders. Its title lists active noise cancelling, Bluetooth 5.3, four-mic ENC, 30 hours of playback, and IPX5. Price was $23.19 against a listed $48.32. Strong value as a lowest-cost commute earbud with ANC and 30 hours in the ₩30,000 range. Sound quality and ANC depth remain below premium models.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3odiW0d" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the QCY T13 ANC on AliExpress →</strong></a></p>
 
 ### 3. Baseus Bass EP10 Ultra (–55 dB, 65 hours) — $35.13
 
-![Baseus Bass EP10 Ultra wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Scd97c6b339f349aba88481bbbcc1436cR.png)
-
 The Baseus Bass EP10 Ultra carries a 95.9% rating and 5,092 orders. Its title lists –55 dB noise reduction, 65 hours of playback, Bluetooth 6.0, and six-mic AI calls. Price was $35.13 against a listed $59.99. A fit if you want a 65-hour claim and –55 dB label in the mid-₩50,000 range. dB figures are seller claims.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4UJ7LvF" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Baseus Bass EP10 Ultra on AliExpress →</strong></a></p>
 
 ### 4. QCY HT21 MeloBuds N65 (–60 dB, LDAC, 50 hours) — $39.53
 
-![QCY HT21 MeloBuds N65 –60 dB AI adaptive ANC earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5c8bb8351e764c73860d5fe12fd72c82M.jpg)
-
 The QCY HT21 MeloBuds N65 carries a 96.1% rating and 5,694 orders. Its title lists –60 dB AI adaptive ANC, Bluetooth 6.0, LDAC hi-res audio, eight mics, and 50 hours. Price was $39.53 against a listed $107.16. It makes the highest –60 dB claim here with LDAC and eight mics; as a seller figure, check reviews for actual isolation and call quality.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3FdnXzb" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the QCY HT21 MeloBuds N65 on AliExpress →</strong></a></p>
 
 ## Scenario winners
 
@@ -152,7 +128,7 @@ The QCY HT21 MeloBuds N65 carries a 96.1% rating and 5,694 orders. Its title lis
 | Galaxy phone integration | Samsung Galaxy Buds3 FE (₩134,740) | Galaxy app and auto pairing |
 | LDAC and long battery in the ₩30,000–40,000 range | QCY MeloBuds N70 ($45.90) or HT21 N65 ($39.53) | LDAC, 50 hours, ANC claims |
 
-## Pre-purchase checklist
+**Pre-purchase checklist for commute TWS**
 
 1. **Check your phone's codecs.** LDAC works only on supporting devices, and ANC shortens battery life.
 2. **Check ear-tip fit.** Tip seal decides about half of ANC depth; confirm multiple silicone sizes are included.
@@ -178,14 +154,15 @@ LDAC trades battery for hi-res audio. The 50–65-hour claims are seller measure
 
 For workouts, an IPX5 or higher claim and a secure fit matter. Several models here (QCY MeloBuds N70, T13 ANC, Baseus EP10 Ultra, QCY HT21) list IPX5 or water-resistance claims, but check the listing terms for sweat and impact coverage.
 
-## Related guides
+**Related reading**
 
 - [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — wireless earbud candidates by budget.
 - [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — over-ear ANC headphone comparison continues here.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
-## Final Verdict
+
+## Commute ANC earbuds in December 2026: verdict
 
 | Model | Recommended situation | Review concern |
 | --- | --- | --- |

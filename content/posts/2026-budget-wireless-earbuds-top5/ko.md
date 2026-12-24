@@ -49,7 +49,7 @@ noindex: false
 
 | 용도 | 쿠팡 추천 (가격) | 알리익스프레스 대안 (가격) | 먼저 볼 것 |
 | --- | --- | --- | --- |
-| 최저가 입문 | QCY-T13 APP (22,440원) | Lenovo LP40 Pro ($6.02) | 8시간 배터리와 케이스 충전 |
+| 가장 저렴한 입문 | QCY-T13 APP (22,440원) | Lenovo LP40 Pro ($6.02) | 8시간 배터리와 케이스 충전 |
 | ANC 첫 경험 | 브리츠 MUSEPOP3 (24,900원) | Baseus Bass EP10 NC ($15.41) | ANC 표기와 착용감 |
 | 통화·회의 겸용 | 필립스 ANC (32,900원) | QCY MeloBuds Pro ($31.35) | 마이크 수와 멀티페어링 |
 | 가성비 균형 | 로랜텍 RSM-R530 (36,000원) | QCY MeloBuds N70 ($44.56) | ANC 수치와 세부 표기 |
@@ -65,7 +65,7 @@ noindex: false
 
 판매 제목에는 ANC나 코덱(LDAC·AAC) 표기가 없습니다. 즉 이 모델은 ANC 없이 기본 통화·청취용으로 보는 것이 정확합니다. 케이스 포함 총 배터리 시간과 방수 등급도 판매 페이지에서 확인해야 합니다. 2만 원대 초반에 브랜드 제품을 입문용으로 써 보려는 경우에 적합합니다.
 
-**장점:** 22,440원에 8시간 배터리 표기와 로켓배송을 챙긴 최저가 입문 모델입니다.
+**장점:** 22,440원에 8시간 배터리 표기와 로켓배송을 챙긴 가장 저렴한 입문 모델입니다.
 
 **한계:** 판매 제목에 ANC·코덱 표기가 없어 노이즈 캔슬링과 고음질 코덱은 기대하기 어렵습니다.
 
@@ -74,8 +74,6 @@ noindex: false
 <p><a href="https://link.coupang.com/a/jDuqUFBEYu" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 QCY-T13 APP 현재 가격 보기 →</strong></a></p>
 
 ### 2. 브리츠 MUSEPOP3 액티브 노이즈캔슬링 무선 이어폰 — 24,900원
-
-![브리츠 MUSEPOP3 무선 이어폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/hNCj-fKz-mc0SAXjhEC10dFPOuWxrEVdA4mqGIdVLzC1kua7PCYFWv6J9ffCDn8USfFeNFWqRF_1My7WpHTtt-HPu-Cd4iKl5WHLXBHe2Wksqq0J9jfk4SO--pQbs5o11G4gYs5n9vhaSovRfg0TsBMuA4QF1KN6QWTpoJuq94y4zP70k3J1k56LRVMI-t7866E1BnhbXdFfGA2Igv6c3WnKz7esrtY4tPC8I-ETBYWLgBBL_Uzo_ex6TERHW0h3lKV06dpIQE_-qwpHe1aueWvUHv7src5NVcfSm4qFOm39kw8loXCNyHencrQ3MqbgHNzJdNcqCd6LNZHCvYisUlD0fLntlIOMdnjX0YGuru_ci-ejB1sM6_yidsMRhns97TGVRKBkVRiAftuaeQSXRPWktvTkQUcGpxYen9__WI1R1yhyvYhkMN7hfC93aBLPtDN_FY8I8hXgpiYV6oKhnENfxhNWRiH13uG9a3JjM4XVurfCP9-e0qdt_vKW_kyPIRJG6H1k)
 
 판매 제목에 무선, 액티브 노이즈캔슬링, 화이트, 모델명 MUSEPOP3라고 적힌 모델입니다. 조회 가격은 24,900원이고 로켓배송 표시가 있습니다. 2만 원대 중반에 ANC를 표기한 모델로, ANC를 처음 써 보려는 사람의 부담이 적습니다.
 
@@ -87,11 +85,7 @@ noindex: false
 
 **추천 시나리오:** ANC를 낮은 가격에 체험해 보고 싶은 출퇴근 사용자.
 
-<p><a href="https://link.coupang.com/a/jDuqULBhvw" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 브리츠 MUSEPOP3 현재 가격 보기 →</strong></a></p>
-
 ### 3. 필립스 ANC 노이즈캔슬링 AI ENC 마이크 무선 이어폰 — 32,900원
-
-![필립스 ANC 무선 이어폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/VyeI9BRtxGrfFBXvV2grjuN3BVr06mH4j8G9Mmv4z84lKs-gWK65uIm2yCOsS0d2_3zmNDnNhTJF3WbJprfiFS4v1b1brShuIbo0m_ikiatRXV6qOVrHu0v61yzd-NJ33walqfjCULKCuT_JwIEL95FBM3TIpERnSbMx9ziaOfnV0yyuGjmboDr3LV1EatUFeTaIAj4zmQaEfQwPc8SRbAO36YsE1L8NLGmqmVDq1mjaUyl2SmmCp6bHkhDQatBuY3YOHEpw6sBb7bNbQZq1Xd-ou5DeBechIxt2mOk-Ukr1xs1BPrfLy4ZsW9tZ78_bz9JM6G_Vn9RmQQRhl2JALCcrHCF_57oQ1kQ-zvlZj4VgLxQitaxcAN_4acAo8ILXzQvV944kTVi3LExs9LY2XxdqCt8-wXe5f59tU6dFvEwSfGYEfVsYyY3Kxy3nWeR6kAX73qcpD9kBDjPU57M8_uNidDlEf3Znp7hu6LhWyHFLX-5XkxMpuh4u2FTBNzI1jbIT1J69rROHHIOMdIEPBlppVR5S)
 
 판매 제목에 ANC 노이즈캔슬링, AI ENC 마이크, 블루투스 6.0이라고 적힌 필립스 브랜드 모델입니다. 조회 가격은 32,900원이고 로켓배송 표시가 있습니다. ANC와 함께 통화용 ENC 마이크를 강조한 점이 이 모델의 특징이라, 이어폰으로 통화나 화상회의를 자주 하는 사람에게 맞는 구성입니다.
 
@@ -103,11 +97,7 @@ noindex: false
 
 **추천 시나리오:** 재택 화상회의와 통화가 많아 마이크 품질을 챙기면서 ANC도 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDuqUQQ00i" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 필립스 ANC 이어폰 현재 가격 보기 →</strong></a></p>
-
 ### 4. 로랜텍 파스텔 ANC ENC 노이즈캔슬링 커널형 블루투스 이어폰 RSM-R530 — 36,000원
-
-![로랜텍 RSM-R530 ANC ENC 무선 이어폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Kru_9-hA7tm7LyKLKrvZi2pb6dit6cZC1-JJCKf7_fmd93WpLbv4W5ccUR6KbKPoZFGB653afuCIc7ulHi_9RtQ_Gki9c4w4EjzNQz8NY5u-6Tn8IqmANWCqObB44od-cnsWcrvoHqlff5dwyt5_Sm4qvIanGHGkZk9D11zsIYGlZEGm4Uson-397y95AV1FIG-3x0Ktubq_ouF8rENIf38VW_GWrR79ZBkfLfzkJw6NONJvTSTTtIilXrJCuArpvWIbYX7LerySzaDZ_dI2jK0IpR9_ePmCPDYry2OHy_ro6GsyDpO3mE7KhmWExe9Z8AZJi53rx7lRxGbAkJE6Ris-ioeD2tNMZDdMOism3cL5_KQBHLzl-1sC6OyVBeTd1ZPmqCvLxqfM4rhehOlnZa4op5B_oREyvl3mUj_rZz03yfe9BGhJVQxQ-hpqcCcJQY21BuqLMQQKauWGGLoUaBs-upJll1_LjA0GzI0YQ7p1-hYTvoEZFIGChXqfK0Bkte5GoH86MF18CUgVf7KCjWZpkgzJd2Lq)
 
 판매 제목에 ANC, ENC, 노이즈캔슬링, 커널형, 모델명 RSM-R530이 적힌 모델입니다. 조회 가격은 36,000원이고 로켓배송 표시가 있습니다. ANC로 듣는 소음을 줄이고 ENC로 통화 상대방에게 전달되는 소음을 줄이는 두 가지 표기를 모두 갖춘 구성입니다. 커널형이라 귀에 꽂아 외부 차음을 막는 데 유리합니다.
 
@@ -118,8 +108,6 @@ noindex: false
 **한계:** ANC 수치·코덱·배터리 표기가 제목에 없어 판매 페이지 확인이 필요합니다.
 
 **추천 시나리오:** ANC와 통화 품질을 한 제품에서 균형 있게 챙기려는 커널형 사용자.
-
-<p><a href="https://link.coupang.com/a/jDuqUV4owe" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 로랜텍 RSM-R530 현재 가격 보기 →</strong></a></p>
 
 ### 5. 브리츠 NEOPOP5 ANC ENC 무선 블루투스 이어폰 — 46,900원
 
@@ -141,8 +129,6 @@ noindex: false
 
 ### 1. Baseus Bass EP10 NC -43dB ANC — $15.41
 
-![Baseus Bass EP10 NC ANC 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Scd05fbbd9f5948ffab74decf7b3b51feS.jpg)
-
 판매 제목에 -43dB ANC, 블루투스 6.0, 4개 마이크 ENC, 커널형이라고 적힌 리스팅입니다. 최근 주문 수 19,404건, 표시 정가 $17.48에서 11% 할인된 $15.41로 조회됐습니다. 1만 6천 원 안팎(달러 기준)에 ANC 수치까지 명시한 모델이라, ANC 스펙을 숫자로 비교하고 싶은 사람에게 기준점이 됩니다.
 
 ANC 수치는 측정 조건(실험실 vs 실제)에 따라 체감이 다르고, 저음(지하철 엔진음)에는 잘 듣지만 사람 목소리까지 완전히 막지는 못합니다. 판매 제목에 코덱 표기는 없어 LDAC 등 고음질 코덱은 기대하지 않는 것이 좋습니다. 해외 AS는 어렵다고 보고, 초기 불량 대비 반품 기간을 확인하세요.
@@ -153,11 +139,7 @@ ANC 수치는 측정 조건(실험실 vs 실제)에 따라 체감이 다르고, 
 
 **추천 시나리오:** 예산을 최소화하면서 ANC를 수치로 비교해 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4VdTIdX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Baseus Bass EP10 NC 현재 가격 보기 →</strong></a></p>
-
 ### 2. Lenovo LP40 Pro 블루투스 5.3 — $6.02
-
-![Lenovo LP40 Pro 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S7d9ba7343c0d402f93ddbacb9ba17171V.jpg)
 
 판매 제목에 블루투스 5.3, 13mm 드라이버, 터치 컨트롤, Type-C 충전 케이스라고 적힌 리스팅입니다. 최근 주문 수 25,085건, 표시 정가 $12.04에서 50% 할인된 $6.02로 조회돼 이 글의 알리 4종 중 주문 수가 가장 많습니다. 8천 원 안팎의 초저가 모델입니다.
 
@@ -169,11 +151,7 @@ ANC 수치는 측정 조건(실험실 vs 실제)에 따라 체감이 다르고, 
 
 **추천 시나리오:** 여분 이어폰이나 학생·입문용으로 최소 비용을 원하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3KTwSVf" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Lenovo LP40 Pro 현재 가격 보기 →</strong></a></p>
-
 ### 3. QCY MeloBuds Pro ANC 46dB LDAC — $31.35
-
-![QCY MeloBuds Pro ANC LDAC 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sf3383a35bac041acad10e4c903fa6804V.jpg)
 
 판매 제목에 46dB 하이브리드 ANC, LDAC, Hi-Res, 6개 마이크, 34시간, 인이어 감지라고 적힌 리스팅입니다. 최근 주문 수 9,386건, 표시 가격 $31.35(할인율 0%)로 조회됐습니다. ANC 수치(46dB)와 LDAC·Hi-Res 코덱을 모두 명시한 모델으로, 스펙 표기 기준으로는 이 글의 알리 4종 중 가장 균형이 좋습니다.
 
@@ -185,11 +163,7 @@ LDAC는 안드로이드 기기에서 쓸 수 있는 고음질 코덱이라 아�
 
 **추천 시나리오:** 안드로이드 폰에서 고음질 코덱과 ANC 수치를 함께 챙기려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3TGL12V" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY MeloBuds Pro 현재 가격 보기 →</strong></a></p>
-
 ### 4. QCY MeloBuds N70 Adaptive ANC LDAC 50Hrs — $44.56
-
-![QCY MeloBuds N70 ANC LDAC 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S3b48a73adbf5451a8bf88e81333c1564q.jpg)
 
 판매 제목에 Adaptive ANC, 블루투스 6.0, LDAC, Hi-Res, 6개 마이크, 무선 충전, 50시간, IPX5라고 적힌 리스팅입니다. 최근 주문 수 5,983건, 표시 가격 $44.56(할인율 0%)으로 조회됐습니다. 이 글의 알리 4종 중 가장 비싸지만, 적응형 ANC·블루투스 6.0·무선충전 케이스·IPX5까지 표기가 가장 많습니다.
 
@@ -201,11 +175,9 @@ LDAC는 안드로이드 기기에서 쓸 수 있는 고음질 코덱이라 아�
 
 **추천 시나리오:** 안드로이드 폰에서 스펙 상단을 원하고, 무선충전 케이스까지 챙기려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c336dZUv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY MeloBuds N70 현재 가격 보기 →</strong></a></p>
+## 2만 원대 ANC부터 4만 원대 상단까지, 용도별 무선 이어폰 선택
 
-## 용도별로 다시 맞춰 보는 선택
-
-**최저가 입문:** QCY-T13 APP(22,440원). 8시간 표기와 브랜드 제품을 2만 원대 초반에 챙깁니다. 예비용이라면 알리 Lenovo LP40 Pro($6.02)가 더 저렴합니다.
+**가장 저렴한 입문:** QCY-T13 APP(22,440원). 8시간 표기와 브랜드 제품을 2만 원대 초반에 챙깁니다. 예비용이라면 알리 Lenovo LP40 Pro($6.02)가 더 저렴합니다.
 
 **ANC 첫 경험:** 브리츠 MUSEPOP3(24,900원). 2만 원대 중반에 ANC를 표기했습니다. 수치로 비교하고 싶으면 Baseus Bass EP10 NC(-43dB, $15.41)를 보세요.
 
@@ -215,7 +187,7 @@ LDAC는 안드로이드 기기에서 쓸 수 있는 고음질 코덱이라 아�
 
 **스펙 상단:** 브리츠 NEOPOP5(46,900원). 6개 마이크·멀티페어링·주변소리 모드까지 표기했습니다.
 
-## 구매 전 체크리스트
+## 5만 원 이하 무선 이어폰, 결제 전 확인할 다섯 가지
 
 1. **ANC 표기와 수치를 구분한다.** "노이즈 캔슬링" 문구만 있는 모델과 -43dB·46dB처럼 수치가 있는 모델은 비교 가능한 정보량이 다릅니다.
 2. **내 폰의 코덱을 확인한다.** 아이폰은 AAC, 안드로이드는 LDAC·aptX·Hi-Res 지원 여부를 봅니다.
@@ -245,14 +217,15 @@ LDAC는 안드로이드 기기에서 쓸 수 있는 고음질 코덱이라 아�
 
 이어폰 단독 시간은 한 번 충전으로 듣는 시간이고, 케이스 포함 시간은 케이스를 여러 번 충전해 합산한 시간입니다. 예를 들어 34시간·50시간은 보통 케이스 포함 기준이므로, 하루 사용 시간을 계산할 때는 판매 페이지의 단독 시간을 확인하는 것이 정확합니다.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 세 모델의 스펙을 더 좁게 비교한 글입니다.
 - [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [예산 ANC 헤드폰: 10만 원 이하에서 실제 노이즈 캔슬링은 어느 정도일까?](/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC와 코덱 원리를 설명한 해설입니다.
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 5만 원을 넘는 통근용 모델과 비교할 때 참고하세요.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 이어폰과 함께 쓸 폰의 코덱을 확인할 때 참고하세요.
-## 최종 평가
+
+## 2026년 12월, 5만 원 이하 무선 이어폰 다섯 모델 최종 판단
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

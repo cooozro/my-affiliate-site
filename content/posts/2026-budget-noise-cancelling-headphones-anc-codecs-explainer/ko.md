@@ -101,8 +101,6 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 ### 2. 앤커 사운드코어 스페이스 원 S1 — 109,840원
 
-![앤커 사운드코어 스페이스 원 S1 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/xdpiUkPq1-l0QOy0xVGhmW_sS-C7XsNYtqE3HoOQp3EqfYK_ti1BJLy70CVpi3TTfNUuKyBVsQ0B8nYo2v5ADfzIov-ffQQ5El0l82_aTYvaOyJd-YI9hoGuuT5UbHPcyO92pB1HbmBMswWb6npSSKY4cFlqdxBhzDSXKY_-wMw5xFy89JNADuZvrxlHUADQ6FwFy9ail-UtP-YyTbfe2tz89-RN66DrnQ4SF4M_dKlozurK3jFytDhxfhH3CNEDdNyOwgutIzx1xoS97mV0bU4Bgqcy8RqOvL7LXhJaUh66DGFoDNYMXiueU9EtGtqsYULCqbbgCgAzjOWo8ncuOR7ZyFNg_d_64iEaWtdPEwHlkmEHBPgrMECaV7PUKOItGasLEe3woBqVeQaC4CdG11htWUskXRbOGRF6u6vSdpF4bFq2s-ikN8wvmS3tRX7uGX7qFpERIQShmIF4NKBufgRXIjuQfbd8WrpEo2Q7_4eJvHE2r3i3pNb0tRbV-z82lD1d9ILkqe0ZBYqX5WvDpB6asGReTIHP_G6kQWwPnY3N8DQ=)
-
 판매 제목에 **앤커 사운드코어 스페이스 원 S1 무선 블루투스 헤드폰**이라고 적힌 모델입니다. 조회 가격은 109,840원입니다.
 
 **장점:** 10만 원대 초반에 사운드코어의 ANC 오버이어 헤드폰을 살 수 있습니다. 스페이스 원 계열은 판매 제목에 ANC 헤드폰으로 표기돼 있습니다.
@@ -110,8 +108,6 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 **한계:** 판매 제목에 ANC dB나 배터리 시간이 없어 판매 페이지 확인이 필요합니다.
 
 **추천 시나리오:** 10만 원 안팎에서 ANC 오버이어 헤드폰을 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDA86efKBo" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 사운드코어 스페이스 원 S1 현재 가격 보기 →</strong></a></p>
 
 ### 3. 앤커 사운드코어 SPACE Q45 ANC — 93,900원
 
@@ -129,21 +125,15 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 ### 4. 앤커 사운드코어 Q20i — 46,900원
 
-![앤커 사운드코어 Q20i (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/2I1YNwLzj5BFKt8g2GtAjKoNwvwsb8Hd27Gcz9cxxwJUJDTbD4L-jxu7pcws59JBWTO2_ui6mObTGVEC8S1yQBmMGBGORh3FTtCb1tlejDL_ECmElHLrNbXJ8eOVOwRhPFbtkfOs5pEQamLn0OTy_0BQtGNUjILv40T9x7OuljQDwhneQE-BAq0LFH77tMGfi9Xe0-vSKxnZwtFRxpx7Bcgf38vz7sIRztfIi0z7snkjFu5zUkukZcaS0QBeUSt9J0RADZkwyi66UhD1wlv3fGy4P8Vu9P6EaskjAIMo_-8QZw11z2FkyGtM_-5B8nXvz8KyIKvOWhM33W25GGl_SHLdtrkb8muCQ_xFlVNM70hh6zcEZ6KKaGzRe-Z39mR_Se13kBHk2mpUTarsE0DNxiO3v3ASP2bXXb0yJQ0wbKgpMnMvhqPVr2-VYV33qECL4rIRObCRInmq_PlNCTJ4ZQc4lwnY712Je26Cy4v06TPyJLxwjxAXg-hKI71fJVzrcu-fELiZ6U-PNKoSgWGHQdu79ekiNwn8Y5Vy0MUZCG8tuR9-)
-
 판매 제목에 **앤커 사운드코어 Q20i 노이즈캔슬링 블루투스 헤드폰**이라고 적힌 모델입니다. 조회 가격은 46,900원이고 로켓배송 표시가 있습니다.
 
-**장점:** 4만 원대에 ANC 헤드폰을 구할 수 있는 최저가 라인입니다. 로켓배송으로 반품도 편합니다.
+**장점:** 4만 원대에 ANC 헤드폰을 구할 수 있는 가장 저렴한 라인입니다. 로켓배송으로 반품도 편합니다.
 
 **한계:** 저가 모델인 만큼 ANC 깊이와 착용감은 상위 모델보다 아쉬울 수 있습니다. 수치는 판매 페이지에서 확인하세요.
 
 **추천 시나리오:** 예산이 5만 원 이하이고, ANC를 처음 써 보려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDA86o8lPM" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 사운드코어 Q20i 현재 가격 보기 →</strong></a></p>
-
 ### 5. QCY 액티브 노이즈캔슬링 블루투스 헤드셋 — 40,870원
-
-![QCY 액티브 노이즈캔슬링 헤드셋 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/x0XzqmQYCjKcPByRx7xEScFiCXiCPdnDEBTySSwlo2fxbH1fF1icIhrTGYzrE8PD5GY8rmMQnMgVDn6sbR3o386W-YmLVdgox6FdmimwD3yGNQyzUdwrst3xn1C1BO4WoRGVVxIRXDjKBqtiI3GbH8tfbcKu2v4JmNTbBYpnjJmb6fDPO8Dx_dV6GQcXrSUhlrdylvud7bCKsoZOVyZlqZRu8LXq4VfE2C0sEMF3kPDIsTDZOoehDtWFb2Z3uYnaBnaCrokXsvwqwsShmLcFJYpwcYVlXfekLvT9PrMNQhDLj3sGIQkqAqTsC4F2smuR8rNwf385kKBMh2tHOPcGSy8F9BANYo9a0r2OMPWukqj9vFnxpGSBz9WSwP-6Ek2WkQ4Np1pjEcQDm22ktmV8ukEShL3_r9K5a1-jAZ9juIG8_OhVoHBCmCeaJTkNmQHFU56w2Hh_pMUPnPOSrbHaxKPMCN9Fpxg7Kbza7ozATmxeBYDRQ3nUpL6CZNzTaQCAxwRSBNSpngx391M_2tU6zkyx7B8cUA_0FpRme8ei5gayEjkfy8L4J8r8Gw==)
 
 판매 제목에 **QCY 액티브 노이즈캔슬링 블루투스 헤드셋**이라고 적힌 모델입니다. 조회 가격은 40,870원이고 로켓배송 표시가 있습니다.
 
@@ -151,17 +141,13 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 **한계:** 판매 제목에 모델명과 배터리 시간이 없어, 상세 스펙은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 최저가로 ANC 헤드셋을 맛보려는 경우.
-
-<p><a href="https://link.coupang.com/a/jDA86ukhQi" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 QCY 액티브 노이즈캔슬링 헤드셋 현재 가격 보기 →</strong></a></p>
+**추천 시나리오:** 가장 낮은 가격으로 ANC 헤드셋을 맛보려는 경우.
 
 ## 알리익스프레스에서 조회한 ANC 헤드폰 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에서는 **QCY, UGREEN, Edifier의 ANC 오버이어 헤드폰**이 판매 제목에 dB 수치를 직접 표기한 채 검색됩니다. 가격은 달러 표시이고 해외 배송·보증은 주문 전에 확인해야 합니다.
 
 ### 1. QCY H3 ANC Hi-Res (43dB, 60시간) — $23.74
-
-![QCY H3 ANC 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S93256dfd68ae43ee8d4d40f7ff2b76b5j.jpg)
 
 판매 제목에 **QCY H3 ANC, Hi-Res Audio, Bluetooth 5.4, 60Hrs, 43dB Hybrid Active Noise Cancellation**이라고 적힌 리스팅입니다. 표시 가격은 $23.74(정가 $49.46에서 52% 할인), 최근 주문 수 3,462건, 평점 98.3%입니다.
 
@@ -171,11 +157,7 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 **추천 시나리오:** 2만 원대(달러 기준)로 ANC 헤드폰을 처음 경험해 보려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4oCNaKv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY H3 현재 가격 보기 →</strong></a></p>
-
 ### 2. QCY H3S 어댑티브 ANC (56dB, 102시간) — $36.36
-
-![QCY H3S ANC 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S678b996dbe464d189975e0acee2c7eacc.jpg)
 
 판매 제목에 **QCY H3S, 56dB Adaptive ANC, Hi-Res, LDAC, Spatial Sound, Bluetooth 6.0, Dual Driver, 102H**라고 적힌 리스팅입니다. 표시 가격은 $36.36, 최근 주문 수 1,810건, 평점 96.2%입니다.
 
@@ -185,11 +167,7 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 **추천 시나리오:** 안드로이드 사용자로 ANC 수치와 LDAC을 함께 원하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c42KUKqZ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY H3S 현재 가격 보기 →</strong></a></p>
-
 ### 3. UGREEN Studio Pro (48dB ANC, 120시간, LDAC) — $52.99
-
-![UGREEN Studio Pro ANC 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S23795c95ad9d474e9a8a8637d71b9eea7.jpg)
 
 판매 제목에 **UGREEN Studio Pro, 48dB ANC, Hi-Res, LDAC, 120h Playtime**이라고 적힌 리스팅입니다. 표시 가격은 $52.99, 최근 주문 수 5,122건, 평점 95.4%입니다.
 
@@ -199,11 +177,7 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 **추천 시나리오:** 긴 배터리와 LDAC을 표기한 모델을 5만 원대(달러 기준)로 찾는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3TrV8dr" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN Studio Pro 현재 가격 보기 →</strong></a></p>
-
 ### 4. Edifier W820NB Plus (49dB ANC) — $48.74
-
-![Edifier W820NB Plus ANC 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S7c8de48550264d06b6d0be2574191da1K.jpg)
 
 판매 제목에 **Edifier W820NB Plus (2025 Ver.), ANC, Bluetooth 6.1, -49dB Noise Cancelling, Hi-Res Audio**라고 적힌 리스팅입니다. 표시 가격은 $48.74, 최근 주문 수 1,151건, 평점 96.5%입니다.
 
@@ -212,8 +186,6 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 **한계:** 할인율은 0%로 표시됐고, 배터리 시간과 통화 품질은 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 에디파이어 브랜드를 신뢰하고 ANC 수치가 높은 모델을 찾는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4cO2VH7" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Edifier W820NB Plus 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -237,7 +209,7 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 
 판매 제목의 최대 dB 수치만 보지 말고, 실제 측정 리뷰나 후기를 찾아보세요. 판매 제목에 "어댑티브 ANC"나 다단계 모드가 적혀 있는지도 참고가 됩니다. 이 글의 수치는 모두 판매 제목 표기이며, 직접 측정한 값이 아닙니다.
 
-## 핵심 정리
+**핵심 정리**
 
 1. **ANC dB 수치는 최대값입니다.** 40dB 안팎 표기는 저주파 소음을 줄여 주는 기준이고, 대화·방송까지 지워 주지는 않습니다.
 2. **코덱은 휴대폰과 함께 봅니다.** 아이폰은 AAC, 안드로이드는 LDAC까지 고려할 수 있습니다.
@@ -246,28 +218,29 @@ LDAC는 안드로이드 휴대폰과 LDAC을 지원하는 헤드폰이 함께 �
 5. **알리에서는 QCY H3($23.74)가 가성비, QCY H3S($36.36)와 UGREEN Studio Pro($52.99)가 ANC·배터리 표기가 높은 선택지입니다.**
 6. **해외 배송과 보증을 꺼리면 쿠팡 로켓배송 제품이 안전합니다.**
 
-## 이런 분께 추천 / 이런 분은 패스
+**이런 분께 추천 / 이런 분은 패스**
 
 **이런 분께 추천:** 기내·출퇴근 소음을 줄이고 싶고, 4만–13만 원 예산에서 ANC 헤드폰을 고르는 분. 판매 제목의 dB·배터리 표기를 비교해 고르고 싶은 분.
 
 **이런 분은 패스:** 개방형 사무실에서 대화까지 차단해야 한다면 예산형 ANC만으로는 부족합니다. 이어컵 압박에 민감하거나 큰 머리라면 반품이 쉬운 판매처를 고르세요. 코덱 표기에 민감한 아이폰 사용자는 LDAC 모델을 고집할 이유가 없습니다.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 2026년 12월 20일 조회 기준 ANC 헤드폰 비교입니다.
 - [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 인이어 ANC를 찾는다면 참고하세요.
 - [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산형 무선 이어버드 비교입니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 휴대 스피커 기준입니다.
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 이어버드 모델별 비교입니다.
-## 최종 평가
+
+## 2026년 12월, 예산 ANC 헤드폰 최종 판단
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
 | 소니 WH-CH720N (130,660원) | 브랜드 ANC를 13만 원대로 원한다 | 예산이 10만 원 이하다 |
 | 사운드코어 스페이스 원 S1 (109,840원) | 10만 원대 ANC 오버이어를 찾는다 | 배터리·dB 표기를 먼저 본다 |
-| 사운드코어 SPACE Q45 (93,900원) | 10만 원 이하 로켓배송 ANC | 최저가를 노린다 |
+| 사운드코어 SPACE Q45 (93,900원) | 10만 원 이하 로켓배송 ANC | 가격을 최우선으로 한다 |
 | 사운드코어 Q20i (46,900원) | 5만 원 이하 ANC 입문 | ANC 깊이를 기대한다 |
-| QCY ANC 헤드셋 (40,870원) | 4만 원대로 최저가 ANC | 상세 스펙을 먼저 확인하고 싶다 |
+| QCY ANC 헤드셋 (40,870원) | 4만 원대로 가장 저렴한 ANC | 상세 스펙을 먼저 확인하고 싶다 |
 | 알리 QCY H3 ($23.74) | 2만 원대 ANC 입문 | 국내 AS가 필요하다 |
 | 알리 QCY H3S ($36.36) | 56dB·102시간·LDAC 표기 | 아이폰 사용자다 |
 | 알리 UGREEN Studio Pro ($52.99) | 48dB·120시간·LDAC 표기 | 해외 배송이 부담된다 |

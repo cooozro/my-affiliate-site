@@ -58,8 +58,6 @@ This guide compares five webcams on sale on Coupang on 20 December 2026 (Homepla
 
 ### 1. Homeplanet HD webcam for streaming and classes (built-in mic) — ₩20,300
 
-![Homeplanet HD webcam (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/APy77Jux-nw0kJlrAA36_kNWsCywchd9zMHFZueNBOxQ5ut9ezZNVMgiKDkcmSNarYCA3buc3380tPxZOBwCjehJtAdfls4rluJoWFlG9nDluQnbjxpMZlcADMmr-DWrAZBNlHVlMzqL7mTVntUfqv86WC2pEfIrWsdPxixIR4F7Kv6XSG2GjgnRWLQbu9mNWh3RyS_Q1Q8293UKWy2OnpuDsEw1RM_jiGPu49ZHfYufzo5o0t3iOjD7MXx4s4xBN287GwkbxnkOOSFUaIUPLq93wQvxp24zve7w4K1QmMPwfCI26D1qk_hmpGea0aCW-6QmIGpSDOgVeUGxtFqY8KNjKvMuhL7DgxW0yeFlHDwE2X9bceq-GivHaTUYp_XvJsYflnGFCLO_7xV-5RqedVTDPsrZOWgVP_XDZ18DLnWS05YtHSkGHPukH0lHqzPUXwDDBljmCkDUsP4gU0LZoA10gORqQ9HB80IOhDw6FnwvdCcZuN27TPPSD1fkhP6jzl3cXHma9Z4jQoCST28h_yRghQ==)
-
 The listing names Homeplanet, HD webcam for streaming and classes, video camera, built-in mic. At ₩20,300 with Rocket Delivery on 20 December 2026, it is the cheapest of the five, aimed at online classes and simple video calls.
 
 The title does not state resolution (HD is usually 720p-class), frame rate, FOV or autofocus. Budget models are often fixed focus, so moving closer can blur. A built-in mic does not guarantee noise reduction — for important meetings pair it with a headset mic.
@@ -70,11 +68,7 @@ The title does not state resolution (HD is usually 720p-class), frame rate, FOV 
 
 **Recommended scenario:** Online classes and simple calls at minimum cost.
 
-<p><a href="https://link.coupang.com/a/jDus6aPwxE" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homeplanet HD webcam price on Coupang →</strong></a></p>
-
 ### 2. ABKO 1080p FHD webcam APC850 — ₩29,900
-
-![ABKO 1080p FHD webcam APC850 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/LPFDQe98yAjYNCW1LLb1MNdCw1Q7QB5ZntX8PR1GPr0WeZlfudS70sGCuErJ7ITZ1N9_57D42b92nmR195oeMal_AxlNeLPfJoq5KyRX2_z5zsbW_PgN43r5-3rpul25b9sStgvo20Og5xuBtPWs7qBXLgE570BAzmkX6b5hoeKAfSk7ChHKc68dPdc0ykpYrxS8QyM_Od2s2j3_CBFjbJvZbC4ZX8pXQeq9DDTxik35hOeo6FlK9J4vx_CWCNDBxvwbEd-5_VmLbbR2S0-Luy4CGoRvQmDbl7X4icq8O6QS2wOLNlwVcISEci-Npp_neDc7jsdh9gXOJd9wfGPJaviJPUSb7WaLnDLHnd9P2Zx6opUwwr5Ha6wcGQMD-4wd5y5uJvE7w7Islxep-EFs3-cZ0jiIaCyZh0DtjQP-Lbt8vwdwYz9YHsfvonQniQgaersowfiOF1pWzaYMZCTS6OKHnXYNB4vrd3B2gKslurQMzUAIjOitUg-dVCD4kJc7wAd27UVDsah36juQG83b80rw)
 
 The listing names ABKO, 1080p FHD video webcam and model APC850. At ₩29,900 with Rocket Delivery, it states 1080p FHD under ₩30,000 for someone who wants the basic calling resolution.
 
@@ -85,8 +79,6 @@ Frame rate (30fps or 60fps), autofocus, microphone and FOV are not in the title.
 **Limits:** Frame rate, autofocus, mic and FOV are not in the title.
 
 **Recommended scenario:** The basic 1080p resolution for calls under ₩30,000.
-
-<p><a href="https://link.coupang.com/a/jDus6fZ6m4" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current ABKO APC850 price on Coupang →</strong></a></p>
 
 ### 3. Homeplanet QHD webcam (5MP, autofocus, wide angle, built-in mic) — ₩34,550
 
@@ -122,8 +114,6 @@ Resolution, frame rate and FOV are not in the title. Logitech webcams often stan
 
 ### 5. AOC 12MP 4K 60FPS webcam with PDAF AC410 — ₩101,380
 
-![AOC 4K 60FPS PDAF webcam AC410 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/RrheqwrpZKbBFl2MRuv6lHf3s1Vz-hDZz2HPzeY36bcy5gGOtVB688eP1bwEqLEYqxnsSPEqZJMbFELbyOMy0Tqr0gkVbcyav75fJHAKBVdDXVX-9DbFi2hnco35UmQu6aKa4-TWGC9hhqpN3htThIdIjUsUAHYEcE3KsOFOv6hVLtXH3vY5j4XKEtyGeQNqSGeqqmIlKAVTtMe2C_qM_fM6TiHzZfYvmf99-IqMsFPvDB31mh7AVAmb4u5PArJvSF_Da150ZIx762ILwj1OwPDswSWuT9ONwwydEAhXjOO3BYTluxGd_G6YToNZwTWgqbM33dpG03-DZPIhu-TPruV1MP1WYai6mqDEGKy1nNMTCXlm-XUxe0gOQQzXQo_my2k_ph8LLy1oQUs5cjrZh6sSNBUletE5NQyAVCXP13A6oozm8Rb6IziDNXlr8Lc96IFqgwatRdSXVeJ2if0bpuAUUv_eAPCMmVNyU9evpfBEVy33aIbVuISiJv_ZocCTeIn3NpiI5wVI5wgvRXnhPblA50vOlRQe)
-
 The listing names AOC, 12MP, 4K 60FPS, PDAF autofocus, colour adjustment, built-in noise-reducing mic and model AC410. At ₩101,380 with Rocket Delivery, it is the only model here stating 4K 60FPS and PDAF autofocus.
 
 PDAF (phase detection) focuses quickly, and 4K 60FPS gives smooth streaming and recording. But at ₩100,000+ it needs a PC, USB bandwidth and apps that support it. Sensor size, FOV and mic count are not in the title — check the listing.
@@ -134,13 +124,9 @@ PDAF (phase detection) focuses quickly, and 4K 60FPS gives smooth streaming and 
 
 **Recommended scenario:** Streaming and recording that needs 4K 60fps and fast autofocus.
 
-<p><a href="https://link.coupang.com/a/jDus6wYeGG" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current AOC AC410 price on Coupang →</strong></a></p>
-
 ## Four webcams on AliExpress (20 December 2026)
 
 ### 1. FIFINE 1440p FHD webcam (mic, tripod included) — $17.32
-
-![FIFINE 1440p webcam (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sfba9e5229a304069ac31d3f7dbdb7664E.jpg)
 
 The listing names FIFINE, 1440p Full HD PC webcam, microphone, tripod, USB for desktop and laptop, and live streaming. It showed 5,022 recent orders at $17.32 after 52% off the $36.08 list price — a 1440p webcam with a tripod around ₩20,000.
 
@@ -152,11 +138,7 @@ The listing names FIFINE, 1440p Full HD PC webcam, microphone, tripod, USB for d
 
 **Recommended scenario:** Tripod mounting and 1440p around ₩20,000.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3UomEhJ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current FIFINE 1440p price on AliExpress →</strong></a></p>
-
 ### 2. EMEET 4K/1080P webcam (PDAF, dual mics) — $17.03
-
-![EMEET 4K webcam (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S36b9be7e79d8402c916597f6af6dabb2w.jpg)
 
 The listing names EMEET, 4K/1080P webcam, PDAF autofocus, dual mics, works with Zoom and Teams. It showed 1,307 recent orders at $17.03 after 58% off the $41.13 list price — 4K/1080P, PDAF and dual mics around ₩17,000.
 
@@ -168,11 +150,7 @@ Check whether "4K" is 4K 30fps or 1080P 60fps on the listing. PDAF helps with fa
 
 **Recommended scenario:** You want 4K and PDAF labels cheaply and will test on arrival.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3JNzwnx" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current EMEET 4K price on AliExpress →</strong></a></p>
-
 ### 3. UGREEN 4K FHD 1080P webcam (8MP, PDAF, noise-cancelling mics) — $17.94
-
-![UGREEN 4K webcam (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sc5531cfe0d744f76bd22374739da5c32p.jpg)
 
 The listing names UGREEN, 4K FHD 1080P webcam, 8MP, PDAF autofocus, dual noise-cancelling mics, works with Zoom, Teams and Google Meet. It showed 4,281 recent orders at $17.94 after 18% off the $22.13 list price. It states an 8MP sensor, PDAF and dual noise-cancelling mics.
 
@@ -184,11 +162,7 @@ Because the title lists both 4K and 1080P, confirm actual resolution and frame r
 
 **Recommended scenario:** A call microphone and autofocus around ₩20,000.
 
-<p><a href="https://s.click.aliexpress.com/e/_c391texb" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current UGREEN 4K price on AliExpress →</strong></a></p>
-
 ### 4. EMEET S600 4K webcam (1080P 60FPS, Sony sensor, autofocus, privacy cover) — $48.92
-
-![EMEET S600 4K webcam (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S2c1e3c0901e5417491dcd39f03249671g.jpg)
 
 The listing names 4K webcam EMEET S600, USB camera, mic, 1080P 60FPS, Sony sensor, autofocus and privacy cover. It showed 4,479 recent orders at $48.92 (0% off) — the priciest of the four, stating a Sony sensor, 1080P 60fps and a privacy cover.
 
@@ -200,9 +174,7 @@ Because it lists 4K and 1080P 60fps together, the frame rate at 4K may be lower 
 
 **Recommended scenario:** 60fps streaming and a privacy cover around ₩50,000.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3B61AQt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current EMEET S600 price on AliExpress →</strong></a></p>
-
-## The seven pre-purchase checks
+## Seven checks before paying for a webcam
 
 1. **Check native resolution and frame rate.** Check: 1080p 30fps or 60fps, and what frame rate 4K runs at. **Why it matters:** calling apps mostly send 1080p, so the delivered resolution and frame rate matter more than a 4K label. Example: a 720p HD camera can look soft on shared text or slides. **Red flag:** a large "4K" with no frame rate or sensor details.
 2. **Check the autofocus type.** Check: fixed focus, autofocus, or PDAF. **Why it matters:** fixed focus blurs as you move closer; PDAF keeps up with fast motion. **Red flag:** budget FHD models with no focus information.
@@ -234,14 +206,15 @@ For classes or meetings with a whiteboard, screen or several people, wide angle 
 
 USB webcams are usually plug-and-play with no driver, so they work. But 4K and 60fps need USB 3.0 or faster, and there is no local warranty, so test focus, mic and resolution within a week of arrival.
 
-## Related guides
+**Related reading**
 
 - [Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared](/en/blog/2026-webcams-remote-work-head-to-head) — a three-way mid-range webcam comparison.
 - [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — a laptop for online classes.
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — hubs for cameras and card readers.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — the monitor your webcam will sit on.
 - [First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First](/en/blog/2026-budget-mechanical-keyboards-guide) — the rest of the home-office desk.
-## Final Verdict
+
+## Webcams in December 2026: verdict on five models
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

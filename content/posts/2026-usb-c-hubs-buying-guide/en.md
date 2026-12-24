@@ -59,8 +59,6 @@ This guide compares five USB-C hubs on sale on Coupang on 20 December 2026 (Home
 
 ### 1. Homeplanet 7-port USB 3.0 multi-hub, DeX support, 4K mirroring, HUB7C-L — ₩11,990
 
-![Homeplanet 7-port USB 3.0 multi-hub HUB7C-L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/CtKLhpFzt7Aj9BDXCj0mp_C9sSHlBpbNP8Q3gz69eDzw0fmrRepUJI2HnKjQe8op2bmmPpev9uOmb_ZeYR4jlU1k9glLe5LUli21eJN7SPFVuPgc4j-mIhAQFmXAbHOiAjdqyGZbz2gOpoAXDv5OySStubjNHBpR_Jmcmv3gCJ3sqQGt-2iztS_8gF_bIgLLSPM5q7Bggs1AA3jc-DFKlZy4jxSPkDcjzPDBeiz9Lg7txlhcpGBKAtNYF5i9-H5adpJp5RRDL7HB4bF_ISg_mML2DIbVbXI2IQ8sXWXwcUrp5cSp4IQhPPD2nRPeSoq_d7UezVHy9rq8H7McXuIZquxGgYjfWtKGKg4YM5NJsAXyJvgNT63sZfrzwSBreyhxaBmBtOAZ3K3c31fqnF-HTHgCOgjJJS341b8mnOl5LAI5MTAM1FiSvoBCxz0wmfGs2OwHVlYHWvGcVzduZZ5B4a_nUhJoLIn0vcEwlCZDWSPLF5YBB2sKeViEaD-CtvRJGomE67GLWtpOhraVem7njw8=)
-
 The listing reads Homeplanet, 7-port, USB 3.0 multi-hub, DeX support, 4K mirroring and model HUB7C-L. The checked price was ₩11,990 with Rocket Delivery. It lists Samsung Galaxy DeX desktop mode and 4K mirroring, so it is a cheap way to add ports to a phone or laptop. Note that it is USB 3.0 (5Gbps) and the title gives no 4K refresh rate or PD charging wattage — if you want 4K 60Hz or 100W laptop charging, a higher-tier model is the right fit.
 
 **Strengths:** Under ₩12,000 for 7 ports with DeX and 4K mirroring.
@@ -69,11 +67,7 @@ The listing reads Homeplanet, 7-port, USB 3.0 multi-hub, DeX support, 4K mirrori
 
 **Recommended scenario:** A budget around ₩10,000 for phone DeX, USB drives and a mouse.
 
-<p><a href="https://link.coupang.com/a/jDvAcMRLpc" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homeplanet HUB7C-L price on Coupang →</strong></a></p>
-
 ### 2. BasicGear vertical 8-in-1 USB-C 10Gbps multi-hub — ₩32,300
-
-![BasicGear vertical 8-in-1 USB-C 10Gbps hub (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/iOKSswP9McawWVR4iN4DJ06-yBfDipQ-tLLnwu7Zt162PaJ30uqtrh_AXHGeZePeDEU6VavR_ltFYxZMWbff5TM_q2i7sWqBmOlqZKD0Lu4wHgf1NzqAL_kk57zNC1JaVdbgBaerOxaSuEND_Ds6s4rHrFCZaaCGohak5XDzavarJc20XHCeYguwWaIn0Nyju8C2qrWr5jcLhOOAuPA5Tjro9pNxLvf_uF-VtlXq5YZMMEKBWXSUPzVlNObh4f4S8iRSeftT_uZr6BiMHYLDAyG8FbiZAUZcW19PIuL9wKjshJboIxdxTu8zm_14UqOoR6Wi3kTDuRKy0cP0fI1XmQNtKY8Aq35JEUS4qcmrwAJtuj3VCa68I9C0__xOhLczKbj2RdX_JvlRGtLF6A6tnmqod4HKQWks6XmBetPstrDac4EFhoak8GwEwrlgDxktExW429hkVH8QIfI6760yhFLoN4gq8YdblZuv9CRNzKWQOqM3qCfa2aatdHus_fMCzmQxZulRl_TdoN5G63qsQdfe5Okd_44=)
 
 The listing reads BasicGear, vertical, 8-in-1, USB-C, 10Gbps USB multi-hub, silver grey. The checked price was ₩32,300 with Rocket Delivery. The appeal is a 10Gbps (USB 3.2 Gen 2) 8-in-1 hub in the low ₩30,000s, and the vertical shape takes little desk space. The full port list (HDMI, PD, Ethernet, reader) and PD wattage are not all in the title, so check the product page.
 
@@ -82,8 +76,6 @@ The listing reads BasicGear, vertical, 8-in-1, USB-C, 10Gbps USB multi-hub, silv
 **Limits:** HDMI resolution, PD wattage and Ethernet presence need checking on the product page.
 
 **Recommended scenario:** Saving desk space while connecting a 10Gbps external SSD to a laptop.
-
-<p><a href="https://link.coupang.com/a/jDvAcRelwW" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current BasicGear 8-in-1 hub price on Coupang →</strong></a></p>
 
 ### 3. UGREEN Uno 6-port USB 3.2 USB-C hub (10Gbps, HDMI 2.0 4K60Hz, PD100W) — ₩35,900
 
@@ -115,8 +107,6 @@ The listing reads UGREEN Revodok, 12-port, USB 3.2 USB-C, triple monitor expansi
 
 ### 5. Belkin connect universal USB-C 8-in-1 (2.5Gbps Ethernet, 10Gbps, 4K 60Hz HDMI, 100W PD) INC024fqBK — ₩79,900
 
-![Belkin connect universal USB-C 8-in-1 hub (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/YAUwYRi7BN61h5-HYLaLtBUb3SuPP4DIgTkUJmUkuSvcZPgfaFmxVYq--aUSNo_zo9AGh8s0eXeGgid4-NHEpaf5JBqhHx9NM1Ve02qzI-Wwd9x9samMvefvQQLEP1VA3-xjkH4gJZvMSNmQjaizC5BtDh-cH5VXdprVIzU0YZnaoep27KzS_eAloejiPrDMsl8mK5tkwsb5in1gGeTmbwWgPGLgds4sskmZuv18-kpmoFfksUcgSAmzUbOFSBtXpy49-dh0GxxMAhIeQkkk3l6jYyrFqC2kiBf428D7t8tlGKshef0REPzgQj1iMd4_PcxwzNpeeaAK8pp2zzFxaSA0cN7U1XhggXhBT2whbsFF7WlOJwN4o7GsjBqRXy0a9nG_EpK34a0DvNnyPJfz1-0V0ZwCl4lImQjD_Vz430EHQynOEz-TFe17qXiiurdKEeXl_dlOMMvWhYulfRdD1_-d3grMHBcGpWeFpE8MWODQWxD2hBnr38JsvBU0msYpvDXT78mZuAq0)
-
 The listing reads Belkin connect, universal USB-C 8-in-1, 2.5Gbps Ethernet, 10Gbps, 4K 60Hz HDMI, 100W PD and model INC024fqBK. The checked price was ₩79,900 with Rocket Delivery. It is the only one of the five with **2.5Gbps Ethernet**, which matters if you use a 2.5G router or NAS. For ordinary home or dorm Wi-Fi, 1Gbps Ethernet is enough, so weigh the price difference.
 
 **Strengths:** 8-in-1 with 10Gbps, 4K60Hz, 100W PD and 2.5Gbps Ethernet from Belkin.
@@ -125,13 +115,9 @@ The listing reads Belkin connect, universal USB-C 8-in-1, 2.5Gbps Ethernet, 10Gb
 
 **Recommended scenario:** A home with a NAS or 2.5G wired network, or an office that values brand reliability.
 
-<p><a href="https://link.coupang.com/a/jDvAc6yGyq" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Belkin connect 8-in-1 hub price on Coupang →</strong></a></p>
-
 ## Four USB-C hubs on AliExpress (20 December 2026)
 
 ### 1. USB C Hub 8-in-1 (4K HDMI, RJ45, SD/TF, PD) — $2.90
-
-![USB C Hub 8-in-1 4K HDMI RJ45 SD/TF (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5814bf47628f403ba4bc9fec9009426ar.png)
 
 The listing reads USB C Hub 8-in-1 (7in2, 7in1), Type-C 3.1 to 4K HDMI adapter, RJ45, SD/TF card reader and PD fast charge. It showed 26,177 recent orders at $2.90, a 7% discount from $3.14. It has the largest order count here and lists HDMI, Ethernet, card reader and PD together. At $2.90, however, 4K refresh rate (possibly 30Hz), PD pass-through and heat can be limited, so treat it as a secondary hub rather than your main laptop charger.
 
@@ -141,11 +127,7 @@ The listing reads USB C Hub 8-in-1 (7in2, 7in1), Type-C 3.1 to 4K HDMI adapter, 
 
 **Recommended scenario:** A cheap secondary hub for USB drives, a mouse and a monitor.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3cKZiMd" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current USB C 8-in-1 hub price on AliExpress →</strong></a></p>
-
 ### 2. 8 in 2 USB + Type-C hub docking station (3.5mm audio jack, SD reader) — $5.13
-
-![8 in 2 USB + Type-C hub docking station (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/See1847f1343c4b27afb678e3b2fd6664A.jpg)
 
 The listing reads 8 in 2 USB + Type-C hub docking station, 3.5mm audio jack, micro SD card reader, for laptops, tablets and phones. It showed 19,405 recent orders at $5.13, a 1% discount from $5.15. It combines several USB-A ports with a 3.5mm headphone jack and card reader — handy for recent laptops and tablets that dropped the headphone jack.
 
@@ -155,11 +137,7 @@ The listing reads 8 in 2 USB + Type-C hub docking station, 3.5mm audio jack, mic
 
 **Recommended scenario:** Laptop or tablet users who miss a headphone jack and USB-A ports.
 
-<p><a href="https://s.click.aliexpress.com/e/_c34dAAjx" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 8 in 2 hub price on AliExpress →</strong></a></p>
-
 ### 3. HTMCK 5 in 1 USB-C hub (4K HDMI, PD 100W) — $4.47
-
-![HTMCK 5 in 1 USB-C hub (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S924309901c6846ceac5f99bdf267300eS.png)
 
 The listing reads HTMCK, 5 in 1 USB-C hub, 4K HDMI, PD 100W, multiport docking station for laptops, phones and game consoles. It showed 6,617 recent orders at $4.47, a 52% discount from $9.32. With HDMI and PD 100W in a five-port layout, it fits a minimal setup: one monitor and one charger. Check the HDMI refresh rate (30Hz or 60Hz) and USB speed on the product page.
 
@@ -169,11 +147,7 @@ The listing reads HTMCK, 5 in 1 USB-C hub, 4K HDMI, PD 100W, multiport docking s
 
 **Recommended scenario:** A minimal setup with one monitor and a charger.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2x1TPbP" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HTMCK 5-in-1 hub price on AliExpress →</strong></a></p>
-
 ### 4. UGREEN 12-in-1 USB HUB (2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W) — $23.22
-
-![UGREEN 12-in-1 USB HUB (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S60c3dbe0d1e443cfa7fd4d74d6b049cdd.jpg)
 
 The listing reads UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W, for Windows, Dell and HP laptops. It showed 4,371 recent orders at $23.22, a 10% discount from $25.99. It lists a 12-in-1, 2HDMI, 4K120, 10Gbps, RJ45 and PD100W configuration similar to the Coupang UGREEN Revodok 12-port (₩77,900) at around $23 — a large price gap. Triple and 4K120 output still depend on the laptop's USB-C or Thunderbolt output, so check the laptop first.
 
@@ -183,9 +157,7 @@ The listing reads UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10
 
 **Recommended scenario:** A docking station for two monitors, wired LAN and SD cards at an AliExpress price.
 
-<p><a href="https://s.click.aliexpress.com/e/_c41xjKRF" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current UGREEN 12-in-1 hub price on AliExpress →</strong></a></p>
-
-## Picking again by use case
+## From a ₩12,000 expander to 2.5GbE: picking a USB-C hub by use case
 
 **Minimum expansion around ₩10,000:** Homeplanet HUB7C-L (₩11,990) — DeX, 4K mirroring and 7 ports cheaply, but USB 3.0 (5Gbps) with no PD wattage stated.
 
@@ -199,7 +171,7 @@ The listing reads UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10
 
 **Budget AliExpress alternatives:** HTMCK 5-in-1 ($4.47) for HDMI and PD 100W; USB C 8-in-1 ($2.90) for a secondary hub with RJ45 and SD; UGREEN 12-in-1 ($23.22) for a 2HDMI 4K120 dock.
 
-## Pre-purchase checklist
+## Five checks before paying for a USB-C hub
 
 1. **Check that the laptop's USB-C supports DisplayPort output.** Some budget laptop USB-C ports charge and transfer data only, without video. Look for DP Alt Mode or Thunderbolt in the laptop specs.
 2. **Check PD pass-through wattage.** "PD 100W" can be the input rating, and the laptop receives less after the hub's own draw. For a 65W laptop, choose a hub rated PD 100W.
@@ -229,14 +201,15 @@ Yes, when moving large files to an external SSD. 5Gbps (USB 3.0) is theoreticall
 
 It matters if your router and internet line support 2.5Gbps and you transfer large files to a NAS often. On ordinary home or dorm Wi-Fi or a 1Gbps wired line, gigabit Ethernet is enough, so the UGREEN Revodok 12-port (₩77,900) or BasicGear 8-in-1 (₩32,300) can be more economical than the Belkin 8-in-1 (₩79,900).
 
-## Related guides
+**Related reading**
 
 - [Is the CalDigit TS4 Thunderbolt 4 Dock Worth It?](/en/blog/2026-usb-c-hubs-caldigit-ts4-review) — a separate review of a high-end Thunderbolt dock.
 - [Student laptops: CPU, RAM, screen brightness, and battery — what to check first](/en/blog/2026-laptops-buying-guide) — port and spec criteria for the laptop you plug the hub into.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — choosing the monitor that connects through the hub.
 - [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — PD charger and cable criteria.
 - [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — external SSDs to pair with a 10Gbps hub.
-## Final Verdict
+
+## USB-C hubs in December 2026: verdict on five models
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

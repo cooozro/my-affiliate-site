@@ -40,7 +40,7 @@ coverImageSourceUrl: >-
 
 노트북에 썬더볼트 4나 USB4 포트가 있고, 앉을 때마다 케이블을 꽂았다 뺐다 하는 일이 지겹다면 **CalDigit TS4**가 후보가 됩니다. 18개 포트, 98W 호스트 충전, 2.5GbE 이더넷을 한 독에 담은 썬더볼트 4 도킹스테이션입니다. 다만 가격이 만만치 않아, 사기 전에 무엇을 해 주고 무엇을 못 해 주는지 아는 것이 중요합니다. 이 글은 TS4의 공개 사양과 판매 페이지 표기를 기준으로 장점과 한계를 정리하고, 2026년 12월 20일 쿠팡에서 조회한 칼디짓·대체 도킹스테이션 5종과 알리익스프레스 4종을 가격 비교용으로 함께 담았습니다. 직접 실측한 리뷰가 아니며, 판매 제목에 없는 수치는 판매 페이지 확인 항목으로 남겼습니다.
 
-## 이 리뷰는 누구를 위한 것인가
+**이 리뷰는 누구를 위한 것인가**
 
 ![아트뮤 U4D110 썬더볼트4 독 공식 상품 이미지 — 썬더볼트 4 도킹스테이션 비교 상세 컷](/images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-thunderbolt-dock-detail-1.jpg)
 
@@ -50,7 +50,7 @@ coverImageSourceUrl: >-
 
 TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K 모니터, 노트북 충전, 외장 SSD, 유선 네트워크를 한 번에 처리**하는 구성입니다. 전면에는 자주 쓰는 포트(3.5mm 오디오, SD 카드 슬롯, USB-C 등)가 배치되고, 후면에는 DisplayPort, 썬더볼트 4 다운스트림 포트, USB-A 포트, 2.5GbE 이더넷이 배치됩니다. 사진 작업자에게 SD·microSD 슬롯은 촬영 후 동글 없이 카드를 읽을 수 있어 편의가 큽니다. 98W 전력 공급은 16인치 MacBook Pro 같은 대형 노트북도 부하 상태에서 충전을 유지하는 기준이 됩니다. 실제 발열과 소음, 장기 안정성은 사용자 후기와 펌웨어 업데이트 이력을 함께 확인하세요.
 
-## 중요한 사양표
+## CalDigit TS4 공개 사양표와 포트 구성
 
 | 포트 또는 기능 | CalDigit TS4 | 중요한 이유 |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 썬더볼트 4 인증은 TS4가 TB4 포트에서 40Gbps 대역폭을 보장한다는 뜻이지만, 실사용 가치는 다른 포트의 조합에 있습니다. 2.5GbE 포트는 NAS로 대용량 파일을 옮길 때 옛 1GbE 독보다 체감이 큽니다. 호환 호스트에서는 디스플레이 두 대를 지원하므로, DisplayLink 드라이버 없이 두 번째 모니터를 붙이려는 MacBook 사용자에게 유리합니다. 다만 디스플레이 구성은 호스트 기기와 포트 조합에 따라 달라지므로 판매 페이지와 호스트 사양을 확인해야 합니다.
 
-## 장점과 단점
+## CalDigit TS4의 장점과 단점
 
 **장점**
 
@@ -83,7 +83,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 - **포함 케이블 길이:** 포함된 썬더볼트 케이블이 짧아 책상 배치에 따라 더 긴 케이블을 따로 사야 할 수 있습니다.
 - **호스트 호환 확인 필요:** 구형 인텔 Mac의 썬더볼트 3 환경이나 호스트가 4년 이상 된 경우 호환성을 먼저 확인해야 합니다.
 
-## 라이벌 하나, 간단히
+## 아트뮤 U4D110·벨킨 14 in 1과 비교
 
 같은 맥락에서 자주 비교되는 것은 **아트뮤 USB4 썬더볼트4 독 U4D110**(257,000원)과 **벨킨 connect USB-C 14 in 1 썬더볼트4 독**입니다. 아트뮤는 TS4보다 훨씬 낮은 가격에 USB4·썬더볼트4 호환 멀티허브를 표기합니다. 포트 수와 98W·2.5GbE 같은 상위 구성이 꼭 필요하지 않다면 아트뮤가 가격 면에서 유리합니다. 반대로 18개 포트와 2.5GbE, SD 슬롯 2개가 필요하면 TS4의 프리미엄이 정당화됩니다.
 
@@ -99,8 +99,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 ### 1. 칼디짓 포트확장 C타입 썬더볼트4 맥북 도킹스테이션 — 599,000원
 
-![칼디짓 썬더볼트4 도킹스테이션 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/c2g3J4Ywd4k4707Kc03qi_5iZYJyXIhI4N00i5DRrCJ8je7pDg1MFwcH28CGJHYDzoMlgLcMopfZj-JqrBl9NZhU4JCdC0xjF22DvGHKOL97Et0QecjrzaT4Vl3NFtCZxj9roEHSMe9u82C5waAU34084vt7JTw_JDmJHzcMX6LWZvK-EAi92LkJr21NaOjpwsTSVeoztawh1btBK976b5ZxNEQR9_XL-nK3eoCbzz-SVmCicMvTNYosjhkaTqsumJHEkJm_KtRuQI65zbRag3q7xFY_B_jrIaQIgrMiAY-xArrRD-4Zy7tUxlEPuhtgg6sw25z_CHq9zTIKZUNZ380Fj2bZ0L88h_jqOlEL9coT5nBLSmsYZ51KDT0VlJceZRwnk1nUGJm7MczuWeeSHJ4rCsseLXnHNG3mz2TcgEjf6FL0CSFQLyPv6JAOob5eURfBuuOb5oiVESHPbDWS42TJ5Q7tt24hm-CirJZOnM-VWYUR5Lfbj5S1sz_Nhb2e9mHXTij-sz2Phq6j9T-_tNsGlNSV)
-
 판매 제목에 **칼디짓 포트확장 C타입 썬더볼트4 맥북 도킹스테이션**이라고 적힌 매물입니다. 조회 가격은 599,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** 칼디짓 썬더볼트4 도킹스테이션을 이 글의 쿠팡 후보 중 가장 낮은 59만 원대에 내세웁니다.
@@ -108,8 +106,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 **한계:** 판매 제목에 정확한 모델명(TS4 여부)이 적혀 있지 않아 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 칼디짓 썬더볼트4 독을 국내 배송으로 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDBbSOoSC4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 칼디짓 썬더볼트4 독 현재 가격 보기 →</strong></a></p>
 
 ### 2. CalDigit TS4 Thunderbolt 칼디짓 USB허브 — 740,000원
 
@@ -127,8 +123,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 ### 3. 칼디짓 도킹스테이션 — 899,000원
 
-![칼디짓 도킹스테이션 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/AuoVsM_wFcn6udy5Av8UiWslzM-NIea5oDGftG7ry6ojeo1bcGmHMHZWdRSYLVuBCIuIXr7tGlRw-jXXeLIO4-RNvUqiHERlzP8O4F2yfZkYfa2WlOSyWjr9OpTH2pj2lW5BQ81uEECJhYPN_xL0NPJbPfDQu1tSjUm1CyRvF7AHNGseb2Z4c6zcsh9nqxWdMQ5xYDbfLvY0yTZbMA7Ae9jEbjwOuzCkhKsm75BjitFcQC4NVJOmjRjWqfyzQwWJVca1JMQvLG7e3aJrHS2chIh4izBRH_-OS_Yyihojdw-rxCrlgTRtmfCnN1asN1z3brx7-yB7wylSbzR7XvCyDJGB6V9TerFhgVThzoQ_-OYlv70xCcjZKE8fUx42tiHk6kVCvWOJYKD2lm62KyRsoyRAnrpoXmlxkymc9VtVUGTZHo4B4EPA2J6vhFdrjw5McxKiFfhioe4kna7TqaosR_AdGZTwcJn27lQdWvdnb_MG4ETKQl92X7zAPs5fXc4JJGbDj0c3TMkArDEks032GshVJns=)
-
 판매 제목에 **칼디짓 도킹스테이션**이라고 적힌 매물입니다. 조회 가격은 899,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** 칼디짓 도킹스테이션을 로켓배송으로 받을 수 있는 매물입니다.
@@ -137,11 +131,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 **추천 시나리오:** 칼디짓 도킹스테이션을 로켓배송으로 원하고 예산이 넉넉한 경우.
 
-<p><a href="https://link.coupang.com/a/jDBbSYtNkW" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 칼디짓 도킹스테이션 현재 가격 보기 →</strong></a></p>
-
 ### 4. 칼디짓 포트확장 C타입 썬더볼트5 맥북 도킹스테이션 — 449,000원
-
-![칼디짓 썬더볼트5 도킹스테이션 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/k4U0rte56dfYaIetk9avANlUae7Il4FIQ4dqtDMGzFEB51UcJWsYZuBWVytMOXc7e7faNAEpJytLyMRuYEoQXFcLVHObD-Sx3CFSNiUzh0gVWr1apR_hY6Cm8EBStLKLoBDUTZNZsJAbJRONtu5W9eSpDYekqZ9n4UD-5T_r-UQav_HngPrkcd-vkPhlDQbbE8RcRMqsReBCFVikH2c93ROI1yQj8QOnTxJTYcS96qWyb5cxSudOZ6NKPl1YFkaKHbm1ptjBJaBLMU-QiRBAsA0Nv-O4WewmaI6FCuH6tvv45j7QzV34fhGtWtD5Y_V99gjDX2EtI6RvCqHj9Lop7nMK5b42W36yfomTY3hOqzIuqbbzQaLr4Pr1zA3v1BRHol4FcKOAQWyYIE-7QAiXNoyPfMFAKUzP7PRPSQC_fBKcHRcw3Qm11w4KjjoSJ7NGxkgNDzttNC_NRRqSkedbF0oh9nHBVaNb8Tt17qtQgIADdJolu68LCdgngLHMW-Ind-fMSKEgIR6yZv0mhO36)
 
 판매 제목에 **칼디짓 포트확장 C타입 썬더볼트5 맥북 도킹스테이션**이라고 적힌 매물입니다. 조회 가격은 449,000원이고 로켓배송 표시가 있습니다.
 
@@ -150,8 +140,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 **한계:** 썬더볼트5 성능을 쓰려면 호스트 기기도 호환돼야 하고, 세부 포트 구성은 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 최신 썬더볼트5 라인을 원하면서 TS4보다 낮은 가격을 원하는 경우.
-
-<p><a href="https://link.coupang.com/a/jDBbS27YAK" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 칼디짓 썬더볼트5 현재 가격 보기 →</strong></a></p>
 
 ### 5. 아트뮤 USB4 썬더볼트4 독 C타입 멀티허브, U4D110 — 257,000원
 
@@ -173,8 +161,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 ### 1. Acasis 40Gbps Thunderbolt 4 21-in-1 Hub — $209.88
 
-![Acasis 썬더볼트4 21-in-1 허브 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/A1dcbcd36a86d4b418db7f8e4b3dccd14Z.png)
-
 판매 제목에 **Acasis 40Gbps Thunderbolt 4 21-in-1 Hub, Max 90W for Host, 8K 60HZ, TF, SD 4.0, for Mac Mini, Video Editing**이라고 적힌 리스팅입니다. 표시 가격은 $209.88(정가 $233.20에서 10% 할인), 최근 주문 수 209건, 평점 95.4%입니다.
 
 **장점:** 21개 포트와 40Gbps, 호스트 최대 90W, 8K 60Hz, SF 4.0을 표기한 허브입니다. TS4와 포트 수로 비교하기 좋은 모델입니다.
@@ -183,11 +169,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 **추천 시나리오:** TS4급 포트 수를 해외 가격으로 비교하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4rqSczP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Acasis 21-in-1 현재 가격 보기 →</strong></a></p>
-
 ### 2. Hagibis USB4 Docking Station (트리플 디스플레이) — $81.92
-
-![Hagibis USB4 도킹스테이션 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S60af8e2faab0481bba5e7b13d7dd38e3H.jpg)
 
 판매 제목에 **Hagibis USB4 Docking Station, USB C Triple Display Hub, Compatible with Thunderbolt 4/5, 40Gbps, 8K Dock for MacBook Pro Air**라고 적힌 리스팅입니다. 표시 가격은 $81.92(정가 $163.84에서 50% 할인), 최근 주문 수 294건, 평점 98.0%입니다.
 
@@ -197,11 +179,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 **추천 시나리오:** 8만 원대(달러 기준)로 USB4 도킹을 비교하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3CasYu5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Hagibis USB4 독 현재 가격 보기 →</strong></a></p>
-
 ### 3. UGREEN 12-in-1 USB-C 허브 (2HDMI 4K120Hz) — $23.22
-
-![UGREEN 12-in-1 USB-C 허브 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S60c3dbe0d1e443cfa7fd4d74d6b049cdd.jpg)
 
 판매 제목에 **UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W, for Windows Dell HP Laptop**이라고 적힌 리스팅입니다. 표시 가격은 $23.22(정가 $25.99에서 10% 할인), 최근 주문 수 4,371건, 평점 96.2%입니다.
 
@@ -211,11 +189,7 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 **추천 시나리오:** 기본 포트 확장만 필요한 경우의 저가 대안.
 
-<p><a href="https://s.click.aliexpress.com/e/_c37TEw73" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN 12-in-1 현재 가격 보기 →</strong></a></p>
-
 ### 4. UGREEN Uno USB C HUB 6-in-1 — $23.51
-
-![UGREEN Uno 6-in-1 USB-C 허브 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S9e7b9f8a11ad4a5f915b02e6b69f65bb4.jpg)
 
 판매 제목에 **UGREEN Uno USB C HUB 6-in-1, 4K60Hz, PD100W, 10Gbps USB3.2, Splitter Adapter for Laptop, MacBook Pro Air**라고 적힌 리스팅입니다. 표시 가격은 $23.51(정가 $37.32에서 37% 할인), 최근 주문 수 4,108건, 평점 96.9%입니다.
 
@@ -224,8 +198,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 **한계:** 포트 수가 6개라 TS4의 18포트와는 용도가 다릅니다.
 
 **추천 시나리오:** 출장·외부 작업용 가벼운 허브가 필요한 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3NWtfFB" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN Uno 6-in-1 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -249,7 +221,7 @@ TS4는 호스트에 최대 98W를 공급하므로 중간 부하에서 16인치 M
 
 칼디짓은 긴 제품 수명 주기와 펌웨어 업데이트로 알려져 있습니다. TS4는 출시 후 시간이 지났지만 여전히 추천되는 독이며, 알루미늄 구조도 내구성이 좋은 편입니다. 다만 펌웨어·호환성은 판매 페이지와 제조사 공지를 확인하세요.
 
-## 구매 / 대기 / 건너뛰기
+**구매 / 대기 / 건너뛰기**
 
 **구매를 권하는 경우:** 썬더볼트 4 노트북과 고정 책상이 있고, 18개 포트와 98W 충전, 2.5GbE를 매일 쓰는 경우입니다. 이 글의 쿠팡 조회가로는 599,000–740,000원대이며, 리퍼·할인 여부를 판매 페이지에서 확인하세요.
 
@@ -257,20 +229,21 @@ TS4는 호스트에 최대 98W를 공급하므로 중간 부하에서 16인치 M
 
 **건너뛰기를 권하는 경우:** 자주 이동하거나, 마우스와 모니터 한 대만 쓴다면 TS4는 과합니다. 아트뮤 U4D110(257,000원)이나 알리 UGREEN 멀티허브($23.22)를 보세요. TS4는 여행 액세서리가 아니라 책상의 중심입니다.
 
-## 이런 분께 추천 / 이런 분은 패스
+**이런 분께 추천 / 이런 분은 패스**
 
 **이런 분께 추천:** 썬더볼트 4·USB4 노트북으로 고정 책상을 쓰고, 모니터·웹캠·마이크·외장 SSD·유선 랜을 케이블 하나로 처리하고 싶은 분. 2.5GbE와 SD 슬롯이 필요한 사진·영상 작업자에게 특히 맞습니다.
 
 **이런 분은 패스:** 가끔 허브만 필요한 분, 휴대용 허브를 찾는 분, 예산이 30만 원 이하인 분은 TS4를 패스하고 아트뮤·UGREEN 같은 가벼운 허브를 고르세요. 구형 썬더볼트 3 호스트라면 호환성을 먼저 확인하세요.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 허브 선택 기준을 정리한 글입니다.
 - [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 독에 붙일 외장 SSD 비교입니다.
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 책상 키보드 리뷰입니다.
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 독에 연결할 모니터 비교입니다.
 - [화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지](/ko/blog/2026-webcams-remote-work-head-to-head) — 독에 꽂아 쓸 웹캠 비교입니다.
-## 최종 평가
+
+## 2026년 12월, CalDigit TS4는 사야 할까
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
