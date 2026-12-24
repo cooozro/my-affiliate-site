@@ -95,21 +95,16 @@ The listing reads **Apple iPhone 17 Pro unlocked**. On 20 December 2026 it was *
 
 ### 3. Google Pixel 10 Pro US unlocked unit — from ₩1,434,000
 
-![Google Pixel 10 Pro US unlocked (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/EHJl7LM7-1wC7cJOEEscLtzvyE8sCvO5NNcOa7qRMitiUQTGZGbc4DaINDVG769PHINgwkaPBYSiVhe4kVb-lqbbKaptkGTjzx4F4zgnrvby4qoRF2bArOExS2s77D1O3hNK1ZhbtQGtfdSfT8Oa8mvNp_lh0Aq6BsAFl4U4_FhE5OlhaE-rx9fo4K4QO-ERvvafmDTzeWUNp5g9gc5jGQ0ihMpcckduSuKWseJ7qX5_CpFxOZ8QkU9Qab3v_FWl0OtpRabWEgWepwuS0CyaABpD7QZ00rMRH-z_Roh3ebothifZeoalgsDyO2VgkFWCPjdyxNvMGHiLxXNh8Uai95nfmPz-KpULnU3YrYGG01yctjJGwYwx5FYkXwnNqB3YIgY57wZX7QaXpzlBK1xvpi9xIEsiKwe_5fnSdx1X3UY1puzB5JBV6MSYX928GI3KArbfY3jktP1EI5WSL_CGISXRy4Min2LQDMDrxKnBmRSyHLcgjRVwAC4xoaryrQd8-VOsE3OWnHWg7vn9N_WRchd21Fk2Jzf9ufXnBSYpwWY_Wg==)
-
 The listing reads **Google Pixel 10 Pro, smartphone, US version, unlocked unit**. On 20 December 2026 it was **from ₩1,434,000** (options around ₩1,625,000) with no Rocket Delivery badge.
 
 **Strengths:** the lowest starting price of the three (₩1,434,000) for an unlocked unit.
 
 **Limits:** a US import — check Korean carrier bands, eSIM/SIM, local repair options and certification marks; with no Rocket Delivery, shipping and returns may be slower.
 
-**Best scenario:** a buyer who can check carrier and warranty terms and wants the Pixel camera and software at the lowest price.
+**Best scenario:** a buyer who can check carrier and warranty terms and wants the Pixel camera and software for the least money.
 
-<p><a href="https://link.coupang.com/a/jDzancntT2" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pixel 10 Pro US unit on Coupang →</strong></a></p>
 
 ### 4. Asspuxk Pixel 10 Pro XL compatible magnetic ring stand case + film set — ₩13,900
-
-![Pixel 10 Pro XL compatible magnetic case set (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/IihTnUlvht7ad-UjIvOZggsHGzNFK2E_HuTlf-UCa1BXkkfb36RiD0TOKkdMSIc7dfX7MR3uFShUjkQHmq8ncQ_F6aP_PjC3d8uorclpQyxpBqj9yXtrQLVCpPXLeMc1IKQKN0B9pp9CJRUFsbljWGA7wYYtkz6BFs_oFiC8wU7Dd59nYbQVQhAs82BwrfUDgoUT8abpw41UVFZxoOzTqO-hKx0gMh9vw04gDZS1jSQxNpfZSIW0aFsqVtgg4-n2o_osryZf7WMg1o_1ZiCWMZnjx2AR55o6oCdw7M4-5P4-Gk0AyPYD8wuk2RA2sqIptP08aYhk7oF_UTqfNWzbDLRfQ7T_D0UKMgCUF8N-EiEoj_AycED-X1W1g1snU7D65hsjp4DIRt8fl-3qA-7hFNVjLh6weNykEryMMj-MqDhHVmmJHIRK7hJ8wpgwJ2J3_6nio1yArnc_-AbfbWW-1r5ipdXvHgbflnVb3PfcIS7G7Uw0W3WdtKfLIiPXghM23V2CLt91R_LfzAnqMyHAv5Vop0Mv9Pg=)
 
 The listing reads **Asspuxk, Pixel 10 Pro XL compatible, magnetic ring stand, translucent matte case, strap, screen protector film, camera protector film set**. The price checked on 20 December 2026 is ₩13,900 with Rocket Delivery.
 
@@ -119,11 +114,8 @@ The listing reads **Asspuxk, Pixel 10 Pro XL compatible, magnetic ring stand, tr
 
 **Best scenario:** finishing case, film and camera protection for a Pixel 10 Pro XL for about ₩14,000.
 
-<p><a href="https://link.coupang.com/a/jDzanioQ7E" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pixel 10 Pro XL case set on Coupang →</strong></a></p>
 
 ### 5. Flat iPhone 17 clear magnetic case — ₩26,600
-
-![Flat iPhone 17 clear magnetic case (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/HCX9-V_b_AWGN-cVHJ2ff02491BowkpHEJ_n8rqPeh7JrT9mZYHMOJxJh1ydKdvWQ9dGj-rDxlSdu3q8mK3UsQ3XuJb6EcDsiQmSCRoi7hvGDj3zxXN7ZsYeKvC8HLPfm7njMjCLmW02x3QYNWrX2tq-kAK42ViOZr8laHCyNQ7zvSUXdA9VNHLMgWI2w6kTEeAR-kq2WRjNmALAFOSfChe6QN05lYidf2U7FXEANf0QJTi3V4vy-lpZLcN_YWIX0YARLd9C83d77k91AZoO5ZqaDUG1mWpzuK0e0O7eCMQ_RKfKduGyuiWGd2XoIQFjNf4a8U1-H9hpqJ0wMVKXlHy8WScqQ52YzteFeBHGW2P-cR8lhJvZWV5ggydWDIDrWwjB_LRhT8YLDAr6yH82yOoUTFdQiiQihHqsRMQD06KSSHAwZ5dvALxGzbkKc0bf5HXieoSRn6ip5pnguFSjpyJmz5n5veCmbPDLU9aMep2Q-02kyntvMtIZ2o8u2lSguysDIBj5OqzKzcwqzpPa4GZ9vJz2ic0=)
 
 The listing reads **Flat, iPhone 17, clear, magnetic case**. The price checked on 20 December 2026 is ₩26,600 with no Rocket Delivery badge.
 
@@ -133,9 +125,6 @@ The listing reads **Flat, iPhone 17, clear, magnetic case**. The price checked o
 
 **Best scenario:** showing an iPhone 17's colour while using MagSafe accessories.
 
-<p><a href="https://link.coupang.com/a/jDzannSoge" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the iPhone 17 clear magnetic case on Coupang →</strong></a></p>
-
-## Four flagship accessories on AliExpress (checked 20 December 2026)
 
 AliExpress has cases and MagSafe power banks for all three cheaper than Coupang. Prices are in dollars; select the exact model option and check delivery time.
 
@@ -151,7 +140,6 @@ The listing reads **Transparent Electroplated Magnetic Stand Case Cover For Sams
 
 **Best scenario:** adding a MagSafe stand and wireless-charging case to a Galaxy S26 Ultra cheaply.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3K3i29J" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the S26 Ultra case on AliExpress →</strong></a></p>
 
 ### 2. iPhone 17 Pro compatible luxury matte magnetic case — $13.03
 
@@ -165,11 +153,8 @@ The listing reads **Luxury Magnetic Matte Soft Phone Case For iPhone 17 Pro Max 
 
 **Best scenario:** a fingerprint-resistant matte case with MagSafe for an iPhone 17 Pro.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3VmTpSN" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the iPhone 17 Pro case on AliExpress →</strong></a></p>
 
 ### 3. Pixel 10 Pro XL compatible MagSafe metal lens-frame case — $40.96
-
-![Pixel 10 Pro XL compatible MagSafe case (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S19c8fef1b2384b87bbae777b721f42dc3.jpg)
 
 The listing reads **Case For Google Pixel 10 Pro XL 11 Pixel11 For MagSafe Magnetic Cooling Honeycomb Mesh Protective Cover Metal Lens Frame Shell**. It was $40.96 (0% off, 879 recent orders, 94.1% rating).
 
@@ -179,11 +164,8 @@ The listing reads **Case For Google Pixel 10 Pro XL 11 Pixel11 For MagSafe Magne
 
 **Best scenario:** a Pixel 10 Pro XL wanting MagSafe and metal lens protection together.
 
-<p><a href="https://s.click.aliexpress.com/e/_c35VrjnP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pixel 10 Pro XL case on AliExpress →</strong></a></p>
 
 ### 4. UGREEN Magflow Air magnetic power bank 5000mAh (Qi2 15W, 20W) — $42.10
-
-![UGREEN Magflow Air magnetic power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S209837b8fdf04a718a68245cbf669ff4O.jpg)
 
 The listing reads **UGREEN Ultra Slim 20W Qi2 15W Magnetic Power Bank 5000mAh Magflow Air PowerBank for Magsafe Wireless Charging for iPhone 17 Pro**. It was $42.10 (0% off, 2,991 recent orders).
 
@@ -193,13 +175,12 @@ The listing reads **UGREEN Ultra Slim 20W Qi2 15W Magnetic Power Bank 5000mAh Ma
 
 **Best scenario:** a light top-up for a flagship phone still in its case.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3c3shY1" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the UGREEN Magflow Air on AliExpress →</strong></a></p>
 
 ## FAQ
 
-### Among the Galaxy S26 Ultra, iPhone 17 Pro and Pixel 10 Pro, which is the most sensible buy now?
+### Among the Galaxy S26 Ultra, iPhone 17 Pro and Pixel 10 Pro, which is the most sensible upgrade right now?
 
-For a Korean official unlocked phone with fast delivery, the Galaxy S26 Ultra (from ₩1,713,300) or iPhone 17 Pro (from ₩1,536,390) is safer. The lowest price is the Pixel 10 Pro US import (from ₩1,434,000), but only if you can verify the import's carrier, warranty and certification terms.
+For a Korean official unlocked phone with fast delivery, the Galaxy S26 Ultra (from ₩1,713,300) or iPhone 17 Pro (from ₩1,536,390) is safer. The cheapest option is the Pixel 10 Pro US import (from ₩1,434,000), but only if you can verify the import's carrier, warranty and certification terms.
 
 ### Can I use a US-version Pixel 10 Pro unlocked in Korea?
 
@@ -217,26 +198,27 @@ Unlocked means paying the phone upfront with no contract or early-termination fe
 
 Case, film and power bank together run roughly ₩30,000–100,000. For example: the Pixel 10 Pro XL Coupang case set at ₩13,900, the iPhone 17 Pro matte MagSafe case at $13.03 plus the UGREEN power bank at $42.10, and the Galaxy S26 Ultra magnetic stand case at $16.06.
 
-## Who should buy and who should skip
+## Who benefits from an upgrade now — and who should wait
 
 **Who should buy:** a buyer whose current phone battery is below 80% or out of security updates and who wants a Korean official unlocked flagship — the Galaxy S26 Ultra for the S Pen and large screen, or the iPhone 17 Pro to stay on iOS — or an experienced importer ready to verify carrier and warranty terms for the cheapest Pixel 10 Pro.
 
 **Who should skip:** a buyer whose current phone is healthy and still patched, anyone who cannot check US-import carrier, eSIM and warranty terms for the Pixel, or anyone expecting a large performance jump from one generation at these prices.
 
-## Related guides
+**Further reading**
 
 - [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the foldable comparison review.
 - [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for phone photos and videos.
 - [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a big-screen companion to a flagship phone.
 - [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a Bluetooth speaker for the phone.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — indoor gadgets for summer.
-## Final verdict
+
+## Three flagship phones in December 2026: the final call
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
 | Galaxy S26 Ultra unlocked (from ₩1,713,300) | Korean official unlocked with fast delivery | The ₩1.7 million start is too much or you want a lighter phone |
 | iPhone 17 Pro unlocked (from ₩1,536,390) | Staying on iOS with an unlocked phone | Top storage around ₩2.3 million is hard to justify |
-| Pixel 10 Pro US unlocked (from ₩1,434,000) | You can check carrier and warranty terms for the lowest price | You need local service, certification and Rocket Delivery |
+| Pixel 10 Pro US unlocked (from ₩1,434,000) | You can check carrier and warranty terms to pay the least | You need local service, certification and Rocket Delivery |
 | Pixel 10 Pro XL case set (₩13,900) | Case, film and camera cover for the XL in one buy | You have a base Pixel 10 Pro or another model |
 | iPhone 17 clear magnetic case (₩26,600) | Showing the iPhone 17 colour with MagSafe | You are looking for an iPhone 17 Pro case |
 

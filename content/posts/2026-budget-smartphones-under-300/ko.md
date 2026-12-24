@@ -47,7 +47,7 @@ noindex: false
 
 | 용도 | 쿠팡 추천 (가격) | 알리익스프레스 대안 (가격) | 먼저 볼 것 |
 | --- | --- | --- | --- |
-| 최저가 입문·보조폰 | 갤럭시 A16 자급제 SM-A165N (149,890원) | Cubot A50 ($129.99) | 자급제 보증과 기본 스펙 |
+| 가장 저렴한 입문·보조폰 | 갤럭시 A16 자급제 SM-A165N (149,890원) | Cubot A50 ($129.99) | 자급제 보증과 기본 스펙 |
 | 부모님·학생용 공기계 | 갤럭시 점프4 128GB SM-M366 (217,060원) | Blackview Wave 7C ($137.06) | 미사용 여부와 3사 호환 |
 | 최신 A 시리즈 | 갤럭시 A17 자급제 SM-A175N (318,950원) | Cubot KingKong ES 5 ($170.99) | 최신 모델·자급제 보증 |
 | 카메라·성능 상급 | 갤럭시 S23 FE 256GB A등급 (274,800원) | realme P4 Lite ($209.90) | 리퍼 등급·보증·구성품 |
@@ -59,11 +59,11 @@ noindex: false
 
 ![삼성전자 갤럭시 A16 자급제 SM-A165N (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/BnduzIC4Ofrj7yT7BpoWoLiqeIVC8M_86bqrC5UHDILh164D0Q68bZe6VDPaEXAiIKNKgHGzDqnROGgEctXgscYg4UHGQ8KlGY_qQA9DjAiKOJL9jH9GF-jEcERJsXF6O7FDpjnELeYgqQOwxPcqlQ9WjxWaaPS2AOVwkukVjrY0850d_kozDxJ9eZH9J56XiPKyc76auItEpOWIx3davIrF-HE4EU_cCRLmpoeiWO0kp7rBVhkrc7v-2p5UjqapChz4YtmqeJYcumhIPFEqTTBBCUKWsYIqu6moowtfUsp5cVB_r1jhCFeoTeY5EC2OjsiBWlOscoJmqam3w3BYpTDagj5NzhXjDWnPb0umurOK9MQjyoZwrlTQw9jxP5jRb8TTaTnIsopep6Q8w0vK7YL49WuTNhsYyaVa9CBf_q6w6T-zo3dyBgV92YLn9CzzjmJ8Yhia7dGNljJXWCv7JvZ3Z3BQ6tHOHY8jhPCjr7WKGj99RsKVDsJObbYrvqCGG_qgcjfF_Z2WRyvzlaWdod-hVVnMlN6JwvSI8ApXGIM5RVs=)
 
-판매 제목에 삼성전자 갤럭시 A16 자급제, 모델명 SM-A165N이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 149,890원이고 무료배송 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 저렴하며, 자급제 신품이라 삼성 서비스센터 보증을 받을 수 있는 점이 핵심입니다.
+판매 제목에 삼성전자 갤럭시 A16 자급제, 모델명 SM-A165N이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 149,890원이고 배송 조건 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 저렴하며, 자급제 신품이라 삼성 서비스센터 보증을 받을 수 있는 점이 핵심입니다.
 
 판매 제목에는 저장용량, 램, 칩셋, 배터리 용량이 적혀 있지 않습니다. 갤럭시 A16은 LTE와 5G 모델이 나뉘어 있는 경우가 있으므로, 모델명(SM-A165N)이 어떤 통신 규격인지 판매 페이지에서 확인해야 합니다. 부모님 첫 스마트폰, 학생 보조폰, 알뜰폰 유심용으로 15만 원 안팎에 삼성 보증을 챙기고 싶을 때 적합합니다.
 
-**장점:** 149,890원에 삼성 자급제 신품과 무료배송을 챙긴 최저가 모델입니다.
+**장점:** 149,890원에 삼성 자급제 신품과 배송 조건을 챙긴, 이 글에서 가장 저렴한 모델입니다.
 
 **한계:** 저장용량·칩셋·통신 규격이 제목에 없어 판매 페이지 확인이 필요합니다.
 
@@ -73,9 +73,7 @@ noindex: false
 
 ### 2. 삼성 갤럭시 점프4 128GB SM-M366 미사용 공기계 — 217,060원
 
-![삼성 갤럭시 점프4 128GB SM-M366 공기계 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Lx_s6H4AZya4VLLSLyAGs4yEKtMieQ6BIDHGpL0Kole_BNmZQN_YZU4beuMnBXeWmbC2mWOP_y7nqaXKYJ1NFpR_l03gwJnBFsX_a69CgQYloRFOGl0BJqxocnZ2-ghi7_k1lNmHwDuB_-NbBfcq1Cqrre9O5afgakfWLSPlk4ct1bxCmDLb4HL6u45pF8SH2PaUlPPhOb-rxGw4iExBnf8Y8HBOIcQ4ZzF6jJlR6Olr_QUTEZJI8F-zG5YJhq7tkqwjJTNs1bNhGif22NHHwxK1008DY34x5Y-quQLBfRw2L6dsI9SI-Z7fa7Ixj-uOOMkIj6MTcZ8J4s9a4jnG4G2wJuEWWvJCGdljEl0wQq0GQkaxFWWBWxEXhnj4fpSVAEFL1wFEBpZxTeVTNIg0SCrUPCpKuvl3yqM9msF4VrP2EaVZnkd5LY-mxCK5YK7nvH7MFecn31N37Kr2VSyp5oEhKqmY6LSKI_NXpB7zxNlFbmGYnhGdypV83rQS3UrcBr9SyvchcLRyuHWPb1QMzCN-nOjWJ7gxNzSs0PLa5UxVOw==)
-
-판매 제목에 삼성 갤럭시 점프4, 128GB, 모델명 SM-M366, 미사용 공기계 새상품, 3사호환 알뜰폰이라고 적힌 모델입니다. 조회 가격은 217,060원이고 무료배송 표시가 있습니다. 점프 시리즈는 국내 이동통신사 전용 라인업으로 알려져 있으며, 이 리스팅은 3사 호환 알뜰폰 유심을 염두에 둔 미사용 공기계입니다.
+판매 제목에 삼성 갤럭시 점프4, 128GB, 모델명 SM-M366, 미사용 공기계 새상품, 3사호환 알뜰폰이라고 적힌 모델입니다. 조회 가격은 217,060원이고 배송 조건 표시가 있습니다. 점프 시리즈는 국내 이동통신사 전용 라인업으로 알려져 있으며, 이 리스팅은 3사 호환 알뜰폰 유심을 염두에 둔 미사용 공기계입니다.
 
 "미사용 공기계"는 개통 이력 없이 판매되는 제품이라는 뜻이지만, 개인 판매자·유통 제품이므로 제조사 정품 보증 조건과 초기 불량 교환 기간은 판매 페이지에서 확인해야 합니다. 판매 제목에는 칩셋·배터리·화면 사양이 없습니다. 128GB 저장공간과 20만 원 초반 가격을 원하고, 3사 통신사 유심과 알뜰폰을 모두 고려하는 경우에 맞습니다.
 
@@ -85,13 +83,12 @@ noindex: false
 
 **추천 시나리오:** 통신사 약정 없이 알뜰폰 유심으로 쓰는 부모님·학생용 폰.
 
-<p><a href="https://link.coupang.com/a/jDurxllnu8" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 갤럭시 점프4 현재 가격 보기 →</strong></a></p>
 
 ### 3. 삼성전자 갤럭시 A17 자급제 SM-A175N — 318,950원
 
 ![삼성전자 갤럭시 A17 자급제 SM-A175N (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/RXhCUqmHrwnu-uplReyaIf-CokFgEeha8BvHhF7hlAgeoLYOpvj75_JKpYXTaji8oiK9t2xBKglwsUj7PT1_KxI8f9tPQTfvAESUZOozPHyyM0oBavMml0VlcENcVlCXp7_4pXUQD_Ba49pffKCuDD135Tkmcm1m69s7-zh8SQqs3feiSaZLk3SjffKuMPDP8X0pKUSeQ4Zf83kwGEcINJTHda7TsTymHxN3rU5hJ7k5yWbiCV0huS1iKDTGn2et5kcFHhvk8wqYfBnmLrYlaCthnlWJurP9rYlW7x1HCz8MnqiO7dOqn-9RKnNYWXPo4ZDyCbds7sUOfe2FDpkfwlZAtxhsDdzhygqsuNmwL_eVOwbj9E8QYOgbMnxzd8OyxqUDJL1UtnPXMyJE6o9bQ9dFzmsIrTO0LprtljRJWKJ38Zee0ywATZ2IFbkFEcHJvSWt2LjUbmV7giVs5_-UrBN7bn9Am9KoOAjVNGg78ZXpr6wJgvCj_koV5oi_Si9BxRklwDvqC5-51X6QVOoJBr3cu1_58egvXZJ4fZM4XaiW1zc=)
 
-판매 제목에 삼성전자 갤럭시 A17 자급제, 모델명 SM-A175N이라고 적힌 모델입니다. 조회 가격은 318,950원이고 무료배송 표시가 있습니다. A16의 다음 세대에 해당하는 이름으로, 30만 원대 초반에 최신 A 시리즈 자급제 신품을 사는 구성입니다. 자급제라 삼성 서비스센터 보증 대상입니다.
+판매 제목에 삼성전자 갤럭시 A17 자급제, 모델명 SM-A175N이라고 적힌 모델입니다. 조회 가격은 318,950원이고 배송 조건 표시가 있습니다. A16의 다음 세대에 해당하는 이름으로, 30만 원대 초반에 최신 A 시리즈 자급제 신품을 사는 구성입니다. 자급제라 삼성 서비스센터 보증 대상입니다.
 
 판매 제목에는 저장용량(128GB·256GB 등), 램, 칩셋, 배터리 용량이 적혀 있지 않습니다. 같은 A17이라도 판매처와 옵션에 따라 가격이 27만–37만 원대로 달라지므로, 판매 페이지에서 저장용량·색상·구성 옵션을 확인하고 비교해야 합니다. 삼성 A 시리즈는 최근 모델에 대해 장기 보안 업데이트를 공표해 왔지만, A17의 정확한 업데이트 연수는 삼성 공식 페이지에서 확인하세요.
 
@@ -105,9 +102,7 @@ noindex: false
 
 ### 4. 갤럭시 S23 FE 256GB A등급 리퍼 (다원트레이드) — 274,800원
 
-![갤럭시 S23 FE 256GB A등급 리퍼 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/uQ6V6qVDuvcPzR8quS9Oyd_2ei9uX0RYcaTxk0mW9qsHrqmdRKgAZdINzVnSUClds6l_AkmPWxNYwTfft7wBxnPCEkdaXufxXBbf7rX9BAq94wyYSgQEwM_IYRDjQ6SnaBmZA_vSaVU41w8V1v76ifHq5ZJk4fF3cvY68xBlJ0rqxh87s21zuyImbC-fiYUj7m52ZY_-Z8KTYbNeBQz8b1SQGD8EZNnmjhaU82pnS_-DnjlhtwkGKL1hX3czi9-H1itBJwBBX35447NOuB2TDq5fczEgTbocIAY4kCzXfWEQfbBdaLw7hwArpNamSe7hYvuyHtB_d2IKbLZtydNN79JBo4dWvkNfB7ipFBhwINGkXoYN491aNODRf6adn09G76GOOuibD_AAb4qiTGIM-Fsm6JaBEIltoZ6dVOY66gzbnAzd8sdP1cRExRApM0yGn0jZC9_bRAL-kZ_ZtDkPUhx2O6LCbbzK2wrTWy0W0MHckIC-kQ9QPPVsLAMXJESiJ-CQw55DMYIL1-Secy1M0ijTlFAMLkMPf7pinKw_WZLkvsz_)
-
-판매 제목에 다원트레이드 A등급, 갤럭시 S23 FE 256GB, 풀 패키지 구성품이라고 적힌 리퍼 제품입니다. 조회 가격은 274,800원이고 무료배송 표시가 있습니다. 같은 30만 원 안팎에서 신품 A 시리즈 대신 플래그십 계열 S23 FE(256GB)를 A등급 리퍼로 사는 선택지입니다.
+판매 제목에 다원트레이드 A등급, 갤럭시 S23 FE 256GB, 풀 패키지 구성품이라고 적힌 리퍼 제품입니다. 조회 가격은 274,800원이고 배송 조건 표시가 있습니다. 같은 30만 원 안팎에서 신품 A 시리즈 대신 플래그십 계열 S23 FE(256GB)를 A등급 리퍼로 사는 선택지입니다.
 
 리퍼는 새 제품이 아닙니다. A등급은 외관·기능 검수 기준에서 등급이 매겨진 것이므로, 판매 페이지의 등급 설명(잔기스·배터리 효율·보증 기간)을 꼭 확인해야 합니다. 판매 제목에 "상세페이지 확인필수"라고 적혀 있듯 구성품과 보증 조건이 이 리스팅의 핵심입니다. 삼성 보증이 아니라 판매처 자체 보증일 가능성이 크므로, 초기 불량·반품 정책을 확인하고 3년 이상 쓸 계획이면 신품 자급제와 비교하세요.
 
@@ -117,13 +112,10 @@ noindex: false
 
 **추천 시나리오:** 신품보다 카메라·성능을 우선하고, 리퍼 보증 조건을 확인할 수 있는 경우.
 
-<p><a href="https://link.coupang.com/a/jDurxv55DU" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 갤럭시 S23 FE A등급 리퍼 현재 가격 보기 →</strong></a></p>
 
 ### 5. 모토로라 G56 5G 256GB 자급제 공기계 — 339,000원
 
-![모토로라 G56 5G 256GB 자급제 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/ete5HvIvowGM-gyCeuFcLzCUvATeA2uszkevAeuOPUzk-GnIGBHILmscb0jdjg-otFrlkHiWbI0tPgLqCr7I6TR9L7Q7ywDhDp3OIsQBXl5X4yakmQxzgFKV-nDCdiFPe_ZtiATzRWXfjXWVLWZjNJJBEqd8NeP6_SBxyjf96TC_a3bMn-CS87hmEMLA1MyNQ3e-4tjkb8QfwRUjK7exeZQ0EX2dh67We3Pm9sB6huRVP6n4sJtPrAGhuA_r3k-9p6baOD1rrfsn8pn30iX3RYm21P2IXuSF686uQinHG7jzHVtNI-9NfQCECJxSpWvb7p5_g74IBjflhxZJsVNFVM7r35Zx1aYSFQkMEw-bh3kN9LXphOl7tlEghIHTHh0bS-1KtMO3os44GxDfemaminwQ88sRHdW7qMtnWSdXN-pOoxLj8fMWQebN-V27U2RmvyLtFs3fZYJMX-BEmrv7wQZ-hu4-zOG_tAleElO8DphPfE-ptg_3Fy_IyXIeEEhx7dc2SYskjlgIcXg6l25O6cGbVtLT3f-76NmZDpBbg-5WAg==)
-
-판매 제목에 모토로라 G56 5G, 256GB, 자급제 공기계 새상품이라고 적힌 모델입니다. 조회 가격은 339,000원이고 무료배송 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 비싸지만, 제목에 5G와 256GB 저장공간이 명시된 모델입니다.
+판매 제목에 모토로라 G56 5G, 256GB, 자급제 공기계 새상품이라고 적힌 모델입니다. 조회 가격은 339,000원이고 배송 조건 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 비싸지만, 제목에 5G와 256GB 저장공간이 명시된 모델입니다.
 
 판매 제목에는 칩셋, 배터리 용량, 화면 크기, 업데이트 기간이 없습니다. 모토로라의 G 시리즈는 가격 대비 저장공간·배터리를 강조해 왔지만, G56 5G의 국내 주파수(5G 밴드) 지원과 업데이트 정책은 판매 페이지와 모토로라 공식 스펙에서 확인하세요. 자급제 새상품이라 256GB 저장공간과 5G를 30만 원대 중반에 원하는 사람에게 맞습니다.
 
@@ -133,13 +125,10 @@ noindex: false
 
 **추천 시나리오:** 저장공간 256GB와 5G를 자급제 신품으로 34만 원 안팎에 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDurxBwvUO" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 모토로라 G56 5G 현재 가격 보기 →</strong></a></p>
 
 ## 알리익스프레스에서 고르는 30만 원 이하 스마트폰 4종 (2026년 12월 20일 조회)
 
 ### 1. Cubot A50 (6.58인치 FHD+, 16GB 램, 128GB, 5000mAh) — $129.99
-
-![Cubot A50 안드로이드 스마트폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S718a95d74cbc46be997d04c01142a12bw.jpg)
 
 판매 제목에 Android 16, 6.58인치 FHD+, 옥타코어, 16GB(6+10) 램, 128GB 저장, 5000mAh, 48MP+16MP 카메라, NFC라고 적힌 리스팅입니다. 최근 주문 수 615건, 표시 정가 $199.99에서 35% 할인된 $129.99로 조회됐습니다. 16GB(6GB 실제+10GB 확장)와 128GB, 5000mAh를 13만 원 안팎(달러 기준)에 담은 구성입니다.
 
@@ -149,13 +138,10 @@ noindex: false
 
 **한계:** 국내 LTE·VoLTE·5G 밴드 호환과 AS는 직접 확인해야 합니다.
 
-**추천 시나리오:** 국내 통신 호환을 확인한 뒤, 서브폰·여행용으로 최저가 스마트폰을 원하는 경우.
+**추천 시나리오:** 국내 통신 호환을 확인한 뒤, 서브폰·여행용으로 가장 저렴한 스마트폰을 원하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3nfxEqt" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Cubot A50 현재 가격 보기 →</strong></a></p>
 
 ### 2. Blackview Wave 7C (6.56인치 HD+, 5000mAh, 64GB, IP54) — $137.06
-
-![Blackview Wave 7C 스마트폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Se444eafce72448ed9ee252e33dfe2e57O.jpg)
 
 판매 제목에 6.56인치 HD+ IPS 디스플레이, 5000mAh, 64GB, IP54, 32MP 카메라, AI 폰이라고 적힌 리스팅입니다. 최근 주문 수 295건, 표시 정가 $152.29에서 10% 할인된 $137.06으로 조회됐습니다. 5000mAh와 IP54(생활 방수)를 표기한 보급형 모델입니다.
 
@@ -167,11 +153,8 @@ noindex: false
 
 **추천 시나리오:** 통화·메시지·간단한 영상 위주로 저렴한 서브폰을 찾는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3EQld9L" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Blackview Wave 7C 현재 가격 보기 →</strong></a></p>
 
 ### 3. Cubot KingKong ES 5 (6.88인치 120Hz, 24GB 램, 256GB, 7000mAh) — $170.99
-
-![Cubot KingKong ES 5 러기드 스마트폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa8141951fb314777b5845d3b17a54d4aT.jpg)
 
 판매 제목에 Android 16, 러기드, 최대 24GB 램(12+12), 256GB 저장, 6.88인치 120Hz 화면, 7000mAh 대용량 배터리라고 적힌 리스팅입니다. 최근 주문 수 176건, 표시 정가 $299.99에서 43% 할인된 $170.99로 조회됐습니다. 7000mAh 배터리와 256GB 저장공간, 120Hz 화면을 17만 원 안팎(달러 기준)에 담은 러기드 모델입니다.
 
@@ -183,11 +166,8 @@ noindex: false
 
 **추천 시나리오:** 배터리와 저장공간을 최우선으로 하는 야외·여행용 서브폰.
 
-<p><a href="https://s.click.aliexpress.com/e/_c45LGGWt" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Cubot KingKong ES 5 현재 가격 보기 →</strong></a></p>
 
 ### 4. realme P4 Lite (6.8인치 120Hz, 7000mAh, NFC) — $209.90
-
-![realme P4 Lite 스마트폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S13a71360245a4ea383eac7d0f28805efa.jpg)
 
 판매 제목에 글로벌 버전, NFC, 7000mAh 배터리, 6.8인치 120Hz LCD 화면이라고 적힌 리스팅입니다. 최근 주문 수 233건, 표시 정가 $524.75에서 60% 할인된 $209.90으로 조회됐습니다. 이 글의 알리 4종 중 가장 비싸지만, 글로벌 버전·7000mAh·120Hz를 표기한 모델입니다.
 
@@ -199,11 +179,10 @@ noindex: false
 
 **추천 시나리오:** 큰 화면과 대용량 배터리를 원하면서 글로벌 버전을 선호하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3mH8r2V" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 realme P4 Lite 현재 가격 보기 →</strong></a></p>
 
 ## 용도별로 다시 맞춰 보는 선택
 
-**최저가 입문·보조폰:** 갤럭시 A16 자급제 SM-A165N(149,890원). 삼성 자급제 신품을 15만 원 안팎에 사는 가장 현실적인 선택입니다. 알리 최저가는 Cubot A50($129.99)이지만 국내 통신 호환 확인이 전제입니다.
+**가장 저렴한 입문·보조폰:** 갤럭시 A16 자급제 SM-A165N(149,890원). 삼성 자급제 신품을 15만 원 안팎에 사는 가장 현실적인 선택입니다. 알리 쪽 가장 저렴한 모델은 Cubot A50($129.99)이지만 국내 통신 호환 확인이 전제입니다.
 
 **부모님·학생용 공기계:** 갤럭시 점프4 128GB SM-M366(217,060원). 3사 호환 미사용 공기계로 알뜰폰 유심과 쓰기 좋습니다. 더 저렴한 해외 모델로는 Blackview Wave 7C($137.06)가 있습니다.
 
@@ -213,7 +192,7 @@ noindex: false
 
 **256GB·5G:** 모토로라 G56 5G 256GB 자급제(339,000원). 저장공간 256GB와 5G를 자급제 신품으로 원할 때.
 
-## 구매 전 체크리스트
+## 30만 원대 스마트폰, 결제 전에 확인할 다섯 가지
 
 1. **신품·공기계·리퍼를 구분한다.** 자급제 신품은 제조사 보증, 리퍼·중고 등급은 판매처 보증·등급 설명과 구성품을 판매 페이지에서 확인합니다.
 2. **칩셋 이름을 확인한다.** 판매 제목에 칩셋이 없으면 제조사 공식 스펙에서 확인합니다.
@@ -243,14 +222,15 @@ noindex: false
 
 3년 이상 쓰고 은행·결제 앱을 계속 업데이트할 계획이라면 2년 보안 지원 모델은 3년째부터 취약점 패치 공백이 생길 수 있어 권하지 않습니다. 2년 안에 교체할 계획이거나 서브폰·전화 전용이라면 가격이 낮은 모델도 선택지가 됩니다.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [가성비 폰, 실제로 뭘 사야 할까? 5종 비교와 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 사용 시나리오별 예산 폰 선택 가이드입니다.
 - [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 삼성 갤럭시 S26 울트라, 아이폰 17 프로, 픽셀 10 프로를 카메라·배터리·수명 기준으로 비교해 업그레이드 가치를 판단합니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 폰과 함께 챙기는 보조배터리 기준입니다.
 - [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 같은 예산으로 다른 제품을 살 때의 가치 비교입니다.
 - [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 폰과 함께 쓸 이어폰의 코덱·ANC 비교입니다.
-## 최종 평가
+
+## 30만 원 안팎 스마트폰, 다섯 모델 최종 판단
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

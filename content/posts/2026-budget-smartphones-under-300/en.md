@@ -59,11 +59,11 @@ This guide compares five phones around ₩300,000 on sale on Coupang on 20 Decem
 
 ![Samsung Galaxy A16 unlocked SM-A165N (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/BnduzIC4Ofrj7yT7BpoWoLiqeIVC8M_86bqrC5UHDILh164D0Q68bZe6VDPaEXAiIKNKgHGzDqnROGgEctXgscYg4UHGQ8KlGY_qQA9DjAiKOJL9jH9GF-jEcERJsXF6O7FDpjnELeYgqQOwxPcqlQ9WjxWaaPS2AOVwkukVjrY0850d_kozDxJ9eZH9J56XiPKyc76auItEpOWIx3davIrF-HE4EU_cCRLmpoeiWO0kp7rBVhkrc7v-2p5UjqapChz4YtmqeJYcumhIPFEqTTBBCUKWsYIqu6moowtfUsp5cVB_r1jhCFeoTeY5EC2OjsiBWlOscoJmqam3w3BYpTDagj5NzhXjDWnPb0umurOK9MQjyoZwrlTQw9jxP5jRb8TTaTnIsopep6Q8w0vK7YL49WuTNhsYyaVa9CBf_q6w6T-zo3dyBgV92YLn9CzzjmJ8Yhia7dGNljJXWCv7JvZ3Z3BQ6tHOHY8jhPCjr7WKGj99RsKVDsJObbYrvqCGG_qgcjfF_Z2WRyvzlaWdod-hVVnMlN6JwvSI8ApXGIM5RVs=)
 
-The listing names Samsung Galaxy A16 unlocked and model SM-A165N. At ₩149,890 with free shipping on 20 December 2026, it is the cheapest of the five Coupang models, and as a new unlocked unit it carries Samsung service-centre warranty.
+The listing names Samsung Galaxy A16 unlocked and model SM-A165N. At ₩149,890 with delivery included per the listing on 20 December 2026, it is the cheapest of the five Coupang models, and as a new unlocked unit it carries Samsung service-centre warranty.
 
 The title does not state storage, RAM, chipset, or battery capacity. Galaxy A16 exists in LTE and 5G variants in some markets, so check on the product page which cellular standard SM-A165N is. It suits a parent's first smartphone, a student's secondary phone, or a prepaid-SIM phone when you want Samsung warranty around ₩150,000.
 
-**Strengths:** ₩149,890 for a new Samsung unlocked unit with free shipping — the cheapest here.
+**Strengths:** ₩149,890 for a new Samsung unlocked unit with delivery included — the cheapest here.
 
 **Limits:** Storage, chipset and cellular standard are not in the title.
 
@@ -73,9 +73,7 @@ The title does not state storage, RAM, chipset, or battery capacity. Galaxy A16 
 
 ### 2. Samsung Galaxy Jump 4 128GB SM-M366 unused carrier-free unit — ₩217,060
 
-![Samsung Galaxy Jump 4 128GB SM-M366 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Lx_s6H4AZya4VLLSLyAGs4yEKtMieQ6BIDHGpL0Kole_BNmZQN_YZU4beuMnBXeWmbC2mWOP_y7nqaXKYJ1NFpR_l03gwJnBFsX_a69CgQYloRFOGl0BJqxocnZ2-ghi7_k1lNmHwDuB_-NbBfcq1Cqrre9O5afgakfWLSPlk4ct1bxCmDLb4HL6u45pF8SH2PaUlPPhOb-rxGw4iExBnf8Y8HBOIcQ4ZzF6jJlR6Olr_QUTEZJI8F-zG5YJhq7tkqwjJTNs1bNhGif22NHHwxK1008DY34x5Y-quQLBfRw2L6dsI9SI-Z7fa7Ixj-uOOMkIj6MTcZ8J4s9a4jnG4G2wJuEWWvJCGdljEl0wQq0GQkaxFWWBWxEXhnj4fpSVAEFL1wFEBpZxTeVTNIg0SCrUPCpKuvl3yqM9msF4VrP2EaVZnkd5LY-mxCK5YK7nvH7MFecn31N37Kr2VSyp5oEhKqmY6LSKI_NXpB7zxNlFbmGYnhGdypV83rQS3UrcBr9SyvchcLRyuHWPb1QMzCN-nOjWJ7gxNzSs0PLa5UxVOw==)
-
-The listing names Samsung Galaxy Jump 4, 128GB, model SM-M366, unused carrier-free new unit, and 3-carrier / prepaid compatibility. At ₩217,060 with free shipping, it is aimed at prepaid SIM use without a carrier contract. Jump is known as a Korean carrier-exclusive line, and this listing is an unused unit positioned for all three carriers.
+The listing names Samsung Galaxy Jump 4, 128GB, model SM-M366, unused carrier-free new unit, and 3-carrier / prepaid compatibility. At ₩217,060 with delivery included, it is aimed at prepaid SIM use without a carrier contract. Jump is known as a Korean carrier-exclusive line, and this listing is an unused unit positioned for all three carriers.
 
 "Unused carrier-free" means sold without an activation history, but it is a third-party distribution product, so check the manufacturer warranty conditions and the early-fault exchange window on the listing. The title has no chipset, battery or display specs. It fits buying 128GB in the low ₩200,000s for a parent or student on a prepaid SIM.
 
@@ -85,13 +83,12 @@ The listing names Samsung Galaxy Jump 4, 128GB, model SM-M366, unused carrier-fr
 
 **Recommended scenario:** A parent's or student's phone on a prepaid SIM with no contract.
 
-<p><a href="https://link.coupang.com/a/jDurxllnu8" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Galaxy Jump 4 price on Coupang →</strong></a></p>
 
 ### 3. Samsung Galaxy A17 unlocked SM-A175N — ₩318,950
 
 ![Samsung Galaxy A17 unlocked SM-A175N (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/RXhCUqmHrwnu-uplReyaIf-CokFgEeha8BvHhF7hlAgeoLYOpvj75_JKpYXTaji8oiK9t2xBKglwsUj7PT1_KxI8f9tPQTfvAESUZOozPHyyM0oBavMml0VlcENcVlCXp7_4pXUQD_Ba49pffKCuDD135Tkmcm1m69s7-zh8SQqs3feiSaZLk3SjffKuMPDP8X0pKUSeQ4Zf83kwGEcINJTHda7TsTymHxN3rU5hJ7k5yWbiCV0huS1iKDTGn2et5kcFHhvk8wqYfBnmLrYlaCthnlWJurP9rYlW7x1HCz8MnqiO7dOqn-9RKnNYWXPo4ZDyCbds7sUOfe2FDpkfwlZAtxhsDdzhygqsuNmwL_eVOwbj9E8QYOgbMnxzd8OyxqUDJL1UtnPXMyJE6o9bQ9dFzmsIrTO0LprtljRJWKJ38Zee0ywATZ2IFbkFEcHJvSWt2LjUbmV7giVs5_-UrBN7bn9Am9KoOAjVNGg78ZXpr6wJgvCj_koV5oi_Si9BxRklwDvqC5-51X6QVOoJBr3cu1_58egvXZJ4fZM4XaiW1zc=)
 
-The listing names Samsung Galaxy A17 unlocked and model SM-A175N. At ₩318,950 with free shipping, it is the successor name to the A16 — a new unlocked unit of the latest A series in the low ₩300,000s, covered by Samsung service-centre warranty.
+The listing names Samsung Galaxy A17 unlocked and model SM-A175N. At ₩318,950 with delivery included, it is the successor name to the A16 — a new unlocked unit of the latest A series in the low ₩300,000s, covered by Samsung service-centre warranty.
 
 The title does not state storage (128GB, 256GB), RAM, chipset, or battery capacity. Listings for the same A17 ranged from about ₩270,000 to ₩370,000 depending on seller and option, so compare storage, colour and bundle on the product page. Samsung has published long security support for recent A-series models; check the exact update years for the A17 on Samsung's official page.
 
@@ -105,9 +102,7 @@ The title does not state storage (128GB, 256GB), RAM, chipset, or battery capaci
 
 ### 4. Galaxy S23 FE 256GB A-grade refurbished (Dawon Trade) — ₩274,800
 
-![Galaxy S23 FE 256GB A-grade refurbished (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/uQ6V6qVDuvcPzR8quS9Oyd_2ei9uX0RYcaTxk0mW9qsHrqmdRKgAZdINzVnSUClds6l_AkmPWxNYwTfft7wBxnPCEkdaXufxXBbf7rX9BAq94wyYSgQEwM_IYRDjQ6SnaBmZA_vSaVU41w8V1v76ifHq5ZJk4fF3cvY68xBlJ0rqxh87s21zuyImbC-fiYUj7m52ZY_-Z8KTYbNeBQz8b1SQGD8EZNnmjhaU82pnS_-DnjlhtwkGKL1hX3czi9-H1itBJwBBX35447NOuB2TDq5fczEgTbocIAY4kCzXfWEQfbBdaLw7hwArpNamSe7hYvuyHtB_d2IKbLZtydNN79JBo4dWvkNfB7ipFBhwINGkXoYN491aNODRf6adn09G76GOOuibD_AAb4qiTGIM-Fsm6JaBEIltoZ6dVOY66gzbnAzd8sdP1cRExRApM0yGn0jZC9_bRAL-kZ_ZtDkPUhx2O6LCbbzK2wrTWy0W0MHckIC-kQ9QPPVsLAMXJESiJ-CQw55DMYIL1-Secy1M0ijTlFAMLkMPf7pinKw_WZLkvsz_)
-
-The listing names Dawon Trade A-grade, Galaxy S23 FE 256GB, and full-package contents. At ₩274,800 with free shipping, it offers a flagship-line S23 FE (256GB) as an A-grade refurbished unit instead of a new A-series phone at the same budget.
+The listing names Dawon Trade A-grade, Galaxy S23 FE 256GB, and full-package contents. At ₩274,800 with delivery included, it offers a flagship-line S23 FE (256GB) as an A-grade refurbished unit instead of a new A-series phone at the same budget.
 
 Refurbished is not new. An A-grade is assigned by a cosmetic and functional inspection, so read the grade description (scratches, battery health, warranty period) on the listing. The title itself says "see details page", which tells you contents and warranty are the point here. The warranty is likely the seller's rather than Samsung's, so check the early-fault and return policy, and compare against a new unlocked unit if you plan to keep it 3 years or more.
 
@@ -117,13 +112,10 @@ Refurbished is not new. An A-grade is assigned by a cosmetic and functional insp
 
 **Recommended scenario:** You value camera and performance over new, and can verify the refurb warranty terms.
 
-<p><a href="https://link.coupang.com/a/jDurxv55DU" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Galaxy S23 FE A-grade price on Coupang →</strong></a></p>
 
 ### 5. Motorola G56 5G 256GB unlocked carrier-free — ₩339,000
 
-![Motorola G56 5G 256GB unlocked (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ete5HvIvowGM-gyCeuFcLzCUvATeA2uszkevAeuOPUzk-GnIGBHILmscb0jdjg-otFrlkHiWbI0tPgLqCr7I6TR9L7Q7ywDhDp3OIsQBXl5X4yakmQxzgFKV-nDCdiFPe_ZtiATzRWXfjXWVLWZjNJJBEqd8NeP6_SBxyjf96TC_a3bMn-CS87hmEMLA1MyNQ3e-4tjkb8QfwRUjK7exeZQ0EX2dh67We3Pm9sB6huRVP6n4sJtPrAGhuA_r3k-9p6baOD1rrfsn8pn30iX3RYm21P2IXuSF686uQinHG7jzHVtNI-9NfQCECJxSpWvb7p5_g74IBjflhxZJsVNFVM7r35Zx1aYSFQkMEw-bh3kN9LXphOl7tlEghIHTHh0bS-1KtMO3os44GxDfemaminwQ88sRHdW7qMtnWSdXN-pOoxLj8fMWQebN-V27U2RmvyLtFs3fZYJMX-BEmrv7wQZ-hu4-zOG_tAleElO8DphPfE-ptg_3Fy_IyXIeEEhx7dc2SYskjlgIcXg6l25O6cGbVtLT3f-76NmZDpBbg-5WAg==)
-
-The listing names Motorola G56 5G, 256GB, and unlocked carrier-free new unit. At ₩339,000 with free shipping it is the priciest of the five Coupang models, but 5G and 256GB storage are stated in the title.
+The listing names Motorola G56 5G, 256GB, and unlocked carrier-free new unit. At ₩339,000 with delivery included it is the priciest of the five Coupang models, but 5G and 256GB storage are stated in the title.
 
 The title has no chipset, battery capacity, screen size, or update period. Motorola's G series has emphasised storage and battery for the price, but check the G56 5G's Korean 5G band support and update policy on the listing and Motorola's official specs. It suits someone who wants 5G and 256GB as a new unlocked phone in the mid-₩300,000s.
 
@@ -133,13 +125,10 @@ The title has no chipset, battery capacity, screen size, or update period. Motor
 
 **Recommended scenario:** 256GB storage and 5G as a new unlocked phone around ₩340,000.
 
-<p><a href="https://link.coupang.com/a/jDurxBwvUO" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Motorola G56 5G price on Coupang →</strong></a></p>
 
 ## Four smartphones under ₩300,000 on AliExpress (20 December 2026)
 
 ### 1. Cubot A50 (6.58-inch FHD+, 16GB RAM, 128GB, 5000mAh) — $129.99
-
-![Cubot A50 Android smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S718a95d74cbc46be997d04c01142a12bw.jpg)
 
 The listing names Android 16, 6.58-inch FHD+, octa-core, 16GB (6+10) RAM, 128GB storage, 5000mAh, 48MP+16MP cameras and NFC. It showed 615 recent orders at $129.99 after 35% off the $199.99 list price. The mix of 16GB (6GB physical plus 10GB expansion), 128GB and 5000mAh around ₩130,000 is the draw.
 
@@ -151,11 +140,8 @@ Imported phones require checking Korean carrier bands (LTE and 5G), VoLTE suppor
 
 **Recommended scenario:** After confirming Korean network compatibility, the cheapest secondary or travel phone.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3nfxEqt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cubot A50 price on AliExpress →</strong></a></p>
 
 ### 2. Blackview Wave 7C (6.56-inch HD+, 5000mAh, 64GB, IP54) — $137.06
-
-![Blackview Wave 7C smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Se444eafce72448ed9ee252e33dfe2e57O.jpg)
 
 The listing names a 6.56-inch HD+ IPS display, 5000mAh, 64GB, IP54, a 32MP camera and "AI phone". It showed 295 recent orders at $137.06 after 10% off the $152.29 list price — a budget model stating 5000mAh and IP54 (splash resistance).
 
@@ -167,11 +153,8 @@ An HD+ panel looks less sharp than FHD+ at the same size, and 64GB can run short
 
 **Recommended scenario:** Cheap secondary phone for calls, messages and light video.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3EQld9L" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Blackview Wave 7C price on AliExpress →</strong></a></p>
 
 ### 3. Cubot KingKong ES 5 (6.88-inch 120Hz, 24GB RAM, 256GB, 7000mAh) — $170.99
-
-![Cubot KingKong ES 5 rugged smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa8141951fb314777b5845d3b17a54d4aT.jpg)
 
 The listing names Android 16, rugged, up to 24GB RAM (12+12), 256GB storage, 6.88-inch 120Hz screen and a 7000mAh battery. It showed 176 recent orders at $170.99 after 43% off the $299.99 list price — 7000mAh, 256GB and 120Hz around ₩170,000 in a rugged body.
 
@@ -183,11 +166,8 @@ Rugged phones trade thickness and weight for impact and water resistance. The ti
 
 **Recommended scenario:** An outdoor or travel secondary phone with battery and storage first.
 
-<p><a href="https://s.click.aliexpress.com/e/_c45LGGWt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cubot KingKong ES 5 price on AliExpress →</strong></a></p>
 
 ### 4. realme P4 Lite (6.8-inch 120Hz, 7000mAh, NFC) — $209.90
-
-![realme P4 Lite smartphone (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S13a71360245a4ea383eac7d0f28805efa.jpg)
 
 The listing names a global version, NFC, 7000mAh battery and a 6.8-inch 120Hz LCD screen. It showed 233 recent orders at $209.90 after 60% off the $524.75 list price. It is the priciest of the four AliExpress picks, but states global version, 7000mAh and 120Hz.
 
@@ -199,7 +179,6 @@ Chipset, RAM, storage and Android version are not in the title. 7000mAh helps ba
 
 **Recommended scenario:** A large screen and big battery from a global-version listing.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3mH8r2V" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current realme P4 Lite price on AliExpress →</strong></a></p>
 
 ## Picking again by use case
 
@@ -213,7 +192,7 @@ Chipset, RAM, storage and Android version are not in the title. 7000mAh helps ba
 
 **256GB and 5G:** Motorola G56 5G 256GB unlocked (₩339,000).
 
-## Pre-purchase checklist
+## Five checks before you pay for a ₩300,000 phone
 
 1. **Tell new, carrier-free and refurbished apart.** New unlocked phones carry the maker's warranty; refurbished units need the seller's grade, warranty and contents checked.
 2. **Find the chipset name.** If the listing title omits it, check the maker's official spec sheet.
@@ -243,14 +222,15 @@ A carrier-free unit is sold without a carrier contract; it may be new or simply 
 
 If you plan to keep it three years or more and rely on banking and payment apps, a 2-year security model can leave a patch gap from year three. If you will replace it within two years or use it only as a secondary or calls-only phone, a cheaper model is still an option.
 
-## Related guides
+**Further reading**
 
 - [Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options](/en/blog/2026-budget-smartphones-scenario-guide) — scenario-based budget phone guide.
 - [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — We compare Samsung Galaxy S26 Ultra, iPhone 17 Pro, and Pixel 10 Pro on camera, battery,…
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — the power bank to carry alongside.
 - [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — the value of the same budget in other categories.
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — earbuds to pair with the phone, compared on codecs and ANC.
-## Final Verdict
+
+## Five phones around ₩300,000: final decision
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

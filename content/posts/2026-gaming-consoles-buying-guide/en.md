@@ -59,19 +59,13 @@ These prices were read through the AliExpress Affiliate API on 20 December 2026,
 
 ### Lexar Play PRO microSD Express card (256GB / 512GB / 1TB) — $118.99
 
-![Lexar Play PRO microSD Express card for Nintendo Switch 2 — official AliExpress listing image from Lexar Global Store](https://ae-pic-a1.aliexpress-media.com/kf/Sfd6a6119e4e841028d82bbbd26d668d09.jpg)
-
 **Lexar Play PRO microSD Express Card 1TB/512GB/256GB Ultra Fast 900MB/s 4K Video Memory Card for Nintendo Switch 2** — Lexar Global Store · $118.99 (list $237.94, −49%) · 100.0% buyer rating · 44 orders · checked 20 December 2026. Storage expansion is one of the biggest hidden costs on the Switch 2, and this is the official-store listing for the fastest microSD Express class the console accepts. The quoted price is the top-capacity listing; smaller capacities cost less.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3uWKqod" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Lexar Play PRO microSD Express card on AliExpress →</strong></a></p>
 
 ### SanDisk microSD Express 256GB — $66.32
 
-![SanDisk microSD Express 256GB card for Nintendo Switch 2 — official AliExpress listing image from Huambo Storage Store](https://ae-pic-a1.aliexpress-media.com/kf/Sbeee0946fa064d27ba45c2f9b480c6e32.jpg)
-
 **Original SanDisk microSD EXPRESS Card for Nintendo Switch 2 Up to 880MB/s Professional MicroSDXC EX Memory Card 256GB** — Huambo Storage Store · $66.32 (list $75.36, −11%) · 99.2% buyer rating · 472 orders · checked 20 December 2026. A 256 GB card that doubles the Switch 2's internal capacity. The seller is a third-party store with a long order history, so check that the listing is genuine SanDisk stock before buying.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3kxsKzf" target="_blank" rel="sponsored nofollow noopener"><strong>Check the SanDisk microSD Express 256GB card on AliExpress →</strong></a></p>
 
 ### RUTI storage expansion card for Xbox Series X|S (1TB / 2TB) — $116.49
 
@@ -91,11 +85,8 @@ These prices were read through the AliExpress Affiliate API on 20 December 2026,
 
 ### 4-port USB hub for PS5 Slim disc — $7.16
 
-![4-port USB hub for PS5 Slim disc console — official AliExpress listing image from Global-Exclusive Store](https://ae-pic-a1.aliexpress-media.com/kf/Sb849d0e90df543d0ad2bf6b9fa9d561eN.jpg)
-
 **4 Ports USB Hub for PS5 Slim Disc USB High-Speed Expansion Hub Charger USB Extender Compatible with PS5 Slim Console** — Global-Exclusive Store · $7.16 (list $8.14, −12%) · 91.8% buyer rating · 46 orders · checked 20 December 2026. A small accessory that plugs into the front of the PS5 Slim and adds USB ports for controllers, headsets or storage. Not essential, but the only PS5 Slim-specific item the affiliate API returned.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3SgusWv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the PS5 Slim 4-port USB hub on AliExpress →</strong></a></p>
 
 ## Side by side: PS5 Slim, PS5 Pro, Xbox Series X and Switch 2
 
@@ -125,7 +116,7 @@ The assumptions matter. Game Pass Ultimate at $22.99 a month would add $275.88 a
 
 ## Five checks before you pay
 
-1. Write down the official MSRP next to the actual selling price. In December 2026 the PS5 Slim sells above MSRP while the PS5 Pro sells below it, so a model name alone does not tell you whether a deal is good.
+1. Write down the official MSRP next to the actual selling price. In December 2026 the PS5 Slim sells above MSRP while the PS5 Pro sells below it, so a model name alone does not tell you whether the price is good.
 2. Compare marketplace third-party sellers with the used market. Some Coupang third-party consoles cost 200,000–300,000 won more than the Korean MSRP, and Xbox stock in Korea is sold out officially, which mixes imported and used units into listings.
 3. Price the storage expansion. PS5 needs an M.2 NVMe SSD, Xbox needs its proprietary expansion card and the Switch 2 needs a microSD Express card — all more expensive after the 2026 memory crunch.
 4. Check the subscription and the exclusive list together. PS Plus rewards a 12-month pass, Game Pass rewards paying month to month, and new Call of Duty games now join Game Pass Ultimate about a year after launch.
@@ -145,7 +136,7 @@ As of 1 December 2026, Microsoft had not announced one. When it raised prices wo
 
 Yes, docked it outputs up to 4K at 60fps. At 1080p or 1440p it can reach 120fps, and the handheld screen is a 7.9-inch 1920×1080 LCD with up to 120Hz refresh and HDR. Resolution and frame rate still depend on the game, and some titles such as Monster Hunter Wilds rely on upscaling rather than native 4K. To see the benefit you need a 4K TV with HDMI 2.1, but games play normally on a 1080p TV too.
 
-### Game Pass or PlayStation Plus — which is the better deal?
+### Game Pass or PlayStation Plus — which costs less for how you play?
 
 In Korea, Game Pass is the cheaper option: Essential is 10,800 won a month and Ultimate 19,000 won, while PS Plus Essential is 12,000 won a month (86,400 won a year) and Extra is 145,800 won a year. In the US, Game Pass Ultimate is $22.99 a month, compared with PS Plus Premium at $159.99 a year. PS Plus Extra has a strong PS4/PS5 catalogue, while Game Pass Ultimate spans 400+ games and includes PC Game Pass. Remember that since 2026 new Call of Duty games arrive in Game Pass Ultimate about a year after launch, so choose by which games you want and when.
 
@@ -153,14 +144,15 @@ In Korea, Game Pass is the cheaper option: Essential is 10,800 won a month and U
 
 For a family with children, the Nintendo Switch 2 is the safest pick: 758,000 won in Korea, 24,900 won a year for Switch Online, portability and TV play in one device. If you live alone, start from the exclusives you want. For PlayStation exclusives, look at the PS5 Slim or PS5 Pro; for Game Pass and backward compatibility, the Xbox Series X. If you already own a gaming PC and most of your games are on PC, you can skip a console altogether.
 
-## Related guides
+**Further reading**
 
 - [Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?](/en/blog/2026-gaming-consoles-scenario-guide) — Scenario picks for summer indoor gaming — SSD storage, platform exclusives, Game Pass vs…
 - [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks for summer camping, road trips, and outages — LiFePO4 cycle life, re…
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Five budget monitors compared by panel type, resolution, refresh rate, and ergonomics. Wo…
 - [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — Compare two 2026 student laptops on CPU, RAM upgrade, display brightness, and battery lif…
 - [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
-## Final Verdict
+
+## December 2026: which of the three consoles should you buy?
 
 | Console | Who should buy | Who should skip |
 | --- | --- | --- |
