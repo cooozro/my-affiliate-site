@@ -70,7 +70,7 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 ![샌디스크 익스트림 포터블 E61 외장 SSD 공식 상품 이미지 — 외장 SSD 크기 비교 상세 컷](/images/posts/2026-portable-ssd-samsung-t9-review/portable-ssd-sandisk-extreme-detail-2.jpg)
 
-## 이런 분께 추천 / 이런 분은 패스
+## T9을 사야 하는 사람과 건너뛰어야 하는 사람
 
 **이런 분께 추천:**
 - USB 3.2 Gen 2x2(20Gbps) 포트가 있는 PC·노트북에서 **대용량 영상 원본을 빠르게 옮기고 편집**하려는 분.
@@ -114,8 +114,6 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 ### 3. 샌디스크 익스트림 포터블 외장 SSD E61 — 302,480원
 
-![샌디스크 익스트림 포터블 E61 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/oKM8vmlOwiU8nTvpoH7CiPHDgjInoD-zppvRWgc9QKk_SP37307FV2QjcpegHWaQDjxO8Mx3l7MCkQpl08DURYWUPtBf3pmHijl-RZ576xCvK0l5Yc0ZUOOmTUj9M6mTNSiQuTZ3GHX-AENivwMwdk8lXjlvvP7b-U-rjcgnn_yGaWkg-s8oCZDmEPdxx1bD67dr0zdKlFaD4rk6dGRg8-5ld6ZbzBxT8iSTPVbnQVrfqL3uU8qxPwOd4ybxwYyd6exQZzjMDkN-hknUAnkxupWAmhSvnJlUYDzh0iuGaX-LOhqCvq-pSkuebJyb7E5iY1XZ0eaBTXD97PICPr3htYT7B5I0e7VWJsy6ftKrquX_5fBzpCFmV3liThsps230As3Xq3n5uHFyAbDvsFBsUj_I0gEiBTuSf9lQCly1b7_u7nIyGZr9WzxHPu0Yi-U_JpDAPw5_EX0JgXgI_hhTsKYy_ieOnqXXyzk8V3wGIW59rNvGP497sWh41rggtfoGYyKNqkPKSqcBSrYuP7rtkEWagvdeh7xqObTBfydBb9Ij-g==)
-
 판매 제목에 **샌디스크, 익스트림, 포터블 외장 SSD, e61**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 302,480원이고 로켓배송 표시가 있습니다.
 
 **장점:** 10Gbps급 휴대용 SSD 중 가격이 낮은 편(302,480원)이고, IP65 방수·방진으로 알려진 샌디스크 익스트림 라인업입니다.
@@ -124,11 +122,7 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 **추천 시나리오:** 20Gbps 포트가 없는 PC에서 가성비 좋은 10Gbps 외장 SSD를 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzatiKMh2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샌디스크 E61 현재 가격 보기 →</strong></a></p>
-
 ### 4. Crucial X9 4TB 휴대용 SSD (최대 1050MB/s) — 330,000원
-
-![Crucial X9 4TB 휴대용 SSD (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/67eD_QYrC92J8T1R6ygNq78vJ6KTIIdVxjZeEy91qDNJo0oXp-LOBOO98yzIKRHbwhfl4ml52NivhUKTvpnrwe0joMv4LHcklr-sM-_gsG3rqjBo9vzzjXyb_zVbTc08cx_UXjImjN8cZEZ_WskbveAqDJ8M08YAOD0u2bxcx6RZRsJk14IDVcKeWFvqhcE8pZq2XrAW2Wmjj5h_GyyYZ9ED1NODUFAHtccirb6Zbk7IWjgreu_VY4E3Apf0nbxTt8VeLUs5LB8tLNAkEMWN5OK0-pP-YXYIxtIZR1M7uEJfhQEY72STZYSZuZhejpRUWHW92-iZKOuWuzJPyhwuGoGeHjZbYZICVtLb_xH6UfalxQ4kXtu31srqIQLjtRRrDsV3Ip8MX1PMBHJKiffE8B9feMMmUYyjK15GZ96d8K42-6FB9K3J5yc4K-UMrjtL_FHtPL6soLM5R1r2or1G_DqYotAZb5IxU0ODZtjT9E_x5olFbB3XRjT6JH4P2SmFt4Lp58Fzgwv-4VFHuzhhas-7YGSyEraHxawg8KdXs8JIVFs4)
 
 판매 제목에 **Crucial X9, 4TB, 휴대용 SSD, 최대 1050MB/s, USB 3.2 USB-C, 외장 솔리드 스테이트 드라이브**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 330,000원입니다.
 
@@ -138,11 +132,7 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 **추천 시나리오:** 속도보다 용량당 가격을 중시해 4TB 사진·영상 아카이브를 만들려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzatnDKZo" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Crucial X9 4TB 현재 가격 보기 →</strong></a></p>
-
 ### 5. 삼성전자 외장 SSD P9 USB4 Gen 3x2, 1TB, MU-PJ1T0G/WW — 460,000원
-
-![삼성전자 외장 SSD P9 USB4 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/g7Ip5BODsS_uXNlvg9bDDXOIuPkFAOZTXWuxs0HY2cIbILnafzYI7mlBzJbpoc79kZUg6CKYwXVDTGSUKT54PBkWdIMZorzyP8m4ZsgknpUgruvH9uurOejX7QRo8IMviye7-nTG3f7eFSBauisOfTWn3xYqUtE2Uoq6tzl7cBQu2zYCRnfuKp4S-dcTnr1bQzljQQvUzrQAOZlrh2jdWwyPk2bntAqJTbd8__3EjFyapEYu0vPthx4NUV1f4G7SYbj-vIruekYJCklqE4RuyHBQueAxxrKxtrxQW0GnTAHpFl8P2f-lB5yocb4tPU8Lvf2w4JfLS8P_iTkT037Qr6ZSRjUzwEkwrnF0QoFSx_-mfaLeylzEWU3f10wwprLmofWfDN_ROMtWN3ydiSMmXkTPlaWb8f7yLN-t5bmxF6BOBOLQEwBp2noB4VVMXIkpDJOu9avI135qS9bGfMc381LRjDaUWfVD15wI1waF5pGJw8byWUjHOtVTEIa1A97lJnFdJSjbUyQWUfnHz1ZtZmaZMJsQ4UUT6A==)
 
 판매 제목에 **삼성전자, 외장 SSD P9, USB4 Gen 3x2, 1TB, MU-PJ1T0G/WW**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 460,000원입니다.
 
@@ -152,15 +142,11 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 **추천 시나리오:** USB4 포트가 있는 최신 PC에서 가장 빠른 삼성 외장 SSD를 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzatsPGZU" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 P9 1TB 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 외장 SSD·인클로저 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 ORICO·Kodak 브랜드 외장 SSD와 NVMe 인클로저가 있습니다. 아래 4종은 달러 표시 가격이며, 정품·보증·관부가세·배송 기간을 주문 전에 확인하세요.
 
 ### 1. ORICO 1TB External SSD (최대 1050MB/s, USB C&A 2 in 1 케이블) — $463.59
-
-![ORICO 1TB External SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb0d68a1f090c42f19fb851bb65e15b0dO.png)
 
 판매 제목에 **ORICO 1TB External SSD, Up to 1050MB/s 550MB/s, Hanging Hole Design, Portable Solid State Drive, USB C&A 2 in 1 Cable**이라고 적힌 리스팅입니다. 표시 정가 $1063.02에서 56% 할인된 $463.59로 조회됐고, 최근 주문 수 371건, 평점 93.3%입니다.
 
@@ -170,11 +156,7 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 **추천 시나리오:** 알리에서 ORICO 브랜드 1TB 외장 SSD를 찾는 경우에만 검토하세요.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3cO25e9" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 1TB SSD 현재 가격 보기 →</strong></a></p>
-
 ### 2. ORICO 초슬림 마그네틱 포터블 SSD (최대 150MB/s, 32–128GB) — $96.76
-
-![ORICO 초슬림 마그네틱 포터블 SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sca2c7399ca394ddf95feba066cf259ads.jpg)
 
 판매 제목에 **ORICO Ultra Thin Magnetic Portable SSD, Up to 150MB/s for iPhone 18 17 Series Tablets Laptop Portable Solid State, 32GB 64GB 128GB**이라고 적힌 리스팅입니다. 표시 정가 $222.32에서 56% 할인된 $96.76으로 조회됐고, 최근 주문 수 1,551건, 평점 94.6%입니다.
 
@@ -184,11 +166,7 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 **추천 시나리오:** 아이폰·태블릿에 붙여 쓰는 소용량 보조 저장장치.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3lAh3hT" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 마그네틱 SSD 현재 가격 보기 →</strong></a></p>
-
 ### 3. Kodak X200 포터블 SSD (USB 3.1 Type-C, 256GB–2TB) — $412.89
-
-![Kodak X200 포터블 SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S3e1c0b210fd34dfe8e60fb9c4802a7dfX.jpg)
 
 판매 제목에 **Kodak X200 Portable SSD, 2TB 1TB 512GB 256GB, USB 3.1 Type C, External Solid State Drive for PS4 Laptop MacBook PC**라고 적힌 리스팅입니다. 표시 정가 $860.19에서 52% 할인된 $412.89로 조회됐고, 최근 주문 수 397건, 평점 98.0%입니다.
 
@@ -198,11 +176,7 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 **추천 시나리오:** Kodak 브랜드 외장 SSD를 40만 원대(달러 기준)에 찾는 경우에만 검토하세요.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3fbYq6h" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Kodak X200 현재 가격 보기 →</strong></a></p>
-
 ### 4. ORICO NVMe M.2 SSD 인클로저 (USB4 40Gbps, Thunderbolt 3/4) — $143.86
-
-![ORICO USB4 NVMe SSD 인클로저 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/A146b490e634b4d1eabb16b17b4609fbfs.jpg)
 
 판매 제목에 **ORICO NVMe M.2 SSD Enclosure USB4 40Gbps PCIe3.0x4 20Gbps 10Gbps M.2 External Case Compatible with Thunderbolt 3/4 USB3.2/3.1**이라고 적힌 리스팅입니다. 표시 정가 $287.72에서 50% 할인된 $143.86으로 조회됐고, 최근 주문 수 725건, 평점 98.0%입니다.
 
@@ -211,8 +185,6 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 **한계:** SSD는 포함되지 않으므로 M.2 NVMe SSD를 따로 사야 하고, USB4·Thunderbolt 포트가 없으면 속도가 제한됩니다.
 
 **추천 시나리오:** 남는 M.2 NVMe SSD를 USB4 외장 드라이브로 활용하려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4M86pxB" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO USB4 인클로저 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -236,14 +208,14 @@ PC가 USB 3.2 Gen 2x2(20Gbps)를 지원하고 최대 속도를 원하면 T9(1TB 
 
 1TB 기준으로 보면 아닙니다. ORICO 1TB는 $463.59, Kodak X200은 $412.89로 쿠팡 T9 1TB(390,000원)보다 비싸고, 속도도 10Gbps 체급으로 낮습니다. 알리 제품은 ORICO 마그네틱 소용량 SSD($96.76)나 USB4 인클로저($143.86)처럼 용도가 다른 제품을 고를 때만 메리트가 있습니다.
 
-## 관련 가이드
+### SSD·백업과 함께 보면 좋은 점검 글
 
 - [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 음악·영상 라이브러리를 재생할 스피커입니다.
 - [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 영상·사진을 많이 찍는 스마트폰 리뷰입니다.
 - [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 영상·PDF를 옮겨 담을 태블릿 가이드입니다.
 - [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — 외장 SSD 백업이 필요한 플래그십 폰 비교입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 실내 IT 기기 조합입니다.
-## 최종 평가
+## 삼성 T9 총평: 백업용으로 지금 맞는가
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

@@ -65,8 +65,6 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 ## 2. 네스프레소 버츄오 팝 플러스 커피머신 — 89,000원
 
-![네스프레소 버츄오 팝 플러스 커피머신 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Ip-E1zeH462lIReLIl3s-tb2SU4yQovBQwj0ahp5fF_yIwWcuPI779paG_2tj8-Hhog8PKOLoAcymbo70wvfksCikZ-h50zSYPVjoYhYPJTB04jeXy2rlnjht4Ejmb_LLADvcwQSC-NKULODnhUnd3SXwKYLSxJ0VUREOyKhjOuoPV2KXZ7vlNzyGdL7ODbM39e_jpHTJvLh5W1uF9EPQdUwWei6DVABwDfNy1-fhvedWVRGJPvwJlQGLBtWTn1-6S7weT83QSSDaJgNpCLY1_E_momIci1_xZtGr4NC1VFD51juZZZO6pZkOIp0p15WfowlJOlKATS9k4a_qV7fDBSwvshXGwEHPmtsvf_bkDGP95RDXAUw1Iay7X1S55Q9kXSNm3nMsMfabeUF-NM2X2CsrcRvyR6JWeA_-F5N-wgTkseVuim935tOCTbCfhFBqCtFrQ9PQzJJdefbfOE9244BxEDOt8l8GJW0ApSMVV81gnpxRfqeoOiPcRuCTdXuxCPCZrxFqQzr58KZx4ajX2U-GA==)
-
 판매 제목에 네스프레소, 버츄오 팝 플러스, 커피머신이라고 적힌 모델입니다. 조회 가격은 89,000원이고 로켓배송 표시가 있습니다. 버츄오 계열은 캡슐을 센서로 인식해 추출 방식을 자동으로 맞추는 방식으로 알려져 있어, 캡슐만 바꾸면 큰 잔·작은 잔 커피를 버튼으로 내릴 수 있습니다. 다만 버츄오 캡슐은 일반 네스프레소(오리지널) 캡슐과 규격이 다르므로, 이미 오리지널 캡슐을 갖고 있다면 호환 여부를 확인하세요.
 
 **장점:** 89,000원에 네스프레소 버츄오 팝 플러스를 로켓배송으로 받습니다.
@@ -75,11 +73,7 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 **추천 시나리오:** 큰 잔 아메리카노와 작은 잔 에스프레소를 캡슐만 바꿔 빠르게 내리고 싶은 경우.
 
-<p><a href="https://link.coupang.com/a/jDvAPpVTie" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 네스프레소 버츄오 팝 플러스 현재 가격 보기 →</strong></a></p>
-
 ## 3. 드롱기 클래식 반자동 커피머신 — 214,600원
-
-![드롱기 클래식 반자동 커피머신 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/kCZqDByLj6PckV6BkDKFkPNUYals8pw2SOTG1Mev1lr4XznKl5pCIK8Vv63YCtzvY_vsrQFEHK63wZ4m-mlMapByQrLq5VoluKcL5apEt5Y2rCaZQ1wk3jJdY0hVE1BKHawMKfw2JmX6x6Kmfm_1ZCsUxl8AAKMeF1PP5OsprfFoCn5N-TalKDTqDLnN4JQbz9YRdVVN9JqQyeDSQq_tuaoO357cSx3x9in-M4z6RAP7C72lwWX6zwCW5OVaJ6uflK36agaJOlKBeY1cKUz-KYOQsGp8LjZ6M2BKh1HjvaW5xXBg0LjGTjfVGV0SnlfbqlB0jatpRZQuWvq2UGUMwhfjuGdXM5-1aAmCsQ45hCe4xhEI-VFVDBAasM7Iv7M1jo5iykoscCxMTRXDgzcYami8ntukW55ygisVhdUa-CToa186d4vdOUS0LK-zAgJHT_NRH8ht_o9O0SjDKDPodkPwzHyU31T_YWJ242lqm2dVRb8cWM-sIK3q7EszED8MQyt_lMgII6pL4TsvZCGK5fFCK4L8rgN2fdOP7SV55ppHfuE3pTdg7o0fG7qA-Dk6)
 
 판매 제목에 드롱기, 클래식, 반자동 커피머신이라고 적힌 모델입니다. 조회 가격은 214,600원이고 로켓배송 표시가 있습니다. 반자동은 원두를 갈아(별도 그라인더 또는 분쇄 원두) 포터필터에 담고 직접 눌러 추출하는 방식이라, 원두·분쇄도·추출량을 조절할 수 있는 대신 아침마다 손이 갑니다. 드롱기 클래식 라인은 브랜드 스팀·추출 구조로 알려져 있으며, 정확한 압력(bar)·포터필터 크기·스팀봉 유무는 판매 페이지에서 확인하세요. 그라인더가 포함되지 않은 구성이라면 별도 그라인더 예산도 필요합니다.
 
@@ -88,8 +82,6 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 **한계:** 원두 분쇄·탬핑·세척이 필요하고, 그라인더가 따로 있으면 예산이 늘어납니다.
 
 **추천 시나리오:** 홈카페에서 원두 종류와 추출을 직접 조절하는 재미를 원하는 경우.
-
-<p><a href="https://link.coupang.com/a/jDvAPvG1yS" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 드롱기 클래식 반자동 현재 가격 보기 →</strong></a></p>
 
 ## 4. 필립스 2200 전자동 에스프레소 커피머신 세트 — 295,200원
 
@@ -107,8 +99,6 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 ## 5. 드롱기 디나미카 터치패널 에스프레소 전자동 커피머신 KRECAM350.15.B — 679,000원
 
-![드롱기 디나미카 터치패널 전자동 커피머신 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qT2vt6SZdoh2LBSLqcoQQduHc-ZMdHMdbrg_4MWUtk4jsZ6ow8SyloO7eSw0r1rIzC6ZGHYaTRQyaNWCagHi-E9cWH3QJexI1M-wPBUmeM4vB3Gb7GnISAVJptuWIXlkXqjVJwlA3B-btk_2rYp4dH67UM2TEe5E_BN6U0HFvE47AoCG81RG81OLVXPrTrCMjSu6Rs71VMHpdxZJB7yYcClHyfEu-98Zgbj36Jis3X6sRRQZG9xPSTt3LkkVIPvacuVbHYTOavbDWvnzEYVeAhL00o9F95E8e6EsecdtZ380pioPx5Z_jX8vIMUkPul_JMjMCZ9DrB7VvR9SnF0pAx8PaGpUG8XLHDUnbUIKowaeX3Y03Cbocf55fELTKMtyVMTpMEBVF_a9xddr4LkkJu6h4ZkeWjpBfxaawMc1ziJQdNJ_n0Zv5XSTUITpzxzTguY9sLTkkPDTOyuWr_WQtH57fJR5ru2Ys8lMSRQl6n9gWQtHT3t-V0Ubbhlh5ok0R56SEcTo35-X9w9JlXzKZiVRzB34a-kEZ9ex3lk3sRYRE1-vGk_sFC5UEfKdks96denrgTgvVPk3gA==)
-
 판매 제목에 드롱기, 디나미카, 터치패널, 에스프레소 전자동 커피머신, 모델명 KRECAM350.15.B라고 적힌 상위 모델입니다. 조회 가격은 679,000원이고 로켓배송 표시가 있습니다. 이 글의 다섯 모델 중 가장 비싼 **터치패널 전자동** 모델로, 원두에서 한 잔까지 자동이면서 터치패널로 메뉴를 고르는 방식입니다. 가격대가 높은 만큼 우유 거품·메뉴 수·물통 용량·디스케일 알림 같은 세부 기능을 판매 페이지에서 확인하고, 필립스 2200(295,200원)과 기능 차이를 비교한 뒤 선택하세요.
 
 **장점:** 터치패널 전자동 머신을 드롱기 브랜드로 로켓배송으로 받습니다.
@@ -117,13 +107,9 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 **추천 시나리오:** 터치패널과 드롱기 전자동 라인을 우선하고, 한 번 사서 오래 쓸 프리미엄 머신을 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDvAPFPqzQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 드롱기 디나미카 터치패널 현재 가격 보기 →</strong></a></p>
+### 알리익스프레스 커피머신·액세서리 4종 (2026년 12월 20일 조회)
 
-## 알리익스프레스에서 고르는 커피머신·액세서리 4종 (2026년 12월 20일 조회)
-
-### 1. HiBREW 6in1 캡슐 커피머신 (Hot/Cold, 돌체구스토·네스프레소·원두) — $92.48
-
-![HiBREW 6in1 캡슐 커피머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/A9e5840a7b8484a56b85d8f7006a6d684F.jpg)
+#### 1. HiBREW 6in1 캡슐 커피머신 (Hot/Cold, 돌체구스토·네스프레소·원두) — $92.48
 
 판매 제목에 HiBREW 6in1, 캡슐 커피머신, Hot/Cold, 돌체구스토·네스프레소·원두(Powder) 대응, 카푸치노 커피메이커 H1B라고 적힌 리스팅입니다. 최근 주문 수 744건, 표시 정가 $289.00에서 68% 할인된 $92.48로 조회됐습니다. 돌체구스토·네스프레소 캡슐과 원두를 모두 받는 6in1 구성으로, 캡슐 규격을 하나로 정하지 않고 여러 가지를 써 보고 싶을 때 흥미로운 선택입니다. 다만 브랜드 공식 호환성·캡슐 장착 방식·우유 거품 기능은 판매 페이지에서 확인하고, 해외 AS·플러그 규격(220V)도 감안하세요.
 
@@ -133,11 +119,7 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 **추천 시나리오:** 캡슐 규격을 정하기 전에 여러 캡슐과 원두를 한 기기에서 시험해 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3dVfrgv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HiBREW 6in1 캡슐 머신 현재 가격 보기 →</strong></a></p>
-
-### 2. HiBREW 20Bar 반자동 에스프레소 머신 (58mm 포터필터, 온도 조절, H10A) — $174.13
-
-![HiBREW 20Bar 반자동 에스프레소 머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/A0850d9d638e442a1843e72aa11e5b280o.jpg)
+#### 2. HiBREW 20Bar 반자동 에스프레소 머신 (58mm 포터필터, 온도 조절, H10A) — $174.13
 
 판매 제목에 HiBREW 20Bar 반자동 에스프레소 커피머신, 온도 조절, 58mm 포터필터, Cold/Hot, 메탈 케이스, 모델명 H10A라고 적힌 리스팅입니다. 최근 주문 수 1,044건, 표시 가격 $174.13(할인율 0%)으로 조회됐습니다. 58mm 포터필터와 20bar 압력, 온도 조절을 표기한 반자동 머신으로, 쿠팡의 드롱기 클래식 반자동(214,600원)보다 낮은 가격대입니다. 다만 반자동은 그라인더·탬퍼 등 주변기기가 따로 필요하고, 해외 AS·플러그 규격을 확인해야 합니다.
 
@@ -147,11 +129,7 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 **추천 시나리오:** 58mm 포터필터 반자동 머신을 쿠팡보다 낮은 가격에 시도해 보려는 홈카페 입문자.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3irjBYD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HiBREW H10A 현재 가격 보기 →</strong></a></p>
-
-### 3. DENOKIN 휴대용 에스프레소 머신 (디지털 표시, 3in1 캡슐) — $24.12
-
-![DENOKIN 휴대용 에스프레소 머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb8248c8d0d3d4b4985a6ba0df594d72bj.jpg)
+#### 3. DENOKIN 휴대용 에스프레소 머신 (디지털 표시, 3in1 캡슐) — $24.12
 
 판매 제목에 DENOKIN, 휴대용 에스프레소 커피머신, 디지털 디스플레이, 3in1 캡슐 커피메이커, 차량·가정·캠핑용이라고 적힌 리스팅입니다. 최근 주문 수 3,324건, 표시 정가 $50.26에서 52% 할인된 $24.12로 조회됐습니다. 책상 위 고정식 머신이 아니라 **배터리·차량 전원으로 쓰는 휴대용 에스프레소 머신**으로, 캠핑·차박·출장에서 한 잔을 뽑는 용도입니다. 아침에 가족 분량을 매일 내리는 메인 머신으로는 적합하지 않습니다.
 
@@ -161,11 +139,7 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 **추천 시나리오:** 캠핑·차박·여행에서 캡슐로 에스프레소 한 잔을 빠르게 내리고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3ZOiBPP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 DENOKIN 휴대용 머신 현재 가격 보기 →</strong></a></p>
-
-### 4. icafilas 네스프레소 호환 재사용 캡슐 (스테인리스 스틸) — $6.97
-
-![icafilas 네스프레소 호환 재사용 캡슐 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sba81d9328f394b49b546e4337f5027c9b.jpg)
+#### 4. icafilas 네스프레소 호환 재사용 캡슐 (스테인리스 스틸) — $6.97
 
 판매 제목에 icafilas, 커피 캡슐, 네스프레소 머신 호환 재사용, 스테인리스 스틸 포드, 재활용 필터 컵이라고 적힌 리스팅입니다. 최근 주문 수 994건, 표시 가격 $6.97(할인율 0%)으로 조회됐습니다. 일회용 캡슐 대신 원두를 담아 쓰는 재사용 캡슐로, 캡슐 단가를 낮추는 대신 원두 분쇄·청소가 필요합니다. 오리지널 네스프레소와 버츄오 등 캡슐 규격이 다르므로, 본인 머신과 호환되는 규격인지 주문 전에 확인하세요. 버츄오 팝 플러스(89,000원)를 산다면 일반적으로 쓰는 규격이 오리지널과 다릅니다.
 
@@ -175,13 +149,11 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 **추천 시나리오:** 네스프레소 머신을 쓰면서 캡슐 비용을 줄이고 직접 원두를 넣어 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c34s7VWz" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 icafilas 재사용 캡슐 현재 가격 보기 →</strong></a></p>
-
 ## 시나리오별 승자
 
 | 상황 | 승자 | 이유 |
 | --- | --- | --- |
-| 가장 저렴하게 캡슐 커피 시작 | 돌체구스토 지니오S (65,410원) | 다섯 모델 중 최저가 캡슐 머신, 로켓배송 |
+| 가장 저렴하게 캡슐 커피 시작 | 돌체구스토 지니오S (65,410원) | 다섯 모델 중 가장 저렴한 캡슐 머신, 로켓배송 |
 | 큰 잔·작은 잔 캡슐 커피 | 네스프레소 버츄오 팝 플러스 (89,000원) | 버츄오 캡슐 자동 인식 계열, 89,000원 |
 | 원두 추출을 직접 조절 | 드롱기 클래식 반자동 (214,600원) | 드롱기 반자동 머신, 214,600원 |
 | 원두에서 한 잔까지 자동 | 필립스 2200 전자동 세트 (295,200원) | 전자동 에스프레소 세트, 295,200원 |
@@ -189,7 +161,7 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 | 여러 캡슐 규격을 시험 | HiBREW 6in1 ($92.48) | 돌체구스토·네스프레소·원두 대응 표기 |
 | 캠핑·차박 한 잔 | DENOKIN 휴대용 ($24.12) | 3in1 캡슐·디지털 표시 휴대용 |
 
-## 구매 전 체크리스트
+### 결정 전에 확인할 다섯 가지
 
 1. **캡슐 규격을 먼저 정한다.** 돌체구스토, 네스프레소 오리지널, 버츄오는 캡슐이 서로 호환되지 않습니다. 이미 마시는 캡슐이 있다면 그 규격에 맞는 머신을 고르세요.
 2. **그라인더 포함 여부를 확인한다.** 반자동·일부 전자동은 원두 그라인더가 별도입니다. 그라인더까지 사면 예산이 크게 늘어납니다.
@@ -219,14 +191,14 @@ publishedAt: '2026-07-07T03:34:46.035Z'
 
 전자동은 원두를 넣고 버튼만 누르면 되지만, 우유 거품기(밀크 시스템)가 있으면 사용 후 헹굼·세척이 필요하고, 주기적인 디스케일과 커피 찌꺼기 통 비우기도 해야 합니다. 필립스 2200 세트(295,200원)와 드롱기 디나미카(679,000원)의 세척 프로그램·우유 기능은 판매 페이지에서 확인하세요.
 
-## 관련 가이드
+### 함께 보면 좋은 커피·주방 가전 글
 
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 커피머신 타입별 오해를 풀어 주는 기본 가이드입니다.
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 주방 전원·회로를 함께 확인하는 글입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙 읽기입니다.
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 커피물·정수기를 함께 고르는 글입니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 아침 주방 다른 가전의 체크리스트입니다.
-## 최종 평가
+## 다섯 모델 최종 판단: 아침 시간과 관리로 고르기
 
 | 모델 | 추천 상황 | 검토 시 우려 |
 | --- | --- | --- |

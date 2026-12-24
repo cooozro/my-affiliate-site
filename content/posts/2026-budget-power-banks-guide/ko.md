@@ -74,8 +74,6 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 ### 2. 어반어스 PD 22.5W 3포트 보조배터리 20000mAh + C to C 케이블 세트 — 19,990원
 
-![어반어스 PD 22.5W 3포트 보조배터리 20000mAh 세트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ=)
-
 판매 제목에 PD 22.5W, 3포트, 20000mAh, 빌트인 C to C 케이블 세트라고 적힌 모델입니다. 조회 가격은 19,990원이고 로켓배송 표시가 있습니다. 20000mAh는 약 74Wh로 100Wh 이하라 기내 휴대가 수월하며, 3포트 구성으로 폰과 이어폰 케이스를 동시에 충전하기 좋습니다. 같은 용량대에서 2만 원이라는 가격은 이 글의 다섯 모델 중 가장 낮습니다.
 
 다만 판매 제목만으로는 3포트를 동시에 쓸 때 출력이 어떻게 나뉘는지 알 수 없습니다. 22.5W는 보통 한 포트에 몰아줄 때의 수치이므로, 여러 기기를 꽂으면 각 기기 충전 속도가 느려질 수 있습니다. 본체 무게와 배터리 셀 인증 정보도 제목에 없어 판매 페이지 확인이 필요합니다. 무거운 대용량을 주머니에 넣기보다 가방에 넣고 다닐 계획이라면 무난한 선택입니다.
@@ -86,11 +84,7 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 **추천 시나리오:** 폰과 이어폰·워치 등을 함께 쓰는 사람의 하루 외출용.
 
-<p><a href="https://link.coupang.com/a/jDuqBk4CDk" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 어반어스 20000mAh 보조배터리 현재 가격 보기 →</strong></a></p>
-
 ### 3. 바우아토 포켓쉴 케이블 일체형 보조배터리 20000mAh (C타입·애플 8핀) — 31,900원
-
-![바우아토 포켓쉴 케이블 일체형 보조배터리 20000mAh (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Tsfpzm8mLq2he94_TmeGQakiYhxbDjPcjVfX7sriEwRI66mGllwmi9MrOq0naoJCGwpdao3UyhRBCGb1JXbTcuQ8KPAuKQBGMUPP1p_zcccDywm_ZPFXWBJZPu9qOUwziaEAnbGdVxcb7dV7Pwrn6ElJp6DihD8vUnMFb4D3qppt4CwLHX0LvSH3YXzOGZ9XqHhZL_9ujdWE8UybRrPJiRS459NpR-kE6P1SxJP2eoeuRRkswe6JuvaAfabNDay1bTGMGT-yy1hNvMWoqQ1TLtIfrC2pLfTBGqjdaDeQHZSSkuDkEoqu6CCK5Ipbw5jJwQBeaX7Z51TfU28ISSY83HKV0jpOEYHleTPnTLVCxNnYrWNnNQWtE0ZkUCneiU5ijptDYSZFXVyK-mceHRNiz0BfNkvCWliO_hdGjhq4uJCCAtwzfi0P2-mHdVTzVz-LH9C7_zp8gojj2TZt3_K71FeRwJQnxT7uJzArJTKO3fOp0V7UQqn7AUqGXK3LJKNAte0k9OWWySad)
 
 판매 제목에 20000mAh, C타입과 애플 8핀, PD 22.5W, 케이블 일체형이라고 적힌 모델입니다. 조회 가격은 31,900원이고 로켓배송 표시가 있습니다. 두 가지 케이블을 본체에 갖고 있어 아이폰과 안드로이드 폰을 함께 쓰는 가정에서 케이블을 서로 빌려줄 일이 줄어듭니다. 약 74Wh로 기내 휴대 기준도 통과합니다.
 
@@ -101,8 +95,6 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 **한계:** 라이트닝 케이블이 필요 없다면 같은 용량의 더 저렴한 모델이 낫습니다.
 
 **추천 시나리오:** 아이폰과 안드로이드 폰을 함께 쓰는 가정, 여행 가방을 하나로 합치는 경우.
-
-<p><a href="https://link.coupang.com/a/jDuqBoApmS" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 바우아토 20000mAh 보조배터리 현재 가격 보기 →</strong></a></p>
 
 ### 4. 모루이 65W 20000mAh PD PPS 보조배터리 MT-65 — 34,800원
 
@@ -122,8 +114,6 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 ### 5. 앤커 맥고 파워뱅크 10000mAh 30W 맥세이프 Qi2 — 65,900원
 
-![앤커 맥고 파워뱅크 10000mAh 30W Qi2 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/zAtx0DRp3hUpTfL8zPnSKSF7mRXTmYv9hfi8KBiK8U3WzBCxCa5JXbW-kc1adrQXpIN6jYNJEH8JQhPGMlrcEhqrR8aiA_18HYVx6R5rKSWO4ydJHYDLAk-_1yJ2t1yFrsVnc6BhW0M0UOI-LM-8tMEPs__PLzWaSVgmHIP9XjBePyOL48VsLnKsVc5OI59xh9eu8U36jT72dqjo-CukVRFiavetj66sLx9jIco4vL2NmA3fQBYOvoWIvBu5bY8QUujvVkyF14qulpKHvYiJy8BfAN_YgSE-T_k2rMJC9ZlqBP5m6R2bqlBphgi96m1eqk5jGeQoPijohM4hR5EsRqrxaRYdiP5pprBiQb8BmwKsrkXwHvGDeWZzJocnJQ2VFPl9WDtT5mfXLD1NA5P_48DP_PMcnqODfcytJcT4b4HfxRqHjpdPZPJ0Ns_7esvxUqpiuyuDb2PgV28paLCx03Rv7nKhfPNohi8tgam8xLM2AdOLoo4jvmELyFLCUhEpzncAGoSCQayA0wRK5HJLF10YgW-yO_NQ)
-
 판매 제목에 10000mAh, 30W, 맥세이프 무선충전, Qi2, 아이폰용, 모델명 A1664라고 적힌 모델입니다. 조회 가격은 65,900원이고 로켓배송 표시가 있습니다. 본체를 아이폰 뒤에 자석으로 붙여 무선으로 충전하는 형태라 케이블 없이 들고 다니기 좋아진 것이 핵심입니다. Qi2 인증은 무선충전 정렬과 속도를 표준화한 규격으로, 제목에는 30W라고 적혀 있으므로 실제 무선 출력과 유선 출력을 판매 페이지에서 구분해 확인하는 것이 좋습니다. 약 37Wh입니다.
 
 가격은 이 글의 다섯 모델 중 가장 높습니다. 무선충전은 유선보다 충전 손실이 커서 같은 용량 대비 채울 수 있는 횟수가 줄어듭니다. 아이폰이 아니거나 케이스를 두꺼운 것으로 쓰면 자석 밀착이 약해질 수 있으므로, MagSafe 호환 케이스인지 확인하세요. 폰을 하루 종일 쓰는 여행이라면 무선보다 20000mAh 유선 모델이 실용적입니다.
@@ -134,13 +124,9 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 **추천 시나리오:** 아이폰을 MagSafe 케이스와 함께 쓰며, 짧게 붙여 충전하는 패턴이 많은 사람.
 
-<p><a href="https://link.coupang.com/a/jDuqBAdXHw" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 앤커 맥고 파워뱅크 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 대용량 보조배터리 4종 (2026년 12월 20일 조회)
 
 ### 1. Vention CCC 45W 20000mAh — $41.03
-
-![Vention 45W 20000mAh 보조배터리 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6a359442cbe44b06bfe165aac51bbb44p.jpg)
 
 판매 제목에 45W, 20000mAh, CCC 인증이라고 적힌 리스팅입니다. 최근 주문 수 18,256건, 표시 가격 $41.03(할인율 0%)으로 조회돼 이 글의 알리 4종 중 주문 수가 가장 많습니다. CCC는 중국 강제 인증 마크로, 현지 판매를 위한 안전 인증을 의미합니다. 한국에서 쓸 때는 별도로 KC 인증 여부를 확인하는 것이 좋습니다.
 
@@ -152,11 +138,7 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 **추천 시나리오:** 스마트폰·태블릿 위주의 여행에서 배송 기간을 넉넉히 두고 구매할 때.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3EWM4VB" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Vention 45W 보조배터리 현재 가격 보기 →</strong></a></p>
-
 ### 2. Essager PD 65W 20000mAh — $29.50
-
-![Essager PD 65W 20000mAh 보조배터리 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb50b6095548f402eb46f5ec2266d91e62.jpg)
 
 판매 제목에 20000mAh, PD 65W, 노트북·맥북용이라고 적힌 리스팅입니다. 최근 주문 수 7,885건, 표시 정가 $33.11에서 10% 할인된 $29.50으로 조회됐습니다. 65W 출력과 20000mAh(약 74Wh) 조합을 3만 원 안팎(달러 기준)에 살 수 있는 것이 장점입니다.
 
@@ -168,11 +150,7 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 **추천 시나리오:** 예산을 아끼면서 태블릿·노트북 보조 충전까지 원하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2RSctzb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Essager 65W 보조배터리 현재 가격 보기 →</strong></a></p>
-
 ### 3. Baseus 100W 20000mAh — $71.99
-
-![Baseus 100W 20000mAh 보조배터리 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S92f818da7218483b83ffc321cc59232dP.jpg)
 
 판매 제목에 100W, 20000mAh, 노트북·맥북·아이패드·삼성·샤오미 지원이라고 적힌 리스팅입니다. 최근 주문 수 6,116건, 표시 가격 $71.99(할인율 0%)로 조회됐습니다. 100W PD 출력은 65W 모델보다 한 단계 높아, 65W–100W를 요구하는 노트북의 보조 충전에 여유가 있습니다. 20000mAh는 약 74Wh입니다.
 
@@ -184,11 +162,7 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 **추천 시나리오:** 100W 충전을 지원하는 노트북을 들고 장거리 출장을 다니는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3PQ2EYd" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Baseus 100W 보조배터리 현재 가격 보기 →</strong></a></p>
-
 ### 4. UGREEN MagFlow Air Qi2 15W 5000mAh — $42.10
-
-![UGREEN MagFlow Air Qi2 15W 5000mAh 보조배터리 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S209837b8fdf04a718a68245cbf669ff4O.jpg)
 
 판매 제목에 20W, Qi2 15W 무선, 5000mAh, 마그네틱, 맥세이프용이라고 적힌 리스팅입니다. 최근 주문 수 2,991건, 표시 가격 $42.10(할인율 0%)으로 조회됐습니다. 5000mAh는 약 18.5Wh로, 아이폰을 한 번 정도 채우는 초슬림 보조배터리입니다. 15W Qi2 무선충전과 20W 유선을 지원한다는 표기입니다.
 
@@ -199,8 +173,6 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 **한계:** 용량이 작아 메인 보조배터리보다는 보조·짧은 외출용입니다.
 
 **추천 시나리오:** 아이폰과 MagSafe 케이스를 쓰며 주머니 속 두께를 줄이고 싶은 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4rtZMGN" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN MagFlow Air 현재 가격 보기 →</strong></a></p>
 
 ## 용도별로 다시 맞춰 보는 선택
 
@@ -214,7 +186,7 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 **아이폰 무선충전:** 앤커 맥고 Qi2 30W 10000mAh(65,900원). 케이블 없이 붙여 두는 편의가 목적이라면 좋지만, 용량 대비 가격은 가장 높습니다.
 
-## 구매 전 체크리스트
+### 구매 전에 확인할 다섯 가지
 
 1. **mAh를 Wh로 바꿔 적어 둔다.** mAh × 3.7V ÷ 1000이 Wh입니다. 20000mAh는 약 74Wh로 100Wh 이하입니다.
 2. **항공사 기내 규정을 확인한다.** 100Wh 이하는 일반적으로 기내 휴대, 100–160Wh는 항공사 승인이 필요합니다. 위탁 수하물 반입은 보통 금지됩니다.
@@ -244,14 +216,14 @@ coverImageAltKo: 팬톤 PD 22.5W 케이블 일체형 보조배터리 10000mAh �
 
 무선충전은 코일 사이의 손실과 발열 때문에 유선보다 충전 효율이 낮습니다. 같은 용량이라도 무선으로만 쓰면 채울 수 있는 횟수가 줄어듭니다. 다만 케이블 없이 붙여 두는 편의가 크므로, 짧은 외출에서 보조 용도로 쓰거나 유선 출력도 함께 지원하는 모델(앤커 맥고 30W 등)을 고르는 것이 균형적입니다.
 
-## 관련 가이드
+### 함께 보면 좋은 충전·여행 가이드
 
 - [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 갤럭시탭 A9·A9+, 레노버 Tab 10.1, 뮤패드 K11과 알리 태블릿을 가격·저장공간·용도별로…
 - [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — 100W 이상 고출력 보조배터리의 대표 모델을 따로 리뷰한 글입니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 보조배터리를 쓸 폰을 함께 고를 때 참고하세요.
 - [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 캠핑·정전 대비 대용량 전원을 비교한 글입니다.
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — 보조배터리와 함께 쓰는 충전기·케이블 기준입니다.
-## 최종 평가
+## 보조배터리 총평: Wh 다음에 PD로 고르는 순서
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

@@ -56,7 +56,7 @@ automationBuffer: true
 | 블루에티 Elite 30V2 | 288Wh | 600W | 220V | 429,000원 | 1–2인 캠핑·정전 |
 | 에코플로우 리버2 프로 | 768Wh | 제목에 없음 | 인산철 | 748,000원 | 2–3인 캠핑, 가전 1대 상시 |
 | 잭커리 1000v 2 | 제목에 없음 | 제목에 없음 | 인산철 | 949,000원 | 3인 이상·장기 정전 대비 |
-| 알리 400W 192Wh | 192Wh | 400W | 220V | $77.66 | 최저가 소형 |
+| 알리 400W 192Wh | 192Wh | 400W | 220V | $77.66 | 가장 저렴한 소형 |
 | 알리 400W 192Wh (남은 표기) | 192Wh | 400W | 220V | $85.56 | 보조 파워뱅크 |
 | 알리 300W 인산철 | 제목에 없음 | 300W(피크 1680W) | 인산철 | $134.26 | 인산철 입문 |
 | 알리 800W/600W 716.8Wh | 716.8Wh | 800W/600W | 220V | $136.28 | 대용량 저가 |
@@ -93,17 +93,13 @@ automationBuffer: true
 
 ### 2. 잭커리 JACKERY 300Plus 휴대용 캠핑용 배터리 — 379,000원
 
-![잭커리 300Plus 휴대용 파워뱅크 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/hoGG69W7oFLwrA9XhkDTnaaoaMpaqNc9hYWqZMXi1URM7bz9iFJzjsghyuBCRWiyOe-GMX7hXX2TwwfcSfkyFKto5ankXYx00kaLlOPv8T0X06ZcvFXh9e5IrUqk3pQLNYJr9ejDrkyT041EqTq2o4cWkIUBTZjEzx1-UD_ovVtmvFXQ2f5u9170g4NB1rehMwWLBo1Upls7gKX8C-fWXMg_Tv6a_i7zZymQyiBy3K4aPvEEKyRkXdXDyDQhgiMr1WWNwOUaHVbS05iK1hQYf3VlCAXEdBK6CAMj_WwGv6XxfQkBcP8WVGRlaYZaPTzJrhu00lq7r6AadxU1kPKOxzzTb13EzWKoV5wf0V35fWZB-hWWZu0IgoFpF9AxlV5NYfZ3EOai6eVvwmhWqLIy9KdrIYlJwrNpIkj6MTs8o_vyNRaoQtqICxX6PTK_P7zwxJ68Rbm5aa60Yq1cR8m_vcYKGrqSYAlO5OSzyfBnh4Lj0aoy0tXLpfaVqNB3RKuIIRzOunEQk8vAlanMuX0p-hvzGx2VtXvJC1KZ4OWeGdlhygs=)
+판매 제목에 **잭커리(JACKERY), 300Plus, 휴대용 캠핑용 배터리, 포켓융 증정**이라고 적힌 모델입니다. 조회 가격은 379,000원으로 조회됐고 배송 조건은 판매 페이지에서 확인할 수 있습니다(로켓배송 표시는 없음). 잭커리 브랜드의 소형 휴대용 파워스테이션 라인입니다.
 
-판매 제목에 **잭커리(JACKERY), 300Plus, 휴대용 캠핑용 배터리, 포켓융 증정**이라고 적힌 모델입니다. 조회 가격은 379,000원이고 무료배송 표시가 있습니다(로켓배송 표시는 없음). 잭커리 브랜드의 소형 휴대용 파워스테이션 라인입니다.
-
-**장점:** 잭커리 300Plus를 379,000원에 무료배송으로 받고, 포켓융 증정 구성을 표기합니다.
+**장점:** 잭커리 300Plus를 379,000원에 조회됐고, 포켓융 증정 구성을 표기합니다.
 
 **한계:** Wh·출력(W)·배터리 화학·무게가 제목에 없어 판매 페이지 스펙표 확인이 필수입니다.
 
 **추천 시나리오:** 브랜드와 휴대성을 우선하면서 소형 파워스테이션을 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDxpDaiz2O" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 잭커리 300Plus 현재 가격 보기 →</strong></a></p>
 
 ### 3. BLUETTI 블루에티 Elite30V2 220V 휴대용 파워뱅크 600W 288Wh — 429,000원
 
@@ -121,31 +117,23 @@ automationBuffer: true
 
 ### 4. 에코플로우 올인원 인산철 파워뱅크 리버2 프로 768Wh — 748,000원
 
-![에코플로우 리버2 프로 768Wh (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/vZULCA0-kMT6wwQ9vYBcudYaRz3I8wA2nE4aCTS3sT-LZoM4uZUXZVfd9ylDpIG8Fdg-7BEQR2FDXyWBqBOv-oreyj_wUTgZmLZBEHk7WPL16iI3OePmIPBdIj6-UCBz5eY7AWIJKhwyVgi8HKjPg9HVfFUtr9nd_hryLDbsJHPn5ucsINqs25HnABIzgvpmWbcL7xAk9pzvHvHKT1VCkjohdGlR89g1AkaNawS9Ys8mYBmZMg3w6QtjVTMM0ssRmHlTSf7yVMkPGtXdCQ-YKFo4sMtyTmi1n5jiYLnqriVg_zEt68WHKJe7Ws3rTVlBcrKgtgKcWtbGhM69ye21xgbW-bQq6MJe4_sSr29vzhs_2OzW9G1EDLnHP-QApcHLc_HP1FmwjpV2usTtpI7_YNjlWXgx_hlNAObZAif5I9NmYt-zEgBXPhzQ0j4TcptS_LwT6fKBczVSUUXSV7qL3F1Bkb3fS_QkdxKvJOy2FzplkVzvkA8B8gUrvNNsSFInPvqizhmt12pppojzmkpnz5T13XbX9MTBO-b7egFG1eE=)
+판매 제목에 **에코플로우, 올인원 인산철 파워뱅크, 리버2 프로, 캠핑, 220V 배터리, 768Wh**라고 적힌 모델입니다. 조회 가격은 748,000원으로 조회됐고 배송 조건은 판매 페이지에서 확인할 수 있습니다(로켓배송 표시는 없음). 리버2의 상위 모델로 768Wh 인산철 배터리를 표기합니다.
 
-판매 제목에 **에코플로우, 올인원 인산철 파워뱅크, 리버2 프로, 캠핑, 220V 배터리, 768Wh**라고 적힌 모델입니다. 조회 가격은 748,000원이고 무료배송 표시가 있습니다(로켓배송 표시는 없음). 리버2의 상위 모델로 768Wh 인산철 배터리를 표기합니다.
-
-**장점:** 768Wh 인산철 파워스테이션을 748,000원에 무료배송으로 받아, 2–3인 캠핑과 가전 1대 상시 사용에 여유가 있습니다.
+**장점:** 768Wh 인산철 파워스테이션을 748,000원에 조회됐고, 2–3인 캠핑과 가전 1대 상시 사용에 여유가 있습니다.
 
 **한계:** 가격이 30만 원 후반대인 리버2(256Wh)의 두 배가 넘고, 출력(W)·무게·충전 시간은 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 768Wh로 노트북·조명·선풍기·소형 가전을 1박 이상 돌리려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDxpDfcUVg" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 에코플로우 리버2 프로 현재 가격 보기 →</strong></a></p>
-
 ### 5. 잭커리 Jackery 1000v2 인산철 올인원 파워뱅크 — 949,000원
 
-![잭커리 1000v2 인산철 파워뱅크 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/0QZWOqipMSyc7ooP0Y8sP2xVzks3pQuB8DS-QPugp2RVb3vfmaMEpo7a-m2KxAjL23qh8VRCf9REUKTRjpRTx4aSTm_1lod9JtlzW_gP43mfwDlU9ICdx_LLOUx1gAxLdWiuU1ugXUIKU-lI15cs2nudMFu3nuqFK_nMgC0XEHytHpByfgyvC3h_J8SmJt7h3V3uaV5gadDEm0EWQyCsyN7ESynH02CgaIRKYiXIOd4pRmA2imdOTadBShztqbLcEp5S3rMGGmxNh7EZEMvT-sx4Kt63OuavfSNYzs2jRWcDEClZtdnbmG_hE8WK1pzmlblTWsfSkKxQ_7EBFYxi7DaVZAAxDIAtKGQQaKpQ-soE3xyeXsX85_uDXjTRTaMTu6zzh43A0CKL2oCajeeuqKQmtNR4B-UvXPFY2TcrWqeeEjxJv1TYbb5AWiZSf8UJ85f9psUKcoCznd4oVUfSmF1qC8-od0Aq-9MPRurvedOWmD0uC5GfEUaqJvrIu3z8Jt6UGAaxCB_wGZeM7ESDur6CNf4d9gmwkaOFtGQDQ4Ffc8s=)
+판매 제목에 **잭커리(Jackery), 1000v2, 인산철, 올인원 파워뱅크, 캠핑·차박·낚시, 포켓융 증정**이라고 적힌 모델입니다. 조회 가격은 949,000원으로 조회됐고 배송 조건은 판매 페이지에서 확인할 수 있습니다(로켓배송 표시는 없음). 잭커리 인산철 라인의 대용량 모델입니다.
 
-판매 제목에 **잭커리(Jackery), 1000v2, 인산철, 올인원 파워뱅크, 캠핑·차박·낚시, 포켓융 증정**이라고 적힌 모델입니다. 조회 가격은 949,000원이고 무료배송 표시가 있습니다(로켓배송 표시는 없음). 잭커리 인산철 라인의 대용량 모델입니다.
-
-**장점:** 잭커리 인산철 1000v2를 949,000원에 무료배송으로 받아, 3인 이상 캠핑이나 장시간 정전 대비에 여유가 있습니다.
+**장점:** 잭커리 인산철 1000v2를 949,000원에 조회됐고, 3인 이상 캠핑이나 장시간 정전 대비에 여유가 있습니다.
 
 **한계:** 이 글 최고가이고 Wh·출력(W)·무게는 제목에 없어 판매 페이지 확인이 필요합니다.
 
 **추천 시나리오:** 가족 캠핑 또는 장시간 정전에 대비해 대용량을 준비하려는 경우.
-
-<p><a href="https://link.coupang.com/a/jDxpDlauEC" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 잭커리 1000v2 현재 가격 보기 →</strong></a></p>
 
 ## 알리익스프레스에서 고르는 파워스테이션 4종 (2026년 12월 20일 조회)
 
@@ -153,21 +141,15 @@ automationBuffer: true
 
 ### 1. 400W 220V 휴대용 솔라 제너레이터 192Wh — $77.66
 
-![400W 192Wh 휴대용 솔라 제너레이터 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S0dffd2ab237949f095431cc74e2455efx.jpg)
-
 판매 제목에 **400W 220V Portable Solar Generator 192Wh, Emergency Outage Backup, Camping & Road, Solar/Wall/Car Charge**라고 적힌 리스팅입니다. 최근 주문 수 23건, 표시 가격 $77.66(할인율 1%)로 조회됐습니다. 192Wh 용량에 400W, 태양광·벽면·차량 충전을 표기한 소형 파워스테이션입니다.
 
 **장점:** 192Wh·400W·220V를 $77.66에 구매할 수 있어 입문 가격이 낮습니다.
 
 **한계:** 주문 수 23건으로 적어 검증이 어렵고, 배터리 화학·플러그·인증·실제 출력은 판매 페이지에서 확인해야 합니다.
 
-**추천 시나리오:** 최저가로 스마트폰·조명·소형 선풍기용 파워스테이션을 시도해 보려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3ssxtRR" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 400W 192Wh 파워스테이션 현재 가격 보기 →</strong></a></p>
+**추천 시나리오:** 가장 낮은 가격으로 스마트폰·조명·소형 선풍기용 파워스테이션을 시도해 보려는 경우.
 
 ### 2. 400W 220V 휴대용 충전 스테이션 192Wh — $85.56
-
-![400W 192Wh 휴대용 충전 스테이션 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb7ab15712a024cd5999f535b852e06623.jpg)
 
 판매 제목에 **400W Portable Charging Station 220V 192Wh, Outdoor Power Supply, Supports Solar Charging, Suitable for Household Energy**라고 적힌 리스팅입니다. 최근 주문 수 21건, 표시 정가 $161.43에서 47% 할인된 $85.56로 조회됐습니다. 192Wh·400W·태양광 충전 지원을 표기한 휴대용 파워스테이션입니다.
 
@@ -177,11 +159,7 @@ automationBuffer: true
 
 **추천 시나리오:** 192Wh급 보조 전원을 저렴하게 하나 더 두려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3tWAjkD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 400W 192Wh 충전 스테이션 현재 가격 보기 →</strong></a></p>
-
 ### 3. 휴대용 인산철 파워스테이션 (300W, 피크 1680W) — $134.26
-
-![휴대용 인산철 파워스테이션 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sca8220ea9c0847c3b47730f6807d4650U.jpg)
 
 판매 제목에 **Portable Power Station, LiFePO4 Battery, 300W, Peak 1680W, AC Output, for Outdoor Camping Travel Home Emergency**라고 적힌 리스팅입니다. 최근 주문 수 234건, 표시 정가 $362.85에서 63% 할인된 $134.26로 조회됐습니다. 인산철 배터리와 300W(피크 1680W) AC 출력을 표기한 제품입니다.
 
@@ -191,11 +169,7 @@ automationBuffer: true
 
 **추천 시나리오:** 인산철 배터리를 표기한 중저가 파워스테이션을 찾는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c34W9tjr" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 인산철 300W 파워스테이션 현재 가격 보기 →</strong></a></p>
-
 ### 4. 800W/600W 220V 파워스테이션 716.8Wh — $136.28
-
-![800W/600W 716.8Wh 파워스테이션 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Scda0b31b0d774186b37c6a728602f2e38.jpg)
 
 판매 제목에 **New 800W 600W Portable Power Station 220V 716.8Wh, Solar Generator, Backup Power Bank for Outdoor Camping Home Emergency RV Travel**이라고 적힌 리스팅입니다. 최근 주문 수 41건, 표시 정가 $272.57에서 50% 할인된 $136.28로 조회됐습니다. 716.8Wh 용량과 800W/600W 출력을 표기한 대용량 제품입니다.
 
@@ -204,8 +178,6 @@ automationBuffer: true
 **한계:** 해외 AS·플러그·인증·배터리 화학·실제 연속 출력은 판매 페이지에서 확인해야 하고, 무게가 상당할 수 있습니다.
 
 **추천 시나리오:** 예산을 아끼면서 700Wh급 대용량을 확보하려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3T4sq2v" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 716.8Wh 파워스테이션 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -229,14 +201,14 @@ automationBuffer: true
 
 220V·플러그 모양·KC 인증 또는 동등 표기·접지 여부를 판매 페이지에서 확인하세요. 대용량 배터리 제품은 항공·배송 규정과 보증도 함께 확인해야 하며, 이상이 있으면 국내 A/S가 어렵다는 점을 감안해야 합니다.
 
-## 관련 가이드
+## 캠핑·정전 전원과 함께 보면 좋은 글
 
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 기내 반입 보조배터리를 고르는 기준입니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 캠핑 전원과 함께 쓰는 스피커 선택입니다.
 - [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — 대용량 보조배터리 한 제품 리뷰입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 정전·더위 대비 용품입니다.
 - [폭염 정전 대비 체크리스트: 신호·냉방·전력·조명·물과 충전 순서](/ko/blog/2026-heatwave-blackout-home-readiness-checklist) — 정전 대비 전력·조명·충전 순서를 정리한 글입니다.
-## 핵심 정리
+## 파워스테이션 선택 핵심 요약 다섯 가지
 
 1. **Wh로 필요한 양을 계산한다.** 조명·충전·노트북 중심이면 256–288Wh, 소형 가전까지면 768Wh 이상이 기준입니다.
 2. **W는 연속 출력이다.** 600W(블루에티 Elite30V2)면 고출력 주전자·인덕션은 제한됩니다.
@@ -244,7 +216,7 @@ automationBuffer: true
 4. **제목에 없는 Wh·W는 판매 페이지에서 확인한다.** 잭커리 300Plus·1000v2는 Wh가 제목에 없습니다.
 5. **알리는 저렴한 대안이지만 전압·인증·AS를 확인한다.** 716.8Wh 알리 모델은 대용량 저가 선택지입니다.
 
-## 최종 평가
+## 파워스테이션 총평: 용량과 상황별 선택
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -253,7 +225,7 @@ automationBuffer: true
 | 블루에티 Elite30V2 (429,000원) | 288Wh·600W를 명시한 제품을 로켓배송으로 원한다 | 1,000W 이상 고출력 가전이 필요하다 |
 | 에코플로우 리버2 프로 768Wh (748,000원) | 2–3인 캠핑과 소형 가전 1대 상시 사용 | 예산이 50만 원 이하이거나 휴대가 최우선이다 |
 | 잭커리 1000v2 (949,000원) | 3인 이상 가족 캠핑·장기 정전 대비 | 예산이 50만 원대 이하이거나 소형이면 충분하다 |
-| 알리 400W 192Wh ($77.66) | 최저가 소형 파워스테이션을 시도한다 | 브랜드 AS·인증·검증된 후기를 원한다 |
+| 알리 400W 192Wh ($77.66) | 가장 저렴한 소형 파워스테이션을 시도한다 | 브랜드 AS·인증·검증된 후기를 원한다 |
 | 알리 716.8Wh ($136.28) | 700Wh급 대용량을 저렴하게 확보한다 | 해외 AS·무게·인증을 감수하지 못한다 |
 
 파워스테이션은 **Wh(용량) → 연속 출력(W) → 배터리 화학(인산철) → 무게·휴대성 → 가격** 순서로 고르면 실패가 적습니다. 입문·휴대는 에코플로우 리버2(314,000원), 600W 명시 제품은 블루에티 Elite30V2(429,000원), 768Wh 대용량은 에코플로우 리버2 프로(748,000원), 가족·장기 대비는 잭커리 1000v2(949,000원)가 기준점입니다. 알리 716.8Wh($136.28)는 저렴한 대용량 대안으로 비교해 볼 만합니다.

@@ -74,8 +74,6 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 ### 2. 돌체구스토 지니오S 베이직 캡슐 커피머신 — 68,800원
 
-![돌체구스토 지니오S 베이직 캡슐 커피머신 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/gHf_1Cenbrarre0hgAJIW7HNdpuQqyUZiTxWaKZwyM8Cut5Stzh7yc4Ob387GWxLmgfveI-b6OzHcoYHqV2Df7Rh2tRgn53T0HCB_s3D70LJbdq-0yBmpw7JRjENZrkq7QXe9XuCUEG-qaff4joqnTLufwTWFQNk2WrvMebljNyeEpyyN2krezETF_hQ87XCCzFd31GgwWBRY1PNc3M8mwXTmul60lEJ48kFSjwtzu1kVd90iUGsOthRUpOjarKjEsJ1PESB6E14Sh3U6oKUXkVnYelrYniKaqCMSMV3oJcbUwlzCAPv57WGIaJLEImy-xhazdxzHISgKWPVSSQY2gSVNZak37eyHjDdNoRoxpJAzWWFK-aA2xACYT9qyenTFYABABt_agsXG1qg5FMg0FkmMntRVXZMaEZqnvioM5gKO5ma4AyYsXjuzYMIT9B-cdoNKr4svYoDZ8IvnDtDWS5Z-7OxHFpS4aSZ2aNI3qmHJQtBZYTBQg8HUAaWlVKCi1syX-GhWq7Yon16ziNcga1I)
-
 판매 제목에 **돌체구스토 지니오S 베이직 캡슐 커피머신**이라고 적힌 모델입니다. 조회 가격은 68,800원이고 로켓배송 표시가 있습니다.
 
 **장점:** 이 글의 쿠팡 후보 중 가장 저렴한 캡슐 머신입니다. 돌체구스토 캡슐 규격으로 다양한 음료 캡슐을 쓸 수 있습니다.
@@ -84,11 +82,7 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 **추천 시나리오:** 7만 원 이하로 캡슐 머신을 시작하려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDA9rM0Go8" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 돌체구스토 지니오S 현재 가격 보기 →</strong></a></p>
-
 ### 3. 제니퍼룸 19bar 반자동 커피머신 — 113,050원
-
-![제니퍼룸 19bar 반자동 커피머신 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/0UhUXug-FjfgwlrA0USFjF_WQSsuYg2U56TMg6UkVu0c-fuQLvGx5iTMGWN2X3i_ymOKgiwXyVFPvEFoHuEX_mspiyYM45a_ztPczbJ7PEowWwi2InaDXRVlZuUwi5fgmNzMsyK9lOHOAlsaWzBlikVjZbLcwMInEvvQ5SUbxxxAup5nGc4KMb9LrnLFbP71-Ttal5Jkg0owlL5umH2XMfXilGVf_v1rKakN5CpaTUjZK8pg5ryUBKV9sxf-IdBzvOtuAx2yPitoWUAq9HfUuCah-du--uOfxmArHpdYvLM1WfcZdjeoy9P_KnCywON0lj1XmpytGJA8eJmqimQOaYV_0Te7aj27N_Dn30XcPqrig9BcVwle2kvwpVnfrdJixHnwNB7AcE9YMKubh84FVojT6hlgqIojIgJzyHtdAcbm0PelTHYHtqDfvb7CILFIDLUBZYcRqYVcbZY29lo56ZcRuWOIyETLQlC1YrXlvEzzWJFXTqGbYau97YFZme2N0de-sPQhWq9gLt2KKJaseyEz)
 
 판매 제목에 **제니퍼룸 19bar 반자동 커피머신**이라고 적힌 모델입니다. 조회 가격은 113,050원이고 로켓배송 표시가 있습니다.
 
@@ -97,8 +91,6 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 **한계:** 원두 분쇄기와 탬핑 도구가 별도라면 추가 비용과 학습 시간이 필요합니다. 스팀 완드 성능은 판매 페이지에서 확인하세요.
 
 **추천 시나리오:** 직접 추출 변수를 조절해 보는 재미를 원하는 입문자.
-
-<p><a href="https://link.coupang.com/a/jDA9rSlgn6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 제니퍼룸 19bar 반자동 현재 가격 보기 →</strong></a></p>
 
 ### 4. 필립스 2200 전자동 에스프레소 커피머신 세트 — 295,200원
 
@@ -116,8 +108,6 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 ### 5. 드롱기 디나미카 터치패널 전자동 커피머신 (KRECAM350.15.B) — 679,000원
 
-![드롱기 디나미카 터치패널 전자동 커피머신 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/sGt3ZZMMHhzLWFnEsBDP3Hdy7zAKp51TLEo3NVuagd20bOh6PbiFWXwSu3RfJBvXxyiYP7U_mnghGmCg_f9k-Ce3LpMKnMPv5lxFOLy_qj-qjRtKt9emfeW_lVm1Ewvl8dkPuWhrj84pev5VDAYN_vc-6d97KgEfjPI2OosoxsHqXSKgjFquJrU843O6GY8LUvgKnKfWQGxWgH6vt8yaHdrYk0zj_4GHMPyjhNH7WeH0awOgLJbEFMu6LLvOQbepnrR5G7mmT4OUxX1h9GQhn-6iQYXPJ55OOBu_IiD63VL5ybiB1ixv4O4dg1wt3EYhnrvZNmh-s41endFwRLuFGISBedvJnIBSd5qLlBZxE82d6LYnEmPhsknlOXxMCO76u0jLebaIGYMG8oxGe8yhyywQbtOWJXpdVpFp37TID6nD1adGkjTFjUZltLc4ncCxPAnmJsaZ_M6ok8arFmhtyXAmS1DoMlEO3Wxwgcd9ak1l4utLXdfz6UEb7C3sDxMoQsOGzRCTzI5vjLmuiFd8F8PVlRcL78098sE_hT0voQMhsQ7SIeS4LrtHpLe0Lll8QorftjFpkZEEhg==)
-
 판매 제목에 **드롱기 디나미카 터치패널 에스프레소 전자동 커피머신, KRECAM350.15.B, 블랙**이라고 적힌 모델입니다. 조회 가격은 679,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** 드롱기 전자동 라인을 터치패널 모델로 68만 원 이하에 살 수 있습니다.
@@ -126,15 +116,11 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 **추천 시나리오:** 완전자동의 편의성을 중시하고 브랜드와 내구성에 예산을 쓸 수 있는 가정.
 
-<p><a href="https://link.coupang.com/a/jDA9r1LPau" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 드롱기 디나미카 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 조회한 커피 머신 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에서는 **HiBREW의 캡슐·반자동 머신과 휴대용 에스프레소 머신**이 많이 검색됩니다. 가격은 달러 표시이고, 플러그 규격·인증·해외 보증은 주문 전에 확인해야 합니다.
 
 ### 1. HiBREW 6in1 Capsule Coffee Machine — $92.48
-
-![HiBREW 6in1 캡슐 커피머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/A9e5840a7b8484a56b85d8f7006a6d684F.jpg)
 
 판매 제목에 **HiBREW 6in1 Capsule Coffee Machine, Hot/Cold, Multiple Espresso, Cappuccino, Dolce Gusto, Nespresso, Powder, H1B**라고 적힌 리스팅입니다. 표시 가격은 $92.48(정가 $289.00에서 68% 할인), 최근 주문 수 744건, 평점 95.3%입니다.
 
@@ -144,11 +130,7 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 **추천 시나리오:** 캡슐 규격을 섞어 쓰거나 분말도 시도해 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3szoTbn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HiBREW 6in1 현재 가격 보기 →</strong></a></p>
-
 ### 2. HiBREW Coffee Maker 20 Bar Semi Automatic Super Slim (H11) — $89.59
-
-![HiBREW 20 Bar 슬림 반자동 커피머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sc68ac95db0314054b8623bf691852527b.jpg)
 
 판매 제목에 **HiBREW Coffee Maker, 20 Bar, Inox, Semi Automatic, Super Slim, ESE POD & Powder Espresso Cappuccino Machine**이라고 적힌 리스팅입니다. 표시 가격은 $89.59, 최근 주문 수 452건, 평점 94.4%입니다.
 
@@ -158,11 +140,7 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 **추천 시나리오:** 좁은 주방에서 반자동 에스프레소를 시작하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3hpF6fb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HiBREW H11 현재 가격 보기 →</strong></a></p>
-
 ### 3. HiBREW 20Bar Semi Automatic Espresso Coffee Machine (H10A) — $174.13
-
-![HiBREW 20Bar 반자동 에스프레소 머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/A0850d9d638e442a1843e72aa11e5b280o.jpg)
 
 판매 제목에 **HiBREW 20Bar Semi Automatic Espresso Coffee Machine, Temperature Adjustable, 58mm Portafilter, Cold/Hot Coffee Maker, Metal Case, H10A**라고 적힌 리스팅입니다. 표시 가격은 $174.13, 최근 주문 수 1,044건, 평점 94.4%입니다.
 
@@ -172,11 +150,7 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 **추천 시나리오:** 58mm 포타필터 계열로 반자동을 제대로 시작하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3SVSWYN" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HiBREW H10A 현재 가격 보기 →</strong></a></p>
-
 ### 4. DENOKIN Portable Espresso Coffee Machine (3-in-1) — $24.12
-
-![DENOKIN 휴대용 에스프레소 머신 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb8248c8d0d3d4b4985a6ba0df594d72bj.jpg)
 
 판매 제목에 **DENOKIN Portable Espresso Coffee Machine, Digital Display, 3-in-1 Capsule Coffee Maker for Car & Home Camping**이라고 적힌 리스팅입니다. 표시 가격은 $24.12(정가 $50.26에서 52% 할인), 최근 주문 수 3,324건, 평점 98.0%입니다.
 
@@ -185,8 +159,6 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 **한계:** 가정용 메인 머신을 대체하지는 못하고, 호환 캡슐 규격과 전원 방식을 확인해야 합니다.
 
 **추천 시나리오:** 차량이나 캠핑에서 간단히 에스프레소를 즐기려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c32amJkh" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 DENOKIN 휴대용 머신 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -210,20 +182,20 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 
 캡슐 머신은 기기 가격이 낮은 대신 캡슐 단가가 계속 듭니다. 반자동·완전자동은 기기 가격이 높지만 원두 단가로 내려갑니다. 여기에 디스케일 용액과 필터 비용을 더해 3년 기준으로 비교하는 것이 정확합니다. 이 글의 조회 가격은 기기 가격만 포함합니다.
 
-## 이런 분께 추천 / 이런 분은 패스
+## 어떤 사람이 어떤 커피 머신을 골라야 하나
 
 **이런 분께 추천:** 아침 커피를 빠르게 만들고 싶은 분, 예산을 7만–68만 원으로 정하고 캡슐·반자동·완전자동 중 하나를 고르려는 분.
 
 **이런 분은 패스:** 매일 여러 잔을 마셔 캡슐 단가가 부담될 것 같다면 캡슐 머신을 피하세요. 우유 라인 청소를 할 시간이 없다면 자동 우유 시스템이 있는 모델을 피하거나 스팀 완드를 쓰지 않는 모델을 고르세요. 해외 직구에 익숙하지 않다면 알리 머신은 패스하는 편이 낫습니다.
 
-## 관련 가이드
+### 주방 가전과 함께 보면 좋은 글
 
 - [캡슐·반자동·전자동 커피머신, 아침 시간과 관리로 고르는 법](/ko/blog/2026-coffee-machines-head-to-head) — 커피 머신 유형을 맞대결로 비교한 글입니다.
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 주방 가전 전력 기준입니다.
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 커피용 물 관리 기준입니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 단위 주방 가전 조합입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 원리 비교입니다.
-## 최종 평가
+## 커피 머신 총평: 아침 시간과 관리로 타입 정하기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

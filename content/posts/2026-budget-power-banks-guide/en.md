@@ -76,9 +76,7 @@ The limit is output. 22.5W is enough for a quick phone top-up but not for a tabl
 
 ### 2. Urban Earth PD 22.5W 3-port power bank 20,000mAh with C-to-C cable set — ₩19,990
 
-![Urban Earth PD 22.5W 3-port power bank 20,000mAh set (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/lfafJRpJ6VB7C2-fla1qTdJbbL3bE1d_hta4wrc0kpaPQJT5A9y4dNinq49IuteQd6udA3fqvIEBgjt1AjN46Lq8tArJHRc3SeLOpd6m-zXyLXWXklgRcM0PFByISjIf2Elnk7m_x1KM_uXECcg6xONCs46yGM7WIZ1NYowa0bAKExOe2TrmNYnMcYMU8xzJxDPcVT4OgVxb_K6XJJwRFWgCYDo8eDRljK1P0Laapw279rQGnPswU_cvNE7acEwbC8F2lXYzFzUh8uSI9ShX87gXoFx0CzpmUEVWFwMj-Inhraop3pwWFTwjvXOJM5wMY6AnsGni_--hsh4qBwBc2aU5AblHkfVQtXqHIPQPeaB1oYFibjjB0rlcHwT9dh5trDY6zJborS4Pdjsom6oWd9hsmQmZSCZ3xRdRAMTtpZoUn5s_CwpjpTTp81ZTO9ahfzyfWYDCIBy-vLuVU77hgvM4ujgd59FRVBza50S2VkJYsQHbnfRzSz0TUqKKrL0njBCMwlijJ0_tro2CAlik_OF3msQ=)
-
-The listing names PD 22.5W, three ports, 20,000mAh and a built-in C-to-C cable set. At ₩19,990 with Rocket Delivery, it is the lowest price among the 20,000mAh models here. 20,000mAh is about 74Wh, comfortably under 100Wh, and three ports let you charge a phone and an earbud case together. At under ₩20,000 for this capacity it is the value pick of the five.
+The listing names PD 22.5W, three ports, 20,000mAh and a built-in C-to-C cable set. At ₩19,990 with Rocket Delivery, it is the cheapest of the 20,000mAh models here. 20,000mAh is about 74Wh, comfortably under 100Wh, and three ports let you charge a phone and an earbud case together. At under ₩20,000 for this capacity it is the value pick of the five.
 
 The title does not say how much output is shared when several ports are busy. A 22.5W figure usually applies to a single port, so plugging in several devices will slow each one down. Body weight and cell certification are also absent from the title and need checking on the product page. Treat it as a bag item rather than a pocket item.
 
@@ -88,11 +86,7 @@ The title does not say how much output is shared when several ports are busy. A 
 
 **Recommended scenario:** A day out with a phone and earbuds or a watch to keep charged.
 
-<p><a href="https://link.coupang.com/a/jDuqBk4CDk" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Urban Earth 20,000mAh price on Coupang →</strong></a></p>
-
 ### 3. Bauato Pocketshield built-in-cable power bank 20,000mAh (USB-C and Apple 8-pin) — ₩31,900
-
-![Bauato Pocketshield built-in-cable power bank 20,000mAh (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Tsfpzm8mLq2he94_TmeGQakiYhxbDjPcjVfX7sriEwRI66mGllwmi9MrOq0naoJCGwpdao3UyhRBCGb1JXbTcuQ8KPAuKQBGMUPP1p_zcccDywm_ZPFXWBJZPu9qOUwziaEAnbGdVxcb7dV7Pwrn6ElJp6DihD8vUnMFb4D3qppt4CwLHX0LvSH3YXzOGZ9XqHhZL_9ujdWE8UybRrPJiRS459NpR-kE6P1SxJP2eoeuRRkswe6JuvaAfabNDay1bTGMGT-yy1hNvMWoqQ1TLtIfrC2pLfTBGqjdaDeQHZSSkuDkEoqu6CCK5Ipbw5jJwQBeaX7Z51TfU28ISSY83HKV0jpOEYHleTPnTLVCxNnYrWNnNQWtE0ZkUCneiU5ijptDYSZFXVyK-mceHRNiz0BfNkvCWliO_hdGjhq4uJCCAtwzfi0P2-mHdVTzVz-LH9C7_zp8gojj2TZt3_K71FeRwJQnxT7uJzArJTKO3fOp0V7UQqn7AUqGXK3LJKNAte0k9OWWySad)
 
 The listing names 20,000mAh, USB-C and Apple 8-pin cables, PD 22.5W and a built-in cable design. At ₩31,900 with Rocket Delivery, it carries two kinds of cable on the body, which cuts down on borrowing cables between an iPhone and an Android phone. At about 74Wh it clears the carry-on threshold.
 
@@ -103,8 +97,6 @@ The 8-pin connector is for Lightning devices, so a household that uses only USB-
 **Limits:** If nobody needs a Lightning cable, a cheaper 20,000mAh model does the same job.
 
 **Recommended scenario:** A household mixing an iPhone and an Android phone, or a shared travel bag.
-
-<p><a href="https://link.coupang.com/a/jDuqBoApmS" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Bauato 20,000mAh price on Coupang →</strong></a></p>
 
 ### 4. Morui 65W 20,000mAh PD PPS power bank MT-65 — ₩34,800
 
@@ -124,8 +116,6 @@ To actually get 65W you need a 100W-class USB-C to USB-C cable. Check the bundle
 
 ### 5. Anker MagGo power bank 10,000mAh 30W MagSafe Qi2 — ₩65,900
 
-![Anker MagGo power bank 10,000mAh 30W Qi2 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/zAtx0DRp3hUpTfL8zPnSKSF7mRXTmYv9hfi8KBiK8U3WzBCxCa5JXbW-kc1adrQXpIN6jYNJEH8JQhPGMlrcEhqrR8aiA_18HYVx6R5rKSWO4ydJHYDLAk-_1yJ2t1yFrsVnc6BhW0M0UOI-LM-8tMEPs__PLzWaSVgmHIP9XjBePyOL48VsLnKsVc5OI59xh9eu8U36jT72dqjo-CukVRFiavetj66sLx9jIco4vL2NmA3fQBYOvoWIvBu5bY8QUujvVkyF14qulpKHvYiJy8BfAN_YgSE-T_k2rMJC9ZlqBP5m6R2bqlBphgi96m1eqk5jGeQoPijohM4hR5EsRqrxaRYdiP5pprBiQb8BmwKsrkXwHvGDeWZzJocnJQ2VFPl9WDtT5mfXLD1NA5P_48DP_PMcnqODfcytJcT4b4HfxRqHjpdPZPJ0Ns_7esvxUqpiuyuDb2PgV28paLCx03Rv7nKhfPNohi8tgam8xLM2AdOLoo4jvmELyFLCUhEpzncAGoSCQayA0wRK5HJLF10YgW-yO_NQ)
-
 The listing names 10,000mAh, 30W, MagSafe wireless charging, Qi2, iPhone use and model A1664. At ₩65,900 with Rocket Delivery, it snaps magnetically onto the back of an iPhone and charges wirelessly, so there is no cable to carry. Qi2 is the standard that fixes magnet alignment and wireless speed; since the title says 30W, check the listing to tell wired and wireless output apart. It is about 37Wh.
 
 It is the most expensive of the five, and wireless charging loses more energy than wired, so the same capacity delivers fewer fills. If you do not use an iPhone, or use a thick case, the magnets may not hold well — check for a MagSafe-compatible case. For a full day of heavy phone use while travelling, a 20,000mAh wired model is more practical.
@@ -136,13 +126,9 @@ It is the most expensive of the five, and wireless charging loses more energy th
 
 **Recommended scenario:** An iPhone user with a MagSafe case who mostly snaps the bank on for short top-ups.
 
-<p><a href="https://link.coupang.com/a/jDuqBAdXHw" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Anker MagGo price on Coupang →</strong></a></p>
-
 ## Four high-capacity power banks on AliExpress (20 December 2026)
 
 ### 1. Vention CCC 45W 20,000mAh — $41.03
-
-![Vention 45W 20,000mAh power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6a359442cbe44b06bfe165aac51bbb44p.jpg)
 
 The listing names 45W, 20,000mAh and CCC certification. It showed 18,256 recent orders at $41.03 (0% off), the highest order count of the four AliExpress picks. CCC is the Chinese compulsory certification mark; for use in Korea, check separately for KC certification.
 
@@ -154,11 +140,7 @@ The listing names 45W, 20,000mAh and CCC certification. It showed 18,256 recent 
 
 **Recommended scenario:** Phone-and-tablet travel when you can wait for shipping.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3EWM4VB" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Vention 45W price on AliExpress →</strong></a></p>
-
 ### 2. Essager PD 65W 20,000mAh — $29.50
-
-![Essager PD 65W 20,000mAh power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sb50b6095548f402eb46f5ec2266d91e62.jpg)
 
 The listing names 20,000mAh, PD 65W and laptop or MacBook use. It showed 7,885 recent orders and $29.50 after 10% off the $33.11 list price. Getting 65W and 20,000mAh (about 74Wh) at just under $30 is the main draw.
 
@@ -170,11 +152,7 @@ Even when a title says laptop or MacBook, whether a laptop actually charges depe
 
 **Recommended scenario:** A budget buyer who also wants tablet or laptop top-ups.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2RSctzb" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Essager 65W price on AliExpress →</strong></a></p>
-
 ### 3. Baseus 100W 20,000mAh — $71.99
-
-![Baseus 100W 20,000mAh power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S92f818da7218483b83ffc321cc59232dP.jpg)
 
 The listing names 100W, 20,000mAh and support for laptops, MacBook, iPad, Samsung and Xiaomi. It showed 6,116 recent orders at $71.99 (0% off). 100W PD is a step above 65W models and leaves headroom for 65–100W laptops. 20,000mAh is about 74Wh.
 
@@ -186,11 +164,7 @@ To use 100W you need an e-marker cable rated for 100W (20V at 5A); check on the 
 
 **Recommended scenario:** Long business trips with a 100W-charging laptop.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3PQ2EYd" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Baseus 100W price on AliExpress →</strong></a></p>
-
 ### 4. UGREEN MagFlow Air Qi2 15W 5,000mAh — $42.10
-
-![UGREEN MagFlow Air Qi2 15W 5,000mAh power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S209837b8fdf04a718a68245cbf669ff4O.jpg)
 
 The listing names 20W, Qi2 15W wireless, 5,000mAh, magnetic and MagSafe use. It showed 2,991 recent orders at $42.10 (0% off). 5,000mAh is about 18.5Wh — an ultra-slim top-up bank that gives an iPhone roughly one charge. The title says 15W Qi2 wireless and 20W wired.
 
@@ -201,8 +175,6 @@ Wireless 15W is slower than wired 20W and loses energy to heat, so treat it as p
 **Limits:** Small capacity — a top-up bank rather than a main one.
 
 **Recommended scenario:** iPhone and MagSafe case users who want less bulk in a pocket.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4rtZMGN" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current UGREEN MagFlow Air price on AliExpress →</strong></a></p>
 
 ## Picking again by use case
 
@@ -216,7 +188,7 @@ Wireless 15W is slower than wired 20W and loses energy to heat, so treat it as p
 
 **Wireless iPhone charging:** Anker MagGo Qi2 30W 10,000mAh (₩65,900) — let the cable go, but you pay the highest price per watt-hour.
 
-## Pre-purchase checklist
+### Five checks before you buy a power bank
 
 1. **Convert mAh to Wh and write it down.** Wh = mAh × 3.7V ÷ 1000. 20,000mAh is about 74Wh, under 100Wh.
 2. **Check your airline's carry-on rules.** Up to 100Wh is normally carry-on; 100–160Wh needs airline approval. Checked baggage is usually barred.
@@ -246,14 +218,14 @@ Voltage and plugs are not an issue, but KC certification and the lack of local w
 
 Wireless charging loses energy to heat across the coils, so the same capacity gives fewer charges on wireless only. The cable-free convenience is real, which makes wireless sensible for short top-ups or for a model that also offers wired output (like the Anker MagGo 30W).
 
-## Related guides
+### More charging and travel guides to read next
 
 - [Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65](/en/blog/2026-summer-budget-tablets-buying-guide) — Checked 20 December 2026 on Coupang and AliExpress. Galaxy Tab A9 and A9+, Lenovo Tab 10.…
 - [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — a deep review of a flagship high-output power bank.
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — the phones you will be charging.
 - [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — larger watt-hour power for camping and blackouts.
 - [GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy](/en/blog/2026-gan-charger-65w-100w-guide) — charger and cable rules to pair with a power bank.
-## Final Verdict
+## Power bank bottom line: choose by Wh, then PD
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

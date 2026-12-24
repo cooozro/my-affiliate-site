@@ -88,7 +88,7 @@ This article sets out the XG500's **Sony published specs** and current availabil
 
 ![Sony SRS-XG500 rear and top ports (official product image)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-2.webp)
 
-## Who should buy, who should skip
+## Who the SRS-XG500 suits and who should walk away
 
 **Who should buy:**
 - Someone who already owns or can find an XG500 and wants **30-hour battery and IP66** for outdoor parties.
@@ -118,8 +118,6 @@ The listing reads **JBL CHARGE6, Bluetooth speaker, AI Sound Boost, 24-hour play
 
 ### 2. Sony wireless speaker SRS-XE300 (IP67, 24 hours) — ₩175,890
 
-![Sony SRS-XE300 wireless speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/1xutWUSZDQjP6ui110PdcLnRSD87VUsNCN4ehf458W5jynDtn0JJSI0oDPWhD7na_UxrmaHDYSHbiYmCx5JVOvN8iVsUXlo6Xp7bO-jmiXOSzVZ80LaZW3o8nU5k3kf7ilt4z70EAFQpPyyrqSTQce6Vo9tp9YwWBOME19dwvL4wXr95uuKsothjCipsrYZ7ehy9bbKNt-O_gg7Aj7dBDZLkrzTJ9Oo7iM2InSsOnSYeR4aQ_mrrjfRQJWWOjTWYPe-bNdyaMPe1wY09qxNlzocPf-YRPk4MmwaDYF5jCjlVO559uLJst86SVFPuKiFxkBPLVI0nqEfykVXwVUhHWhgkkSqZ5qD7D_AI7X5DkgWmwpYrX8OiVzVN3Zf1X8BnKB-tSrYWKYhmV4IYj2oOiYNPLRgaKjzoGyMwBJ0PzQBb-EBqWeNO-isa3jENzjzBIvEAzLyW6W3zKjtoIEaHQb4Zxd8CYyuSzUEXOOiE-vCbsQa-XKGvD0AXwWbafH-3-Whxj4RvstsVnS2TCU4OoFGmho6I8IbBQnwbRTPu7MuQTWA=)
-
 The listing reads **Sony wireless speaker SRS-XE300, IP67 waterproof, wide listening area, hands-free calling, 24 hours, black**. The price checked on 20 December 2026 is ₩175,890.
 
 **Strengths:** a Sony-brand portable with IP67, 24-hour play and hands-free calling, lighter and cheaper than the XG500.
@@ -128,11 +126,7 @@ The listing reads **Sony wireless speaker SRS-XE300, IP67 waterproof, wide liste
 
 **Best scenario:** a lighter Sony portable speaker.
 
-<p><a href="https://link.coupang.com/a/jDzarE6kVg" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Sony SRS-XE300 on Coupang →</strong></a></p>
-
 ### 3. Sony ULT Field 3 Bluetooth speaker SRS-ULT30 — ₩189,000
-
-![Sony SRS-ULT30 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/nySmpqvZRaExnGEEn4StNYBmdCO7wpLnrpzdjwKAhaSVP9hWD5ZnwCK8tsWx0nd7gwyQ1ESIPoqIuc7Bpz29uVF_rgzGR5HQp4FV3PDhIzJfM6PQylivQVmBY5TDAScR5C3Pq98sN9Y7c5T7_bm6RqBegb8haws8ETlVfxO4XZhkIjDlX7ZyW8-lIzuRou5uv5yxY2II_raUUeKHDzhqB_sd-Ufl7TXORj9NoRoZ6eY2acvTNFOgc2zsht35mQaPxoyXK-RTK8q9gDd0kWp6C2EsO2RZjAN5GPypwjgZrsi9wQIa3H7N7PMR0DAenerQxbCz2k1YZLxNutZyz4fMPhrC72RrxRHqTxDckSVixAGS-wsinAUGiI_9vd2p-t2xDzJfhAUihEnTdjWnUp5ZoxBAeyWBmwHyOThqBMZxaoY-iwny3KWb-6F7gdHFUwva_hEq_-GFMjON8zp59jmIJmthVFJWhgJKNwJawEVWLb7tvnvMLlnM7w3Jh7dFmknida_oOWY2uUQhqGN075M9O3nxZPaF)
 
 The listing reads **Sony, ULT Field 3, Bluetooth speaker, SRS-ULT30**. The price checked on 20 December 2026 is ₩189,000 with Rocket Delivery.
 
@@ -142,11 +136,7 @@ The listing reads **Sony, ULT Field 3, Bluetooth speaker, SRS-ULT30**. The price
 
 **Best scenario:** wanting Sony's newest line with fast delivery.
 
-<p><a href="https://link.coupang.com/a/jDzarMzKAS" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Sony SRS-ULT30 on Coupang →</strong></a></p>
-
 ### 4. Bose SoundLink Flex 2 Bluetooth speaker, sandstone — ₩179,000
-
-![Bose SoundLink Flex 2 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/e-4TiYZDWBiY-M9ue22TDqAfw3v3Z_lLuQuzWqbmKwAPbJSAGRvWJpbW73Hme6awPhzD5FdFpfqufUALxqhWdZv0Z5kQQ_WLGnzA-cWiRGZaR6KYTnPglBw81B0Kh7_mUuFqRCTpWIUFyC2oUfFYlpfExA0U3nI7O-2_Aku7tXcOXTsYzSDNsWYiV7SGIfU5jVe53esfKSxD1s-VeNp8K14lTfGCyxLx6ez74SH2p5ajGdgg1v08c1unrNMVDlUGy5_jWvqzkY9ojGFr8aW2zKT7TuQXZBZ3K2d12GP2uI_vjGL3Btz4G0CdzeVBh6wxiGa-3e1c8FQJxzxPkGt2lwjVQfPie61u33h9zVRZsynEbMHbVmwVUopOFcm55Ktye0PXsjlSf_xf9GICLx2NgLsrFM54tTwgzsQKBseQ3oygmnP72A47PWbJA8oKHxp54kQtkEDW-oO7sKJgZtbXffTVb8odGxlBlKoBAFahIkOwdNB9ZAmAHjz1XI4BiTwlS5veBdle8jXPc5pYHbmwhz15fWx9Hg==)
 
 The listing reads **Bose, SoundLink Flex 2, Bluetooth speaker, Bose SoundLink Flex 2, sandstone**. The price checked on 20 December 2026 is ₩179,000.
 
@@ -156,11 +146,7 @@ The listing reads **Bose, SoundLink Flex 2, Bluetooth speaker, Bose SoundLink Fl
 
 **Best scenario:** a small portable with brand sound.
 
-<p><a href="https://link.coupang.com/a/jDzarQ3xbE" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Bose SoundLink Flex 2 on Coupang →</strong></a></p>
-
 ### 5. Shopping Doctor Sony SRS-XG500 shoulder strap protective case — ₩40,490
-
-![Sony SRS-XG500 shoulder strap protective case (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/lCadVU7VID8GAsUwlCuu4krcwWaUx817Ey4BGiUBOh5Fl69yn-lKVEhPtUPqywajUE0Lu1SXNmDByYRa-lgt2Al3g7rJYqLsHmYAUT1_vHsIaxajjvSchrXMcU00GTloQWWxE0EhTuxUsxtLgQoQ_47Gv4iIKj8Xv2vg1bJcZTQ9uF-2VW3ijWx6k2urIVjhaj5THJ5xzFP72o5eEomc7l92ud4CfDvkTNQcsYMv7BaLWO7W3BFlXble_rFArEJx5Gb0f0-vGkIBZaC4tyFiXwNm9wANzB88XZqj2lOsdTJiF8j5j11S83Gc8p8rWBjJ7e-jSneGyuhV_Qubs5wPwGDaYW_l0tM2bJpuLzjdHUtcjTjSGUSNwp-mIJX3jkn-QljESf9soyJzfYoPlklnq4KZn8SXoYOa6-KGgBEr2qFzdFrfKV5cIQwQLGpDKQVCUUQ3jFGKlTqKhD2cpHIBrNaAOgoYy1zs8-OlsMqCKxvI1LpuAkfUVUD8yHXBelfhSxqGjl8kllVVx1wlvMArx5hY)
 
 The listing reads **Shopping Doctor, Sony SRS-XG500, Bluetooth speaker, shoulder strap, protective case**. The price checked on 20 December 2026 is ₩40,490 with Rocket Delivery.
 
@@ -170,15 +156,11 @@ The listing reads **Shopping Doctor, Sony SRS-XG500, Bluetooth speaker, shoulder
 
 **Best scenario:** already owning an XG500 and wanting easier carrying and protection.
 
-<p><a href="https://link.coupang.com/a/jDzarVWvS0" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the XG500 case on Coupang →</strong></a></p>
-
 ## Four portable party speakers on AliExpress (checked 20 December 2026)
 
 AliExpress has Ortizan, Tribit and Xiaomi portable speakers cheaper than Coupang. Prices are in dollars; check water rating, output and battery hours on the listing.
 
 ### 1. Ortizan X8 Pro waterproof Bluetooth speaker (40W, TWS pairing) — $160.49
-
-![Ortizan X8 Pro Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S377918cb09d84fd2abdf09435e95154bN.jpg)
 
 The listing reads **Ortizan X8 Pro Waterproof Bluetooth Speaker, Portable Powerful Sound Box, Bass Boost, Dual Pairing True Wireless Speaker, TF/AUX in**. It was 52% off the $334.36 list at $160.49, with 2,999 recent orders and a 98.0% rating.
 
@@ -187,8 +169,6 @@ The listing reads **Ortizan X8 Pro Waterproof Bluetooth Speaker, Portable Powerf
 **Limits:** overseas shipping and certification checks; features differ from the XG500's mic/guitar inputs and 30-hour battery.
 
 **Best scenario:** a party portable below the Coupang JBL CHARGE6 (₩199,000).
-
-<p><a href="https://s.click.aliexpress.com/e/_c2zfHHW5" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Ortizan X8 Pro on AliExpress →</strong></a></p>
 
 ### 2. Ortizan Bluetooth speaker 40W (30 hours, IP7, Bluetooth 5.3) — $140.56
 
@@ -206,8 +186,6 @@ The listing reads **Ortizan Bluetooth Speakers, 40W Enhanced Bass, Portable Outd
 
 ### 3. Tribit PocketGo portable speaker (IP68, Bluetooth 6.0, app EQ) — $121.45
 
-![Tribit PocketGo portable speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca0ebabf0014487bd6ae9da289772ef8.jpg)
-
 The listing reads **Tribit PocketGo Portable Bluetooth Speaker, IP68 Waterproof, BT6.0, Built-in Mic, TWS, APP EQ for Outdoor Pool Party Camping Travel**. It was 52% off the $253.02 list at $121.45, with 2,422 recent orders and a 98.0% rating.
 
 **Strengths:** IP68, Bluetooth 6.0, app EQ and a built-in mic, 2,422 orders and a 98.0% rating.
@@ -216,11 +194,7 @@ The listing reads **Tribit PocketGo Portable Bluetooth Speaker, IP68 Waterproof,
 
 **Best scenario:** light carry and IP68 water resistance.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3E6WGKv" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Tribit PocketGo on AliExpress →</strong></a></p>
-
 ### 4. Xiaomi Sound Party wireless Bluetooth speaker — $87.34
-
-![Xiaomi Sound Party speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S658cd84d72b345e8b7da7cbb157c9851q.jpg)
 
 The listing reads **Xiaomi Sound Party Wireless Bluetooth Speaker, Portable Smart Home Audio System with Powerful Bass And Long Battery Life**. It was 42% off the $150.58 list at $87.34, with 627 recent orders and a 95.9% rating.
 
@@ -228,9 +202,7 @@ The listing reads **Xiaomi Sound Party Wireless Bluetooth Speaker, Portable Smar
 
 **Limits:** only 627 orders; check output, battery hours and water rating on the listing.
 
-**Best scenario:** trying a Xiaomi party speaker at the lowest price.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3sZS2WD" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Xiaomi Sound Party on AliExpress →</strong></a></p>
+**Best scenario:** trying a Xiaomi party speaker at the lowest entry cost.
 
 ## FAQ
 
@@ -254,14 +226,14 @@ Sony's published specs list one 6.3mm mic jack and one 6.3mm guitar/mic combo ja
 
 On 20 December 2026 Coupang showed only the XG500 case and strap. Available in Korea are JBL CHARGE6 (₩199,000, IP68, 24 hours, power bank, Auracast), Sony SRS-XE300 (₩175,890, IP67, 24 hours), Sony SRS-ULT30 (₩189,000) and Bose SoundLink Flex 2 (₩179,000).
 
-## Related guides
+## Speaker and storage checks worth reading next
 
 - [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — external storage for a music and video library.
 - [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — the phone to pair over Bluetooth.
 - [Budget tablets by scenario: reading, video and stylus notes on Lenovo, Samsung and iMuz picks](/en/blog/2026-budget-tablets-reading-video-scenario-guide) — a tablet as a party video source.
 - [Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?](/en/blog/2026-flagship-smartphone-deep-dive) — flagship phones as LDAC and Bluetooth sources.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer and outdoor party gadgets.
-## Final verdict
+## SRS-XG500 bottom line for late 2026
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
