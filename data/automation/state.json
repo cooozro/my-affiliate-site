@@ -1211,27 +1211,27 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T08:22:17.970Z",
+    "at": "2026-12-24T09:11:15.521Z",
     "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (14min past slot, KST 2026-12-24)",
+        "message": "Publish ready but no post went live (63min past slot, KST 2026-12-24)",
         "severity": "error"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "1 draft(s) have publish gate issues",
+        "message": "2 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 2/6",
+        "message": "Draft buffer 3/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 2050min",
+        "message": "Cursor replenish pending 2099min",
         "severity": "warning"
       }
     ],
@@ -1240,17 +1240,18 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-24T08:22:26.908Z",
+    "at": "2026-12-24T09:11:28.301Z",
     "reason": "integrity-gate",
     "triedSlugs": [
-      "2026-television-model-deep-dive"
+      "2026-television-model-deep-dive",
+      "2026-dishwashers-model-deep-dive"
     ],
     "deferredSkipped": 0,
-    "integritySkipped": 1,
+    "integritySkipped": 2,
     "geminiSkipped": 0,
     "diversitySkipped": 0,
     "quotaSkipped": 1,
-    "publishableCount": 2,
+    "publishableCount": 3,
     "publishEligibleCount": 1
   }
 }

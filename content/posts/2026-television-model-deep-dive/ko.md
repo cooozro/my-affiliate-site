@@ -39,9 +39,9 @@ coverImageProvider: pexels
 coverImageAssetId: 9807277
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/9807277/pexels-photo-9807277.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T06:54:40.097Z'
+updatedAt: '2026-12-24T09:11:27.465Z'
 ---
-> **제휴 고지:** 이 글의 리테일 링크를 통해 구매하면 AI Pick & Report가 소액 수수료를 받을 수 있습니다. 모델 선택은 공개 스펙과 표시 가격 기준이며 수수료율과 무관합니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 ## 밝은 거실에서도 OLED를 고집할 수 있을까
 
@@ -209,6 +209,22 @@ QD-OLED는 OLED 발광층에 양자점 색층을 둡니다. HDR에서 폭죽·�
 | 적합 | 어두운~중간 조명에서 HDR·게임 | 창문 열린 낮 시청 |
 
 **리뷰가 엇갈리는 이유:** 어떤 매체는 **피크 니트**, 어떤 곳은 **필름메이커 색**, 아파트 리뷰는 **반사 사진** 비중이 큽니다. S95F는 **HDR 게임 혼합**에 강하고, QN90D급은 **햇빛 TV 앞**에 강합니다.
+
+## 구매 정보: Samsung S95F QD-OLED
+
+아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. QN77S95FAFXZA OLED S95F 77인치 QD-OLED 4K 스마트 TV, 퀀텀닷 HDR 프로, — 5,169,400원
+
+![QN77S95FAFXZA OLED S95F 77인치 QD-OLED 4K 스마트 TV, 퀀텀닷 HDR 프로, (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/nu-WN8ANa7mT-0Ltnv4VqfEyguaXoFYyky29GMZwNYMF6JhWHWEJP5ui2PpLjxuBQ2vE_nNfvtn78uFXcRKm16ZKK0r_KZSxHX4h0Ol-pVfPTIJzgCtxqxPrhZ7PcT1_ywbZ6jJzrQuMiN0adz875erFdzdEIN_4u8kP9SFFSdxdd473o9BvkCllfzEtGGjqQfe4QfMhkdTotLu7dEAaGD7L8Sh6Ihkbqphu61E5rxbVYTb65YvmHZ2V6RFOOWmDUoFQ0l_E4fw-6mOc_q1jnRlo-i7ZtrlyrCVv5UBuq2gLgVZcxbIEw8K0ygib1vYFvv5eP9qe1iMs5U6Pj-4jk32mStUJacMS7vSSepMYF8vAvqFZHhlT5zgWAFdJT5QORVZqr0ceO5x7I19SAtcYYKdhzL-rsMPFJF3D8tag8jhrI2R6AZ6KBdHYpXp2b0eRBnTbbEuvQeuvXli_lsMISiRsIx0O9ljUt13lqDudo8qJqTXg87zBIrSrgxhd4Xlr8vlwSrJ34mWsIVd8Jgyjkdq3Zg6H6FM204zsTAS0-MN8mew=)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9376633485&itemId=27834199654&vendorItemId=94793733054&traceid=V0-153-ced0ca3308b75d1d&requestid=20261224181120201147296532&token=31850C%7CMIXED&pt=0&slot=6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. QN55S95FAFXZA OLED S95F 77인치 QD-OLED 4K 스마트 TV, 퀀텀닷 HDR 프로, 눈부심 없는 화면, 165Hz 주사율, 돌비 애트모스, 알렉사 내장 UA — 6,416,800원
+
+![QN55S95FAFXZA OLED S95F 77인치 QD-OLED 4K 스마트 TV, 퀀텀닷 HDR 프로, 눈부심 없는 화면, 165Hz 주사율, 돌비 애트모스, 알렉사 내장 UA (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/J2QOwcNMy2EDO1GdJ9BVenEtO2lDn_c__dCqUTlwF5LujC0Q-KjpFH-5pQFO2X3OOblZTcHN43eQXXUGUMaAKq39PJE0YLLsVNEE6hqaI5YE6DjARvk5pFuZheiBFo-NQi9VSzohjTIZuyMKXeGxkvymR_2VtkoMbWy74WdVXjAzKNFzGHIK3olCOPTEwFeOjHNby9A8draX_BOPFOgG1WU3WMfrqXjPBvet6ums8o4EQft3k6Jtl0f5V98S8C9LaGDXdG2V4ZfA5yvOakxvMINTEOnzcArIuCpqRUuQ8KViZeDrgKJ72Z9lkhZ2-c--P694HflJtirtgfPtLYvCkqI6VN4FD4xMQ3PgRyh_ASjrPlKLew1rJqJDVwpUsb1jZ_ZrcEHYS7qwO7N_jvDzUL1SWmYt-UKhO1iHnfaHYIS2vmG_mfNdsCY6STvqSPZbojIiauYVusUZVWiUvSd1QooW9cAyfh5HqcQnjxk0YA45rrnEtfIDWnezdJiwoTNERG-_tqDLdnlWpK4qcJR3CgE5u6PLQHNsAuDdUONdDF8Lag==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8864171869&itemId=25851766515&vendorItemId=93480766715&traceid=V0-153-ee5fb9bab434adf0&requestid=20261224181120201147296532&token=31850C%7CMIXED&pt=0&slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

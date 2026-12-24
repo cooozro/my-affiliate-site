@@ -36,9 +36,9 @@ coverImageProvider: pexels
 coverImageAssetId: 1447956
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1447956/pexels-photo-1447956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T08:25:37.812Z'
+updatedAt: '2026-12-24T09:11:27.723Z'
 ---
-> **제휴 고지:** 이 글의 리테일 링크를 통해 구매하면 AI Pick & Report가 소정의 수수료를 받을 수 있습니다. 제품 선정은 공개 제조사 스펙과 인용 판매가 기준이며 수수료와 무관합니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 **빌트인 식기세척기**가 연말 집들이 뒤에도 거실을 잡아먹지 않아야 한다면 **보쉬 800 시리즈 SHPM88Z75N**은 조용한 설거지 검색에서 반복 등장하는 기준 모델입니다. **16인분**, 공개 스펙상 **42 dB(A)** 에코 프로그램, **크리스탈드라이** 제올라이트 건조가 핵심입니다. 카운터탑이나 18인치 컴팩트가 아니라 **24인치 빌트인** 전제입니다.
 
@@ -182,6 +182,22 @@ updatedAt: '2026-12-24T08:25:37.812Z'
 겨울 주방은 **조리 습기**와 **건조 난방**이 겹칩니다. [세탁기 구매 가이드](/ko/blog/2026-washing-machines-buying-guide)에서 **세탁·설거지가 온수를 두고 쓰는 날**을 함께 짜 볼 만합니다.
 
 원룸에서 [밥솥 설명 글](/ko/blog/2026-rice-cookers-explainer)과 맞춰 늦은 식사 뒤 **언제 한 번에 돌릴지** 정하면 용량 판단이 쉬워집니다.
+
+## 구매 정보: Bosch 800 Series SHPM88Z75N
+
+아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. 마이디어 자동문열림 식기세척기 6인용, 화이트, MDWMT0601W-AE-KR, 방문설치 — 429,000원
+
+![마이디어 자동문열림 식기세척기 6인용, 화이트, MDWMT0601W-AE-KR, 방문설치 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/qDnsMGxZf1MzIgXXqNkLls54jyN2EAeUeGZf5Fz761YGLyl97t1T_YLCf3sVHdTvkix9YrcumcRzE7OUiGpx9HhGOJqc-KPLPSIzI7ernKPIfDIHmqLX_8-OkUAYf53JqZqYzX8bsTknMMuRnY9emK7w0G_6cYg4hpGgEGriGRJFu-5nBMsWNyoGMCum_IAZevh3Z0nJr67Cax_TBqYeQ-ITnjyZLnRAWoOQpFSAOQFSftIN0fvjEjslFMx69a-K75EXv3STb6EJXeSWNzNScuKCWZSTpi_TpmZbpz7N5dXUzLTE5p-GaFRdQ3wkOdNnvkNDHxfvO8rRPjfcChqQzTX3CJ70lE9QO86I47g2sOWe2b0RjyzKvbRNiSHInZ7VRZWRKFF1F90u-vhdy4No1T-K9j0moGLnjlgRwIQ3A_wiNpMK5SGrPEDb4wLOC-zKtPMsjQbDDqgeR171iWTquNz5oMEl5t0aaFPinlue4GB-SUh5b251gK_yXVSNJW0TYm8h_HgtiQ==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8653204114&itemId=25121023330&vendorItemId=96086382313&traceid=V0-153-af7547db14ae7250&clickBeacon=fd6b4f30-ff79-11f1-9221-bc81387a88d1%7E3&requestid=20261224181123266097405200&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. 마이디어 자동문열림 UV 램프 식기세척기 6인용, 화이트, MDWMT0601W-WINE-KR, 방문설치 — 479,000원
+
+![마이디어 자동문열림 UV 램프 식기세척기 6인용, 화이트, MDWMT0601W-WINE-KR, 방문설치 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/ezMkIubZS9TeNp58e9i9lSKQmr1HLymPku4QYQntwP0IxOMWxRivhYZy_w2Q3-Hea9_W8094ycu6I2SjvhBmqe3SNzgUrAnOM_3XXG13774UgGz3v5hTMqZADctE63_05dFn191jyEdepJDBxPW7718bHetAeEDqsM6dW2ROwZ5qnwTzPEUHiHBf_9EzoA4CmVi8cIN40xGZLrfar0ZnwDrO5n_ePkiWCSwlXbIOaVx6vS7UJeQkq4UsCry45LMBLVfhDJKFHjbdaesxWiRoUs8yOgPzKzr6QLrpC302-9MTzxI8iBWotUmPZM9_x20abLUrC9OghCq5D2h8HMqh5JOW-WWwpSMPjFUPcrX0c0_wEYAZzO2LkgsJlqomuYEbMNJYgscO-tDOWJL800bpT41db_NoSkLo919klrZnxO0MRZVcxDQQuQbPNT5w_WDWZ6QapJFqjMb8gvYKmAMEtKmbWRQc7lqO5ctt6mzFUKiKbuNV8s4VtuRbAacntqtD0Prvsjftig==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8657850118&itemId=25127955053&vendorItemId=96061586790&traceid=V0-153-398675e73b612b37&clickBeacon=fd6b4f30-ff79-11f1-8aae-231eeb84cf40%7E3&requestid=20261224181123266097405200&token=31850C%7CMIXED&pt=1&slot=2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
