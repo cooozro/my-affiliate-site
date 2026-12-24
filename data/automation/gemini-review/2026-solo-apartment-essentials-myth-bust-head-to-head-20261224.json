@@ -1,0 +1,38 @@
+{
+  "slug": "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224",
+  "hash": "23153fb3765da167126b81ac345ef2cee7a9afe61350c904dc0b7dae5f46ba67",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both English and Korean editions are substantive, original, and feature proper affiliate disclosures. They follow strict parity in structure, specs, and scenario analysis without AdSense risks or claim exaggeration.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited topics, deceptive tactics, unnatural keyword stuffing, or doorway-style spam."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Rich in concrete models, scenarios, wattage calculations, and practical dimensions tailored for solo apartments."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, policy-compliant affiliate disclosures are present at the very top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are realistic, with appropriate caveats regarding prices, electricity usage, and circuit loads."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions are complete, fully translated, and accurately aligned in tables, products, and headings."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T00:56:14.276Z"
+}

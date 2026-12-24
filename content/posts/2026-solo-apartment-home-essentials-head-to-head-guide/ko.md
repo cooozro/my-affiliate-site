@@ -3,7 +3,7 @@ title: '원룸 가전 미신 다섯 가지, 인테리어 쇼핑보다 먼저 볼
 description: >-
   1인 원룸 미신을 깨는 교차 비교—선풍기·공기청정기·무선 이어버드·에어프라이어·로봇청소기, 밀폐 겨울 공기·필터 비용·콘센트 부하를 먼저
   봅니다.
-date: '2026-12-23'
+date: '2026-12-24'
 tags:
   - 1인 가구
   - 미신 타파
@@ -16,10 +16,9 @@ topicId: meta-solo-apartment-essentials-head-to-head-guide
 topicCluster: household-solo
 writingMode: benchmark
 toneVariant: myth-bust
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-23T07:02:00.000Z'
 imageSearchKeywords:
   - compact studio apartment essentials
   - small apartment living room essentials
@@ -34,7 +33,8 @@ coverImageProvider: pexels
 coverImageAssetId: 7019013
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7019013/pexels-photo-7019013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-23T20:30:05.356Z'
+updatedAt: '2026-12-24T00:56:15.312Z'
+publishedAt: '2026-12-24T00:56:15.312Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

@@ -20,20 +20,14 @@
     "electric-blankets",
     "laptops"
   ],
-  "lastPublishAt": "2026-12-23T22:39:01.552Z",
-  "nextPublishAt": "2026-12-24T00:46:17.169Z",
-  "scheduledGapHours": 2.12,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-24T00:56:16.941Z",
+  "nextPublishAt": "2026-12-24T02:37:33.854Z",
+  "scheduledGapHours": 1.69,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-24",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-24",
   "history": [
-    {
-      "action": "write",
-      "slug": "2026-compact-dishwasher-vs-portable-washer",
-      "at": "2026-08-13T04:56:15.964Z",
-      "topic": "meta-compact-footprint-appliances"
-    },
     {
       "action": "publish",
       "slug": "2026-compact-dishwasher-vs-portable-washer",
@@ -622,16 +616,25 @@
         "https://www.aipick.shop/en/blog/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026",
         "https://www.aipick.shop/ko/blog/oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-solo-apartment-home-essentials-head-to-head-guide",
+      "topic": {
+        "id": "meta-solo-apartment-essentials-head-to-head-guide",
+        "category": "cross-cutting",
+        "cluster": "household-solo"
+      },
+      "at": "2026-12-24T00:56:16.941Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-solo-apartment-home-essentials-head-to-head-guide",
+        "https://www.aipick.shop/ko/blog/2026-solo-apartment-home-essentials-head-to-head-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "usb-c-hubs",
-      "cluster": "accessories",
-      "at": "2026-09-08T17:53:58.195Z"
-    },
     {
       "id": "mechanical-keyboards",
       "cluster": "peripherals",
@@ -784,6 +787,12 @@
       "id": "television",
       "cluster": "large-appliances",
       "at": "2026-12-23T22:39:01.563Z"
+    },
+    {
+      "id": "meta-solo-apartment-essentials-head-to-head-guide",
+      "category": "cross-cutting",
+      "cluster": "household-solo",
+      "at": "2026-12-24T00:56:16.955Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1109,21 +1118,28 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T00:44:39.192Z",
-    "issueCount": 2,
+    "at": "2026-12-24T00:56:11.662Z",
+    "issueCount": 3,
     "issues": [
       {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (9min past slot, KST 2026-12-24)",
+        "severity": "warning"
+      },
+      {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 3/6",
+        "message": "Draft buffer 4/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1593min",
+        "message": "Cursor replenish pending 1604min",
         "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-22T05:14:07.128Z",

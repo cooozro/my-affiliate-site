@@ -3,7 +3,7 @@ title: 'Studio appliance myths: five lanes that beat a décor haul'
 description: >-
   Solo-studio myths busted across fans, purifiers, earbuds, air fryers, and
   robot vacs—sealed winter air, filter math, and outlet loads first.
-date: '2026-12-23'
+date: '2026-12-24'
 tags:
   - solo apartment
   - myth bust
@@ -16,10 +16,9 @@ topicId: meta-solo-apartment-essentials-head-to-head-guide
 topicCluster: household-solo
 writingMode: benchmark
 toneVariant: myth-bust
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-23T07:02:00.000Z'
 imageSearchKeywords:
   - compact studio apartment essentials
   - small apartment living room essentials
@@ -34,7 +33,8 @@ coverImageProvider: pexels
 coverImageAssetId: 7019013
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7019013/pexels-photo-7019013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-23T14:48:07.487Z'
+updatedAt: '2026-12-24T00:56:15.312Z'
+publishedAt: '2026-12-24T00:56:15.312Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 23 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
