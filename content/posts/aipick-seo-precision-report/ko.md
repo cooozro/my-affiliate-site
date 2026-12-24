@@ -4,6 +4,7 @@ description: '어드민 전용 SEO 자율 분석 리포트 — SERP 구조, JSON
 date: '2026-08-14'
 draft: true
 noindex: true
+automationBuffer: false
 contentProfile: editorial
 tags:
   - SEO

@@ -17,7 +17,7 @@ topicCluster: household-type
 writingMode: benchmark
 toneVariant: case-study
 draft: true
-noindex: false
+noindex: true
 liveData: false
 imageSearchKeywords:
   - family summer kitchen appliances

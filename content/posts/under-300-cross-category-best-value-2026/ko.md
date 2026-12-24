@@ -9,7 +9,7 @@ tags:
   - 여름 가전
   - 구매 가이드
 draft: true
-noindex: false
+noindex: true
 contentProfile: explainer
 topicId: archived-under-300-best-value
 topicCluster: cross-cutting

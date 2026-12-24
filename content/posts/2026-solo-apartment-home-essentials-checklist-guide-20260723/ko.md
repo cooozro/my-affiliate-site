@@ -31,7 +31,7 @@ coverImageAssetId: '1457842'
 coverImageSourceUrl: 'https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg'
 updatedAt: '2026-12-21T09:17:31.553Z'
 publishedAt: '2026-07-24T07:56:24.703Z'
-noindex: false
+noindex: true
 automationBuffer: false
 ---
 ## 편집부 개요

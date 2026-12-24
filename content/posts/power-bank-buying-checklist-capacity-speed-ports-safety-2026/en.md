@@ -11,6 +11,7 @@ tags:
   - fast charging
   - power bank safety
 draft: true
+noindex: true
 automationBuffer: false
 contentProfile: checklist
 topicId: power-banks

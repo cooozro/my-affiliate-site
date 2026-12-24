@@ -13,6 +13,7 @@ tags:
   - flagship comparison
   - smartphone upgrade
 draft: true
+noindex: true
 contentProfile: head-to-head
 topicId: flagship-smartphones
 topicCluster: smartphones

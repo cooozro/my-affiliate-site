@@ -11,6 +11,7 @@ tags:
   - 플래그십 비교
   - 스마트폰 업그레이드
 draft: true
+noindex: true
 contentProfile: head-to-head
 topicId: flagship-smartphones
 topicCluster: smartphones
