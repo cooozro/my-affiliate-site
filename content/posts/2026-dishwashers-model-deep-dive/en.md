@@ -83,7 +83,7 @@ For how place-setting counts and liter figures are defined across the category, 
 
 *Sources: Bosch Home US product data and major retailer spec tables, cross-checked 24 December 2026.*
 
-## Cabinet fit, door style, and daily loading rhythm
+## Cabinet fit, door style, and wash performance: programs, sensors, and what “clean” means
 
 ![Modern kitchen with built-in appliances (staged stock illustration, not the SHPM88Z75N unit)](/images/posts/2026-dishwashers-model-deep-dive/body-bosch-dishwasher-kitchen-1.jpg)
 
@@ -94,8 +94,6 @@ The SHPM88Z75N is sold **panel-ready or with stainless fronts** depending on sub
 Daily loading is where 16 place settings earn or waste their footprint. The **third rack** is best treated as a **mug and flatware lane**, not a second dinner-dish rack. Lower-rack tines that fold down determine whether a 12-inch skillet fits without blocking the middle spray arm—photos on Bosch’s rack diagram are worth five minutes before you assume “16 settings means 16 pots.”
 
 If you are comparing footprint classes without committing to a 24-inch tub, the [countertop dishwasher vs mini washer head-to-head](/en/blog/2026-compact-dishwasher-vs-portable-washer) walks through hose-fed counters—orthogonal to this built-in, but common in the same shopping session.
-
-## Wash performance: soil programs, sensors, and what “clean” means here
 
 ### Place settings versus real dishes
 
@@ -121,7 +119,7 @@ US-market Energy Guide labels for this class commonly list **about 2.9 gallons (
 
 CrystalDry stores heat in zeolite minerals and releases it to finish drying—Bosch’s answer to **wet plastics** after heated dry gives up. In winter, indoor relative humidity often crashes when radiators or heat pumps run, so **door-release drying** on cheaper machines can still leave plates dry while tubs fog the room less than you fear. The SHPM88Z75N’s value is **plastic containers and ladles** that otherwise pool water—not magically removing all steam from a tiny apartment.
 
-## Strengths and weaknesses (honest trade-offs)
+## Strengths and weaknesses, who should buy, and who should skip
 
 **Strengths**
 
@@ -137,19 +135,15 @@ CrystalDry stores heat in zeolite minerals and releases it to finish drying—Bo
 - **Program noise spread**: headline dB does not describe every cycle you will actually use after a roast.
 - **Install lock-in**: unlike countertop models, it does not move with you—bad fit for short leases.
 
-## Who should buy
-
 **Who should buy** the SHPM88Z75N if you own or renovate a kitchen with a **confirmed 24-inch built-in opening**, want **genuine quiet Eco cycles** for winter night use, and dry **plastic lids and meal-prep boxes** more reliably than a budget tub. It also suits households upgrading from an aging **loud 50+ dB(A)** machine that forces you to pause Netflix when Auto runs.
 
 Pair the purchase with realistic plumbing: a [induction or electric cooktop upgrade](/en/blog/2026-induction-cooktops-buying-guide) in the same remodel is when panel-ready dishwashers shine.
-
-## Who should skip
 
 **Who should skip** this SKU if you need an **18-inch compact built-in**, a **countertop hose model** for a rental, or a **sub-$700** dishwasher and can accept louder drying and wetter plastics. Skip if you cannot verify electrical and water supply at the bay—install rework erases the CrystalDry premium.
 
 Also skip when you run **single-person loads twice daily**; a smaller compact built-in or countertop unit may save water and power even if peak place settings are lower.
 
-## SHPM88Z75N versus Bosch 300 Series 18-inch SHV78B73N (compact built-in fork)
+## SHPM88Z75N versus Bosch 300 Series 18-inch SHV78B73N and common buying mistakes
 
 | Topic | SHPM88Z75N (24 in 800 Series) | SHV78B73N (18 in 300 Series class) |
 | --- | --- | --- |
@@ -162,14 +156,12 @@ Also skip when you run **single-person loads twice daily**; a smaller compact bu
 
 If your winter pain is “**my cabinet is only 18 inches**,” the compact built-in—not the SHPM88Z75N—is the correct branch. If your pain is “**Holiday hosts fill every rack**,” the 800 Series width wins.
 
-## Common mistakes before you buy a quiet built-in
-
 1. **Treating place settings as plate counts**—platters and dutch ovens steal rack height faster than the number suggests.
 2. **Comparing dB(A) across brands without matching programs**—Eco vs Eco, not Eco vs Heavy.
 3. **Ignoring dry performance on plastics**—quiet wash with wet Tupperware still fails the “done” feeling.
 4. **Buying 24-inch width for a 18-inch hole**—measure the **cabinet opening**, not the old door face.
 
-## One-year utility sketch (water + electricity)
+## One-year utility sketch and other kitchen loads to plan alongside
 
 Assumptions: **5 Eco cycles per week** (260/year), **3.0 gal (about 11.4 L) water per cycle**, water/sewer **$5.00 per 1,000 gal** combined, electricity **$0.16/kWh**, **269 kWh/year** label draw prorated to 260 cycles.
 
@@ -180,8 +172,6 @@ Assumptions: **5 Eco cycles per week** (260/year), **3.0 gal (about 11.4 L) wate
 | **Total** | | **about $47/year** |
 
 Add **dishwasher detergent and rinse aid** (about $40–$80/year depending on brand) and optional **descaler** in hard-water regions. This math does not include install or panel costs—those dominate year-one TCO more than utilities.
-
-## Other kitchen loads worth planning alongside dish duty
 
 Winter kitchens stack **humid heat from cooking** with **dry heated air**. If you also run a ventless dryer or wall of appliances, skim the washing machine buying guide for how **same-day laundry + dinner cleanup** competes for hot water in older condos.
 
@@ -225,9 +215,9 @@ Yes on many Bosch models via **half-load or zone options** (name varies by marke
 
 For **simultaneous** service for twelve guests, no—you will run **multiple cycles** or hand-wash serving pieces. For **daily dinner cleanup** for a family of four with smart rack use, yes.
 
-## Buy now, wait for a sale, or walk away
+## Buy today, wait for a sale, or walk away
 
-**Buy now** if your current built-in leaks, scores above **50 dB(A)** on the programs you actually use, or leaves **pools in plastic lids** every night—CrystalDry plus Eco quiet is the meaningful jump.
+**Buy today** if your current built-in leaks, scores above **50 dB(A)** on the programs you actually use, or leaves **pools in plastic lids** every night—CrystalDry plus Eco quiet is the meaningful jump.
 
 **Wait** if you are **30–60 days from a kitchen remodel** and can bundle install, or if Black Friday–class pricing already passed but CES-era promos historically shave another **$100–$150** on Bosch 800 stock.
 

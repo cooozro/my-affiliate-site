@@ -89,14 +89,12 @@ For basket liters, watt bands, and coating checks across the category, start wit
 
 *Sources: Ninja product page and US retail spec blocks, cross-checked 24 December 2026.*
 
-## Counter footprint and how dual lids fit heated apartments
+## Counter footprint, dual lids, and heat, capacity, and preset behavior
 *Staged category example image (not a photo of the actual product). Credit assigned after image fetch.*
 
 The DZ401 reads as **two squat cylinders fused on one base**—wider than a single-basket **AF101** class unit but shallower than a 15 L flip-door oven. **Dual lids** mean you can open one zone mid-cook without dumping all heat from the other, which matters when you peek at wings during a dry winter evening. Leave **3–5 in (about 8–13 cm) clearance** behind the exhaust path; pushing the unit against a backsplash traps hot air and can discolor paint over months.
 
 **Cord and circuit planning:** at **1,690 W**, the DZ401 draws about **14 A at 120 V**—fine on a dedicated kitchen outlet, risky on a shared strip with a **1,500 W microwave** or induction boil kettle. If your breakers trip when heat and cooking stack, see how other high-draw appliances are budgeted in the [induction cooktop buying guide](/en/blog/2026-induction-cooktops-buying-guide); the same **20 A small-appliance loop** often feeds both.
-
-## Heat, capacity, and preset behavior
 
 ### Wattage and preheat versus a conventional oven
 
@@ -126,7 +124,7 @@ Manufacturer **dehydrate** and **reheat** modes are lower wattage cycles—handy
 
 Ninja lists **dishwasher-safe baskets and crisper plates**. That is the DZ401’s main cleanup win versus a conventional oven: no bending into a hot cavity to chip cheese off enamel. Real-world friction still exists—**polymerized oil films** need a **warm soak** if you skip cleaning until morning after a late party. Non-stick coatings hate **metal utensils** and abrasive pads; silicone liners (often bundled in promos) add **about $12–$25/year** replacement cost but cut scrub time.
 
-## Strengths and weaknesses (honest trade-offs)
+## Strengths and weaknesses, who should buy, and who should skip
 
 **Strengths**
 
@@ -144,8 +142,6 @@ Ninja lists **dishwasher-safe baskets and crisper plates**. That is the DZ401’
 - **Dual-zone power draw**—running both zones on max can trip shared circuits.
 - **Non-stick wear**—coating life depends on utensils and cleaning discipline, not presets.
 
-## Who should buy
-
 **Who should buy** the Ninja Foodi Dual Zone DZ401 if you:
 
 - Host **winter gatherings** with mismatched appetizer finish times (wings + fries, veggies + nuggets).
@@ -154,8 +150,6 @@ Ninja lists **dishwasher-safe baskets and crisper plates**. That is the DZ401’
 - Prefer **dishwasher-safe baskets** over scouring oven enamel after late-night snacks.
 
 Pair the fryer with meal routines from a [solo apartment essentials scenario guide](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) only if your layout actually has **24 in of continuous counter**—otherwise measure before buying.
-
-## Who should skip
 
 **Who should skip** the DZ401 if you:
 
@@ -166,7 +160,7 @@ Pair the fryer with meal routines from a [solo apartment essentials scenario gui
 
 Also skip when you expect **air frying to replace a rice cooker**—batch grains still belong on a dedicated cooker per the [rice cooker explainer](/en/blog/2026-rice-cookers-explainer).
 
-## DZ401 versus Ninja AF101 4 Qt (single-basket fork)
+## DZ401 versus Ninja AF101 4 Qt and common mistakes before buying
 
 | Topic | DZ401 Dual Zone | AF101 4 Qt class |
 | --- | --- | --- |
@@ -179,14 +173,12 @@ Also skip when you expect **air frying to replace a rice cooker**—batch grains
 
 If your winter pain is **“I only reheat frozen dumplings twice a week”**, the **AF101** fork—not the DZ401—is the budget-correct branch. If your pain is **“Apps always finish at different times”**, the dual-zone width pays rent.
 
-## Common mistakes before you buy a dual-zone air fryer
-
 1. **Treating 8 qt marketing as one deep basket**—stacking a whole bag of fries in one zone steams, not crisps.
 2. **Ignoring circuit sharing**—1,690 W plus microwave equals breaker trips in older condos.
 3. **Chasing preset counts**—twelve icons do not fix overcrowding; single-layer math does.
 4. **Skipping immediate basket soak**—polymerized oil is harder than oven self-clean fantasies suggest.
 
-## One-year energy sketch: DZ401 versus electric oven preheat
+## One-year energy sketch and third-party check
 
 Assumptions: **4 cooking sessions per week** (208/year), **25 minutes active heat per session** at **1,690 W average** for the DZ401; compare to **35 minutes oven time** at **2,400 W** for a small electric oven preheat+cook cycle. Electricity **$0.16/kWh** (US average band, December 2026 planning).
 
@@ -196,8 +188,6 @@ Assumptions: **4 cooking sessions per week** (208/year), **25 minutes active hea
 | Small electric oven cycle | 2.4 kW × 0.58 h ≈ 1.39 kWh | 208 × 1.39 ≈ 289 kWh | about **$46** |
 
 Add **$15–$40/year** for optional liners, spray oil, and replacement charcoal filters if you buy odor accessories—not required for the DZ401 itself. This is **not** a whole-kitchen TCO model; it isolates **repeat appetizer preheat** behavior in heated winter months.
-
-## Third-party check
 
 The **U.S. Department of Energy** publishes general guidance that **smaller cooking appliances** can use less energy than heating a full oven cavity for small meals—directionally true when you actually shorten runtime and avoid opening doors repeatedly. Consumer Reports and similar outlets have tested **Ninja dual-zone** classes for even browning; exact scores vary by basket load—match tests that use **single-layer fries**, not overstuffed piles.
 
@@ -239,9 +229,9 @@ Ninja manuals list **dishwasher-safe baskets and crisper plates**; use the **top
 
 You trade **cavity scrubbing** for **basket soaking**. Ovens still win for **spilled pie filling** on the bottom element; air fryers win for **nightly wing grease** without bending into a hot box.
 
-## Buy now, wait for a sale, or keep using the wall oven
+## Buy today, wait for a sale, or keep using the wall oven
 
-**Buy now** if holiday hosting already has you **queuing oven time** between appetizers and the DZ401’s **dual timers** would remove a real bottleneck—not because presets look flashy on the box.
+**Buy today** if holiday hosting already has you **queuing oven time** between appetizers and the DZ401’s **dual timers** would remove a real bottleneck—not because presets look flashy on the box.
 
 **Wait** if **AF101-class width** might suffice after you read the checklist, or if January appliance sales historically shave **$30–$50** off Ninja dual-zone SKUs in your region.
 
