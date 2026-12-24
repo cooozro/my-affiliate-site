@@ -103,8 +103,6 @@ The listing reads **Sony lightweight noise-cancelling headphone, WH-CH720N, blac
 
 ### 2. Anker Soundcore Space One S1 — ₩109,840
 
-![Anker Soundcore Space One S1 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/xdpiUkPq1-l0QOy0xVGhmW_sS-C7XsNYtqE3HoOQp3EqfYK_ti1BJLy70CVpi3TTfNUuKyBVsQ0B8nYo2v5ADfzIov-ffQQ5El0l82_aTYvaOyJd-YI9hoGuuT5UbHPcyO92pB1HbmBMswWb6npSSKY4cFlqdxBhzDSXKY_-wMw5xFy89JNADuZvrxlHUADQ6FwFy9ail-UtP-YyTbfe2tz89-RN66DrnQ4SF4M_dKlozurK3jFytDhxfhH3CNEDdNyOwgutIzx1xoS97mV0bU4Bgqcy8RqOvL7LXhJaUh66DGFoDNYMXiueU9EtGtqsYULCqbbgCgAzjOWo8ncuOR7ZyFNg_d_64iEaWtdPEwHlkmEHBPgrMECaV7PUKOItGasLEe3woBqVeQaC4CdG11htWUskXRbOGRF6u6vSdpF4bFq2s-ikN8wvmS3tRX7uGX7qFpERIQShmIF4NKBufgRXIjuQfbd8WrpEo2Q7_4eJvHE2r3i3pNb0tRbV-z82lD1d9ILkqe0ZBYqX5WvDpB6asGReTIHP_G6kQWwPnY3N8DQ=)
-
 The listing reads **Anker Soundcore Space One S1 wireless Bluetooth headphones**. The checked price is ₩109,840.
 
 **Strengths:** Soundcore ANC over-ear headphones for just over ₩100,000, listed as ANC headphones.
@@ -112,8 +110,6 @@ The listing reads **Anker Soundcore Space One S1 wireless Bluetooth headphones**
 **Limits:** The title has no ANC dB or battery figure, so check the product page.
 
 **Best for:** ANC over-ear headphones around ₩100,000.
-
-<p><a href="https://link.coupang.com/a/jDA86efKBo" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Soundcore Space One S1 on Coupang →</strong></a></p>
 
 ### 3. Anker Soundcore Space Q45 ANC — ₩93,900
 
@@ -131,8 +127,6 @@ The listing reads **Anker Soundcore Space Q45 ANC Bluetooth 5.3 headphone**. The
 
 ### 4. Anker Soundcore Q20i — ₩46,900
 
-![Anker Soundcore Q20i (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/2I1YNwLzj5BFKt8g2GtAjKoNwvwsb8Hd27Gcz9cxxwJUJDTbD4L-jxu7pcws59JBWTO2_ui6mObTGVEC8S1yQBmMGBGORh3FTtCb1tlejDL_ECmElHLrNbXJ8eOVOwRhPFbtkfOs5pEQamLn0OTy_0BQtGNUjILv40T9x7OuljQDwhneQE-BAq0LFH77tMGfi9Xe0-vSKxnZwtFRxpx7Bcgf38vz7sIRztfIi0z7snkjFu5zUkukZcaS0QBeUSt9J0RADZkwyi66UhD1wlv3fGy4P8Vu9P6EaskjAIMo_-8QZw11z2FkyGtM_-5B8nXvz8KyIKvOWhM33W25GGl_SHLdtrkb8muCQ_xFlVNM70hh6zcEZ6KKaGzRe-Z39mR_Se13kBHk2mpUTarsE0DNxiO3v3ASP2bXXb0yJQ0wbKgpMnMvhqPVr2-VYV33qECL4rIRObCRInmq_PlNCTJ4ZQc4lwnY712Je26Cy4v06TPyJLxwjxAXg-hKI71fJVzrcu-fELiZ6U-PNKoSgWGHQdu79ekiNwn8Y5Vy0MUZCG8tuR9-)
-
 The listing reads **Anker Soundcore Q20i noise-cancelling Bluetooth headphone**. The checked price is ₩46,900 with Rocket Delivery.
 
 **Strengths:** The cheapest ANC line here, in the mid-40,000 won range, with easy returns via Rocket Delivery.
@@ -141,11 +135,7 @@ The listing reads **Anker Soundcore Q20i noise-cancelling Bluetooth headphone**.
 
 **Best for:** a first ANC headphone under ₩50,000.
 
-<p><a href="https://link.coupang.com/a/jDA86o8lPM" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Soundcore Q20i on Coupang →</strong></a></p>
-
 ### 5. QCY active noise cancelling Bluetooth headset — ₩40,870
-
-![QCY active noise cancelling headset (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/x0XzqmQYCjKcPByRx7xEScFiCXiCPdnDEBTySSwlo2fxbH1fF1icIhrTGYzrE8PD5GY8rmMQnMgVDn6sbR3o386W-YmLVdgox6FdmimwD3yGNQyzUdwrst3xn1C1BO4WoRGVVxIRXDjKBqtiI3GbH8tfbcKu2v4JmNTbBYpnjJmb6fDPO8Dx_dV6GQcXrSUhlrdylvud7bCKsoZOVyZlqZRu8LXq4VfE2C0sEMF3kPDIsTDZOoehDtWFb2Z3uYnaBnaCrokXsvwqwsShmLcFJYpwcYVlXfekLvT9PrMNQhDLj3sGIQkqAqTsC4F2smuR8rNwf385kKBMh2tHOPcGSy8F9BANYo9a0r2OMPWukqj9vFnxpGSBz9WSwP-6Ek2WkQ4Np1pjEcQDm22ktmV8ukEShL3_r9K5a1-jAZ9juIG8_OhVoHBCmCeaJTkNmQHFU56w2Hh_pMUPnPOSrbHaxKPMCN9Fpxg7Kbza7ozATmxeBYDRQ3nUpL6CZNzTaQCAxwRSBNSpngx391M_2tU6zkyx7B8cUA_0FpRme8ei5gayEjkfy8L4J8r8Gw==)
 
 The listing reads **QCY active noise cancelling Bluetooth headset**. The checked price is ₩40,870 with Rocket Delivery.
 
@@ -155,15 +145,11 @@ The listing reads **QCY active noise cancelling Bluetooth headset**. The checked
 
 **Best for:** trying ANC on a minimum budget.
 
-<p><a href="https://link.coupang.com/a/jDA86ukhQi" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY ANC headset on Coupang →</strong></a></p>
-
 ## Four ANC headphones found on AliExpress (checked 20 December 2026)
 
 On AliExpress, **QCY, UGREEN and Edifier ANC over-ear headphones** turn up with dB figures written directly in the titles. Prices are in US dollars; check overseas shipping and warranty before ordering.
 
 ### 1. QCY H3 ANC Hi-Res (43dB, 60 hours) — $23.74
-
-![QCY H3 ANC headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S93256dfd68ae43ee8d4d40f7ff2b76b5j.jpg)
 
 The listing reads **QCY H3 ANC, Hi-Res Audio, Bluetooth 5.4, 60Hrs, 43dB Hybrid Active Noise Cancellation**. It showed $23.74 (52% off $49.46), 3,462 recent orders and a 98.3% rating.
 
@@ -173,11 +159,7 @@ The listing reads **QCY H3 ANC, Hi-Res Audio, Bluetooth 5.4, 60Hrs, 43dB Hybrid 
 
 **Best for:** a first ANC headphone in the low-$20s.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4oCNaKv" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY H3 on AliExpress →</strong></a></p>
-
 ### 2. QCY H3S adaptive ANC (56dB, 102 hours) — $36.36
-
-![QCY H3S ANC headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S678b996dbe464d189975e0acee2c7eacc.jpg)
 
 The listing reads **QCY H3S, 56dB Adaptive ANC, Hi-Res, LDAC, Spatial Sound, Bluetooth 6.0, Dual Driver, 102H**. It showed $36.36, 1,810 recent orders and a 96.2% rating.
 
@@ -187,11 +169,7 @@ The listing reads **QCY H3S, 56dB Adaptive ANC, Hi-Res, LDAC, Spatial Sound, Blu
 
 **Best for:** an Android user who wants both a high ANC claim and LDAC.
 
-<p><a href="https://s.click.aliexpress.com/e/_c42KUKqZ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY H3S on AliExpress →</strong></a></p>
-
 ### 3. UGREEN Studio Pro (48dB ANC, 120 hours, LDAC) — $52.99
-
-![UGREEN Studio Pro ANC headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S23795c95ad9d474e9a8a8637d71b9eea7.jpg)
 
 The listing reads **UGREEN Studio Pro, 48dB ANC, Hi-Res, LDAC, 120h Playtime**. It showed $52.99, 5,122 recent orders and a 95.4% rating.
 
@@ -201,11 +179,7 @@ The listing reads **UGREEN Studio Pro, 48dB ANC, Hi-Res, LDAC, 120h Playtime**. 
 
 **Best for:** a long-battery LDAC model in the low-$50s.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3TrV8dr" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the UGREEN Studio Pro on AliExpress →</strong></a></p>
-
 ### 4. Edifier W820NB Plus (49dB ANC) — $48.74
-
-![Edifier W820NB Plus ANC headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S7c8de48550264d06b6d0be2574191da1K.jpg)
 
 The listing reads **Edifier W820NB Plus (2025 Ver.), ANC, Bluetooth 6.1, -49dB Noise Cancelling, Hi-Res Audio**. It showed $48.74, 1,151 recent orders and a 96.5% rating.
 
@@ -214,8 +188,6 @@ The listing reads **Edifier W820NB Plus (2025 Ver.), ANC, Bluetooth 6.1, -49dB N
 **Limits:** The discount is 0%; check battery hours and call quality on the product page.
 
 **Best for:** buyers who trust Edifier and want a high ANC figure.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4cO2VH7" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Edifier W820NB Plus on AliExpress →</strong></a></p>
 
 ## FAQ
 
@@ -239,7 +211,7 @@ Weight, ear-cup size and headband pressure. Titles rarely show weight, so check 
 
 Look past the peak dB claim in the title for independent measurements or reviews, and note whether the title mentions adaptive ANC or multiple modes. All figures in this article are title claims, not our own measurements.
 
-## Key takeaways
+**Key takeaways**
 
 1. **ANC dB figures are peak values.** A claim around 40dB tells you low-frequency noise is reduced, not that speech and announcements vanish.
 2. **Read codecs together with your phone.** iPhone means AAC; Android can consider LDAC.
@@ -248,26 +220,27 @@ Look past the peak dB claim in the title for independent measurements or reviews
 5. **On AliExpress, QCY H3 ($23.74) is the value pick, while QCY H3S ($36.36) and UGREEN Studio Pro ($52.99) carry higher ANC and battery claims.**
 6. **If overseas shipping and warranty are a concern, Rocket Delivery picks on Coupang are the safer path.**
 
-## Who should buy and who should skip
+**Who should buy and who should skip**
 
 **Who should buy:** someone who wants to cut cabin or commute noise on a ₩40,000–₩130,000 budget and is comfortable comparing title claims for ANC and battery.
 
 **Who should skip:** anyone who needs to block conversation in an open office — budget ANC is not enough. If ear-cup pressure is a problem, buy where returns are easy. iPhone users should not chase LDAC models.
 
-## Related guides
+**Related reading**
 
 - [Business-Trip ANC Headphones: From Sony WH-1000XM5 to QCY H3](/en/blog/2026-noise-cancelling-headphones-head-to-head) — the ANC headphone comparison checked on 20 December 2026.
 - [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — if you want in-ear ANC instead.
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — another budget earbud comparison.
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — for portable speakers.
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
-## Final verdict
+
+## Budget ANC headphones in December 2026: verdict
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
 | Sony WH-CH720N (₩130,660) | Brand-name ANC in the low-130,000 won range | Your budget is under ₩100,000 |
 | Soundcore Space One S1 (₩109,840) | ANC over-ear headphones around ₩100,000 | You want dB and battery claims up front |
-| Soundcore Space Q45 (₩93,900) | ANC under ₩100,000 with Rocket Delivery | You are chasing the lowest price |
+| Soundcore Space Q45 (₩93,900) | ANC under ₩100,000 with Rocket Delivery | Price is your first priority |
 | Soundcore Q20i (₩46,900) | Entry ANC under ₩50,000 | You expect flagship ANC depth |
 | QCY ANC headset (₩40,870) | The lowest-priced ANC here | You want specs verified before buying |
 | AliExpress QCY H3 ($23.74) | Budget ANC in the low-$20s | You need local service |

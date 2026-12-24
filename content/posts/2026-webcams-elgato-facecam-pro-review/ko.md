@@ -41,9 +41,9 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 
 후속 모델은 2025년 7월 29일 199.99달러로 출시된 엘가토 페이스캠 4K(Facecam 4K)입니다. 더 비싼 페이스캠 프로와 같은 4K60을 절반 가까운 가격에 내놓으면서, 출시 당시 미국 매체들은 페이스캠 4K가 결국 페이스캠 프로를 대체할 것이라고 봤습니다. 국내에서도 2026년 12월 20일 쿠팡에서 286,000원(로켓배송)에 팔리고 있습니다.
 
-정리하기 전에 오래된 정리글에서 흔히 틀리는 두 가지를 짚어 둡니다. 첫째, 페이스캠 프로는 고정 초점이 아닙니다. 엘가토 공식 사양은 "가변 초점(오토포커스 또는 수동 초점), 10cm~무한대"입니다. 고정 초점으로 바뀐 쪽은 후속 모델인 페이스캠 4K입니다. 둘째, 페이스캠 프로는 HDR 영상을 지원하지 않습니다. 엘가토 비교표에서 HDR 항목은 페이스캠 4K만 "Yes(최대 4K30)"이고 페이스캠 프로는 "No"입니다. 이 글은 엘가토 공식 사양, 2026년 12월 가격, 그리고 독립 리뷰를 기준으로 단종된 페이스캠 프로를 지금 사도 되는지 정리합니다.
+정리하기 전에 오래된 정리글에서 흔히 틀리는 두 가지를 짚어 둡니다. 첫째, 페이스캠 프로는 고정 초점이 아닙니다. 엘가토 공식 사양은 "가변 초점(오토포커스 또는 수동 초점), 10cm~무한대"입니다. 고정 초점으로 바뀐 쪽은 후속 모델인 페이스캠 4K입니다. 둘째, 페이스캠 프로는 HDR 영상을 지원하지 않습니다. 엘가토 비교표에서 HDR 항목은 페이스캠 4K만 "Yes(최대 4K30)"이고 페이스캠 프로는 "No"입니다.
 
-## 한눈에 보는 스펙: 엘가토 페이스캠 프로
+**한눈에 보는 스펙: 엘가토 페이스캠 프로**
 
 | 항목 | 엘가토 페이스캠 프로 |
 | --- | --- |
@@ -62,7 +62,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 | 구성품 | 본체, 1/4인치 나사산 모니터 마운트, USB-C to C 케이블 180cm, 빠른 시작 안내서 |
 | 보증 | 국내 정식 유통 2년(컴퓨존 표기), 해외 구매·중고는 판매처 확인 |
 
-표의 수치는 엘가토 제품 페이지, 엘가토 고객지원 기술 사양 문서(2026년 5월 22일 갱신), 엘가토의 페이스캠 4K 비교표, 2026년 12월 20일 국내 판매처 표시를 대조한 것입니다. 2026년 12월 20일 기준 국내 신품 재고는 사실상 없고, 쿠팡 같은 주요 오픈마켓에서 새 제품을 정가로 사기는 어렵습니다.
+표의 수치는 엘가토 제품 페이지, 엘가토 고객지원 기술 사양 문서(2026년 5월 22일 갱신), 엘가토의 페이스캠 4K 비교표, 2026년 12월 20일 국내 판매처 표시를 대조한 것입니다.
 
 ![로지텍 웹캠 BRIO 4K 공식 상품 이미지 — 웹캠 비교 상세 컷](/images/posts/2026-webcams-elgato-facecam-pro-review/webcam-logitech-brio-4k-detail-2.jpg)
 
@@ -88,7 +88,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 
 다만 독립 리뷰들의 평가는 균형 잡혀 있습니다. 2023년 리뷰들은 오토포커스가 쓸 만하지만 미러리스 카메라나 스마트폰만큼 빠르고 정교하지는 않고, 가끔 초점을 찾느라 왔다 갔다 한다고 적었습니다. 조명이 받쳐 주는 정적인 책상 세션에서는 선명하지만, 어두운 방에서 움직임이 많으면 키 라이트 하나를 더하는 편이 만족도가 높습니다.
 
-정리하면 페이스캠 프로는 "영상 전용 카메라"입니다. 마이크도, HDR도, 물리 셔터도 없습니다. 대신 수동 제어와 내장 메모리, 1/4인치 마운트, 4K60 H.264라는 스튜디오 지향 기능을 넣었습니다.
+정리하면 페이스캠 프로는 마이크·HDR·물리 셔터 없이 수동 제어와 내장 메모리, 1/4인치 마운트, 4K60 H.264에 집중한 영상 전용 카메라입니다.
 
 ## 2026년 12월 웹캠 시장: 후속 페이스캠 4K와 라이벌들
 
@@ -111,7 +111,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 
 ## 2026년 12월 쿠팡에서 본 엘가토 4K 웹캠과 대안들
 
-아래 가격은 2026년 12월 20일 쿠팡 파트너스 API로 조회한 값입니다. 이미지도 같은 API가 제공한 공식 상품 이미지입니다. 쿠팡에는 엘가토 페이스캠 프로 본품이 조회되지 않았고, 후속 모델인 페이스캠 4K와 다른 브랜드 대안들이 올라와 있었습니다.
+아래 가격은 2026년 12월 20일 쿠팡 파트너스 API로 조회한 값입니다. 이미지도 같은 API가 제공한 공식 상품 이미지입니다. 쿠팡에는 후속 모델인 페이스캠 4K와 다른 브랜드 대안들이 올라와 있었습니다.
 
 ### 엘가토 페이스캠 4K — 286,000원
 
@@ -123,19 +123,11 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 
 ### 로지텍 웹캠 BRIO 4K — 205,240원
 
-![로지텍 웹캠 BRIO 4K (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/HA1mURw9z4w4AY0LHClg2IvRJsL65-sRGpJCjISaLiqo_DRTijaA9YkYIke1K-nJcjLvxfrGU7Z1mb1kHtO4BfRlS6BXxUNslSuLZlYtdq48Rd2pcRCSzRbfZwbjdV0PBCAvX-G-zki6zI8V4Che7frycr49TA-RBRY82XdJW-cgOSigCBbjaaE0OeEi7GnRXdaRrqNJIqorx_CbAHTePSQkZ7tQwKyN1TRNwtjgCrVcqS2i6YvBJL_4hcC5FWWRpWnL227_ZgP7Bc154z9gkk9DxOINEj3ZTSUwNNmiJPdS1YJZ9ojrF9yRNgoIElAvrE26cOSTHpsiLAwgEphoRNigeWB8QJloLyWPxuOIQaIwh-Z33cGtLE6R2o-RDQCml2sImT6eEQkHK3NG9LhM7jwvzRvtbCkn6ZZ0rRPJCaPFgrOyDn55L2Bif0D8P-EHO-TCwSKo-bawnAfRaTIcakH5b_mey32NR-7y7C9O-VfyZGL40o5e1IHGRi0DJkFeT2amsWMIqYzDaGmS4JQp_4SPoAbgiTxJVbj_e9g_R3OP99A=)
-
 **로지텍 웹캠 BRIO 4K** — 205,240원, 로켓배송, 2026년 12월 20일 조회. 4K30·1080p60·720p90, 1300만 화소 센서, 오토포커스, 5배 디지털 줌, RightLight 3 HDR, 듀얼 전방향 노이즈 캔슬링 마이크, 65·78·90도 화각, 부착식 프라이버시 셔터, 윈도우 헬로 적외선 센서. 마이크와 셔터까지 한 번에 해결하는 올인원 회의용입니다. 같은 날 로지텍 공식 정품 가격(329,000원, 에누리 최저 328,990원)과 차이가 크므로 판매처·구성·보증을 확인하세요.
-
-<p><a href="https://link.coupang.com/a/jCU5i0Xd5U" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 로지텍 BRIO 4K 현재 가격 보기 →</strong></a></p>
 
 ### 로지텍 MX 브리오 울트라 HD 4K 웹캡 — 196,610원
 
-![로지텍 MX 브리오 4K 울트라 HD 웹캡 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/yXKYZoiKKmACFi8RyaXvPbH-WO-yakpj2hPAfQmlCqMuu7eLM0gKx0XujAJE4SQe3w6Y1y71AHpcEOB4UkcFREXh9C86IcZ0iTEHmpthPc1ySXOeQnYkWsrgM6KwMcpPng3nH-I3c_VaKkPJLIBU8Yt-ytP1pQANFaAIZbulUe4Q4Bd5prUOD93hffKLstBynN5ZYUkU9ebtBWMSUi6y8r9TaA8FejrQm1NPxr9MdqglyGZWqhnY1tBOr3BtoWty6BVoXE6fmZrI4QYKbyLqZLCG_BmmIb-maLQUfGLGKm3qqaesCMuTDOtUj7BIN4mp2fVQyYjN7Hi1eSOsYmqRRjT5F1ANQRYQFeVGvU40fmQZTUeNfcZEvMOVwTpE6G5U7LHqhMt9x-zfXNhKGAGbp7L3uf9HnR3n1m4hDBbUVRlkVIZCoWNXcrCEZYfyt7qtAIrEmBdYOWyU5UwJYOy64d2norDR9ByQdFS7r6r_d-fvoi5U3jK4D3K-8eamkNOHIMfxl152XBrc1zhjH9rTVMu_7QRFfAzewROULFfnerKCbyg=)
-
-**로지텍 MX 브리오 울트라 HD 4K 웹캡** — 196,610원, 3자 판매처 무료배송, 2026년 12월 20일 조회. 4K30·1080p60, 8.5MP 센서, 오토포커스, 듀얼 빔포밍 마이크, 65·78·90도 화각. 쿠팡에는 같은 제품의 다른 판매처가 199,500–231,030원에도 올라와 있어 최저가 확인이 필요합니다.
-
-<p><a href="https://link.coupang.com/a/jCU5i553eK" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 로지텍 MX 브리오 현재 가격 보기 →</strong></a></p>
+**로지텍 MX 브리오 울트라 HD 4K 웹캡** — 196,610원, 3자 판매처 배송 조건 표시, 2026년 12월 20일 조회. 4K30·1080p60, 8.5MP 센서, 오토포커스, 듀얼 빔포밍 마이크, 65·78·90도 화각. 쿠팡에는 같은 제품의 다른 판매처가 199,500–231,030원에도 올라와 있어 가장 낮은 판매가를 확인해야 합니다.
 
 ### AOC AC410 4K 60FPS 웹캠 — 101,380원
 
@@ -198,7 +190,7 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 
 ### 페이스캠 프로에 마이크가 없는데 화상 회의는 어떻게 하나요?
 
-별도 마이크를 연결해야 합니다. 페이스캠 프로는 영상만 보내는 UVC 기기라서, 회의 앱에서 마이크로 잡히지 않습니다. USB 마이크, 헤드셋 마이크, 무선 라발리에 중 하나가 필요하고, 노트북 내장 마이크나 이어폰 마이크를 그대로 써도 됩니다. 이미 전용 마이크를 쓰는 스트리머라면 오히려 마이크 소스가 헷갈리지 않아 편합니다. 처음 책상을 꾸미는 사람이라면 마이크가 내장된 브리오 4K나 MX 브리오가 총비용에서 유리합니다.
+별도 마이크를 연결해야 합니다. 페이스캠 프로는 영상만 보내는 UVC 기기라서, 회의 앱에서 마이크로 잡히지 않습니다. USB 마이크, 헤드셋 마이크, 무선 라발리에 중 하나가 필요하고, 노트북 내장 마이크나 이어폰 마이크를 그대로 써도 됩니다. 처음 책상을 꾸미는 사람이라면 마이크가 내장된 브리오 4K나 MX 브리오가 총비용에서 유리합니다.
 
 ### 4K60을 쓰려면 컴퓨터와 케이블은 어떤 조건이어야 하나요?
 
@@ -208,14 +200,15 @@ coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1
 
 지원하지 않습니다. 엘가토의 페이스캠 4K·페이스캠 프로 비교표에서 HDR 영상 항목은 페이스캠 4K만 "Yes(최대 4K30)"이고 페이스캠 프로는 "No"로 표시됩니다. 뒤가 밝은 창문이 있는 방이라면 노출을 수동으로 낮추거나 커튼·블라인드로 배경 밝기를 줄이는 편이 낫습니다. HDR이 꼭 필요하면 페이스캠 4K, 브리오 4K(RightLight 3 HDR), 인스타360 링크 2처럼 HDR을 지원하는 모델을 보세요.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지](/ko/blog/2026-webcams-remote-work-head-to-head) — 로지텍 Brio 505, 레이저 Kiyo Pro Ultra, 인스타360 Link를 원격 근무용으로 비교합니다: 해상도, 오토포커스, 마이크 품질, 가성비까지.…
 - [웹캠 7가지 체크: 해상도·오토포커스·마이크·저조도·거치대까지](/ko/blog/2026-webcams-checklist) — 재택·원격 회의용 웹캠 구매 전 7항목 — 네이티브 해상도, 오토포커스, 내장 마이크, 저조도, 화각, 거치대 호환, USB 연결. 폭염·방학철 화상 회의 대비…
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 2026년 키크론 Q1 Pro를 리뷰합니다: 가스켓 마운트, 무선, QMK/VIA 지원, 빌드 품질. 스펙, 성능, 구매 추천 대상과 건너뛸 대상을 확인하세요.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 2026년 가성비 모니터 5종을 패널 타입, 해상도, 주사율, 거치대 데이터로 비교했습니다. 재택·게임 시나리오별 구매 가이드.
 - [첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다](/ko/blog/2026-budget-mechanical-keyboards-guide) — 2026년 가성비 기계식 키보드 5종을 스위치 타입, 레이아웃, 핫스왑, 가격 데이터로 비교했습니다. 타이핑·게임별 입문 가이드.
-## 최종 평가
+
+## 엘가토 페이스캠 프로, 단종된 2026년 12월에 사야 할까
 
 | 모델 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

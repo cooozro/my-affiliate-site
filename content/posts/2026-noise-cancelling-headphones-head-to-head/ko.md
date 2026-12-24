@@ -64,8 +64,6 @@ automationBuffer: true
 
 ## 2. 소니 WH-CH720N — 130,660원
 
-![소니 WH-CH720N 노이즈 캔슬링 블루투스 헤드폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qTEsGc2bKKr4MrMIqYoeoYcRUIOmhzBlV0K08wjmhr6-mu59EULKt6Sv9dupmJaFh7SGldTlIL8LfRSWEXGa9f3nY_VrXev99SMsHuTFWL7Wdp7f1MYKJkeLfLnE9RUaIwfIiVvLUiwF_Yz6GAtUfLalsZRzij-ZzcZJVBNc9ibyXPBBFEXyUddpdF2-WEw-tK-moXHbC5vs1HlBRYjav8Tp6cZcjr5m2T2nFBEDKCOw7zOSa6w9lo7EOj4RNe_geu97akNU9ReAi88C2hJDjgknEPS0jHOVuxJ3FDiq7xj6BksnNZWLJSeBGeQ2ohuAou-_vtSsOdUmQz-_M8wNFSz6bqONcWMX87wgetjW2jqfKZ4u4UQ3pw0JTMTjw8dV6aJajKjVe0DgH1jEOltjE7PbMCMo2u6s_MY9IDfy1qWwmnRO9beJNvD2Jwbla4ns1TVQgTvJzYTUDj3biQyg36D33btnWiysZqQxaUHWODVwIPxrGjWftkuYDzsfr32Z5ZPcLYE3nIQEjzNBN_tQY2Pd4U4=)
-
 판매 제목에 가벼운 노이즈 캔슬링 헤드폰, 50시간, 멀티단자라고 적힌 소니 WH-CH720N입니다. 130,660원으로 저가 ANC와 중급 ANC 사이에 위치하며, 소니 브랜드와 50시간 배터리 표기가 강점입니다. 50시간 표기는 판매자 표기 기준이지만, 출장이나 장거리 이동에서 충전 걱정을 줄이고 싶은 사람에게 현실적인 선택입니다.
 
 **강점:** 소니 브랜드, 50시간 배터리 표기, 멀티단자(유선 연결) 지원 표기.
@@ -74,11 +72,7 @@ automationBuffer: true
 
 **추천 시나리오:** 13만 원 안쪽에서 소니 브랜드와 긴 배터리를 원하고, ANC는 보조 기능으로 쓰려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDrgaTmnQW" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 소니 WH-CH720N 현재 가격 보기 →</strong></a></p>
-
 ## 3. JBL Tune 770NC — 248,110원
-
-![JBL Tune 770NC 노이즈 캔슬링 블루투스 헤드폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/VfdCTCaDnoYiQjOfVWWSa37vheaGO0uPhhn-gCX5Kb96sUWaAu5qV0iRzS7d9o_oQIU_VypBJWjK_NP1vc6xUnepiVeTU6BaRjGfq6oaAhPncob1jFEDmLI77tebrGWrRCGEjP8HfklWjGE_tt8iPHt1iST8gwgFxwbXjojekpTlSX1aYmarTaax3A_0aTfDIsi6g0-cfXkO2XVVxjRpOovnfDg4FTr1WZwTE-Sx2FjiZYgtMfQmdop1rHpPRmgkAMV32Sqpo7KfmX_vuRTcxoz_EJdt_4lcQxAOaAPcDRRiK1entTJr-1Wyfre7JocxTekfzq9kKS9lXiITJA_HsT-eliNXmF1fKX3LV6DZ9ugN5Y7bZ3n_yJg6D87Oz_V9dX7pKwJsArXsqLY3-sYKW6WEsOrFZg9oJ7x4QqAMYd8run4AT0FmUt4ckKykiQe8-h72bqTl3SI-g_rqSlTYZn46kSUsrDIABiGC1ikWYGXZ9OVKmD0BCSwqH2Ypvg07TzxKb235ux9Y88gB78RHfWYKV63wBzXgoEcREYQJNcv4QoM=)
 
 JBL의 중급 ANC 헤드폰 튠 770NC입니다. 248,110원으로 소니 WH-CH720N보다 10만 원 이상 비싸고, 소니 WH-1000XM5보다 12만 원 이상 저렴한 중간 가격대입니다. 판매 제목에 노이즈 캔슬링과 블루투스 헤드폰이 표기되어 있습니다. JBL 특유의 음색과 브랜드를 원하면서 최상급 가격은 피하고 싶은 사람의 선택지입니다.
 
@@ -87,8 +81,6 @@ JBL의 중급 ANC 헤드폰 튠 770NC입니다. 248,110원으로 소니 WH-CH720
 **한계:** 같은 가격대에서 ANC 성능만 보면 다른 브랜드의 상위 모델(할인 시)과 비교가 필요하고, 24만 원대 가격이 절대적으로 저렴하다고 보기 어렵습니다.
 
 **추천 시나리오:** JBL 음색을 선호하고 20만 원대 중급 ANC를 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDrgeUYomq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 JBL Tune 770NC 현재 가격 보기 →</strong></a></p>
 
 ## 4. 소니 WH-1000XM5 — 375,690원
 
@@ -110,27 +102,15 @@ JBL의 중급 ANC 헤드폰 튠 770NC입니다. 248,110원으로 소니 WH-CH720
 
 ### 1. QCY H3 ANC 무선 헤드폰 (43dB, 60시간) — $34.45
 
-![QCY H3 ANC 무선 오버이어 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S93256dfd68ae43ee8d4d40f7ff2b76b5j.jpg)
-
 평점 98.3%, 주문 수 3,462건의 QCY H3입니다. 판매 제목에 43dB ANC, 하이레조 오디오, 블루투스 5.4, 60시간 재생이 적혀 있습니다. 가격은 $34.45로 할인 전 표시가 $71.78입니다. 3만 원대에 60시간 배터리와 블루투스 5.4를 원하는 장거리 이동 보조용으로 가격 대비 만족도가 큽니다. 다만 국내 A/S는 어렵고, ANC 차단력은 판매자 dB 표기보다 체감이 낮을 수 있습니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3EnATBP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY H3 현재 가격 보기 →</strong></a></p>
 
 ### 2. Baseus EH10 NC ANC 무선 헤드폰 (45dB, 적응형 하이브리드) — $37.79
 
-![Baseus EH10 NC ANC 무선 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S01068676843e49518bb8b060fc4b9d7bg.jpg)
-
 평점 96.4%, 주문 수 3,430건의 Baseus EH10 NC입니다. 판매 제목에 45dB ANC, 적응형 하이브리드 노이즈 캔슬링이 적혀 있습니다. 가격은 $37.79로 할인 전 표시가 $69.98입니다. 세 알리 모델 중 가장 높은 dB 표기를 내세우지만, 판매자 표기이므로 후기에서 체감 차단력을 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4nVtZiH" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Baseus EH10 NC 현재 가격 보기 →</strong></a></p>
 
 ### 3. Choice 43dB 하이브리드 ANC LDAC 헤드폰 — $31.27
 
-![Choice 43dB 하이브리드 ANC LDAC 블루투스 헤드폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/See426388b9854395a2156500ecf92640C.jpg)
-
 평점 96.6%, 주문 수 3,258건의 Choice 무선 헤드폰입니다. 판매 제목에 43dB 하이브리드 ANC, 하이레조 오디오, LDAC이 적혀 있습니다. 가격은 $31.27로 할인 전 표시가 $87.47입니다. LDAC 고음질 코덱 표기를 3만 원대에 원한다면 비교할 만합니다. 다만 LDAC은 지원 기기에서만 동작하고, 배터리 시간이 줄 수 있습니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3wStb0v" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Choice ANC 헤드폰 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오별 승자
 
@@ -141,7 +121,7 @@ JBL의 중급 ANC 헤드폰 튠 770NC입니다. 248,110원으로 소니 WH-CH720
 | 장거리 출장, ANC가 메인 기능 | 소니 WH-1000XM5 (375,690원) | 소니 플래그십 ANC·40시간 표기 |
 | 3만 원대 보조 헤드폰 | QCY H3 ($34.45) 또는 Baseus EH10 NC ($37.79) | 43–45dB 표기, 3만 원대 가격 |
 
-## 구매 전 체크리스트
+**구매 전 체크리스트: 장거리용 ANC 헤드폰 다섯 가지**
 
 1. **내 기기의 블루투스 코덱을 확인한다.** LDAC 같은 고음질 코덱은 지원 기기에서만 동작하고, ANC를 켜면 배터리 시간이 줄어듭니다.
 2. **착용감과 무게를 본다.** 장거리 비행에서는 무게와 이어패드 압박이 ANC 성능보다 피로를 더 크게 좌우합니다.
@@ -167,14 +147,15 @@ JBL의 중급 ANC 헤드폰 튠 770NC입니다. 248,110원으로 소니 WH-CH720
 
 안경 다리와 이어패드가 맞닿으면 밀착이 떨어져 ANC 성능이 약해지고 압박감이 생길 수 있습니다. 이어패드가 부드러운 모델을 고르고, 가능하면 오프라인 매장에서 착용해 보거나 후기에서 안경 착용자 언급을 찾아보세요.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [예산 ANC 헤드폰: 10만 원 이하에서 실제 노이즈 캔슬링은 어느 정도일까?](/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — ANC 원리와 코덱 차이를 더 자세히 설명합니다.
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 소니 WF-C700N, 갤럭시 버즈3 FE, 사운드코어 리버티 4 NC·5와 QCY·Baseus ANC…
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 오디오 예산을 다른 가전과 함께 정리했습니다.
 - [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 이어폰 형태의 ANC 제품을 같은 기준으로 비교했습니다.
 - [캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다](/ko/blog/2026-summer-bluetooth-speakers-guide) — 이동 중 오디오의 또 다른 선택지입니다.
-## 최종 평가
+
+## 장거리 ANC 헤드폰, 2026년 12월 최종 판단
 
 | 모델 | 추천 상황 | 검토 시 우려 |
 | --- | --- | --- |

@@ -64,8 +64,6 @@ automationBuffer: true
 
 ## 2. 앤커 사운드코어 리버티5 (A3957) — 99,900원
 
-![앤커 사운드코어 리버티5 노이즈캔슬링 무선 이어폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/GuFEopWWsm45On3KGoAebTovIrlnsgjAksFdAhmWIUoYujWQST1Vx_KYDVsiO9kCCa_A5qQB9zDOd2qTfDq4Jv6OTISUov2FBEXWACf39723VI9eDltWavuDJspNPyhz0U8SmjQC7dkgC5ONFP1Z8ylCa-U5Ko44_iu4o_Kl7rjoS_hE4HvmuZ73xCh0Q3IiA1yMP8sjMQ1r6XxNzrMoJWzknhtVHzn7GAUHisQBwfNQCbIm0px27NiYV1QhGEB0zZ-85sEA3x0RORhOQjueURzLk50Whon3Hk0iaNYRswT3rgFOYCHh_UorrQ2-jE04FOg2u8kk96X0-nkeTmQACxOxxg53XjcvSvMZqypLYwNYtRORLnGGSOku9nUtwXblj9gNvBI38egcpvX7wqF-1GRC7AeyyXn9s4N3KAdRivApC9nP6xFVedjrYV-8uZist8jPJ_m7dvhH4-oU7t-wV3XcHwqHgLok8Ar9O4Z8s7skZTXOL_iXlTlpiKbFbxUYzL8SDNsJ4XVQfEF_GrY3314zjNdCwmQ=)
-
 모델명 A3957로 등록된 사운드코어 리버티5입니다. 99,900원으로 리버티 4 NC보다 3만 원가량 비싸지만, 10만 원 안쪽에서 ANC와 앤커 최신 라인을 원할 때 비교할 만합니다. 블랙 색상으로 표기되어 있습니다.
 
 **강점:** 10만 원 안쪽 ANC 이어폰, 앤커 앱·국내 A/S.
@@ -74,11 +72,7 @@ automationBuffer: true
 
 **추천 시나리오:** 10만 원 이하로 앤커 최신 ANC 이어폰을 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDrgTYjwwC" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 사운드코어 리버티5 현재 가격 보기 →</strong></a></p>
-
 ## 3. 소니 WF-C700N — 132,790.0원
-
-![소니 WF-C700N 노이즈 캔슬링 무선 블루투스 이어폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/HF8nG3rQ-tVcDVmgHIyw8jIurvAOxl7iAxIpKZT5Vbce5q2T2gzV_gEjyKIENiFiHw1L_EICLJYfpqLyE42CHwABkaIu7GsWiW4uG4dctbg7Wdp-LrHgX9KMpAAQrsEGmsKguaVg-K-10qTMcSqKFpMqt5oaIgFytLXv66HZTalXwjFgowxk0558NE9IsYEvgBsqfJfIZYZaYaQNEUhdbyM-wScI9ovjDCf3uMwT4nwSMciB9badkCJORnuax3RBW67PM2q5I5dr3hcltETpxIHDz6g5YMVBmSOMdlsC-jQksuno9pEyig6y6ui-xiHKWt6pkws55hUEP9TxJP-0TmBAMK0VS3HvM-e2S3UZwwNORzt0jdphSPo6JsoH7TpU0NEagYONrR1S-TiQT5B03pmTbFLrVLjtnNHGyASunHOoH_f4NDJP4XyGen3SQgLW3WTqsVNw4pQ3oA4aalijjn71pbiEzitIEq5yyhqq9eO9LnNIAtXq83VRW2Q7N5dKIDre8cJj1ZKna04QpQQRiAaHylokFOgBLXlbpdP4NWPKhFU=)
 
 소니의 노이즈 캔슬링 무선 블루투스 이어폰 WF-C700N입니다. 132,790원으로 이 글의 쿠팡 제품 중 상위 가격대에 속합니다. 소니의 엔트리 ANC 이어폰 라인으로 알려져 있으며, 소니 브랜드와 착용감, 앱 연동을 우선하는 사람에게 적합합니다.
 
@@ -87,8 +81,6 @@ automationBuffer: true
 **한계:** 가격이 알리익스프레스 ANC 이어폰의 3–5배이고, 최신 플래그십 ANC 이어폰과 비교하면 기능은 단순합니다. 배터리 시간과 코덱은 판매 페이지에서 확인하세요.
 
 **추천 시나리오:** 소니 브랜드와 착용감을 우선하고, 13만 원 안쪽 ANC 이어폰을 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDrgPXUsUu" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 소니 WF-C700N 현재 가격 보기 →</strong></a></p>
 
 ## 4. 삼성전자 갤럭시 버즈3 FE — 134,740원
 
@@ -110,35 +102,19 @@ automationBuffer: true
 
 ### 1. QCY MeloBuds N70 적응형 ANC 이어폰 (LDAC, 50시간) — $45.90
 
-![QCY MeloBuds N70 적응형 ANC LDAC 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S3b48a73adbf5451a8bf88e81333c1564q.jpg)
-
 평점 95.3%, 주문 수 5,983건의 QCY MeloBuds N70입니다. 판매 제목에 적응형 ANC, 블루투스 6.0, LDAC 하이레조 오디오, 6마이크, 무선 충전, 50시간, IPX5가 적혀 있습니다. 가격은 $45.90로 할인 전 표시가 $113.21입니다. 4만 원대에 LDAC·무선 충전·50시간을 원하는 통근용으로 매력적입니다. 다만 국내 A/S는 어렵고, 적응형 ANC 체감은 후기를 참고하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3VZf0Xj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY MeloBuds N70 현재 가격 보기 →</strong></a></p>
 
 ### 2. QCY T13 ANC 이어폰 (블루투스 5.3, 30시간) — $23.19
 
-![QCY T13 ANC 액티브 노이즈캔슬링 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5fdfcad8a1a24f919f7734a805f46c84l.jpg)
-
-평점 99.1%, 주문 수 5,319건의 QCY T13 ANC입니다. 판매 제목에 액티브 노이즈캔슬링, 블루투스 5.3, 4마이크 ENC, 30시간 재생, IPX5가 적혀 있습니다. 가격은 $23.19로 할인 전 표시가 $48.32입니다. 2만 원대에 ANC와 30시간을 원하는 최저가 통근용으로 가격 대비 만족도가 큽니다. 다만 세부 음질과 ANC 차단력은 고가 모델보다 낮습니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3odiW0d" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY T13 ANC 현재 가격 보기 →</strong></a></p>
+평점 99.1%, 주문 수 5,319건의 QCY T13 ANC입니다. 판매 제목에 액티브 노이즈캔슬링, 블루투스 5.3, 4마이크 ENC, 30시간 재생, IPX5가 적혀 있습니다. 가격은 $23.19로 할인 전 표시가 $48.32입니다. 2만 원대에 ANC와 30시간을 원하는 경우 가장 저렴한 통근용으로 가격 대비 만족도가 큽니다. 다만 세부 음질과 ANC 차단력은 고가 모델보다 낮습니다.
 
 ### 3. Baseus Bass EP10 Ultra (-55dB, 65시간) — $35.13
 
-![Baseus Bass EP10 Ultra 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Scd97c6b339f349aba88481bbbcc1436cR.png)
-
 평점 95.9%, 주문 수 5,092건의 Baseus Bass EP10 Ultra입니다. 판매 제목에 -55dB 노이즈 리덕션, 65시간 재생, 블루투스 6.0, 6마이크 AI 통화가 적혀 있습니다. 가격은 $35.13로 할인 전 표시가 $59.99입니다. 65시간 배터리 표기와 -55dB 표기를 3만 원대 중반에 원하는 경우에 맞습니다. dB 수치는 판매자 표기 기준입니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4UJ7LvF" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Baseus Bass EP10 Ultra 현재 가격 보기 →</strong></a></p>
 
 ### 4. QCY HT21 MeloBuds N65 (-60dB, LDAC, 50시간) — $39.53
 
-![QCY HT21 MeloBuds N65 -60dB AI 적응형 ANC 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5c8bb8351e764c73860d5fe12fd72c82M.jpg)
-
 평점 96.1%, 주문 수 5,694건의 QCY HT21 MeloBuds N65입니다. 판매 제목에 -60dB AI 적응형 ANC, 블루투스 6.0, LDAC 하이레조 오디오, 8마이크, 50시간이 적혀 있습니다. 가격은 $39.53로 할인 전 표시가 $107.16입니다. 네 알리 모델 중 가장 높은 -60dB 표기와 LDAC·8마이크를 내세웁니다. 판매자 표기 기준이므로 실제 차단력과 통화 품질은 후기를 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3FdnXzb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 QCY HT21 MeloBuds N65 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오별 승자
 
@@ -150,7 +126,7 @@ automationBuffer: true
 | 갤럭시 스마트폰 연동 | 삼성 갤럭시 버즈3 FE (134,740원) | 갤럭시 앱·자동 페어링 |
 | 3만 원대 LDAC·장시간 | QCY MeloBuds N70 ($45.90) 또는 HT21 N65 ($39.53) | LDAC·50시간·ANC 표기 |
 
-## 구매 전 체크리스트
+**구매 전 체크리스트: 출퇴근 TWS 다섯 가지**
 
 1. **내 스마트폰의 코덱을 확인한다.** LDAC은 지원 기기에서만 동작하고, ANC를 켜면 배터리 시간이 줄어듭니다.
 2. **이어팁 크기와 착용감을 본다.** ANC 차단력은 이어팁 밀착이 절반을 좌우합니다. 실리콘 팁 여러 사이즈가 포함되는지 확인하세요.
@@ -176,14 +152,15 @@ LDAC은 고음질 대신 전력을 더 써서 배터리 시간이 줄어듭니�
 
 운동에는 IPX5 이상 방수 표기와 흘러내리지 않는 착용감이 중요합니다. 이 글의 QCY MeloBuds N70·T13 ANC·Baseus EP10 Ultra·QCY HT21은 제목에 IPX5 또는 방수 관련 표기가 있으나, 땀과 충격에 대한 보증은 판매 페이지 약관을 확인하세요.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 이어폰 ANC 제품을 같은 기준으로 비교했습니다.
 - [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
 - [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 예산대별 무선 이어폰 후보를 정리했습니다.
 - [출장·통근용 노이즈캔슬링 헤드폰: 소니 WH-1000XM5부터 QCY H3까지](/ko/blog/2026-noise-cancelling-headphones-head-to-head) — 오버이어 ANC 헤드폰 비교는 이 글에서 이어집니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 오디오 예산을 다른 가전과 함께 정리했습니다.
-## 최종 평가
+
+## 출퇴근 ANC 이어폰, 2026년 12월 최종 판단
 
 | 모델 | 추천 상황 | 검토 시 우려 |
 | --- | --- | --- |
@@ -192,7 +169,7 @@ LDAC은 고음질 대신 전력을 더 써서 배터리 시간이 줄어듭니�
 | 소니 WF-C700N (132,790.0원) | 소니 브랜드와 착용감 | 3–5만 원대 알리 제품 대비 가격이 3–5배다 |
 | 삼성 갤럭시 버즈3 FE (134,740원) | 갤럭시 스마트폰 사용자 | 아이폰·타 브랜드에서는 편의 기능이 제한될 수 있다 |
 | QCY Melo Buds N70 ($45.90) | 3–4만 원대 LDAC·무선 충전·50시간 | 국내 A/S가 없고 체감 ANC는 후기 확인이 필요하다 |
-| QCY T13 ANC ($23.19) | 2만 원대 최저가 ANC 통근용 | 음질·차단력이 고가 모델보다 낮다 |
+| QCY T13 ANC ($23.19) | 2만 원대 가장 저렴한 ANC 통근용 | 음질·차단력이 고가 모델보다 낮다 |
 | Baseus Bass EP10 Ultra ($35.13) | -55dB·65시간 표기를 3만 원대에 원한다 | dB·배터리는 판매자 표기 기준이다 |
 | QCY HT21 Melo Buds N65 ($39.53) | -60dB·LDAC·8마이크 표기를 원한다 | 판매자 표기 기준이라 체감 검증이 필요하다 |
 

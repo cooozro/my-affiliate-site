@@ -75,8 +75,6 @@ The title carries no ANC or codec (LDAC, AAC) information, so this model is best
 
 ### 2. Britz MUSEPOP3 active noise cancelling wireless earbuds — ₩24,900
 
-![Britz MUSEPOP3 wireless earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/hNCj-fKz-mc0SAXjhEC10dFPOuWxrEVdA4mqGIdVLzC1kua7PCYFWv6J9ffCDn8USfFeNFWqRF_1My7WpHTtt-HPu-Cd4iKl5WHLXBHe2Wksqq0J9jfk4SO--pQbs5o11G4gYs5n9vhaSovRfg0TsBMuA4QF1KN6QWTpoJuq94y4zP70k3J1k56LRVMI-t7866E1BnhbXdFfGA2Igv6c3WnKz7esrtY4tPC8I-ETBYWLgBBL_Uzo_ex6TERHW0h3lKV06dpIQE_-qwpHe1aueWvUHv7src5NVcfSm4qFOm39kw8loXCNyHencrQ3MqbgHNzJdNcqCd6LNZHCvYisUlD0fLntlIOMdnjX0YGuru_ci-ejB1sM6_yidsMRhns97TGVRKBkVRiAftuaeQSXRPWktvTkQUcGpxYen9__WI1R1yhyvYhkMN7hfC93aBLPtDN_FY8I8hXgpiYV6oKhnENfxhNWRiH13uG9a3JjM4XVurfCP9-e0qdt_vKW_kyPIRJG6H1k)
-
 The listing names wireless, active noise cancelling, white and model MUSEPOP3. At ₩24,900 with Rocket Delivery, it is an ANC-labelled model in the mid-₩20,000s, with little risk for a first ANC trial.
 
 The title does not state ANC depth (dB), codec, or microphone count, so ANC performance has to be judged from the product page details or reviews. If call quality comes first, compare it against models that state their microphone count. White was the only colour returned.
@@ -87,11 +85,7 @@ The title does not state ANC depth (dB), codec, or microphone count, so ANC perf
 
 **Recommended scenario:** A commuter who wants to try ANC at a low price.
 
-<p><a href="https://link.coupang.com/a/jDuqULBhvw" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Britz MUSEPOP3 price on Coupang →</strong></a></p>
-
 ### 3. Philips ANC noise cancelling AI ENC microphone wireless earbuds — ₩32,900
-
-![Philips ANC wireless earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/VyeI9BRtxGrfFBXvV2grjuN3BVr06mH4j8G9Mmv4z84lKs-gWK65uIm2yCOsS0d2_3zmNDnNhTJF3WbJprfiFS4v1b1brShuIbo0m_ikiatRXV6qOVrHu0v61yzd-NJ33walqfjCULKCuT_JwIEL95FBM3TIpERnSbMx9ziaOfnV0yyuGjmboDr3LV1EatUFeTaIAj4zmQaEfQwPc8SRbAO36YsE1L8NLGmqmVDq1mjaUyl2SmmCp6bHkhDQatBuY3YOHEpw6sBb7bNbQZq1Xd-ou5DeBechIxt2mOk-Ukr1xs1BPrfLy4ZsW9tZ78_bz9JM6G_Vn9RmQQRhl2JALCcrHCF_57oQ1kQ-zvlZj4VgLxQitaxcAN_4acAo8ILXzQvV944kTVi3LExs9LY2XxdqCt8-wXe5f59tU6dFvEwSfGYEfVsYyY3Kxy3nWeR6kAX73qcpD9kBDjPU57M8_uNidDlEf3Znp7hu6LhWyHFLX-5XkxMpuh4u2FTBNzI1jbIT1J69rROHHIOMdIEPBlppVR5S)
 
 The listing names ANC noise cancelling, AI ENC microphone and Bluetooth 6.0 under the Philips brand. At ₩32,900 with Rocket Delivery, its distinguishing point is the pairing of ANC with a call-focused ENC microphone — aimed at people who take calls or join video meetings on earbuds.
 
@@ -103,11 +97,7 @@ The title does not give a model number, ANC depth, or codec. Bluetooth 6.0 is a 
 
 **Recommended scenario:** Home video calls and frequent phone calls where the microphone matters and ANC is welcome.
 
-<p><a href="https://link.coupang.com/a/jDuqUQQ00i" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Philips ANC earbuds price on Coupang →</strong></a></p>
-
 ### 4. Loaentech Pastel ANC ENC noise cancelling in-ear earbuds RSM-R530 — ₩36,000
-
-![Loaentech RSM-R530 ANC ENC wireless earbuds (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Kru_9-hA7tm7LyKLKrvZi2pb6dit6cZC1-JJCKf7_fmd93WpLbv4W5ccUR6KbKPoZFGB653afuCIc7ulHi_9RtQ_Gki9c4w4EjzNQz8NY5u-6Tn8IqmANWCqObB44od-cnsWcrvoHqlff5dwyt5_Sm4qvIanGHGkZk9D11zsIYGlZEGm4Uson-397y95AV1FIG-3x0Ktubq_ouF8rENIf38VW_GWrR79ZBkfLfzkJw6NONJvTSTTtIilXrJCuArpvWIbYX7LerySzaDZ_dI2jK0IpR9_ePmCPDYry2OHy_ro6GsyDpO3mE7KhmWExe9Z8AZJi53rx7lRxGbAkJE6Ris-ioeD2tNMZDdMOism3cL5_KQBHLzl-1sC6OyVBeTd1ZPmqCvLxqfM4rhehOlnZa4op5B_oREyvl3mUj_rZz03yfe9BGhJVQxQ-hpqcCcJQY21BuqLMQQKauWGGLoUaBs-upJll1_LjA0GzI0YQ7p1-hYTvoEZFIGChXqfK0Bkte5GoH86MF18CUgVf7KCjWZpkgzJd2Lq)
 
 The listing names ANC, ENC, noise cancelling, in-ear and model RSM-R530. At ₩36,000 with Rocket Delivery, it carries both labels: ANC to cut what you hear, ENC to cut background noise on your voice for the other caller. The in-ear shape helps block outside sound physically.
 
@@ -118,8 +108,6 @@ The title says "full-option pastel" but gives no ANC depth (dB), Bluetooth versi
 **Limits:** ANC figure, codec and battery time are absent from the title.
 
 **Recommended scenario:** An in-ear listener who wants a balance of ANC and call quality.
-
-<p><a href="https://link.coupang.com/a/jDuqUV4owe" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Loaentech RSM-R530 price on Coupang →</strong></a></p>
 
 ### 5. Britz NEOPOP5 ANC ENC wireless earbuds — ₩46,900
 
@@ -141,8 +129,6 @@ Six microphones and multipoint pairing (two devices connected at once) are pract
 
 ### 1. Baseus Bass EP10 NC -43dB ANC — $15.41
 
-![Baseus Bass EP10 NC ANC wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Scd05fbbd9f5948ffab74decf7b3b51feS.jpg)
-
 The listing names -43dB ANC, Bluetooth 6.0, four-microphone ENC and in-ear. It showed 19,404 recent orders at $15.41 after 11% off the $17.48 list price. An ANC figure stated in the title at around ₩16,000 makes it a useful reference point for comparing ANC specs.
 
 ANC depth figures feel different depending on test conditions and mainly cut low-frequency rumble (subway engines) rather than voices completely. The title has no codec, so do not expect LDAC-class audio. Overseas warranty support is effectively nil; check the return window for dead-on-arrival units.
@@ -153,11 +139,7 @@ ANC depth figures feel different depending on test conditions and mainly cut low
 
 **Recommended scenario:** Buying on a minimum budget while comparing ANC by stated figure.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4VdTIdX" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Baseus Bass EP10 NC price on AliExpress →</strong></a></p>
-
 ### 2. Lenovo LP40 Pro Bluetooth 5.3 — $6.02
-
-![Lenovo LP40 Pro wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S7d9ba7343c0d402f93ddbacb9ba17171V.jpg)
 
 The listing names Bluetooth 5.3, 13mm drivers, touch control and a Type-C charging case. It showed 25,085 recent orders at $6.02 after 50% off the $12.04 list price — the highest order count among the four AliExpress picks. That is around ₩8,000.
 
@@ -169,11 +151,7 @@ At this price do not expect ANC or a high-resolution codec; treat it as a calls-
 
 **Recommended scenario:** A spare pair or a minimum-cost first set for a student.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3KTwSVf" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Lenovo LP40 Pro price on AliExpress →</strong></a></p>
-
 ### 3. QCY MeloBuds Pro ANC 46dB LDAC — $31.35
-
-![QCY MeloBuds Pro ANC LDAC wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf3383a35bac041acad10e4c903fa6804V.jpg)
 
 The listing names 46dB hybrid ANC, LDAC, Hi-Res, six microphones, 34 hours and in-ear detection. It showed 9,386 recent orders at $31.35 (0% off). With both an ANC figure (46dB) and LDAC/Hi-Res in the title, it is the most balanced of the four AliExpress picks on stated specs.
 
@@ -185,11 +163,7 @@ LDAC is an Android-capable codec, so the advantage is limited on an iPhone. The 
 
 **Recommended scenario:** An Android user who wants both an ANC figure and a high-resolution codec.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3TGL12V" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current QCY MeloBuds Pro price on AliExpress →</strong></a></p>
-
 ### 4. QCY MeloBuds N70 Adaptive ANC LDAC 50Hrs — $44.56
-
-![QCY MeloBuds N70 ANC LDAC wireless earbuds (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S3b48a73adbf5451a8bf88e81333c1564q.jpg)
 
 The listing names Adaptive ANC, Bluetooth 6.0, LDAC, Hi-Res, six microphones, wireless charging, 50 hours and IPX5. It showed 5,983 recent orders at $44.56 (0% off). It is the priciest of the four AliExpress picks, but carries the most labels: adaptive ANC, Bluetooth 6.0, a wireless-charging case and IPX5.
 
@@ -201,9 +175,7 @@ The 50 hours is likely with the case, and IPX5 handles sweat and light rain rath
 
 **Recommended scenario:** An Android user who wants the top specs in this list plus a wireless-charging case.
 
-<p><a href="https://s.click.aliexpress.com/e/_c336dZUv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current QCY MeloBuds N70 price on AliExpress →</strong></a></p>
-
-## Picking again by use case
+## From ₩22,000 ANC to ₩47,000 top picks: choosing earbuds by use case
 
 **Cheapest entry:** QCY-T13 APP (₩22,440) — an 8-hour claim and a known brand in the low ₩20,000s. For a spare pair, Lenovo LP40 Pro ($6.02) is cheaper still.
 
@@ -215,7 +187,7 @@ The 50 hours is likely with the case, and IPX5 handles sweat and light rain rath
 
 **Top of budget:** Britz NEOPOP5 (₩46,900) — six microphones, multipoint and ambient mode.
 
-## Pre-purchase checklist
+## Five checks before paying for earbuds under ₩50,000
 
 1. **Tell an ANC label from an ANC figure.** A model with -43dB or 46dB offers comparable information that "noise cancelling" alone does not.
 2. **Check your phone's codec.** iPhone uses AAC; Android can use LDAC, aptX or Hi-Res where supported.
@@ -245,14 +217,15 @@ Bluetooth earbuds have few regional restrictions, but you should account for Blu
 
 Earbud-only time is how long one charge lasts, while case-included time adds the recharges from the case. A 34-hour or 50-hour figure is usually with the case, so use the earbud-only figure on the listing when estimating a day's use.
 
-## Related guides
+**Related reading**
 
 - [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — a narrower three-model comparison.
 - [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
 - [Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — an explainer on ANC and codecs.
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — what the next tier above ₩50,000 looks like.
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — check the codec your phone supports.
-## Final Verdict
+
+## Wireless earbuds under ₩50,000 in December 2026: verdict on five models
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

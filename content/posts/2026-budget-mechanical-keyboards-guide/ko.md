@@ -66,7 +66,7 @@ coverImageAltKo: 책상 위의 기계식 키보드
 
 판매 제목에는 배열(풀배열·텐키리스)과 핫스왑 여부가 적혀 있지 않습니다. 유선 모델이므로 케이블이 책상 위에 남고, 핫스왑이 아니라면 스위치를 나중에 바꿔 끼우기 어렵습니다. 2만 원대에 브랜드 보증과 적축을 먼저 경험해 보는 용도로 적합하며, 배열과 키캡 재질은 판매 페이지에서 확인하세요.
 
-**장점:** 23,900원에 적축 기계식과 로켓배송을 챙긴 최저가 입문 모델입니다.
+**장점:** 23,900원에 적축 기계식과 로켓배송을 챙긴 가장 저렴한 입문 모델입니다.
 
 **한계:** 유선이고, 제목에 배열·핫스왑 표기가 없어 판매 페이지 확인이 필요합니다.
 
@@ -92,8 +92,6 @@ coverImageAltKo: 책상 위의 기계식 키보드
 
 ### 3. AULA LEOBOG 독거미 한글 펀키스 유선 기계식 키보드 — 42,800원
 
-![AULA LEOBOG 독거미 한글 기계식 키보드 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/SnR79FvFELTYT52bSu6DoxOxXNzT4IxZILNQrG-a_4mmE-sNftuL0y7vH9KKidKh0hclxeeZVUpSuo-r4sNUjbbi1NObXYTbm7Sx3KuO-WSuVNtWpfkWgmm9BQ16VbFNV6ChUVVkd96ISSips6PM2IL5NiwyBWE3qICnL2byctlHRnZ_hN6_pCR7nu6Ybl_yyQKYREkXY6eMQKN6xi_B4NneB4WOccih55adpY4wDYYHGjcI53tE6xcmpP4KTmyec88Coxy1zPuURqsV8BqcqS6wsn8miE1wKdNAtL1GvpvPrK7nrDBzO2AqlUgUF0NJjKW8mFj8ldHXcBjgAGgOT2VA2rWyYO12i_73TT8Q1nCqML3N7gnlspZOpo2_BUDz9Q4CtjBA_7Q4uVnpfnjbIeJbfwvbAmzd33yRKSdP1F1VpMDp7p30FTXkCd26jdQOpPEkWke_bUI9WNWRCvw5BdH2ya-dIitsNLEgqN6t_u03qGdJom9olauVWXYpoqk-Hye-jtcCIhfTJ8Nq9jWcbUR5H_LGbLhx9Fpu-gRedDalmSVe)
-
 판매 제목에 AULA LEOBOG 독거미, 한글 펀키스, 유선 기계식이라고 적힌 모델입니다. 조회 가격은 42,800원이고 로켓배송 표시가 있습니다. 한글 각인이 들어간 키캡과 게이밍·타이핑 양쪽에서 알려진 독거미 라인업으로, 첫 기계식에서 키감을 한 단계 올리고 싶을 때 보는 4만 원대 모델입니다.
 
 제목에는 스위치 타입과 배열, 핫스왑 여부가 적혀 있지 않으므로 주문 전 판매 페이지에서 확인이 필요합니다. 유선 모델이고, 같은 가격대에 무선을 원하면 아래 마케닉 KG75나 알리 AULA F75가 대안이 됩니다. 키캡 재질과 윤활 여부도 판매 페이지에서 확인하세요.
@@ -104,11 +102,7 @@ coverImageAltKo: 책상 위의 기계식 키보드
 
 **추천 시나리오:** 한글 키캡과 게이밍·타이핑 겸용 키감을 4만 원대에 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDureds5xQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 AULA 독거미 현재 가격 보기 →</strong></a></p>
-
 ### 4. 마케닉 KG75 RGB 무선 게이밍 기계식 키보드 (75배열, 1000mAh) — 69,000원
-
-![마케닉 KG75 RGB 무선 기계식 키보드 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/7TF0yupPboB1zb2Z7Z5QJwMLhnKk-qGqltxCCodDAJJSWWUf3nvPEv7EGuAB-ahwyLp-T7aGDDCsJfE77SiO94cMPVNuqYOq2PJLJBqJGBOndrzxvbS8OX016YxO8TdrR7UPoWOjvMi6idQuoUkXcF1jk-HqwyS3QdEpsulaW4nSSI08Qgsz3padFpwtwphwylOQQG3X9MotsgldUFZjpvtBcXxCVB0AqCKYkTuoKDuv2YqAAiUfTUJCVc18IHY4KnxFr1HwAcR82KBL-2cMn7j8jEqiFW0mSA0Wa34mLNnjFCl5unXkH0tK8FcAlp5i6KitiEc9ZZH5WpsuiJLpF66h4q3qVmXAUH1OKPjaHQQ0Gea6SguC4yra1_G7HbsjhPEIOEd0-rvw-gtls39ZnSGp2qdQ1xVC5f9kN3ulFSmiba68QztVrh2wdknkI1ezQBWJChvY6rwcEMfiB2GQfDzp6Y7A4PdmkxKtkPpppWnKm5JWGvZuoJDA-1Shni-6SjV9F32lHQWUd8G0PL6g1N4_I9Yas_c=)
 
 판매 제목에 KG75, RGB, 무선, 게이밍, 기계식, 75배열, 1000mAh, 은축, 리니어축이라고 적힌 모델입니다. 조회 가격은 69,000원이고 로켓배송 표시가 있습니다. 75% 배열에 1000mAh 배터리를 넣은 무선 모델로, 숫자패드는 포기하되 기능키 줄과 방향키는 남기고 싶은 책상에 잘 맞습니다. 은축 계열 리니어 스위치라고 명시돼 있습니다.
 
@@ -120,13 +114,9 @@ coverImageAltKo: 책상 위의 기계식 키보드
 
 **추천 시나리오:** 숫자패드 없이 공간을 아끼면서 기능키는 남기고 싶은 게이머·재택 사용자.
 
-<p><a href="https://link.coupang.com/a/jDureit1A4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 마케닉 KG75 현재 가격 보기 →</strong></a></p>
-
 ### 5. 워미어 Womier M87 Pro 무선 핫스왑 80% 기계식 키보드 — 117,630원
 
-![워미어 Womier M87 Pro 무선 핫스왑 기계식 키보드 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/rZ8aVm-2wBXDDt55rdM6D2h6_I5xwG0-G0Krb4OG8U0--fqXUiMnA6gPzwMlatgxymUDPHL53OXJfajT4zr-QGtTIuzSH_eFk_w_6G-lHYlWAdijLO_h_9dG-KJCSzbJB6hvvONdYWLG6vjrKSHBgc51j22hK-VFgadb9RWWPmp9eCjZ4H7SeFoa2FN-w7gSNnRTBZ6F4IFZh1iwOls3c4Ts_MbLV5y4KxLkxE10Hu2WPp9LTZC9ywXXc82oxGKd6781EhR5LbS36_6jQMk7PtQJAFzq4WXtVdZO3R95KPPUzhYDZepTBQBw0IF-BNy4lHSZ8-XWeTmCpDR9UjyRrBoUURsNfrCV9fRKBlb6DC0sOveLOwLe8Gi1uHUJca1T5RJfdZi7ndRi-bGPmG1b7xZAszWapMdv6VWlQnw2t75DY8UOus-J5TwxVpqVbQiusEcvVI7rhuehK291tSIIrUoKR_omLosWuVylg4EAYGw32FZS7TeagusDG0emM4inwyyNwwfMoETJUvZmk2JEmFJuSWp4nPc=)
-
-판매 제목에 Womier M87 Pro, 무선, 핫스왑, RGB, 기계식, POM 리니어축, 80% 배열, 그레이, 모델명 M87Pro-FGHDP라고 적힌 모델입니다. 조회 가격은 117,630원이고 무료배송 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 비싸지만, 핫스왑과 POM 소재 리니어축, 80% 배열, RGB를 모두 명시한 커스텀 지향 모델입니다.
+판매 제목에 Womier M87 Pro, 무선, 핫스왑, RGB, 기계식, POM 리니어축, 80% 배열, 그레이, 모델명 M87Pro-FGHDP라고 적힌 모델입니다. 조회 가격은 117,630원이고 배송 조건 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 비싸지만, 핫스왑과 POM 소재 리니어축, 80% 배열, RGB를 모두 명시한 커스텀 지향 모델입니다.
 
 POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지만, 소리는 윤활 상태와 키캡·보강판 구조에 따라 달라집니다. 이 가격대는 입문보다는 두 번째 키보드에 가깝습니다. 판매 페이지에서 케이스 재질·가스켓 구조·배터리 용량·2.4G 동글 포함 여부를 확인하고, 알리 AJAZZ·AULA 모델과 비교해도 좋습니다.
 
@@ -136,13 +126,9 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 **추천 시나리오:** 스위치와 키캡을 갈아 끼우며 키보드를 취미로 다뤄 볼 계획인 경우.
 
-<p><a href="https://link.coupang.com/a/jDureoO2Kq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 워미어 M87 Pro 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 기계식 키보드 4종 (2026년 12월 20일 조회)
 
 ### 1. AJAZZ NK61 60% 유선 핫스왑 — $13.95
-
-![AJAZZ NK61 60% 핫스왑 유선 기계식 키보드 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S7894a690b89949a787f04433bd1cbf0aE.png)
 
 판매 제목에 AJAZZ NK61, 유선, 61키, 전키 핫스왑, RGB 조명, QWERTY 배열이라고 적힌 리스팅입니다. 최근 주문 수 6,136건, 표시 정가 $29.06에서 52% 할인된 $13.95로 조회됐습니다. 2만 원 안팎으로 60% 배열과 핫스왑을 함께 경험할 수 있는 초저가 입문 모델입니다.
 
@@ -154,11 +140,7 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 **추천 시나리오:** 책상 폭이 좁고, 핫스왑을 가장 낮은 가격에 시작해 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3Rg4fLB" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 AJAZZ NK61 현재 가격 보기 →</strong></a></p>
-
 ### 2. AJAZZ AK820 75% 기계식 키보드 (노브 포함) — $21.44
-
-![AJAZZ AK820 75% 기계식 키보드 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sf86ef7db4aca4fcdb6c32c0c1883f1f1g.jpg)
 
 판매 제목에 AJAZZ AK820·AK820Pro, 75% 배열, 노브(knob) 포함, 게이밍·사무·타이핑용이라고 적힌 리스팅입니다. 최근 주문 수 9,077건, 표시 정가 $44.67에서 52% 할인된 $21.44로 조회됐습니다. 75% 배열에 노브를 단 구성으로, 60%보다 기능키·방향키가 남아 있어 첫 75% 배열 입문에 무난합니다.
 
@@ -170,11 +152,7 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 **추천 시나리오:** 60%보다는 기능키가 있고, 노브로 볼륨을 조절하고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4p8ocdB" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 AJAZZ AK820 현재 가격 보기 →</strong></a></p>
-
 ### 3. AULA F75 75% 무선 핫스왑 (윤활 스위치) — $42.11
-
-![AULA F75 75% 무선 핫스왑 기계식 키보드 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S66b457db979e449daecd6b86df0524dai.png)
 
 판매 제목에 AULA F75, 75%, 무선, 핫스왑, 미리 윤활한 Reaper 스위치, RGB 백라이트, 게이밍이라고 적힌 리스팅입니다. 최근 주문 수 4,335건, 표시 정가 $84.21에서 50% 할인된 $42.11로 조회됐습니다. 핫스왑·무선·윤활 스위치를 모두 명시한 75% 모델이라 쿠팡의 마케닉 KG75(69,000원)와 직접 비교해 볼 수 있습니다.
 
@@ -186,11 +164,7 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 **추천 시나리오:** 쿠팡 무선 75% 모델과 가격을 비교하면서 윤활 스위치를 써 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3e3iOVR" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 AULA F75 현재 가격 보기 →</strong></a></p>
-
 ### 4. Outemu Silent Peach V3 윤활 스위치 — $2.56
-
-![Outemu Silent Peach V3 윤활 스위치 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa3bc85400b0b4aee9341c5bcd95795a2P.jpg)
 
 판매 제목에 Outemu Silent Peach V3, 윤활된 스위치, 리니어·택타일, 5핀 핫스왑, PA66·POM 소재라고 적힌 리스팅입니다. 최근 주문 수 4,835건, 표시 가격 $2.56(할인율 1%)으로 조회됐습니다. 키보드가 아니라 스위치 자체를 파는 리스팅으로, 핫스왑 키보드의 스위치를 조용한 저소음 축으로 바꿀 때 쓰는 부품입니다.
 
@@ -202,9 +176,7 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 **추천 시나리오:** 핫스왑 키보드를 쓰면서 스위치를 조용한 것으로 바꿔 보고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2IGf3az" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Outemu 스위치 현재 가격 보기 →</strong></a></p>
-
-## 용도별로 다시 맞춰 보는 선택
+## 입문·무선·커스텀, 용도별 기계식 키보드 선택
 
 **가장 저렴한 입문:** 한성 GK204 적축(23,900원). 2만 원대 초반에 적축 기계식을 경험합니다. 60%로 작게 쓰고 싶으면 AJAZZ NK61($13.95)이 더 저렴합니다.
 
@@ -214,7 +186,7 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 **핫스왑·커스텀:** 워미어 M87 Pro(117,630원). POM 리니어축과 80% 배열을 갖췄습니다. 스위치 교체용으로 Outemu Silent Peach V3($2.56)를 함께 보세요.
 
-## 구매 전 체크리스트
+## 첫 기계식 키보드, 결제 전에 확인할 다섯 가지
 
 1. **핫스왑 소켓 규격을 확인한다.** 3핀·5핀 호환 여부를 보고, 5핀만 받는 키보드에 3핀 스위치를 끼우면 흔들릴 수 있습니다.
 2. **스위치 타입을 정한다.** 적축(리니어)은 무난, 갈축(택타일)은 타이핑 재미, 청축(클릭)은 소음이 큽니다.
@@ -244,14 +216,15 @@ POM 소재 축은 마찰이 적어 부드럽다는 평이 많은 축 소재지�
 
 키보드는 지역 제한이 거의 없지만, 영문 배열 각인과 해외 AS 부재를 감안해야 합니다. 스위치는 5핀·3핀 호환 여부와 주문 수량을 확인해야 합니다. 주문 수가 많고 판매 페이지에 스위치·연결 방식이 구체적으로 적힌 리스팅을 고르고, 배송 기간을 넉넉히 잡으세요.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 커스텀 키보드 상위 가격대를 리뷰한 글입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 키보드와 함께 책상 셋업을 맞출 때 참고하세요.
 - [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — 키보드를 연결할 노트북 선택 기준입니다.
 - [여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지](/ko/blog/2026-summer-budget-tablets-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 갤럭시탭 A9·A9+, 레노버 Tab 10.1, 뮤패드 K11과 알리 태블릿을 가격·저장공간·용도별로…
 - [웹캠 7가지 체크: 해상도·오토포커스·마이크·저조도·거치대까지](/ko/blog/2026-webcams-checklist) — 재택 책상 주변기기를 함께 볼 때 참고하세요.
-## 최종 평가
+
+## 2026년 12월 기준, 기계식 키보드 다섯 모델 최종 판단
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

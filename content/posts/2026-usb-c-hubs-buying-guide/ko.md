@@ -49,7 +49,7 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 | 용도 | 쿠팡 추천 (가격) | 알리익스프레스 대안 (가격) | 먼저 볼 것 |
 | --- | --- | --- | --- |
-| 최저가·간단 확장 | 홈플래닛 7포트 HUB7C-L (11,990원) | HTMCK 5in1 4K HDMI PD100W ($4.47) | USB 3.0(5Gbps)와 4K 주사율 |
+| 저렴한 간단 확장 | 홈플래닛 7포트 HUB7C-L (11,990원) | HTMCK 5in1 4K HDMI PD100W ($4.47) | USB 3.0(5Gbps)와 4K 주사율 |
 | 10Gbps·8in1 입문 | 베이직기어 버티컬 8in1 10Gbps (32,300원) | USB C 8in1 HDMI·RJ45·SD ($2.90) | 10Gbps와 PD 전력 |
 | 6포트·PD100W·4K60 | UGREEN Uno 6포트 10Gbps 4K60 PD100W (35,900원) | 8 in 2 USB+C 허브 ($5.13) | HDMI 4K60와 PD100W |
 | 트리플 모니터·4K120 | UGREEN Revodok 12포트 4K120 10Gbps (77,900원) | UGREEN 12in1 2HDMI 4K120 ($23.22) | 4K120·2HDMI와 기가비트 |
@@ -59,21 +59,15 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 ### 1. 홈플래닛 7포트 USB3.0 멀티허브 DeX 지원 4K 미러링 HUB7C-L — 11,990원
 
-![홈플래닛 7포트 USB3.0 멀티허브 HUB7C-L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/CtKLhpFzt7Aj9BDXCj0mp_C9sSHlBpbNP8Q3gz69eDzw0fmrRepUJI2HnKjQe8op2bmmPpev9uOmb_ZeYR4jlU1k9glLe5LUli21eJN7SPFVuPgc4j-mIhAQFmXAbHOiAjdqyGZbz2gOpoAXDv5OySStubjNHBpR_Jmcmv3gCJ3sqQGt-2iztS_8gF_bIgLLSPM5q7Bggs1AA3jc-DFKlZy4jxSPkDcjzPDBeiz9Lg7txlhcpGBKAtNYF5i9-H5adpJp5RRDL7HB4bF_ISg_mML2DIbVbXI2IQ8sXWXwcUrp5cSp4IQhPPD2nRPeSoq_d7UezVHy9rq8H7McXuIZquxGgYjfWtKGKg4YM5NJsAXyJvgNT63sZfrzwSBreyhxaBmBtOAZ3K3c31fqnF-HTHgCOgjJJS341b8mnOl5LAI5MTAM1FiSvoBCxz0wmfGs2OwHVlYHWvGcVzduZZ5B4a_nUhJoLIn0vcEwlCZDWSPLF5YBB2sKeViEaD-CtvRJGomE67GLWtpOhraVem7njw8=)
+판매 제목에 홈플래닛, 7포트, USB 3.0 멀티허브, DeX 지원, 4K 미러링, 모델명 HUB7C-L이라고 적힌 가장 저렴한 허브입니다. 조회 가격은 11,990원이고 로켓배송 표시가 있습니다. 삼성 갤럭시 스마트폰의 DeX 데스크톱 모드와 4K 미러링을 지원한다고 적혀 있어, 스마트폰·노트북의 포트를 저렴하게 늘리기 좋습니다. 다만 USB 3.0(5Gbps) 기준이고 제목에 4K 주사율·PD 충전 전력 표기는 없으므로, 4K 60Hz나 100W 노트북 충전을 기대하면 별도의 상위 모델이 맞습니다.
 
-판매 제목에 홈플래닛, 7포트, USB 3.0 멀티허브, DeX 지원, 4K 미러링, 모델명 HUB7C-L이라고 적힌 최저가 허브입니다. 조회 가격은 11,990원이고 로켓배송 표시가 있습니다. 삼성 갤럭시 스마트폰의 DeX 데스크톱 모드와 4K 미러링을 지원한다고 적혀 있어, 스마트폰·노트북의 포트를 저렴하게 늘리기 좋습니다. 다만 USB 3.0(5Gbps) 기준이고 제목에 4K 주사율·PD 충전 전력 표기는 없으므로, 4K 60Hz나 100W 노트북 충전을 기대하면 별도의 상위 모델이 맞습니다.
-
-**장점:** 12,000원 안쪽에 7포트와 DeX·4K 미러링을 챙긴 최저가 확장 허브입니다.
+**장점:** 12,000원 안쪽에 7포트와 DeX·4K 미러링을 챙긴 가장 저렴한 확장 허브입니다.
 
 **한계:** USB 3.0(5Gbps) 기준이고 4K 주사율·PD 전력은 제목에 없어 확인이 필요합니다.
 
 **추천 시나리오:** 예산이 1만 원대로, 스마트폰 DeX나 USB 메모리·마우스 연결만 필요한 경우.
 
-<p><a href="https://link.coupang.com/a/jDvAcMRLpc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈플래닛 HUB7C-L 현재 가격 보기 →</strong></a></p>
-
 ### 2. 베이직기어 버티컬 8in1 C타입 10Gbps USB 멀티허브 — 32,300원
-
-![베이직기어 버티컬 8in1 C타입 10Gbps 멀티허브 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/iOKSswP9McawWVR4iN4DJ06-yBfDipQ-tLLnwu7Zt162PaJ30uqtrh_AXHGeZePeDEU6VavR_ltFYxZMWbff5TM_q2i7sWqBmOlqZKD0Lu4wHgf1NzqAL_kk57zNC1JaVdbgBaerOxaSuEND_Ds6s4rHrFCZaaCGohak5XDzavarJc20XHCeYguwWaIn0Nyju8C2qrWr5jcLhOOAuPA5Tjro9pNxLvf_uF-VtlXq5YZMMEKBWXSUPzVlNObh4f4S8iRSeftT_uZr6BiMHYLDAyG8FbiZAUZcW19PIuL9wKjshJboIxdxTu8zm_14UqOoR6Wi3kTDuRKy0cP0fI1XmQNtKY8Aq35JEUS4qcmrwAJtuj3VCa68I9C0__xOhLczKbj2RdX_JvlRGtLF6A6tnmqod4HKQWks6XmBetPstrDac4EFhoak8GwEwrlgDxktExW429hkVH8QIfI6760yhFLoN4gq8YdblZuv9CRNzKWQOqM3qCfa2aatdHus_fMCzmQxZulRl_TdoN5G63qsQdfe5Okd_44=)
 
 판매 제목에 베이직기어, 버티컬, 8in1, C타입, 10Gbps USB 멀티허브, 실버그레이라고 적힌 모델입니다. 조회 가격은 32,300원이고 로켓배송 표시가 있습니다. 10Gbps(USB 3.2 Gen 2)를 표기한 8in1 허브를 3만 원대 초반에 구매하는 것이 장점이며, 세로형(버티컬) 구조로 책상 위 차지하는 면적이 작습니다. 각 포트 구성(HDMI·PD·이더넷·리더기)과 PD 전력은 제목에 다 적혀 있지 않으므로 판매 페이지에서 확인하세요.
 
@@ -82,8 +76,6 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 **한계:** HDMI 해상도·PD 전력·이더넷 유무 표기가 제목에 없어 판매 페이지 확인이 필요합니다.
 
 **추천 시나리오:** 책상 공간을 아끼면서 10Gbps 외장 SSD를 노트북에 연결하려는 경우.
-
-<p><a href="https://link.coupang.com/a/jDvAcRelwW" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 베이직기어 8in1 허브 현재 가격 보기 →</strong></a></p>
 
 ### 3. UGREEN 유그린 Uno 6포트 USB 3.2 C타입 멀티 허브 (10Gbps, HDMI2.0 4K60Hz, PD100W) — 35,900원
 
@@ -115,8 +107,6 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 ### 5. 벨킨 connect 유니버셜 USB C 8in1 (2.5Gbps 이더넷, 10Gbps, 4K 60Hz HDMI, 100W PD) INC024fqBK — 79,900원
 
-![벨킨 connect 유니버셜 USB C 8in1 허브 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/YAUwYRi7BN61h5-HYLaLtBUb3SuPP4DIgTkUJmUkuSvcZPgfaFmxVYq--aUSNo_zo9AGh8s0eXeGgid4-NHEpaf5JBqhHx9NM1Ve02qzI-Wwd9x9samMvefvQQLEP1VA3-xjkH4gJZvMSNmQjaizC5BtDh-cH5VXdprVIzU0YZnaoep27KzS_eAloejiPrDMsl8mK5tkwsb5in1gGeTmbwWgPGLgds4sskmZuv18-kpmoFfksUcgSAmzUbOFSBtXpy49-dh0GxxMAhIeQkkk3l6jYyrFqC2kiBf428D7t8tlGKshef0REPzgQj1iMd4_PcxwzNpeeaAK8pp2zzFxaSA0cN7U1XhggXhBT2whbsFF7WlOJwN4o7GsjBqRXy0a9nG_EpK34a0DvNnyPJfz1-0V0ZwCl4lImQjD_Vz430EHQynOEz-TFe17qXiiurdKEeXl_dlOMMvWhYulfRdD1_-d3grMHBcGpWeFpE8MWODQWxD2hBnr38JsvBU0msYpvDXT78mZuAq0)
-
 판매 제목에 벨킨 connect, 유니버셜 USB C 8in1, 2.5Gbps 이더넷, 10Gbps, 4K 60Hz HDMI, 100W PD, 모델명 INC024fqBK라고 적힌 모델입니다. 조회 가격은 79,900원이고 로켓배송 표시가 있습니다. 이 글의 다섯 모델 중 **2.5Gbps 이더넷**을 표기한 유일한 모델로, 기가비트를 넘는 유선 네트워크(2.5G 공유기·NAS)를 쓴다면 의미가 있습니다. 일반 가정·기숙사 와이파이 환경이라면 1Gbps 이더넷만으로도 충분하므로, 가격 차이를 따져 고르세요.
 
 **장점:** 8in1에 10Gbps·4K60Hz·100W PD와 2.5Gbps 이더넷을 함께 표기한 벨킨 허브입니다.
@@ -125,13 +115,9 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 **추천 시나리오:** NAS·2.5G 유선 네트워크를 쓰는 집이나, 브랜드 허브의 안정성을 우선하는 사무실.
 
-<p><a href="https://link.coupang.com/a/jDvAc6yGyq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 벨킨 connect 8in1 허브 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 USB-C 허브 4종 (2026년 12월 20일 조회)
 
 ### 1. USB C Hub 8in1 (4K HDMI, RJ45, SD/TF, PD) — $2.90
-
-![USB C Hub 8in1 4K HDMI RJ45 SD/TF (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5814bf47628f403ba4bc9fec9009426ar.png)
 
 판매 제목에 USB C Hub 8in1(7in2·7in1), Type-C 3.1 to 4K HDMI 어댑터, RJ45, SD/TF 카드 리더기, PD 고속 충전이라고 적힌 리스팅입니다. 최근 주문 수 26,177건, 표시 정가 $3.14에서 7% 할인된 $2.90으로 조회됐습니다. 이 글에서 가장 주문 수가 많은 리스팅으로, HDMI·유선랜·카드 리더기·PD를 한 번에 표기했습니다. 다만 $2.90 가격대의 허브는 4K 주사율(30Hz 가능)·PD 전달 전력·발열이 제한적일 수 있으므로, 노트북 충전용으로 메인에 쓰기보다 서브로 쓰는 것이 안전합니다.
 
@@ -141,11 +127,7 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 **추천 시나리오:** USB 메모리·마우스·모니터를 저렴하게 연결하는 서브 허브가 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3cKZiMd" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 USB C 8in1 허브 현재 가격 보기 →</strong></a></p>
-
 ### 2. 8 in 2 USB + Type-C 허브 도킹 스테이션 (3.5mm 오디오 잭, SD 리더기) — $5.13
-
-![8 in 2 USB + Type-C 허브 도킹 스테이션 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/See1847f1343c4b27afb678e3b2fd6664A.jpg)
 
 판매 제목에 8 in 2 USB+Type-C 허브 도킹 스테이션, 3.5mm 오디오 잭, 마이크로 SD 카드 리더기, 노트북·태블릿·폰용이라고 적힌 리스팅입니다. 최근 주문 수 19,405건, 표시 정가 $5.15에서 1% 할인된 $5.13으로 조회됐습니다. USB-A 포트를 여러 개 제공하면서 3.5mm 이어폰 잭과 카드 리더기를 더한 형태로, 이어폰 잭이 없는 최신 노트북·태블릿에 유용합니다.
 
@@ -155,11 +137,7 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 **추천 시나리오:** 이어폰 잭과 USB-A 포트가 함께 그리운 노트북·태블릿 사용자.
 
-<p><a href="https://s.click.aliexpress.com/e/_c34dAAjx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 8 in 2 허브 현재 가격 보기 →</strong></a></p>
-
 ### 3. HTMCK 5 in 1 USB-C 허브 (4K HDMI, PD 100W) — $4.47
-
-![HTMCK 5 in 1 USB-C 허브 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S924309901c6846ceac5f99bdf267300eS.png)
 
 판매 제목에 HTMCK, 5 in 1 USB-C 허브, 4K HDMI, PD 100W, 멀티포트 도킹 스테이션, 노트북·폰·게임 콘솔이라고 적힌 리스팅입니다. 최근 주문 수 6,617건, 표시 정가 $9.32에서 52% 할인된 $4.47로 조회됐습니다. HDMI와 PD 100W를 포함한 5포트 구성으로, 모니터 하나와 충전기를 꽂는 최소 구성으로 적합합니다. HDMI 4K 주사율(30Hz·60Hz)과 USB 포트 속도는 판매 페이지에서 확인하세요.
 
@@ -169,11 +147,7 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 **추천 시나리오:** 노트북에 모니터 1대와 충전기만 꽂는 최소 구성이 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2x1TPbP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HTMCK 5in1 허브 현재 가격 보기 →</strong></a></p>
-
 ### 4. UGREEN 12-in-1 USB HUB (2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W) — $23.22
-
-![UGREEN 12-in-1 USB HUB (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S60c3dbe0d1e443cfa7fd4d74d6b049cdd.jpg)
 
 판매 제목에 UGREEN 12-in-1 USB HUB, Type-C to 2HDMI 4K120Hz, DP, USB3.2 10Gbps, SD/TF, RJ45, PD100W, 윈도우·델·HP 노트북용이라고 적힌 리스팅입니다. 최근 주문 수 4,371건, 표시 정가 $25.99에서 10% 할인된 $23.22로 조회됐습니다. 쿠팡의 UGREEN Revodok 12포트(77,900원)와 비슷한 12in1·2HDMI·4K120·10Gbps·RJ45·PD100W 구성을 약 $23에 표기한 리스팅으로, 가격 차이가 큰 편입니다. 다만 4K120·2HDMI 출력은 노트북의 USB-C·썬더볼트 출력 지원에 따라 달라지므로, 노트북 사양을 먼저 확인하세요.
 
@@ -183,9 +157,7 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 **추천 시나리오:** 모니터 2대와 유선랜·SD 카드를 연결하는 도킹 스테이션을 알리 가격으로 구하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c41xjKRF" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN 12in1 허브 현재 가격 보기 →</strong></a></p>
-
-## 용도별로 다시 맞춰 보는 선택
+## 1만 원대 확장부터 2.5G 유선까지, USB-C 허브 용도별 선택
 
 **1만 원대 최소 확장:** 홈플래닛 HUB7C-L(11,990원). DeX·4K 미러링·7포트를 저렴하게 쓰지만, USB 3.0(5Gbps) 기준이고 PD 전력 표기가 없습니다.
 
@@ -199,7 +171,7 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 **알리 저가 대안:** HTMCK 5in1($4.47)는 HDMI·PD 100W 최소 구성, USB C 8in1($2.90)은 RJ45·SD까지 포함한 서브 허브, UGREEN 12in1($23.22)은 2HDMI·4K120 도킹형입니다.
 
-## 구매 전 체크리스트
+## USB-C 허브, 결제 전에 확인할 다섯 가지
 
 1. **노트북 USB-C가 DisplayPort 출력을 지원하는지 확인한다.** 일부 저가 노트북 USB-C는 충전·데이터만 지원하고 화면 출력은 안 됩니다. 노트북 사양표에 DP Alt Mode·썬더볼트 표기가 있는지 봅니다.
 2. **PD 통과 전력을 확인한다.** 허브 표기 "PD 100W"는 입력 기준일 수 있어, 노트북에 실제 전달되는 전력은 허브 소비분을 뺀 값입니다. 65W 노트북이면 PD 100W급 허브를 권합니다.
@@ -229,14 +201,15 @@ publishedAt: '2026-07-06T02:59:37.169Z'
 
 공유기와 인터넷 회선이 2.5Gbps를 지원하고 NAS·대용량 파일 전송을 자주 한다면 의미가 있습니다. 일반 가정·기숙사 와이파이나 1Gbps 유선 회선이라면 기가비트 이더넷만으로 충분하므로, 벨킨 8in1(79,900원)보다 UGREEN Revodok 12포트(77,900원)나 베이직기어 8in1(32,300원)이 더 경제적일 수 있습니다.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [CalDigit TS4 썬더볼트 4 독, 살 가치가 있을까?](/ko/blog/2026-usb-c-hubs-caldigit-ts4-review) — 고급 썬더볼트 도킹 스테이션을 따로 리뷰한 글입니다.
 - [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — 허브를 연결할 노트북의 포트·스펙 기준입니다.
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide) — 허브로 연결할 모니터를 고르는 기준입니다.
 - [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — PD 충전기·케이블 선택 기준입니다.
 - [휴대용 SSD, USB 속도 등급·TBW·백업 루틴을 실제 전송 속도로 읽기](/ko/blog/2026-portable-ssd-explainer) — 10Gbps 허브와 함께 쓸 외장 SSD 이야기입니다.
-## 최종 평가
+
+## 2026년 12월, USB-C 허브 다섯 모델 최종 판단
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

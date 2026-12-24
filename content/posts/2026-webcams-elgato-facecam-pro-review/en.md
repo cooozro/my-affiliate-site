@@ -48,7 +48,7 @@ The successor is the Elgato Facecam 4K, launched on 29 July 2025 at $199.99. It 
 
 Two details in older write-ups need correcting before we go further. First, the Facecam Pro is not fixed-focus. Elgato's official specification is "Variable Focus, Auto Focus," with a 10 cm to infinity range. It is the successor, the Facecam 4K, that switched to a fixed-focus lens. Second, the Facecam Pro does not record HDR video. On Elgato's own Facecam 4K versus Facecam Pro table, HDR video is "Yes (up to 4K30)" for the Facecam 4K and "No" for the Facecam Pro. This review weighs Elgato's official specs, December 2026 pricing and independent reviews against one question: is a discontinued webcam still worth buying?
 
-## At-a-glance specs: Elgato Facecam Pro
+**At-a-glance specs: Elgato Facecam Pro**
 
 | Item | Elgato Facecam Pro |
 | --- | --- |
@@ -126,19 +126,11 @@ The prices below were read through the AliExpress Affiliate API on 20 December 2
 
 ### EMEET C60E 4K webcam with light — $49.49
 
-![EMEET C60E 4K webcam with light, 73° field of view and dual microphones — official AliExpress listing image from Stone's Store](https://ae-pic-a1.aliexpress-media.com/kf/Sd12161a4821f4bfaa3c237c411cdde93L.jpg)
-
 **EMEET C60E 4K Webcam with Light, 73° FOV, 8MP Autofocus Streaming Camera for PC, 1080P 60FPS Webcam 4K, Dual Mics** — Stone's Store · $49.49 (list $99.01, −50%) · 100.0% buyer rating · 44 orders · checked 20 December 2026. A more compact 4K webcam with a built-in fill light, 73° field of view, 8 MP autofocus and two microphones. Note that the seller is a third-party store rather than EMEET's official store, and the 44 orders are a small sample.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4cA0O4N" target="_blank" rel="sponsored nofollow noopener"><strong>Check the EMEET C60E 4K webcam on AliExpress →</strong></a></p>
 
 ### UGREEN CM930 4K webcam — $154.29
 
-![UGREEN CM930 4K AI live streaming camera with dual noise-cancelling microphones — official AliExpress listing image from We Gamer 3c Accessory Store](https://ae-pic-a1.aliexpress-media.com/kf/S26404124fded4170b82a6c8c049ed873M.jpg)
-
 **UGREEN CM930-75726 4K Webcam 30fps AI Auto Framing Autofocus Dual Noise Reduction Microphones for Video Calls** — We Gamer 3c Accessory Store · $154.29 (list $233.77, −33%) · no buyer rating yet · 0 orders · checked 20 December 2026. A 4K30 camera with AI auto-framing, autofocus and two noise-reducing microphones, positioned against the Logitech MX Brio. The listing has no order history or rating yet, so check the seller carefully before ordering.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4KUaLxX" target="_blank" rel="sponsored nofollow noopener"><strong>Check the UGREEN CM930 4K webcam on AliExpress →</strong></a></p>
 
 ### EMEET C950 1080p webcam — $18.49
 
@@ -211,14 +203,15 @@ Plug the camera directly into a USB 3.0 or faster port. Elgato says 4K60 needs U
 
 No. On Elgato's Facecam 4K versus Facecam Pro comparison table, HDR video is "Yes (up to 4K30)" for the Facecam 4K and "No" for the Facecam Pro. If you sit in front of a bright window, lower the exposure manually or reduce the background brightness with curtains or blinds. If HDR matters to you, look at the Facecam 4K, the Logitech Brio 4K (RightLight 3 with HDR) or the Insta360 Link 2, which support it.
 
-## Related guides
+**Related reading**
 
 - [Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared](/en/blog/2026-webcams-remote-work-head-to-head) — We compare the Logitech Brio 505, Razer Kiyo Pro Ultra, and Insta360 Link for remote work…
 - [Webcam Checklist: Native Resolution, Autofocus, Mic, Low Light, and Mount Fit](/en/blog/2026-webcams-checklist) — Seven checks for WFH webcams: native resolution, autofocus, mic quality, low light, field…
 - [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — We review the Keychron Q1 Pro in 2026: gasket mount, wireless, QMK/VIA support, and build…
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Five budget monitors compared by panel type, resolution, refresh rate, and ergonomics. Wo…
 - [First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First](/en/blog/2026-budget-mechanical-keyboards-guide) — Five entry mechanical keyboards compared by switch type, layout, hot-swap, and price. Sce…
-## Final Verdict
+
+## Elgato Facecam Pro in December 2026: should you buy a discontinued webcam?
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |

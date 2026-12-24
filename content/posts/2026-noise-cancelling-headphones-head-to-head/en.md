@@ -65,8 +65,6 @@ The listing title lists ANC and Bluetooth 5.3. At ₩93,900 it is the cheapest o
 
 ## 2. Sony WH-CH720N — ₩130,660
 
-![Sony WH-CH720N noise-cancelling Bluetooth headphones (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/qTEsGc2bKKr4MrMIqYoeoYcRUIOmhzBlV0K08wjmhr6-mu59EULKt6Sv9dupmJaFh7SGldTlIL8LfRSWEXGa9f3nY_VrXev99SMsHuTFWL7Wdp7f1MYKJkeLfLnE9RUaIwfIiVvLUiwF_Yz6GAtUfLalsZRzij-ZzcZJVBNc9ibyXPBBFEXyUddpdF2-WEw-tK-moXHbC5vs1HlBRYjav8Tp6cZcjr5m2T2nFBEDKCOw7zOSa6w9lo7EOj4RNe_geu97akNU9ReAi88C2hJDjgknEPS0jHOVuxJ3FDiq7xj6BksnNZWLJSeBGeQ2ohuAou-_vtSsOdUmQz-_M8wNFSz6bqONcWMX87wgetjW2jqfKZ4u4UQ3pw0JTMTjw8dV6aJajKjVe0DgH1jEOltjE7PbMCMo2u6s_MY9IDfy1qWwmnRO9beJNvD2Jwbla4ns1TVQgTvJzYTUDj3biQyg36D33btnWiysZqQxaUHWODVwIPxrGjWftkuYDzsfr32Z5ZPcLYE3nIQEjzNBN_tQY2Pd4U4=)
-
 The listing title reads lightweight noise-cancelling headphones, 50 hours, multi-terminal. At ₩130,660 it sits between budget and mid-tier ANC, with Sony branding and a 50-hour battery claim as its strengths. The 50-hour figure is a seller claim, but for a trip where you do not want to worry about charging, it is a practical choice.
 
 **Strengths:** Sony brand, 50-hour battery claim, wired multi-terminal support claim.
@@ -75,11 +73,7 @@ The listing title reads lightweight noise-cancelling headphones, 50 hours, multi
 
 **Recommended scenario:** Under ₩130,000 wanting Sony branding and long battery, with ANC as a helper rather than the main event.
 
-<p><a href="https://link.coupang.com/a/jDrgaTmnQW" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Sony WH-CH720N on Coupang →</strong></a></p>
-
 ## 3. JBL Tune 770NC — ₩248,110
-
-![JBL Tune 770NC noise-cancelling Bluetooth headphones (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/VfdCTCaDnoYiQjOfVWWSa37vheaGO0uPhhn-gCX5Kb96sUWaAu5qV0iRzS7d9o_oQIU_VypBJWjK_NP1vc6xUnepiVeTU6BaRjGfq6oaAhPncob1jFEDmLI77tebrGWrRCGEjP8HfklWjGE_tt8iPHt1iST8gwgFxwbXjojekpTlSX1aYmarTaax3A_0aTfDIsi6g0-cfXkO2XVVxjRpOovnfDg4FTr1WZwTE-Sx2FjiZYgtMfQmdop1rHpPRmgkAMV32Sqpo7KfmX_vuRTcxoz_EJdt_4lcQxAOaAPcDRRiK1entTJr-1Wyfre7JocxTekfzq9kKS9lXiITJA_HsT-eliNXmF1fKX3LV6DZ9ugN5Y7bZ3n_yJg6D87Oz_V9dX7pKwJsArXsqLY3-sYKW6WEsOrFZg9oJ7x4QqAMYd8run4AT0FmUt4ckKykiQe8-h72bqTl3SI-g_rqSlTYZn46kSUsrDIABiGC1ikWYGXZ9OVKmD0BCSwqH2Ypvg07TzxKb235ux9Y88gB78RHfWYKV63wBzXgoEcREYQJNcv4QoM=)
 
 JBL's mid-tier ANC headphone, the Tune 770NC. At ₩248,110 it costs over ₩100,000 more than the Sony WH-CH720N and over ₩120,000 less than the Sony WH-1000XM5. The listing title names noise cancelling and Bluetooth headphones. A pick for buyers wanting JBL tuning and branding while avoiding flagship pricing.
 
@@ -88,8 +82,6 @@ JBL's mid-tier ANC headphone, the Tune 770NC. At ₩248,110 it costs over ₩100
 **Limits:** Comparing ANC alone at this price, a discounted higher-tier model from another brand deserves a look; ₩240,000 is not cheap in absolute terms.
 
 **Recommended scenario:** Buyers who prefer JBL tuning and want mid-tier ANC in the ₩200,000s.
-
-<p><a href="https://link.coupang.com/a/jDrgeUYomq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the JBL Tune 770NC on Coupang →</strong></a></p>
 
 ## 4. Sony WH-1000XM5 — ₩375,690
 
@@ -111,27 +103,15 @@ All three listings were pulled through the AliExpress affiliate API with ratings
 
 ### 1. QCY H3 ANC wireless headphones (43dB, 60 hours) — $34.45
 
-![QCY H3 ANC wireless over-ear headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S93256dfd68ae43ee8d4d40f7ff2b76b5j.jpg)
-
 The QCY H3 carries a 98.3% rating and 3,462 orders. Its title lists 43dB ANC, hi-res audio, Bluetooth 5.4, and 60 hours of playback. Price was $34.45 against a listed $71.78. For under about ₩50,000, a 60-hour battery claim and Bluetooth 5.4 make it a strong-value secondary headphone for long trips. Domestic service is unavailable, and real ANC isolation may feel lower than the dB claim.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3EnATBP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the QCY H3 on AliExpress →</strong></a></p>
 
 ### 2. Baseus EH10 NC ANC wireless headphones (45dB adaptive hybrid) — $37.79
 
-![Baseus EH10 NC ANC wireless headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S01068676843e49518bb8b060fc4b9d7bg.jpg)
-
 The Baseus EH10 NC carries a 96.4% rating and 3,430 orders. Its title lists 45dB ANC and adaptive hybrid noise cancelling. Price was $37.79 against a listed $69.98. It makes the highest dB claim of the three — check reviews for perceived isolation, since it is a seller figure.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4nVtZiH" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Baseus EH10 NC on AliExpress →</strong></a></p>
 
 ### 3. Choice 43dB hybrid ANC LDAC headphones — $31.27
 
-![Choice 43dB hybrid ANC LDAC Bluetooth headphones (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/See426388b9854395a2156500ecf92640C.jpg)
-
 Choice wireless headphones rated 96.6% with 3,258 orders. The title lists 43dB hybrid ANC, hi-res audio, and LDAC. Price was $31.27 against a listed $87.47. Worth a look if you want an LDAC hi-res codec claim under about ₩50,000. LDAC only works on supporting devices and can reduce battery hours.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3wStb0v" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Choice ANC headphones on AliExpress →</strong></a></p>
 
 ## Scenario winners
 
@@ -142,7 +122,9 @@ Choice wireless headphones rated 96.6% with 3,258 orders. The title lists 43dB h
 | Long business trips where ANC is the main feature | Sony WH-1000XM5 (₩375,690) | Sony flagship ANC, 40-hour claim |
 | Secondary headphones in the ₩30,000–40,000 range | QCY H3 ($34.45) or Baseus EH10 NC ($37.79) | 43–45dB claims at a sub-₩50,000 price |
 
-## Pre-purchase checklist
+Treat the table as a map of price tiers rather than a scoreboard. The Soundcore Space Q45 is the entry point under ₩100,000, with a Bluetooth 5.3 claim and domestic delivery. The Sony WH-CH720N steps up to a 50-hour battery claim, multi-terminal wired support and Sony branding. The JBL Tune 770NC sits in the ₩240,000s, where it has to justify its price against discounted higher-tier models from other brands if ANC alone is the criterion. The Sony WH-1000XM5 costs more than ten times the AliExpress picks, so it is for travellers who treat ANC as the main feature on long flights. At the other end, the QCY H3, Baseus EH10 NC and Choice all claim 43–45dB ANC for $31–38, with ratings above 96% and more than 3,000 orders each — buy them as secondary headphones where ANC is a helper rather than the headline.
+
+**Pre-purchase checklist for long-trip ANC headphones**
 
 1. **Check your device's Bluetooth codecs.** Hi-res codecs such as LDAC work only on supporting devices, and ANC cuts battery hours.
 2. **Check fit and weight.** On long flights, weight and ear-pad pressure decide fatigue more than ANC spec.
@@ -168,14 +150,15 @@ It varies by model, but switching ANC on noticeably shortens battery life. Check
 
 Glasses arms can break the ear-pad seal, weakening ANC and adding pressure. Pick soft ear pads, try them in a store if possible, or look for glasses-wearer remarks in reviews.
 
-## Related guides
+**Related reading**
 
 - [Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — how ANC works and how codecs differ.
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — Coupang and AliExpress picks checked 20 December 2026: Sony WF-C700N, Galaxy Buds3 FE, So…
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio budgets alongside other appliances.
 - [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — in-ear ANC models compared on the same basis.
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — another audio choice for the road.
-## Final Verdict
+
+## Long-trip ANC headphones in December 2026: verdict
 
 | Model | Recommended situation | Review concern |
 | --- | --- | --- |
