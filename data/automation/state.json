@@ -1,5 +1,5 @@
 {
-  "topicIndex": 3,
+  "topicIndex": 2,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -23,7 +23,8 @@
     "television",
     "dishwashers",
     "air-fryers",
-    "washing-machines"
+    "washing-machines",
+    "refrigerators"
   ],
   "lastPublishAt": "2026-12-24T10:14:43.675Z",
   "nextPublishAt": "2026-12-24T22:39:00.000Z",
@@ -649,11 +650,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "garment-steamers",
-      "cluster": "laundry-care",
-      "at": "2026-12-21T04:12:19.389Z"
-    },
-    {
       "id": "portable-projectors",
       "cluster": "home-entertainment",
       "at": "2026-12-21T07:20:24.280Z"
@@ -812,6 +808,12 @@
       "id": "television",
       "cluster": "large-appliances",
       "at": "2026-12-24T10:14:43.689Z"
+    },
+    {
+      "id": "refrigerators",
+      "category": "large-appliances",
+      "taxonomyGroup": "대형가전/냉장고",
+      "at": "2026-12-24T10:18:57.775Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-24",
@@ -1208,6 +1210,17 @@
       "fallbackReason": null,
       "keyword": null,
       "at": "2026-12-24T09:15:44.576Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "washing-machines",
+      "toneVariant": "case-study",
+      "slug": "2026-washing-machines-model-deep-dive",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": null,
+      "at": "2026-12-24T10:18:57.698Z"
     }
   ],
   "modelPickHistory": [

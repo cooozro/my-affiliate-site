@@ -3380,6 +3380,23 @@
       "contentHash": "3e3b17889bd04a2ec86c3364164ac19b82082b3f924fba4894514cd978ef5c4b",
       "provider": "pexels",
       "registeredAt": "2026-12-24T09:15:12.787Z"
+    },
+    {
+      "slug": "2026-washing-machines-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T10:18:08.785Z"
+    },
+    {
+      "slug": "2026-washing-machines-model-deep-dive",
+      "url": "https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg",
+      "assetKey": "pexels:11276653",
+      "hash": "779beab26d1e8958a74a2b1df75aff77d41d63d43c087c25273ac86012554b4d",
+      "contentHash": "779beab26d1e8958a74a2b1df75aff77d41d63d43c087c25273ac86012554b4d",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T10:18:24.223Z"
     }
   ]
 }
