@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T02:00:26.566Z",
-  "generatedAtKst": "2026. 12. 23. 오전 11:00",
+  "generatedAt": "2026-12-24T02:19:28.035Z",
+  "generatedAtKst": "2026. 12. 24. 오전 11:19",
   "source": "ga4-live",
   "connected": true,
   "error": null,
@@ -11,16 +11,16 @@
     "month": "28daysAgo ~ today"
   },
   "totals": {
-    "views7d": 37,
+    "views7d": 38,
     "views28d": 138,
-    "activeUsers7d": 35,
-    "sessions7d": 37,
+    "activeUsers7d": 36,
+    "sessions7d": 38,
     "affiliateClicks7d": 0,
     "affiliateClicks28d": 0
   },
   "localeSplit": {
-    "enViews7d": 35,
-    "koViews7d": 1
+    "enViews7d": 34,
+    "koViews7d": 3
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -102,17 +102,6 @@
     },
     "2026-bluetooth-speakers-sony-xg500-review": {
       "slug": "2026-bluetooth-speakers-sony-xg500-review",
-      "views7d": 1,
-      "views28d": 1,
-      "viewsEn7d": 1,
-      "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    "2026-budget-fitness-trackers-checklist": {
-      "slug": "2026-budget-fitness-trackers-checklist",
       "views7d": 0,
       "views28d": 1,
       "viewsEn7d": 0,
@@ -122,14 +111,25 @@
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
+    "2026-budget-fitness-trackers-checklist": {
+      "slug": "2026-budget-fitness-trackers-checklist",
+      "views7d": 0,
+      "views28d": 0,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
     "2026-budget-fitness-trackers-head-to-head": {
       "slug": "2026-budget-fitness-trackers-head-to-head",
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 2,
-      "viewsEn7d": 1,
+      "viewsEn7d": 0,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -157,12 +157,12 @@
     },
     "2026-budget-monitors-buying-guide": {
       "slug": "2026-budget-monitors-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -191,7 +191,7 @@
     "2026-budget-power-banks-guide": {
       "slug": "2026-budget-power-banks-guide",
       "views7d": 0,
-      "views28d": 1,
+      "views28d": 0,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
@@ -212,12 +212,12 @@
     },
     "2026-budget-smartphones-scenario-guide": {
       "slug": "2026-budget-smartphones-scenario-guide",
-      "views7d": 0,
-      "views28d": 1,
-      "viewsEn7d": 0,
+      "views7d": 2,
+      "views28d": 3,
+      "viewsEn7d": 2,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -257,7 +257,7 @@
     "2026-budget-wireless-earbuds-top5": {
       "slug": "2026-budget-wireless-earbuds-top5",
       "views7d": 1,
-      "views28d": 8,
+      "views28d": 7,
       "viewsEn7d": 1,
       "viewsKo7d": 0,
       "activeUsers7d": 1,
@@ -333,12 +333,12 @@
     },
     "2026-compact-footprint-cross-category-scenario-guide": {
       "slug": "2026-compact-footprint-cross-category-scenario-guide",
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 1,
-      "viewsEn7d": 1,
+      "viewsEn7d": 0,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -531,12 +531,12 @@
     },
     "2026-gaming-consoles-buying-guide": {
       "slug": "2026-gaming-consoles-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -619,12 +619,12 @@
     },
     "2026-laptops-buying-guide": {
       "slug": "2026-laptops-buying-guide",
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 1,
-      "viewsEn7d": 1,
+      "viewsEn7d": 0,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -652,6 +652,17 @@
     },
     "2026-meta-solo-apartment-essentials-head-to-head": {
       "slug": "2026-meta-solo-apartment-essentials-head-to-head",
+      "views7d": 0,
+      "views28d": 0,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    "2026-meta-under-300-cross-category-head-to-head": {
+      "slug": "2026-meta-under-300-cross-category-head-to-head",
       "views7d": 0,
       "views28d": 0,
       "viewsEn7d": 0,
@@ -718,12 +729,12 @@
     },
     "2026-portable-ssd-samsung-t9-review": {
       "slug": "2026-portable-ssd-samsung-t9-review",
-      "views7d": 0,
-      "views28d": 1,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 2,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -815,6 +826,17 @@
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
+    "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224": {
+      "slug": "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224",
+      "views7d": 0,
+      "views28d": 0,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
     "2026-solo-apartment-home-essentials-checklist-guide": {
       "slug": "2026-solo-apartment-home-essentials-checklist-guide",
       "views7d": 0,
@@ -830,6 +852,17 @@
       "slug": "2026-solo-apartment-home-essentials-checklist-guide-20260723",
       "views7d": 0,
       "views28d": 2,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    "2026-solo-apartment-home-essentials-head-to-head-guide": {
+      "slug": "2026-solo-apartment-home-essentials-head-to-head-guide",
+      "views7d": 0,
+      "views28d": 0,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
@@ -872,23 +905,23 @@
     },
     "2026-summer-bluetooth-speakers-guide": {
       "slug": "2026-summer-bluetooth-speakers-guide",
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 5,
-      "viewsEn7d": 1,
+      "viewsEn7d": 0,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
     "2026-summer-budget-tablets-buying-guide": {
       "slug": "2026-summer-budget-tablets-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
+      "views7d": 1,
+      "views28d": 1,
       "viewsEn7d": 0,
-      "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "viewsKo7d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -929,17 +962,6 @@
       "slug": "2026-under-300-cross-category-buying-guide",
       "views7d": 0,
       "views28d": 2,
-      "viewsEn7d": 0,
-      "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    "2026-under-300-cross-category-head-to-head-guide-20261223": {
-      "slug": "2026-under-300-cross-category-head-to-head-guide-20261223",
-      "views7d": 0,
-      "views28d": 0,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
@@ -1082,7 +1104,7 @@
     "2026-wireless-earbuds-head-to-head": {
       "slug": "2026-wireless-earbuds-head-to-head",
       "views7d": 1,
-      "views28d": 3,
+      "views28d": 2,
       "viewsEn7d": 1,
       "viewsKo7d": 0,
       "activeUsers7d": 1,
@@ -1104,7 +1126,7 @@
     "aipick-editorial-review-tozo-nc9-pro-ldac": {
       "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
       "views7d": 1,
-      "views28d": 4,
+      "views28d": 2,
       "viewsEn7d": 1,
       "viewsKo7d": 0,
       "activeUsers7d": 1,
@@ -1159,7 +1181,7 @@
     "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300": {
       "slug": "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
       "views7d": 0,
-      "views28d": 2,
+      "views28d": 1,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
@@ -1214,9 +1236,9 @@
     "tozo-s8-aura": {
       "slug": "tozo-s8-aura",
       "views7d": 4,
-      "views28d": 7,
-      "viewsEn7d": 4,
-      "viewsKo7d": 0,
+      "views28d": 8,
+      "viewsEn7d": 3,
+      "viewsKo7d": 1,
       "activeUsers7d": 2,
       "sessions7d": 4,
       "affiliateClicks7d": 0,
@@ -1250,10 +1272,10 @@
       "path": "/en/blog/tozo-s8-aura",
       "locale": "en",
       "slug": "tozo-s8-aura",
-      "views7d": 4,
+      "views7d": 3,
       "views28d": 7,
-      "activeUsers7d": 2,
-      "sessions7d": 4,
+      "activeUsers7d": 1,
+      "sessions7d": 3,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -1263,6 +1285,17 @@
       "slug": "2026-air-purifiers-guide",
       "views7d": 2,
       "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "path": "/en/blog/2026-budget-smartphones-scenario-guide",
+      "locale": "en",
+      "slug": "2026-budget-smartphones-scenario-guide",
+      "views7d": 2,
+      "views28d": 3,
       "activeUsers7d": 2,
       "sessions7d": 2,
       "affiliateClicks7d": 0,
@@ -1291,22 +1324,11 @@
       "affiliateClicks28d": 0
     },
     {
-      "path": "/en/blog/2026-bluetooth-speakers-sony-xg500-review",
+      "path": "/en/blog/2026-budget-monitors-buying-guide",
       "locale": "en",
-      "slug": "2026-bluetooth-speakers-sony-xg500-review",
+      "slug": "2026-budget-monitors-buying-guide",
       "views7d": 1,
       "views28d": 1,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/en/blog/2026-budget-fitness-trackers-head-to-head",
-      "locale": "en",
-      "slug": "2026-budget-fitness-trackers-head-to-head",
-      "views7d": 1,
-      "views28d": 2,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1350,7 +1372,7 @@
       "locale": "en",
       "slug": "2026-budget-wireless-earbuds-top5",
       "views7d": 1,
-      "views28d": 7,
+      "views28d": 6,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1362,17 +1384,6 @@
       "slug": "2026-coffee-machines-head-to-head",
       "views7d": 1,
       "views28d": 2,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/en/blog/2026-compact-footprint-cross-category-scenario-guide",
-      "locale": "en",
-      "slug": "2026-compact-footprint-cross-category-scenario-guide",
-      "views7d": 1,
-      "views28d": 1,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1423,6 +1434,17 @@
       "affiliateClicks28d": 0
     },
     {
+      "path": "/en/blog/2026-gaming-consoles-buying-guide",
+      "locale": "en",
+      "slug": "2026-gaming-consoles-buying-guide",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
       "path": "/en/blog/2026-gan-charger-65w-100w-guide",
       "locale": "en",
       "slug": "2026-gan-charger-65w-100w-guide",
@@ -1434,11 +1456,11 @@
       "affiliateClicks28d": 0
     },
     {
-      "path": "/en/blog/2026-laptops-buying-guide",
+      "path": "/en/blog/2026-portable-ssd-samsung-t9-review",
       "locale": "en",
-      "slug": "2026-laptops-buying-guide",
+      "slug": "2026-portable-ssd-samsung-t9-review",
       "views7d": 1,
-      "views28d": 1,
+      "views28d": 2,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1461,17 +1483,6 @@
       "slug": "2026-smart-home-cameras-explainer",
       "views7d": 1,
       "views28d": 1,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/en/blog/2026-summer-bluetooth-speakers-guide",
-      "locale": "en",
-      "slug": "2026-summer-bluetooth-speakers-guide",
-      "views7d": 1,
-      "views28d": 5,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1559,7 +1570,7 @@
       "locale": "en",
       "slug": "2026-wireless-earbuds-head-to-head",
       "views7d": 1,
-      "views28d": 3,
+      "views28d": 2,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1570,7 +1581,7 @@
       "locale": "en",
       "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
       "views7d": 1,
-      "views28d": 2,
+      "views28d": 1,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -1584,6 +1595,39 @@
       "views28d": 2,
       "activeUsers7d": 1,
       "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "path": "/ko/blog/2026-summer-budget-tablets-buying-guide",
+      "locale": "ko",
+      "slug": "2026-summer-budget-tablets-buying-guide",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "path": "/ko/blog/tozo-s8-aura",
+      "locale": "ko",
+      "slug": "tozo-s8-aura",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "path": "/en/blog/2026-summer-bluetooth-speakers-guide",
+      "locale": "en",
+      "slug": "2026-summer-bluetooth-speakers-guide",
+      "views7d": 0,
+      "views28d": 5,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -1602,6 +1646,17 @@
       "path": "/en/blog/2026-action-cameras-buying-guide",
       "locale": "en",
       "slug": "2026-action-cameras-buying-guide",
+      "views7d": 0,
+      "views28d": 2,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "path": "/en/blog/2026-budget-fitness-trackers-head-to-head",
+      "locale": "en",
+      "slug": "2026-budget-fitness-trackers-head-to-head",
       "views7d": 0,
       "views28d": 2,
       "activeUsers7d": 0,
@@ -1731,31 +1786,9 @@
       "affiliateClicks28d": 0
     },
     {
-      "path": "/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
-      "locale": "en",
-      "slug": "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
-      "views7d": 0,
-      "views28d": 2,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
       "path": "/en/blog/under-300-cross-category-best-value-2026",
       "locale": "en",
       "slug": "under-300-cross-category-best-value-2026",
-      "views7d": 0,
-      "views28d": 2,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac",
-      "locale": "ko",
-      "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
       "views7d": 0,
       "views28d": 2,
       "activeUsers7d": 0,
@@ -1819,9 +1852,9 @@
       "affiliateClicks28d": 0
     },
     {
-      "path": "/en/blog/2026-budget-fitness-trackers-checklist",
+      "path": "/en/blog/2026-bluetooth-speakers-sony-xg500-review",
       "locale": "en",
-      "slug": "2026-budget-fitness-trackers-checklist",
+      "slug": "2026-bluetooth-speakers-sony-xg500-review",
       "views7d": 0,
       "views28d": 1,
       "activeUsers7d": 0,
@@ -1844,28 +1877,6 @@
       "path": "/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
       "locale": "en",
       "slug": "2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/en/blog/2026-budget-power-banks-guide",
-      "locale": "en",
-      "slug": "2026-budget-power-banks-guide",
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/en/blog/2026-budget-smartphones-scenario-guide",
-      "locale": "en",
-      "slug": "2026-budget-smartphones-scenario-guide",
       "views7d": 0,
       "views28d": 1,
       "activeUsers7d": 0,
@@ -1899,6 +1910,17 @@
       "path": "/en/blog/2026-compact-dishwasher-vs-portable-washer",
       "locale": "en",
       "slug": "2026-compact-dishwasher-vs-portable-washer",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "path": "/en/blog/2026-compact-footprint-cross-category-scenario-guide",
+      "locale": "en",
+      "slug": "2026-compact-footprint-cross-category-scenario-guide",
       "views7d": 0,
       "views28d": 1,
       "activeUsers7d": 0,
@@ -1995,6 +2017,17 @@
       "affiliateClicks28d": 0
     },
     {
+      "path": "/en/blog/2026-laptops-buying-guide",
+      "locale": "en",
+      "slug": "2026-laptops-buying-guide",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
       "path": "/en/blog/2026-noise-cancelling-headphones-head-to-head",
       "locale": "en",
       "slug": "2026-noise-cancelling-headphones-head-to-head",
@@ -2020,17 +2053,6 @@
       "path": "/en/blog/2026-portable-ssd-explainer",
       "locale": "en",
       "slug": "2026-portable-ssd-explainer",
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "path": "/en/blog/2026-portable-ssd-samsung-t9-review",
-      "locale": "en",
-      "slug": "2026-portable-ssd-samsung-t9-review",
       "views7d": 0,
       "views28d": 1,
       "activeUsers7d": 0,
@@ -2116,6 +2138,17 @@
       "affiliateClicks28d": 0
     },
     {
+      "path": "/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
+      "locale": "en",
+      "slug": "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
       "path": "/ko/blog/2026-action-cameras-buying-guide",
       "locale": "ko",
       "slug": "2026-action-cameras-buying-guide",
@@ -2191,6 +2224,17 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
+    },
+    {
+      "path": "/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac",
+      "locale": "ko",
+      "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
     }
   ],
   "topPosts": [
@@ -2201,11 +2245,26 @@
       "topicId": "tozo-s8-aura",
       "contentProfile": "editorial",
       "publishedAt": "2026-09-30T13:15:44.026Z",
-      "ageDays": 83,
+      "ageDays": 84,
       "views7d": 4,
-      "views28d": 7,
+      "views28d": 8,
       "activeUsers7d": 2,
       "sessions7d": 4,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "slug": "2026-budget-smartphones-scenario-guide",
+      "title": "Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options",
+      "titleKo": "가성비 폰, 실제로 뭘 사야 할까? 5종 비교와 세 가지 실전 시나리오",
+      "topicId": "budget-smartphones",
+      "contentProfile": "scenario-guide",
+      "publishedAt": "2026-08-31T01:59:00.296Z",
+      "ageDays": 115,
+      "views7d": 2,
+      "views28d": 3,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -2216,7 +2275,7 @@
       "topicId": "air-purifiers",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-06-30T13:06:30.000Z",
-      "ageDays": 175,
+      "ageDays": 176,
       "views7d": 2,
       "views28d": 2,
       "activeUsers7d": 2,
@@ -2231,7 +2290,7 @@
       "topicId": "gaming-consoles",
       "contentProfile": "scenario-guide",
       "publishedAt": "2026-07-02T03:15:31.755Z",
-      "ageDays": 173,
+      "ageDays": 174,
       "views7d": 2,
       "views28d": 2,
       "activeUsers7d": 2,
@@ -2246,7 +2305,7 @@
       "topicId": "usb-c-hubs",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-07-06T02:59:37.169Z",
-      "ageDays": 169,
+      "ageDays": 170,
       "views7d": 2,
       "views28d": 2,
       "activeUsers7d": 2,
@@ -2261,24 +2320,9 @@
       "topicId": "meta-wireless-earbuds",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-06-25T08:00:00.000Z",
-      "ageDays": 180,
+      "ageDays": 181,
       "views7d": 1,
-      "views28d": 8,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "slug": "2026-summer-bluetooth-speakers-guide",
-      "title": "Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts",
-      "titleKo": "캠핑·욕실·피크닉, 블루투스 스피커는 IP 방수와 와트로 고른다",
-      "topicId": "bluetooth-speakers",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-06-30T08:14:30.000Z",
-      "ageDays": 175,
-      "views7d": 1,
-      "views28d": 5,
+      "views28d": 7,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -2291,7 +2335,7 @@
       "topicId": "air-purifiers",
       "contentProfile": "head-to-head",
       "publishedAt": "2026-08-15T10:58:23.783Z",
-      "ageDays": 129,
+      "ageDays": 130,
       "views7d": 1,
       "views28d": 4,
       "activeUsers7d": 1,
@@ -2306,7 +2350,7 @@
       "topicId": "water-purifiers",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-07-10T05:30:48.298Z",
-      "ageDays": 165,
+      "ageDays": 166,
       "views7d": 1,
       "views28d": 4,
       "activeUsers7d": 1,
@@ -2317,13 +2361,61 @@
   ],
   "lowPosts": [
     {
-      "slug": "2026-budget-monitors-buying-guide",
-      "title": "Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo",
-      "titleKo": "가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다",
-      "topicId": "budget-monitors",
+      "slug": "2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
+      "title": "Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp",
+      "titleKo": "침구 청소기, UV 살균보다 먼저 볼 것은 흡입력·타격 방식·필터와 유무선이다",
+      "topicId": "bedding-vacuums",
       "contentProfile": "buying-guide",
-      "publishedAt": "2026-06-27T01:16:46.000Z",
-      "ageDays": 179,
+      "publishedAt": "2026-12-20T12:22:39.827Z",
+      "ageDays": 3,
+      "views7d": 0,
+      "views28d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": true
+    },
+    {
+      "slug": "2026-budget-fitness-trackers-checklist",
+      "title": "Budget Fitness Trackers: 7 Checks Before You Buy One",
+      "titleKo": "가성비 피트니스 트래커 구매 전 확인할 7가지 체크리스트",
+      "topicId": "fitness-trackers",
+      "contentProfile": "checklist",
+      "publishedAt": "2026-09-04T02:16:59.736Z",
+      "ageDays": 111,
+      "views7d": 0,
+      "views28d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": true
+    },
+    {
+      "slug": "2026-budget-power-banks-guide",
+      "title": "Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks",
+      "titleKo": "비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델",
+      "topicId": "meta-power-banks",
+      "contentProfile": "buying-guide",
+      "publishedAt": "2026-06-25T12:06:58.000Z",
+      "ageDays": 181,
+      "views7d": 0,
+      "views28d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": true
+    },
+    {
+      "slug": "2026-electric-toothbrush-water-flosser-gift-buying-guide",
+      "title": "Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide",
+      "titleKo": "연말 선물 전동 칫솔·구강세정기, 음파 vs 회전 방식과 분당 진동·수압으로 고른다",
+      "topicId": "oral-care",
+      "contentProfile": "buying-guide",
+      "publishedAt": "2026-12-21T01:51:11.423Z",
+      "ageDays": 3,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -2339,7 +2431,39 @@
       "topicId": "flagship-smartphones",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-08-18T02:09:25.841Z",
-      "ageDays": 126,
+      "ageDays": 128,
+      "views7d": 0,
+      "views28d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": true
+    },
+    {
+      "slug": "2026-massage-guns-year-end-gift-buying-guide",
+      "title": "Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift",
+      "titleKo": "연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다",
+      "topicId": "massage-guns",
+      "contentProfile": "buying-guide",
+      "publishedAt": "2026-12-20T10:12:19.147Z",
+      "ageDays": 3,
+      "views7d": 0,
+      "views28d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": true
+    },
+    {
+      "slug": "2026-power-banks-anker-737-review",
+      "title": "Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?",
+      "titleKo": "Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가",
+      "topicId": "power-banks",
+      "contentProfile": "model-deep-dive",
+      "publishedAt": "2026-12-20T05:32:30.169Z",
+      "ageDays": 3,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -2355,7 +2479,7 @@
       "topicId": "refrigerators",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-07-09T03:51:46.000Z",
-      "ageDays": 166,
+      "ageDays": 167,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -2371,7 +2495,7 @@
       "topicId": "robot-vacuums",
       "contentProfile": "scenario-guide",
       "publishedAt": "2026-07-02T01:23:30.000Z",
-      "ageDays": 174,
+      "ageDays": 175,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -2387,23 +2511,7 @@
       "topicId": "meta-portable-ac",
       "contentProfile": "checklist",
       "publishedAt": "2026-06-28T08:36:05.216Z",
-      "ageDays": 177,
-      "views7d": 0,
-      "views28d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": true
-    },
-    {
-      "slug": "2026-summer-budget-tablets-buying-guide",
-      "title": "Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65",
-      "titleKo": "여행·독서·방학 공부용 예산 태블릿: 갤럭시탭 A9부터 Teclast T65까지",
-      "topicId": "tablet-budget",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-07-08T02:58:57.557Z",
-      "ageDays": 167,
+      "ageDays": 178,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -2419,7 +2527,7 @@
       "topicId": "webcams",
       "contentProfile": "head-to-head",
       "publishedAt": "2026-09-05T01:20:47.504Z",
-      "ageDays": 109,
+      "ageDays": 110,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -2435,71 +2543,7 @@
       "topicId": "air-fryers",
       "contentProfile": "checklist",
       "publishedAt": "2026-07-04T06:43:31.577Z",
-      "ageDays": 171,
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": false
-    },
-    {
-      "slug": "2026-apartment-robot-vacuum-comparison",
-      "title": "Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers",
-      "titleKo": "아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지",
-      "topicId": "robot-vacuums",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-09-08T01:45:57.258Z",
-      "ageDays": 106,
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": false
-    },
-    {
-      "slug": "2026-bidets-checklist",
-      "title": "Bidet seat checklist: water pressure, drying, toilet fit, and IP rating in seven checks",
-      "titleKo": "비데 7가지 체크: 수압·건조·변기 규격·방수 등급까지",
-      "topicId": "bidets",
-      "contentProfile": "checklist",
-      "publishedAt": "2026-07-10T05:25:29.985Z",
-      "ageDays": 165,
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": false
-    },
-    {
-      "slug": "2026-budget-fitness-trackers-checklist",
-      "title": "Budget Fitness Trackers: 7 Checks Before You Buy One",
-      "titleKo": "가성비 피트니스 트래커 구매 전 확인할 7가지 체크리스트",
-      "topicId": "fitness-trackers",
-      "contentProfile": "checklist",
-      "publishedAt": "2026-09-04T02:16:59.736Z",
-      "ageDays": 109,
-      "views7d": 0,
-      "views28d": 1,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": false
-    },
-    {
-      "slug": "2026-budget-mechanical-keyboards-guide",
-      "title": "First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First",
-      "titleKo": "첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다",
-      "topicId": "mechanical-keyboards",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-06-26T08:03:41.000Z",
-      "ageDays": 179,
+      "ageDays": 172,
       "views7d": 0,
       "views28d": 1,
       "activeUsers7d": 0,
@@ -2511,21 +2555,21 @@
   ],
   "topicPerformance": [
     {
-      "topicId": "meta-wireless-earbuds",
-      "posts": 1,
-      "views7d": 1,
-      "views28d": 8,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 1,
-      "avgViews28d": 8
-    },
-    {
       "topicId": "tozo-s8-aura",
       "posts": 1,
       "views7d": 4,
-      "views28d": 7,
+      "views28d": 8,
       "affiliateClicks28d": 0,
       "avgViews7d": 4,
+      "avgViews28d": 8
+    },
+    {
+      "topicId": "meta-wireless-earbuds",
+      "posts": 1,
+      "views7d": 1,
+      "views28d": 7,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 1,
       "avgViews28d": 7
     },
     {
@@ -2558,20 +2602,11 @@
     {
       "topicId": "bluetooth-speakers",
       "posts": 3,
-      "views7d": 2,
-      "views28d": 8,
+      "views7d": 0,
+      "views28d": 7,
       "affiliateClicks28d": 0,
-      "avgViews7d": 0.7,
-      "avgViews28d": 2.7
-    },
-    {
-      "topicId": "wireless-earbuds",
-      "posts": 3,
-      "views7d": 3,
-      "views28d": 8,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 1,
-      "avgViews28d": 2.7
+      "avgViews7d": 0,
+      "avgViews28d": 2.3
     },
     {
       "topicId": "meta-window-ac",
@@ -2593,15 +2628,6 @@
     },
     {
       "topicId": "cooling-mattress-pads",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 2,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 2
-    },
-    {
-      "topicId": "electric-blankets",
       "posts": 1,
       "views7d": 0,
       "views28d": 2,
@@ -2673,6 +2699,15 @@
       "avgViews28d": 2
     },
     {
+      "topicId": "wireless-earbuds",
+      "posts": 3,
+      "views7d": 3,
+      "views28d": 5,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1.7
+    },
+    {
       "topicId": "bidets",
       "posts": 2,
       "views7d": 0,
@@ -2684,10 +2719,10 @@
     {
       "topicId": "laptops",
       "posts": 2,
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 3,
       "affiliateClicks28d": 0,
-      "avgViews7d": 0.5,
+      "avgViews7d": 0,
       "avgViews28d": 1.5
     },
     {
@@ -2718,6 +2753,15 @@
       "avgViews28d": 1.5
     },
     {
+      "topicId": "portable-ssd",
+      "posts": 2,
+      "views7d": 1,
+      "views28d": 3,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 0.5,
+      "avgViews28d": 1.5
+    },
+    {
       "topicId": "usb-c-hubs",
       "posts": 2,
       "views7d": 2,
@@ -2725,6 +2769,15 @@
       "affiliateClicks28d": 0,
       "avgViews7d": 1,
       "avgViews28d": 1.5
+    },
+    {
+      "topicId": "budget-smartphones",
+      "posts": 3,
+      "views7d": 3,
+      "views28d": 4,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1.3
     },
     {
       "topicId": "coffee-machines",
@@ -2736,21 +2789,39 @@
       "avgViews28d": 1.3
     },
     {
-      "topicId": "fitness-trackers",
+      "topicId": "gaming-consoles",
       "posts": 3,
-      "views7d": 1,
+      "views7d": 3,
       "views28d": 3,
       "affiliateClicks28d": 0,
-      "avgViews7d": 0.3,
+      "avgViews7d": 1,
       "avgViews28d": 1
     },
     {
-      "topicId": "portable-ssd",
+      "topicId": "budget-monitors",
+      "posts": 2,
+      "views7d": 2,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1
+    },
+    {
+      "topicId": "electric-blankets",
       "posts": 2,
       "views7d": 0,
       "views28d": 2,
       "affiliateClicks28d": 0,
       "avgViews7d": 0,
+      "avgViews28d": 1
+    },
+    {
+      "topicId": "tablet-budget",
+      "posts": 2,
+      "views7d": 1,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 0.5,
       "avgViews28d": 1
     },
     {
@@ -2828,10 +2899,10 @@
     {
       "topicId": "meta-compact-footprint-scenario",
       "posts": 1,
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 1,
       "affiliateClicks28d": 0,
-      "avgViews7d": 1,
+      "avgViews7d": 0,
       "avgViews28d": 1
     },
     {
@@ -2845,15 +2916,6 @@
     },
     {
       "topicId": "meta-family-3-5-person",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 1
-    },
-    {
-      "topicId": "meta-power-banks",
       "posts": 1,
       "views7d": 0,
       "views28d": 1,
@@ -2880,15 +2942,6 @@
       "avgViews28d": 1
     },
     {
-      "topicId": "television",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 1
-    },
-    {
       "topicId": "usb-c-chargers",
       "posts": 1,
       "views7d": 1,
@@ -2898,31 +2951,13 @@
       "avgViews28d": 1
     },
     {
-      "topicId": "budget-smartphones",
+      "topicId": "fitness-trackers",
       "posts": 3,
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 2,
       "affiliateClicks28d": 0,
-      "avgViews7d": 0.3,
+      "avgViews7d": 0,
       "avgViews28d": 0.7
-    },
-    {
-      "topicId": "gaming-consoles",
-      "posts": 3,
-      "views7d": 2,
-      "views28d": 2,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 0.7,
-      "avgViews28d": 0.7
-    },
-    {
-      "topicId": "budget-monitors",
-      "posts": 2,
-      "views7d": 1,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "avgViews7d": 0.5,
-      "avgViews28d": 0.5
     },
     {
       "topicId": "flagship-smartphones",
@@ -2952,7 +2987,7 @@
       "avgViews28d": 0.5
     },
     {
-      "topicId": "tablet-budget",
+      "topicId": "television",
       "posts": 2,
       "views7d": 0,
       "views28d": 1,
@@ -2998,6 +3033,33 @@
     },
     {
       "topicId": "massage-guns",
+      "posts": 1,
+      "views7d": 0,
+      "views28d": 0,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 0,
+      "avgViews28d": 0
+    },
+    {
+      "topicId": "meta-power-banks",
+      "posts": 1,
+      "views7d": 0,
+      "views28d": 0,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 0,
+      "avgViews28d": 0
+    },
+    {
+      "topicId": "meta-solo-apartment-essentials-head-to-head",
+      "posts": 1,
+      "views7d": 0,
+      "views28d": 0,
+      "affiliateClicks28d": 0,
+      "avgViews7d": 0,
+      "avgViews28d": 0
+    },
+    {
+      "topicId": "meta-solo-apartment-essentials-head-to-head-guide",
       "posts": 1,
       "views7d": 0,
       "views28d": 0,
@@ -3062,16 +3124,16 @@
   ],
   "feedback": {
     "hasTraffic": true,
-    "generatedAt": "2026-12-23T02:00:26.566Z",
+    "generatedAt": "2026-12-24T02:19:28.035Z",
     "topTopics": [
       {
-        "topicId": "meta-wireless-earbuds",
+        "topicId": "tozo-s8-aura",
         "posts": 1,
         "avgViews28d": 8,
         "views28d": 8
       },
       {
-        "topicId": "tozo-s8-aura",
+        "topicId": "meta-wireless-earbuds",
         "posts": 1,
         "avgViews28d": 7,
         "views28d": 7
@@ -3112,7 +3174,14 @@
         "slug": "tozo-s8-aura",
         "title": "TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals",
         "views7d": 4,
-        "views28d": 7,
+        "views28d": 8,
+        "affiliateClicks28d": 0
+      },
+      {
+        "slug": "2026-budget-smartphones-scenario-guide",
+        "title": "Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options",
+        "views7d": 2,
+        "views28d": 3,
         "affiliateClicks28d": 0
       },
       {
@@ -3135,59 +3204,52 @@
         "views7d": 2,
         "views28d": 2,
         "affiliateClicks28d": 0
-      },
-      {
-        "slug": "2026-budget-wireless-earbuds-top5",
-        "title": "Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names",
-        "views7d": 1,
-        "views28d": 8,
-        "affiliateClicks28d": 0
       }
     ],
     "lowPosts": [
       {
-        "slug": "2026-budget-monitors-buying-guide",
-        "title": "Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo",
+        "slug": "2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
+        "title": "Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp",
         "views7d": 0,
         "views28d": 0,
-        "ageDays": 179
+        "ageDays": 3
+      },
+      {
+        "slug": "2026-budget-fitness-trackers-checklist",
+        "title": "Budget Fitness Trackers: 7 Checks Before You Buy One",
+        "views7d": 0,
+        "views28d": 0,
+        "ageDays": 111
+      },
+      {
+        "slug": "2026-budget-power-banks-guide",
+        "title": "Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks",
+        "views7d": 0,
+        "views28d": 0,
+        "ageDays": 181
+      },
+      {
+        "slug": "2026-electric-toothbrush-water-flosser-gift-buying-guide",
+        "title": "Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide",
+        "views7d": 0,
+        "views28d": 0,
+        "ageDays": 3
       },
       {
         "slug": "2026-flagship-smartphone-deep-dive",
         "title": "Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?",
         "views7d": 0,
         "views28d": 0,
-        "ageDays": 126
-      },
-      {
-        "slug": "2026-refrigerators-buying-guide",
-        "title": "Refrigerators for one to four people: capacity, running cost, and kitchen noise",
-        "views7d": 0,
-        "views28d": 0,
-        "ageDays": 166
-      },
-      {
-        "slug": "2026-robot-vacuums-scenario-guide",
-        "title": "Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area",
-        "views7d": 0,
-        "views28d": 0,
-        "ageDays": 174
-      },
-      {
-        "slug": "2026-summer-ac-buying-checklist",
-        "title": "Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC",
-        "views7d": 0,
-        "views28d": 0,
-        "ageDays": 177
+        "ageDays": 128
       }
     ],
     "highViewsNoClicks": [],
     "clickLeaders": [],
     "bestLocale": "en",
     "localeSplit": {
-      "enViews7d": 35,
-      "koViews7d": 1
+      "enViews7d": 34,
+      "koViews7d": 3
     },
-    "text": "PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026. 12. 23. 오전 11:00):\n- Blog totals: 7d 37 views / 28d 138 views; affiliate_click 7d 0 / 28d 0. Language split (7d): EN 35 vs KO 1.\n- Strong topics (repeat depth, fresh angles, similar format): meta-wireless-earbuds (avg 28d 8, total 8); tozo-s8-aura (avg 28d 7, total 7); water-purifiers (avg 28d 4, total 4); air-purifiers (avg 28d 3, total 6).\n- Top articles: \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] 7d 4 / 28d 7 views, 0 clicks | \"Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost\" [2026-air-purifiers-guide] 7d 2 / 28d 2 views, 0 clicks | \"Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?\" [2026-gaming-consoles-scenario-guide] 7d 2 / 28d 2 views, 0 clicks | \"USB-C hubs: pass-through watts and port mix before the port count\" [2026-usb-c-hubs-buying-guide] 7d 2 / 28d 2 views, 0 clicks | \"Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names\" [2026-budget-wireless-earbuds-top5] 7d 1 / 28d 8 views, 0 clicks.\n- Weak coverage (zero 28d views — do not clone the same thin angle; only revisit with a clearly better comparison, fresher prices, deeper FAQ): space-heaters (1 post), refrigerators (1 post), power-banks (1 post), portable-projectors (1 post).\n- Low-performing posts (avoid repeating their angle/outline): \"Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo\" 28d 0 | \"Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?\" 28d 0 | \"Refrigerators for one to four people: capacity, running cost, and kitchen noise\" 28d 0 | \"Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area\" 28d 0 | \"Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC\" 28d 0.\n- Priority language: English (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.\n- Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body."
+    "text": "PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026. 12. 24. 오전 11:19):\n- Blog totals: 7d 38 views / 28d 138 views; affiliate_click 7d 0 / 28d 0. Language split (7d): EN 34 vs KO 3.\n- Strong topics (repeat depth, fresh angles, similar format): tozo-s8-aura (avg 28d 8, total 8); meta-wireless-earbuds (avg 28d 7, total 7); water-purifiers (avg 28d 4, total 4); air-purifiers (avg 28d 3, total 6).\n- Top articles: \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] 7d 4 / 28d 8 views, 0 clicks | \"Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options\" [2026-budget-smartphones-scenario-guide] 7d 2 / 28d 3 views, 0 clicks | \"Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost\" [2026-air-purifiers-guide] 7d 2 / 28d 2 views, 0 clicks | \"Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?\" [2026-gaming-consoles-scenario-guide] 7d 2 / 28d 2 views, 0 clicks | \"USB-C hubs: pass-through watts and port mix before the port count\" [2026-usb-c-hubs-buying-guide] 7d 2 / 28d 2 views, 0 clicks.\n- Weak coverage (zero 28d views — do not clone the same thin angle; only revisit with a clearly better comparison, fresher prices, deeper FAQ): space-heaters (1 post), refrigerators (1 post), power-banks (1 post), portable-projectors (1 post).\n- Low-performing posts (avoid repeating their angle/outline): \"Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp\" 28d 0 | \"Budget Fitness Trackers: 7 Checks Before You Buy One\" 28d 0 | \"Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks\" 28d 0 | \"Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide\" 28d 0 | \"Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?\" 28d 0.\n- Priority language: English (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.\n- Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body."
   }
 }
