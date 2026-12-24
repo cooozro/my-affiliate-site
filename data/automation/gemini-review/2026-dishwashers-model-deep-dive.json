@@ -1,19 +1,19 @@
 {
   "slug": "2026-dishwashers-model-deep-dive",
-  "hash": "478fbb2cfc68564a317ac93d71f34a1afbb01386ffda3f33327867762bbfd8ae",
+  "hash": "13d35eda553daf8d6597959e3f6c2503888e1533238058ea945ebf8b439d9b56",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "Both EN and KO editions are comprehensive, feature clear affiliate disclosures, and correctly analyze the Bosch 800 Series dishwasher with specific specs, dimensions, noise metrics, and utility math without any policy violations.",
+  "summary": "The article pair is substantive, original, and adheres to safety and AdSense guidelines. Both English and Korean editions include proper affiliate disclosures, clear specs, realistic scenarios, and maintain strong locale parity.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Clean, highly informative review article adhering strictly to Google AdSense guidelines with no prohibited content or misleading claims."
+      "note": "No prohibited content, spam, or misleading claims; standard product review and buying guide style."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides concrete specs, place settings, dB(A) ratings, utility cost math, and realistic trade-offs specific to the Bosch SHPM88Z75N model."
+      "note": "Provides concrete specifications, utility cost math, scenario comparisons, and clear buyer decision criteria."
     },
     "affiliateDisclosure": {
       "ok": true,
@@ -23,16 +23,16 @@
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are carefully framed around manufacturer specifications and published Energy Guide bands, explicitly noting that tests are based on specs rather than in-house lab evaluations."
+      "note": "Claims are carefully qualified as manufacturer specifications and typical label bands rather than absolute guarantees."
     },
     "localeParity": {
       "ok": true,
-      "score": 95,
-      "note": "Full parity between EN and KO editions covering identical sections, comparative tables, FAQs, and purchasing considerations."
+      "score": 100,
+      "note": "Both English and Korean editions are complete, structurally aligned, and contain no draft notes or placeholders."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T10:14:37.953Z"
+  "reviewedAt": "2026-12-24T23:15:33.128Z"
 }

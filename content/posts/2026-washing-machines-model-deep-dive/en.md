@@ -40,9 +40,9 @@ coverImageProvider: pexels
 coverImageAssetId: 11276653
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T10:18:55.875Z'
+updatedAt: '2026-12-24T23:15:29.055Z'
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 If your winter laundry pile is **duvets, gym layers, and school uniforms** that will not dry on the balcony, the **Samsung Bespoke AI Grande WF80H21BDW** is the 2026 Korean-market **21 kg front-load (drum)** answer Samsung positions against LG’s Tromm tier: **Grade 1 efficiency**, **steam sanitising**, **auto detergent dispensing**, and **AI Custom Wash+** that learns cycle tweaks from your habits. It is **not** a top-loader—you trade mid-cycle door access for tumbling wash action, higher hot-water efficiency on paper, and a cabinet you can stack a dryer on.
 
@@ -163,6 +163,22 @@ Assume **4 washes/week**, **52 weeks**, using **filed annual cost** as a sanity 
 | **Illustrative total** | Filed energy + detergent only | **about 50,400 KRW** |
 
 Add the **about 1,020,400 KRW** hardware street price for a true first-year cheque. Prices from Korean listings checked **24 December 2026**.
+
+## Where to buy: Samsung Bespoke AI Grande WF80H21BDW
+
+These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. For Detergent Drawer Box for Midea for LittleSwan, Washing Machine Laundry Soap Liquid Dispenser Tray — $15.02
+
+![For Detergent Drawer Box for Midea for LittleSwan, Washing Machine Laundry Soap Liquid Dispenser Tray — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sa07c4a0d89b5489bb7da86f39acc781b4.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kUNxNhWfBzaQZPNIHnYAdvRuOLeYfrs9poI4FpicK4f0mqOAT27pst2FCkzOl7iPyR9m5Ht41IOlkqrcnX6RNjeYhli6Z72Fx5UAhuvUlAOwsC1Jg5VaEfUuwsoSIUP1qPOCZGyBVYjKQbbwQ6rHBmbLx8UUGoCUhrdtlqdxcdCkZSgqY5AQhiqyiI3ErMDCCnehqDTJaDB0iNgB5RKAYFKwkVaFrxAj8sUGxwyrjmSFWYSUh21LxpZEKMfXVM87F02Agf5FEaAfOy6zfv5YoBpBjzU3W8SjB8L1UKWWby12D2uSoqrgUjQe9dUPI2LKzOo2dMee3JPQdJJuriuFKuAsmjfG24NY6B6BPNwKyheBnLsPvKl3K7CW6r7Z13BgnLQY7rHxr6FRgqBTloS5qHSTyj3XUiky4jSWz3owf28vEGMeQiZVPYpLA5aKrXaKE3n5PPHWHfxylNHNmbJrqmTGrW1svotLmcGPiV0XFJCIeR7AVh6STzOMV8WPti3lkxL3lDaJg3jUuihUrUxBkgfwCSuVtWCaUe4X6TJO4OluFWaa38u8hEKNj4Sv30V1JMvaXuIFzGXmIdVsKxel0E6WehWdMz83HPIeGbunuOwWgh7bGFdWwPYatXmz7mr0rwfaTVwaX1oOKdNQXc8FEVcFFX2DOeLL4F6RqcQJpvgQIsxI5MiyHiFI2igKoao7Qz1V1zXK8mVdW" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. Replacement Drain Pump Motor PX-2-35 for LittleSwan, Midea, TCL, Galanz, Haier Washing Machine — $17.12
+
+![Replacement Drain Pump Motor PX-2-35 for LittleSwan, Midea, TCL, Galanz, Haier Washing Machine — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sd0d14caa695340769e071a33045fc3717.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otVTSvYOJ01x9sFGokjejiaHF5rK5tCmHeXgKMVB7hyKJ0F4YluExeBKKZeRCCEWppNqM5ZFBbStm1KjYG2YVYBlaDNwQlYmxqwGzgXaIcgzZycH9Pws52NfXCOvIFprHLdGUWtcMGz4ZmqPEj6SppYLEngHMxVYb6ed0YZCg6bIt0FhA57TY6c5KRnT4Rnb3RFpIY1l1d6ip9jcBtsP6fqulXNctixYYtHsAsXeOwRdKUIpbGs8bvdUIwwSXrf1DWT5hMbyqHa6hE4SNoExKT5RYUC7Spjg9F2P7bJnLN7YszJQbH2DQiI87ZSgxBfMUrr47RSrwGO9pvkpj545wqqXMCr7Ujvt14PPmBn2slIzWXTz17SpesZa5bKyOFCuDpySXOjfOLLn4pDQfwxvx3PV0AS0agCG4CuD6RmVbZwvsTqKdZPffyqtQxpDqSX2cWhF2ySzbcyA2YdStxKLeJN95RR9TPGxxW5XaiGiU7qeOzvYg34D0FuudumlFmNhfxXmyNtPTVjeZp6Dtx2no321V1KltsZHpgaCb5c8HezvbNDmxiOMZBa6mngqfpcBSDKvyCWK82mFhHmhbxRI5RGG5MIerh5B5jIpiGIe9cMFAIEEXE5EBo0ktuoxNorB4kV59o0BG7IZ4w8ggjwMpAvUpllXKax2hedvAU0k4rJlO8aVhuSEYZn1H6XAKuxvz6gWa75K9qbTK" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

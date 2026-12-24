@@ -1,6 +1,6 @@
 {
   "status": "pending",
-  "needed": 1,
+  "needed": 2,
   "publishedSlug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
   "requestedAt": "2026-12-22T22:11:37.551Z",
   "writingMode": "stable",
@@ -47,5 +47,7 @@
       "2026-induction-cooktops-model-deep-dive/en.md: H2 count 10 above the D2 band (5–9)",
       "2026-induction-cooktops-model-deep-dive/ko.md: H2 count 10 above the D2 band (5–9)"
     ]
-  }
+  },
+  "refreshedAt": "2026-12-24T23:15:41.176Z",
+  "note": "Pending replenish still needed (buffer empty)."
 }

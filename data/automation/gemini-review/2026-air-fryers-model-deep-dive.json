@@ -1,38 +1,38 @@
 {
   "slug": "2026-air-fryers-model-deep-dive",
-  "hash": "a6e17bda98859da959f00bcb0f19a4093034e77e1efc23f96e5d147ea94518c6",
+  "hash": "1e38128adddb1b2a1f18dd39dd1a6f1ad6e333e9387f4a1c01139c31946d7dc2",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article pairs well in both English and Korean, providing substantive model specs, pricing ranges, TCO calculations, and honest pros/cons for the Ninja DZ401. Affiliate disclosures are present in both locales and the editorial tone is policy-safe.",
+  "summary": "The article is comprehensive, highly original, well-structured, and includes required affiliate disclosures in both English and Korean editions. Parity, specs, and safety risks are well-managed.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited content, deceptive tactics, or doorway-style padding. Helpful, substantive product review."
+      "note": "No prohibited content, deceptive tactics, or doorway-style spam. Content is substantive and objective."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Contains concrete models, wattage, capacities, comparative tables, and scenario-based buying advice."
+      "note": "Provides concrete specs, capacity mathematics, circuit/wattage planning scenarios, and clear buying criteria."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosure present right at the top in both the English and Korean editions."
+      "note": "Clear affiliate disclosures are present near the top in both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Balanced claims with clear caveats about lab vs retail spec blocks and estimated energy calculations."
+      "note": "Claims are qualified with published spec references and realistic disclaimers (e.g., not an in-house lab test)."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Full content parity between en.md and ko.md without stubs or missing sections."
+      "note": "Both English and Korean editions are fully complete and match in structure, tables, and intent."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T10:14:41.181Z"
+  "reviewedAt": "2026-12-24T23:15:34.449Z"
 }

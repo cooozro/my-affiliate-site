@@ -3,33 +3,35 @@ title: '엘가토 페이스캠 프로 리뷰: 단종된 4K60 웹캠, 지금은 �
 description: >-
   엘가토 페이스캠 프로는 2026년 단종된 4K60 웹캠입니다. 가변 초점·f/2.0 센서·마이크 없음의 실체와 후속 페이스캠 4K, 로지텍
   브리오 4K 가격을 12월 기준으로 비교했습니다.
-date: '2026-12-20'
+date: '2026-12-25'
 tags:
   - 엘가토 페이스캠 프로
   - 웹캠 리뷰
   - 원격 근무
   - 4K 웹캠
   - 스트리밍 카메라
-draft: true
+draft: false
 legacyDraft: true
 contentProfile: model-deep-dive
 topicId: webcams
 topicCluster: peripherals
 writingProvider: picklebunny
-createdAt: '2026-09-09T01:05:37.399Z'
 liveData: false
-coverImage: '/images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-4k-webcam-cover.jpg'
-coverImageAlt: '엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷'
-coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
-coverImageProvider: 'coupang-partners'
+coverImage: >-
+  /images/posts/2026-webcams-elgato-facecam-pro-review/elgato-facecam-4k-webcam-cover.jpg
+coverImageAlt: 엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷
+coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
+coverImageProvider: coupang-partners
 modelPickId: elgato-facecam-pro
 modelPickBrand: Elgato
 modelPickName: Facecam Pro
 pressKitGallery: 'https://www.google.com/search?q=Elgato%20Facecam%20Pro%20press%20kit'
-updatedAt: '2026-12-20T15:17:08.092Z'
+updatedAt: '2026-12-24T23:15:38.643Z'
 automationBuffer: true
-coverImageAltKo: '엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷'
-coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA=='
+coverImageAltKo: 엘가토 페이스캠 4K 웹캠 공식 상품 이미지 — 엘가토 페이스캠 프로 리뷰 대표 제품 컷
+coverImageSourceUrl: >-
+  https://ads-partners.coupang.com/image1/mz9CcGTyoh8JgIp3m1HYSt67ozQvrppIKkyTk2t6teLPAXggi1ZOkb_PLXI7GB06sUWl4uEkRMAG_K0tNkb19OHheFkhktx99uLtUOrMzfD3xJQ-KrdGtv5P9RUjaLWRsAVsoOAEenvW1E9tvhu5c7Q6WiXDAd9gploG5IIwGTvEN83x75hLSzODj-gNK1FH1_F2u39o75uBlJdtudfoLTkihawOFOlmdlrBkUwLEOPzAC7Ow27rdbgnKWv4wz12T0gY6_BGG6i1k9NxIzKIGnrqX4eTu9m5JrzB3wGcNX80dQyVMtfuhSSirpfjaNtkMjrsrHfW00JiBYv0LC_ftWnVSfqrtMT7z-eATBmTEgiREtHfRNnj7_ep-gBeKKvOn-_6ND0qnOc3LoVAdg6ZcwSfnVc4WLOB6he4OdWCV5RQfET-pzbyZvhEd2usmLIgnJAhVh5G9V4Iuh6iGvXWq9UTKDN_DhbOTXd-hAPf0wdQUuzfu03M8FF6ubxuQVQSwg45WYTwevnarscw2Y37mRw-iA==
+publishedAt: '2026-12-24T23:15:38.643Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개 스펙, 제조사 기술 문서, 독립 리뷰입니다. 가격은 2026년 12월 20일 쿠팡 조회 기준이며 수시로 바뀝니다.
 
