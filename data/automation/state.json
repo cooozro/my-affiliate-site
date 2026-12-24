@@ -917,6 +917,11 @@
       "id": "under-300-cross-category",
       "type": "price-tier-cross",
       "at": "2026-12-24T01:01:07.620Z"
+    },
+    {
+      "id": "solo-apartment-essentials",
+      "type": "household-type",
+      "at": "2026-12-24T02:51:04.802Z"
     }
   ],
   "roadmapPhase": "format-rotation",
@@ -1118,6 +1123,17 @@
       "fallbackReason": null,
       "keyword": "best home tech under 300 dollars cross category comparison 2026",
       "at": "2026-12-24T01:01:07.579Z"
+    },
+    {
+      "writingMode": "benchmark",
+      "contentProfile": "head-to-head",
+      "topicId": "meta-under-300-cross-category",
+      "toneVariant": "scenario-first",
+      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": "best home tech under 300 dollars cross category comparison 2026",
+      "at": "2026-12-24T02:51:04.768Z"
     }
   ],
   "modelPickHistory": [

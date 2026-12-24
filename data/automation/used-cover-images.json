@@ -3243,6 +3243,23 @@
       "contentHash": "86f58c74e914fe5bfe5b86adb3fc18f07ade91037f3d4413051a61b03f5efd30",
       "provider": "pexels",
       "registeredAt": "2026-12-24T01:00:35.192Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T02:50:17.173Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+      "url": "https://images.pexels.com/photos/7899236/pexels-photo-7899236.jpeg",
+      "assetKey": "pexels:7899236",
+      "hash": "4e3258cd73874492caabf55f0ecf9cf8d17ece16749b21aced56d4833c835213",
+      "contentHash": "4e3258cd73874492caabf55f0ecf9cf8d17ece16749b21aced56d4833c835213",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T02:50:31.193Z"
     }
   ]
 }
