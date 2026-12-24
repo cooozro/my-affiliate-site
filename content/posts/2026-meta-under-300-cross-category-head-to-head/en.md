@@ -88,7 +88,7 @@ Queries like **best home tech under 300 dollars cross category comparison 2026**
 
 Retail endcaps love **$279–$299.99** / {{krw:299.99}} because they eat the whole mental budget. One maxed monitor can erase a **purifier + circulator** pair that improves sleep faster when your screen is merely small, not unreadable.
 
-### What the same $300 buys in late December 24, 2026 versus last winter
+### What the same $300 buys as of December 24, 2026 versus last winter
 
 Monitor dollars stretch: 27-inch IPS lists that sat nearer $240 twelve months ago often land **$169–219** today. **20K–25K mAh** packs with **65–145 W** USB-C peaks routinely list **under $99**. Compact true-HEPA boxes commonly sit **$149–169** before holiday coupons. Fans and clip speakers improve slowly—wins are motor efficiency and tighter **IP67** seals, not half-price headlines.
 
@@ -400,4 +400,4 @@ At **$300 / {{krw:300}}**, fund the lane that clears the **most weekly friction 
 
 Shoppers who need **whole-home HVAC or window AC** should not pretend a **$300** basket replaces zoning. Anyone without **15–20% accessory headroom** should delay until filters, arms, and PD cables fit in the same cart. If **travel rhythm is zero**, skip premium banks and speakers until desk and air lanes are solved.
 
-**Bottom line:** Treat $300 as a **checklist-driven priority auction across categories**—win with spec efficiency (CADR/$, CFM/W, Wh/$, IP × runtime), then verify carts on December 24, 2026 listings before checkout.
+**Bottom line:** Treat $300 as a **checklist-driven priority auction across categories**—win with spec efficiency (CADR/$, CFM/W, Wh/$, IP × runtime), then verify carts against the December 24, 2026 listings before checkout.

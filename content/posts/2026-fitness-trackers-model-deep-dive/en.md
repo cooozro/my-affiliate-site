@@ -59,7 +59,7 @@ The **Fitbit Charge 6** is the band-shaped option Google positions between ultra
 
 Budget fitness tracker ads all promise “clinical” heart rate and “advanced” sleep, but wrist PPG sensors behave differently on a treadmill under a gym heater than in a cool outdoor run. Winter adds another layer: dry indoor air, holiday travel across time zones, and radiators that keep bedrooms warm enough to shorten deep-sleep segments on paper even when you feel fine.
 
-The Charge 6 matters in that conversation because it is one of the few **sub-$200 bands with onboard GPS**, active-zone minutes tied to Google’s ecosystem, and a long update path under Google ownership. Street pricing still floats near **$159.99** in the US; treat **about {{krw:159.99}}** as a planning number until you confirm your retailer on **December 23, 2026**. The question is not “is Fitbit a good brand?” but whether **this band’s sensor stack and subscription boundary** beat a **$40 Xiaomi band** for the way you actually train and sleep between December trips.
+The Charge 6 matters in that conversation because it is one of the few **sub-$200 bands with onboard GPS**, active-zone minutes tied to Google’s ecosystem, and a long update path under Google ownership. Street pricing still floats near **$159.99** in the US; treat **about {{krw:159.99}}** as a planning number as of **December 23, 2026**, and confirm the current price with your retailer before buying. The question is not “is Fitbit a good brand?” but whether **this band’s sensor stack and subscription boundary** beat a **$40 Xiaomi band** for the way you actually train and sleep between December trips.
 
 ## At-a-glance spec sheet
 

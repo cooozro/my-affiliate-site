@@ -366,4 +366,4 @@ Solo apartments reward **thin, tall, and scheduled** tools—circulation, filtra
 | **Giant air fryer oven** | Counter depth is under 40 cm |
 | **Random budget robot** | Cables never leave the floor |
 
-**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** on December 24, 2026 listings, and treat fans as winter tools—not placeholders until you “get real AC someday.”
+**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** against the December 24, 2026 listings, and treat fans as winter tools—not placeholders until you “get real AC someday.”

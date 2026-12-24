@@ -61,6 +61,19 @@ const gfmSafe = await import("../lib/guardian/markdown-gfm-safe.mjs");
     "Editorial Overview / Final Verdict labels must no longer change struct score",
   );
   assert.equal(stamped.total, plain.total);
+
+  // Phase 1.5 (2026-12-24): the Related guides / 관련 가이드 label no longer earns
+  // the +2 struct bonus either (the heading is optional now).
+  const related = scoreFor(
+    "related",
+    "## 관련 가이드\n\n- [Other guide](/ko/blog/other-a) — summary",
+  );
+  assert.equal(
+    related.struct,
+    plain.struct,
+    "Related guides label must no longer change struct score",
+  );
+  assert.equal(related.total, plain.total);
   fs.rmSync(root, { recursive: true, force: true });
 }
 

@@ -49,14 +49,14 @@ Run before commit: `npm run content:validate`
 - **Korean Hangul only** — no Hanja/CJK ideographs in `ko.md` (use `과대`, `독창적`, etc.). Auto-repair + validation: `scripts/lib/guardian/content-policy.mjs`
 - Semantic headings (`##`, `###`), tables for comparisons, internal links where natural
 - No keyword stuffing; write for readers first
-- Use `liveData: true` + placeholders when prices/dates must stay current (see below)
+- Use `liveData: true` + FX placeholders (`{{usd_krw_rate}}`, `{{krw:…}}`) when prices must stay live; write the checked-on date as the post's actual verification `date` (see below)
 
 ## 3b. SERP top-ranking structure (2026-12-21 Google page 1–2 benchmark)
 
 Editorial results (shopping malls filtered out) share these reader-value signals; the writer prompt (`scripts/automation/writer-system-prompt.mjs` + `prompts.mjs`, source `scripts/lib/guardian/serp-insight.mjs`) requires them:
 
 - **Quick answer first** — 3-line takeaway or at-a-glance table right after the intro (not a cloned "Editorial Overview" label)
-- **Checked-on date + source footnote under every comparison/TCO table** — use `{{today_ko}}` (KO) / `{{today_locale}}` (EN) placeholders when `liveData: true`
+- **Checked-on date + source footnote under every comparison/TCO table** — write the actual verification date (the post's `date`, e.g. `2026년 12월 22일` / `December 22, 2026`); use `{{today_ko}}` / `{{today_locale}}` only when a live render date is genuinely intended
 - **Decision order** — what to decide first → second → third (e.g. station → mop → sensors → home layout)
 - **Situation → pick → why table** — maps real home situations to a model and a one-line reason
 - **Why roundups disagree** — short editorial judgment paragraph on test conditions, station tier and price snapshot
@@ -78,7 +78,7 @@ For posts with `liveData: true` in frontmatter, the site resolves at render time
 
 | Placeholder | Example output |
 | --- | --- |
-| `{{today}}` | June 25, 2026 (legacy alias — prefer `{{today_ko}}` / `{{today_locale}}`) |
+| `{{today}}` | June 25, 2026 (legacy alias — retired 2026-12-24; write the post's verification `date` instead) |
 | `{{today_ko}}` | 2026년 6월 25일 |
 | `{{today_locale}}` | Locale-aware date |
 | `{{usd_krw_rate}}` | Current USD/KRW (Frankfurter API) |
@@ -86,7 +86,7 @@ For posts with `liveData: true` in frontmatter, the site resolves at render time
 
 A data disclaimer is shown automatically below the cover image.
 
-**Do not hardcode exchange rates** in `liveData` posts — keep `{{usd_krw_rate}}` / `{{krw:…}}` so the renderer shows the live rate (and the official-retailer fallback if the FX API is down; never an invented USD/KRW number). **Write the checked-on date as the actual date the specs were verified** (the post's `date`) — the bare `{{today}}` token was retired on 2026-12-24 and replaced with that fixed check date in existing posts; use `{{today_ko}}` / `{{today_locale}}` only when a live render date is genuinely intended.
+**Keep FX live; fix the checked-on date.** Do not hardcode exchange rates in `liveData` posts — keep `{{usd_krw_rate}}` / `{{krw:…}}` so the renderer shows the live rate (official-retailer fallback if the FX API is down; never an invented USD/KRW number). **Write the checked-on date as the actual date the specs were verified** (the post's `date`) — the bare `{{today}}` token was retired on 2026-12-24 and existing posts were replaced with that fixed check date. Use `{{today_ko}}` / `{{today_locale}}` only when a live render date is genuinely intended.
 
 Every article also shows a **transparency notice**: the report is a spec + open-review cross-check, not a hands-on lab test of a physical unit.
 
@@ -140,6 +140,6 @@ This Next.js repo does **not** include the SSH blog automation stack or its imag
 
 1. Create `content/posts/{slug}/en.md` and `ko.md`
 2. Add cover image (`npm run content:image` or manual)
-3. Use `liveData` + placeholders if prices/dates matter
+3. Use `liveData` + FX placeholders if prices matter; write the checked-on date from the post's `date`
 4. `npm run content:validate`
 5. `npm run build`

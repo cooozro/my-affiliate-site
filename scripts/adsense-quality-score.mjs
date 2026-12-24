@@ -90,19 +90,22 @@ export function scorePost(postsRoot, slug, options = {}) {
   let judge = 0;
   if (hasWhy) judge += 8;
   if (hasExp) judge += 8;
+  // Retained for owner review (Phase 1.5, 2026-12-24): fixed label "편집부 해석 / Editorial read" +5.
+  // Only 6 of the 94 AdSense-visible posts match it (all model-deep-dive); removing it moves
+  // avg 67.404 → 67.085 (rounds to 67 either way) and bands A 5→4 / C 2→4. Kept until decided.
   if (/편집부\s*해석|Editorial read/.test(koBody + enBody)) judge += 5;
   if (CONCERN.test(koBody + enBody)) judge += 4;
   if (/총비용|총\s*소유|3년\s*운영|total cost of ownership|three-year/i.test(koBody + enBody)) judge += 3;
   // Fixed-H2 bonuses removed (2026-12-24): "Final Verdict / 최종 평가" (was +5) and
   // "Editorial Overview / 편집부 개요" (was +4) rewarded the repeated template labels
-  // the writer prompt forbids. Score judge/structure on substance, not label stamps.
+  // the writer prompt forbids; "Related guides / 관련 가이드" (+2, was in struct) was removed
+  // in the Phase 1.5 follow-up (2026-12-24). Score judge/structure on substance, not label stamps.
 
   let struct = 0;
   if (/직접 실물 기기를 테스트한 리뷰가 아닙니다|not a hands-on review|투명성 고지|Transparency/.test(koBody + enBody)) struct += 4;
   if (tables >= 3) struct += 4;
   else if (tables >= 1) struct += 2;
   if (faq >= 3) struct += 4;
-  if (/관련 가이드|Related guides/.test(koBody + enBody)) struct += 2;
   if (enBytes >= 5000) struct += 2;
 
   const total = Math.min(100, lengthScore + specScore + judge + struct);
