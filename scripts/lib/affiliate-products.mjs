@@ -123,6 +123,12 @@ const TOPIC_EXCLUDE_TERMS = {
 };
 
 const TOPIC_CATEGORY_TERMS = {
+  television: { ko: ["TV", "텔레비전", "스마트TV"], en: ["tv", "television", "oled", "qled"] },
+  refrigerators: { ko: ["냉장고"], en: ["refrigerator", "fridge"] },
+  bidets: { ko: ["비데"], en: ["bidet"] },
+  "water-purifiers": { ko: ["정수기"], en: ["water purifier", "purifier"] },
+  dishwashers: { ko: ["식기세척기"], en: ["dishwasher"] },
+  "flagship-smartphones": { ko: ["스마트폰", "갤럭시", "휴대폰"], en: ["smartphone", "galaxy", "iphone", "5g"] },
   "coffee-machines": { ko: ["커피머신", "커피메이커", "에스프레소", "커피"], en: ["coffee machine", "espresso", "coffee maker", "coffee"] },
   "electric-blankets": { ko: ["전기담요", "전기요", "전기매트", "온열", "담요"], en: ["electric blanket", "heated blanket", "heated throw", "electric throw"] },
   "fitness-trackers": { ko: ["스마트워치", "피트니스", "트래커", "워치"], en: ["fitness tracker", "smartwatch", "activity tracker", "watch"] },
@@ -173,6 +179,12 @@ const TOPIC_SEARCH_QUERIES = {
   "portable-ac": { ko: "이동식 에어컨", en: "portable air conditioner" },
   "window-ac": { ko: "창문형 에어컨", en: "window air conditioner" },
   "air-fryer": { ko: "에어프라이어", en: "air fryer" },
+  television: { ko: "스마트 TV", en: "smart TV" },
+  refrigerators: { ko: "냉장고", en: "refrigerator" },
+  bidets: { ko: "비데", en: "bidet toilet seat" },
+  "water-purifiers": { ko: "정수기", en: "water purifier" },
+  dishwashers: { ko: "식기세척기", en: "dishwasher" },
+  "flagship-smartphones": { ko: "삼성 갤럭시 스마트폰", en: "5G smartphone" },
 };
 
 /** Meta / cross-category posts: scan title+description+tags for these lanes. */
@@ -190,6 +202,9 @@ const META_CATEGORY_LANES = [
 ];
 
 // ── Small utilities ─────────────────────────────────────────────────────────
+
+/** Meaningful 2-letter product words kept alongside digit-bearing model codes. */
+const SHORT_LATIN_TOKENS = new Set(["tv"]);
 
 const STOPWORDS = new Set([
   "and", "the", "for", "with", "from", "that", "this", "into", "over", "under",
@@ -209,8 +224,9 @@ export function tokenize(text) {
   const out = new Set();
   for (const m of raw.matchAll(/[a-z0-9]+/g)) {
     const tok = m[0];
-    // Keep short tokens when they carry digits (model numbers: 6, 5, a17, 5g).
-    if (tok.length < 3 && !/\d/.test(tok)) continue;
+    // Keep short tokens when they carry digits (model numbers: 6, 5, a17, 5g)
+    // or are meaningful product words such as "tv".
+    if (tok.length < 3 && !/\d/.test(tok) && !SHORT_LATIN_TOKENS.has(tok)) continue;
     if (STOPWORDS.has(tok)) continue;
     out.add(tok);
   }
@@ -459,6 +475,12 @@ export async function searchAliexpress(keyword, options = {}) {
     const root = data?.aliexpress_affiliate_product_query_response ?? data?.resp_result ?? data;
     const resp = root?.resp_result && typeof root.resp_result === "object" ? root.resp_result : root;
     if (resp?.resp_code != null && String(resp.resp_code) !== "200") {
+      // AliExpress answers 405 / "The result is empty" for a keyword with no
+      // matching products. That is an empty search (the caller moves on to the
+      // next query), not an API failure that ends as `api_error`.
+      if (String(resp.resp_code) === "405" || /the result is empty/i.test(String(resp.resp_msg ?? ""))) {
+        return { ok: true, wantsKeys: false, products: [] };
+      }
       return {
         ok: false,
         wantsKeys: false,

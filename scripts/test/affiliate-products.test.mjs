@@ -197,6 +197,24 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.equal(res.products[0].currency, "USD");
 }
 
+// ── 4b. AliExpress resp_code 405 (empty result) is an empty search, not api_error ──
+{
+  const res = await searchAliexpress("no-such-keyword", {
+    env: ENV,
+    fetchImpl: async () =>
+      jsonResponse({ resp_result: { resp_code: 405, resp_msg: "The result is empty" } }),
+  });
+  assert.equal(res.ok, true, "empty result must not be reported as an API failure");
+  assert.deepEqual(res.products, []);
+
+  const other = await searchAliexpress("bad", {
+    env: ENV,
+    fetchImpl: async () => jsonResponse({ resp_result: { resp_code: 403, resp_msg: "Forbidden" } }),
+  });
+  assert.equal(other.ok, false);
+  assert.match(other.error, /aliexpress_resp_code:403/);
+}
+
 // ── 5. Relevance + query building ───────────────────────────────────────────
 {
   const ranked = selectRelevantProducts(
@@ -225,6 +243,30 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   );
   assert.ok(metaQ.primary.some((s) => /monitor/i.test(s)));
   assert.ok(metaQ.primary.some((s) => /purifier/i.test(s)));
+
+  // Topics that previously had no TOPIC_SEARCH_QUERIES entry must fall back
+  // to a category query in both locales.
+  for (const [topicId, expected] of [
+    ["television", /tv/i],
+    ["dishwashers", /dishwasher/i],
+    ["refrigerators", /refrigerator/i],
+    ["bidets", /bidet/i],
+    ["water-purifiers", /purifier/i],
+    ["flagship-smartphones", /smartphone/i],
+  ]) {
+    const enQ = buildAffiliateQueries({ title: "x", topicId, tags: [] }, "en");
+    const koQ = buildAffiliateQueries({ title: "x", topicId, tags: [] }, "ko");
+    assert.ok(enQ.primary.some((s) => expected.test(s)), `${topicId} EN category query missing`);
+    assert.ok(koQ.primary.length > 0, `${topicId} KO category query missing`);
+  }
+
+  // "tv" is a meaningful 2-letter token and must match TV listings.
+  const tvRanked = selectRelevantProducts(
+    [{ name: "Samsung 65-inch QLED TV" }, { name: "Coffee machine" }],
+    "smart TV",
+  );
+  assert.equal(tvRanked.length, 1);
+  assert.equal(tvRanked[0].name, "Samsung 65-inch QLED TV");
 }
 
 // ── 6. End-to-end enrichment (idempotent) + disclosure + images ─────────────
@@ -286,6 +328,25 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   // Gate: enriched post passes publish phase with keys configured
   const gate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
   assert.deepEqual(gate.errors, []);
+}
+
+// ── 6b. All-empty searches end as no_relevant_products, not api_error ──────
+{
+  const { root, slug } = makeTempRoot();
+  const out = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl: async (url) => {
+      const u = String(url);
+      if (u.includes("api-gateway.coupang.com")) {
+        return jsonResponse({ rCode: "0", data: { productData: [] } });
+      }
+      return jsonResponse({ resp_result: { resp_code: 405, resp_msg: "The result is empty" } });
+    },
+    now: new Date("2026-12-24T09:00:00Z"),
+  });
+  assert.equal(out.status, "no_relevant_products");
+  assert.deepEqual(out.errors, []);
 }
 
 // ── 7. Gate: zero links blocked only when keys configured at publish ───────
