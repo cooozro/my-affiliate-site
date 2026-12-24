@@ -1,5 +1,5 @@
 {
-  "topicIndex": 18,
+  "topicIndex": 14,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -21,7 +21,8 @@
     "laptops",
     "smart-home-cameras",
     "television",
-    "dishwashers"
+    "dishwashers",
+    "air-fryers"
   ],
   "lastPublishAt": "2026-12-24T06:50:22.993Z",
   "nextPublishAt": "2026-12-24T08:07:42.867Z",
@@ -647,11 +648,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "bedding-vacuums",
-      "cluster": "home-cleaning",
-      "at": "2026-12-20T12:22:39.839Z"
-    },
-    {
       "id": "gaming-consoles",
       "cluster": "gaming",
       "at": "2026-12-20T23:48:29.471Z"
@@ -808,6 +804,12 @@
       "category": "kitchen",
       "taxonomyGroup": "주방가전/소형주방",
       "at": "2026-12-24T06:54:54.201Z"
+    },
+    {
+      "id": "air-fryers",
+      "category": "kitchen",
+      "taxonomyGroup": "주방가전/조리",
+      "at": "2026-12-24T08:25:54.916Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1182,6 +1184,17 @@
       "fallbackReason": null,
       "keyword": null,
       "at": "2026-12-24T06:54:54.135Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "dishwashers",
+      "toneVariant": "checklist-hook",
+      "slug": "2026-dishwashers-model-deep-dive",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": null,
+      "at": "2026-12-24T08:25:54.853Z"
     }
   ],
   "modelPickHistory": [

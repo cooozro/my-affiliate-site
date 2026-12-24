@@ -3311,6 +3311,32 @@
       "contentHash": "f64c43ed93464bc2b59cd188a3d354a2d0e4ad854ff638be57092d5960d852ce",
       "provider": "pexels",
       "registeredAt": "2026-12-24T06:53:47.382Z"
+    },
+    {
+      "slug": "2026-dishwashers-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T08:25:11.709Z"
+    },
+    {
+      "slug": "2026-dishwashers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/1447956/pexels-photo-1447956.jpeg",
+      "assetKey": "pexels:1447956",
+      "hash": "8967ac428d7d8ec01785d1ca1ee8bb03aab9c57819b81236de0520ec73147a93",
+      "contentHash": "8967ac428d7d8ec01785d1ca1ee8bb03aab9c57819b81236de0520ec73147a93",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T08:25:25.006Z"
+    },
+    {
+      "slug": "2026-dishwashers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/794806/pexels-photo-794806.jpeg",
+      "assetKey": "pexels:794806",
+      "hash": "2ebbbbacccabcfbdf215f9a3c56287e1fe2d82087cd6a34b2ecd4b39386e6203",
+      "contentHash": "2ebbbbacccabcfbdf215f9a3c56287e1fe2d82087cd6a34b2ecd4b39386e6203",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T08:25:34.545Z"
     }
   ]
 }
