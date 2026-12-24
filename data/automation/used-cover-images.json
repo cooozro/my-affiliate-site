@@ -3260,6 +3260,23 @@
       "contentHash": "6d63f647552eb411c4e399823de3b3bb90712c2f72fe0b5d3424114ce6d0afce",
       "provider": "pexels",
       "registeredAt": "2026-12-23T22:42:18.773Z"
+    },
+    {
+      "slug": "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T00:47:00.021Z"
+    },
+    {
+      "slug": "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224",
+      "url": "https://images.pexels.com/photos/11296142/pexels-photo-11296142.jpeg",
+      "assetKey": "pexels:11296142",
+      "hash": "e3f384dd8afd09d8b0bdb2c1fc457890092b2234cbcd86e2e2493a68b38058ea",
+      "contentHash": "e3f384dd8afd09d8b0bdb2c1fc457890092b2234cbcd86e2e2493a68b38058ea",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T00:47:14.311Z"
     }
   ]
 }

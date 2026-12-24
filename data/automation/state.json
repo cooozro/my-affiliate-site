@@ -898,6 +898,11 @@
       "id": "solo-apartment-essentials",
       "type": "household-type",
       "at": "2026-12-23T22:43:09.486Z"
+    },
+    {
+      "id": "under-300-cross-category",
+      "type": "price-tier-cross",
+      "at": "2026-12-24T00:48:35.975Z"
     }
   ],
   "roadmapPhase": "format-rotation",
@@ -1077,6 +1082,17 @@
       "fallbackReason": null,
       "keyword": "best home tech under 300 dollars cross category comparison 2026",
       "at": "2026-12-23T22:43:09.456Z"
+    },
+    {
+      "writingMode": "benchmark",
+      "contentProfile": "head-to-head",
+      "topicId": "meta-solo-apartment-essentials",
+      "toneVariant": "myth-bust",
+      "slug": "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": "single person apartment essential appliances buying guide 2026",
+      "at": "2026-12-24T00:48:35.954Z"
     }
   ],
   "modelPickHistory": [
