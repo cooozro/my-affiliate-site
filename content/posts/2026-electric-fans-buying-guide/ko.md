@@ -82,7 +82,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 서큘레이터는 선풍기처럼 몸에 직접 바람을 맞기보다 에어컨·창문 쪽 공기를 방 안 구석까지 섞는 용도에 맞습니다. 판매 제목에는 풍량(CFM), 소비전력, 소음, 상하·좌우 각도 조절 범위가 없으므로 판매 페이지에서 확인하세요. 2만 원 안팎의 소형 모델이라 넓은 거실 전체를 순환하기보다 침실·작은 방에 적합합니다.
 
-**장점:** 19,900원에 서큘레이터를 로켓배송으로 구매할 수 있는 최저가 모델입니다.
+**장점:** 19,900원에 서큘레이터를 로켓배송으로 구매할 수 있는 가장 낮은 가격의 모델입니다.
 
 **한계:** 풍량·각도 조절 범위·소음 표기가 제목에 없어 판매 페이지 확인이 필요합니다.
 
@@ -91,8 +91,6 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 <p><a href="https://link.coupang.com/a/jDustToH1M" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 듀플렉스 DP-24BF 현재 가격 보기 →</strong></a></p>
 
 ### 3. 홈플래닛 베이직 타워 선풍기 — 29,990원
-
-![홈플래닛 베이직 타워 선풍기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/4HLPkVmvhyFJQdwd4EBwdejQCWFk-j_He5cbdQetH_dgEBoj5Zbg4MPPcci85LxAO2Q8ZF6xLkk0b9yIZfxdNWh_ctj2LlRYClD96_khr3Oc-8tzcq9PgJrGtltnZELNfLQAtQTpELbAadlLzm-29gYzvuxy3DJqX_pGN4BbNjoQl1H7Sti6iJNxls6Quk04wQjbcDy61DTviwMc97n4EAgWEOZcVe5Ih6OiHGnGhOpiXuEs-85zD3yw1JE5oa372oPHoJmpPYoyu6pfIe2Adhy48j6C4vf6oG4B4AzjepjxuJVXsEVp5_SujfrHZ-BAkk2cDz84XwFk6bVpo_zTKDdqAJzEpZ3KAC4Z5wMS3smRxuTGdtA7n574v8d4njYBP3CNP_X8WAIhoSnxSFOm5pAmWKHvseVOE2vuUHDW-SS33UPXlAH0eHLfroK0wYosc-_djRw6c_i6eVR2Fasz0HwVsaP3ZQztE4TosNuGYt7kQxj3q_SCQQvxIZMozGBqBapu07bZEEHal9M48ZHmZ7LO)
 
 판매 제목에 홈플래닛, 베이직 타워 선풍기라고 적힌 모델입니다. 조회 가격은 29,990원이고 로켓배송 표시가 있습니다. 바닥 면적을 적게 차지하는 세로형 타워 선풍기로, 원룸·좁은 거실에서 자리를 아끼고 싶을 때 보는 형태입니다.
 
@@ -104,11 +102,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **추천 시나리오:** 원룸·좁은 침실에서 바닥 자리를 아끼며 선풍기를 두고 싶은 경우.
 
-<p><a href="https://link.coupang.com/a/jDustYkupE" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈플래닛 타워 선풍기 현재 가격 보기 →</strong></a></p>
-
 ### 4. 신일 스탠드형 선풍기 30cm(12인치) SIF-1214CPNK — 49,900원
-
-![신일 스탠드형 선풍기 SIF-1214CPNK (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/HBvbeFMulkG3tCUsHC--d31ohSeudu0YXMr4SZ47qzVyt5ACWKMs3SrnVXw5eoatw9MZgCAQkVF-g7uY84poqLZ3giY9UdQjhh5yJGFIl-QLr0xEefkZLVDNFAdwiiqpvhslwvVjpXNV50tR8WIsn3RW8IvMytACAeP3VJ70mO3vb3TvXw73lnFp3Nc8-Qu_2fKr3KLJBFnP84Z2eU3aX-2vhZV_T9Wa4Y3GqF_91V-Wc-gQtEHEA2YPAmxN2LH-T5nsZ8Yyi30xiPom_C0NWUHOA54ZIGiZP9aGEW-wxeiX-EMSJzmtLQrEXtMhC43r17z638_jd-8ORyqj1DukzxgCi0M0Nk-oeIB8oyJcmRdzAYj36amkuhlDPvx9oaXQ0Tu69eFhkR81W0RMfPbnXxAYblY-Y3b5tqTK3ZzaNEpJdXCickRp-_CltAgVgH9aNG29KBzQDZGggCMozPQZ50syJvS1EuyHNrDL9xf50ZFikkZecIhfJvTbI1KZeXM_EmOt-7E3KTS-)
 
 판매 제목에 신일 스탠드형 선풍기 30cm(12인치), 모델명 SIF-1214CPNK라고 적힌 모델입니다. 조회 가격은 49,900원이고 로켓배송 표시가 있습니다. 12인치(30cm) 날개 지름이 제목에 명시된 브랜드 스탠드형으로, 저가 모델보다 날개가 큰 편입니다.
 
@@ -120,11 +114,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **추천 시나리오:** 브랜드 보증과 12인치 날개를 5만 원 안쪽에서 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDust1t7D2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 신일 SIF-1214CPNK 현재 가격 보기 →</strong></a></p>
-
 ### 5. 샤오미 미지아 충전식 스탠딩 무선 선풍기 — 91,770원
-
-![샤오미 미지아 충전식 스탠딩 무선 선풍기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Ls1ZaVjQjohEHkAzLsmZSfuCbze9ef8X2IkNp77B_B9bzHq9V3cPE19gNKW9aBNO-PSUl2ljfFVe8K5I2FYK1Vwp9p8wZzV78EALrV5Q8w-ozk-JlgllVJAJnuSOgfCgGCETDsD15-IbZag68T4NL5eMSrpFqggSfvpHS5JR_Vm4c6L6ocUJBr2-kC4wb1zeL4v7CMKHRUgbvwcB7gFpTNFJJxi5-Www0h9I2Lv87yAl6xCwnc9ed0cenX63-18SXFoL2cFhTNPl1cVBqCGXybeJEKwzKlAecFlgegTBvcCwiylrwhaPNf-1i8gH-ofhF_V9nqNmMo69sjzRkLTi6x_RKvbl-dOedHlRSFiayD6q-EDXlGtgsqc2XQa33z8WzDikoalmnDrrRB3TWQrgQOuz2G9r6BRJWprwaueiuQrKCq1UluU40txNJbCXXNgLo81lYfJKiEcYwSnWheB8O9n2TpJ4FtPDmEIdPc78sGerYakmAltM2wjNQq1l22Y3z_WKBfG9gHh0ovoeZugBUXycZe3sV_MkgUq-OG0kQZan-R4q)
 
 판매 제목에 샤오미 미지아, 충전식 스탠딩 무선 선풍기라고 적힌 모델입니다. 조회 가격은 91,770원이고 로켓배송 표시는 없습니다. 이 글의 쿠팡 5종 중 가장 비싸지만, 전원 케이블 없이 충전해서 쓰는 무선 스탠딩 선풍기입니다.
 
@@ -136,13 +126,9 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **추천 시나리오:** 캠핑·베란다·정전 대비용 무선 선풍기를 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDust6EHts" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샤오미 미지아 무선 선풍기 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 휴대용·캠핑 선풍기 4종 (2026년 12월 20일 조회)
 
 ### 1. TOPK 4인치 USB 미니 팬 — $5.04
-
-![TOPK 4인치 USB 미니 선풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6d35988cb2af4cc090d51ee76d237d74X.jpg)
 
 판매 제목에 TOPK, 4인치 USB 미니 팬, 캠핑용, 3단 풍속, 저소음, 360도 조절 스탠드라고 적힌 리스팅입니다. 최근 주문 수 13,111건, 표시 정가 $10.08에서 50% 할인된 $5.04로 조회됐습니다. 책상·캠핑 테이블에 두는 소형 USB 팬입니다.
 
@@ -154,11 +140,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **추천 시나리오:** 책상 위·캠핑 테이블에서 얼굴 앞 바람을 원하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4Sm4iSD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TOPK 미니 팬 현재 가격 보기 →</strong></a></p>
-
 ### 2. 접이식 핸디 무선 선풍기 (5단, 1800mAh) — $3.12
-
-![접이식 핸디 무선 선풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfd39cb079384032b4c6d9a224888f5aL.jpg)
 
 판매 제목에 휴대용 핸디 미니 팬, 접이식 목걸이 선풍기, 5단 풍속, USB 충전, 거치대, 표시 화면, 1800mAh라고 적힌 리스팅입니다. 최근 주문 수 29,919건, 표시 정가 $8.90에서 65% 할인된 $3.12로 조회돼 이 글의 알리 4종 중 주문 수가 가장 많습니다.
 
@@ -170,11 +152,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **추천 시나리오:** 외출·통학·등산 중 손에 들고 쓰는 개인용 바람.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2u0uhnX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 접이식 핸디 선풍기 현재 가격 보기 →</strong></a></p>
-
 ### 3. 12000mAh 캠핑 써큘레이터 (리모컨, LED) — $18.21
-
-![12000mAh 캠핑 써큘레이터 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S55566ae80bf5472f8bf83f8a65a94a7cW.png)
 
 판매 제목에 12000mAh 휴대용 천장형 팬, 야외 캠핑 팬, 텐트 공기 순환, 충전식 전동 팬, 리모컨, LED 라이트라고 적힌 리스팅입니다. 최근 주문 수 9,789건, 표시 정가 $37.94에서 52% 할인된 $18.21로 조회됐습니다. 텐트 천장에 거는 형태와 스탠드형 겸용으로 쓰는 캠핑용 선풍기입니다.
 
@@ -186,11 +164,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **추천 시나리오:** 캠핑 텐트 안 공기 순환과 조명이 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3bHVuyN" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 12000mAh 캠핑 팬 현재 가격 보기 →</strong></a></p>
-
 ### 4. 20000mAh 캠핑 팬 6-in-1 — $19.77
-
-![20000mAh 캠핑 팬 6-in-1 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5955232b1f804a2baa2f8fe4eeef4b381.jpg)
 
 판매 제목에 20000mAh 야외 캠핑 팬, 6-in-1, 휴대용 충전식 무선 텐트 천장 팬, LED 라이트, 캠핑 공기 순환이라고 적힌 리스팅입니다. 최근 주문 수 4,268건, 표시 정가 $21.46에서 7% 할인된 $19.77로 조회됐습니다. 20000mAh 배터리와 여러 기능(6-in-1)을 표기한 캠핑용 선풍기입니다.
 
@@ -201,8 +175,6 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 **한계:** 6-in-1 기능 구성과 무게·소음을 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 캠핑에서 장시간 바람과 조명·보조배터리 기능을 함께 원하는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3L0CRJP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 20000mAh 캠핑 팬 현재 가격 보기 →</strong></a></p>
 
 ## 용도별로 다시 맞춰 보는 선택
 
@@ -216,7 +188,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 **무선·이동용:** 샤오미 미지아 무선(91,770원). 콘센트 없는 곳에서 쓰는 충전식 스탠딩. 가볍게 들고 다니려면 알리 접이식 핸디($3.12)나 20000mAh 캠핑 팬($19.77)이 대안입니다.
 
-## 구매 전 체크리스트
+## 선풍기 결제 전에 확인할 다섯 가지
 
 1. **풍량(CFM)과 날개 지름을 확인한다.** 판매 제목에 없으면 판매 페이지에서 확인합니다. 좁은 방은 12인치급, 넓은 거실은 더 큰 날개나 서큘레이터가 맞습니다.
 2. **소음(dB)과 저소음 모드를 확인한다.** 수면용이라면 dB 표기와 후기를 봅니다. "무소음" 문구만으로는 판단하기 어렵습니다.
@@ -246,14 +218,7 @@ publishedAt: '2026-07-03T02:11:09.745Z'
 
 USB 충전식이면 국내에서도 쓸 수 있지만, 배터리 인증·품질과 AS는 감안해야 합니다. 12000mAh·20000mAh 같은 대용량 배터리 제품은 충전 시간과 무게를 확인하고, 리모컨·LED 등 표기 기능이 실제로 포함되는지 판매 페이지에서 확인하세요. 주문 수가 많고 사진이 구체적인 리스팅을 고르세요.
 
-## 관련 가이드
-
-- [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — 선풍기와 함께 쓸 에어컨 선택 기준입니다.
-- [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 에어컨 종류별 전기료 비교입니다.
-- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 선풍기와 함께 실내 공기 순환을 챙길 때 참고하세요.
-- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 에어컨과 선풍기를 같이 쓰는 방별 구성입니다.
-- [냉풍기·기화식 쿨러, 2만 원 미니부터 업소용 대형까지 — 습도와 풍량으로 고르기](/ko/blog/2026-evaporative-coolers-buying-guide) — 선풍기·쿨러·이동식 에어컨 비교입니다.
-## 최종 평가
+## 결론: 풍량·소음·용도로 고른 선풍기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -264,3 +229,11 @@ USB 충전식이면 국내에서도 쓸 수 있지만, 배터리 인증·품질�
 | 샤오미 미지아 무선 (91,770원) | 콘센트 없는 곳에서 쓰는 무선 스탠딩을 원한다 | 가격을 낮추거나 배터리 사용 시간을 확인해야 한다 |
 
 선풍기는 **풍량과 날개 크기 → 소음 → 소비전력 → 형태** 순서로 고르면 실패가 적습니다. 2만 원대 기본 스탠드는 홈플래닛 FTS35-25T(21,990원), 에어컨 바람 순환은 듀플렉스 DP-24BF(19,900원), 좁은 방 타워는 홈플래닛 타워(29,990원), 브랜드 스탠드는 신일 SIF-1214CPNK(49,900원), 무선은 샤오미 미지아(91,770원)가 각각 맞습니다. 휴대·캠핑용은 알리익스프레스에서 저렴하게 보충할 수 있습니다. 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 스펙을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist)
+- [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head)
+- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide)
+- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide)
+- [냉풍기·기화식 쿨러, 2만 원 미니부터 업소용 대형까지 — 습도와 풍량으로 고르기](/ko/blog/2026-evaporative-coolers-buying-guide)

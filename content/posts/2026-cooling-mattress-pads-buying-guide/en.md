@@ -94,8 +94,6 @@ The listing reads **INHAND, Cool Sleep, summer cooling pad, 100% cool cooling ma
 
 ### 2. Hanil Medical Obhue premium ice cooling mat (grey) — ₩21,900
 
-![Hanil Medical Obhue ice cooling mat (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/KcxZMFbls7tJU99ZKfGjBu9-LO9H27EvEjmT0fCvk0VGez4zqdeO9vq-tETiDJaivocYxdhXGtkUuStr0asSHqL5-071f0ohHyOYoSXg82X3WdGPgbaeXMidSsvHqmwLga7VlBCv27xcXxVxKv0M_mBE8S_vQ3qg20nqYcM7Mb05dWt3fIG7BZrrrhLHTK264GsoRFn7fA1fyXVm8lU9sMVnvYZMGX314NuQ056v_ZKl5IlnAHabgcSy0wq-RmmMFqEgq4lior04rK5v9OyHv-0UaaO7Cyw03U1FlePNAxWkzgCD3VEAyUNuGfxHdU9n2BUn-l_0G0_-RJW83b-cmLyNOCED3ZQCqBK6N_Wn-7-ZdU1jcKF-ld1YQKJpqSc6iIjIWc2tK5aWoYMQWcDq8X-J_2sL-ALWFaf3olgpgroTWn4E2NwFYs56j6mco58V5QW_scvV_3iGTpEfOjtMdi2mCRfuyyBf_rejrmc0Lh1xTEHUMdcwXBvzQnbGI75hDFqtn4DNKQ==)
-
 The listing reads **Hanil Medical, Obhue, premium, ice cooling mat, grey**. The checked price was ₩21,900 with a Rocket Delivery badge. It is a branded ice cooling mat in the low ₩20,000s.
 
 **Strengths:** A branded cooling mat at ₩21,900 with Rocket Delivery and ice-cooling fabric stated.
@@ -103,8 +101,6 @@ The listing reads **Hanil Medical, Obhue, premium, ice cooling mat, grey**. The 
 **Limits:** Fabric composition, certification, washability and size options need checking on the product page.
 
 **Best for:** A household that prefers a brand-name cooling mat in the ₩20,000 range.
-
-<p><a href="https://link.coupang.com/a/jDxpjPAxKm" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Hanil Obhue ice cooling mat on Coupang →</strong></a></p>
 
 ### 3. Ondacool cooling pad (summer cooling mattress pad, OEKO-TEX) — ₩22,490
 
@@ -122,8 +118,6 @@ The listing reads **Ondacool, cooling pad, summer cooling mattress pad, OEKO-TEX
 
 ### 4. Bomond made-in-Korea cooling pad (modern grey) — ₩26,900
 
-![Bomond made-in-Korea cooling pad (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/diHkpK5F5dwcZGMhdmtZtj6aiRlLuEzOXXkX7aFofGf8pwZrh4nNB5aTH2kziLwKH6_-vKfN_iV7jBouefBDyAUNC1E4eINfCplfqFjDNTXsUjyg14TXis12wknGet4rz-e5HoaUT02WwxRic_hhifsgIKI3xkimldJC2bzcm7GIBPuvXohsZ0bXaKGlDm7x9VXlcMvz-2uVlH_Vv2-Hnobm_YglTL_Np-u-GjcdDD6sY6GghvbFN1YksiGdBIeelb0dYqHbPj9zHZwrdSyMJaw7jTBY2EOVYyPdersT7zsRq-sxD5HXPebAxzB046MyQ74a0xguO3wnZHnaVQrXc6ZufE_IgS5wDGGetA-_piSz937A4AyPKIz8ss4hLHSouzV04tZpW1YFKBNv6sxOxFzhyUVNlLti3ncnd7UWIuIqgTfXWzYJ5tIGdtnnBxPy7GcGXdqYwpFsE8U-mH9m0aNkSHr6fgA-CW71EnOpPtGy-z6n97W06TXAe1fBdFaKWCJFTGXKCnE=)
-
 The listing reads **Bomond, made in Korea, cooling pad, modern grey, cooling mat**. The checked price was ₩26,900 with a Rocket Delivery badge. A late-₩20,000 cooling pad that states Korean manufacturing.
 
 **Strengths:** A made-in-Korea cooling pad at ₩26,900 with Rocket Delivery, in a modern grey that matches bedding easily.
@@ -132,29 +126,21 @@ The listing reads **Bomond, made in Korea, cooling pad, modern grey, cooling mat
 
 **Best for:** A household preferring Korean manufacturing and a neutral colour.
 
-<p><a href="https://link.coupang.com/a/jDxpj1AQSq" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Bomond cooling pad on Coupang →</strong></a></p>
-
 ### 5. Numero high-density cooling pad (KC certified) — ₩49,000
 
-![Numero high-density cooling pad (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/Cjt1YEJH5NwU_5D2Cm5LGe8lgXmm5xjBPzdfWFTcO_oUk5sjCKfhN3otNPL4v_mtN-uka0qMzVUNyGzYtq5SxgBm-Yeyowz5EpONhS1UTBBBM5Q2gkF222O6JzPKDBbM_S9CVy3qsqBx_gtP0Dv7D-nEErGEhNzrrtwAu8KHy-T7RW3DVykENTsLedir3AK19HTLSG35TnyzrLE7A3FrDVV2-06GlLzMhW0V_G_O1CNY7dQIZtOMvQmUe8LlQOp-p1ZeUfT8zYM_hNbhq6C3gzHreTKZTaGwT1znTIZq5zWhoV22-aX9qJueNIwnxpi05pLQNO-wzdtv705INApBG2vbKOXPnVaAa1xP_skYAboCxQmIiGuQAcZN__Tu9qBECKonv-4Xt3hSMxsfgUktKDK0Upx8Qa11IfRtLO0yn9epkOhFoQfzC8CGfx2G1S7HQqroanYKHfWp7ipZGEawtw3lz3tkrCcp07z1UDmGH1ukv1D2rNXV9RA99ZiaN9qTgzhXaOrqi6gpv4bl0ejL2u4-l1dZY0XGJ6cgn7QcjIViGik=)
+The listing reads **Numero, high-density cooling pad, summer cooling mat, KC certified**. The checked price was ₩49,000 with a delivery-condition note on the listing (no Rocket Delivery badge). It is the most expensive Coupang pick here and states **high density and KC certification**.
 
-The listing reads **Numero, high-density cooling pad, summer cooling mat, KC certified**. The checked price was ₩49,000 with free shipping (no Rocket Delivery badge). It is the most expensive Coupang pick here and states **high density and KC certification**.
-
-**Strengths:** High-density fabric and KC certification stated, with free shipping at ₩49,000.
+**Strengths:** High-density fabric and KC certification stated, with a delivery-condition note at ₩49,000.
 
 **Limits:** More than twice the price of the others, not Rocket Delivery, and thickness, washing method and size need checking on the product page.
 
 **Best for:** A buyer who prioritises thickness, finish and certification over a ~₩20,000 price.
-
-<p><a href="https://link.coupang.com/a/jDxpj6e18e" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Numero high-density pad on Coupang →</strong></a></p>
 
 ## Four cooling sheets, pads and blankets to consider on AliExpress (checked 20 December 2026)
 
 AliExpress has many **low-priced cooling sheets, pads and blankets**, though Korean KC or OEKO-TEX certification is hard to verify. The four below are priced in US dollars; check fabric, size, washing method and certification on the product page before ordering.
 
 ### 1. Summer cooling fitted sheet (elastic band) — $5.38
-
-![Summer cooling fitted sheet (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Se852d1662f754cbcab67f00c5352225cw.jpg)
 
 The listing title reads **Summer Cooling Fitted Sheet, Breathable Fabric With Elastic Band, Solid Color, Skin-friendly Fitted Sheet Cooling For Night Sleep**. It showed 662 recent orders, with a listed original price of $10.77 discounted 50% to $5.38. It is a summer cooling sheet that stretches over the mattress with an elastic band.
 
@@ -164,11 +150,7 @@ The listing title reads **Summer Cooling Fitted Sheet, Breathable Fabric With El
 
 **Best for:** Swapping an ordinary sheet for a cheap cooling sheet in summer.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3lKC6NP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the summer cooling fitted sheet on AliExpress →</strong></a></p>
-
 ### 2. Carbon fibre ice-silk cooling pad set with pillowcases — $11.60
-
-![Carbon fibre ice-silk cooling pad set (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf4ed568bccb94a1bb1a211945d25dedcI.jpg)
 
 The listing title reads **Summer Cooling Bed Pad, Light Luxury Carbon Fibres, Sleeping Cool Bed Mat, Ice Silk Mats with Pillowcases, Smooth Mattress Cover Set**. It showed 320 recent orders, with a listed original price of $17.57 discounted 34% to $11.60. It states carbon fibre and ice silk with pillowcases included.
 
@@ -178,11 +160,7 @@ The listing title reads **Summer Cooling Bed Pad, Light Luxury Carbon Fibres, Sl
 
 **Best for:** Matching both the pad and pillowcases to a cooling fabric.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3ZILAsN" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the carbon cooling pad set on AliExpress →</strong></a></p>
-
 ### 3. Ice-silk jacquard cooling pad (for dorms and studios) — $10.71
-
-![Ice-silk jacquard cooling pad (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S9d80daef26b64b17bcddf19c842c290fK.jpg)
 
 The listing title reads **Summer Ice Silk Cooling Pad, Breathable Jacquard Mattress Cover with Nonwoven Surface for College Student Dorm Bedroom Cool Sleep**. It showed 364 recent orders, with a listed original price of $21.41 discounted 50% to $10.71. It states an ice-silk jacquard face with a nonwoven backing.
 
@@ -192,11 +170,7 @@ The listing title reads **Summer Ice Silk Cooling Pad, Breathable Jacquard Mattr
 
 **Best for:** A thin cheap cooling pad for a dorm bed or studio mattress.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3bK2MFb" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the ice-silk cooling pad on AliExpress →</strong></a></p>
-
 ### 4. Double-sided cooling blanket (silky summer quilt) — $11.41
-
-![Double-sided cooling blanket (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Se77bba39f37948039bb0202286a52519b.jpg)
 
 The listing title reads **Cooling Blanket for Bed, Silky Air Condition Comforter, Lightweight Cooled Summer Quilt with Double Side Cold & Cooling Fabric**. It showed 829 recent orders, with a listed original price of $23.77 discounted 52% to $11.41. It is a thin summer quilt with cooling fabric on both sides.
 
@@ -205,8 +179,6 @@ The listing title reads **Cooling Blanket for Bed, Silky Air Condition Comforter
 **Limits:** It is a quilt, not a pad, so a separate pad is needed for mattress cooling; fabric and washing method need checking on the product page.
 
 **Best for:** Replacing a heavy summer quilt with something thin and smooth.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4nJcKKZ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the cooling blanket on AliExpress →</strong></a></p>
 
 ## Frequently asked questions
 
@@ -230,14 +202,7 @@ It varies. Check the wash-care note on the product page (cold wash, mild deterge
 
 Check fabric content (polyester, nylon, rayon and so on), size, washing method, certification and shipping time. The price is low, but returns after delivery can be hard, so read the size chart carefully before ordering.
 
-## Related guides
-
-- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — choosing mats for the opposite season.
-- [Electric blanket safety marks, timers and wash care: what the labels really mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — explaining electrical mat safety labels.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio sleep-comfort appliances.
-- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer cooling and sleep gear together.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bedroom humidity and sleep comfort.
-## Key takeaways
+## Five things to remember when buying a cooling mattress pad
 
 1. **A passive cooling pad is a supporting layer.** The first touch is cool, but overnight cooling still needs an air conditioner or fan.
 2. **Read fabric and certification.** Check the certification stated in the title, such as OEKO-TEX (Ondacool) or KC (Numero).
@@ -245,7 +210,7 @@ Check fabric content (polyester, nylon, rayon and so on), size, washing method, 
 4. **Measure size and fixing method first.** Cover, elastic strap and pad types differ.
 5. **Use AliExpress for sheets and blankets as extras.** A cheap cooling fitted sheet ($5.38) or cooling blanket ($11.41) adds a layer.
 
-## Final Verdict
+## Bottom line: the cooling pad that fits your bed and certification
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -258,3 +223,11 @@ Check fabric content (polyester, nylon, rayon and so on), size, washing method, 
 | Ali cooling blanket ($11.41) | You need a thin summer cooling quilt | You expect mattress cooling from a quilt |
 
 Choose a cooling pad in the order **size and fixing → fabric and certification → washing method → price**. For the lowest entry, INHAND Cool Sleep (₩18,400); for certification, Ondacool (₩22,490); for made-in-Korea, Bomond (₩26,900); for high density and KC, Numero (₩49,000). The AliExpress cooling sheet ($5.38) and cooling blanket ($11.41) work best as extra layers alongside a pad.
+
+**Further reading**
+
+- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide)
+- [Electric blanket safety marks, timers and wash care: what the labels really mean](/en/blog/electric-blanket-safety-timers-wash-care-2026)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide)
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)

@@ -61,7 +61,9 @@ The Homeplanet ultrasonic humidifier 4L lists **ultrasonic, 4L** at ₩23,690 wi
 
 The ROUNY Air Humidifier on AliExpress lists **4L capacity, ultrasonic, low-water protection, 360°, quiet, BPA-free** at $12.83 (11% off $14.52, 821 recent orders, 95.9% rating). It is a cheap 4L ultrasonic model; check plug type and certification.
 
-## Evaporative humidifiers: the easiest to keep free of mould
+## Evaporative, hybrid and heated humidifiers: mould control and sterilising compared
+
+### Evaporative humidifiers: the easiest to keep free of mould
 
 An evaporative unit wets a filter or wick and blows air through it so water evaporates naturally. It does not spray droplets, so white dust is rare, and the air comes out slightly cooler. The maintenance point is the filter: it can collect scale and mould and needs washing or replacement.
 
@@ -69,7 +71,7 @@ The Smartmi Evaporative Humidifier 3 Lite lists **Smartmi, evaporative, Humidifi
 
 The Sochen natural evaporative humidifier lists **natural evaporative, large capacity, humidity control, UV, evaporative, easy cleaning** at ₩113,520 with Rocket Delivery. It pairs evaporative operation with a UV claim and humidity control; check the filter interval and cleaning method on the listing.
 
-## Hybrid and heated models: when sanitising matters most
+### Hybrid and heated models: when sanitising matters most
 
 Hybrid units combine two or more methods. Many list 100°C heating or UV sterilisation, which suits households worried about scale and bacteria. They use more power and need care around hot steam.
 
@@ -109,8 +111,6 @@ The listing reads **Homeplanet, ultrasonic humidifier, 4L**. The price checked o
 
 ### 2. Smartmi Evaporative Humidifier 3 Lite (European version) — ₩193,500
 
-![Smartmi Evaporative Humidifier 3 Lite (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/F1yojTMXvoI1ZKMjF8NGdadoMIm6xuctiVPq77AOlpos9Mq9MyFsuVa9FHQtpW2CS1lvV1XeDNcJcOXUDz4L38EB1o1GjZbpPb2b0x46BQlk9fb0iZGpy4fkHU0rNkNe4O5xBIJqkF0rG7W5DjodAuCyAbaMFHw-C3yswp8y9gmGdNKqYz6dEIPGnfEsYS8cvVSlogPO2y-6La7QxGSQFNOJ58W_-Znn8tV3pQbcJ4ZwYlF_8oTViv3A__lI7r86hsKNsumm2jwtYsvAoVe3LHOABuGrk45b0CH1C7Y1xDrX6jAMVpC_AGszAmIUegvPhFkINz9oxEKa0vuYZ9msqSeLsd-nXJoHbCTLeca1cqGhW4v_zzudewe94p4wxNceEvRHGoHWw8m0VNPZ9FIqsEjbYRgRvpBvhmaqmjfhU05YaewQTqxdM0t1kiY2-oPVLENTKNV5myHgvf5DNUd06LJ1oKZ_1EIOH67aIh9Q3P0L_vTRmV6Bv0U6kOrA2hR-ZBeO5Wj6XE2-nmYMzKMsbRx9t9S6sjHTzh2uH4NznRhD3PnU)
-
 The listing reads **Smartmi, evaporative humidifier 3 Lite, European version**. The price checked on 20 December 2026 is ₩193,500. It evaporates water through a filter, avoiding fine droplets and white dust.
 
 **Strengths:** evaporative operation with little white dust, and the air comes out cooler.
@@ -118,8 +118,6 @@ The listing reads **Smartmi, evaporative humidifier 3 Lite, European version**. 
 **Limits:** priced around ₩190,000, marked as a European version so check plug and voltage, and filters cost money to replace.
 
 **Best scenario:** a living room or child's room that wants dust-free natural evaporation.
-
-<p><a href="https://link.coupang.com/a/jDzagTLn7A" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Smartmi Evaporative 3 on Coupang →</strong></a></p>
 
 ### 3. Sochen natural evaporative humidifier (humidity control, UV, easy clean) — ₩113,520
 
@@ -137,8 +135,6 @@ The listing reads **Sochen, natural evaporative humidifier, large capacity, humi
 
 ### 4. Diop×Duplex hybrid humidifier 6L, white, THF02 — ₩49,800
 
-![Diop×Duplex hybrid humidifier 6L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Qp7Y89Vl0jeZK2syQsE6Enf1HwDOAuA5nb_PWU274R-oAP8OB101H1cpH1IR9lWv-696qxeBBdemHb6KLW7mgZW261Kzox5DAJvJjCvpMRooT4JHi15hRjQW8-9yflfSReg3yMSOu-R6Wfqm3MbabThkHYJ7GRla22-RJEuI_TA3SWiEelJkyTfQLW_QSarw-hecf1Je9mDWB0xoNxo8kaGNiqm1elX72-N8lubfdSjRoElKmGGDBEWh71KQGmPbQsAjWGL9AF-hTJ1Q_sxWV_LDPzJUcD1heUM9wIbCJuaVhPGEPd3jYT-kReO7hAF94jWJtsx9AqXP8g89XnAlqDGIxS436-CBhS18iNMf8fvcCA9YQ_fdroc3piwB8voYzVOQRlclTbIrYyTnmdZ8f_DPtefMrSA4aU2cfARG7oRzEYp6FTsHCKgVav2mxfewDP9eP7LfS2-YfF7MRIHeQbyJsumxFkzYKaYKjMJfb4UtIZv02AbdgxICjeJylanndu2wYK82J_Vy5fe-fwP1dXH-wXXD7zt9kA7beiJIvkF3_eHy)
-
 The listing reads **Diop, Duplex, hybrid humidifier, 6L, white, THF02**. The price checked on 20 December 2026 is ₩49,800 with Rocket Delivery. It is a 6L hybrid humidifier.
 
 **Strengths:** a 6L hybrid humidifier for ₩49,800, a good capacity-to-price ratio.
@@ -147,11 +143,7 @@ The listing reads **Diop, Duplex, hybrid humidifier, 6L, white, THF02**. The pri
 
 **Best scenario:** a bedroom or living room looking for a large overnight humidifier at a fair price.
 
-<p><a href="https://link.coupang.com/a/jDzag5oWse" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Diop×Duplex 6L humidifier on Coupang →</strong></a></p>
-
 ### 5. Pullas hybrid humidifier 7L (100°C heating sterilisation, whole-tank wash) — ₩141,880
-
-![Pullas hybrid humidifier 7L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/6LCxLjduQiWZSvL36JvYhKWOkYjE9PAVhQgePkYQrFwa3dqsjIWmGW4NKBYzxjGWG-gmBu3KxCm_bzjfwqKD4oaXPpFDvnMpyHfnG3Ra8O--DIQtFzgbPMGTaCAR8iNjs2tOZQB-MZXFPQHTdCfJuYadHZR7U58-DeP_rtkcrzxVavol4m0r7DChucA74YTD-w2o6WRJLkoaraCzl5D1FHgYgh5lXZWzJo9nBiq4x3e4GWj_dimtv8lCaAvV6_FwPszZGWrAtX5QhNW-jvNdX_c2WpBVQ9Lc7RPJRxZYeOKn7Wx31LIOln_hWz9r92FuO5w5sMJUWIERA5v7gTsuaeN-47hJ76ojGC_Ls7mRmrDF2613dt3N_74wjlS0wMG_5DPL-FEee49pV98duuQGMJYaq07mX2rJK7jIsmbWqJhzuKet-6v_Oh0llEp-DGXvk1XqUhKgGZjJn6QwD4ksCSyF_YYk5PzRjAWqaNaegRbowIWAyxNzKZX7BEnGnwSbXLfiUCgVsGOXD5iQiHAn7KaZkMIJ4QE=)
 
 The listing reads **Pullas, hybrid humidifier, 7L, 100°C heating sterilisation, quiet, automatic humidity control, whole-tank wash, warm, heated, ultrasonic, FL-HF5000**. The price checked on 20 December 2026 is ₩141,880 with Rocket Delivery.
 
@@ -161,15 +153,11 @@ The listing reads **Pullas, hybrid humidifier, 7L, 100°C heating sterilisation,
 
 **Best scenario:** a child's room or living room wanting large-capacity humidifying with heated sterilisation and easy tank washing.
 
-<p><a href="https://link.coupang.com/a/jDzahbXLfo" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Pullas 7L humidifier on Coupang →</strong></a></p>
-
 ## Four humidifiers on AliExpress (checked 20 December 2026)
 
 AliExpress has many 4L ultrasonic units, remote/timer models and 220mL diffuser-size humidifiers. Prices below are in dollars; check plug type, certification and overseas support before ordering.
 
 ### 1. MIJIA Humidifier 2 (top-fill 4L, 30-hour runtime, silver-ion antibacterial) — $125.43
-
-![MIJIA Humidifier 2 4L (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S111767fb371a45958be8fae2c860fa41r.jpg)
 
 The listing reads **MIJIA Humidifier 2, Top Fill 4L, Supersized Cool Mist Humidifier, 30H Runtime, Silver Ion Antibacterial**. It was 11% off the $142.26 list at $125.43, with 670 recent orders and a 94.2% rating.
 
@@ -179,11 +167,7 @@ The listing reads **MIJIA Humidifier 2, Top Fill 4L, Supersized Cool Mist Humidi
 
 **Best scenario:** a large bedroom wanting a top-fill 4L ultrasonic humidifier.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4aE9GjT" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the MIJIA Humidifier 2 on AliExpress →</strong></a></p>
-
 ### 2. ROUNY 4L ultrasonic humidifier (low-water protection, quiet, BPA-free) — $12.83
-
-![ROUNY 4L ultrasonic humidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S32e01a7d28814ccf94b2c5f8da92cabcn.jpg)
 
 The listing reads **ROUNY Air Humidifier, 4L Large Capacity Ultrasonic Humidifier with Low Water Protection, 360° & Quiet & BPA-Free**. It was 11% off the $14.52 list at $12.83, with 821 recent orders and a 95.9% rating.
 
@@ -193,11 +177,7 @@ The listing reads **ROUNY Air Humidifier, 4L Large Capacity Ultrasonic Humidifie
 
 **Best scenario:** testing a 4L bedroom ultrasonic humidifier with the smallest possible budget.
 
-<p><a href="https://s.click.aliexpress.com/e/_c365lJkt" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the ROUNY 4L humidifier on AliExpress →</strong></a></p>
-
 ### 3. KINSCOTER 3L humidifier (remote control, timer) — $87.59
-
-![KINSCOTER 3L humidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sdd84c90a332e4027a5ef030a25be95d2F.jpg)
 
 The listing reads **KINSCOTER 3L Air Humidifier, Professional Large Capacity Home Humidifier, Plant Mist Aroma Diffuser with Remote Control Timer**. It was 10% off the $97.32 list at $87.59, with 711 recent orders and a 90.2% rating.
 
@@ -207,11 +187,7 @@ The listing reads **KINSCOTER 3L Air Humidifier, Professional Large Capacity Hom
 
 **Best scenario:** controlling humidity for plants or a room with a remote.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3aGa4yz" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the KINSCOTER 3L humidifier on AliExpress →</strong></a></p>
-
 ### 4. 220ML mini humidifier (LED night light, USB, auto power-off) — $14.04
-
-![220ML mini humidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S3d1528d61ade4bdb876146adf1f0da756.jpg)
 
 The listing reads **220ML Air Humidifier, Cool Mist Aroma Diffuser, LED Night Light, Power-Off Protect, USB Humidificador**. It was 49% off the $28.07 list at $14.04, with 5,375 recent orders and a 98.0% rating.
 
@@ -220,8 +196,6 @@ The listing reads **220ML Air Humidifier, Cool Mist Aroma Diffuser, LED Night Li
 **Limits:** a 220mL tank runs dry in a few hours and is too small for a whole room.
 
 **Best scenario:** a desk, car or bedside spot needing only a short burst of mist.
-
-<p><a href="https://s.click.aliexpress.com/e/_c2JT1q2D" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 220ML mini humidifier on AliExpress →</strong></a></p>
 
 ## FAQ
 
@@ -245,14 +219,9 @@ Models with automatic humidity control, a timer or a sleep mode can run overnigh
 
 An evaporative or heated/hybrid model with little white dust and easy whole-tank cleaning is the safe default. Place a Sochen evaporative (₩113,520) or Pullas hybrid 7L (₩141,880) away from the cot and keep humidity at 40–50%. Tiny ultrasonic units need frequent refills and are a poor fit for overnight use in a nursery.
 
-## Related guides
+## Bottom line: pick the humidifier type by room size and scale discipline
 
-- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — purifiers for the dry, dusty heating season.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — the opposite job to a humidifier.
-- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — what water to put in the tank.
-- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — an indoor IT review.
-- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — a whole-room humidity and heat stack.
-## Key takeaways
+**Key takeaways**
 
 1. **Split by room: evaporative, hybrid or heated for a whole room; small ultrasonic for a desk or bedside.**
 2. **If white dust bothers you, choose evaporative**; ultrasonic needs filtered water and frequent cleaning.
@@ -260,7 +229,7 @@ An evaporative or heated/hybrid model with little white dust and easy whole-tank
 4. **Mould is controlled by a washable tank, daily emptying and drying** — skip narrow, non-removable designs.
 5. **Price anchors: Homeplanet ultrasonic 4L (₩23,690), Diop×Duplex hybrid 6L (₩49,800), Sochen evaporative (₩113,520).**
 
-## Final verdict
+**Final verdict by product**
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
@@ -271,3 +240,11 @@ An evaporative or heated/hybrid model with little white dust and easy whole-tank
 | Pullas hybrid 7L (₩141,880) | 100°C sterilisation, whole-tank wash and 7L capacity | Warm-up, power and hot-steam safety are a concern |
 
 Pick the tank size by room and the type by dust and mould tolerance. Anchors: Homeplanet ultrasonic 4L (₩23,690) for low cost, Diop×Duplex hybrid 6L (₩49,800) for capacity per won, Sochen evaporative (₩113,520) or Pullas hybrid 7L (₩141,880) for dust-free, hygiene-first rooms. The MIJIA Humidifier 2 ($125.43) and ROUNY 4L ($12.83) on AliExpress are secondary or budget options.
+
+**Further reading**
+
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head)
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide)
+- [Galaxy Z Fold6 deep-dive: 7.6-inch main screen, IP48 and S Pen against today's price](/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review)
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide)

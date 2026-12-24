@@ -52,13 +52,11 @@ This guide compares five air purifiers sold on Coupang on 20 December 2026 (OA P
 | Samsung Blue Sky 3100 | ₩199,000 | 33.1 m² | Around ₩200,000 | Studio or living room around 33 m² |
 | LG Puri Care 360 Hit | ₩244,960 | 50 m² | Around ₩250,000 | Large living room or whole studio (50 m²) |
 
-Prices are Coupang listings from 20 December 2026 and vary by option, coupon, and delivery. For models whose title does not state coverage, each section explains where to check it.
+Prices are Coupang listings from 20 December 2026 and vary by option, seller promotion, and delivery. For models whose title does not state coverage, each section explains where to check it.
 
 ## Five air purifiers actually on sale on Coupang
 
 ### 1. OA Pure air purifier OA-AP005 (white) — ₩34,800
-
-![OA Pure air purifier OA-AP005 in white (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ROoFH5phEE5EI5ahRN-0zYyXMrWKUgTBznIJChnhNdk9BxdIJuRr2BUnYx7bmUeGoywht4VMhXWRt5OlSOxzltmCKBoPmN9o_NNQTip9_Y_SH6TpK1P5tlaSAK_sdzZsDw9leaN-HJU3KWaRWf9n4INtM3bvBNgla4wF6viutkvfCMP9xYo08STdlWK4NPO2COFAufEZQ5ac6uXBzYEZLYqfQtEgwGDwdxmiw9qdMlGkbLEQrQFN_Jxe4sYoZvSKvGtJPQrpu81TU0ejAdoBb5w-JGu8jsp5en2keN5LPu9kDjEnZAiKjU9-4iGSLsciDuz39VM_EWytjHTjFBbZ04enJsGw3-rwoLsJ_kSOghVJV_sdKRSY5Pj1aiScTucJsgVspmuapXQzhjsQm_Iu4TFwzTyzrZNyEUbEnIUyxKNwXf4gq3PpWNo2jB8evCN_W45zLMaAejp-4IsABt7um7N9NJp0EMGcpyyk17gPZNJ5941BCwmPvVtHkkfJJxhR6EaF_y3Dqmg5dB6RnngrfqRGc271)
 
 The Coupang listing names the OA Pure air purifier, model OA-AP005, white — a compact model. At ₩34,800 with a Rocket Delivery label, it is the cheapest of the five here. It fits a desk-side or small-room secondary purifier or odour control near a studio kitchenette. The title gives no coverage or filter grade, so check the detail page; a small body has limits on strong airflow and large areas. Check filter replacement interval and price to estimate three-year cost.
 
@@ -68,11 +66,7 @@ The Coupang listing names the OA Pure air purifier, model OA-AP005, white — a 
 
 **Recommended scenario:** A one-person home wanting a ₩30,000 secondary purifier beside a desk, in a small room, or near the kitchen.
 
-<p><a href="https://link.coupang.com/a/jDtkXBLx2O" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current OA Pure OA-AP005 price on Coupang →</strong></a></p>
-
 ### 2. SureHome 4th-generation compact home air purifier (white) — ₩126,800
-
-![SureHome 4th-generation compact home air purifier in white (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/z-bUUs7o0puOTXlizwaRzKuchPJiPQf8DkrmNhrZJ1SyseRo7QUilHbUJqrVJocGznNBhXRYWXA_N8fqCKY6RfBmF-2N-ylZUCKQhb0ekJNOVlpAfwa1hux0YmwiCah5KZ8Y0nrjubt7lqRpqpebmso5BHnDHYLsk4mdDijVAlJP6llQwGac9J3tFz-lNhr13XZ7BYQzsCs9ggvVafXmAUFcH6tqEooXj_kfm7alagDHXISupfjDP8jyAD-VPv3RayWocQlN7gWHTGlgWE9JfM0pVlkRAwASgEOWuv5ZSdDzn2JQBYOkkb4qqkfqr0DMJGXnusyhaCXKH3VqVjjPeBxYyyBLETIwmXkRecEaepjHP8zUWHK9hyw56mOxhdGY9W3c8LmISbTKR-AgvzQc9z2zhYyY_pYlm97qwL5OS1gWs6PbyfLPhlv7kbzOg_gMRFFoW7FHUiiR6qAwd-Df0FHJ9mYxHF8YL_BOW6kGiQ5nInwRI28HtXiy_l3yizZMUf6YPtdLqTS-PMEjmkKG4zuY8ZuVJ8U=)
 
 The Coupang listing names the SureHome 4th-generation compact home air purifier, white, 4th-gen compact air purifier. At ₩126,800 with a Rocket Delivery label. It is a compact purifier sized for bedrooms and studios, positioned as a 4th-generation model in the mid-₩100,000 band. The title does not give coverage (m²), CADR, or filter grade, so checking the detail page is essential, and the "4th generation" label alone does not settle performance. Check coverage, dedicated filter price, and sleep noise, then compare with the 33.1 m² Samsung BlueSky 3100 (₩199,000).
 
@@ -81,8 +75,6 @@ The Coupang listing names the SureHome 4th-generation compact home air purifier,
 **Limits:** Coverage, CADR, and filter grade are not in the title; a larger room needs a higher model.
 
 **Recommended scenario:** Bedroom or studio buyers seeking a compact purifier in the mid-₩100,000 band who can check specs on the detail page.
-
-<p><a href="https://link.coupang.com/a/jDtkXIkmPY" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current SureHome 4th-gen compact price on Coupang →</strong></a></p>
 
 ### 3. Winix Tower Edge Compact air purifier 19.8 m² — ₩116,100
 
@@ -114,8 +106,6 @@ The Coupang listing names the Samsung BlueSky 3100 air purifier 33.1 m². At ₩
 
 ### 5. LG PuriCare 360 air purifier Hit 50 m² — ₩244,960
 
-![LG PuriCare 360 air purifier Hit 50 m² (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Molh8VPLsXTVGqftMua-GiyUxmK0I-n-AVF-5ZaQtHMNK7DAi0QKFl5gCVHmL1cOXoe61-op6fGwALc5feX7HJTiFrqAkOaSyBWGpbX3uGyfHWDHSRmEXw65GMij-Emp-0Njy49RIRyopkQAYWGr71h8O-RMFgMz88ElBAvHTKJs9lsknoLUSYm70r-WcIgd_SUI46Bnhs0iJ8J6MIP0z2IzuWDv-ObV3fbbVfAaagqtUnMNl--usoEYtK_8FGGkMu8bBKAhQxvH2UYw-EvxKDUEd6bjg_af8lobNmLn8C-F8xLIhAUzjaFj2dqFvlNGb-SCClXhPVyTSkKiEdVJxovHCTRm4Lw6GTqQobNBHJW_JHttX2wrY0Jd1te_-MT5-5l1KvyoMgY9LbCEEdNsVgFsjrUqU-AxClqRt0d3EpbbwYBIYqKQz_281zlLP8QhfbFmRcWnkR1qDWHp_oulvUG2EPWQX9irBF4tlgD-5oLymQDsf2Lp_YTLF5J6BWeEx_Vz-54zGdS8uMjD8JWkrG9NiplF)
-
 The Coupang listing names the LG PuriCare 360 air purifier Hit 50 m². At ₩244,960 with a Rocket Delivery label. The 50 m² coverage is the widest of the five here, fitting a studio with an open living room and kitchen or a large living room. As the PuriCare 360 name suggests, it sends air out all around and circulates in every direction from the middle of the room or against a wall. Check the near-₩250,000 price and the 360-degree filter layout (multiple filter replacement cost); 50 m² is under standard conditions, so high ceilings or duplex layouts may exceed it.
 
 **Strengths:** Widest 50 m² coverage here, with LG service and the PuriCare brand around ₩250,000.
@@ -124,38 +114,23 @@ The Coupang listing names the LG PuriCare 360 air purifier Hit 50 m². At ₩244
 
 **Recommended scenario:** A large living room or open studio covered by one purifier, with brand service in mind.
 
-<p><a href="https://link.coupang.com/a/jDtkXXZ6tM" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LG PuriCare 360 Hit price on Coupang →</strong></a></p>
-
 ## Four mini air purifiers and filters on AliExpress (20 December 2026)
 
 ### 1. Smart air purifier (negative ion, H12 HEPA filter, desktop) — $10.14
-
-![Smart air purifier with negative ion and H12 HEPA, desktop type (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S29301e3050f049b387225aa6f8087595L.jpg)
 
 This desktop purifier showed $10.14, 65% off a $29.25 list price, with 715 recent orders. The title lists negative ions, an H12 HEPA filter, and smart desktop design. A secondary purifier for a desk top or small corner; coverage and airflow are small, so it cannot replace a main room purifier. Check Korean plug and power specs and whether replacement filters are available.
 
 ### 2. Air purifier (smoke and odour removal, negative ion, aromatherapy, HEPA) — $27.35
 
-![Air purifier for smoke and odour with negative ion and HEPA (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa9a092c1c84c4946816b36bfdcf656cdI.jpg)
-
 This air purifier showed $27.35, 50% off a $54.70 list price, with 511 recent orders. The title lists smoke and odour removal, negative ions, aromatherapy, HEPA filter, and home use. Usable as a secondary unit in a small space with tobacco or cooking odour, but aromatherapy is a separate scented-oil feature, so treat odour removal and scent separately. Check power specs and filter availability.
 
 ### 3. HTMCK intelligent desktop air purifier (negative ion, HEPA filter) — $7.25
-
-![HTMCK intelligent desktop air purifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S997d8a3cb6ed41b89daad6f9a4b59c7e7.png)
 
 This desktop purifier showed $7.25, 50% off a $14.49 list price, with 444 recent orders. The title lists negative ions, a high-grade HEPA filter, and home, office, and bedroom use. An ultra-cheap mini purifier around ₩10,000 for a desk-top area. Check whether it is USB or 220V plug powered and whether filters can be bought separately.
 
 ### 4. Xiaomi Smart Air Purifier 4 Compact replacement filter (PM2.5, carbon included) — $13.89
 
-![Xiaomi Air Purifier 4 Compact replacement filter (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S08e76edfe1b2463e90a6b88c0f510dd8i.jpg)
-
 This replacement filter showed $13.89, 50% off a $27.78 list price, with 813 recent orders. The title lists PM2.5 and activated carbon for the Xiaomi Air Purifier 4 Compact. If you already own that model, it lowers filter cost, but it does not fit the Coupang purifiers here (OA, SureHome, Winix, Samsung, LG). Filtration and odour removal may differ from official filters, so match your model code before ordering.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3oJE9qV" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current H12 HEPA desktop purifier price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3U0YwEv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HEPA air purifier price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4Pl9IIt" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HTMCK desktop purifier price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4UwqsnL" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Xiaomi 4 Compact filter price on AliExpress →</strong></a></p>
 
 ## Picking by room size and budget
 
@@ -199,14 +174,7 @@ Depending on environment and filter type, replacement is usually recommended eve
 
 Mini purifiers in the ₩10,000–30,000 range have small coverage and airflow, so they cannot be a main purifier for a room. Treat them as desk-top or small-space secondary units; for a bedroom or living room main, choose a Coupang model with stated coverage and Korean service.
 
-## Related guides
-
-- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared on CADR, filters, and noise.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing winter indoor humidity and condensation.
-- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidifier types to use alongside an air purifier.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — where an air purifier fits in a studio shopping order.
-## Final Verdict
+## Bottom line: the air purifier to pick by room size and budget
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -217,3 +185,11 @@ Mini purifiers in the ₩10,000–30,000 range have small coverage and airflow, 
 | LG Puri Care 360 Hit (₩244,960) | Want one unit for a 50 m² living room or open studio | Budget is under ₩200,000, or the home is duplex or high-ceiling |
 
 Air purifiers narrow down in the order **room area → filter cost → sleep noise**. For a small-room secondary, the OA Pure; for a 20 m² bedroom, the Winix Tower Edge Compact; for 33 m², the Samsung BlueSky 3100; for a 50 m² living room, the LG PuriCare 360 Hit. Treat AliExpress mini purifiers as secondary only. Prices are snapshots from 20 December 2026 — recheck the final price and option on the listing page before checkout.
+
+**Further reading**
+
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head)
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide)
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)

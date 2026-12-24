@@ -56,7 +56,9 @@ coverImageAltKo: 분무구에서 물안개가 피어오르는 나무 무늬 초�
 
 알리익스프레스의 ROUNY Air Humidifier는 판매 제목에 **4L 대용량, 초음파, 저수위 보호, 360도, 저소음, BPA-free**를 표기하고 $12.83(정가 $14.52에서 11% 할인, 최근 주문 821건, 평점 95.9%)에 조회됐습니다. 저렴한 4L 초음파 모델로, 해외 플러그·인증 확인이 필요합니다.
 
-## 증발식(자연기화) 가습기: 곰팡이 관리가 가장 편한 방식
+## 증발식·복합식·가열식 가습기: 흰 가루와 살균을 같이 보는 기준
+
+### 증발식(자연기화): 곰팡이 관리가 가장 편한 방식
 
 증발식은 물을 필터·천에 적셔 팬으로 공기를 불어 자연 증발시킵니다. 물방울을 공중에 뿌리지 않아 흰 가루가 거의 없고, 가습된 공기가 차가워지는 특징이 있습니다. 대신 필터에 물때·곰팡이가 생길 수 있어 필터 세척·교체 주기가 관리 포인트입니다.
 
@@ -64,7 +66,7 @@ coverImageAltKo: 분무구에서 물안개가 피어오르는 나무 무늬 초�
 
 소첸 자연 기화식 가습기는 판매 제목에 **자연 기화식, 대용량, 습도 조절, UV, 증발식, 간편 세척**을 표기한 모델로 113,520원(로켓배송)에 조회됐습니다. UV 표기와 습도 조절 기능을 함께 내세운 증발식 모델입니다. 필터 교체 주기와 세척 방법은 판매 페이지에서 확인하세요.
 
-## 복합식·가열식: 세척과 살균이 중요하면
+### 복합식·가열식: 세척과 살균이 중요하면
 
 복합식은 가열·초음파·증발 등 두 가지 이상 방식을 합친 형태입니다. 판매 제목에 100도 가열·UV 살균을 표기하는 제품이 많아, 물때와 세균 관리에 신경 쓰는 가구가 많이 고릅니다. 전력을 더 쓰고 예열·수증기 온도에 주의해야 합니다.
 
@@ -104,8 +106,6 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 ### 2. 스마트미 증발식 가습기 3 라이트 유럽버전 — 193,500원
 
-![스마트미 증발식 가습기 3 라이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/F1yojTMXvoI1ZKMjF8NGdadoMIm6xuctiVPq77AOlpos9Mq9MyFsuVa9FHQtpW2CS1lvV1XeDNcJcOXUDz4L38EB1o1GjZbpPb2b0x46BQlk9fb0iZGpy4fkHU0rNkNe4O5xBIJqkF0rG7W5DjodAuCyAbaMFHw-C3yswp8y9gmGdNKqYz6dEIPGnfEsYS8cvVSlogPO2y-6La7QxGSQFNOJ58W_-Znn8tV3pQbcJ4ZwYlF_8oTViv3A__lI7r86hsKNsumm2jwtYsvAoVe3LHOABuGrk45b0CH1C7Y1xDrX6jAMVpC_AGszAmIUegvPhFkINz9oxEKa0vuYZ9msqSeLsd-nXJoHbCTLeca1cqGhW4v_zzudewe94p4wxNceEvRHGoHWw8m0VNPZ9FIqsEjbYRgRvpBvhmaqmjfhU05YaewQTqxdM0t1kiY2-oPVLENTKNV5myHgvf5DNUd06LJ1oKZ_1EIOH67aIh9Q3P0L_vTRmV6Bv0U6kOrA2hR-ZBeO5Wj6XE2-nmYMzKMsbRx9t9S6sjHTzh2uH4NznRhD3PnU)
-
 판매 제목에 **스마트미, 증발식 가습기 3 라이트, 유럽버전**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 193,500원입니다. 물을 필터·증발 매체로 증발시켜 흰 가루 없이 가습하는 방식입니다.
 
 **장점:** 증발식이라 미세 물방울·흰 가루가 거의 없고, 가습 공기가 차가워지는 특징이 있습니다.
@@ -113,8 +113,6 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 **한계:** 가격이 19만 원대로 높고 유럽버전 표기이므로 플러그·전원 규격을 확인해야 하며, 필터 교체 비용이 듭니다.
 
 **추천 시나리오:** 흰 가루 없이 방 전체를 자연 증발식으로 적시고 싶은 거실·아이 방.
-
-<p><a href="https://link.coupang.com/a/jDzagTLn7A" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 스마트미 증발식 가습기 현재 가격 보기 →</strong></a></p>
 
 ### 3. 소첸 자연 기화식 가습기 대용량 (습도조절·UV·증발식·간편세척) — 113,520원
 
@@ -132,8 +130,6 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 ### 4. 디오프X듀플렉스 복합식 가습기 6L, 화이트, THF02 — 49,800원
 
-![디오프X듀플렉스 복합식 가습기 6L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Qp7Y89Vl0jeZK2syQsE6Enf1HwDOAuA5nb_PWU274R-oAP8OB101H1cpH1IR9lWv-696qxeBBdemHb6KLW7mgZW261Kzox5DAJvJjCvpMRooT4JHi15hRjQW8-9yflfSReg3yMSOu-R6Wfqm3MbabThkHYJ7GRla22-RJEuI_TA3SWiEelJkyTfQLW_QSarw-hecf1Je9mDWB0xoNxo8kaGNiqm1elX72-N8lubfdSjRoElKmGGDBEWh71KQGmPbQsAjWGL9AF-hTJ1Q_sxWV_LDPzJUcD1heUM9wIbCJuaVhPGEPd3jYT-kReO7hAF94jWJtsx9AqXP8g89XnAlqDGIxS436-CBhS18iNMf8fvcCA9YQ_fdroc3piwB8voYzVOQRlclTbIrYyTnmdZ8f_DPtefMrSA4aU2cfARG7oRzEYp6FTsHCKgVav2mxfewDP9eP7LfS2-YfF7MRIHeQbyJsumxFkzYKaYKjMJfb4UtIZv02AbdgxICjeJylanndu2wYK82J_Vy5fe-fwP1dXH-wXXD7zt9kA7beiJIvkF3_eHy)
-
 판매 제목에 **디오프, 듀플렉스, 복합식 가습기, 6L, 화이트, THF02**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 49,800원이고 로켓배송 표시가 있습니다. 6L 물탱크를 갖춘 복합식 가습기입니다.
 
 **장점:** 49,800원에 6L 대용량 복합식 가습기를 구매할 수 있어 가격 대비 용량이 좋습니다.
@@ -142,11 +138,7 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 **추천 시나리오:** 침실·거실에서 밤새 쓸 대용량 가습기를 합리적인 가격에 찾는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzag5oWse" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 디오프X듀플렉스 복합식 가습기 현재 가격 보기 →</strong></a></p>
-
 ### 5. 풀라스 복합식 가습기 7L 대용량 (100도 가열 살균, 통세척) — 141,880원
-
-![풀라스 복합식 가습기 7L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/6LCxLjduQiWZSvL36JvYhKWOkYjE9PAVhQgePkYQrFwa3dqsjIWmGW4NKBYzxjGWG-gmBu3KxCm_bzjfwqKD4oaXPpFDvnMpyHfnG3Ra8O--DIQtFzgbPMGTaCAR8iNjs2tOZQB-MZXFPQHTdCfJuYadHZR7U58-DeP_rtkcrzxVavol4m0r7DChucA74YTD-w2o6WRJLkoaraCzl5D1FHgYgh5lXZWzJo9nBiq4x3e4GWj_dimtv8lCaAvV6_FwPszZGWrAtX5QhNW-jvNdX_c2WpBVQ9Lc7RPJRxZYeOKn7Wx31LIOln_hWz9r92FuO5w5sMJUWIERA5v7gTsuaeN-47hJ76ojGC_Ls7mRmrDF2613dt3N_74wjlS0wMG_5DPL-FEee49pV98duuQGMJYaq07mX2rJK7jIsmbWqJhzuKet-6v_Oh0llEp-DGXvk1XqUhKgGZjJn6QwD4ksCSyF_YYk5PzRjAWqaNaegRbowIWAyxNzKZX7BEnGnwSbXLfiUCgVsGOXD5iQiHAn7KaZkMIJ4QE=)
 
 판매 제목에 **풀라스, 복합식 가습기, 7L 대용량, 100도 가열 살균, 무소음, 자동 습도조절, 통세척, 온열, 가열식, 초음파, FL-HF5000**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 141,880원이고 로켓배송 표시가 있습니다.
 
@@ -156,15 +148,11 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 **추천 시나리오:** 아이 방·거실에서 대용량 가습과 가열 살균·통세척을 함께 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzahbXLfo" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 풀라스 복합식 가습기 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 가습기 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 4L 대용량 초음파 가습기, 리모컨 타이머 모델, 220mL 소형 디퓨저형 가습기가 많습니다. 아래 4종은 달러 표시 가격이며, 전원 플러그·인증·해외 AS는 주문 전에 판매 페이지에서 확인하세요.
 
 ### 1. MIJIA Humidifier 2 (상부 급수 4L, 30시간, 은이온 항균) — $125.43
-
-![MIJIA Humidifier 2 4L (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S111767fb371a45958be8fae2c860fa41r.jpg)
 
 판매 제목에 **MIJIA Humidifier 2, Top Fill 4L, Supersized Cool Mist Humidifier, 30H Runtime, Silver Ion Antibacterial**이라고 적힌 리스팅입니다. 표시 정가 $142.26에서 11% 할인된 $125.43로 조회됐고, 최근 주문 수 670건, 평점 94.2%입니다. 위에서 물을 붓는 4L 초음파 가습기입니다.
 
@@ -174,11 +162,7 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 **추천 시나리오:** 넓은 침실에서 상부 급수 대용량 초음파 가습기를 찾는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4aE9GjT" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 MIJIA Humidifier 2 현재 가격 보기 →</strong></a></p>
-
 ### 2. ROUNY 4L 대용량 초음파 가습기 (저수위 보호, 저소음, BPA-free) — $12.83
-
-![ROUNY 4L 초음파 가습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S32e01a7d28814ccf94b2c5f8da92cabcn.jpg)
 
 판매 제목에 **ROUNY Air Humidifier, 4L Large Capacity Ultrasonic Humidifier with Low Water Protection, 360° & Quiet & BPA-Free**라고 적힌 리스팅입니다. 표시 정가 $14.52에서 11% 할인된 $12.83로 조회됐고, 최근 주문 수 821건, 평점 95.9%입니다.
 
@@ -188,11 +172,7 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 **추천 시나리오:** 예산을 최소로 줄여 침실 4L 초음파 가습기를 테스트해 보려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c365lJkt" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ROUNY 4L 가습기 현재 가격 보기 →</strong></a></p>
-
 ### 3. KINSCOTER 3L 가습기 (리모컨, 타이머) — $87.59
-
-![KINSCOTER 3L 가습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sdd84c90a332e4027a5ef030a25be95d2F.jpg)
 
 판매 제목에 **KINSCOTER 3L Air Humidifier, Professional Large Capacity Home Humidifier, Plant Mist Aroma Diffuser with Remote Control Timer**라고 적힌 리스팅입니다. 표시 정가 $97.32에서 10% 할인된 $87.59로 조회됐고, 최근 주문 수 711건, 평점 90.2%입니다. 리모컨과 타이머를 갖춘 3L 모델입니다.
 
@@ -202,11 +182,7 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 **추천 시나리오:** 리모컨으로 조작하면서 식물·방 공간의 습도를 관리하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3aGa4yz" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 KINSCOTER 3L 가습기 현재 가격 보기 →</strong></a></p>
-
 ### 4. 220ML 미니 가습기 (LED 야간등, USB, 자동 전원 차단) — $14.04
-
-![220ML 미니 가습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S3d1528d61ade4bdb876146adf1f0da756.jpg)
 
 판매 제목에 **220ML Air Humidifier, Cool Mist Aroma Diffuser, LED Night Light, Power-Off Protect, USB Humidificador**라고 적힌 리스팅입니다. 표시 정가 $28.07에서 49% 할인된 $14.04로 조회됐고, 최근 주문 수 5,375건, 평점 98.0%입니다.
 
@@ -215,8 +191,6 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 **한계:** 220mL 물통은 몇 시간 만에 바닥나므로 방 전체 가습에는 부족하고, 자주 물을 보충·세척해야 합니다.
 
 **추천 시나리오:** 책상·차량·침대 머리맡에서 좁은 공간만 잠깐 가습하려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c2JT1q2D" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 220ML 미니 가습기 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -240,14 +214,9 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 
 흰 가루가 적고 통세척이 쉬운 증발식이나 가열 살균·복합식 모델이 무난합니다. 소첸 자연 기화식(113,520원)이나 풀라스 복합식 7L(141,880원)처럼 통세척·UV·가열 살균을 표기한 제품을 침대에서 떨어뜨려 두고, 습도는 40–50%로 유지하세요. 초음파 미니 제품은 물을 자주 갈아야 하므로 밤새 아기 방에 두기엔 부적합합니다.
 
-## 관련 가이드
+## 결론: 가습기 유형은 방 크기와 물때 관리로 정한다
 
-- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 겨울 건조·먼지철에 함께 쓰는 공기청정기입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 가습기와 반대 역할인 제습기 선택 기준입니다.
-- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 가습기 물통에 넣을 물을 고르는 기준입니다.
-- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 실내에서 쓸 IT 기기 리뷰입니다.
-- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 닫힌 방의 습도와 온도를 관리하는 종합 스택입니다.
-## 핵심 정리
+**핵심 정리**
 
 1. **방 전체 가습은 증발식·복합식·가열식**, 침실·책상 보조는 초음파 소형으로 나눈다.
 2. **흰 가루가 싫으면 증발식**을 고르고, 초음파는 정수·증류수와 잦은 세척을 감수한다.
@@ -255,7 +224,7 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 4. **곰팡이는 통세척·자주 비우기·건조**가 결정한다. 입구가 좁고 분해가 안 되는 제품은 피한다.
 5. **가격 기준점은 홈플래닛 초음파 4L(23,690원), 복합식은 디오프×듀플렉스 6L(49,800원), 대용량 증발식은 소첸(113,520원)**이다.
 
-## 최종 평가
+**제품별 추천**
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -266,3 +235,11 @@ KINSCOTER 3L Air Humidifier는 판매 제목에 **3L, 대용량, 리모컨, 타�
 | 풀라스 복합식 가습기 7L (141,880원) | 100도 가열 살균·통세척·7L 대용량이 필요하다 | 예열·전력·뜨거운 증기 안전 관리를 감당하기 어렵다 |
 
 겨울 가습기는 **방 크기로 용량을 정하고, 흰 가루·곰팡이 관리 방식으로 타입을 고르면** 실패가 적습니다. 저렴하게 시작하려면 홈플래닛 초음파 4L(23,690원), 가격과 용량을 함께 보려면 디오프×듀플렉스 복합식 6L(49,800원), 흰 가루 없이 아이 방·거실을 적시려면 소첸 자연 기화식(113,520원)이나 풀라스 복합식 7L(141,880원)이 기준점이 됩니다. 알리 MIJIA Humidifier 2($125.43)나 ROUNY 4L($12.83)는 보조·예산 절감용으로 볼 수 있습니다.
+
+**함께 읽으면 좋은 글**
+
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head)
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide)
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide)
+- [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review)
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide)
