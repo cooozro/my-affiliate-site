@@ -1,0 +1,53 @@
+{
+  "slug": "2026-washing-machines-model-deep-dive",
+  "hash": "83a5214d2a664e58839d23fd2ce30e51cb7f1905ec8bca1e005dc6556326f92e",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "fail",
+  "summary": "The article contains a critical mismatch in the Korean edition: the affiliate links and product images point to 10kg/16kg top-load washers, which contradicts the article's focus on the 21kg front-load WF80H21BDW model. The English edition contains irrelevant AliExpress parts links.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": false,
+      "score": 40,
+      "note": "The affiliate links in both editions are highly irrelevant to the specific product being reviewed, which is a deceptive practice that can trigger AdSense rejection."
+    },
+    "originality": {
+      "ok": true,
+      "score": 85,
+      "note": "The content provides good technical context and comparative analysis, but the affiliate section undermines the editorial integrity."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 90,
+      "note": "Disclosures are present in both languages."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 80,
+      "note": "Technical specs are consistent, but the product links are misleading."
+    },
+    "localeParity": {
+      "ok": false,
+      "score": 50,
+      "note": "The English edition links to random spare parts, while the Korean edition links to completely different, lower-capacity models."
+    }
+  },
+  "issues": [
+    {
+      "severity": "error",
+      "category": "adsenseRisk",
+      "locale": "both",
+      "detail": "Affiliate links are irrelevant to the reviewed product. Linking to random spare parts (EN) or different models (KO) is considered deceptive content.",
+      "quote": "For Detergent Drawer Box for Midea... / 삼성전자 그랑데 통버블 세탁기 16kg"
+    },
+    {
+      "severity": "error",
+      "category": "localeParity",
+      "locale": "both",
+      "detail": "The product links in the 'Where to buy' section do not match the subject of the article (WF80H21BDW).",
+      "quote": "Where to buy: Samsung Bespoke AI Grande WF80H21BDW"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T14:44:35.543Z"
+}
