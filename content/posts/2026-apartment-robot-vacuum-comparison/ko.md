@@ -49,7 +49,7 @@ coverImageAltKo: 마루 바닥의 로봇 청소기
 | 샤오미 H50 Pro (OV42GL) | 499,000원 | H50 Pro, 화이트 | 브랜드 A/S와 앱 익숙함을 같이 보는 집 |
 | LG전자 코드제로 R5 (R585WKA) | 507,020원 | LG 코드제로 R5 본체 | 국내 서비스 거점을 우선하는 집 |
 
-표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·쿠폰·멤버십에 따라 달라집니다. 위 표는 판매 제목에서 확인되는 모델명과 특징만 적었고, 흡입력·배터리 시간·도크 소음처럼 상품 페이지마다 표기가 다른 값은 각 제품 구간에서 다시 짚습니다.
+표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·프로모션·멤버십에 따라 달라집니다. 위 표는 판매 제목에서 확인되는 모델명과 특징만 적었고, 흡입력·배터리 시간·도크 소음처럼 상품 페이지마다 표기가 다른 값은 각 제품 구간에서 다시 짚습니다.
 
 ## 쿠팡에서 실제로 판매 중인 로봇청소기 4종
 
@@ -83,8 +83,6 @@ coverImageAltKo: 마루 바닥의 로봇 청소기
 
 ### 3. 샤오미 H50 Pro (OV42GL) — 499,000원
 
-![샤오미 H50 Pro OV42GL 로봇청소기 화이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/jYGuobeIg_n10SIEjcmyQx6_0h3hYx0CaGhic0NuJri61KH1e_GmYffLElAnO6YcURlav_Lfk4sA-Fhm0RE275B95fBUIlV9hKZzYNLziTVGAsB-Y7pRDCi9-okfAWXTSJGl3bWP1tCSkKCcqDdLcZYPmIscj78Vc-5qQr096maNv5SOQRx2Mhhu5Yp8UKg_bjG0IYQ072vb-s1TobFv9AMP_CLaOyFyADlMczenp8QlIPu5GrboRGY2HJmEAi7wjJSlMoZ-KH6u2EmBXZrMuOWRe3HOvS0QVRPNhU3WneCVVZFnGjyBn6Su4WrHgwGmgGzfv4MyrV4MEAOMXdkSMt7Y6_AahYKL87MI0TQN9QC5GANumQ5cwdcsd9CzjXBxdWGm1i5u5EDcyh3C96eS-QJ_FsPiiQa-P7BLsVJUnEyi96twxw3Ohqdj7_zd0DwWXQtk8ku3N8lVAB3FnGGeiBWAx5MYEMLERcnjJU4q1iF3XWcLoj1QGubnkmD7wiRYl7-HL0tLrA==)
-
 샤오미 H50 Pro는 모델명 OV42GL로 등록된 로봇청소기입니다. 샤오미 공기청정기·선풍기와 함께 쓰면서 스마트폰 앱 하나로 관리하고 싶은 집에서 자주 후보에 오릅니다. 가격은 499,000원로 로보락 Qrevo L Pro보다 조금 높고, 판매 제목에 흰색 본체 구성이 명시되어 있습니다.
 
 **강점:** 샤오미 생태계 기기를 이미 쓰고 있다면 앱 동선이 단순해집니다. H50 Pro는 국내 판매 이력이 있는 모델명이라 초기 불량이나 부품 문의 시 모델명을 그대로 전달할 수 있습니다.
@@ -93,11 +91,7 @@ coverImageAltKo: 마루 바닥의 로봇 청소기
 
 **추천 시나리오:** 샤오미 앱을 이미 쓰고 있고, 중형 아파트에서 도크 구성이 포함된 옵션을 50만 원 이하로 찾는 가정.
 
-<p><a href="https://link.coupang.com/a/jDrdm0ugw0" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샤오미 H50 Pro 현재 가격 보기 →</strong></a></p>
-
 ### 4. LG전자 코드제로 R5 (R585WKA) — 507,020원
-
-![LG전자 코드제로 R5 R585WKA 로봇청소기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/s55GJ8h3cKHskKrns83Qn6Oo-ffM6_pzkMtoCNtpx1JPousgvorVJpHHoKXBZAeY1j_0LvXfyJrd6bJVF3ZvkwbCB3EmsamryZy80cWzNOtr781coZYGNmLNOW_n6I9nEeTbquFpGCZQeJrALXnymhDpQrVq0igcunaXaCF6gG0ImKS_RSVDsxArdAq95OoM6SeALAdyIBmx6VUrb0LrUP2h2pyZ80HqCvFeThq-x_vNInRiAHuCHwFMsoINsM4mh4PvRrwBa01eynHnKNWl2WDzRO53YPakgcBntTtpW7dspFu3CvByxjBIJsc2tRF7L70RhzElfx83bVufab3WcSXp19kisWZ0dQmkIGKeNtfXLHPFE3DR5QsJg9iGOEDGlumoVwJG0xNoUORfc81PojlJPb04jMH8lSYASbHyYhE4ki0IIPq2CYxyiML1pkbxpXnpwSYBaYaI-9cfXzdYD1f3DW8sGhRum349aXaII1G5PiXlVxxHWApDw-ZD5foZ74wBOM3m1Gwpu3SkpoEa5UNz0N8=)
 
 LG전자 코드제로 R5는 모델명 R585WKA로 등록된 로봇청소기입니다. 이 글의 네 제품 중 가격대는 샤오미 H50 Pro와 비슷한 50만 원 안팎이지만, 브랜드 서비스 거점을 가장 중요하게 보는 사용자에게는 선택 이유가 분명한 제품입니다.
 
@@ -107,61 +101,39 @@ LG전자 코드제로 R5는 모델명 R585WKA로 등록된 로봇청소기입니
 
 **추천 시나리오:** 로봇청소기에서 브랜드 서비스와 기본 흡입·앱 예약을 우선하고, 물걸레 자동화는 과감히 포기할 수 있는 가정.
 
-<p><a href="https://link.coupang.com/a/jDrdonTtSK" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 코드제로 R5 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 사는 호환 소모품 5종 (2026년 12월 20일 조회)
 
 로봇청소기의 체감 유지비는 본체가 아니라 필터·브러시·물걸레 패드·먼지봉투에서 갈립니다. 아래 다섯 리스팅은 모두 알리익스프레스 제휴 API로 조회한 실제 판매 글입니다. **중요한 주의:** 아래 제목에 적힌 호환 모델은 판매자 표기이므로, 주문 전에 내 로봇청소기의 정확한 모델명과 부품 모양을 판매 페이지 사진으로 대조해야 합니다. 같은 Roborock이라도 Qrevo와 S7 계열은 부품이 서로 다릅니다.
 
 ### 1. Roborock Q Revo 계열 호환 먼지봉투·브러시·필터·물걸레 키트 — $4.49
 
-![Roborock Q Revo MaxV S Pro 호환 소모품 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa3214a0db2d94822adbfb7214d20534c0.jpg)
-
 판매 제목에 Roborock Q Revo MaxV, Q Revo S, Q Revo Pro 모델용 먼지봉투·사이드 브러시·HEPA 필터·물걸레 패드가 적혀 있는 키트입니다. 조회 시점 가격은 $4.49, 할인 표시 0%, 평점 94.8%, 주문 수 2,403건입니다. Qrevo 계열 도크의 먼지봉투를 정기적으로 갈아야 한다면 단가가 낮은 대량 키트로 쓰기 좋습니다.
 
 **확인할 점:** Qrevo L Pro가 아닌 MaxV·S·Pro 기준으로 적힌 제목이므로, 도크 모델명이 다르면 주문 전에 판매자에게 호환 여부를 문의하세요. 정품 도크의 먼지봉투 규격과 판매 사진의 크기를 비교하는 것도 방법입니다.
 
-<p><a href="https://s.click.aliexpress.com/e/_c31UUZYD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Roborock Q Revo 소모품 현재 가격 보기 →</strong></a></p>
-
 ### 2. Roborock S7·S70·S75·S7 Max 계열 메인 브러시·필터·물걸레 — $4.47
-
-![Roborock S7 S70 S75 S7 Max 호환 메인 브러시 필터 물걸레 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S29f1732b100645d08c6fef9ca49e685dL.jpg)
 
 Roborock S7, S70, S75, S7 Max, S7 MaxV Ultra, T7S Plus 등 S7 계열과 일부 T7 모델을 대상으로 한 메인 브러시·HEPA 필터·물걸레 패드 리스팅입니다. 가격은 $4.47, 평점 96.1%, 주문 수 2,276건입니다. S7 계열을 쓰는 가정에서는 메인 브러시 털 엉킴이 생길 때마다 하나씩 갈아 끼우기 편한 구성입니다.
 
 **확인할 점:** 이 글의 쿠팡 모델(Qrevo L Pro, H50 Pro, 코드제로 R5)에는 대부분 맞지 않습니다. Roborock S7 계열을 이미 쓰고 있는 집에서만 선택하세요.
 
-<p><a href="https://s.click.aliexpress.com/e/_c45oUFfn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Roborock S7 호환 브러시 현재 가격 보기 →</strong></a></p>
-
 ### 3. Xiaomi X20+·X20 Plus 호환 먼지봉투·물걸레·브러시·필터 — $4.53
-
-![Xiaomi X20+ X20 Plus 로봇청소기 호환 먼지봉투 물걸레 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S715f60f4045f4683a07e56561b515149N.jpg)
 
 샤오미 X20+, X20 Plus 로봇청소기용으로 표기된 먼지봉투·물걸레 패드·사이드 브러시·HEPA 필터 교체 키트입니다. 가격은 $4.53, 평점 95.5%, 주문 수 4,185건으로 이 글의 소모품 중 주문 수가 많은 편입니다. 도크의 먼지봉투와 바닥 수세미를 함께 보충할 수 있다는 점이 장점입니다.
 
 **확인할 점:** H50 Pro(OV42GL)와 X20+는 다른 모델입니다. 샤오미 H50 Pro를 쓰고 있다면 판매 상세에서 내 모델명을 검색해 호환 표를 확인한 뒤 주문하세요.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4dwtgs5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Xiaomi X20+ 소모품 현재 가격 보기 →</strong></a></p>
-
 ### 4. Dreame X50·X40·X30·L50·L40 울트라 먼지봉투 — $7.81
-
-![Dreame X50 X40 X30 Ultra 호환 로봇청소기 먼지봉투 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sfd7ab5f9781b45058ef599f0ac94c0aaF.jpg)
 
 드리미(Dreame) X50 Ultra, X40 Ultra, X30 Ultra, L50 Ultra, L40 Ultra, L10s Ultra Gen2, S30 Pro Ultra용으로 표기된 먼지봉투 리스팅입니다. 가격은 $7.81로 할인 전 표시가 $15.63이고, 평점 98.0%, 주문 수 2,309건입니다. 올인원 도크를 쓰는 드리미 사용자라면 먼지봉투 단가를 크게 낮출 수 있는 구성입니다.
 
 **확인할 점:** 드리미 모델 전용이며, 이 글의 쿠팡 네 모델과는 호환되지 않습니다. 같은 판매자가 여러 모델용 봉투를 팔기 때문에 옵션을 정확히 고르세요.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3ROyNNb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Dreame 호환 먼지봉투 현재 가격 보기 →</strong></a></p>
-
 ### 5. JONR P20 Pro·T5 Pro 호환 브러시·필터·물걸레·먼지봉투 — $4.72
-
-![JONR P20 Pro T5 Pro 로봇청소기 호환 소모품 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5ad2d33b72f9482f91d8cc9d0b158d38X.jpg)
 
 JONR P20 Pro와 T5 Pro 로봇청소기용 사이드 브러시·HEPA 필터·물걸레 패드·먼지봉투 키트입니다. 가격은 $4.72, 평점 97.1%, 주문 수 3,694건입니다. JONR 모델을 국내외에서 저렴하게 들인 경우, 소모품을 한 번에 채워 넣는 데 유용합니다.
 
 **확인할 점:** JONR 전용 리스팅이며, 이 글의 네 쿠팡 모델과는 호환되지 않습니다. 주문 전 판매 사진에서 브러시 연결부와 먼지봉투 규격을 대조하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3yn274v" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 JONR 호환 소모품 현재 가격 보기 →</strong></a></p>
 
 ## 평면별로 다시 맞춰 보는 아파트 로봇청소기 선택
 
@@ -171,7 +143,7 @@ JONR P20 Pro와 T5 Pro 로봇청소기용 사이드 브러시·HEPA 필터·물�
 
 **쓰리룸 이상(30평 전후):** 방 수가 늘면 먼지통 비우는 빈도와 물걸레 패드 세탁 주기가 급격히 늘어납니다. 도크 자리를 확보할 수 있다면 ECOVACS 디봇 X8 프로 옴니 같은 직배수·올인원 도크 모델의 체감 효용이 커집니다. 다만 도크를 어디에 둘지(베란다 급수·배수 또는 싱크대 근처)를 계약 전에 확인하는 것이 우선입니다.
 
-## 사기 전 체크리스트
+## 아파트 로봇청소기 결제 전에 확인할 다섯 가지
 
 1. **도크 자리와 급수·배수 위치를 먼저 잰다.** 직배수 모델은 급수 호스가 닿는지, 배수가 막히지 않는지 확인해야 합니다. 도크 폭·높이와 문 간섭을 줄자로 재 두세요.
 2. **옵션명을 천천히 읽는다.** 같은 모델 번호라도 먼지통 비움 유무, 물걸레 건조 유무, 도크 포함 여부가 옵션마다 다릅니다. 판매 페이지의 선택한 옵션 이름을 캡처해 두면 좋습니다.
@@ -197,20 +169,21 @@ JONR P20 Pro와 T5 Pro 로봇청소기용 사이드 브러시·HEPA 필터·물�
 
 제목에 'For Roborock Q Revo'처럼 적힌 리스팅은 대부분 호환(비정품) 부품입니다. 정품과 비교해 가격이 낮은 대신 브러시 털 밀도, 필터 재질, 먼지봉투 봉합 상태가 차이 날 수 있습니다. 평점과 주문 수가 많은 리스팅을 고르고, 도착 후에는 정품과 나란히 놓고 크기와 구멍 위치를 비교하세요. 도크에 먼지봉투가 헐거우면 먼지 비움이 제대로 안 될 수 있으니 첫 주문은 소량으로 테스트하는 편이 좋습니다.
 
-## 관련 가이드
-
-- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 원룸·투룸·대형 평수별 로봇청소기 선택 기준을 정리했습니다.
-- [침구 청소기, UV 살균보다 먼저 볼 것은 흡입력·타격 방식·필터와 유무선이다](/ko/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide) — UV 침구 청소기 10종을 흡입력(Pa), 분당 타격·진동, 필터, 유무선, 무게로 2026년 12월 쿠팡·알리익스프레스 가격과 함께 비교합니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 1인 가구가 로봇청소기까지 한 번에 맞출 때의 우선순위를 다룹니다.
-- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 로봇청소기와 무선 스틱 청소기를 같이 쓰는 조합과 관리법을 비교합니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족이 늘수록 바닥 관리 장비를 어떻게 나누는지 비교했습니다.
-## 최종 평가
+## 결론: 도크를 놓을 자리부터 정하는 아파트 로봇청소기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
 | ECOVACS 디봇 X8 프로 옴니 (DEX56) | 도크 자리와 급수·배수가 되고 물걸레 자동 세척·직배수를 원한다 | 직배수 설치가 안 되거나 예산 60만 원 안팎이 부담이다 |
 | 로보락 Qrevo L Pro | 50만 원 안팎에서 물걸레 회전과 지도 관리의 균형을 원한다 | 도크 먼지 비움·건조 기능이 내 옵션에 없는지 확인하지 않았다 |
-| 샤오미 H50 Pro (OV42GL) | 샤오미 앱을 이미 쓰고 중형 아파트에서 도크 구성을 원한다 | 모델별 옵션 차이를 확인하지 않고 최저가만 보고 싶다 |
+| 샤오미 H50 Pro (OV42GL) | 샤오미 앱을 이미 쓰고 중형 아파트에서 도크 구성을 원한다 | 모델별 옵션 차이를 확인하지 않고 가장 낮은 가격만 보고 싶다 |
 | LG전자 코드제로 R5 (R585WKA) | 국내 서비스 거점과 기본 예약 청소로 충분하다 | 물걸레 자동화와 직배수 도크가 꼭 필요하다 |
 
 결국 아파트 로봇청소기는 본체 성능보다 **도크를 어디에 놓을 수 있는지**가 먼저 결정합니다. 급수·배수가 가능하고 물걸레를 자주 돌린다면 ECOVACS 디봇 X8 프로 옴니, 50만 원 안팎의 물걸레 균형이면 로보락 Qrevo L Pro, 샤오미 생태계라면 H50 Pro, 국내 서비스와 기본기면 LG 코드제로 R5가 각각 무리 없는 선택입니다. 소모품은 내 모델명을 확인한 뒤 알리익스프레스에서 평점과 주문 수가 많은 리스팅으로 보충하세요.
+
+**함께 읽으면 좋은 글**
+
+- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide)
+- [침구 청소기, UV 살균보다 먼저 볼 것은 흡입력·타격 방식·필터와 유무선이다](/ko/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide)
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide)
+- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)

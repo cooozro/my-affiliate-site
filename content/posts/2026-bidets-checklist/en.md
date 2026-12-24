@@ -52,7 +52,7 @@ This checklist covers five bidets on sale on Coupang on 20 December 2026 (Homepl
 | 6. Nozzle hygiene and filter | Stainless nozzle and self-clean | Title and product page | Running cost of filters |
 | 7. Controls and installation | Self-install vs service install | Title and product page | Remote and ease of use for elderly users |
 
-## The seven pre-purchase checks
+## Seven checks before installing a bidet seat
 
 1. **Check the toilet shape and bolt spacing.** Check: toilet type (one-piece, two-piece, wall-hung), bolt hole spacing and seat length on the product page diagram. **Why it matters:** a bidet seat fixes onto the toilet with bolts through the seat holes, so mismatched spacing or length means it will not mount or will lift at the front. **Red flag:** "fits all toilets" with no fit guide or dimensions.
 2. **Check the water valve, T-valve and hose.** Check: position of the water valve beside or behind the toilet, whether a T-valve is included, and hose length. **Why it matters:** a bidet taps water by splitting the supply pipe to the tank with a T-valve; if the valve position or hose length is off, extra parts are needed. **Red flag:** a parts list without a T-valve or hose.
@@ -80,8 +80,6 @@ The listing reads Homeplanet, No-filter, IPX5, touch bidet. The checked price wa
 
 ### 2. Cuckoo Inspure stainless-nozzle direct-water waterproof bidet — ₩110,020
 
-![Cuckoo Inspure stainless-nozzle direct-water bidet (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Db0B12taM4H4VEMwDU9479XtPvbx2D5il3MIzzH0ob0naEcBLwEXgDaglF6gNKpIzeDpzkUx3K60i4dMRBiCHdcKhEXZB92Wbdz3YiAKpwWeYa576GJUPpLEHqUp95YJ1gxiYQS3D4LIvczJklWspCEBeJRmmy69e9XEaVueAnpzQY24VyjNjgcSXmRxgQNvA-VWL8NPLQYQh2LGVZklbh45iD6FRAoIoOVd56Sbrg5pz4rWrT4qXGXFyFeDUNs1PNKjYBgm8Vgx9S9qKssbw-owmkk4L4YIm_1lEAEZIdUtKfwkw_VJPKSDWlNkQ2-seuPrlRL0vatzPnOZi-ZivswhNXm4ghfJA9S64FM6NMmKpr33O9Pepe7RwlLvGGIfoZceZYO6_7WgnCtnnG37IrtiHl2c6vpREtjXQxf_YqCHD3CgI2s1sNN3kvj6RJ9HKCXPtwzfmCa-GGePlemjQteHTFmlj785mnbEFaZLAd0Vy_73KdPHakbI9FATjveaGd0CyuYvOncKkJwykdOce9yS)
-
 The listing reads Cuckoo, Inspure, stainless nozzle, direct-water, waterproof bidet. The checked price was ₩110,020 with Rocket Delivery. It lists **a stainless nozzle, direct-water (no filter) and waterproofing** around ₩110,000, covering nozzle hygiene and low running cost together. The exact IP rating and drying or heating features are not in the title, so check the product page.
 
 **Strengths:** Cuckoo brand, stainless nozzle, direct water and waterproofing for ₩110,020.
@@ -90,11 +88,7 @@ The listing reads Cuckoo, Inspure, stainless nozzle, direct-water, waterproof bi
 
 **Recommended scenario:** A stainless-nozzle, filter-free direct-water bidet around ₩110,000.
 
-<p><a href="https://link.coupang.com/a/jDvB415zpY" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cuckoo Inspure bidet price on Coupang →</strong></a></p>
-
 ### 3. Blooming safe-wash waterproof bidet IPX500A PLUS (self-install) — ₩169,000
-
-![Blooming safe-wash waterproof bidet IPX500A PLUS (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/pkcyGIzp_SFf6M6CpqSt0oHuk8Y4UP3D2CdByP5xMGflHDpPF7ODZIrkQZivlYE-fGxqJYq1m80tWrpvbcJLmAZ0M0dfGhNyG2MFKeGcmWRonNX8Z_BLcrHNn4HLBDtFpDlbqkS-UD1i191Zhye1qujVe6oLcxxpie8AdqAHsZfX6KpcLmPpPcqCSSYyD4WRYfKeAU3M30xcWJe50esOuFb3IRd-ENvDDbpFICw0Z4hRjvloMFDxnz57JC3h3yf0-Rb6FEdXA3ITdgbb7Ndi1XQan34E40aM3uMjujcL4YwygxroprFyEmZR63A51IYizuP-n1wu0ZWkPbHFurrE9VbHutWxxqjd2knVSUNg37b8_AkBd7Hz-xN0olOXHcvxxkzdBtIVpO85e7XxZ7dF2VdQOr1nCErvrcGKhZ3hAw_bWwEtGr-pKaDuK8TgLjmv_2m1Zt7QbIlRwptCEDCy-8IBWGHt9xZsxjmgtNvDCcJi23zYfSfXBW3aNUuGF2WQ81GQfWpCgGI=)
 
 The listing reads Blooming, safe wash, waterproof bidet, model IPX500A PLUS, self-install. The checked price was ₩169,000 with Rocket Delivery. A Blooming waterproof bidet listing a safe-wash function with self-install. "IPX" appears in the model name, but do not infer the IPX5 or IPX7 rating from the name — check the product page. Confirm drying and heating functions there too.
 
@@ -103,8 +97,6 @@ The listing reads Blooming, safe wash, waterproof bidet, model IPX500A PLUS, sel
 **Limits:** Rating figure, drying and heating are not in the title.
 
 **Recommended scenario:** A brand-name waterproof bidet around ₩170,000 with self-install.
-
-<p><a href="https://link.coupang.com/a/jDvB45RvMa" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Blooming IPX500A PLUS price on Coupang →</strong></a></p>
 
 ### 4. Daelim Bath new IPX7 waterproof bidet, full touch, LED light, all-in-one DDS-S160A (self-install) — ₩189,000
 
@@ -122,8 +114,6 @@ The listing reads Daelim Bath, new, IPX7, waterproof bidet, full touch, LED ligh
 
 ### 5. American Standard Aqua bidet IPX7 fully waterproof, filter-free direct water, Aqua 2 (C8336), self-install — ₩309,000
 
-![American Standard Aqua 2 IPX7 bidet (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/NWaIim9I0Z2JlAKDNXMSRacuVljkEN3IymXByx2h8W6RC5Brye9x2QzJ99Edh88lg7-ytC0AsuFlsndfrBRB2hFYVLh7cS6wzuWK70uwU92eV-wDH2oXnaEVklLA2D6UGv8Jyvs6vvkeH2dXcbESBXAJm_M7Uy6pgSoJ-G1tmsV_qiqUPJDhEqjvYptmWhrVELK_QqVV1I1Z6NbrEf9lBYymBREs2I8Kb_5qNKNCP7ff-V4_CoEP1y6vBjrFOq4hAnnqX8AER0CsB-ST1fcPc0rSP9-YPT3voXldrDcoQHkXKfs0e_BwfGs-t2_KcuRJpIa8Z4aY8yKjMx0fyaw1S5jlFRHcDdpj31Yaflfxzjf80BkcTikqDEMzpak3vTPfWOtYEF3R7EEOFisiY8PDZcjFPIKUli8TijaXuri3Qv2QVlhfXj2xzpz7YjVH6NYueTSj8jrmbQt3IdFyn1HfSuDSY46aQNHJ4Y3ZV4Pp8tEyeuPt1HRImmjqFWSfXxwwHfFHKlm2tphHa5UrK9O6lvwkb1zTrm7Q)
-
 The listing reads American Standard, Aqua bidet, IPX7 fully waterproof, filter-free direct water, model Aqua 2 (C8336), self-install. The checked price was ₩309,000 with Rocket Delivery. It is the most expensive of the five, an **IPX7 fully waterproof, filter-free direct-water** model for buyers who want brand-name bidet quality and filterless running cost. Check drying, heating and remote features on the product page and compare with the Daelim Bath DDS-S160A (₩189,000).
 
 **Strengths:** American Standard IPX7 fully waterproof, filter-free direct-water bidet for ₩309,000 with Rocket Delivery.
@@ -132,13 +122,9 @@ The listing reads American Standard, Aqua bidet, IPX7 fully waterproof, filter-f
 
 **Recommended scenario:** Prioritising a brand bidet with IPX7 full waterproofing and filter-free direct water.
 
-<p><a href="https://link.coupang.com/a/jDvB5iU3K8" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current American Standard Aqua 2 price on Coupang →</strong></a></p>
-
 ## Four bidets and accessories on AliExpress (20 December 2026)
 
 ### 1. SAMODRA non-electric bidet seat attachment (ultra-slim, dual nozzle, adjustable pressure) — $20.45
-
-![SAMODRA non-electric bidet seat attachment (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S98b8bfbb8f474cd8b8eb06b83e0a601e6.jpg)
 
 The listing reads SAMODRA bidet attachment, ultra-slim toilet seat attachment, dual nozzle, adjustable water pressure, non-electric. It showed 2,803 recent orders at $20.45, a 52% discount from $42.60. It runs on **water pressure alone** with no electricity, heating or drying, so it installs without an outlet. The trade-off is no heated seat, drying or hot water, and spray can be weak where water pressure is low.
 
@@ -148,11 +134,7 @@ The listing reads SAMODRA bidet attachment, ultra-slim toilet seat attachment, d
 
 **Recommended scenario:** Adding bidet function cheaply without an outlet or plumbing work.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3P0zfTR" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current SAMODRA bidet seat price on AliExpress →</strong></a></p>
-
 ### 2. SAMODRA non-electric bidet (self-cleaning dual nozzle, front and rear wash) — $24.63
-
-![SAMODRA non-electric bidet (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S85bb3dd868e34ef188bdaf46c41b2bd8Y.jpg)
 
 The listing reads SAMODRA non-electric bidet, self-cleaning dual nozzle (front and rear wash), water bidet, toilet seat attachment. It showed 760 recent orders at $24.63, a 52% discount from $51.31. It lists front and rear dual nozzles with self-cleaning, emphasising nozzle cleaning over the first listing. It also has no heating or drying.
 
@@ -162,11 +144,7 @@ The listing reads SAMODRA non-electric bidet, self-cleaning dual nozzle (front a
 
 **Recommended scenario:** Water-pressure-only front and rear wash with automatic nozzle cleaning.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4cMWPsp" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current SAMODRA non-electric bidet price on AliExpress →</strong></a></p>
-
 ### 3. Handheld bidet sprayer set (stainless spray gun and hose) — $7.40
-
-![Handheld bidet sprayer set (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Se5ca3649a9624581a08b6ae26f814c84P.jpg)
 
 The listing reads toilet handheld bidet sprayer set, stainless steel spray gun, bathroom shower cleaning and personal hygiene accessory. It showed 2,127 recent orders at $7.40, a 52% discount from $15.41. It is a **gun-type bidet** beside the toilet, spraying water without electricity. Useful in rented flats or studios when a bidet seat feels like too much.
 
@@ -176,11 +154,7 @@ The listing reads toilet handheld bidet sprayer set, stainless steel spray gun, 
 
 **Recommended scenario:** A cheap gun-type bidet installation in a rented flat or studio.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3nPUFBP" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current handheld bidet sprayer price on AliExpress →</strong></a></p>
-
 ### 4. Konaecohome HB-9125 electronic bidet (made in Korea, direct water, no filter, IPX8) — $69.14
-
-![Konaecohome HB-9125 electronic bidet (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S09f31a0662454c3abed266ef48c279381.png)
 
 The listing reads same-day shipping, made in Korea, 27th generation direct-water type, no filter, IPX8 strong waterproofing, electronic bidet, model HB-9125. It showed 1,675 recent orders at $69.14 (0% discount). It lists Korean manufacture, direct water, no filter and IPX8 in an electronic bidet priced below Coupang's ₩100,000-class models. As an electrical product, confirm plug type (220V), waterproof documentation, overseas warranty and certification.
 
@@ -189,8 +163,6 @@ The listing reads same-day shipping, made in Korea, 27th generation direct-water
 **Limits:** Confirm plug, certification, warranty and overseas service for an electrical item.
 
 **Recommended scenario:** Comparing a Korean-made direct-water electronic bidet at an AliExpress price.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4KB3B8p" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Konaecohome HB-9125 price on AliExpress →</strong></a></p>
 
 ## FAQ
 
@@ -214,14 +186,7 @@ Electronic bidets are mostly plug-in for power, with water split off the supply 
 
 Self-install means the product ships and you connect the T-valve and fix the seat; service installation means a technician installs it. Most models in this article are listed as self-install; check the product page for service installation and fees. If DIY is a burden or the toilet is unusual, choose the service installation option.
 
-## Related guides
-
-- [Bio Bidet BB Bliss Review: Water Pressure, Drying and Install Fit](/en/blog/2026-bidets-bio-bidet-bb-2000-review) — a deep review of one bidet model.
-- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor humidity alongside the bidet.
-- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — bathroom and electrical safety checks.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — bathroom and indoor humidity criteria.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — fitting out studio bathroom and kitchen appliances together.
-## Final Verdict
+## Bottom line: check toilet fit and IP rating before choosing a bidet
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -232,3 +197,11 @@ Self-install means the product ships and you connect the T-valve and fix the sea
 | American Standard Aqua 2 IPX7 (₩309,000) | Brand plus IPX7 full waterproofing and filter-free direct water | You have not checked the feature gap over the Daelim Bath at ₩120,000 less |
 
 Bidets are easiest to choose by checking **toilet fit → water supply and T-valve → waterproof rating → nozzle and filter → drying and heating → installation**. Under ₩100,000 see the Homeplanet No-filter (₩99,900), for a stainless nozzle the Cuckoo Inspure (₩110,020), for a brand waterproof model the Blooming (₩169,000), for IPX7 and full touch the Daelim Bath DDS-S160A (₩189,000), and for full waterproofing with no filter the American Standard Aqua 2 (₩309,000). Prices are as checked on 20 December 2026 — confirm the final price and installation terms on the product page before checkout.
+
+**Further reading**
+
+- [Bio Bidet BB Bliss Review: Water Pressure, Drying and Install Fit](/en/blog/2026-bidets-bio-bidet-bb-2000-review)
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide)
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist)
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)

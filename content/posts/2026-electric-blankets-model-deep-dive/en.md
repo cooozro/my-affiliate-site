@@ -50,19 +50,17 @@ publishedAt: '2026-12-23T02:35:22.054Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 23 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
-## Editorial Overview
+## Sunbeam Microplush Heated Blanket: the over-blanket benchmark for bed-surface heat
 
 The **Sunbeam Microplush Heated Blanket** is the US retail staple shoppers reach for when they want **throw-layer warmth** instead of heating every cubic foot of a bedroom. This deep-dive stays on that one SKU: published heat steps, **auto shut-off behavior**, **ETL safety listing context**, detachable-controller **wash care**, and the electricity math that matters when radiators already run dry air through December.
 
-**Editorial read:** We weighted **blanket-versus-mattress-pad fit**, **timer discipline versus whole-night “high” settings**, and **three-year spend on electricity plus replacement controllers** against a typical **$70–$110** US street band for queen-class sizes. Verified against Sunbeam spec sheets, major retailer listings, and open owner reviews checked **22 December 2026**—not a hands-on lab test of a physical unit.
-
-## Introduction
+**How we weighed it:** We weighted **blanket-versus-mattress-pad fit**, **timer discipline versus whole-night “high” settings**, and **three-year spend on electricity plus replacement controllers** against a typical **$70–$110** US street band for queen-class sizes. Verified against Sunbeam spec sheets, major retailer listings, and open owner reviews checked **22 December 2026**—not a hands-on lab test of a physical unit.
 
 Winter sleep stacks three problems in small apartments: **thermostat setback** saves money but the bed feels like a block of ice at 2 a.m.; **space heaters** warm air while skin still feels taut from low humidity; and **year-end travel** means you want a familiar heat profile in a guest room without rewiring. A wired heated blanket targets the **sleep surface** directly—lower wattage than many fan heaters, faster comfort than waiting for HVAC recovery.
 
 Sunbeam’s Microplush line is not the only heated textile on shelves, but it is the benchmark name in US big-box and online listings for **ten heat settings**, **microplush polyester hand-feel**, and **machine-wash instructions tied to a removable controller**. The buying question is not “are electric blankets legal?” but whether **this over-blanket form factor**, with **your laundry habits and timer habits**, beats an **under-sheet heated pad** for your mattress depth and safety comfort level.
 
-## At-a-glance spec sheet
+## Sunbeam Microplush published specs and practical notes
 
 | Item | Sunbeam Microplush Heated Blanket (published) | Practical note |
 | --- | --- | --- |
@@ -80,7 +78,7 @@ Sunbeam’s Microplush line is not the only heated textile on shelves, but it is
 
 *Sources: Sunbeam product materials and US retail spec blocks, cross-checked 22 December 2026.*
 
-## Design and everyday use
+## Over-blanket layout, controller placement and cord discipline
 
 ![Sunbeam Microplush Heated Blanket in a real-world lifestyle setting (stock photo illustration)](/images/posts/2026-electric-blankets-model-deep-dive/body-sunbeam-microplush-heated-1.jpg)
 
@@ -92,7 +90,7 @@ The Microplush behaves like a **normal plush throw** until you route the control
 
 **Cord discipline** is the everyday safety task manufacturers repeat in manuals: lay the blanket flat, avoid sitting on folded sections for hours, and do not sandwich the heating grid under heavy luggage or books. Dry winter static is annoying; it is separate from electrical safety but often shows up in reviews when polyester rubs on low-humidity sheets—pair with a humidifier strategy if you already run heat all night.
 
-## Core performance
+## Heat steps, ETL listing, wash care and electricity cost
 
 ### Heat steps and pre-warm workflow
 
@@ -148,7 +146,7 @@ Example: **0.11 kW × 8 h ≈ 0.88 kWh/night**
 
 Compare that stack to running a **600–900 W ceramic heater** several hours nightly in the same bedroom—the blanket usually wins on marginal cost if it lets you **set back the thermostat** one or two degrees. If you never change the thermostat and run high all night, savings shrink.
 
-## Strengths and weaknesses
+## Sunbeam Microplush strengths and weaknesses
 
 **Strengths**
 
@@ -166,20 +164,20 @@ Compare that stack to running a **600–900 W ceramic heater** several hours nig
 - **Wire wear** accrues with frequent washing or folding the heated zone into a chair.
 - **No smart app** on base Microplush—timers are on-controller only unless you buy a Wi-Fi sibling line.
 
-## Who should buy
+### Who should buy
 
 - **Cold-sleeper renters** who want bed warmth without keeping a **space heater** running all night.
 - **Guest-room hosts** stocking a winter-ready layer for holiday visits without installing wall heat.
 - **Shoppers who prefer over-blanket layering** with a visible plush surface and detachable wash path.
 
-## Who should skip
+### Who should skip
 
 - **Hot sleepers or night sweats** who will run high all night—start with pre-warm only or skip wired heat entirely.
 - **Dual-temperature couples** who need independent sides—look at dual-controller **heated mattress pads**.
 - **Laundry-averse households** that will not remove controllers—choose low-maintenance non-washable throws or higher quality pads with clearer care portals.
 - **Damaged outlets or pets that chew cords**—fix wiring and cord routing before any heated bedding.
 
-## How it compares to Beautyrest Heated Mattress Pad
+## Beautyrest Heated Mattress Pad compared: blanket layer vs pad fit
 
 The **Beautyrest Heated Mattress Pad** is the clean under-sheet contrast: **elastic skirt fit**, **even surface heating under the fitted sheet**, and a **lower profile** under you instead of on top. Beautyrest SKUs often emphasize **dual controllers on queen/king** and **machine wash with detachable cords** as well—read the exact tag before assuming parity.
 
@@ -193,7 +191,7 @@ The **Beautyrest Heated Mattress Pad** is the clean under-sheet contrast: **elas
 
 This is not a full head-to-head benchmark; for certification vocabulary and timer shopping across mat types, see our [electric blanket safety marks and wash care explainer](/en/blog/electric-blanket-safety-timers-wash-care-2026). For non-wired winter surfaces, see the [winter heating mats buying guide](/en/blog/2026-winter-heating-mats-guide).
 
-## Where to buy: Sunbeam Microplush Heated Blanket
+## AliExpress listings checked on 23 December 2026: Sunbeam throw and heating pad
 
 These listings were returned by the AliExpress affiliate APIs on 23 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
 
@@ -231,15 +229,16 @@ Pads usually contact your body through the sheet more consistently on thick pill
 
 Published wattage is often **roughly 180–200 W on high**, less on low. Real nightly kWh depends on how many hours you run and at which step—use **(watts ÷ 1000) × hours** with your utility rate. Expect materially less than a portable heater left on the same duration.
 
-## Related guides
-
-- [Electric blanket safety marks, timers and wash care: what the labels really mean](/en/blog/electric-blanket-safety-timers-wash-care-2026) — KC, UL/ETL, and EMF wording without label guesswork.
-- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — Wired blankets versus mats and non-electric options.
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — Dry winter air beside heated beds.
-- [Ceramic, PTC, or Oil-Filled Heater? Picking a Winter Space Heater by Wattage, Safety Switches, and Room Size](/en/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide) — When room air heat still matters alongside bed warmth.
-- [Cooling mattress pads from ₩18,400 to ₩49,000: fabric, certification and wash care](/en/blog/2026-cooling-mattress-pads-buying-guide) — Seasonal opposite: summer sleep surface planning.
-## Final Verdict
+## Bottom line: buy the Sunbeam Microplush if you pre-warm, lay it flat and follow the wash tag
 
 **Verdict: buy if you will pre-warm, lay flat, and wash by the tag; skip if you need anchored dual-zone pad heat.**
 
 The **Sunbeam Microplush Heated Blanket** earns its shelf space as a **giftable, ETL-listed over-blanket** with **ten usable heat steps** and a **detachable-controller wash path**—a strong winter pick when you want surface warmth without a loud room heater all night. Pay the real bill in **thermostat strategy**, **partner heat mismatch**, and **laundry discipline**. If heat must stay pinned to the mattress, shop the **Beautyrest Heated Mattress Pad** contrast above or read the safety explainer before committing. Treat it like any wired textile appliance: inspect cords each season, and retire the unit when the flex cable or heating grid is damaged.
+
+**Further reading**
+
+- [Electric blanket safety marks, timers and wash care: what the labels really mean](/en/blog/electric-blanket-safety-timers-wash-care-2026)
+- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide)
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)
+- [Ceramic, PTC, or Oil-Filled Heater? Picking a Winter Space Heater by Wattage, Safety Switches, and Room Size](/en/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide)
+- [Cooling mattress pads from ₩18,400 to ₩49,000: fabric, certification and wash care](/en/blog/2026-cooling-mattress-pads-buying-guide)

@@ -50,7 +50,7 @@ This guide compares four robot vacuums actually sold on Coupang on 20 December 2
 | Xiaomi H50 Pro (OV42GL) | ₩499,000 | H50 Pro, white finish | Homes already using Xiaomi's app and service |
 | LG Cord Zero R5 (R585WKA) | ₩507,020 | LG CordZero R5 body | Buyers prioritizing domestic service locations |
 
-Prices reflect the 20 December 2026 Coupang listings and vary by option, coupon, and membership. The table lists only model names and features visible in the listing titles; figures such as suction, battery time, or dock noise are discussed in each product section because sellers report them differently.
+Prices reflect the 20 December 2026 Coupang listings and vary by option, promotions, and membership. The table lists only model names and features visible in the listing titles; figures such as suction, battery time, or dock noise are discussed in each product section because sellers report them differently.
 
 ## Four robot vacuums actually on sale on Coupang
 
@@ -84,8 +84,6 @@ This is the L Pro model in Roborock's Qrevo mop-robot line. It is the second-che
 
 ### 3. Xiaomi H50 Pro (OV42GL) — ₩499,000
 
-![Xiaomi H50 Pro OV42GL robot vacuum in white (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/jYGuobeIg_n10SIEjcmyQx6_0h3hYx0CaGhic0NuJri61KH1e_GmYffLElAnO6YcURlav_Lfk4sA-Fhm0RE275B95fBUIlV9hKZzYNLziTVGAsB-Y7pRDCi9-okfAWXTSJGl3bWP1tCSkKCcqDdLcZYPmIscj78Vc-5qQr096maNv5SOQRx2Mhhu5Yp8UKg_bjG0IYQ072vb-s1TobFv9AMP_CLaOyFyADlMczenp8QlIPu5GrboRGY2HJmEAi7wjJSlMoZ-KH6u2EmBXZrMuOWRe3HOvS0QVRPNhU3WneCVVZFnGjyBn6Su4WrHgwGmgGzfv4MyrV4MEAOMXdkSMt7Y6_AahYKL87MI0TQN9QC5GANumQ5cwdcsd9CzjXBxdWGm1i5u5EDcyh3C96eS-QJ_FsPiiQa-P7BLsVJUnEyi96twxw3Ohqdj7_zd0DwWXQtk8ku3N8lVAB3FnGGeiBWAx5MYEMLERcnjJU4q1iF3XWcLoj1QGubnkmD7wiRYl7-HL0tLrA==)
-
 The Xiaomi H50 Pro is listed under model code OV42GL in white. It tends to appear on shortlists in homes that already run Xiaomi air purifiers and fans through one phone app. At ₩499,000 it sits slightly above the Roborock Qrevo L Pro.
 
 **Strengths:** If you already use Xiaomi's ecosystem, app navigation is familiar. H50 Pro is a model name with a domestic sales history, so you can quote it directly when asking about parts or warranty service.
@@ -94,11 +92,7 @@ The Xiaomi H50 Pro is listed under model code OV42GL in white. It tends to appea
 
 **Recommended scenario:** Existing Xiaomi app users who want a complete dock bundle for a mid-size apartment at or below ₩500,000.
 
-<p><a href="https://link.coupang.com/a/jDrdm0ugw0" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for Xiaomi H50 Pro on Coupang →</strong></a></p>
-
 ### 4. LG CordZero R5 (R585WKA) — ₩507,020
-
-![LG CordZero R5 R585WKA robot vacuum (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/s55GJ8h3cKHskKrns83Qn6Oo-ffM6_pzkMtoCNtpx1JPousgvorVJpHHoKXBZAeY1j_0LvXfyJrd6bJVF3ZvkwbCB3EmsamryZy80cWzNOtr781coZYGNmLNOW_n6I9nEeTbquFpGCZQeJrALXnymhDpQrVq0igcunaXaCF6gG0ImKS_RSVDsxArdAq95OoM6SeALAdyIBmx6VUrb0LrUP2h2pyZ80HqCvFeThq-x_vNInRiAHuCHwFMsoINsM4mh4PvRrwBa01eynHnKNWl2WDzRO53YPakgcBntTtpW7dspFu3CvByxjBIJsc2tRF7L70RhzElfx83bVufab3WcSXp19kisWZ0dQmkIGKeNtfXLHPFE3DR5QsJg9iGOEDGlumoVwJG0xNoUORfc81PojlJPb04jMH8lSYASbHyYhE4ki0IIPq2CYxyiML1pkbxpXnpwSYBaYaI-9cfXzdYD1f3DW8sGhRum349aXaII1G5PiXlVxxHWApDw-ZD5foZ74wBOM3m1Gwpu3SkpoEa5UNz0N8=)
 
 The LG CordZero R5 is registered under model code R585WKA. It costs about the same as the Xiaomi H50 Pro here, around ₩500,000, and is the straightforward pick when domestic service coverage matters most.
 
@@ -108,61 +102,39 @@ The LG CordZero R5 is registered under model code R585WKA. It costs about the sa
 
 **Recommended scenario:** Households that value a domestic brand, app scheduling, and basic suction, and are willing to skip automated mopping.
 
-<p><a href="https://link.coupang.com/a/jDrdonTtSK" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for LG CordZero R5 on Coupang →</strong></a></p>
-
 ## Five compatible consumable listings on AliExpress (20 December 2026)
 
 Feel the real running cost of a robot vacuum in filters, brushes, mop pads, and dust bags rather than the body price. The five listings below were pulled through the AliExpress affiliate API. **Important:** compatible models in the titles are seller claims — compare your exact robot and dock model and the product photos before ordering. Roborock Qrevo and S7 parts, for example, do not fit each other.
 
 ### 1. Roborock Q Revo series dust bag, brush, filter, and mop kit — $4.49
 
-![Compatible accessory kit for Roborock Q Revo MaxV, S, and Pro (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa3214a0db2d94822adbfb7214d20534c0.jpg)
-
 The listing title names dust bags, side brushes, HEPA filters, and mop cloths for Roborock Q Revo MaxV, Q Revo S, and Q Revo Pro. At the time of checking it was $4.49, with a 0% discount tag, a 94.8% rating, and 2,403 orders. Good for restocking a Qrevo dock's bags in bulk at a low unit price.
 
 **Check first:** the title targets MaxV, S, and Pro rather than the Qrevo L Pro. If your dock model differs, message the seller and compare bag dimensions with the photos. Matching your dock's bag size is safer than assuming a family covers every model.
 
-<p><a href="https://s.click.aliexpress.com/e/_c31UUZYD" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for Roborock Q Revo accessories on AliExpress →</strong></a></p>
-
 ### 2. Roborock S7, S70, S75, S7 Max main brush, filter, and mop — $4.47
-
-![Compatible main brush, HEPA filter, and mop pads for Roborock S7 series (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S29f1732b100645d08c6fef9ca49e685dL.jpg)
 
 A main brush, HEPA filter, and mop-pad listing aimed at Roborock S7, S70, S75, S7 Max, S7 MaxV Ultra, T7S Plus, and related S7/T7 models. Price was $4.47, rating 96.1%, and 2,276 orders. Handy for S7-series owners who replace a tangled main brush one at a time.
 
 **Check first:** this will not fit most of the Coupang models in this article (Qrevo L Pro, H50 Pro, CordZero R5). Choose it only if you already run a Roborock S7-series model.
 
-<p><a href="https://s.click.aliexpress.com/e/_c45oUFfn" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for Roborock S7 compatible brushes on AliExpress →</strong></a></p>
-
 ### 3. Xiaomi X20+ and X20 Plus dust bags, mops, brushes, and filters — $4.53
-
-![Compatible dust bags and mop cloth kit for Xiaomi X20+ and X20 Plus (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S715f60f4045f4683a07e56561b515149N.jpg)
 
 A replacement kit labeled for the Xiaomi X20+ and X20 Plus robot vacuums, covering dust bags, mop pads, side brushes, and HEPA filters. Price was $4.53, rating 95.5%, and 4,185 orders — one of the higher-volume consumable listings here. The appeal is restocking the dock's bags and floor cloths together.
 
 **Check first:** the H50 Pro (OV42GL) is a different model from the X20+. If you own an H50 Pro, search your model in the product details and verify the compatibility chart before ordering.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4dwtgs5" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for Xiaomi X20+ consumables on AliExpress →</strong></a></p>
-
 ### 4. Dreame X50, X40, X30, L50, L40 Ultra dust bags — $7.81
-
-![Compatible dust bags for Dreame X50, X40, X30 Ultra robot vacuums (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sfd7ab5f9781b45058ef599f0ac94c0aaF.jpg)
 
 A dust-bag listing labeled for Dreame X50 Ultra, X40 Ultra, X30 Ultra, L50 Ultra, L40 Ultra, L10s Ultra Gen2, and S30 Pro Ultra. Price was $7.81 against a listed $15.63, with rating 98.0% and 2,309 orders. All-in-one dock owners on Dreame can cut the bag cost noticeably.
 
 **Check first:** Dreame-only; none of the four Coupang models here use these bags. The seller offers several model options, so pick the exact one.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3ROyNNb" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for Dreame compatible dust bags on AliExpress →</strong></a></p>
-
 ### 5. JONR P20 Pro and T5 Pro brushes, filters, mops, and dust bags — $4.72
-
-![Compatible accessory kit for JONR P20 Pro and T5 Pro robot vacuums (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5ad2d33b72f9482f91d8cc9d0b158d38X.jpg)
 
 Side brushes, HEPA filters, mop pads, and dust bags for the JONR P20 Pro and T5 Pro. Price was $4.72, rating 97.1%, and 3,694 orders. Useful if you bought a JONR model cheaply and want to fill up on spares in one order.
 
 **Check first:** JONR-only and not compatible with the four Coupang models above. Compare the brush mount and bag dimensions in the photos before checkout.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3yn274v" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for JONR compatible consumables on AliExpress →</strong></a></p>
 
 ## Matching the vacuum to your floor plan
 
@@ -172,7 +144,7 @@ Side brushes, HEPA filters, mop pads, and dust bags for the JONR P20 Pro and T5 
 
 **Three rooms or more (around 30 pyeong):** more rooms mean emptying bins and rinsing pads far more often. Where a dock location with water and drain is available, an all-in-one direct-plumbing model such as the ECOVACS Deebot X8 Pro Omni earns its price. Decide the dock spot (balcony drain or near the sink) before you buy.
 
-## Pre-purchase checklist
+## Five checks before buying an apartment robot vacuum
 
 1. **Measure the dock spot and the water/drain reach.** For a direct-plumbing model, confirm a water hose reaches, the drain is not blocked, and doors clear the dock width and height.
 2. **Read the option name slowly.** The same model code can come with or without self-emptying, mop drying, or the dock. Save a screenshot of the option you selected.
@@ -198,20 +170,21 @@ Sellers quote suction in Pa, AW, or other units under different test conditions,
 
 Listings titled "For Roborock Q Revo" and the like are usually compatible (non-OEM) parts. They cost less but can differ in bristle density, filter material, and bag seams. Pick listings with high ratings and order counts, and after delivery compare size and hole positions with the original. If a bag sits loosely in the dock, dust emptying can suffer — test with a small order first.
 
-## Related guides
-
-- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — how to choose a robot vacuum for studios, two-room flats, and larger homes.
-- [Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp](/en/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide) — Ten bedding and mattress vacuums compared on December 2026 Coupang and AliExpress prices:…
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how robot vacuums rank when a one-person studio buys everything at once.
-- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide) — how stick vacuums and robot vacuums split the work, and what each needs.
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how floor-care tools divide up as a household grows.
-## Final Verdict
+## Bottom line: choose the dock spot before the robot vacuum
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
 | ECOVACS Deebot X8 Pro Omni (DEX56) | Homes with a water-and-drain dock spot that want automated mopping and direct plumbing | Buyers who cannot plumb the dock in, or who want to stay near ₩600,000 or less |
 | Roborock Qrevo L Pro | Buyers near ₩500,000 who want rotating mops and map controls balanced | Anyone who has not confirmed whether self-emptying and drying are in the chosen option |
-| Xiaomi H50 Pro (OV42GL) | Existing Xiaomi app users who want a mid-size apartment bundle | Buyers who will not compare option bundles before picking the cheapest price |
+| Xiaomi H50 Pro (OV42GL) | Existing Xiaomi app users who want a mid-size apartment bundle | Buyers who will not compare option bundles before choosing on price alone |
 | LG Cord Zero R5 (R585WKA) | Households that value domestic service and basic scheduled cleaning | Buyers who need automated mopping or a direct-plumbing dock |
 
 In the end, the dock location decides more than the spec sheet: with water and drain available and frequent mopping, the ECOVACS Deebot X8 Pro Omni earns its price; for a balanced mop robot near ₩500,000, the Roborock Qrevo L Pro; inside the Xiaomi ecosystem, the H50 Pro; and for domestic service with the basics, the LG CordZero R5. Restock consumables on AliExpress only after matching your exact model name, and favor listings with established ratings and order counts.
+
+**Further reading**
+
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide)
+- [Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp](/en/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide)
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide)

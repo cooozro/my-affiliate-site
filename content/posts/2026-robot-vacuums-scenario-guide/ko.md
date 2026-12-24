@@ -61,29 +61,19 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 
 **알리익스프레스 대안:** USB 충전식 3-in-1 미니 스위핑 로봇청소기 1500Pa ($5.79)
 
-![USB 충전식 3-in-1 미니 스위핑 로봇청소기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbba09a6e058d4e49ab68d59f6e850546q.jpg)
-
 이 리스팅은 최근 주문 수 7,124건으로 조회된 초저가 USB 미니 청소기입니다. 메인 로봇청소기를 대신하는 물건이 아니라 책상 위·침대 옆·서랍장 밑처럼 큰 본체가 들어가기 어려운 작은 면적을 훑는 보조 용도로 보는 것이 정확합니다. 가격은 $5.79이고 판매 제목에 1500Pa라고 적혀 있지만, 배터리 지속 시간과 흡입력 측정 조건은 판매 페이지를 확인해야 합니다. 본체를 하나만 산다면 이 제품보다는 쿠팡의 홈리아 모델을 메인으로 두고, 이 미니 청소기는 필요할 때만 덧붙이는 구성을 권합니다.
 
 <p><a href="https://link.coupang.com/a/jDtijgceD6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈리아 로봇청소기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3FSEUjj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 USB 미니 청소기 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 물걸레와 자동세척 도크 — 주방·반려동물 털이 매일 쌓이는 집
 
 **추천: JONR 로봇청소기 T5 PRO GEN 2 (449,000원)**
 
-![JONR 로봇청소기 T5 PRO GEN 2 화이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Zlbts-d-0iUHgJwYZmHKSS1VVkWtHTE8LX8_AyMd9rjcTSIgy5DQtzBCOvO7UBIVsLnkP83LN9GF1_YzYW4dnfg_HQfHC623sm-jU3Rz1zPqADYX0iqsSekBGFHVIg2PgXrEGGifmMt6gd3X8qcnLRgXtT87RcgXulxO34Aqcp7DFUvzzGb31NPKoJh9WqtMdKKMWJSgxls6O1t6GQ9Kq0sBkDD68pZDFZUBL07zs3FRWVUqeL0HHkxAKTbbHy4Y19RApBR0CkUz5-hYUmbZEqoe8AFo7phhdWXW4wWtrZMbBhHlXLnvlIpoKqHxJQPwslXVkS8ID9sfCr5NFwluW2v5jd-Fae_mcZeb2p9LrYdUrAH6zP1xHoweTJRyxsRE3R4Kfj01S2syw4Jqz17x8bRkpgKvKGUdNDEh2jfVR7bD3glWs6rhEqEXB0L_TMaMlvbxqnPhzUnv93JT0X97q5P29_sTzYlSyGVF-EVi1sFYf9YW85zC6pyeM_07cXaDjgnZ_tYltfrY)
-
 판매 제목에 열풍건조, 자동세척, 올인원, 자동 먼지 비움이 모두 적힌 모델입니다. 즉 물걸레를 도크에서 씻기고 열풍으로 말리며, 먼지통 비움까지 도크가 맡는 구성을 표방합니다. 조회 가격은 449,000원이고 로켓배송 표시가 있습니다. 반려동물 털이 매일 쌓이거나 주방 바닥을 자주 걸레질하는 집에서는 물걸레 패드를 손으로 헹구는 시간이 사라지는 것만으로도 체감 차이가 큽니다. 한계는 도크가 차지하는 공간과 물 관리입니다. 자동세척 도크는 깨끗한 물통과 오수통을 오가며 관리해야 하고, 도크를 놓을 바닥 재질과 배수 방식(물통 방식인지 직배수인지)을 먼저 확인해야 합니다. 판매 제목 기준으로 자동 먼지 비움이 표기돼 있으니 전용 먼지봉투의 가격과 교체 주기도 함께 따져 보세요.
 
 **알리익스프레스 대안:** JONR P20 PRO / T5 Pro 호환 메인·사이드 브러시, HEPA 필터, 물걸레, 먼지봉투 키트 ($2.56)
 
-![JONR P20 PRO T5 Pro 호환 소모품 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5ad2d33b72f9482f91d8cc9d0b158d38X.jpg)
-
 최근 주문 수 3,694건으로 조회된 JONR 호환 소모품 키트입니다. 판매 제목에 P20 PRO와 T5 Pro가 함께 적혀 있어, 이 글의 JONR T5 PRO GEN 2와 같은 계열을 대상으로 한 리스팅으로 보입니다. 그래도 세대별 도크 구조가 다를 수 있으므로 주문 전에 판매 페이지의 호환 표와 내 모델명(T5 Pro Gen 2)을 대조하고, 먼지봉투 크기와 브러시 연결부 모양을 사진으로 확인하세요. 정품 부품과 비교해 가격은 $2.56으로 낮지만 브러시 털 밀도와 필터 재질은 차이가 날 수 있어, 첫 주문은 소량으로 테스트하는 편이 안전합니다.
-
-<p><a href="https://link.coupang.com/a/jDtijkm3VI" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 JONR T5 PRO GEN 2 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4CmOojb" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 JONR 호환 소모품 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 투룸·쓰리룸 앱 지도 — 방마다 다르게 돌리기
 
@@ -95,35 +85,25 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 
 **알리익스프레스 대안:** Xiaomi X10+/X20+ 호환 먼지봉투·물걸레 패드·필터 키트 ($3.15)
 
-![Xiaomi X10+ X20+ 호환 먼지봉투 물걸레 패드 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Saf2dcc0f919f46ff9d6565436afb8119v.jpg)
-
 최근 주문 수 3,230건, 표시 정가 $6.56에서 52% 할인된 $3.15로 조회된 리스팅입니다. 판매 제목에 Xiaomi X10 플러스·X20 플러스·X20 맥스용이라고 적혀 있지만 이 글의 로봇청소기 6(PV32GL)과 같은 모델이라고 단정할 수는 없습니다. 주문 전에 판매 페이지의 호환 모델 목록에서 PV32GL을 찾고, 도크의 먼지봉투 규격과 물걸레 패드 고정 방식(벨크로인지 플라스틱 클립인지)을 사진과 비교하세요. 맞지 않는 소모품은 도크 안에서 헐거워져 먼지 비움이 제대로 되지 않을 수 있습니다.
 
 <p><a href="https://link.coupang.com/a/jDtijq5ALk" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샤오미 로봇청소기 6 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c43DnnXX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Xiaomi 호환 소모품 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 30평 이상 대형 평수 — 스팀 물걸레와 방문설치 여유
 
 **추천: 삼성전자 Bespoke AI 스팀 로봇청소기 (1,142,100원)**
 
-![삼성전자 Bespoke AI 스팀 로봇청소기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/fWa1TU4_iD9j4tyQfZkpVu2RiDX0Taf5D8zSLbQzN2_Tv8I_vO2SBO1alRmiTKiEv3VdZhqsLeqfo35heiLIODZ0lBEaoNVhqqr4Vb4hotFUEGbd5CyKYg2a-cw3NjBUGeI0aR-pAgI-a8pg_HjeiEOnc3JrQtN2mtm0-sxmmGd7eVeKHlD0LIa9CitGZRsFGNyWHEnvSaqX1i12rxgpEcUIGAXcT-kOEwCNZ6-I3PBP2ylPZyLH0KcUqZIph0blI_8F3wGCX6gJo9dCC_vAWoAJhiufy5AYmVCEHsszp2BavN50Ict2dtqJb_ieFvbbBu3culR_TVhA1cKVCc5m4K1-8-ZzwfZ10RB9WGMJ-_Jgch72RmGIQGU0RbxAvdf_Ij14Mwt3rUGAcKFvjlW9EAnOR8AriMOAM1VV9UOgJZpnxYOQntH0lO3ubO-jy_5IX-0EbskmdSg7RPP4xXrsmGzrf_dvJLRL4o9NT5_Q2G6trK8xq9LBUKz2J1PiNaGpCCs741YJbSlFesW2LM9u-iJoNUs=)
-
-판매 제목에 삼성전자 Bespoke AI 스팀 로봇청소기라고 적힌 프리미엄 모델입니다. 조회 가격은 1,142,100원이고 로켓배송과 무료배송 표시가 있습니다. 고온 증기(스팀) 물걸레라는 이름에서 알 수 있듯이 물걸레의 세척력을 강조하는 포지션이며, 넓은 거실과 방 여러 개를 매일 청소하는 대형 평수에서 로봇에게 맡기는 일의 가치가 가장 커집니다. 다만 이 가격대는 도크 설치 공간, 급수·배수 조건, 소모품 비용을 모두 확인하지 않으면 후회하기 쉬운 구간입니다. 구매 전에 방문설치 일정과 도크 크기, 전용 먼지봉투·물걸레 패드 가격, 스팀 기능을 어떤 바닥재까지 허용하는지(코팅 마루·강마루·장판 등)를 함께 확인하세요. 예산을 줄이려면 중형 평수용 모델과 비교해 본 뒤 결정해도 늦지 않습니다.
+판매 제목에 삼성전자 Bespoke AI 스팀 로봇청소기라고 적힌 프리미엄 모델입니다. 조회 가격은 1,142,100원이고 로켓배송과 배송 조건 표시가 있습니다. 고온 증기(스팀) 물걸레라는 이름에서 알 수 있듯이 물걸레의 세척력을 강조하는 포지션이며, 넓은 거실과 방 여러 개를 매일 청소하는 대형 평수에서 로봇에게 맡기는 일의 가치가 가장 커집니다. 다만 이 가격대는 도크 설치 공간, 급수·배수 조건, 소모품 비용을 모두 확인하지 않으면 후회하기 쉬운 구간입니다. 구매 전에 방문설치 일정과 도크 크기, 전용 먼지봉투·물걸레 패드 가격, 스팀 기능을 어떤 바닥재까지 허용하는지(코팅 마루·강마루·장판 등)를 함께 확인하세요. 예산을 줄이려면 중형 평수용 모델과 비교해 본 뒤 결정해도 늦지 않습니다.
 
 **알리익스프레스 대안:** Roborock Q Revo MaxV / Q Revo S / Q Revo Pro / Q Revo 호환 소모품 키트 ($2.52)
 
-![Roborock Q Revo 계열 호환 소모품 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa3214a0db2d94822adbfb7214d20534c0.jpg)
-
 최근 주문 수 2,403건으로 조회된 Roborock Q Revo 계열 호환 키트(먼지봉투, 메인·사이드 브러시, HEPA 필터, 물걸레 패드)입니다. 대형 평수에서 올인원 도크를 쓰는 집이 3년 동안 가장 많이 갈아 끼우는 부품을 묶은 구성으로, 단가는 $2.52입니다. 다만 판매 제목상 대상은 Roborock Q Revo 계열이므로 삼성 Bespoke AI 스팀 모델과는 호환되지 않습니다. 이 글에서는 "대형 평수 로봇청소기 유지비를 알리에서 낮추는 예시"로 참고하시고, 실제 주문은 반드시 내 모델명과 도크 먼지봉투 규격을 대조한 뒤 진행하세요.
-
-<p><a href="https://link.coupang.com/a/jDtijxearY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 Bespoke AI 스팀 로봇청소기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c33Uotbn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Roborock Q Revo 호환 소모품 현재 가격 보기 →</strong></a></p>
 
 ## 예산 순서: 본체 먼저, 소모품은 모델명 확인 뒤
 
 로봇청소기에 쓰는 돈은 크게 본체, 도크, 소모품 세 덩어리로 나뉩니다. 원룸이라면 30만 원 안팎의 홈리아 모델로 시작해 부족한 틈새만 USB 미니 청소기로 보완하는 방식이 부담이 적습니다. 물걸레를 주 3회 이상 돌리는 집은 JONR T5 PRO GEN 2처럼 자동세척·열풍건조 도크가 있는 모델에 웃돈을 주는 편이 오히려 시간을 아낍니다. 방이 여러 개라면 앱 지도 분할이 되는 샤오미 로봇청소기 6을, 30평 이상에서 스팀 물걸레와 방문설치를 원하면 삼성 Bespoke AI 스팀을 보면 됩니다. 어떤 모델을 고르더라도 소모품은 **내 도크의 정확한 모델명**을 확인한 뒤 알리익스프레스에서 주문하는 것이 안전합니다.
 
-## 사기 전 체크리스트
+## 로봇청소기 결제 전에 확인할 다섯 가지
 
 1. **도크 자리를 먼저 잰다.** 도크 폭·높이, 앞뒤 여유 공간, 콘센트 위치, 급수·배수가 가능한지 확인합니다.
 2. **옵션 이름을 끝까지 읽는다.** 같은 모델명이라도 도크 포함 여부, 자동 먼지 비움, 물걸레 자동세척·건조가 옵션마다 다릅니다.
@@ -153,14 +133,7 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 
 본체 사양과 문턱 모양(각진 턱인지 경사인지)에 따라 다르므로 판매 페이지의 '극복 가능한 문턱 높이' 표기를 확인해야 합니다. 현관 턱이나 욕실 문지방처럼 높은 곳은 억지로 넘기게 하기보다 경사판(럼프)을 두거나 청소 금지 구역으로 지정하는 편이 안전합니다.
 
-## 관련 가이드
-
-- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 도크 형태와 물걸레 관리, 소모품 호환을 기준으로 한 아파트용 로봇청소기 비교입니다.
-- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 로봇청소기와 스틱 청소기를 같이 쓰는 조합과 관리법을 다룹니다.
-- [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 마이디어·삼성 그랑데·LG 트롬 세탁기 5종과 알리 4종을 시나리오별로 비교합니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 로봇청소기까지 한 번에 맞출 때의 우선순위를 정리했습니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족이 늘수록 바닥 관리 장비를 어떻게 나누는지 비교했습니다.
-## 최종 평가
+## 결론: 누가 무엇을 치우는지로 고른 로봇청소기
 
 | 시나리오 | 추천 제품 | 검토 시 우려 |
 | --- | --- | --- |
@@ -170,3 +143,11 @@ publishedAt: '2026-07-02T01:23:30.000Z'
 | 30평 이상 대형 평수 | 삼성전자 Bespoke AI 스팀 로봇청소기 (1,142,100원) | 가격이 가장 높고 도크 설치·바닥재 허용 범위 확인이 필요하다 |
 
 로봇청소기는 평수만으로 나누기보다 **도크가 대신해 주는 일**로 나누는 것이 실패가 적습니다. 원룸은 30만 원 이하의 홈리아 모델로 시작하고, 물걸레를 매일 돌리는 집은 JONR T5 PRO GEN 2의 자동세척·열풍건조 도크가 주는 시간을 사는 셈이 됩니다. 방이 여러 개라면 앱 지도 관리가 되는 샤오미 로봇청소기 6을, 30평 이상에서 스팀 물걸레까지 원하면 삼성 Bespoke AI 스팀을 보세요. 소모품은 반드시 내 도크의 정확한 모델명을 확인한 뒤 알리익스프레스에서 주문하고, 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 옵션을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison)
+- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide)
+- [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide)
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
