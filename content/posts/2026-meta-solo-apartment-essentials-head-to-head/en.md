@@ -161,7 +161,7 @@ Rule of thumb (AHAM-style mental math): aim for **CADR ≥ 2/3 of room area in f
 
 ### Filter cost per year
 
-Example worksheet (prices illustrative—verify December 23, 2026 carts):
+Example worksheet (prices illustrative—verify carts against the December 23, 2026 listings):
 
 | Unit class | Filter pack MSRP | Change interval (assumption) | Year-one est. |
 | --- | --- | --- | --- |
@@ -319,4 +319,4 @@ Solo apartments reward **thin, tall, and scheduled** tools—circulation, filtra
 | **Giant air fryer oven** | Counter depth is under 40 cm |
 | **Budget random robot** | Cables never leave the floor |
 
-**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** on December 23, 2026 listings, and treat fans as winter tools—not just summer placeholders.
+**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** against the December 23, 2026 listings, and treat fans as winter tools—not just summer placeholders.

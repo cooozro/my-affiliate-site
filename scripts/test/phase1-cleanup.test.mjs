@@ -61,6 +61,32 @@ const gfmSafe = await import("../lib/guardian/markdown-gfm-safe.mjs");
     "Editorial Overview / Final Verdict labels must no longer change struct score",
   );
   assert.equal(stamped.total, plain.total);
+
+  // Phase 1.5 (2026-12-24): the Related guides / 관련 가이드 label no longer earns
+  // the +2 struct bonus either (the heading is optional now).
+  const related = scoreFor(
+    "related",
+    "## 관련 가이드\n\n- [Other guide](/ko/blog/other-a) — summary",
+  );
+  assert.equal(
+    related.struct,
+    plain.struct,
+    "Related guides label must no longer change struct score",
+  );
+  assert.equal(related.total, plain.total);
+
+  // Phase 1.5 (2026-12-24): the fixed "Editorial read / 편집부 해석" label no longer earns
+  // the +5 judge bonus, nor the +8 WHY bonus through its regex token.
+  const editorialRead = scoreFor(
+    "editorial-read",
+    "## 편집부 해석\n\n**편집부 해석:** 이 제품은 공개 스펙 기준으로 살펴봤습니다.\n\n**Editorial read:** Based on public specs.",
+  );
+  assert.equal(
+    editorialRead.judge,
+    plain.judge,
+    "Editorial read label must no longer change judge score",
+  );
+  assert.equal(editorialRead.total, plain.total);
   fs.rmSync(root, { recursive: true, force: true });
 }
 
