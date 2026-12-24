@@ -3047,23 +3047,6 @@
       "registeredAt": "2026-12-22T07:53:26.540Z"
     },
     {
-      "slug": "2026-meta-under-300-cross-category-head-to-head",
-      "assetKey": null,
-      "hash": null,
-      "contentHash": null,
-      "provider": null,
-      "registeredAt": "2026-12-22T22:14:14.028Z"
-    },
-    {
-      "slug": "2026-meta-under-300-cross-category-head-to-head",
-      "url": "https://images.pexels.com/photos/17204164/pexels-photo-17204164.jpeg",
-      "assetKey": "pexels:17204164",
-      "hash": "a9b995830a68ef4678bc13c92cf21015e5b5b0972d75df28ea37037f9945c3b3",
-      "contentHash": "a9b995830a68ef4678bc13c92cf21015e5b5b0972d75df28ea37037f9945c3b3",
-      "provider": "pexels",
-      "registeredAt": "2026-12-22T22:14:26.713Z"
-    },
-    {
       "slug": "2026-under-300-cross-category-head-to-head-guide-20261223",
       "assetKey": null,
       "hash": null,
@@ -3122,23 +3105,6 @@
       "contentHash": "eb4ff980a77632b7e1d3028eb7ccb1bfffa632b5e8f95442ce4ac4cb972b9bbb",
       "provider": "pexels",
       "registeredAt": "2026-12-23T01:00:07.931Z"
-    },
-    {
-      "slug": "2026-meta-under-300-cross-category-head-to-head",
-      "assetKey": null,
-      "hash": null,
-      "contentHash": null,
-      "provider": null,
-      "registeredAt": "2026-12-23T02:38:53.993Z"
-    },
-    {
-      "slug": "2026-meta-under-300-cross-category-head-to-head",
-      "url": "https://images.pexels.com/photos/20391382/pexels-photo-20391382.jpeg",
-      "assetKey": "pexels:20391382",
-      "hash": "e1ecebd05321d95f8175ca062f77fee7e1cbe1a9614e9c33831031fac487e693",
-      "contentHash": "e1ecebd05321d95f8175ca062f77fee7e1cbe1a9614e9c33831031fac487e693",
-      "provider": "pexels",
-      "registeredAt": "2026-12-23T02:39:08.836Z"
     },
     {
       "slug": "2026-electric-blankets-model-deep-dive",
@@ -3211,23 +3177,6 @@
       "registeredAt": "2026-12-23T07:03:49.900Z"
     },
     {
-      "slug": "2026-meta-under-300-cross-category-head-to-head",
-      "assetKey": null,
-      "hash": null,
-      "contentHash": null,
-      "provider": null,
-      "registeredAt": "2026-12-23T14:52:09.506Z"
-    },
-    {
-      "slug": "2026-meta-under-300-cross-category-head-to-head",
-      "url": "https://images.pexels.com/photos/30591531/pexels-photo-30591531.jpeg",
-      "assetKey": "pexels:30591531",
-      "hash": "b21b0776f1ae984186dc35c0152fea95425c9e364d6e1bc1169a677f8d73a445",
-      "contentHash": "b21b0776f1ae984186dc35c0152fea95425c9e364d6e1bc1169a677f8d73a445",
-      "provider": "pexels",
-      "registeredAt": "2026-12-23T14:52:22.852Z"
-    },
-    {
       "slug": "2026-under-300-cross-category-head-to-head-guide",
       "assetKey": null,
       "hash": null,
@@ -3277,6 +3226,23 @@
       "contentHash": "e3f384dd8afd09d8b0bdb2c1fc457890092b2234cbcd86e2e2493a68b38058ea",
       "provider": "pexels",
       "registeredAt": "2026-12-24T00:47:14.311Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-head-to-head",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T00:59:54.536Z"
+    },
+    {
+      "slug": "2026-meta-under-300-cross-category-head-to-head",
+      "url": "https://images.pexels.com/photos/38555188/pexels-photo-38555188.jpeg",
+      "assetKey": "pexels:38555188",
+      "hash": "86f58c74e914fe5bfe5b86adb3fc18f07ade91037f3d4413051a61b03f5efd30",
+      "contentHash": "86f58c74e914fe5bfe5b86adb3fc18f07ade91037f3d4413051a61b03f5efd30",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T01:00:35.192Z"
     }
   ]
 }
