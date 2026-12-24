@@ -20,6 +20,7 @@ topicCluster: household-solo
 writingMode: benchmark
 toneVariant: myth-bust
 draft: true
+noindex: true
 liveData: true
 automationBuffer: false
 createdAt: '2026-12-24T00:45:10.000Z'

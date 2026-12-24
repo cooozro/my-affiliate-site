@@ -15,7 +15,7 @@ topicCluster: household-family
 writingMode: benchmark
 toneVariant: question-led
 draft: true
-noindex: false
+noindex: true
 liveData: false
 imageSearchKeywords:
   - family living room home appliances

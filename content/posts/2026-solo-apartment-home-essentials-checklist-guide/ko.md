@@ -16,7 +16,7 @@ topicId: meta-solo-apartment-essentials
 topicCluster: household-solo
 writingMode: benchmark
 draft: true
-noindex: false
+noindex: true
 liveData: true
 coverImage: >-
   /images/posts/2026-solo-apartment-home-essentials-checklist-guide/philips-mini-air-purifier-cover.jpg

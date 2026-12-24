@@ -9,6 +9,7 @@ tags:
   - 고속 충전
   - 보조배터리 안전
 draft: true
+noindex: true
 automationBuffer: false
 contentProfile: checklist
 topicId: power-banks

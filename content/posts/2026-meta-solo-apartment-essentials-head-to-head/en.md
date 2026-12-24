@@ -18,7 +18,9 @@ topicCluster: household-solo
 writingMode: benchmark
 toneVariant: question-led
 draft: false
+noindex: true
 liveData: true
+automationBuffer: false
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment home

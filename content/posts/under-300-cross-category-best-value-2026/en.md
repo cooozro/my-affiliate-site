@@ -11,7 +11,7 @@ tags:
   - summer tech
   - buying guide
 draft: true
-noindex: false
+noindex: true
 contentProfile: explainer
 topicId: archived-under-300-best-value
 topicCluster: cross-cutting

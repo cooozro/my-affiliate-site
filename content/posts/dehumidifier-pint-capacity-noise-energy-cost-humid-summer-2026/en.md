@@ -13,6 +13,7 @@ tags:
   - energy cost
   - home appliances
 draft: true
+noindex: true
 automationBuffer: false
 contentProfile: explainer
 topicId: dehumidifiers
