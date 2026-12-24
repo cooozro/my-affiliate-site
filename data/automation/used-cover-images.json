@@ -3414,6 +3414,42 @@
       "contentHash": "df29511fdfbb7018076af856f6b3cc3271d3cb5e2b81b7a8acbf0c460d1c1386",
       "provider": "pexels",
       "registeredAt": "2026-12-24T14:47:24.870Z"
+    },
+    {
+      "slug": "2026-induction-cooktops-model-deep-dive",
+      "url": "https://images.pexels.com/photos/7045353/pexels-photo-7045353.jpeg",
+      "assetKey": "pexels:7045353",
+      "hash": null,
+      "contentHash": null,
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T20:22:56.294Z"
+    },
+    {
+      "slug": "2026-induction-cooktops-model-deep-dive",
+      "url": "https://images.pexels.com/photos/18071812/pexels-photo-18071812.jpeg",
+      "assetKey": "pexels:18071812",
+      "hash": "985f688271c1237079c2e9a50e575b5b2b9e61d4ae1e6de9ed343fc30c25a366",
+      "contentHash": "985f688271c1237079c2e9a50e575b5b2b9e61d4ae1e6de9ed343fc30c25a366",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T20:23:34.909Z"
+    },
+    {
+      "slug": "2026-induction-cooktops-model-deep-dive",
+      "url": "https://images.pexels.com/photos/7964663/pexels-photo-7964663.jpeg",
+      "assetKey": "pexels:7964663",
+      "hash": "2594185bf2c4d175975da06d979d6ab203c369a659d72465b81667c584ae618b",
+      "contentHash": "2594185bf2c4d175975da06d979d6ab203c369a659d72465b81667c584ae618b",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T20:23:51.648Z"
+    },
+    {
+      "slug": "2026-induction-cooktops-model-deep-dive",
+      "url": "https://images.pexels.com/photos/35747335/pexels-photo-35747335.jpeg",
+      "assetKey": "pexels:35747335",
+      "hash": "3c7ca03e47a2f395ccb64e8962ebf406d2f734686cacacfbb6415aea002b34b2",
+      "contentHash": "3c7ca03e47a2f395ccb64e8962ebf406d2f734686cacacfbb6415aea002b34b2",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T20:23:51.756Z"
     }
   ]
 }
