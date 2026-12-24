@@ -69,7 +69,7 @@ Samsung positions the S95F above mainstream Neo QLED and beside LG’s W-OLED fl
 | HDR | HDR10, HDR10+, HLG; Dolby Vision not listed on Samsung US spec | Match streaming apps to supported formats |
 | Refresh | Up to 144Hz (PC), 4K up to 120Hz on consoles | Needs HDMI 2.1 bandwidth end-to-end |
 | HDMI | Four HDMI 2.1 inputs (48 Gbps class per Samsung guidance) | Count ports before soundbar + console + PC |
-| Gaming | VRR, ALLM, FreeSync Premium Pro, HGiG (feature set per region) | Pair with our [console deep-dive](/en/blog/2026-gaming-consoles-model-deep-dive) HDMI checklist |
+| Gaming | VRR, ALLM, FreeSync Premium Pro, HGiG (feature set per region) | Pair with our console deep-dive HDMI checklist |
 | Smart OS | Tizen (Vision AI branding on 2026 materials) | Built-in apps; expect periodic feature updates |
 | Audio | 40 W 2.2 ch (published); eARC on HDMI | Budget a soundbar for winter movie nights |
 | Energy | Class varies by region; OLED full-field ABL limits bright full-screen scenes | See worked power math below |
@@ -91,9 +91,9 @@ Samsung positions the S95F above mainstream Neo QLED and beside LG’s W-OLED fl
 
 *Staged category example image (not a photo of the actual product). Photo by Ron Lach / Pexels*
 
-Samsung keeps the S95F in a slim, premium chassis meant for **wall mount or narrow console** placement. In a winter-heated apartment, the practical setup questions are **rear clearance for One Connect box routing** (where your region places the external connection box), **exhaust and heat** when the panel runs HDR for hours, and **cable reach** to a [USB-C hub or dock](/en/blog/2026-usb-c-hubs-buying-guide) if you mirror a laptop for travel-week catch-up TV.
+Samsung keeps the S95F in a slim, premium chassis meant for **wall mount or narrow console** placement. In a winter-heated apartment, the practical setup questions are **rear clearance for One Connect box routing** (where your region places the external connection box), **exhaust and heat** when the panel runs HDR for hours, and **cable reach** to a USB-C hub or dock if you mirror a laptop for travel-week catch-up TV.
 
-**Viewing height:** center the screen near seated eye level; mounting too high exaggerates reflections from ceiling fixtures—common when people add [desk-style lighting](/en/blog/2026-monitor-light-bars-desk-lighting-buying-guide) nearby and bounce light off glossy floors.
+**Viewing height:** center the screen near seated eye level; mounting too high exaggerates reflections from ceiling fixtures—common when people add desk-style lighting nearby and bounce light off glossy floors.
 
 **Stand vs mount:** a 65-inch panel is often **140 cm+ wide** with stand feet. Measure TV bench depth; overhang causes tip risk when kids or pets bump furniture during indoor holidays.
 
@@ -162,7 +162,7 @@ Assumptions: **4 hours/day** average winter evening use, **mix of SDR sports and
 | Soundbar (optional mid-tier) | $400–$700 street | Same |
 | Wall mount + install | $150–$400 typical US | Same |
 
-OLED is not a space heater, but long HDR sessions do add to winter baseload—pair with sensible heating (see [electric blanket safety](/en/blog/electric-blanket-safety-timers-wash-care-2026) if you layer warmth without cranking thermostats all night).
+OLED is not a space heater, but long HDR sessions do add to winter baseload—pair with sensible heating (see electric blanket safety if you layer warmth without cranking thermostats all night).
 
 ### Third-party check (dated)
 
