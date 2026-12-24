@@ -55,6 +55,7 @@ import {
 } from "../lib/site-engine/index.mjs";
 import { pickSectionSkeleton } from "../lib/variants/section-skeletons.mjs";
 import { salvageWrittenDraft } from "../lib/draft-salvage.mjs";
+import { buildD2HintFromIssues } from "../lib/aipick-band-prompt.mjs";
 
 /** Fill the 6-draft buffer during the DeepSeek discount window (not 1 write/day). */
 const MAX_WRITES_PER_DAY = TARGET_DRAFT_COUNT;
@@ -277,6 +278,7 @@ export async function generateDraftFromRequest(request, options = {}) {
     benchmarkOutline: request.benchmarkOutline,
     templatePath: request.templatePath,
     provider: options.provider ?? request.preferredProvider,
+    previousFailure: request.lastFailure ?? null,
   });
 }
 
@@ -318,6 +320,7 @@ async function generateDraftForTopic(topic, contentProfile, options = {}) {
     benchmarkOutline: options.benchmarkOutline,
     modelPick,
     skeleton,
+    previousFailure: options.previousFailure ?? null,
   });
 
   console.log(`Generating draft: ${topic.id} (${topic.category}, ${contentProfile})`);
@@ -606,7 +609,10 @@ async function generateDraftForTopic(topic, contentProfile, options = {}) {
     applyRepair: true,
   });
   if (issues.length > 0) {
-    throw new Error(`Draft integrity gate failed for ${slug}:\n${issues.join("\n")}`);
+    const hint = buildD2HintFromIssues(issues);
+    throw new Error(
+      `Draft integrity gate failed for ${slug}:\n${issues.join("\n")}${hint ? `\n${hint}` : ""}`,
+    );
   }
 
   if (!bypassWriteCap) {

@@ -22,6 +22,13 @@ Cover all of the following, in an order that fits the match-up:
 8. Links to related guides under a heading specific to this category.
 9. A closing who-should-buy / who-should-skip summary, heading phrased for this match-up.
 
+## D2 heading budget (hard gate — 5–9 H2)
+
+- Each locale body has **exactly 5–9 `##` (H2) headings in total**, FAQ counted as one (**target 7–8**); 10 or more fails the integrity gate (`H2 count 10 above the D2 band (5–9)`), 4 or fewer fails too. Use `###` for sub-topics and never raise the cap.
+- Per-model sections count toward the cap: with 3 model H2s, fold the opener + why-these-models into one H2 and put related-guide links under the closing heading. The numbered items below are content, not one H2 per item.
+- Length band: **KO 4,500–14,000 characters; EN 1,800–4,500 words**. No promotional wording (지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon). At most 2 affiliate links per locale (pipeline-injected).
+- **Before writing** list and count the planned H2s (5–9); **after writing** count `^## ` lines in `en.md` and `ko.md`, merge the weakest sections if over 9 (demote extra headings to `###`) and recount.
+
 ## Rules
 
 - Minimum **2** product `##` sections with model names
