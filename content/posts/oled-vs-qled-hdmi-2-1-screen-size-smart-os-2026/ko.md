@@ -35,9 +35,9 @@ publishedAt: '2026-12-23T22:38:58.487Z'
 
 2026년 12월의 거실 TV는 두 갈래로 정리됩니다. 한쪽은 LG OLED evo C6(2026년 3월 출시)이고, 다른 한쪽은 삼성 Neo QLED QN90H(미국 2026년형)입니다. 국내에서는 삼성의 2026년형 Neo QLED 4K 65인치가 QNH80(KQ65QNH80AFXKR, 2026년 4월 출시)이라는 이름으로 팔립니다. 두 제품 모두 2026년형이고, 2025년형(LG C5, 삼성 65QN80F)은 할인 재고로 남아 있습니다.
 
-기준은 이렇습니다. 2026년 12월 20일 국내 가격으로 LG OLED evo C6 65인치는 최저 2,630,340원(가전제품비교, G마켓 12월 19일)약 2,993,370원(다나와, 12월 18일), LG 공식몰 기준가는 3,190,000원·할인가 2,790,000원입니다. 삼성 2026년형 Neo QLED QNH80 65인치는 최저 2,156,180원(에누리, 12월 20일)이고 출시가는 2,590,000원입니다. 미국에서는 C6 65인치 정가가 $2,699(TechRadar, 출시 당시), QN90H 65인치가 $1,199.99(삼성 미국 공식 페이지)입니다.
+기준은 이렇습니다. 2026년 12월 20일 국내 가격으로 LG OLED evo C6 65인치는 최저 2,630,340원(가전제품비교, G마켓 12월 19일)–2,993,370원(다나와, 12월 18일), LG 공식몰 기준가는 3,190,000원·할인가 2,790,000원입니다. 삼성 2026년형 Neo QLED QNH80 65인치는 최저 2,156,180원(에누리, 12월 20일)이고 출시가는 2,590,000원입니다. 미국에서는 C6 65인치 정가가 $2,699(TechRadar, 출시 당시), QN90H 65인치가 $1,199.99(삼성 미국 공식 페이지)입니다.
 
-즉 같은 "65인치 2026년형"이라도 OLED가 Mini LED보다 50만약 80만 원 비쌉니다. 이 차이가 값어치가 있는지는 거실 밝기와 시청 습관에 달려 있습니다. 잘 고른 TV는 5–7년을 쓰므로, 쇼룸이 아니라 실제로 보는 방에 패널 장점을 맞추는 것이 이 글의 목표입니다.
+즉 같은 "65인치 2026년형"이라도 OLED가 Mini LED보다 50만–80만 원 비쌉니다. 이 차이가 값어치가 있는지는 거실 밝기와 시청 습관에 달려 있습니다. 잘 고른 TV는 5–7년을 쓰므로, 쇼룸이 아니라 실제로 보는 방에 패널 장점을 맞추는 것이 이 글의 목표입니다.
 
 ## 한눈에 보는 비교표: LG OLED evo C6 vs 삼성 Neo QLED QN90H (국내 QNH80)
 
@@ -51,7 +51,7 @@ publishedAt: '2026-12-23T22:38:58.487Z'
 | 게이밍 | 120Hz 기본, PC 최대 165Hz, VRR, G-Sync 호환·FreeSync, ALLM, HGiG | 최대 144Hz(PC), DLG로 1080p 240Hz, VRR, FreeSync, ALLM, HGiG, 게임 모션 플러스 |
 | 스마트 OS | webOS 26, 출시 후 5년 소프트웨어 업데이트 예고 | 타이젠(Vision AI) |
 | 크기 | 42–65인치 C6, 77·83인치는 별도 C6H 모델 | QN90H는 65·75·85인치(미국), 국내 QNH80은 55·65·75·85·100인치 |
-| 2026년 12월 가격(65인치) | 국내 최저 2,630,340원약 2,993,370원 · 미국 정가 $2,699(출시 당시) | 국내 QNH80 최저 2,156,180원(출시가 2,590,000원) · 미국 QN90H $1,199.99 |
+| 2026년 12월 가격(65인치) | 국내 최저 2,630,340원–2,993,370원 · 미국 정가 $2,699(출시 당시) | 국내 QNH80 최저 2,156,180원(출시가 2,590,000원) · 미국 QN90H $1,199.99 |
 | 잘 맞는 방 | 어두운 거실·홈시어터, PC·콘솔 게이머 | 밝은 거실, 낮 스포츠·뉴스, 고정 로고가 많은 가족 시청 |
 
 표의 실측값은 매체마다 측정 모드와 창 크기가 달라 서로 다른 숫자가 나옵니다. 예를 들어 TechRadar는 10% 창 필름메이커 모드에서 1,438니트, Tom's Guide는 10% 창에서 1,355니트, PCMag는 10% 창에서 1,552니트를 기록했습니다. 같은 C6라도 측정 조건이 다르면 200니트 가까이 차이가 납니다. 비교할 때는 같은 매체의 전작(C5) 대비 수치를 보는 편이 안전합니다. C5는 Tom's Guide에서 1,165니트, PCMag에서 1,269니트, TechRadar에서 필름메이커 모드 1,180니트였습니다.
@@ -76,7 +76,7 @@ C6는 "어두운 방에서 쓰는 65인치 OLED"로 강력합니다. 10% 창 HDR
 
 ### 결론
 
-전용 미디어룸, 커튼을 치는 거실·침실, PC와 콘솔을 함께 연결하는 방이라면 C6가 2026년 OLED의 기준입니다. 국내 65인치 가격은 263만약 299만 원대로, 2025년형 C5(쿠팡 1,587,480원, 스탠드형)보다 100만 원 이상 비쌉니다. 밝기와 165Hz가 꼭 필요하지 않다면 C5 재고도 여전히 좋은 선택입니다.
+전용 미디어룸, 커튼을 치는 거실·침실, PC와 콘솔을 함께 연결하는 방이라면 C6가 2026년 OLED의 기준입니다. 국내 65인치 가격은 263만–299만 원대로, 2025년형 C5(쿠팡 1,587,480원, 스탠드형)보다 100만 원 이상 비쌉니다. 밝기와 165Hz가 꼭 필요하지 않다면 C5 재고도 여전히 좋은 선택입니다.
 
 ## 2. 삼성 Neo QLED QN90H (국내 2026년형 QNH80) — 밝은 거실, 반사 방지 카드
 
@@ -100,7 +100,7 @@ QN90H는 2026년형 Neo QLED 4K로, 65·75·85인치 세 가지 크기로만 나
 
 ### 분석 요약
 
-QN90H/QNH80은 "밝은 거실용 65인치 미니 LED"로 합리적입니다. 국내 65인치 최저가가 215만 원대라 C6(263만약 299만 원대)보다 50만약 80만 원 저렴합니다. 다만 2026년형 QN90H의 실측 데이터가 아직 없고, 국내 QNH80은 반사 방지 코팅 표기가 다르므로, 구매 전 매장에서 반사·시야각을 확인하는 것이 QN90H를 고르는 조건입니다.
+QN90H/QNH80은 "밝은 거실용 65인치 미니 LED"로 합리적입니다. 국내 65인치 최저가가 215만 원대라 C6(263만–299만 원대)보다 50만–80만 원 저렴합니다. 다만 2026년형 QN90H의 실측 데이터가 아직 없고, 국내 QNH80은 반사 방지 코팅 표기가 다르므로, 구매 전 매장에서 반사·시야각을 확인하는 것이 QN90H를 고르는 조건입니다.
 
 ### 결론
 
@@ -163,7 +163,7 @@ TV를 놓기 전에 벽에 마스킹 테이프로 실제 크기를 그려 보거
 
 ![LG전자 77인치 26년형 올레드 TV OLED77C6 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/duTedcQo41e7wUlEdma_huROlXiwces7UW14jGMq8_PVw-SjUhpbA77qsPbdIFugf5UWMjyZhnH9_0pJCLlhqaIPbJPPkjvha9mV3ZQELqLv04lZAh0DdRgNR5kA8ECGDWeknba3NIqIFjUeVjPlK6Kk9-kkQ6tFyalP79JCCBLg62zGmqYeY7l3QOyF5ygqVpoesoritun06PucrWMmy_O5SDnph3iCgkfx5CuQCjcYrt0n96F4NunJa_tna1kHQUyV5BacvfvyRRGV4BcIyGghk2vQZq2IRsO_lIGM-kVm3CASptW0yfjNFnmLZP0jwzYs-OU31d9Wqe2C29MbkKXFXkcUbekVnKedzVyCn5mv4lWDjDfsY2csdIlhZY-Osx4vfcG8y_fZs463z8qw-m4iFkDmyNn9MNfDGgBJ-tjdoxQHYx4xMiirE3E1z0sL6bowPn-OJrHP0TAIcpzAKnYYJq_L5gxgeYFVG2xxdtv94K9CjAuTY3QWtdRhfvGXGaE_ltUO6ikJu07Uclzw-l74q6rHT1f2GygsUMNOssjGhQHSfeYamA-dwjXc0T3SudijzofI374EtrM_Qvc0hZPTIg==)
 
-**LG전자 77인치 26년형 Ai OLED 4K UHD 올레드 TV OLED77C6, 스탠드형, 방문설치** — 2026년 12월 20일 쿠팡 옵션별 3,390,500원약 3,673,950원. 2026년형 77인치로, 앞서 설명한 대로 77·83인치는 C6H라는 별도 모델명으로 더 밝은 RGB 탠덤 패널을 씁니다. 3m 이상 거리의 영화 감상용 대형 화면 후보입니다.
+**LG전자 77인치 26년형 Ai OLED 4K UHD 올레드 TV OLED77C6, 스탠드형, 방문설치** — 2026년 12월 20일 쿠팡 옵션별 3,390,500원–3,673,950원. 2026년형 77인치로, 앞서 설명한 대로 77·83인치는 C6H라는 별도 모델명으로 더 밝은 RGB 탠덤 패널을 씁니다. 3m 이상 거리의 영화 감상용 대형 화면 후보입니다.
 
 <p><a href="https://link.coupang.com/a/jCVTbHm8WG" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG OLED77C6 현재 가격 보기 →</strong></a></p>
 
@@ -171,7 +171,7 @@ TV를 놓기 전에 벽에 마스킹 테이프로 실제 크기를 그려 보거
 
 ![삼성전자 65인치 25년형 Neo QLED 65QN80F (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/f-2Y1nCqEXPwMggAf3-N_VonoZ8wP2Znf34gwG5kVsfHs7g7J_wLp3jTtSRT7u1yTKqHjC8TkcIOZ3aI1zwGdBWUq6vS4-vn3n7Y-7d1owWBKHUvGVrtrwjBc2vcZis3s2ciZEL96mHaapA800YBZN__Z6iu_SHdoRD4861hQj_N51QD8EtLt49gEhxvsSQyjRz6-6FlK-xBXi25c3wQ14zpN2iYIV3KDzZbyLjxFvtNxQcxL8-6uSh34zeJWBIN6J0ynrRmg28RcHC2lIma65g748A1RVpUKeX3ebRKwnPSiPOr7B6xgC27_vyx38Im0dmXzFmvd-vmLqe7t-DvA_rlLYv4W5NwbXJWUD67m3vM_sRzcMvl4XxdWQKVAFXKZ2VPX2xAQBIZ9xTgRbWsWYIfaK1uMAAvLlvgizOmTIhBfprC5VaCtGMmizTbaQ76USwYhNcLS36JGos43O5dajNNvsGnxM2cWQeyfwJ4Hh4vg6sX-3xv_CtQn0lolEB4hsVB6F-NTRyBIdIppChmaqEqPIUZ9wxueT_zW9PyddvLGSdMe2uDKGSLoTdZ_E_wtXOqwwg9jL-YXIEpPy4xBOiKtxM=)
 
-**삼성전자 65인치(165cm) 25년형 NEO QLED 슬림베젤 4K UHD 스마트 TV 65QN80F, 스탠드형, 방문설치** — 2026년 12월 20일 쿠팡 옵션별 1,585,020원약 1,668,450원. 2025년형 Neo QLED 65인치로, 2026년형 QNH80(최저 2,156,180원)보다 50만 원 이상 저렴합니다. 밝은 거실용 미니 LED를 예산을 낮춰 고를 때 유력한 대안입니다.
+**삼성전자 65인치(165cm) 25년형 NEO QLED 슬림베젤 4K UHD 스마트 TV 65QN80F, 스탠드형, 방문설치** — 2026년 12월 20일 쿠팡 옵션별 1,585,020원–1,668,450원. 2025년형 Neo QLED 65인치로, 2026년형 QNH80(최저 2,156,180원)보다 50만 원 이상 저렴합니다. 밝은 거실용 미니 LED를 예산을 낮춰 고를 때 유력한 대안입니다.
 
 <p><a href="https://link.coupang.com/a/jCVTaaQIDc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 65QN80F 현재 가격 보기 →</strong></a></p>
 
@@ -215,7 +215,7 @@ TV를 놓기 전에 벽에 마스킹 테이프로 실제 크기를 그려 보거
 
 ### OLED와 QLED 중 어느 쪽이 더 낫나요?
 
-방이 밝은지 어두운지에 따라 답이 갈립니다. 커튼을 치고 저녁에 영화를 보거나 PS5·Xbox·게이밍 PC를 연결한다면 픽셀 단위 명암비와 돌비 비전, HDMI 2.1 48Gbps 4포트·165Hz를 갖춘 LG OLED evo C6가 낫습니다. 창문이 정면에 있고 낮 시간 스포츠·뉴스를 자주 본다면 반사가 적고 전체 밝기가 높은 삼성 Neo QLED QN90H(QNH80)가 유리합니다. 2026년 12월 국내 65인치 가격은 C6가 263만약 299만 원대, QNH80이 215만 원대입니다.
+방이 밝은지 어두운지에 따라 답이 갈립니다. 커튼을 치고 저녁에 영화를 보거나 PS5·Xbox·게이밍 PC를 연결한다면 픽셀 단위 명암비와 돌비 비전, HDMI 2.1 48Gbps 4포트·165Hz를 갖춘 LG OLED evo C6가 낫습니다. 창문이 정면에 있고 낮 시간 스포츠·뉴스를 자주 본다면 반사가 적고 전체 밝기가 높은 삼성 Neo QLED QN90H(QNH80)가 유리합니다. 2026년 12월 국내 65인치 가격은 C6가 263만–299만 원대, QNH80이 215만 원대입니다.
 
 ### 65인치 TV는 얼마나 멀리서 봐야 하나요?
 
@@ -265,6 +265,6 @@ RTINGS 기준으로 65인치의 30도 시야각(혼합 시청) 권장 거리는 
 - **커튼 없이 햇빛이 정면으로 드는 거실입니다:** OLED C6는 반사 처리와 전체 밝기가 미니 LED보다 약해 낮 시간 검은 화면이 비칩니다. Neo QLED나 매트 코팅 모델을 보세요.
 - **소파 끝자리 시야각과 완전한 블랙이 결정적입니다:** 미니 LED는 기울어진 각도에서 색·명암이 변하고 블루밍이 보일 수 있습니다. OLED를 고르세요.
 - **TV를 5년 넘게 뉴스·주식 티커 위주로 켜 둡니다:** 고정 로고가 오래 남는다면 OLED보다 Neo QLED가 마음 편합니다.
-- **최신 밝기·165Hz·2026년형 기능이 필요 없습니다:** 2025년형 할인 재고가 50만약 100만 원 저렴합니다.
+- **최신 밝기·165Hz·2026년형 기능이 필요 없습니다:** 2025년형 할인 재고가 50만–100만 원 저렴합니다.
 
 소유 비용 메모: 두 패널 유형 모두 일반 사용에서 전기요금 차이는 크지 않습니다. 더 큰 비용 변수는 화면 크기(65인치에서 75·77인치로 갈 때 100만 원 이상), 벽걸이 설치, 사운드바, 연장 보증입니다. 구매 전에 원하는 화면 크기의 정확한 모델명과 HDMI 2.1 포트 수, 스마트 OS 버전을 확인하세요. 지역·판매처에 따라 가격과 스펙이 다를 수 있습니다.

@@ -17,9 +17,6 @@ import { writeContentRepair } from "./post-updated-at.mjs";
 const FAQ_HEADING_RE =
   /^##\s*(FAQ|자주 묻는 질문|Frequently [Aa]sked(?:\s+[Qq]uestions)?)\s*$/m;
 
-const INSERT_BEFORE_RE =
-  /^##\s*(Related guides|관련 가이드|Final Verdict|최종 평가|Conclusion|결론)\s*$/m;
-
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -57,18 +54,16 @@ export function replaceFaqSection(body, locale, entries) {
   const block = formatFaqBlock(locale, entries);
   const bounds = extractFaqSectionBounds(body);
 
-  if (bounds) {
-    const before = body.slice(0, bounds.start).trimEnd();
-    const after = body.slice(bounds.end).trimStart();
-    return [before, block, after].filter(Boolean).join("\n\n").trim();
+  // Only rewrite an FAQ section that already exists. Never auto-insert the fixed
+  // "## FAQ" / "## 자주 묻는 질문" heading when missing — the author writes that
+  // section (the integrity gate reports a missing FAQ section instead).
+  if (!bounds) {
+    return body.trim();
   }
 
-  const trimmed = body.trim();
-  const match = trimmed.match(INSERT_BEFORE_RE);
-  if (match?.index != null) {
-    return `${trimmed.slice(0, match.index).trimEnd()}\n\n${block}\n\n${trimmed.slice(match.index).trimStart()}`.trim();
-  }
-  return `${trimmed}\n\n${block}`.trim();
+  const before = body.slice(0, bounds.start).trimEnd();
+  const after = body.slice(bounds.end).trimStart();
+  return [before, block, after].filter(Boolean).join("\n\n").trim();
 }
 
 export async function repairFaqSectionWithLlm(
@@ -95,6 +90,11 @@ export async function repairFaqSectionWithLlm(
   }
 
   const body = content.trim();
+  // A missing FAQ section is not auto-inserted (fixed H2 stamping was a
+  // scaled-content signal). Only repair an existing FAQ section.
+  if (!extractFaqSectionBounds(body)) {
+    return { changed: false, repairs: [], skipped: true, reason: "missing-faq-section" };
+  }
   if (!needsFaqLlmRepair(body, locale, profile, options)) {
     return { changed: false, repairs: [], skipped: true };
   }
@@ -119,9 +119,7 @@ export async function repairFaqSectionWithLlm(
 
   const reason = isTemplatedFaqBody(body, locale)
     ? "replaced mechanical FAQ"
-    : countFaqInBody(body) === 0
-      ? "inserted LLM FAQ"
-      : "expanded LLM FAQ";
+    : "expanded LLM FAQ";
 
   return {
     changed: true,

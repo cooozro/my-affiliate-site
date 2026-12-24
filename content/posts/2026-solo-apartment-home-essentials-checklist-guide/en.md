@@ -41,7 +41,7 @@ automationBuffer: false
 ---
 ## Editorial Overview
 
-> As an independent tech review publication, we build cross-category checklists from public manufacturer specs and listed retail prices as of {{today}} — not seller scripts. For solo renters sealing windows through heat season, **footprint, circuit load, and maintenance access** matter more than buying five “best in class” units that never fit the same floor plan.
+> As an independent tech review publication, we build cross-category checklists from public manufacturer specs and listed retail prices as of July 13, 2026 — not seller scripts. For solo renters sealing windows through heat season, **footprint, circuit load, and maintenance access** matter more than buying five “best in class” units that never fit the same floor plan.
 
 ## Introduction: use this before you stack five carts
 
@@ -49,7 +49,7 @@ During a studio move-in public listings and manufacturer spec sheets, five carts
 
 Family-size sheets and “whole space” marketing lead big while amps, dock clearance, and sleep noise stay small. **Value** is the combo that actually runs through sealed-window cooling—not the largest single-category buy. Walk through these seven checks **before** checkout so you match how you live, not a family sheet.
 
-This checklist targets **cross-category starter essentials** for one-person apartments in sealed-window cooling—not a single-product deep dive. Reference prices reflect OEM and major storefront listings as of {{today_locale}}; KRW equivalents use {{usd_krw_rate}} (example tier near **{{krw:29.99}}** for a desk fan accessory line).
+This checklist targets **cross-category starter essentials** for one-person apartments in sealed-window cooling—not a single-product deep dive. Reference prices reflect OEM and major storefront listings as of July 13, 2026; KRW equivalents use {{usd_krw_rate}} (example tier near **{{krw:29.99}}** for a desk fan accessory line).
 
 ### Studio vs one-bedroom floor plans
 
@@ -125,7 +125,7 @@ Spec thresholds in the quick reference table come from common appliance datashee
    **A limitation listed in official docs:** Heat appliances on one strip without a circuit map are a common path to **landlord deposit disputes** after overload damage.
 
 8. **Budget ongoing costs — filters, dock bags, and tiered summer electricity together**  
-   **Why it matters:** Sealed-window living makes **HEPA and carbon replacements** visible in the same billing cycle as AC. Robot auto-empty bags and mop pad laundry add up across humid weeks. A $99 purifier with $45 OEM filters twice a year can exceed a slightly pricier unit with longer filter life. Fans are cheap to run; fryers and AC dominate kWh. Price check filter SKUs and dock consumables as of {{today}} before treating upfront cost as the whole decision.  
+   **Why it matters:** Sealed-window living makes **HEPA and carbon replacements** visible in the same billing cycle as AC. Robot auto-empty bags and mop pad laundry add up across humid weeks. A $99 purifier with $45 OEM filters twice a year can exceed a slightly pricier unit with longer filter life. Fans are cheap to run; fryers and AC dominate kWh. Price check filter SKUs and dock consumables as of July 13, 2026 before treating upfront cost as the whole decision.  
    **Red flag:** “Low cost of ownership” claims with no OEM filter part number or bag count per box.
 
 ---
@@ -174,7 +174,7 @@ Less kitchen heat than an oven. **Editorial note:** “Oil-free” copy matters 
 ## FAQ
 ### Studio renters: when is a circulator enough without window AC?
 
-A whole-room circulator helps when outdoor highs stay in the low 30s °C and you can run mechanical cooling part-time or sleep with a brief dawn window open. It mixes hot air trapped near the ceiling and makes 26–27 °C feel workable at a desk. It does **not** replace refrigerant cooling when humidity and outdoor heat stack for a full week — that is when portable or window options per lease rules matter. Think of the fan as the first layer that cuts AC hours and tiered-bill spikes on {{today}} heat waves, not the only layer through peak summer.
+A whole-room circulator helps when outdoor highs stay in the low 30s °C and you can run mechanical cooling part-time or sleep with a brief dawn window open. It mixes hot air trapped near the ceiling and makes 26–27 °C feel workable at a desk. It does **not** replace refrigerant cooling when humidity and outdoor heat stack for a full week — that is when portable or window options per lease rules matter. Think of the fan as the first layer that cuts AC hours and tiered-bill spikes on July 13, 2026 heat waves, not the only layer through peak summer.
 
 ### First cross-category purchases for a one-person apartment on a $500 budget
 
@@ -202,7 +202,7 @@ After walking through these checks, solo-apartment value still means **floor pla
 | You are furnishing a 20–45 m² studio or 1BR before heat season | You already own central HVAC and a full built-in kitchen |
 | Lease rules block window AC but allow fans and countertop cooking | You eat out daily and never seal windows for cooling |
 | You want cross-category constraints in one pre-purchase pass | You need a single-product spec deep dive only |
-| Filter and dock consumables fit your monthly budget as of {{today}} | You cannot spare 40 cm beside furniture for a robot dock |
+| Filter and dock consumables fit your monthly budget as of July 13, 2026 | You cannot spare 40 cm beside furniture for a robot dock |
 
 One-person apartments punish oversized single-category buys. Match each anchor product to how you actually live through sealed-window summer weeks — then use our scenario and category guides to narrow models once these checks pass.
 

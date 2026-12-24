@@ -50,7 +50,7 @@ publishedAt: '2026-12-22T07:47:29.601Z'
 
 The **Samsung Galaxy A17 5G** is the A-series name most shoppers meet when they want a large AMOLED screen, 5G, and multi-year software support without flagship pricing. This deep-dive treats that single SKU as the anchor: chipset class, camera hardware limits, battery and charging behavior, and what Samsung publishes about update length—not a five-phone roundup.
 
-**Editorial read:** We ranked **SoC tier versus the step-down Galaxy A16 5G**, **50 MP main camera limits in low winter light**, and **three-year ownership cost (case, glass, charger cable)** against the headline street price near **{{krw:279}}** at **1 USD = {{usd_krw_rate}} KRW** (checked **{{today}}**). Verified against Samsung product pages and open reviews—no hands-on lab test of a physical unit.
+**Editorial read:** We ranked **SoC tier versus the step-down Galaxy A16 5G**, **50 MP main camera limits in low winter light**, and **three-year ownership cost (case, glass, charger cable)** against the headline street price near **{{krw:279}}** at **1 USD = {{usd_krw_rate}} KRW** (checked **December 22, 2026**). Verified against Samsung product pages and open reviews—no hands-on lab test of a physical unit.
 
 ## Introduction
 
@@ -79,7 +79,7 @@ Why focus on the A17 instead of a refurbished flagship? Samsung positions it as 
 | Size / weight | about 164 × 78 × 7.9 mm · about 192 g (published) | One-hand stretch; coat-pocket friendly |
 | Street band | often **{{krw:249}}–{{krw:329}}** new unlocked (region-dependent) | See table footnote for check date |
 
-*Listed specs cross-checked on Samsung global product materials and major retailer spec blocks, **{{today}}**.*
+*Listed specs cross-checked on Samsung global product materials and major retailer spec blocks, **December 22, 2026**.*
 
 ## Design and everyday use
 
@@ -138,7 +138,7 @@ Lithium cells lose apparent charge in cold air; the A17 is not special-cased—i
 
 | Cost line | Assumption | Rough total (3 yr) |
 | --- | --- | --- |
-| Phone hardware | **{{krw:279}}** street mid-band, checked **{{today}}** | **{{krw:279}}** |
+| Phone hardware | **{{krw:279}}** street mid-band, checked **December 22, 2026** | **{{krw:279}}** |
 | Case + tempered glass | **{{krw:29.99}}** per year | **{{krw:89.97}}** |
 | 25 W USB-C PD brick (if missing) | **{{krw:29.99}}** once | **{{krw:29.99}}** |
 | microSD 256 GB (optional) | **{{krw:29.99}}** once | **{{krw:29.99}}** |
@@ -233,4 +233,4 @@ Most published A17 SKUs support **microSD up to 1.5 TB**. Buy a U3/V30 card from
 
 **Verdict: buy the Galaxy A17 5G if you want a big Samsung screen, all-day battery, and the longest published support in the under-**{{krw:299}}** class—skip if you need telephoto, 45 W charging, or import-only pricing without band homework.**
 
-The Galaxy A17 5G is not exciting in benchmark charts; it is **dependable infrastructure** for winter routines—heated rooms, dry air, holiday transit, and family group chats. Pair the hardware with a real 25 W charger and honest expectations on night photos, and it will outlast flashier import phones that stop getting patches after two years. If the A16 sits **meaningfully** cheaper on **{{today_locale}}** retail listings, run the update-year math before you pay the new-model premium.
+The Galaxy A17 5G is not exciting in benchmark charts; it is **dependable infrastructure** for winter routines—heated rooms, dry air, holiday transit, and family group chats. Pair the hardware with a real 25 W charger and honest expectations on night photos, and it will outlast flashier import phones that stop getting patches after two years. If the A16 sits **meaningfully** cheaper on **December 22, 2026** retail listings, run the update-year math before you pay the new-model premium.

@@ -1,6 +1,7 @@
 /**
  * Auto-repair Related guides / 관련 가이드 sections by topic relevance.
  * Indexable pool only — noindex/quarantined posts are never offered as related picks.
+ * Maintains an existing section only; it never inserts the fixed heading.
  */
 
 import fs from "fs";
@@ -256,25 +257,6 @@ function formatLinkLine(locale, entry, index) {
   return `- [${title}](${prefix}${entry.slug}) — ${blurb}`;
 }
 
-function insertHeadingIndex(lines) {
-  const anchors = [
-    "## Final Verdict",
-    "## 최종 평가",
-    "## Conclusion",
-    "## 결론",
-    "## Five checks",
-    "## FAQ",
-    "## 자주 묻는 질문",
-  ];
-
-  for (const anchor of anchors) {
-    const idx = lines.findIndex((line) => line.trim().startsWith(anchor));
-    if (idx !== -1) return idx;
-  }
-
-  return lines.length;
-}
-
 /**
  * Drop markdown links to published-but-noindex (or missing) posts.
  * Keeps the visible anchor text so the sentence still reads.
@@ -314,13 +296,18 @@ export function repairRelatedGuidesInBody(
 
   const lines = body.split("\n");
   const range = findRelatedSectionRange(lines, locale);
-  const existingSectionText = range
-    ? lines.slice(range.headingIdx + 1, range.nextSectionIdx).join("\n")
-    : "";
+  // Do NOT auto-insert a "Related guides / 관련 가이드" section when the post has
+  // none: stamping the same fixed H2 onto every article is a scaled-content
+  // signal. Maintain links only inside a section the author already wrote; the
+  // integrity gate still requires ≥3 internal links to other published posts.
+  if (!range) {
+    return { body, repairs, changed: false };
+  }
 
-  const existingLinks = range
-    ? parseExistingLinks(existingSectionText, locale, slug, index)
-    : [];
+  const existingSectionText = lines
+    .slice(range.headingIdx + 1, range.nextSectionIdx)
+    .join("\n");
+  const existingLinks = parseExistingLinks(existingSectionText, locale, slug, index);
 
   const picked = pickRelatedSlugs(source, index, existingLinks, options);
   if (picked.length === 0) {
@@ -330,22 +317,13 @@ export function repairRelatedGuidesInBody(
   const linkLines = picked.map((entry) => formatLinkLine(locale, entry, index));
   const newSection = `${HEADING[locale]}\n\n${linkLines.join("\n")}\n`;
 
-  let newBody;
-  if (range) {
-    const before = lines.slice(0, range.headingIdx).join("\n");
-    const after = lines.slice(range.nextSectionIdx).join("\n");
-    newBody = [before, newSection.trimEnd(), after]
-      .filter((part, i, arr) => part.length > 0 || i < arr.length - 1)
-      .join("\n")
-      .replace(/\n{4,}/g, "\n\n\n")
-      .trim();
-  } else {
-    const insertAt = insertHeadingIndex(lines);
-    const before = lines.slice(0, insertAt).join("\n");
-    const after = lines.slice(insertAt).join("\n");
-    newBody = [before, newSection.trimEnd(), after].filter(Boolean).join("\n\n").trim();
-    repairs.push(`${slug}/${locale}.md: inserted Related guides section`);
-  }
+  const before = lines.slice(0, range.headingIdx).join("\n");
+  const after = lines.slice(range.nextSectionIdx).join("\n");
+  const newBody = [before, newSection.trimEnd(), after]
+    .filter((part, i, arr) => part.length > 0 || i < arr.length - 1)
+    .join("\n")
+    .replace(/\n{4,}/g, "\n\n\n")
+    .trim();
 
   const beforeCount = existingLinks.length;
   const afterCount = picked.length;

@@ -40,7 +40,7 @@ publishedAt: '2026-12-24T00:56:15.312Z'
 
 ## Editorial Overview
 
-> This head-to-head compares **five starter categories** for one-person apartments—electric fans, air purifiers, wireless earbuds, air fryers, and robot vacuums—using manufacturer datasheets and major-retailer list prices verified {{today}}. Winter sealed windows and radiator heat expose the myths that summer shopping lists hide. Numbers are cross-checked against published specs; we do not run private seller databases. Sourcing standards live on [/about](/en/about).
+> This head-to-head compares **five starter categories** for one-person apartments—electric fans, air purifiers, wireless earbuds, air fryers, and robot vacuums—using manufacturer datasheets and major-retailer list prices verified December 24, 2026. Winter sealed windows and radiator heat expose the myths that summer shopping lists hide. Numbers are cross-checked against published specs; we do not run private seller databases. Sourcing standards live on [/about](/en/about).
 
 **Three-line takeaway:** (1) **Myth:** one hero gadget fixes a studio—**reality:** outlet maps and filter schedules decide comfort. (2) **Myth:** fans replace AC—**reality:** they stretch shoulder seasons and break heat pockets. (3) **Myth:** robot vacs need huge floors—**reality:** dock depth and cable discipline matter more than square meters.
 
@@ -62,7 +62,7 @@ Mental FX: **1 USD ≈ {{usd_krw_rate}} KRW** (example consumable floor **{{krw:
 | Counter cooking | Ninja AF101 vs Cosori Lite 2.1 qt | about $70–$100 / {{krw:70}}–{{krw:100}} | Liters per cm depth | Stove minutes load the room |
 | Floor care | Roborock Q5 Max+ vs eufy L60 | about $280–$450 / {{krw:280}}–{{krw:450}} | Dock depth + m²/h | Walkable floor most days |
 
-*Reference MSRP and major-retailer snapshots as of {{today}}. Bundles move street prices—re-check carts before paying.*
+*Reference MSRP and major-retailer snapshots as of December 24, 2026. Bundles move street prices—re-check carts before paying.*
 
 ---
 
@@ -92,7 +92,7 @@ Radiator and fin-heater seasons mean **low outdoor air exchange**. Dry throat, s
 | Air fryers | 4–4.5 L basket, ≤35 cm depth (Ninja AF101 class) | Stove + microwave already cover meals |
 | Robot vacuums | Laser map + auto-empty (Q5 Max+ class) | Cables and stool legs carpet the floor |
 
-*Checked against public specs {{today}}.*
+*Checked against public specs December 24, 2026.*
 
 ---
 
@@ -160,7 +160,7 @@ A **desk fan plus purifier** stack handles stuffiness without hose clearance. Pa
 
 ### CADR fit for 15–25 m²
 
-Aim for manufacturer room labels that match **ceiling height**, not just floor area. A 19 m² studio with 2.5 m ceilings behaves like **more volume** than a box label implies. Verified against published specs (checked {{today}}).
+Aim for manufacturer room labels that match **ceiling height**, not just floor area. A 19 m² studio with 2.5 m ceilings behaves like **more volume** than a box label implies. Verified against published specs (checked December 24, 2026).
 
 ### Filter cost per year
 
@@ -261,7 +261,7 @@ Measure **dock depth plus about 40 cm approach** along the wall—entry halls be
 | Air fryers | 4 L single basket | Landlord kitchen already complete |
 | Robot vacuums | Map + self-empty | Floor is never walkable |
 
-*Source footnote: manufacturer spec sheets and major-retailer listings, {{today}}.*
+*Source footnote: manufacturer spec sheets and major-retailer listings, December 24, 2026.*
 
 ---
 
@@ -366,4 +366,4 @@ Solo apartments reward **thin, tall, and scheduled** tools—circulation, filtra
 | **Giant air fryer oven** | Counter depth is under 40 cm |
 | **Random budget robot** | Cables never leave the floor |
 
-**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** on {{today}} listings, and treat fans as winter tools—not placeholders until you “get real AC someday.”
+**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** on December 24, 2026 listings, and treat fans as winter tools—not placeholders until you “get real AC someday.”

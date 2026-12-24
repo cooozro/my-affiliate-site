@@ -39,7 +39,7 @@ publishedAt: '2026-12-23T04:27:29.005Z'
 
 ## Editorial Overview
 
-> This head-to-head maps **five starter categories** for one-person apartments—electric fans, air purifiers, wireless earbuds, air fryers, and robot vacuums—using manufacturer datasheets and public list prices verified {{today}}. Winter sealed windows, radiator heat, and year-end transit push air quality and desk gear ahead of summer cooling fantasies. Figures are cross-checked against published specs; we do not operate a private retailer database. Full sourcing standards live on [/about](/en/about).
+> This head-to-head maps **five starter categories** for one-person apartments—electric fans, air purifiers, wireless earbuds, air fryers, and robot vacuums—using manufacturer datasheets and public list prices verified December 23, 2026. Winter sealed windows, radiator heat, and year-end transit push air quality and desk gear ahead of summer cooling fantasies. Figures are cross-checked against published specs; we do not operate a private retailer database. Full sourcing standards live on [/about](/en/about).
 
 **Three-line takeaway:** (1) Decide **floor path and outlet map** before box dimensions. (2) In a sealed studio, **filtration plus circulation** usually beats one oversized cooling purchase. (3) Budget **filter packs and dock clearance**, not MSRP alone—solo flats have nowhere to hide accessories.
 
@@ -61,7 +61,7 @@ Quick FX mental math: **1 USD ≈ {{usd_krw_rate}} KRW** (example filter pack fl
 | Counter cooking | Ninja AF101 vs Cosori Lite 2.1 qt | about $70–$100 / {{krw:70}}–{{krw:100}} | Basket liters per depth | Stove heat loads the room |
 | Floor care | Roborock Q5 Max+ vs eufy L60 | about $280–$450 / {{krw:280}}–{{krw:450}} | Dock depth + m²/h | Visible crumbs under the desk |
 
-*Reference MSRP and major-retailer snapshots as of {{today}}. Bundles move street prices—re-check carts before paying.*
+*Reference MSRP and major-retailer snapshots as of December 23, 2026. Bundles move street prices—re-check carts before paying.*
 
 ---
 
@@ -91,7 +91,7 @@ Radiator or fin-heater seasons mean **low outdoor air exchange**. Cooking steam 
 | Air fryers | 4–4.5 L basket, ≤35 cm depth (Ninja AF101 class) | Microwave + stove already cover meals |
 | Robot vacuums | Laser map + auto-empty (Q5 Max+ class) | Cables and stool legs cover the floor |
 
-*Checked against public specs {{today}}.*
+*Checked against public specs December 23, 2026.*
 
 ---
 
@@ -161,7 +161,7 @@ Rule of thumb (AHAM-style mental math): aim for **CADR ≥ 2/3 of room area in f
 
 ### Filter cost per year
 
-Example worksheet (prices illustrative—verify {{today}} carts):
+Example worksheet (prices illustrative—verify December 23, 2026 carts):
 
 | Unit class | Filter pack MSRP | Change interval (assumption) | Year-one est. |
 | --- | --- | --- | --- |
@@ -190,7 +190,7 @@ A solo desk is usually **one USB-C laptop**. Prioritize a **pass-through watt** 
 | Loud subway rumble | TOZO NC9 class ANC | More low-frequency cancellation on paper |
 | Long calls | Either with multi-mic arrays | Verify wind handling in open reviews |
 
-Verified against published specs (checked {{today}}).
+Verified against published specs (checked December 23, 2026).
 
 ### Power bank sizing
 
@@ -242,7 +242,7 @@ Measure **dock depth + 40 cm approach** along the wall—entry halls become robo
 | Air fryers | 4 L single basket | Landlord supplies full kitchen |
 | Robot vacuums | Map + self-empty | Floor is always cluttered |
 
-*Source footnote: manufacturer spec sheets and major-retailer listings, {{today}}.*
+*Source footnote: manufacturer spec sheets and major-retailer listings, December 23, 2026.*
 
 ---
 
@@ -319,4 +319,4 @@ Solo apartments reward **thin, tall, and scheduled** tools—circulation, filtra
 | **Giant air fryer oven** | Counter depth is under 40 cm |
 | **Budget random robot** | Cables never leave the floor |
 
-**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** on {{today}} listings, and treat fans as winter tools—not just summer placeholders.
+**Bottom line:** Match **category to the repeating weekly pain**, verify **dock and filter TCO** on December 23, 2026 listings, and treat fans as winter tools—not just summer placeholders.

@@ -121,7 +121,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ![쿠첸 IH BLACK 3400 3구 인덕션 방문설치 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/H3QRGTtlvTBz5nXoH_6iM8c_RcIXjPwgLelT4n7mN8C0dAjqrDWa9cbrNZ8yyNs9v-ADEpFQssLxSLxc9bCIguDv8y4B4YzGNAdijdEzkVx3o89_dEEtkWZbSiXssz5dD7VrF1chFmKRYhZB1MhbsktGeYLLF_BHzDayzb7NyVrFKW7HPZC_VTBI3SfdvH_lTQU1MXXHnf0F3PwY8xXwSeMDahpNJ7cbU0b4Ydwpxksg3Og1LXzetjfajduMvvsdzLpZLCzaFaJ7FCxIxtp8zueCrReELX3uPvZq4CEBwWCmTmh7s-lgPSQm2TKHhTZeGQhkutoTOXl8Q1xdhbK19riAMwC0X4_DoF7fYQSmVxE-tltSW0g1pybaCOytAgqcm59MLevcOY_C1pF9vlhc5kGTBipg1aRo7HWKuCM_ixeDaeBXUOmJEXxDyZerb3uOEfFJ4mg6UJJiPW9AUVludsmLRFXkdspoqxvVncIqjmMr77oxEk5hn_4jk-r2uQdrPOEW51gmbe3HHorRWPvimAUA)
 
-쿠팡 판매 제목에 쿠첸 IH BLACK 3400 3구 인덕션, 방문설치가 적힌 빌트인 모델입니다. 모델명에 3400이 들어가 있는데, 이는 보통 3구 합계 또는 최대 출력과 관련된 표기이므로 정확한 구별 와트는 판매 페이지에서 확인해야 합니다. 265,050원으로 이 글의 빌트인 3구 중 가장 저렴하고 로켓배송·무료배송 표시가 있습니다. 기존 쿠첸 레인지 교체나 첫 빌트인 인덕션을 가성비로 들이려는 집에 맞습니다. 다만 쿠첸 IH BLACK 3400은 검색 결과에서 판매 옵션에 따라 가격대가 달라지므로(조회 기준 265,050원약 340,000원대), 결제 전 선택 옵션의 정확한 모델명과 가격을 확인하세요. 방문설치 비용과 타공 치수도 함께 문의해야 합니다.
+쿠팡 판매 제목에 쿠첸 IH BLACK 3400 3구 인덕션, 방문설치가 적힌 빌트인 모델입니다. 모델명에 3400이 들어가 있는데, 이는 보통 3구 합계 또는 최대 출력과 관련된 표기이므로 정확한 구별 와트는 판매 페이지에서 확인해야 합니다. 265,050원으로 이 글의 빌트인 3구 중 가장 저렴하고 로켓배송·무료배송 표시가 있습니다. 기존 쿠첸 레인지 교체나 첫 빌트인 인덕션을 가성비로 들이려는 집에 맞습니다. 다만 쿠첸 IH BLACK 3400은 검색 결과에서 판매 옵션에 따라 가격대가 달라지므로(조회 기준 265,050원–340,000원대), 결제 전 선택 옵션의 정확한 모델명과 가격을 확인하세요. 방문설치 비용과 타공 치수도 함께 문의해야 합니다.
 
 **강점:** 브랜드 빌트인 3구 중 가격이 가장 낮고, 방문설치와 무료배송 표시가 있습니다. 검정 유리 상판으로 주방 인테리어가 단정해 보입니다.
 

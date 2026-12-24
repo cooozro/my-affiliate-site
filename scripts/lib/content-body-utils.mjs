@@ -107,3 +107,24 @@ export function extractFaqSectionBounds(body) {
   const end = next >= 0 ? start + 1 + next : body.length;
   return { start, end };
 }
+
+/**
+ * Insert a block before the body's final H2 section (whatever its label) — or
+ * append at the end when the body has no H2. Used instead of anchoring on
+ * fixed heading labels ("Related guides", "Final Verdict", "FAQ" …), which
+ * forced the same repeated H2 stack onto every post.
+ */
+export function insertBeforeFinalH2Section(body, block) {
+  const text = String(body ?? "").trim();
+  const addition = String(block ?? "").trim();
+  if (!addition) return text;
+  const lines = text.split("\n");
+  let lastH2 = -1;
+  for (let i = 0; i < lines.length; i += 1) {
+    if (/^##\s+/.test(lines[i])) lastH2 = i;
+  }
+  if (lastH2 <= 0) return `${text}\n\n${addition}`.trim();
+  const before = lines.slice(0, lastH2).join("\n").trimEnd();
+  const after = lines.slice(lastH2).join("\n").trimStart();
+  return `${before}\n\n${addition}\n\n${after}`.trim();
+}

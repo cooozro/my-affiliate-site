@@ -84,7 +84,7 @@ coverImageAltKo: 어두운 나무 책상 위 애플 일체형 컴퓨터 모니�
 
 ![한성컴퓨터 FHD IPS 144Hz 게이밍 모니터 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qO55QbU4kZ-13RTwqGLlnlWz6yi17OZukkzL1AKnSlouUz9eDcxECUd9dbjnQdzXhSvt8mSZdIDo93HMMmzSKt1Af941wxIBGhJoqc704Z5Y3879MF9Zw6fl0V_BTlBIzH3tGH1Hiar5gRKDCxmO8SGGeIU5opbZsgTkalYMidcwMa8M_pVlk6RVwDmDz3D2xcfAHB3r7ZFWlQyLFGRRLI10vh8yY4YjTpuVnTZF_yqOf1882LQFJaaqdqGohIFaalRXg79DTV60LD7Zx0B9qQeqclEA96QwxWP5BbY-OmrbvDuzGkyLSOmUBsa73bbtV-PSLforCHG3ZBbWpP_74MhrhATDXdImHUMUKsGz70V0kNRg9Nt7XL62rc1B9DKOUpZDyVxtQ5n22mtz9pIw8Wh5290xkNejeCBqGZxyJHkYhcKyvG5-XMUbjCjB145vb3pHdZ8EDRLHq0Wnt7vkfEe4USzMAfhMAK1rphxewHTDzl-IfIMfoDHWVIOB2biDu_xsx7OAhTu23kXDgGsOJ3s=)
 
-쿠팡 판매 제목에 한성컴퓨터 FHD IPS 144Hz 게이밍 모니터라고 적힌 모델입니다. 94,610원으로 로켓배송 표시가 있으며, 이 글의 다섯 모델 중 가장 저렴합니다. IPS 패널에 144Hz 주사율을 갖춰 10만 원 이하에서 FPS·캐주얼 게임 입문용으로 적합합니다. 검색 결과에서 같은 모델의 가격대가 94,610원약 131,040원으로 여러 옵션(화면 크기·스탠드·무결점 여부 등)이 보이므로, 결제 전 선택 옵션의 화면 크기(24인치인지 27인치인지)와 가격을 확인하세요. 144Hz를 제대로 쓰려면 그래픽카드와 케이블(DP 또는 HDMI 2.0 이상)도 함께 맞춰야 합니다.
+쿠팡 판매 제목에 한성컴퓨터 FHD IPS 144Hz 게이밍 모니터라고 적힌 모델입니다. 94,610원으로 로켓배송 표시가 있으며, 이 글의 다섯 모델 중 가장 저렴합니다. IPS 패널에 144Hz 주사율을 갖춰 10만 원 이하에서 FPS·캐주얼 게임 입문용으로 적합합니다. 검색 결과에서 같은 모델의 가격대가 94,610원–131,040원으로 여러 옵션(화면 크기·스탠드·무결점 여부 등)이 보이므로, 결제 전 선택 옵션의 화면 크기(24인치인지 27인치인지)와 가격을 확인하세요. 144Hz를 제대로 쓰려면 그래픽카드와 케이블(DP 또는 HDMI 2.0 이상)도 함께 맞춰야 합니다.
 
 **강점:** 10만 원 이하에서 IPS·144Hz를 챙길 수 있어 가격 대비 게이밍 체감이 큽니다. 한성컴퓨터 국내 A/S를 기대할 수 있습니다.
 

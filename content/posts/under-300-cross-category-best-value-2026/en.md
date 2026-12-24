@@ -69,7 +69,7 @@ This comparison is editorial research cross-checking public manufacturer specs, 
 | 4 | Audio | Portable Bluetooth speaker | $149 | IP67, 20h battery | Beach, pool, camping |
 | 5 | Climate | Tower fan with remote | $89 | 42-inch, 12-speed, 55dB | Bedroom, office |
 
-### Reference MSRP as of {{today}}
+### Reference MSRP as of July 28, 2026
 
 Prices are listed MSRPs from official brand websites. Actual street prices may vary by retailer and promotions.
 

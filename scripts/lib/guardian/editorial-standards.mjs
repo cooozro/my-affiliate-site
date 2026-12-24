@@ -54,7 +54,7 @@ Content profiles (contentProfile frontmatter):
 - editorial: docs/templates/editorial.md (admin/internal only — not in auto replenish)
 
 Auto rotation: equal round-robin shuffle deck (each public profile once per cycle).
-Required across public profiles: Related guides, FAQ, a skip/risk or comparison table — not a cloned methodology H2.
+Required across public profiles: FAQ (## FAQ / ## 자주 묻는 질문), a skip/risk or comparison table, a closing decision/verdict section, and ≥3 internal links to other published posts — written under natural, article-specific H2 headings rather than the same fixed labels on every post. Not a cloned methodology H2.
 Methodology lives on /about. Vary H2 order within a profile so posts do not share one spine.
 Season-first topic selection: scripts/lib/season-topics.mjs
 `.trim();

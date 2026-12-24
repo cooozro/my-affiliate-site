@@ -137,12 +137,14 @@ function listH2Headings(body) {
   );
 }
 
-function countRelatedGuideLinks(body) {
-  const section = body.match(
-    /##\s*(Related guides|관련 가이드)[\s\S]*?(?=\n##\s|$)/i,
-  );
-  if (!section) return 0;
-  return (section[0].match(INTERNAL_BLOG_LINK_RE) ?? []).length;
+function countInternalBlogLinks(body, selfSlug) {
+  const seen = new Set();
+  for (const match of body.matchAll(INTERNAL_BLOG_LINK_RE)) {
+    const target = match[2];
+    if (target === selfSlug || seen.has(target)) continue;
+    seen.add(target);
+  }
+  return seen.size;
 }
 
 function kstYear() {
@@ -380,38 +382,33 @@ function auditStructural(root, slug, locale, data, body, phase, bucket) {
     addError(bucket, `${label}: need at least ${minH2} H2 sections (found ${h2s.length})`);
   }
 
-  const relatedCount = countRelatedGuideLinks(body);
-  const relatedSection = body.match(
-    /##\s*(Related guides|관련 가이드)[\s\S]*?(?=\n##\s|$)/i,
-  );
-  if (relatedSection) {
-    const indexable = loadPublishedPostIndex(root);
-    for (const match of relatedSection[0].matchAll(INTERNAL_BLOG_LINK_RE)) {
-      const target = match[2];
-      if (target !== slug && !indexable.has(target)) {
-        addError(
-          bucket,
-          `${label}: Related guides links to noindex/unpublished ${target}`,
-        );
-      }
+  const relatedCount = countInternalBlogLinks(body, slug);
+  const indexable = loadPublishedPostIndex(root);
+  for (const match of body.matchAll(INTERNAL_BLOG_LINK_RE)) {
+    const target = match[2];
+    if (target !== slug && !indexable.has(target)) {
+      addError(
+        bucket,
+        `${label}: internal link to noindex/unpublished ${target}`,
+      );
     }
   }
   if (relatedCount < MIN_RELATED_GUIDES_PUBLISH) {
     if (phase === "publish") {
       addError(
         bucket,
-        `${label}: Related guides has ${relatedCount} links (need ≥${MIN_RELATED_GUIDES_PUBLISH})`,
+        `${label}: needs ≥${MIN_RELATED_GUIDES_PUBLISH} internal links to other published posts (found ${relatedCount}) — any natural section, no fixed heading required`,
       );
     } else {
       addWarning(
         bucket,
-        `${label}: Related guides has ${relatedCount} links (need ≥${MIN_RELATED_GUIDES_PUBLISH} at publish)`,
+        `${label}: needs ≥${MIN_RELATED_GUIDES_PUBLISH} internal links to other published posts (found ${relatedCount}; required at publish)`,
       );
     }
   } else if (relatedCount > MAX_RELATED_GUIDES_PUBLISH) {
     addWarning(
       bucket,
-      `${label}: Related guides has ${relatedCount} links (max ${MAX_RELATED_GUIDES_PUBLISH})`,
+      `${label}: internal links to other posts: ${relatedCount} (max ${MAX_RELATED_GUIDES_PUBLISH})`,
     );
   }
 

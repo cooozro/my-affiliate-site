@@ -95,6 +95,8 @@ function buildCursorPrompt(request) {
 
   return `Replenish the blog draft buffer for AI Pick (Plan A — Cursor writes).
 
+Editorial DNA (site identity — every article): an independent tech editorial desk delivering thorough reviews and data-driven buying guides for phones, tech devices, gadgets, and home appliances (휴대폰·테크 디바이스·가젯·홈 가전 철저한 리뷰와 데이터 기반 구매 가이드). Real models, specs with units, dated prices, stated evidence basis, who should buy/skip.
+
 Read first:
 - docs/CONTENT_STANDARDS.md
 - ${templatePath}
@@ -116,7 +118,7 @@ ${benchmarkBlock}
 - Slug MUST be brand-new: pick a slug that does NOT already exist under content/posts/
 - FORBIDDEN slugs (never write to these paths): ${reservedSlugs}
 - Suggested pattern: 2026-${topic.id ?? "topic"}-${contentProfile} (add suffix if taken)
-- liveData: ${topic.liveData ? "true — use {{today}}, {{today_locale}}, {{usd_krw_rate}}, {{krw:29.99}}" : "false"}
+- liveData: ${topic.liveData ? "true — use {{today_ko}} (KO) / {{today_locale}} (EN), {{usd_krw_rate}}, {{krw:29.99}} — avoid bare {{today}}" : "false"}
 
 Follow ${templatePath} for section structure.
 ${performanceSection ? `\n${performanceSection}\nUse the performance feedback to sharpen the comparison table, FAQ and CTA context (never quote traffic numbers in the article).\n` : ""}
@@ -126,7 +128,9 @@ Content requirements (each locale):
 - Meta description **50–160 characters** (frontmatter \`description\`)
 - **FAQ section** (\`## FAQ\` EN / \`## 자주 묻는 질문\` KO) with ≥3 \`###\` Q&A pairs — required for publish gate
 - Spec + open-review cross-check only (methodology lives on /about; no seller API claims)
-- Related guides section with /en/blog/ or /ko/blog/ internal links — **only** these published slugs: ${publishedSlugs}
+- At least 3 internal links to other published posts (/en/blog/ or /ko/blog/) — **only** these published slugs: ${publishedSlugs} (under natural headings/anchors; a fixed "Related guides" heading is optional)
+- Unique H2 stack: write every H2 for this article's own models/angle. Do not reuse another post's heading list and do not stamp "Editorial Overview / 편집부 개요", "Related guides / 관련 가이드", "Final Verdict / 최종 평가" on every post. Include a closing verdict/decision section under a natural heading, and state who should buy / who should skip in the prose (use the phrases "Who should buy / 이런 분께 추천" and "Who should skip / 이런 분은 패스").
+- Do not write a topic, model pair, or shortlist already covered by an existing post on this site.
 - Varied title (avoid formulaic "2026 가성비 X TOP 5")
 
 Affiliate links & official product images (DO NOT INVENT):
