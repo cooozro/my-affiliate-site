@@ -1,14 +1,14 @@
 {
   "schema": "aipick.performance-learning/1",
-  "generatedAt": "2026-12-24T05:07:46.174Z",
-  "snapshotGeneratedAt": "2026-12-24T05:07:46.174Z",
-  "snapshotSha256": "1483f9d07c7142d28366943fe5fec227375ca9a8f8bc71941cbc8e475f3c29d6",
+  "generatedAt": "2026-12-24T10:29:50.160Z",
+  "snapshotGeneratedAt": "2026-12-24T10:29:50.160Z",
+  "snapshotSha256": "945b2bcc229bcb92bf90638ca215c2c1dd2a47c80fa8103d4e6ceb303c68bba4",
   "mode": "COLLECTING",
   "cohorts": {
     "v1_legacy": {
-      "posts": 53,
-      "indexable": 52,
-      "views28d": 66,
+      "posts": 57,
+      "indexable": 54,
+      "views28d": 65,
       "impressions28d": 0,
       "clicks28d": 0,
       "avgCtr": null,
@@ -122,7 +122,7 @@
       {
         "slug": "2026-summer-ac-buying-checklist",
         "views28d": 0,
-        "ageDays": 178,
+        "ageDays": 179,
         "cohort": "v1_legacy",
         "contentProfile": "checklist"
       },
@@ -167,9 +167,9 @@
     "sampleSummary": {
       "minImpressions28d": 100,
       "minAgeDaysZeroViewReview": 14,
-      "evaluatedPosts": 95,
+      "evaluatedPosts": 97,
       "sufficientImpressionsPosts": 0,
-      "insufficientSamplePosts": 95,
+      "insufficientSamplePosts": 97,
       "status": "INSUFFICIENT_SAMPLE"
     }
   },
@@ -177,12 +177,12 @@
     {
       "schema": "aipick.improvement-candidate/1",
       "id": "aipick-20261224-001",
-      "createdAt": "2026-12-24T05:07:46.174Z",
+      "createdAt": "2026-12-24T10:29:50.160Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-24T05:07:46.174Z",
-        "snapshotSha256": "1483f9d07c7142d28366943fe5fec227375ca9a8f8bc71941cbc8e475f3c29d6",
+        "generatedAt": "2026-12-24T10:29:50.160Z",
+        "snapshotSha256": "945b2bcc229bcb92bf90638ca215c2c1dd2a47c80fa8103d4e6ceb303c68bba4",
         "window": "28d",
         "cohort": "v1_legacy"
       },

@@ -1,21 +1,21 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-24T05:07:46.174Z",
+  "generatedAt": "2026-12-24T10:29:50.160Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "b5cc6df0"
+    "gitHead": "7d131ec5"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
     "v2NewSince": "2026-12-24T12:00:00Z"
   },
   "summary": {
-    "total": 115,
-    "v1_legacy": 53,
+    "total": 119,
+    "v1_legacy": 57,
     "v2_phase2": 44,
     "v2_new": 0,
     "noindex_hold": 18,
-    "indexable": 95
+    "indexable": 97
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -45,6 +45,20 @@
       "noindex": false,
       "draft": false,
       "firstPublishedAt": "2026-07-04T06:43:31.577Z"
+    },
+    "2026-air-fryers-model-deep-dive": {
+      "cohort": "v1_legacy",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "air-fryers",
+      "topicCluster": "kitchen",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
     "2026-air-purifiers-guide": {
       "cohort": "v1_legacy",
@@ -507,6 +521,20 @@
       "noindex": false,
       "draft": false,
       "firstPublishedAt": "2026-07-15T01:08:30.765Z"
+    },
+    "2026-dishwashers-model-deep-dive": {
+      "cohort": "v1_legacy",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "dishwashers",
+      "topicCluster": "kitchen",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
     "2026-electric-blankets-model-deep-dive": {
       "cohort": "v1_legacy",
@@ -1063,10 +1091,10 @@
       "contentProfile": "model-deep-dive",
       "topicId": "smart-home-cameras",
       "topicCluster": "smart-home",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-24T06:50:21.579Z"
     },
     "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224": {
       "cohort": "noindex_hold",
@@ -1236,6 +1264,20 @@
       "draft": false,
       "firstPublishedAt": "2026-07-10T11:32:02.328Z"
     },
+    "2026-television-model-deep-dive": {
+      "cohort": "v1_legacy",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "television",
+      "topicCluster": "large-appliances",
+      "indexable": true,
+      "noindex": false,
+      "draft": false,
+      "firstPublishedAt": "2026-12-24T10:14:42.229Z"
+    },
     "2026-under-300-cross-category-buying-guide": {
       "cohort": "v1_legacy",
       "phase2Bucket": "A",
@@ -1291,6 +1333,20 @@
       "noindex": false,
       "draft": false,
       "firstPublishedAt": "2026-12-21T23:05:55.092Z"
+    },
+    "2026-washing-machines-model-deep-dive": {
+      "cohort": "v1_legacy",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "washing-machines",
+      "topicCluster": "large-appliances",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
     "2026-washing-machines-scenario-guide": {
       "cohort": "v1_legacy",
