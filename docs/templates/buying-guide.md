@@ -10,6 +10,13 @@ Monetization: the pipeline injects verified Coupang Partners (KO) / AliExpress (
 
 Treat this as a **required-block checklist**. Paraphrase headings and rotate order using the pipeline SECTION VARIANT. Do not clone this numbered spine.
 
+## D2 heading budget (hard gate — 5–9 H2)
+
+- Each locale body has **exactly 5–9 `##` (H2) headings in total**, FAQ counted as one (**target 7–8**); 10 or more fails the integrity gate (`H2 count 10 above the D2 band (5–9)`), 4 or fewer fails too. Use `###` for sub-topics and never raise the cap.
+- The numbered blocks below are content, **not one H2 per item**: group them into 5–9 H2s (e.g. fold the opener and introduction into one H2, keep comparison/pre-purchase checks inside a model or closing section, put related-guide links under the closing heading).
+- Length band: **KO 4,500–14,000 characters; EN 1,800–4,500 words**. No promotional wording (지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon). At most 2 affiliate links per locale (pipeline-injected).
+- **Before writing** list and count the planned H2s (5–9); **after writing** count `^## ` lines in `en.md` and `ko.md`, merge the weakest sections if over 9 (demote extra headings to `###`) and recount.
+
 1. A decision-first opener (optional — do not clone the same "Editorial Overview" title)
 2. Introduction / 서론
 3. Do **not** include **Analysis methodology / 분석 방법론** in the body (`/about` holds the source table).

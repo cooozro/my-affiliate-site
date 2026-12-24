@@ -18,6 +18,10 @@ import {
 } from "../lib/guardian/content-strategy.mjs";
 import { loadEnvFile } from "../lib/load-env.mjs";
 import { isSchedulerPaused } from "../lib/scheduler-control.mjs";
+import {
+  AIPICK_D2_BAND_LINE,
+  AIPICK_D2_H2_BUDGET,
+} from "../lib/aipick-band-prompt.mjs";
 
 /**
  * Meta angles often reuse the same slugHint as an already-published post.
@@ -104,7 +108,7 @@ export function readCursorDraftRequest() {
   }
 }
 
-function buildInstructions(strategy, season, events, plan = null) {
+export function buildInstructions(strategy, season, events, plan = null) {
   const { contentProfile, writingMode, toneVariant } = strategy;
   const templatePath = getTemplatePath(contentProfile);
   const eventLabel = events.map((e) => e.label).join(", ") || "none";
@@ -128,6 +132,8 @@ function buildInstructions(strategy, season, events, plan = null) {
     instructions +=
       "Use the benchmark outline in this request (outline-first). Paraphrase all sections; never copy SERP text. ";
   }
+
+  instructions += `${AIPICK_D2_BAND_LINE} ${AIPICK_D2_H2_BUDGET} `;
 
   instructions +=
     'Publish-ready before complete: description 50–160 chars (en+ko), "## FAQ" / "## 자주 묻는 질문" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. ' +

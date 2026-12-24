@@ -2,6 +2,7 @@
 import { listDrafts, listSlugDirs } from "./automation/posts-fs.mjs";
 import { runPublishIntegrityGate } from "./lib/publish-integrity.mjs";
 import { loadState } from "./automation/state.mjs";
+import { buildD2HintFromIssues } from "./lib/aipick-band-prompt.mjs";
 
 const root = process.cwd();
 const argv = process.argv.slice(2);
@@ -36,6 +37,8 @@ for (const slug of slugs) {
     for (const e of result.errors) console.log(`  ERROR: ${e.message}`);
     for (const w of result.warnings) console.log(`  WARN: ${w.message}`);
     for (const a of result.advisories ?? []) console.log(`  ADVISORY: ${a.message}`);
+    const d2Hint = buildD2HintFromIssues(result.errors.map((e) => e.message));
+    if (d2Hint) console.log(`  HINT: ${d2Hint}`);
   } else if ((result.advisories ?? []).length > 0) {
     console.log(`\n--- ${slug} (legacy advisories, non-blocking) ---`);
     for (const a of result.advisories) console.log(`  ADVISORY: ${a.message}`);

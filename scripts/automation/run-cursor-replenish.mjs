@@ -6,6 +6,15 @@
 
 import fs from "fs";
 import path from "path";
+import { fileURLToPath } from "node:url";
+import {
+  AIPICK_D2_BAND_LINE,
+  AIPICK_D2_CHECKLIST,
+  AIPICK_D2_H2_BUDGET,
+  buildD2HintFromIssues,
+  ensureBandInstructions,
+  formatPreviousFailureBlock,
+} from "../lib/aipick-band-prompt.mjs";
 import { fetchCoverImage } from "./fetch-image.mjs";
 import { enrichPostWithAffiliateProducts } from "../lib/affiliate-products.mjs";
 
@@ -92,6 +101,7 @@ function buildCursorPrompt(request) {
     writingMode === "benchmark"
       ? `BENCHMARK mode: follow the outline below. Paraphrase every section; zero copied sentences from SERP sources. Tone: ${request.toneVariant ?? "editorial"}.\n`
       : `STABLE mode: follow ${templatePath} section structure exactly.\n`;
+  const previousFailureBlock = formatPreviousFailureBlock(request.lastFailure);
 
   return `Replenish the blog draft buffer for AI Pick (Plan A — Cursor writes).
 
@@ -104,6 +114,11 @@ Read first:
 - data/automation/cursor-draft-request.json
 
 ${modeNote}
+${AIPICK_D2_BAND_LINE}
+
+${AIPICK_D2_H2_BUDGET}
+
+${previousFailureBlock ? `\n${previousFailureBlock}\n` : ""}
 Write exactly ONE bilingual draft:
 - Files: content/posts/{slug}/en.md and ko.md
 - Frontmatter: draft:true, contentProfile:${contentProfile}, writingMode:${writingMode}
@@ -124,7 +139,8 @@ Follow ${templatePath} for section structure.
 ${performanceSection ? `\n${performanceSection}\nUse the performance feedback to sharpen the comparison table, FAQ and CTA context (never quote traffic numbers in the article).\n` : ""}
 
 Content requirements (each locale):
-- Meet minimum length for profile ${contentProfile}
+- Meet the D2 length band for ${contentProfile}: KO 4,500–14,000 characters; EN 1,800–4,500 words
+- **H2 count 5–9 (\`##\` headings, FAQ included; target 7–8)** — the D2 gate rejects 10 or more and 4 or fewer
 - Meta description **50–160 characters** (frontmatter \`description\`)
 - **FAQ section** (\`## FAQ\` EN / \`## 자주 묻는 질문\` KO) with ≥3 \`###\` Q&A pairs — required for publish gate
 - Spec + open-review cross-check only (methodology lives on /about; no seller API claims)
@@ -140,13 +156,18 @@ Affiliate links & official product images (DO NOT INVENT):
 - Write honest buying context (who should buy, what to check) but no fake "sponsored" blocks and no invented prices from sellers' private APIs.
 
 After writing posts:
+0. Count the \`## \` headings in en.md and ko.md (frontmatter excluded) — both must be 5–9. If over 9, merge the weakest sections (demote extra headings to \`###\`) and recount; if under 5, split the longest section. Then fill in the self-check below.
 1. Run \`node scripts/check-integrity.mjs {slug} --draft --repair\` — must pass with zero errors before marking complete
 2. Set data/automation/cursor-draft-request.json to status "complete" with writtenSlug and completedAt
 3. Keep draft:true — do not publish
 4. Do not git commit (CI commits)
 
+${AIPICK_D2_CHECKLIST}
+
 Never overwrite or edit an existing post directory. Minimize scope. Only the one NEW draft.`;
 }
+
+export { buildCursorPrompt };
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -554,6 +575,12 @@ async function main() {
       console.log(`Slug hint uniquified before write: ${slugFix.from} → ${slugFix.to}`);
       request = slugFix.request;
     }
+    // Legacy pending requests queued before #780 carry instructions without the D2
+    // band — refresh so the Cursor agent reads the same hard rule as the prompt.
+    request = {
+      ...request,
+      instructions: ensureBandInstructions(request.instructions),
+    };
     saveCursorDraftRequest({ ...request, status: "pending" });
 
     if (countDrafts() >= TARGET_DRAFT_COUNT) {
@@ -643,11 +670,15 @@ async function main() {
     if (issues.length > 0) {
       removeReplenishSlugArtifacts(slug);
       const detail = issues.slice(0, 5).join(" | ");
-      failReplenish(`Integrity gate failed for ${slug}: ${detail}`, {
-        reason: "integrity-gate",
-        slug,
-        issues: issues.slice(0, 8),
-      });
+      const hint = buildD2HintFromIssues(issues);
+      failReplenish(
+        `Integrity gate failed for ${slug}: ${detail}${hint ? ` | ${hint}` : ""}`,
+        {
+          reason: "integrity-gate",
+          slug,
+          issues: issues.slice(0, 8),
+        },
+      );
       return;
     }
 
@@ -694,8 +725,14 @@ async function main() {
   }
 }
 
-main().catch((error) => {
-  recordReplenishFailure(error.message);
-  console.error(error.message);
-  process.exit(1);
-});
+const isDirectRun =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+
+if (isDirectRun) {
+  main().catch((error) => {
+    recordReplenishFailure(error.message);
+    console.error(error.message);
+    process.exit(1);
+  });
+}

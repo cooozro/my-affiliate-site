@@ -15,6 +15,12 @@ import {
   TITLE_STYLE_GUIDE,
 } from "../lib/guardian/editorial-standards.mjs";
 import { SERP_EVIDENCE_GUIDE } from "../lib/guardian/serp-insight.mjs";
+import {
+  AIPICK_D2_CHECKLIST,
+  AIPICK_D2_H2_BUDGET,
+  AIPICK_D2_EN_WORDS,
+  AIPICK_D2_KO_CHARS,
+} from "../lib/aipick-band-prompt.mjs";
 
 const ROOT = process.cwd();
 const MAX_STANDARDS_CHARS = 12_000;
@@ -56,10 +62,15 @@ You MUST follow the site's existing writing modules exactly. Output is consumed 
 - Stay on this beat (phones, tech devices, gadgets, home appliances). Do not drift to generic "AI tools", SaaS pricing tiers, or creator-tool roundups.
 
 ## Publish gate hard limits (aipick approval contract — D1 B' + D2; enforced fail-closed by the integrity gate)
-- **H2 band (D2)**: each locale body must contain **5–9 \`##\` H2 sections in total** (the FAQ section counts as one). 4 or fewer, or 10 or more, is rejected at draft and at publish.
+- **H2 band (D2)**: each locale body must contain **5–9 \`##\` H2 sections in total** (the FAQ section counts as one; target 7–8). 4 or fewer, or 10 or more, is rejected at draft and at publish (\`H2 count 10 above the D2 band (5–9)\`).
+- **Length band (D2)**: KO **4,500–14,000 characters**; EN **1,800–4,500 words** per locale.
 - **Affiliate links (D1 B')**: at most **2 affiliate links per locale**. Never write Coupang Partners or AliExpress links yourself — the pipeline injects up to 2 official listings after writing.
 - **Top disclosure (D1 B')**: when affiliate links are present, the affiliate disclosure must sit above the first affiliate link. The pipeline prepends it before the first H2; do not move it below links.
 - **Blocked promotional wording (D1 B')**: the body must not contain any of these tokens (case-insensitive) — 지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon. Write verdict headings and CTA sentences neutrally without them (for example \`## Decision: buy or wait for a sale\`).
+
+${AIPICK_D2_H2_BUDGET}
+
+${AIPICK_D2_CHECKLIST}
 
 ## Output contract
 - Return STRICT JSON only (no markdown fences, no commentary).
@@ -92,7 +103,7 @@ ${template}
 ## AdSense approval metrics (scripts/adsense-quality-score.mjs + seo-audit/adsense.mjs)
 Target **band A (≥75)** without cloning the same H2 labels on every post. Hit the *signals*, not a stamp:
 
-1. **Depth (KO ≥ 4,500 chars; prefer ≥ 6,500)** — EN body ≥ 5,000 UTF-8 bytes. Thin Korean = AdSense risk.
+1. **Depth (KO 4,500–14,000 chars; prefer 6,500–10,000; never over 14,000 — EN 1,800–4,500 words)** — thin Korean = AdSense risk, and over-band length breaks the D2 band.
 2. **Evidence / named products** — ≥3 real OEM-style model tokens AND ≥2 recognizable brands. A shortlist section is required, but paraphrase the heading (do not stamp \`## Models this report shortlists\` / \`## 편집부가 선정한 대표 모델\` on every article). Use Recommended pick / 추천 callouts or numbered product H2s.
 3. **Editorial judgment** — show skip/risk, a real concern, and a takeaway in natural prose. Do not paste the same \`Editorial read\` / \`편집부 해석\` stump on every post; the scorer no longer rewards that label stamp (the underlying WHY signals still score).
 4. **Verification signal** — state cross-checking of public specs (\`교차 검증\` / \`cross-checked\`).

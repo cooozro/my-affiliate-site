@@ -12,6 +12,13 @@ When `data/automation/cursor-draft-request.json` has `"status": "pending"`:
 
 1. Read `topic`, `contentProfile`, `templatePath`, and `instructions` in that file.
 2. Write **one** bilingual draft (`en.md` + `ko.md`, `draft: true`) per `docs/CONTENT_STANDARDS.md` and the profile template in `docs/templates/` (see `contentProfile`).
+2b. **D2 band — hard gate, count H2 before and after writing (never relax it):**
+   - Each locale body has **exactly 5–9 `##` (H2) headings**, FAQ counted as one; **target 7–8**. 10 or more is rejected (`H2 count 10 above the D2 band (5–9)`) and 4 or fewer is rejected too. Use `###` for sub-topics — never promote a sub-topic to `##`.
+   - Templates list required CONTENT blocks, not one H2 per block: group related blocks under one `##` heading.
+   - **Before writing:** list the planned EN `##` headings and count them (5–9); KO mirrors the same H2 count.
+   - **After writing:** count `^## ` lines in `en.md` and `ko.md` (frontmatter excluded), e.g. `awk 'BEGIN{f=0} /^---$/{f++; next} f>=2 && /^## /{n++} END{print n}' content/posts/{slug}/en.md`. If over 9, merge the weakest sections into a sibling (demote the extra heading to `###`) and recount; if under 5, split the longest section.
+   - Length band: **KO 4,500–14,000 characters; EN 1,800–4,500 words**. No promotional wording (`지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon`). **At most 2 affiliate links per locale** (pipeline-injected — never write them yourself).
+   - If `lastFailure` in the request shows a previous gate rejection, fix those exact findings first and do not repeat the rejected structure.
 3. Set frontmatter `createdAt` to the current ISO timestamp (actual 작성일 for admin sort). On **drafts**, set `date` to **today's KST calendar day** (or omit) — publish automation overwrites `date` at go-live. Do **not** set future `date` on buffer drafts; use `publishAfter: YYYY-MM-DD` only when explicitly deferring publication.
 4. Set frontmatter `contentProfile` to match the request (buying-guide | head-to-head | scenario-guide | explainer | checklist | model-deep-dive).
 4b. **Affiliate links & official images — do NOT invent:** never write Coupang Partners / AliExpress URLs, tracking tags, or official product image URLs. `run-cursor-replenish.mjs` queries the official partner APIs right after you finish and injects verified listings, official product images and the top affiliate disclosure (KO→Coupang, EN→AliExpress). Keep buying context honest; no fake sponsored blocks.
@@ -20,7 +27,7 @@ When `data/automation/cursor-draft-request.json` has `"status": "pending"`:
    - **Local keys set** (`.env`): `npm run content:image -- --slug={slug}`
    - **No local keys** (normal): leave `coverImage` empty → `git push` → GitHub Actions **"Fetch missing draft covers"** runs with repo Secrets → `git pull` → unique cover committed. Or trigger that workflow manually in GitHub Actions.
 7. **Publish-ready gate (mandatory):** description 50–160 chars in **both** locales; `## FAQ` / `## 자주 묻는 질문` with ≥3 `###` Q&A pairs (see `MIN_FAQ_BY_PROFILE` in `scripts/lib/faq-section-audit.mjs`); cover on disk; full profile template sections.
-8. Run `npm run content:integrity:repair` (all drafts) or `node scripts/check-integrity.mjs {slug} --draft --repair` — **zero errors** required. `npm run content:validate` does **not** audit drafts.
+8. Run `npm run content:integrity:repair` (all drafts) or `node scripts/check-integrity.mjs {slug} --draft --repair` — **zero errors** required (the D2 H2 band 5–9 is a blocking error for drafts; fix the H2 count, do not bypass). `npm run content:validate` does **not** audit drafts.
 9. Update the request file: `"status": "complete"`, `writtenSlug`, `completedAt` — only after step 8 passes (`completeCursorDraftRequest` enforces the gate).
 10. Commit and push with the new draft.
 
