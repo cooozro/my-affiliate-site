@@ -14,7 +14,6 @@ tags:
   - television
   - winter streaming
 draft: false
-noindex: true
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: television
