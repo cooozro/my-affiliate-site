@@ -36,8 +36,6 @@ automationBuffer: true
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 1인 원룸의 콘센트 위치, 통로 폭, 관리 부담입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·평점·주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
-## 1인 원룸, 가전 목록보다 먼저 정할 다섯 가지 동선
-
 1인 가구가 원룸에 가전을 들일 때 어려운 점은 돈이 아니라 **놓을 자리**입니다. 책상 하나, 침대 하나, 작은 주방 라인이 전부인 방에서는 콘센트가 어디에 있는지, 멀티탭을 어디로 뺄 수 있는지, 창문을 얼마나 열 수 있는지가 제품 크기보다 먼저 결정됩니다. 그래서 이 글은 카테고리별 TOP 5를 나열하지 않고, 실제 원룸 생활에서 부딪히는 다섯 시나리오로 나눠 **쿠팡에서 바로 살 수 있는 추천 제품 하나와 알리익스프레스 대안 하나**를 골랐습니다.
 
 가격은 2026년 12월 20일 조회 기준입니다. 쿠팡 제품은 국내 배송과 교환·반품이 쉬운 대신 알리익스프레스보다 비쌀 수 있고, 알리익스프레스 제품은 달러 결제와 배송 기간을 감수하는 대신 단가가 낮습니다. 어느 쪽이든 아래 글에서 평점·주문 수·가격은 조회 시점 값이므로 결제 전에 다시 확인하세요.
@@ -62,12 +60,10 @@ automationBuffer: true
 
 **알리익스프레스 대안:** HOMEFISH USB 충전식 휴대용 핸디팬 ($6.90)
 
-![HOMEFISH USB 충전식 휴대용 핸디팬 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S13d9991ea349431a88defa3ddb457d5bJ.jpg)
 
 평점 98.0%, 주문 수 12,140건의 소형 충전식 팬입니다. 책상 위나 침대 머리맡, 통근 시 사용하기 좋고 스탠드형이 놓이지 않는 좁은 방의 보조 기류로 쓸 만합니다. 다만 방 전체를 순환시키는 용도가 아니라 개인용에 가깝고, 배송 기간과 배터리 개별 편차를 고려해야 합니다.
 
 <p><a href="https://link.coupang.com/a/jDrdTJOoUu" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 신일 SIF-1214CPNK 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3eZfRp7" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HOMEFISH 핸디팬 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 밀폐 소공간 공기질 — 작은 공기청정기
 
@@ -75,18 +71,14 @@ automationBuffer: true
 
 **추천: 필립스 미니 공기청정기 600 시리즈 19.7㎡**
 
-![필립스 미니 공기청정기 600 시리즈 19.7㎡ (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/ZK2xjI1SoTcoMyMsZGlnZ3reEGq5S9_pC8CtN1JJf-gAaLaENxz-afB-4CyRU0NaNukCF4I4eYMWFpUrxz635NqQ9T3tpATNJQixOgd1IEt9n7f6IjkyKtU0YBt2NgOL0XqUFUUFI_Pl2Qp5gALzBqmPfQSz0BeRDiZYyETJSMTHB6FSEA7TKPipxiNaDiougjlS1YIb32P4hC_CIOyDLSUSBFA4vCG-H-OrW28ogqSTEd-VcvoF3LzppIJzddNg_ah_Q8Cjq1D2WFHAxpULsEEOfi2OE-VyyEGOZqDmtBfzXeDuvi2Qx-1nmYzUyG3PkLV-O-XgKEVrL6Fc465xJ7JskBcbQ53FD_1-9GkjZv6jMeG5NMvOy6dR7XQSrFDOq1OHGxmoGPkNtMnla2o88pRcztLd-nXyYxO6BTQe2STtwjr6yjHzZPvbWYv1kYHBvEezwBPuh4KVDt1fHD1HN-iR0m-Csm6Fx1oSz5laQ84ot0o9gfbUP-O0Zo_JJ-QFMqhwmc-TvMwW7Y0pmFKvl_pdRbAlCsmnHfpl2D58QC7vaVc=)
 
 쿠팡 가격은 97,570원입니다. 판매 제목에 19.7㎡ 적용 면적이 적혀 있어 원룸·작은 침실을 기준으로 삼기 좋습니다. 필립스 필터를 쓰는 모델이라 소모품을 온라인에서 정품으로 구하기 쉽고, 브랜드 모델 공식 필터 교체 안내를 참고할 수 있습니다. 다만 면적 19.7㎡는 천장이 높거나 주방이 열려 있는 원룸에서는 여유가 부족할 수 있으므로, 필터 교체 주기와 소음 표기를 결제 전에 확인하는 것이 좋습니다.
 
 **알리익스프레스 대안:** TINSOL 미니 공기청정기 HEPA 필터 ($19.39)
 
-![TINSOL HEPA 필터 음이온 미니 공기청정기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S8a4907d9de814442b91d93cb433872a4h.jpg)
 
 평점 89.5%, 주문 수 463건의 소형 공기청정기입니다. 판매 제목은 HEPA 필터와 음이온 방식으로 포름알데히드·냄새·먼지를 줄인다고 적고 있습니다. 책상 옆이나 작은 침실에 두는 보조 용도로는 가격 부담이 낮습니다. 다만 19㎡급 공간 전체를 맡기기엔 성능과 풍량이 작을 수 있고, 평점이 90% 아래이므로 후기를 확인한 뒤 구매하세요.
 
-<p><a href="https://link.coupang.com/a/jDrdU8n3Aa" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 필립스 미니 공기청정기 600 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3LD2IBj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TINSOL 미니 공기청정기 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 책상·통근 오디오 — 무선 이어폰
 
@@ -94,18 +86,14 @@ automationBuffer: true
 
 **추천: 브리츠 MUSEPOP3 무선 액티브 노이즈캔슬링 블루투스 이어폰**
 
-![브리츠 MUSEPOP3 무선 액티브 노이즈캔슬링 블루투스 이어폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/oxGaj5uhtjkTiyjIo5ZMrnfIR7BDcLo8jou6SQHdtl1Zwisas4rfa2VaIqclafypa6T79brEozp79uYC5DhXfE9-BKba-5QBIbZBqGADY0xY3BzhKJl9AhAeCdkRHmuICrTdMDManWhojOEX_fnOVqOrwtVOCPmtPBtAuiB8U0LXPxTGHfGLHdKdwIy5Ji3NphZNXGGe2Dt62FCKnV394ARfwwJLM4EvkDAeZ8ilWG2_CSVYg46tisWy1jdqXQ3HLDVPMODdC2KU23ehSvRMNdUVt5xNjNmtiA9U5Pm7UGvnYcxT8LcX1P5ojqg7BpXtUfT4J14vro2p19RLBatzjr71UFYsjFq19uFqoXK-42V30TXgVm36_LqVBvLpnzIq8RnY6cP0w9T2IX27AHOJ0MQXrA4jFYB2P11lJ0p85aarMpZJk6ZZ8n0KMo1xwvzEJJAFlvrkbFGbWOpZEGrGlQV5F_Lc4uFnjNdioIcL9nLKizMhUcPYre5Tydqnfz2bIYoPgb-tRA==)
 
 쿠팡 가격은 24,900원입니다. 판매 제목에 무선 ANC와 블루투스 이어폰이 명시되어 있어, 2만 원대에 노이즈 캔슬링을 써 보고 싶은 1인 가구의 진입 모델로 적합합니다. 국내 브랜드라 초기 불량 시 교환·반품 창구가 가깝고, 충전 케이스를 잃어버렸을 때 부품 문의도 상대적으로 쉽습니다. 다만 이 가격대 ANC는 고가 모델처럼 저음을 지우는 수준은 아니므로, 지하철 실내 소음을 '완전히 차단'하기보다 체감 소음을 줄이는 보조 기능으로 보는 편이 정확합니다.
 
 **알리익스프레스 대안:** Baseus Bass BP1 Pro -50dB ANC LDAC 이어폰 ($26.63)
 
-![Baseus Bass BP1 Pro 노이즈캔슬링 무선 이어폰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S8d5f42cdff834ed093099ecf33530e2fl.jpg)
 
 평점 98.0%, 주문 수 12,090건의 ANC 이어폰입니다. 판매 제목에 -50dB 노이즈 캔슬링, LDAC 고해상도 오디오, 6마이크 AI 통화, IP55 방수 표기가 있습니다. 게임·영상·통화를 번갈아 쓰고 방수 등급까지 원한다면 매력적인 선택입니다. 다만 '50dB'는 판매자 표기 기준이므로 실제 체감은 이어팁 밀착과 주변 소음에 따라 달라지고, 국내 A/S가 필요하면 쿠팡 쪽이 유리합니다.
 
-<p><a href="https://link.coupang.com/a/jDrdWsmkGy" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 브리츠 MUSEPOP3 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3b6RlTX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Baseus Bass BP1 Pro 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 풀 키친 없이 빠른 식사 — 에어프라이어
 
@@ -113,18 +101,14 @@ automationBuffer: true
 
 **추천: OYEAH 저소음 에어프라이어 5.0L 시각화 대용량**
 
-![OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/etqrAMMZy_o5BFyIer___g76vUG9VxBYKrpZD1Lrz7Yfs6kmpvUSVDbT8BX4ClhLJ5x3SkGdKAhEin33e7QCq4H4zFE4Cf-Wx02AL18uZDleNsS2W42X6ONXxU8qlr5bGKkeZes7nttG1Po8yTbKPiegQR6Tt9W7FhPgK0_JW24UVgO49GMaG2soAbZhme4selRgASn-KiVcf6frLIN5UPWCDgttF3JTzj_zfHHYAV51GkbEQ1Zy3l28mAVOqt43iRSD1lnZ1xWGjOyonuNaK8OqSXMKQgUYC7TzQJMzg4Km84uhf5QsW-y41sbW4e5Vhvac28wYt5mN3zR8pj8u-akklZAq3i6YiTevCj_WdjAHKqjqey2OYXsmrd8Zn3JB74qo6xsAsI3krKAFqEnX-_O8I_1bkFXOcYW7TpCnmUtt59qN-ZYDBpCCMevIsEOXXRjDVFgD5NNZlp4Ij7_NOOO8Om5E55qV1OXoc6wzjAXjwbjXs9--yesCJExyuyByQYSDYGsIUTj1QSmegoJUUJVuLO4Ahxn-Ag==)
 
 쿠팡 가격은 49,800원입니다. 5.0L 용량과 투시창('시각화')이 달린 모델로, 1인분부터 2인분까지 바스켓에 넣고 익는 상태를 확인하며 조리할 수 있습니다. 저소음 표기를 내세운 제품이라 원룸처럼 주방과 침대가 가까운 구조에서도 소음 부담이 적은 편입니다. 다만 5L 바스켓은 통닭 한 마리처럼 부피가 큰 식재료에는 작을 수 있고, 바스켓 코팅과 세척 난이도는 상품 페이지의 사용 후기를 참고하세요.
 
 **알리익스프레스 대안:** 12L 대용량 전기 에어프라이어 토스터 오븐 ($55.07)
 
-![12L 대용량 전기 에어프라이어 토스터 오븐 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S849fb1e05d344ba484e81032b9483331i.jpg)
 
 평점 83.1%, 주문 수 85건의 12L 오븐형 에어프라이어입니다. 기계식 조작과 360도 열풍 조리를 표방하고, 바스켓형보다 큰 용량이라 여러 조각을 한 번에 굽기에 적합합니다. 다만 주문 수가 다른 리스팅에 비해 적고 평점이 83.1%이므로, 플러그 규격(220V)과 반품 조건을 확인하고 첫 구매는 신중하게 하세요. 원룸 공간에서는 12L 크기가 조리대를 많이 차지한다는 점도 고려해야 합니다.
 
-<p><a href="https://link.coupang.com/a/jDrdXMJNTw" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 OYEAH 5.0L 에어프라이어 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4t1Iej7" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 12L 에어프라이어 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 수납 최소로 바닥 관리 — 미니 로봇청소기
 
@@ -138,12 +122,10 @@ automationBuffer: true
 
 **알리익스프레스 대안:** USB 충전식 미니 청소 로봇 3-in-1 1500Pa ($12.44)
 
-![USB 충전식 미니 청소 로봇청소기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbba09a6e058d4e49ab68d59f6e850546q.jpg)
 
 평점 72.8%, 주문 수 7,124건의 소형 청소 로봇입니다. 판매 제목에 1500Pa 흡입과 물걸레 3-in-1 기능이 적혀 있어 책상 아래나 작은 바닥의 먼지를 가볍게 훔치는 용도로 가격 부담이 적습니다. 다만 평점이 72.8%로 낮은 편이라 방 전체 청소용 메인 로봇청소기로 기대하기는 어렵고, 배터리 지속 시간과 바퀴 장애물 통과 능력이 제한적이라는 후기가 많습니다. 메인 로봇청소기보다는 보조 장난감·미니 청소기로 보세요.
 
 <p><a href="https://link.coupang.com/a/jDrdY5q2vc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 틴도우 물걸레 로봇청소기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c415AgM5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 USB 미니 청소 로봇 현재 가격 보기 →</strong></a></p>
 
 ## 원룸 가전 예산, 어떤 순서로 쓰는 게 좋을까
 
@@ -151,7 +133,7 @@ automationBuffer: true
 
 또 하나의 기준은 **부품을 구할 수 있는가**입니다. 알리익스프레스 제품은 초기 가격이 낮아도 필터·배터리 같은 소모품이 국내에서 구해지지 않으면 오래 쓰기 어렵습니다. 공기청정기는 국내 브랜드 필터가 있는 필립스 모델, 이어폰은 국내 교환 창구가 있는 브리츠 모델을 기준으로 삼고, 알리익스프레스는 보조 기기를 살 때 쓰는 편이 안전합니다.
 
-## 사기 전 체크리스트
+## 원룸 가전 결제 전에 확인할 항목
 
 1. **콘센트와 멀티탭 위치를 먼저 적는다.** 선풍기·공기청정기·에어프라이어·로봇청소기 도크가 모두 전원을 씁니다. 벽면 콘센트 수와 멀티탭 용량을 확인하세요.
 2. **적용 면적을 실제 방 면적과 비교한다.** 공기청정기의 19.7㎡ 같은 표기는 표준 조건 기준입니다. 천장이 높거나 주방이 열려 있으면 한 등급 더 위를 보거나 환기를 함께 하세요.
@@ -177,14 +159,7 @@ automationBuffer: true
 
 보급형 로봇청소기는 문턱 높이를 넘지 못하거나 넘어도 끼는 경우가 있습니다. 청소할 방마다 문턱을 재 보고, 필요하면 문턱 경사판(럼프)을 두거나 문턱이 낮은 구역만 로봇에게 맡기세요. 화장실·베란다처럼 물기가 있는 곳은 로봇청소기를 들이지 않는 편이 좋습니다.
 
-## 관련 가이드
-
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 단위로 늘어난 가전 수요를 시나리오별로 정리했습니다.
-- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide) — 냉방, 습도, 간편 조리, 밥, 바닥 청소를 다섯 생활 시나리오로 나눠 설치 면적과 전기료, 소모품, 관리 부담까지 비교합니다.
-- [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 모니터·선풍기·보조배터리·스피커·공기청정기를 같은 예산으로 비교합니다.
-- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 원룸부터 쓰리룸까지 로봇청소기 도크와 물걸레 관리 기준을 비교했습니다.
-- [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 원룸 겨울 준비로 이어지는 난방매트 비교입니다.
-## 최종 평가
+## 결론: 원룸 다섯 동선별 추천 제품과 주의점
 
 | 시나리오 | 추천 제품 | 검토 시 우려 |
 | --- | --- | --- |
@@ -195,3 +170,11 @@ automationBuffer: true
 | 바닥 관리 | 틴도우 물걸레 로봇청소기 (124,060원) | LiDAR 지도·자동 먼지 비움이 없어 문턱이 많은 집은 제한적이다 |
 
 1인 원룸에서는 다섯 가지를 한 번에 사기보다, 콘센트와 통로 폭을 먼저 재고 **냉방·공기질 → 바닥 → 취미 가전** 순으로 채우는 편이 실패가 적습니다. 쿠팡 제품은 초기 품질 대응과 배송 속도를, 알리익스프레스 제품은 보조 기기와 낮은 단가를 맡긴다고 생각하면 됩니다. 무엇을 사든 결제 전에 2026년 12월 20일 조회가와 현재 가격이 달라질 수 있으므로 판매 페이지의 최종 가격·옵션을 다시 확인하세요.
+
+**함께 읽으면 좋은 글**
+
+- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [좁은 집 가전 5시나리오: 냉방·제습·한 끼·매일 밥·틈새 먼지, 자리 대비 얻는 것](/ko/blog/2026-compact-footprint-cross-category-scenario-guide)
+- [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide)
+- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison)
+- [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide)

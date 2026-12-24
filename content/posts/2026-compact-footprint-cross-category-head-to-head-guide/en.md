@@ -67,9 +67,9 @@ This comparison pits five Coupang category picks checked on 20 December 2026 —
 
 ![Orum 13 m² mini portable air conditioner (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A==)
 
-The listing reads **Orum, 13 m² (4-pyeong), mini portable air conditioner, single outlet, compact, visit installation**. The checked price was ₩178,450 with Rocket Delivery and free shipping badges. It targets a small room of about four pyeong (roughly 13 m²) and states visit installation.
+The listing reads **Orum, 13 m² (4-pyeong), mini portable air conditioner, single outlet, compact, visit installation**. The checked price was ₩178,450 with a Rocket Delivery badge and a shipping-condition note. It targets a small room of about four pyeong (roughly 13 m²) and states visit installation.
 
-**Strengths:** A mini portable AC sized for a four-pyeong room at ₩178,450 with visit installation and free shipping.
+**Strengths:** A mini portable AC sized for a four-pyeong room at ₩178,450 with visit installation and a shipping-condition note.
 
 **Limits:** Cooling efficiency, power draw, hose length and window-kit contents need checking on the product page, and it may be underpowered beyond 13 m².
 
@@ -79,7 +79,6 @@ The listing reads **Orum, 13 m² (4-pyeong), mini portable air conditioner, sing
 
 **AliExpress: Ice Air Cooler 12L Portable Air Conditioner with Remote Control — $117.60**
 
-![Ice Air Cooler 12L portable air cooler (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sffee6700c72344f1b9ec6f8ae388ff91H.png)
 
 The listing title reads **Ice Air Cooler, 12L, Portable Air Conditioner, with Remote Control**. It showed 88 recent orders at $117.60 (discount 0%). It is a remote-controlled portable cooler with a 12L water tank — an evaporative air cooler, not a compressor air conditioner.
 
@@ -87,7 +86,6 @@ The listing title reads **Ice Air Cooler, 12L, Portable Air Conditioner, with Re
 
 **Limits:** Without a compressor, cooling feels weak on humid days; plug, voltage and local support need confirming.
 
-<p><a href="https://s.click.aliexpress.com/e/_c40Qyo3j" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
 **Winner:** For true compressor cooling with visit installation, the **Orum (₩178,450)**; for a cheap backup evaporative cooler with a water tank, the **Ice Air Cooler ($117.60)**.
 
@@ -95,7 +93,6 @@ The listing title reads **Ice Air Cooler, 12L, Portable Air Conditioner, with Re
 
 **Coupang: Lotte Aluminum dehumidifier 12L — ₩179,000**
 
-![Lotte Aluminum dehumidifier 12L (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/A5g0xp378qQUPHkeA7dRctvQ2EMgsBdlA_eSLf7bEA-E14hPw9frg_n5E7hRtpAunMBsuvx6bOBcqjbHQHsRCwCOehdWKA11OzG9WhGIfaxUGqGYFgGWNWaloWSqRK7AeE_trVaEUJURV2twtbbIxyVPtLsHjq-APHty1L4hopEo6kfRpkA6kRSHLsxI6j5ScwBiwbHvppj9NnCIcVmq49xxkQwotak65dYPyOw6M5F9CVUwe0IYolryChrkfwxznX5lil5gCiPGVTJLT8YnnTzAXRtPTfztQMkBODkTnlXcBIYxeHFxvrntOCflxxJPJjjuvylsbFB1OGrQMHzvcVIqfAMlZ8NAP2KustTSMDwlnj_YzyFtlPu2BJeACkilr2jIFvE9Iyuo-fFdndEgC_TvwImEMH0-5M942xAIEPNji9puWwUsMAdrbG2ILl2M8YzrCpnx6xKUO6cCrb4XiAzHzaiLy4sfbhoqN1-ydaknjp3e893ANjIs-DByRz34YW0q-EmP5WQxYqK7apL3oelL)
 
 The listing reads **Lotte Aluminum, dehumidifier, 12L**. The checked price was ₩179,000 with a Rocket Delivery badge. The 12L figure marks a dehumidifier for focused drying of one bedroom or living room; check on the product page whether 12L is daily extraction or tank capacity.
 
@@ -105,11 +102,9 @@ The listing reads **Lotte Aluminum, dehumidifier, 12L**. The checked price was �
 
 **Best for:** Tackling rainy-season humidity in a studio or bedroom properly.
 
-<p><a href="https://link.coupang.com/a/jDxoV3ccE0" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Lotte Aluminum 12L dehumidifier on Coupang →</strong></a></p>
 
 **AliExpress: 1000ml portable mini dehumidifier — $24.11**
 
-![1000ml portable mini dehumidifier (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
 
 The listing title reads **1pc 1000ml Portable Dehumidifier for Home Office and RV, Eliminate Damp Mold and Moisture**. It showed 1,226 recent orders, with a listed original price of $73.08 discounted 67% to $24.11. It is a small portable unit with a 1,000ml tank.
 
@@ -117,7 +112,6 @@ The listing title reads **1pc 1000ml Portable Dehumidifier for Home Office and R
 
 **Limits:** A 1L tank fills quickly on damp days and cannot dry a whole bedroom; check power, plug and certification.
 
-<p><a href="https://s.click.aliexpress.com/e/_c36CWTlF" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
 **Winner:** For a whole bedroom or living room, the **Lotte Aluminum 12L (₩179,000)**; for a closet, bathroom or desk corner, the **1000ml mini dehumidifier ($24.11)**.
 
@@ -125,7 +119,6 @@ The listing title reads **1pc 1000ml Portable Dehumidifier for Home Office and R
 
 **Coupang: OYEAH low-noise air fryer 4.5L, AF-4501 — ₩36,800**
 
-![OYEAH low-noise air fryer 4.5L (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/XEtAVcrPXdEEr8GGXFlLyd2V8kU-BhrkfdNqL3WRs0-ji96gdAGjsivtAqPBKJx6YzwSPSYSK_juSbTayBa7l6BJqdNDkUMPXB6kbPY1g5tzLLSykDyP-AvXi0Dmw4ZRtsbkWuCv7HsZxPsGmViifiUVBqxfposYzHqZsoP2KZayF-8EtmiMULBNbb9WGQtxu8fbU_NoNGV6IfDmQbA7iXO4zXgXRa0M0YlInW1oaEeI4DV8mVQ3AonsFLPo4SQtF3Tsr__rxDs1npMdkQyivD7JvtncTF7ChDAmLjyYrWshnYWSrJMllyz0__MiX6G0hPBX3kQkJ3r_Ij_k34NJF3xSEU3KwwvAwSaelx-PXJc9Fj37ODAydD1Bsg-WmpPE0aqQhGNaucHqmrBiFT_8oIhobnX_VJH-9GKh38BUE7Hn8UL88PCJfMwtx3fG7CIUU19a96lRt44jm_49vyqiP6MCEfEnh81GDenDP8EK1gzUolJ2SIp2cONgcYBa2OV8r3vp5n17oI-tCqiCyRAigqESvtWkPGro7NDM_blzRPhacn8L8uZ8uq1zOZo97oINtWlnPVRx6fQBJsgrdSx5jrkCfZm-SBJBOVegx58wHQ==)
 
 The listing reads **OYEAH, low-noise air fryer, 4.5L, home use, AF-4501, instant heating, easy clean**. The checked price was ₩36,800 with a Rocket Delivery badge. The 4.5L basket fits a one- or two-person household cooking snacks or a small piece of protein.
 
@@ -135,11 +128,9 @@ The listing reads **OYEAH, low-noise air fryer, 4.5L, home use, AF-4501, instant
 
 **Best for:** A one- or two-person household cooking snacks often on a narrow worktop.
 
-<p><a href="https://link.coupang.com/a/jDxoV75bmm" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the OYEAH 4.5L air fryer on Coupang →</strong></a></p>
 
 **AliExpress: 6L air fryer with touch screen — $16.84**
 
-![6L air fryer with touch screen (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S14d336aebddb428a81840a907af03007H.jpg)
 
 The listing title reads **6L Air fryer, Multi-functional intelligent touch screen oven, Large capacity**. It showed 5 recent orders, with a listed original price of $28.07 discounted 40% to $16.84. It is a 6L air fryer with a touch screen.
 
@@ -147,7 +138,6 @@ The listing title reads **6L Air fryer, Multi-functional intelligent touch scree
 
 **Limits:** Only 5 orders, and a 6L body is larger than 4.5L, which can overwhelm a narrow worktop; plug and certification need checking.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MGr9ZT" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
 **Winner:** For a narrow worktop and Rocket Delivery, the **OYEAH 4.5L (₩36,800)**; for more capacity at a low price, the **6L air fryer ($16.84)**.
 
@@ -169,7 +159,6 @@ The listing reads **Cuckoo, Marshmallow rice cooker, 2-person**. The checked pri
 
 **AliExpress: 1.2L mini electric rice cooker (1–2 people) — $15.43**
 
-![1.2L mini electric rice cooker (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S4e4c2efbf3db48f68d93efcb57e511b9W.jpeg)
 
 The listing title reads **Mini Rice Cooker, Automatic Household Kitchen Electric Cooking Machine, 1-2 People, Food Warmer, Steamer, 1.2L**. It showed 282 recent orders, with a listed original price of $32.14 discounted 52% to $15.43. It is a 1.2L mini electric rice cooker for one or two people.
 
@@ -177,7 +166,6 @@ The listing title reads **Mini Rice Cooker, Automatic Household Kitchen Electric
 
 **Limits:** No heating or control method is stated, overseas support, plug and certification are on you, and keep-warm and steaming performance need checking on the product page.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3Y8aCPx" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
 **Winner:** For brand, Rocket Delivery and Korean power, **Cuckoo Marshmallow 2-person (₩52,040)**; for the cheapest mini cooker, the **1.2L mini rice cooker ($15.43)**.
 
@@ -185,7 +173,6 @@ The listing title reads **Mini Rice Cooker, Automatic Household Kitchen Electric
 
 **Coupang: Homea robot vacuum with smart mop cleaning, auto-charging Clean Station — ₩289,820**
 
-![Homea robot vacuum Clean Station (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/M7Fhs09R2NQ9_50EM7CZgUViRa9neqqh28kefwIFyO5tSiLMj7Y9pVaEC4UfO4dG4AGT_gdnZbxd_umyw2YljlKkvBTsOL278pI7LIOJvn6GE_-w7HWNMLXJSUU4U4dk4LbX5vITEafqWDaz83o-fsPC8mV6jGPMayXxscTnxlpZPIh6b3S3LRF_GVh9d90tYwrXGFFhzGTKlgaRCvASCg4bkijGSGIa-j_15PUlArip4Q-mAisfHtD7aYiKAKuNkzRWqUpnREhQJ-3aaGGwgmZbleePdhhdLU8ZojlOp5pEduHIeaTZxtnIjqbN7I7KooD2V_HdbyFCVLlkvt_E_xkpyxxtSzPY7lsaHljAvgIfvz94eEIYWT3RJahu8NZ13w309OVV8_AADfc4-hAMULcQOK-maD6gH8e8mncQPwUxj6WiDdp-cLrwhQl7hVjKlsaMEoTWl3JPj9eosNcGYl7CvdVFI_t9wpIyMLBCMLctSul6BA0_2Nj3Davb6Z35Weih4GTip_FzzNIFR1taVLbbF6-BeP2l7Q==)
 
 The listing reads **Homea, robot vacuum, smart mop cleaning, strong suction, auto-charging, white, Clean Station**. The checked price was ₩289,820 with a Rocket Delivery badge. It lists a mop-capable robot vacuum together with an auto-charging dock (Clean Station).
 
@@ -195,11 +182,9 @@ The listing reads **Homea, robot vacuum, smart mop cleaning, strong suction, aut
 
 **Best for:** Automating daily floor cleaning in a small home.
 
-<p><a href="https://link.coupang.com/a/jDxoWhDHuC" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Homea Clean Station robot vacuum on Coupang →</strong></a></p>
 
 **AliExpress: ABIR K30 robot vacuum (auto-empty dock, 6500PA) — $190.00**
 
-![ABIR K30 robot vacuum (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Se2edfbb87038442dbaea8fdf9f389091O.jpg)
 
 The listing title reads **Robot Vacuum Cleaner ABIR K30 with Auto-empty Dock, 6500PA Suction, Multi-Floor Maping, Customized Wet Dry Room Cleaning**. It showed 71 recent orders, with a listed original price of $950.00 discounted 80% to $190.00. It is a mop-capable robot vacuum that states an auto-empty dock and 6500PA suction.
 
@@ -207,7 +192,6 @@ The listing title reads **Robot Vacuum Cleaner ABIR K30 with Auto-empty Dock, 65
 
 **Limits:** Only 71 orders, plus overseas support, plug and certification to consider, and you need to confirm on the product page that the dock is powered dust emptying and how big it is.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2ysEy2p" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of this model on AliExpress →</strong></a></p>
 
 **Winner:** For local support and Rocket Delivery, the **Homea Clean Station (₩289,820)**; for an auto-empty dock at a lower price, the **ABIR K30 ($190.00)**.
 
@@ -245,14 +229,7 @@ The robot needs room to enter and leave the dock; **about 40 cm or more** of app
 
 Check on the product page for 220V support, plug shape, KC certification or equivalent, and whether grounding is needed. For products with compressors or heaters (cooler, air fryer, rice cooker), also check power draw and residual-current protection.
 
-## Related guides
-
-- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — choosing compact appliances by life scenario.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — planning studio appliances in one pass.
-- [Countertop dishwasher vs mini washing machine: what fits a small studio first?](/en/blog/2026-compact-dishwasher-vs-portable-washer) — a two-appliance face-off for small homes.
-- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — robot vacuum docks and scenario picks.
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — how to pick dehumidifier capacity.
-## Final Verdict
+## Bottom line: which compact appliance earns its floor space
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -268,3 +245,11 @@ Check on the product page for 220V support, plug shape, KC certification or equi
 | ABIR K30 ($190.00) | You want an auto-empty dock at a low price | You cannot accept overseas support or have no dock space |
 
 Compare compact appliances in the order **real occupied space (body plus clearance) → daily frequency of use → local support and power → price**. For a studio's first cooling, the Orum (₩178,450); for rainy-season dehumidifying, the Lotte Aluminum 12L (₩179,000); for snacks, the OYEAH 4.5L (₩36,800); for rice, the Cuckoo Marshmallow 2-person (₩52,040); for floor care, the Homea (₩289,820) or ABIR K30 ($190.00).
+
+**Further reading**
+
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [Countertop dishwasher vs mini washing machine: what fits a small studio first?](/en/blog/2026-compact-dishwasher-vs-portable-washer)
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide)
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)

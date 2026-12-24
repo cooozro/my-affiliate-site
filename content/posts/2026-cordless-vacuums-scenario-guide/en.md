@@ -32,8 +32,6 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. The selection and comparison criteria are weight and suction claims, dust-emptying method, included tools, consumable compatibility and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-## Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets
-
 In winter the windows stay shut and the heating stays on, so floor dust does not settle — it floats through the room. Dry heated air and static electricity make hair, pet fur and fine dust cling to floors and carpets. Add a year-end cleaning before guests arrive, and how long and comfortably a cordless stick vacuum runs starts to decide the experience.
 
 This guide sorts five cordless stick vacuums on sale on Coupang on 20 December 2026 (Homea 90D, HanKyoungHee Power Force, Vibre V25000, Chaison AI TOWER, Shark EvoPowerSystem Boost+ LC751KRLV) into winter cleaning scenarios. Four items found on AliExpress the same day are included as alternatives and compatible consumables. Suction (Pa), battery hours and weight not stated in the listing titles are marked "check listing" rather than guessed.
@@ -56,12 +54,10 @@ The listing reads Homea wireless vacuum, model 90D. The checked price on 20 Dece
 
 **AliExpress alternative:** Uwant V500 Ultra auto dust-emptying cordless vacuum, 28,000Pa, UV-C, 100° green-light dust visualisation ($129.47)
 
-![Uwant V500 Ultra cordless vacuum (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5a5975667bb34ad4b1fcc547863e52ebz.jpg)
 
 The listing reads Uwant V500 Ultra, automatic dust emptying, pet cleaner, UV-C sanitising lamp, 28,000Pa, 100° green-light dust visualisation, compact wireless handheld. It showed 1,997 recent orders at $129.47, a 10% discount from $144.89. At a similar price to the Homea 90D (about ₩180,000 equivalent) it lists an auto-empty dock, UV-C and green light — more convenience features for the money. Weigh overseas shipping, plug type (220V) and no warranty; for fast delivery and local service, the Homea 90D is safer.
 
 <p><a href="https://link.coupang.com/a/jDvBsnNTlk" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homea 90D cordless vacuum price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3BZ1mjj" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Uwant V500 Ultra price on AliExpress →</strong></a></p>
 
 ## Scenario: a heated winter living room, static dust and bedding
 
@@ -73,12 +69,8 @@ The listing reads HanKyoungHee, strong suction, Power Force cordless vacuum, 202
 
 **AliExpress alternative:** Dyson V7/V8 compatible pre-filter and HEPA post-filter kit ($3.29)
 
-![Dyson V7/V8 compatible filter kit (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sfc91c5e7fb6f4abaab0b216480524b26B.jpg)
 
 The listing reads replacement pre-filter and post-filter for Dyson V7/V8 cordless vacuums (pre-filter and HEPA post-filter kit). It showed 1,957 recent orders at $3.29, a 50% discount from $6.58. If you already use a Dyson V7 or V8, this is a cheap consumable to replace a clogged filter during winter fine-dust and pet-hair season. It is a **compatible filter**, not a Dyson vacuum — confirm your model (V7/V8) before ordering.
-
-<p><a href="https://link.coupang.com/a/jDvBsilInQ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HanKyoungHee Power Force price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c364zDjr" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Dyson V7/V8 filter kit price on AliExpress →</strong></a></p>
 
 ## Scenario: pet shedding on bedding and carpets
 
@@ -90,12 +82,8 @@ The listing reads latest Vibre cordless stick vacuum, BLDC, strong-suction vacuu
 
 **AliExpress alternative:** HTMCK direct-drive replacement head (V7, V8, V10, V11, V15 compatible, LED dust display) ($20.39)
 
-![HTMCK direct-drive replacement head (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S4879a6d40e474e2f94d71237c3fe40df7.png)
 
 The listing reads HTMCK direct-drive replacement cleaner head, LED dust display, compatible with Dyson V7, V8, V10, V11 and V15 cordless vacuums. It showed 1,788 recent orders at $20.39, a 50% discount from $40.78. For Dyson owners whose head is worn or who want to add a motorised head for pet hair, this is a **compatible replacement head**. Confirm the compatible model (V7–V15) and note it is not a genuine part.
-
-<p><a href="https://link.coupang.com/a/jDvBst8dR6" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Vibre V25000 price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4X51trn" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current HTMCK replacement head price on AliExpress →</strong></a></p>
 
 ## Scenario: holiday-guest deep clean with automatic dust emptying
 
@@ -107,18 +95,14 @@ The listing reads latest Chaison AI auto-charging dust-emptying all-in-one smart
 
 **AliExpress alternative:** Dyson V10/SV12 compatible HEPA filter ($3.59)
 
-![Dyson V10/SV12 compatible HEPA filter (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S83efdaa5a8684f4ba8026055022958ces.jpg)
 
 The listing reads Dyson V10/SV12 filter HEPA accessory, washable filter, replacement cleaning part. It showed 1,953 recent orders at $3.59, a 3% discount from $3.71. For Dyson V10 and SV12 owners, it is a compatible HEPA filter to swap in or keep spare after a deep clean. Confirm V10/SV12 compatibility, and dry a washed filter completely before refitting.
-
-<p><a href="https://link.coupang.com/a/jDvBsyuNZQ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Chaison AI TOWER price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3pTOKMN" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Dyson V10 HEPA filter price on AliExpress →</strong></a></p>
 
 ## For a large home, stairs and carpets: Shark EvoPowerSystem Boost+ LC751KRLV (₩666,950)
 
 ![Shark EvoPowerSystem Boost+ cordless stick vacuum LC751KRLV (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/PQ-vVdNjRSggHRCFPbJhzWy8zdDSyHDuPa9Bjmlv8Ryu4DqHsjB6ciQ0EZb_v8JnRisOdTP-usAstVxIaVb-nJZ4cgWwutVziU3eYrBJq0AZ3SfmaKL0GsFNQrBL1oi7t38qRAYF6e14METdkrWxHqkeGPAzuIgVUzTgmpEPDzg5Pem6X9QpjyCA-7b0D5JEfrGFnar5QaOAVSXEGP1K1oJ9R633E2JOh9mJwaxnmj00JLYHyQk224dXuI1bTIIqprN7dt0rtg1iUwpINAepi9Jgl0aseCwr_xu7GCa23NVsFLURhDYruCcZypl2p_IWDVztGAJb0clfYkFFhfo5t44iNwcTfYvn2i2kSfEzJb1SOcUd6p0Ob0MGZS6864nfkj9O4qRLOshUEmwR5n0u49cH2JyBMQJa4YmTPFSCmxkyA-W8yYonzbq0Hp0mhDcIt5tw8obsCJzfyqPAT-yY4cLdX3Gzod6G9jqRvPw0Vwf1J1_rSFhAOfqGA4TiZmKBhJqtCYSTQZmW8P4adlaG2k5er0aQRQM=)
 
-The listing reads Shark, EvoPowerSystem Boost+, cordless stick vacuum, light lavender, model LC751KRLV. The checked price was ₩666,950 with free shipping. It is a flagship option to consider for a large home with stairs and carpets where you want battery time, suction and a docking stand together. Exact weight, battery hours, bin capacity and consumable prices are not in the title — check the product page, and ask first whether you will use it often enough for the ₩660,000-plus price.
+The listing reads Shark, EvoPowerSystem Boost+, cordless stick vacuum, light lavender, model LC751KRLV. The checked price was ₩666,950 with a delivery-condition note on the listing. It is a flagship option to consider for a large home with stairs and carpets where you want battery time, suction and a docking stand together. Exact weight, battery hours, bin capacity and consumable prices are not in the title — check the product page, and ask first whether you will use it often enough for the ₩660,000-plus price.
 
 <p><a href="https://link.coupang.com/a/jDvBsE3CM1" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shark LC751KRLV price on Coupang →</strong></a></p>
 
@@ -126,7 +110,7 @@ The listing reads Shark, EvoPowerSystem Boost+, cordless stick vacuum, light lav
 
 If your budget is around ₩100,000, start with the HanKyoungHee Power Force (₩90,780) or Homea 90D (₩109,800). For pet hair and more tools, see the Vibre V25000 (₩168,000); for automatic dust emptying, the Chaison AI TOWER (₩190,000); and for a large home with stairs, the Shark LC751KRLV (₩666,950). On AliExpress, **Dyson-compatible filters and heads ($3.29–$20.39)** are often better value than a main unit (Uwant V500 Ultra $129.47). Always match a consumable to your vacuum's model name (V7, V8, V10, V12 and so on) before ordering.
 
-## Pre-purchase checklist
+## Five checks before you pay for a cordless vacuum
 
 1. **Check weight and run time.** Stairs and bedding cleaning tire you quickly with a heavy body. Check weight (kg) and maximum run time (minutes) on the product page.
 2. **Check the dust-emptying method.** An auto-empty dock is convenient, but adds dock size, an outlet and bag or bin costs.
@@ -156,14 +140,7 @@ Compatible parts cost less, but material, fit and durability can differ. The lis
 
 The auto-empty dock spins its motor briefly only when the vacuum is docked, to pull dust out. Standby power differs by model, so check the rated and standby power on the product page. The dock is large and needs an outlet, so measure the space first.
 
-## Related guides
-
-- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — pairing a robot vacuum with a stick vacuum.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — winter indoor dust and filter care.
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how to split floor-care tools as a family grows.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — priorities for fitting out a studio including cleaning.
-- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — robot vacuum comparison by dock and mop care.
-## Final Verdict
+## Verdict: the cordless vacuum that fits your floors
 
 | Scenario | Recommended product | Review concern |
 | --- | --- | --- |
@@ -174,3 +151,11 @@ The auto-empty dock spins its motor briefly only when the vacuum is docked, to p
 | Large home, stairs, carpets | Shark LC751KRLV (₩666,950) | High price; check weight and consumable costs |
 
 Winter cordless vacuums are easiest to choose in the order **home size and flooring → pets and bedding → dust-emptying method → tools and consumables → price**. Around ₩100,000 see the HanKyoungHee Power Force (₩90,780) or Homea 90D (₩109,800); for pet fur the Vibre V25000 (₩168,000); for auto dust emptying the Chaison AI TOWER (₩190,000); and for a large home the Shark LC751KRLV (₩666,950). Prices are as checked on 20 December 2026 — confirm the final price and bundle on the product page before checkout.
+
+**Further reading**
+
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — pairing a robot vacuum with a stick vacuum.
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — winter indoor dust and filter care.
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — how to split floor-care tools as a family grows.
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — priorities for fitting out a studio including cleaning.
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — robot vacuum comparison by dock and mop care.
