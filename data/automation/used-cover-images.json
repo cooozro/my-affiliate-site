@@ -3277,6 +3277,23 @@
       "contentHash": "7442c2bdd89416ae53996e02cfab7e1cc777f2662f4339bddc7bcc0b4babf23e",
       "provider": "pexels",
       "registeredAt": "2026-12-24T02:57:35.342Z"
+    },
+    {
+      "slug": "2026-smart-home-cameras-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T04:00:23.701Z"
+    },
+    {
+      "slug": "2026-smart-home-cameras-model-deep-dive",
+      "url": "https://images.pexels.com/photos/30133501/pexels-photo-30133501.jpeg",
+      "assetKey": "pexels:30133501",
+      "hash": "c4e0310b0302811b817c65897387cb916c749cd7e3360be6f9b8ff24a7de443b",
+      "contentHash": "c4e0310b0302811b817c65897387cb916c749cd7e3360be6f9b8ff24a7de443b",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T04:00:38.448Z"
     }
   ]
 }

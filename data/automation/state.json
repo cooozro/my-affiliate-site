@@ -1,5 +1,5 @@
 {
-  "topicIndex": 0,
+  "topicIndex": 1,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -19,7 +19,8 @@
     "coffee-machines",
     "electric-blankets",
     "laptops",
-    "smart-home-cameras"
+    "smart-home-cameras",
+    "television"
   ],
   "lastPublishAt": "2026-12-24T02:54:59.680Z",
   "nextPublishAt": "2026-12-24T03:48:01.881Z",
@@ -638,11 +639,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "power-banks",
-      "cluster": "accessories",
-      "at": "2026-12-20T05:32:30.176Z"
-    },
-    {
       "id": "heating-mats",
       "cluster": "home-appliances",
       "at": "2026-12-20T08:02:08.798Z"
@@ -797,6 +793,12 @@
       "category": "smart-home",
       "taxonomyGroup": "IT/게이밍",
       "at": "2026-12-24T02:58:22.673Z"
+    },
+    {
+      "id": "television",
+      "category": "large-appliances",
+      "taxonomyGroup": "대형가전/TV",
+      "at": "2026-12-24T04:01:14.276Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1149,6 +1151,17 @@
       "fallbackReason": null,
       "keyword": "single person apartment essential appliances buying guide 2026",
       "at": "2026-12-24T02:58:22.501Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "smart-home-cameras",
+      "toneVariant": "question-led",
+      "slug": "2026-smart-home-cameras-model-deep-dive",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": null,
+      "at": "2026-12-24T04:01:14.226Z"
     }
   ],
   "modelPickHistory": [
