@@ -65,12 +65,9 @@ The Coupang listing names the Quore window air conditioner without outdoor unit 
 
 **AliExpress alternative:** AirLock window seal 400 cm with zip and adapter, for portable AC exhaust hoses ($8.57)
 
-![AirLock window seal 400 cm (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/H1046ced27075460cb162456b90f8e9b82.jpg)
-
 This 400 cm window seal showed 901 recent orders. A window AC is a single unit without an exhaust hose, so this product is not part of installing the main unit; it can seal gaps around the window frame or connect a portable AC exhaust hose to a window. The title says a zip and adapter are included, so confirm on the listing that it fits your window (sliding or casement) and hose diameter. If you are weighing a window AC against a portable AC, it is worth having for comparison.
 
 <p><a href="https://link.coupang.com/a/jDtkkjygU0" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Quore CWA-63E price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c2QtoZTP" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current AirLock window seal price on AliExpress →</strong></a></p>
 
 ## Scenario: Kids room or small bedroom — window type and nap-time noise
 
@@ -82,46 +79,29 @@ The Coupang listing names the 21st Century window air conditioner, no outdoor un
 
 **AliExpress alternative:** Waterproof window seal for tilt or sloping windows (3–4 m, double tension rope) ($10.60)
 
-![Waterproof window seal for tilt or sloping windows (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S66322e960b054a269fff51b09f0f4c1en.jpg)
-
 This tilt/sloping window seal showed $10.60, 50% off a $21.21 list price, with 913 recent orders. It is not for installing a window AC body, but for sealing gaps in a tilt window that opens upward or connecting a portable AC exhaust hose to a tilt window. If the kids-room window tilts open, it helps you picture how the window will close and seal. Check window type and seal length (3 m or 4 m) before ordering.
 
 <p><a href="https://link.coupang.com/a/jDtkkpSBrM" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 21st Century CYPW-425R price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4dEzAu9" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current tilt window seal price on AliExpress →</strong></a></p>
 
 ## Scenario: 18.7 m² bedroom/living combo — heat-wave sleep and inverter 1st grade
 
 **Recommended pick: Carrier window air conditioner, 1st-grade inverter, 6 pyeong, JAWB-06 (₩509,000)**
 
-![Carrier window air conditioner, 1st-grade inverter, 6 pyeong, JAWB-06 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/P4InQz_1-3iu_7bNP9WKQ7SSLEvOK5l1G8Gfwzix9AaEVMBkcp7GTKVM3aG53lVJO5CZvwvBrgwYndelHwHMlwIFyhF5oczkKOBDYKpsiew8S4RtPig2GlNNBcA_HUk3uBFo0fuqy628QbQNO0_eIPQHOFzs5Bh4aNRMo2pkxucA1rKIItCmRgYutn95IAUUPtF1PgBlejtF22wGd5xZO7dLTCZh4V6sCDTrry8B95VL6cwUrfsgLDFIeKWIhXa3gP3XxQd-RZjd4FCdkLHATaz2Fd7wBy6SFF-qV1Rc_nwFQptHETeqEeEAK2797xdpS76fbT2YIVM2Xjfq_j2c5CGs1bYerIJMh3pSix6XYVn-1bTEaRAYqAM6XDOgmiANR_ICDEU5R6qqVpZSw2TdsGHbCTe_vAHzbxrK8qrYeHy6Smh1_pT4g5MdJYiAIEoedBfh3GnR0cKmDrsKIUBtF3Qpkfr2lSb5wG44Silv-TbhB7PnflE-DNpvrchpLKxos0H8TRrqEy0LE7x-cuNcbVp6bwy4Qir5sXXKrk3OLEP_ryou)
-
 The Coupang listing names the 2026 Carrier window air conditioner, 1st-grade (delivery install or self-install), inverter, 6 pyeong (18.7 m²), JAWB-06. At ₩509,000 with a free-shipping label. Based on the title's 6 pyeong (18.7 m²) coverage and 1st-grade inverter, it fits a mid-size studio or two-room home using the bedroom and living room together through heat-wave nights. An inverter adjusts compressor output to room temperature, cutting power use and temperature swings. As a single unit, though, the body sits large in the window, and self-install on a high floor or large window can be risky — choose the delivery-install option. Compare the frame width figure in the title (such as 85–140) with your actual window width.
 
 **AliExpress alternative:** Reinforced portable AC exhaust hose (universal, leak-resistant) ($4.38)
 
-![Reinforced portable AC exhaust hose (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5fb680ce67b74e7ab1fe01e55c54f97cE.jpg)
-
 This reinforced exhaust hose showed $4.38, 50% off an $8.76 list price, with 1,609 recent orders. A window AC has no exhaust hose, so this part is for when you consider a portable AC as the alternative in the same room. The title says universal, flexible, and leak-resistant, but match hose diameter (5.1 or 5.9 inch) and length to your AC outlet. If you settle on a window AC, you do not need it.
-
-<p><a href="https://link.coupang.com/a/jDtkkuwMHA" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Carrier JAWB-06 price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c2uIDMxx" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current reinforced exhaust hose price on AliExpress →</strong></a></p>
 
 ## Scenario: Room over 19 m² — delivery install and slim body
 
 **Recommended pick: Cuckoo 19.3 m² (5.86 pyeong) Inspure Premium slim window air conditioner, delivery install (₩560,000)**
 
-![Cuckoo 19.3 m² Inspure Premium slim window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/GHpLAnHTyoNVSHxtGEJrZoMzZrQH7l4zEJnl_8r8F1lozCJa3uIwzYfAJRtBa_Yr8waZCNBtapr39-h9phMFBzPLNCB6htRTwQL2TxK4DpccPsztqDfXA4k9hS3OlUhtHAWB0RCDTaZcs6v52JJysj7wwDc1agTAWqKf9PXKzbu-Cldcj3eLeRTWLJucJyp-qNbGIgAISzN3k4da6Tz9u56-pL9NrnxV4zvGS0_BqJ9kWR06-YyyBw_s4znkGxMyq5PaRmqkEDeA1z1Lik-Fd8T7RozDKF9kzQnIqNAxAWCNVgOqri5EV1SA-cavKv7Ldb7a1MuE68y8GPTU9kpME4qS0J73yYNCZ8cD2UL_7SFQc1Qrdq6dSshGUmmre8p2yUj5sxHaqJoX2iunMliVD78JikkIFjtSHBdCFhBnbs-wQP82mk5M4gbwUxwMg74nNJ4eQ9QiCVnqswsG_G2D8-eddfBBSuKIL6L0XlHBEQFeCMA8HRMoueTQeH8NvCxpEBENoQEPjh7lj19KUVupCw_0gA==)
-
 The Coupang listing names the Cuckoo 19.3 m² (5.86 pyeong) Inspure Premium slim window air conditioner, delivery install. At ₩560,000 with Rocket Delivery and free-shipping labels. The 19.3 m² coverage is the widest of the four here, fitting a studio with an open living room and kitchen or a larger bedroom. The slim body covers less of the window, and delivery installation means a technician handles removing and fixing the sash. Delivery schedules back up in peak season (May–August), so booking in the winter or spring off-season helps. Check drain hose position, window frame width, and whether the installation fee is included before ordering.
 
 **AliExpress alternative:** AC exhaust hose insulated cover (for 5–5.9 inch hoses) ($11.73)
 
-![AC exhaust hose insulated cover (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S0ad200ab6bd14a7e871351d967c368b38.jpg)
-
 This hose cover showed $11.73, 52% off a $24.43 list price, with 932 recent orders. The title lists an insulated cover for 5–5.9 inch exhaust hoses. It is a secondary part to reduce heat loss from a portable AC exhaust hose; a window AC has no exhaust hose and does not need it. If you are comparing window and portable and choose a portable, consider it together after checking hose diameter and cover length.
-
-<p><a href="https://link.coupang.com/a/jDtkkAN0mG" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cuckoo Inspure Premium price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4194nhT" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current hose insulated cover price on AliExpress →</strong></a></p>
 
 ## Installation prep worth doing in winter
 
@@ -133,7 +113,7 @@ This hose cover showed $11.73, 52% off a $24.43 list price, with 932 recent orde
 
 **Store and inspect:** If you already own a window AC, clean and dry the filter over winter and dry the indoor unit and frame gaps to prevent mould. Checking the filter and drain before the first run next summer reduces odours and lost performance.
 
-## Pre-purchase checklist
+## Five checks before signing for a window air conditioner
 
 1. **Compare room area with rated coverage.** Rated coverage should exceed the real room, and open living-kitchen layouts should step one capacity up.
 2. **Measure frame width and window type.** Check whether the kit fits your sliding, casement, or tilt window and how it handles the screen.
@@ -159,14 +139,7 @@ Off-season stock and installation schedules are easier and prices may dip. To av
 
 Under the same conditions, a window AC is often better. Heat exchange happens in one place at the window, so exhaust loss is low; a portable AC loses hot air through gaps around its exhaust hose and runs longer. Differences are large depending on inverter type and sealing.
 
-## Related guides
-
-- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — frame, power, and exhaust checks before installation.
-- [LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?](/en/blog/2026-window-ac-lg-lw1217ersm-review) — a single window AC model examined on specs and limits.
-- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — portable and window units compared on installation, area, and price.
-- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — BTU and electricity cost calculations.
-- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — Checked 20 December 2026: Homeplanet, Duplex, Shinil and Xiaomi fans plus AliExpress port…
-## Final Verdict
+## Bottom line: the window AC for each room size
 
 | Scenario | Recommended product | Review concern |
 | --- | --- | --- |
@@ -176,3 +149,11 @@ Under the same conditions, a window AC is often better. Heat exchange happens in
 | Room over 19 m² | Cuckoo Inspure Premium (₩560,000) | Check delivery-install schedule, fee, and drain conditions |
 
 Window ACs narrow down in the order **room area → frame width and window type → installation method**. For a small studio, the Quore CWA-63E; for a kids room, the 21st Century CYPW-425R; for an 18.7 m² bedroom/living combo, the Carrier JAWB-06; for a room over 19 m², the Cuckoo Inspure Premium. AliExpress window seals and exhaust hoses are not for the window AC body — they are for a portable alternative or frame-gap sealing, so use them accordingly. Prices are snapshots from 20 December 2026; recheck the final price and installation option on the listing page before checkout.
+
+**Further reading**
+
+- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist)
+- [LG LW1217ERSM Window AC Review: Does 12,000 BTU Really Cool a Hot Room?](/en/blog/2026-window-ac-lg-lw1217ersm-review)
+- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head)
+- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist)
+- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide)

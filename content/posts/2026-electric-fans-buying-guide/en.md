@@ -92,8 +92,6 @@ A circulator is less for blowing on your body and more for mixing air-conditione
 
 ### 3. Homeplanet Basic Tower Fan — ₩29,990
 
-![Homeplanet Basic Tower Fan (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/4HLPkVmvhyFJQdwd4EBwdejQCWFk-j_He5cbdQetH_dgEBoj5Zbg4MPPcci85LxAO2Q8ZF6xLkk0b9yIZfxdNWh_ctj2LlRYClD96_khr3Oc-8tzcq9PgJrGtltnZELNfLQAtQTpELbAadlLzm-29gYzvuxy3DJqX_pGN4BbNjoQl1H7Sti6iJNxls6Quk04wQjbcDy61DTviwMc97n4EAgWEOZcVe5Ih6OiHGnGhOpiXuEs-85zD3yw1JE5oa372oPHoJmpPYoyu6pfIe2Adhy48j6C4vf6oG4B4AzjepjxuJVXsEVp5_SujfrHZ-BAkk2cDz84XwFk6bVpo_zTKDdqAJzEpZ3KAC4Z5wMS3smRxuTGdtA7n574v8d4njYBP3CNP_X8WAIhoSnxSFOm5pAmWKHvseVOE2vuUHDW-SS33UPXlAH0eHLfroK0wYosc-_djRw6c_i6eVR2Fasz0HwVsaP3ZQztE4TosNuGYt7kQxj3q_SCQQvxIZMozGBqBapu07bZEEHal9M48ZHmZ7LO)
-
 The listing names Homeplanet basic tower fan. At ₩29,990 with Rocket Delivery, it is a vertical tower that takes little floor space — for studios and narrow living rooms.
 
 The title does not state height, speed levels, remote or timer, or noise (dB). Tower fans have small blades and often push less air than a stand fan at the same price, so they suit close-range use in narrow rooms. Check height, weight and assembly on the listing.
@@ -104,11 +102,7 @@ The title does not state height, speed levels, remote or timer, or noise (dB). T
 
 **Recommended scenario:** A studio or narrow bedroom where floor space matters.
 
-<p><a href="https://link.coupang.com/a/jDustYkupE" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homeplanet tower fan price on Coupang →</strong></a></p>
-
 ### 4. Shinil stand fan 30cm (12-inch) SIF-1214CPNK — ₩49,900
-
-![Shinil stand fan SIF-1214CPNK (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/HBvbeFMulkG3tCUsHC--d31ohSeudu0YXMr4SZ47qzVyt5ACWKMs3SrnVXw5eoatw9MZgCAQkVF-g7uY84poqLZ3giY9UdQjhh5yJGFIl-QLr0xEefkZLVDNFAdwiiqpvhslwvVjpXNV50tR8WIsn3RW8IvMytACAeP3VJ70mO3vb3TvXw73lnFp3Nc8-Qu_2fKr3KLJBFnP84Z2eU3aX-2vhZV_T9Wa4Y3GqF_91V-Wc-gQtEHEA2YPAmxN2LH-T5nsZ8Yyi30xiPom_C0NWUHOA54ZIGiZP9aGEW-wxeiX-EMSJzmtLQrEXtMhC43r17z638_jd-8ORyqj1DukzxgCi0M0Nk-oeIB8oyJcmRdzAYj36amkuhlDPvx9oaXQ0Tu69eFhkR81W0RMfPbnXxAYblY-Y3b5tqTK3ZzaNEpJdXCickRp-_CltAgVgH9aNG29KBzQDZGggCMozPQZ50syJvS1EuyHNrDL9xf50ZFikkZecIhfJvTbI1KZeXM_EmOt-7E3KTS-)
 
 The listing names Shinil stand fan 30cm (12-inch) and model SIF-1214CPNK. At ₩49,900 with Rocket Delivery, it is a brand stand fan with a blade diameter stated in the title.
 
@@ -120,11 +114,7 @@ Speeds, power draw, noise (dB), remote and timer are not in the title. A larger 
 
 **Recommended scenario:** You want brand warranty and a 12-inch blade under ₩50,000.
 
-<p><a href="https://link.coupang.com/a/jDust1t7D2" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shinil SIF-1214CPNK price on Coupang →</strong></a></p>
-
 ### 5. Xiaomi Mijia rechargeable standing cordless fan — ₩91,770
-
-![Xiaomi Mijia rechargeable standing cordless fan (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Ls1ZaVjQjohEHkAzLsmZSfuCbze9ef8X2IkNp77B_B9bzHq9V3cPE19gNKW9aBNO-PSUl2ljfFVe8K5I2FYK1Vwp9p8wZzV78EALrV5Q8w-ozk-JlgllVJAJnuSOgfCgGCETDsD15-IbZag68T4NL5eMSrpFqggSfvpHS5JR_Vm4c6L6ocUJBr2-kC4wb1zeL4v7CMKHRUgbvwcB7gFpTNFJJxi5-Www0h9I2Lv87yAl6xCwnc9ed0cenX63-18SXFoL2cFhTNPl1cVBqCGXybeJEKwzKlAecFlgegTBvcCwiylrwhaPNf-1i8gH-ofhF_V9nqNmMo69sjzRkLTi6x_RKvbl-dOedHlRSFiayD6q-EDXlGtgsqc2XQa33z8WzDikoalmnDrrRB3TWQrgQOuz2G9r6BRJWprwaueiuQrKCq1UluU40txNJbCXXNgLo81lYfJKiEcYwSnWheB8O9n2TpJ4FtPDmEIdPc78sGerYakmAltM2wjNQq1l22Y3z_WKBfG9gHh0ovoeZugBUXycZe3sV_MkgUq-OG0kQZan-R4q)
 
 The listing names Xiaomi Mijia and a rechargeable standing cordless fan. At ₩91,770 without a Rocket Delivery label, it is the priciest of the five, but runs on a battery with no power cable.
 
@@ -136,13 +126,9 @@ Cordless runtime depends on battery capacity and drops sharply at the highest sp
 
 **Recommended scenario:** A cordless fan for camping, balcony or blackout backup.
 
-<p><a href="https://link.coupang.com/a/jDust6EHts" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Xiaomi Mijia cordless fan price on Coupang →</strong></a></p>
-
 ## Four portable and camping fans on AliExpress (20 December 2026)
 
 ### 1. TOPK 4-inch USB mini fan — $5.04
-
-![TOPK 4-inch USB mini fan (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6d35988cb2af4cc090d51ee76d237d74X.jpg)
 
 The listing names TOPK, 4-inch USB mini fan, camping, three speeds, quiet and 360° adjustable stand. It showed 13,111 recent orders at $5.04 after 50% off the $10.08 list price. It is a small desk or camping-table fan.
 
@@ -154,11 +140,7 @@ At 4 inches it is a personal breeze rather than room cooling. Check on the listi
 
 **Recommended scenario:** A personal breeze on a desk or camping table.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4Sm4iSD" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current TOPK mini fan price on AliExpress →</strong></a></p>
-
 ### 2. Foldable handheld cordless fan (5 speeds, 1800mAh) — $3.12
-
-![Foldable handheld cordless fan (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfd39cb079384032b4c6d9a224888f5aL.jpg)
 
 The listing names a portable handheld mini fan, foldable neck fan, five speeds, USB rechargeable, stand, display screen and 1800mAh. It showed 29,919 recent orders at $3.12 after 65% off the $8.90 list price — the most orders of the four.
 
@@ -170,11 +152,7 @@ The listing names a portable handheld mini fan, foldable neck fan, five speeds, 
 
 **Recommended scenario:** A personal fan for outings, commuting or hikes.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2u0uhnX" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current foldable handheld fan price on AliExpress →</strong></a></p>
-
 ### 3. 12,000mAh camping circulator (remote, LED) — $18.21
-
-![12,000mAh camping circulator (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S55566ae80bf5472f8bf83f8a65a94a7cW.png)
 
 The listing names a 12,000mAh portable ceiling fan, outdoor camping fan, tent air circulator, rechargeable electric fan, remote control and LED light. It showed 9,789 recent orders at $18.21 after 52% off the $37.94 list price. It hangs from a tent ceiling or works as a stand fan.
 
@@ -186,11 +164,7 @@ The listing names a 12,000mAh portable ceiling fan, outdoor camping fan, tent ai
 
 **Recommended scenario:** Tent air circulation and lighting on a camping trip.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3bHVuyN" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 12,000mAh camping fan price on AliExpress →</strong></a></p>
-
 ### 4. 20,000mAh camping fan 6-in-1 — $19.77
-
-![20,000mAh camping fan 6-in-1 (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5955232b1f804a2baa2f8fe4eeef4b381.jpg)
 
 The listing names a 20,000mAh outdoor camping fan, 6-in-1, portable rechargeable wireless tent ceiling fan, LED light and camping air circulator. It showed 4,268 recent orders at $19.77 after 7% off the $21.46 list price. It carries 20,000mAh and a multi-function label.
 
@@ -201,8 +175,6 @@ Check on the listing what the six functions are (fan, light, power bank and so o
 **Limits:** The 6-in-1 functions, weight and noise need checking on the listing.
 
 **Recommended scenario:** Camping where you want long runtime plus light and power-bank functions.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3L0CRJP" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 20,000mAh camping fan price on AliExpress →</strong></a></p>
 
 ## Picking again by use case
 
@@ -216,7 +188,7 @@ Check on the listing what the six functions are (fan, light, power bank and so o
 
 **Cordless and portable:** Xiaomi Mijia cordless (₩91,770) — rechargeable standing for places without an outlet. For lighter carry, the AliExpress foldable handheld ($3.12) or 20,000mAh camping fan ($19.77).
 
-## Pre-purchase checklist
+## Five checks before you buy an electric fan
 
 1. **Check CFM and blade diameter.** Look on the listing if absent from the title; 12-inch class for a small room, a larger blade or a circulator for a living room.
 2. **Check noise (dB) and low-noise mode.** For sleep, look at dB figures and reviews; "noiseless" alone is not enough.
@@ -246,14 +218,7 @@ A fan makes blade and motor noise, so perfect silence is not possible. Even low-
 
 USB-rechargeable ones work, but battery certification, quality and service are compromises. For large batteries like 12,000mAh or 20,000mAh check charging time and weight, and confirm on the listing that remote and LED features are included. Choose listings with many orders and clear photos.
 
-## Related guides
-
-- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist) — the AC to pair with a fan.
-- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head) — running cost by AC type.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — indoor air circulation alongside a fan.
-- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide) — room-by-room AC and fan setups.
-- [Evaporative coolers from a ₩20,000 mini to commercial units: humidity and airflow first](/en/blog/2026-evaporative-coolers-buying-guide) — fans, coolers and portables compared.
-## Final Verdict
+## Bottom line: the fan that fits your room and airflow needs
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -264,3 +229,11 @@ USB-rechargeable ones work, but battery certification, quality and service are c
 | Xiaomi Mijia cordless (₩91,770) | You want a rechargeable stand fan where there is no outlet | You want a lower price or have not checked battery runtime |
 
 Choose a fan in the order **airflow and blade size, noise, power draw, then type**. For a low-₩20,000 stand basic, Homeplanet FTS35-25T (₩21,990); to mix AC air, Duplex DP-24BF (₩19,900); for a narrow-room tower, Homeplanet Basic Tower (₩29,990); for a brand stand, Shinil SIF-1214CPNK (₩49,900); cordless is the Xiaomi Mijia (₩91,770). Portable and camping fans are cheap to top up on AliExpress. Prices are snapshots from 20 December 2026, so confirm final price and specs on the listing before paying.
+
+**Further reading**
+
+- [Seven Checks Before Summer: Sizing, Window Fit, Exhaust, and Power for a Room AC](/en/blog/2026-summer-ac-buying-checklist)
+- [Portable vs Window AC in a Studio: Which Cools Better and Costs Less to Run?](/en/blog/2026-portable-vs-window-ac-head-to-head)
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide)
+- [Window AC by Room: Studio, Kids Room, and Sleep — What to Measure in Winter](/en/blog/2026-window-ac-room-scenario-guide)
+- [Evaporative coolers from a ₩20,000 mini to commercial units: humidity and airflow first](/en/blog/2026-evaporative-coolers-buying-guide)

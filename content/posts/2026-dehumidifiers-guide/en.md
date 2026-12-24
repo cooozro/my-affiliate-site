@@ -54,7 +54,7 @@ This guide compares five dehumidifiers sold on Coupang on 20 December 2026 (thre
 | Duplex 11L | ₩118,000 | Compressor 11L | Home dehumidifier | Studio or bedroom main unit |
 | Triaina 12L | ₩146,010 | Compressor 12L | Low-noise large capacity, auto dry | Living room, basement, larger rooms |
 
-Prices are Coupang listings from 20 December 2026 and vary by option and coupon. Phrases like "four-season use" are seller wording; each section explains the practical limits of the use environment.
+Prices are Coupang listings from 20 December 2026 and vary by option and seller promotion. Phrases like "four-season use" are seller wording; each section explains the practical limits of the use environment.
 
 ## Five dehumidifiers actually on sale on Coupang
 
@@ -64,7 +64,7 @@ Prices are Coupang listings from 20 December 2026 and vary by option and coupon.
 
 The Coupang listing names the latest Peltier-type, generous 1.8L capacity, mini dehumidifier DB-DH7. At ₩43,900 with a Rocket Delivery label, it is the cheapest of the five here. With a 1.8L tank, this Peltier mini fits moisture removal in a closet, beside a desk, or a small bathroom. Peltier extractors pull less moisture than compressors and lose much of their ability in cold spaces (around 10°C). Treat it as a small-space secondary rather than a main room unit, and check tank size and auto shutoff on the listing.
 
-**Strengths:** Lowest price in the ₩40,000 band and a small body that fits closets, under desks, and bathrooms. Simple Peltier structure, usually quieter than a compressor.
+**Strengths:** The cheapest in the ₩40,000 band and a small body that fits closets, under desks, and bathrooms. Simple Peltier structure, usually quieter than a compressor.
 
 **Limits:** Low extraction, too small for a large room, weaker in cold. The tank may need emptying often.
 
@@ -74,8 +74,6 @@ The Coupang listing names the latest Peltier-type, generous 1.8L capacity, mini 
 
 ### 2. LANGDOO dehumidifier 1.7L low-noise 30dB D1C (7-colour mood light) — ₩103,100
 
-![LANGDOO 1.7L low-noise 30dB mini dehumidifier D1C (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Oj4vs0N_9L_PWMmfOnF4qg7JLZJhkzyARTlu3GiO99dC9zfy7jh4N_I_79j-5yFoOxhjZQHdjfjSmmiCcd8bJk8KxKXb8a-ptAq_ZNK9OtT9zNRBziu5BCMEi_V5yI67MHzANVE-CgQH6hnYaVG59IF0RGbnPuNZx0bt1YQ9tJqcwEM2p8AUeIlZS6-kYzB5sb8tNedn3XH7cr4IFmwRNIY4YpNb75v2dU4-mJOjqOFm7p9vCVjI6cliMOMSRIBnt6oclpdx99K6ws6N0-LFq1MRxfUq4rWl8U7rmOKZODYFGxIIGDbjG0gI6SOyCRZxKy7zqJ3DndqFVypj2LL0kHvdkyo7kj7coMbSBJp6T20UL49_1xOnuAdwTmT2QmekpzpsObSFP18iJxGmfKrQzKqCjBOYqyBYUDhUTTDgwPFszjLpyG0b1saOmFRxXPVyuwsI3pS118KVnXUQNm6CWn_yOLVKorOOUIdcxX10dn10ZmxJVYE-qFMZ5qS8q041vwj_PPqUxPr6V23bbR1SJ9o-dbYY184xZ8ATTQ6sOw==)
-
 The Coupang listing names the LANGDOO dehumidifier 1.7L, low noise 30dB, home, studio/bathroom/closet/dressing room, auto power-off, 7-colour mood light mini dehumidifier, model D1C. At ₩103,100 with a Rocket Delivery label. The 30dB low-noise figure makes it a candidate for a bedroom or a home with a baby, and it lists automatic shutoff when the tank is full. The 1.7L tank is small, so in a humid bedroom you may need to empty it often, and as a Peltier mini it is not enough as a main unit for a large room. Check actual noise and hourly extraction on the listing.
 
 **Strengths:** 30dB low-noise claim, automatic shutoff, and mood light suit bedrooms, closets, and bathrooms.
@@ -84,11 +82,7 @@ The Coupang listing names the LANGDOO dehumidifier 1.7L, low noise 30dB, home, s
 
 **Recommended scenario:** Small-space bedroom, closet, or bathroom use where quiet matters more than tank convenience.
 
-<p><a href="https://link.coupang.com/a/jDtlhnrtHo" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LANGDOO D1C price on Coupang →</strong></a></p>
-
 ### 3. EXTEDRG dehumidifier 2.8L strong dehumidifying D9 (four-season) — ₩116,900
-
-![EXTEDRG 2.8L strong dehumidifying dehumidifier D9 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/BUliHM4EMsQz2-Y1BX4jJcPzQzzHeAiApGW-E2Ivf76b307qKmx3xpeK2ILeM0maPOJKjUGF-qjBRNFDhzdlFx1iSPBn49S5zJBJ5pWWB0R475nmhWF_5zz6s7z1IiDScWw4ofa_d2-X_wDw1gMHHe16_aqD-wctd_xx89vEl9AgQ92-A_s4d8XcKBRMr9voa_7RsK9xaN5mpfyLmCDECe3npMBMjdMXxk2EQD25uB7Knq5vqUWe7d_Kl4hIMf6Aub9Wav-gSdYFs49uW6s3GPOQxenpy9wz5UuPA1E4neU9w5cgXaOoPHBJhM8xURihyXIoBFtlGYIwUbvEspFgMFxKqcL7rl6i5ZsLkCOW7gthuzsTFaZaR2XZfD8o9ABSsM2RQSaU4wSlxO9KcrS4UFCWt1hHxAVAVP7pi7ODpS2TikPjGgmW4opxu9tZARBuzfeLEMnG89ZKX24t0ZCaOv1KzX9JghilBS77XYM18HF12GnFbqdZTvt7fCj6PxBUAVe7wihlt_SsQ1gg5s0OPXRXtGmWmYRQ)
 
 The Coupang listing names the EXTEDRG dehumidifier 2.8L, strong dehumidifying, home, low noise, studio/bedroom/bathroom/mini, four-season use, model D9. At ₩116,900 with a Rocket Delivery label. At 2.8L it has the largest tank among the minis here, cutting how often you empty it. Despite the "four-season" phrase, minis in this price band are mostly Peltier, so performance can drop in a cold space with heating off. Treat it as a bedroom or studio secondary, or for bathrooms and dressing rooms; for a whole living room or basement, compare an 11–12L compressor model.
 
@@ -97,8 +91,6 @@ The Coupang listing names the EXTEDRG dehumidifier 2.8L, strong dehumidifying, h
 **Limits:** Mid-₩100,000 price is high among minis, and extraction is short for large spaces. Check low-temperature performance on the listing.
 
 **Recommended scenario:** Studio, bedroom, or bathroom buyers wanting a larger mini tank and partial rather than whole-room dehumidifying.
-
-<p><a href="https://link.coupang.com/a/jDtlhsmvcq" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current EXTEDRG D9 price on Coupang →</strong></a></p>
 
 ### 4. Duplex dehumidifier 11L — ₩118,000
 
@@ -116,8 +108,6 @@ The Coupang listing names the Duplex dehumidifier 11L — a compressor unit. At 
 
 ### 5. Triaina home dehumidifier 12L (low noise, large capacity, auto dry) — ₩146,010
 
-![Triaina home dehumidifier 12L low noise large capacity auto dry (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/DfF_ohOB_qyRWgGoDZBztVpBTX0kwVZzmFfu6opubNhEfATzs_Ke-jFietU-P3Bh45ghhHLig3uC3tEPJMLAlMTEKyakmj1Fs51poXUm34cc4gbjPSQp3GdjboAteqNUF5O5jq7OOeXuOlzzQ6n8ntCL3DckUxM6rt9ziyAaGd-EPstckfCMh8ZPPRs8D63u-HNscDuBgcZZyz0xhFTH4l4MDH8G8LCLzCGUXlFql7ap2Z4oHf7QQ1Hh-IeuyKMKWntcx1PkTMCZjlzudrAXNTn3NMXqd9giha1ZW6ilGku1n_Ik9tCq4_ojVUPNJpq3DxKnJiQlvm68R7hEQWXd02rqQz04exomHmFPsMw1V6iekrCLjpqa_uoUbt8jEVy4KJWu-dzwHhlH_2lITUbg0nFMBtlo25tFWArQhyM1EIpBKGonPQ_ig2AHDFbHEqv96UlQ0mchpMXWCYqmwMWzjcliSjPDlw1LhENV4cSsuP09Bwis5cQvQm8LvVL9ppJNQuerdxQ0U2JyTjl2p9pe1r0g5eLMi4sJSZDe7Qq7dqJKGQ==)
-
 The Coupang listing names the Triaina home dehumidifier 12L, low noise, large capacity, auto dry — a compressor unit. At ₩146,010 with a Rocket Delivery label. With 12L capacity and auto dry, it suits buyers who want slightly more than the Duplex 11L and auto-dry. It has headroom for living rooms, basements, and larger rooms, and can help dry laundry. The title gives no noise (dB), tank size, or continuous drain support, so check the detail page, and remember compressor performance drops in a cold balcony or basement.
 
 **Strengths:** 12L capacity and auto dry in the ₩140,000 band, covering living rooms, basements, and laundry drying.
@@ -126,38 +116,23 @@ The Coupang listing names the Triaina home dehumidifier 12L, low noise, large ca
 
 **Recommended scenario:** Households managing a living room, basement, or large room with auto-dry.
 
-<p><a href="https://link.coupang.com/a/jDtlhCcCsK" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Triaina 12L dehumidifier price on Coupang →</strong></a></p>
-
 ## Four portable dehumidifiers on AliExpress (20 December 2026)
 
 ### 1. Portable mute dehumidifier (home, bedroom, office, kitchen) — $26.23
-
-![Portable mute dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfa6096cc2dc47df805178cc2ce33c03Y.png)
 
 This portable dehumidifier showed $26.23, 6% off a $28.03 list price, with 1,426 recent orders. The title lists home, bedroom, office, kitchen, portable, mute, dehumidifier, dryer, and deodorizer. A small unit for closets, bathrooms, and desk sides, similar in position to Coupang minis. Check Korean 220V power and plug type, actual tank capacity, and domestic A/S on the listing.
 
 ### 2. 1000ml portable dehumidifier (home, office, RV) — $24.11
 
-![1000ml portable dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
-
 This 1000ml portable dehumidifier showed $24.11, 67% off a $73.08 list price, with 1,226 recent orders. The title lists home, office, and RV use, removing damp and mould, and energy efficiency. A 1L-class small tank suits closets, campers, and small-room backup. The discount looks large, but list prices are seller-set; check real capacity, power draw, and electrical specs.
 
 ### 3. TINSOL 1300ml smart negative-ion dehumidifier (timer, air dryer) — $23.49
-
-![TINSOL 1300ml smart negative-ion dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S1db90e88bb044d36935641a93321fb9fZ.jpg)
 
 This 1300ml dehumidifier showed $23.49, 53% off a $49.99 list price, with 166 recent orders. The title lists smart negative ion, moisture and mould removal, energy-saving timer, and air drying. A mini with a 1.3L tank and timer for bedroom or closet backup. Treat "negative ion" as an extra feature separate from dehumidifying performance, and check extraction, noise, and electrical specs on the listing.
 
 ### 4. Xiaomi Mijia smart home dehumidifier 13L (low noise, 3L tank, app control) — $153.58
 
-![Xiaomi Mijia smart home dehumidifier 13L (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sd5ca99bf22e44580b0306876d142edffu.jpg)
-
 This 13L-class dehumidifier showed $153.58 at the same price as its list, with 264 recent orders. The title lists low noise, 3L tank, app control, and smart home dehumidifier. It is an overseas option if you want a 13L compressor with app control, but check Korean power and plug type, Korean app/manual support, and domestic A/S. Compare with Coupang's Korean-brand 11–12L models (₩110,000–140,000) and weigh shipping and warranty before deciding.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Lo70Y5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current portable dehumidifier price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3c8UMQv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 1000ml dehumidifier price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3CLqNgv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current TINSOL dehumidifier price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c2y3QP3J" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Mijia 13L dehumidifier price on AliExpress →</strong></a></p>
 
 ## Daily electricity and use environment
 
@@ -165,7 +140,7 @@ Dehumidifier electricity is rated power (W) times daily hours. For example, a 20
 
 **Winter tips:** When drying laundry indoors, place the dehumidifier near the laundry with the door closed. In a room with window condensation, run the dehumidifier without letting the heating temperature drop sharply. Cold balconies and basements reduce even compressor performance, so check the operating temperature range on the listing before use.
 
-## Pre-purchase checklist
+## Five checks before you buy a dehumidifier
 
 1. **Set the purpose.** Closets, bathrooms, and desk sides: 1–3L mini. Bedrooms, living rooms, basements: 11–12L compressor.
 2. **Check tank and drain.** Small tanks need frequent emptying; check continuous drain hose support.
@@ -195,14 +170,7 @@ Choose a model that supports a continuous drain hose, letting water run to a dra
 
 Check Korean power (220V/60Hz), plug type, Korean manual and app support, and domestic A/S. Portable minis are fine as secondary units, but for a main dehumidifier a Korean-brand Coupang model with local service is safer.
 
-## Related guides
-
-- [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review) — capacity, noise, and daily electricity for a large dehumidifier.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — air purifiers to manage winter indoor air alongside humidity.
-- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — laundry and indoor-drying context that pairs with a dehumidifier.
-- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
-- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — three compact purifiers compared.
-## Final Verdict
+## Bottom line: which dehumidifier fits your space and season
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -213,3 +181,11 @@ Check Korean power (220V/60Hz), plug type, Korean manual and app support, and do
 | Triaina 12L (₩146,010) | Want 12L capacity and auto dry for a living room, basement, or large room | Budget is under ₩120,000, or listing noise and drain were not checked |
 
 Dehumidifiers narrow down in the order **where you will use it → type (Peltier or compressor) → tank and drain → noise**. For closets, bathrooms, and desk sides, the ₩40,000 DB-DH7; for a quiet bedroom mini, the LANGDOO D1C; for a larger mini tank, the EXTEDRG D9; for a whole bedroom or studio, the Duplex 11L; for a living room or basement, the Triaina 12L. Weigh power, warranty, and shipping before buying AliExpress models — treat them as secondary. Prices are snapshots from 20 December 2026; recheck the final price and option on the listing page before checkout.
+
+**Further reading**
+
+- [Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models](/en/blog/2026-dehumidifiers-midea-mad50c1-review)
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide)
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide)
+- [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide)
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head)

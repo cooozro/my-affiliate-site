@@ -52,13 +52,11 @@ imageSearchKeywords:
 | 삼성전자 블루스카이 3100 | 199,000원 | 33.1㎡ | 20만 원대 | 원룸·거실(33㎡ 안팎) |
 | LG전자 퓨리케어 360 Hit | 244,960원 | 50㎡ | 25만 원 안팎 | 넓은 거실·원룸 전체(50㎡) |
 
-표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·쿠폰·배송 형태에 따라 달라집니다. 판매 제목에 적용 면적이 적히지 않은 모델은 각 제품 구간에서 확인 방법을 안내했습니다.
+표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·판매처 프로모션·배송 형태에 따라 달라집니다. 판매 제목에 적용 면적이 적히지 않은 모델은 각 제품 구간에서 확인 방법을 안내했습니다.
 
 ## 쿠팡에서 실제로 판매 중인 공기청정기 5종
 
 ### 1. 오아 퓨어 공기청정기 OA-AP005 (화이트) — 34,800원
-
-![오아 퓨어 공기청정기 OA-AP005 화이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/ROoFH5phEE5EI5ahRN-0zYyXMrWKUgTBznIJChnhNdk9BxdIJuRr2BUnYx7bmUeGoywht4VMhXWRt5OlSOxzltmCKBoPmN9o_NNQTip9_Y_SH6TpK1P5tlaSAK_sdzZsDw9leaN-HJU3KWaRWf9n4INtM3bvBNgla4wF6viutkvfCMP9xYo08STdlWK4NPO2COFAufEZQ5ac6uXBzYEZLYqfQtEgwGDwdxmiw9qdMlGkbLEQrQFN_Jxe4sYoZvSKvGtJPQrpu81TU0ejAdoBb5w-JGu8jsp5en2keN5LPu9kDjEnZAiKjU9-4iGSLsciDuz39VM_EWytjHTjFBbZ04enJsGw3-rwoLsJ_kSOghVJV_sdKRSY5Pj1aiScTucJsgVspmuapXQzhjsQm_Iu4TFwzTyzrZNyEUbEnIUyxKNwXf4gq3PpWNo2jB8evCN_W45zLMaAejp-4IsABt7um7N9NJp0EMGcpyyk17gPZNJ5941BCwmPvVtHkkfJJxhR6EaF_y3Dqmg5dB6RnngrfqRGc271)
 
 쿠팡 판매 제목에 오아 퓨어 공기청정기, 모델명 OA-AP005, 화이트라고 적힌 소형 모델입니다. 34,800원으로 로켓배송 표시가 있으며, 이 글의 다섯 모델 중 가장 저렴합니다. 책상 옆이나 작은 방의 보조 청정기, 원룸 주방 근처의 냄새 관리용으로 부담이 적습니다. 다만 판매 제목에 적용 면적과 필터 등급이 적혀 있지 않으므로 상세 페이지에서 확인해야 하고, 본체가 작으면 강한 풍량·넓은 면적에는 한계가 있습니다. 필터 교체 주기와 전용 필터 가격을 먼저 확인해 3년 비용을 계산해 보세요.
 
@@ -68,11 +66,7 @@ imageSearchKeywords:
 
 **추천 시나리오:** 책상 옆·작은방·주방 근처의 보조 공기청정기를 3만 원대에 두고 싶은 1인 가구.
 
-<p><a href="https://link.coupang.com/a/jDtkXBLx2O" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 오아 퓨어 OA-AP005 현재 가격 보기 →</strong></a></p>
-
 ### 2. 슈어홈 4세대 가정용 공기청정기 소형 (화이트) — 126,800원
-
-![슈어홈 4세대 가정용 공기청정기 소형 화이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/z-bUUs7o0puOTXlizwaRzKuchPJiPQf8DkrmNhrZJ1SyseRo7QUilHbUJqrVJocGznNBhXRYWXA_N8fqCKY6RfBmF-2N-ylZUCKQhb0ekJNOVlpAfwa1hux0YmwiCah5KZ8Y0nrjubt7lqRpqpebmso5BHnDHYLsk4mdDijVAlJP6llQwGac9J3tFz-lNhr13XZ7BYQzsCs9ggvVafXmAUFcH6tqEooXj_kfm7alagDHXISupfjDP8jyAD-VPv3RayWocQlN7gWHTGlgWE9JfM0pVlkRAwASgEOWuv5ZSdDzn2JQBYOkkb4qqkfqr0DMJGXnusyhaCXKH3VqVjjPeBxYyyBLETIwmXkRecEaepjHP8zUWHK9hyw56mOxhdGY9W3c8LmISbTKR-AgvzQc9z2zhYyY_pYlm97qwL5OS1gWs6PbyfLPhlv7kbzOg_gMRFFoW7FHUiiR6qAwd-Df0FHJ9mYxHF8YL_BOW6kGiQ5nInwRI28HtXiy_l3yizZMUf6YPtdLqTS-PMEjmkKG4zuY8ZuVJ8U=)
 
 쿠팡 판매 제목에 슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기라고 적힌 모델입니다. 126,800원으로 로켓배송 표시가 있습니다. 소형 공기청정기로 침실·원룸에 두기 좋은 크기이며, 10만 원대 중반의 가격에 4세대 제품을 내세웁니다. 다만 판매 제목에 적용 면적(㎡)과 CADR, 필터 등급이 적혀 있지 않아 상세 페이지 확인이 필수이고, "4세대"라는 표현만으로 성능을 단정하기는 어렵습니다. 판매 페이지의 적용 면적, 전용 필터 가격, 수면 모드 소음을 확인한 뒤 33.1㎡급 삼성 블루스카이 3100(199,000원)과 비교해 보세요.
 
@@ -81,8 +75,6 @@ imageSearchKeywords:
 **한계:** 적용 면적·CADR·필터 등급이 제목에 없어 스펙 확인이 필요하고, 넓은 방이면 상위 모델이 맞습니다.
 
 **추천 시나리오:** 침실·원룸에서 10만 원대 중반 소형 공기청정기를 찾고, 스펙을 상세 페이지에서 확인할 수 있는 사람.
-
-<p><a href="https://link.coupang.com/a/jDtkXIkmPY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 슈어홈 4세대 소형 현재 가격 보기 →</strong></a></p>
 
 ### 3. 위닉스 타워 엣지 컴팩트 공기청정기 19.8㎡ — 116,100원
 
@@ -114,8 +106,6 @@ imageSearchKeywords:
 
 ### 5. LG전자 퓨리케어 360 공기청정기 Hit 50㎡ — 244,960원
 
-![LG전자 퓨리케어 360 공기청정기 Hit 50㎡ (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Molh8VPLsXTVGqftMua-GiyUxmK0I-n-AVF-5ZaQtHMNK7DAi0QKFl5gCVHmL1cOXoe61-op6fGwALc5feX7HJTiFrqAkOaSyBWGpbX3uGyfHWDHSRmEXw65GMij-Emp-0Njy49RIRyopkQAYWGr71h8O-RMFgMz88ElBAvHTKJs9lsknoLUSYm70r-WcIgd_SUI46Bnhs0iJ8J6MIP0z2IzuWDv-ObV3fbbVfAaagqtUnMNl--usoEYtK_8FGGkMu8bBKAhQxvH2UYw-EvxKDUEd6bjg_af8lobNmLn8C-F8xLIhAUzjaFj2dqFvlNGb-SCClXhPVyTSkKiEdVJxovHCTRm4Lw6GTqQobNBHJW_JHttX2wrY0Jd1te_-MT5-5l1KvyoMgY9LbCEEdNsVgFsjrUqU-AxClqRt0d3EpbbwYBIYqKQz_281zlLP8QhfbFmRcWnkR1qDWHp_oulvUG2EPWQX9irBF4tlgD-5oLymQDsf2Lp_YTLF5J6BWeEx_Vz-54zGdS8uMjD8JWkrG9NiplF)
-
 쿠팡 판매 제목에 LG전자 퓨리케어 360 공기청정기 Hit 50㎡라고 적힌 모델입니다. 244,960원으로 로켓배송 표시가 있습니다. 50㎡ 적용 면적은 이 글의 다섯 모델 중 가장 넓어, 거실과 주방이 이어진 원룸이나 넓은 거실을 한 대로 커버하기에 맞습니다. 360도 전방향 청정을 내세우는 퓨리케어 라인답게 방 가운데나 벽면에 두고 사방으로 공기를 순환시키는 구조입니다. 다만 25만 원 가까운 가격과 360도 구조의 필터 구성(복수 필터 교체비)을 확인해야 하고, 50㎡도 표준 조건 기준이므로 천장이 높거나 복층 구조라면 한계가 있습니다.
 
 **강점:** 50㎡ 적용 면적으로 다섯 모델 중 가장 넓은 면적을 커버하고, LG전자 서비스·퓨리케어 브랜드를 25만 원 안팎에 챙길 수 있습니다.
@@ -124,38 +114,23 @@ imageSearchKeywords:
 
 **추천 시나리오:** 넓은 거실이나 거실·주방이 열린 원룸을 공기청정기 한 대로 커버하고, 브랜드 서비스를 원하는 사람.
 
-<p><a href="https://link.coupang.com/a/jDtkXXZ6tM" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 퓨리케어 360 Hit 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 미니 공기청정기·필터 4종 (2026년 12월 20일 조회)
 
 ### 1. 스마트 공기청정기 (음이온, H12 HEPA 필터, 데스크톱형) — $10.14
-
-![스마트 공기청정기 음이온 H12 HEPA 데스크톱형 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S29301e3050f049b387225aa6f8087595L.jpg)
 
 표시 정가 $29.25에서 65% 할인된 $10.14, 최근 주문 수 715건으로 조회된 데스크톱형 공기청정기입니다. 판매 제목에 음이온 발생, H12 HEPA 필터, 스마트 데스크톱형이라고 적혀 있습니다. 책상 위나 작은 방 구석에 두는 보조 청정기로, 본체 가격은 저렴하지만 적용 면적과 풍량이 작으므로 방 전체의 메인 청정기로는 부족합니다. 한국 플러그·전원 규격과 필터 교체 가능 여부를 판매 페이지에서 확인하세요.
 
 ### 2. 공기청정기 (연기·냄새 제거, 음이온, 아로마테라피, HEPA) — $27.35
 
-![공기청정기 연기 냄새 제거 음이온 HEPA (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa9a092c1c84c4946816b36bfdcf656cdI.jpg)
-
 표시 정가 $54.70에서 50% 할인된 $27.35, 최근 주문 수 511건으로 조회된 공기청정기입니다. 판매 제목에 연기·냄새 제거, 음이온, 아로마테라피, HEPA 필터, 가정용이라고 적혀 있습니다. 담배 연기나 요리 냄새가 신경 쓰이는 작은 공간의 보조용으로 쓸 만하지만, 아로마테라피 기능은 향이 나는 오일을 따로 넣는 방식으로 보이므로 냄새 제거와 향은 구분해서 생각하는 것이 좋습니다. 전원 규격과 필터 재고를 확인하세요.
 
 ### 3. HTMCK 인텔리전트 데스크톱 공기청정기 (음이온, HEPA 필터) — $7.25
-
-![HTMCK 인텔리전트 데스크톱 공기청정기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S997d8a3cb6ed41b89daad6f9a4b59c7e7.png)
 
 표시 정가 $14.49에서 50% 할인된 $7.25, 최근 주문 수 444건으로 조회된 데스크톱 공기청정기입니다. 판매 제목에 음이온, 고급 HEPA 필터, 가정·사무실·침실용이라고 적혀 있습니다. 1만 원 안팎의 초저가 미니 청정기로, 책상 위 작은 면적의 먼지·냄새를 줄이는 보조 용도에 맞습니다. 본체가 USB 전원인지 220V 플러그인지, 필터를 따로 구할 수 있는지 확인하세요.
 
 ### 4. 샤오미 스마트 공기청정기 4 컴팩트 전용 필터 (PM2.5, 활성탄 포함) — $13.89
 
-![샤오미 공기청정기 4 컴팩트 전용 필터 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S08e76edfe1b2463e90a6b88c0f510dd8i.jpg)
-
 표시 정가 $27.78에서 50% 할인된 $13.89, 최근 주문 수 813건으로 조회된 샤오미 공기청정기 4 컴팩트용 교체 필터입니다. 판매 제목에 PM2.5, 활성탄 필터 포함이라고 적혀 있습니다. 이미 샤오미 공기청정기 4 컴팩트를 쓰고 있다면 필터 교체비를 낮추는 용도로 쓸 수 있지만, 이 글의 쿠팡 공기청정기(오아·슈어홈·위닉스·삼성·LG)와는 호환되지 않습니다. 정품 필터와 비교해 여과 효율·냄새 제거 차이가 있을 수 있으니 내 모델명을 확인한 뒤 주문하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3oJE9qV" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 H12 HEPA 데스크톱 청정기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3U0YwEv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HEPA 공기청정기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4Pl9IIt" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HTMCK 데스크톱 청정기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4UwqsnL" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 샤오미 4 컴팩트 필터 현재 가격 보기 →</strong></a></p>
 
 ## 방 크기와 예산별 선택
 
@@ -199,14 +174,7 @@ CADR은 공기청정기가 분당 깨끗한 공기를 얼마나 내보내는지 
 
 1만–3만 원대 미니 청정기는 적용 면적과 풍량이 작아 방 전체의 메인 청정기로는 부족합니다. 책상 위·작은 공간 보조용으로 보고, 침실·거실 메인은 적용 면적이 표시된 쿠팡의 국내 브랜드 모델을 권합니다.
 
-## 관련 가이드
-
-- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 소형 공기청정기 3종을 CADR·필터·소음으로 맞대결했습니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 건조한 겨울 실내 습도와 결로를 관리하는 제습기 비교입니다.
-- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
-- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 공기청정기와 함께 쓰는 가습기 유형을 설명합니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 공기청정기를 어떤 순서로 들일지 정리했습니다.
-## 최종 평가
+## 결론: 방 면적과 예산으로 고른 공기청정기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -217,3 +185,11 @@ CADR은 공기청정기가 분당 깨끗한 공기를 얼마나 내보내는지 
 | LG 퓨리케어 360 Hit (244,960원) | 50㎡ 넓은 거실·열린 원룸을 한 대로 커버하고 싶다 | 예산이 20만 원 이하이거나 복층·고천장 구조다 |
 
 공기청정기는 **방 면적 → 필터비 → 수면 소음** 순으로 고르면 실패가 적습니다. 작은방 보조는 오아 퓨어, 20㎡ 안팎 침실은 위닉스 타워 엣지 컴팩트, 33㎡ 안팎은 삼성 블루스카이 3100, 50㎡ 넓은 거실은 LG 퓨리케어 360 Hit가 각각 무리 없는 선택입니다. 알리익스프레스 미니 청정기는 보조로만 보고, 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 옵션을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head)
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide)
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide)
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)

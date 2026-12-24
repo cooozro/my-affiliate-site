@@ -77,7 +77,7 @@ This article sets out the MAD50C1ZWS public specs and limits, then compares it w
 - **Size and weight:** about 40cm wide, 62cm tall, 29cm deep, roughly 15–21kg — bulky for a studio or small room.
 - **Rare on Korean listings.** On Coupang in December 2026, searches return Korean 20L models rather than this unit.
 
-## Who should buy, who should skip
+## Is the Midea MAD50C1ZWS right for your home?
 
 **Who should buy:**
 - Someone buying for a US (or other 110V) basement or large living room.
@@ -93,8 +93,6 @@ This article sets out the MAD50C1ZWS public specs and limits, then compares it w
 
 ### 1. Winix Bbosong inverter dehumidifier 20L — ₩371,400
 
-![Winix Bbosong inverter dehumidifier 20L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/qgOgoAb_haufzCNoqqhhmnudGCv4PJYR0QIb5ZfsZBsk5bwrRd9PRalvWFCgAjeT_ASjApwfORbVOfqv8AuBFycnQqUcD4t5B3voQatrbphagHPavo2Xl2lYLIo_OA0OPUP1_SUT83HtPP7gtjsHeMCRUT3rR6mNW834WI2JE9vQsDKQBN9KRz-bYhxR00d9YHGxIPiI6XeK2p-SoMTR53dQRI-HStK3YVQRvGuViBhq2ISoijZ7m7Gg69OrCU7R6v6TF4mOeP71hOeIdmK0h2x7p4vi2LhG1Uv-Nf103YAVW8qhTB7pICDDaB7D_96w9-2DzgVNIesu08aRrtPq0nKAyXsLzUoSBHYRq43n4bi8Rr89CE_xoIiq_dz6DspPIPVjjcjEEk9ON49i2HaXxuVqnjRONL-LwHGkr0SxuYETDQNyYHAd5ZqjbKSvT7DRdZtOE9wwiYJqP5o_7TTYR7JO57R21Ossx0yq1NgAHSzuHtTo2OKRL92lYJEJqrgEVGQvvyy767LmaC4ffVz1pdXQ)
-
 The listing reads **Winix Bbosong, inverter dehumidifier, 20L**. The price checked on 20 December 2026 is ₩371,400 with Rocket Delivery.
 
 **Strengths:** a Korean-brand Winix 20L inverter unit with Korean service and 220V power as standard.
@@ -103,11 +101,7 @@ The listing reads **Winix Bbosong, inverter dehumidifier, 20L**. The price check
 
 **Best scenario:** a Korean household wanting an official 20L unit for monsoon and winter laundry drying.
 
-<p><a href="https://link.coupang.com/a/jDzaoxYviC" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Winix Bbosong inverter 20L on Coupang →</strong></a></p>
-
 ### 2. LG Whisen Objet Collection dehumidifier 20L — ₩488,000
-
-![LG Whisen Objet Collection dehumidifier 20L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/NZGhBRNf7_nqTRz6NWo-X3RbT8L8UHWu-eV0rj4qd0MIVLyP80yyQ_tTPuK0hzjoDs-YfC9wCwoGpyESjSmNTvzTGVpXPXJ1cL4CyJN31N_Ua8uvg_D6qEVCWcIxxGjHCemSehF67Tz5W0PtP24g7lxkADRTrgXEzI1Ay9Cf14jIL9bEeoAextuAPxFQWk81XJSealQL8fKYuhXE6l9W5aDK8zxFW6lzvfQD5KBkNGBt-ZmHv83HvISwMbClkLf4s6nKmp8B70A7mDcf8y4vi4_uBoQgbNB486KwNIMOgP-AHKoD2sMM_gJ8iEODgt1xTrfaG5UyWnrG1ijNSWP_gvwVCMtxwce9gP-HK7PaaK7QcK1qV5uqP8ZuQGippxhMhkn3YNaeIFDu9K81ES0OBxtXitJ_LY0GZMlfoIOwO5hg2LfSRQelA-PuWpZOV3-34zrYaFGGPrmhXWYvNZvb-uabH8hQRUrTPIZrG3swM06T6KE4fCvPs6Z2dDwsJQwPmLiUIChoGch4ErBeS_t-Osro)
 
 The listing reads **LG, Whisen Objet Collection, dehumidifier, 20L**. The price checked on 20 December 2026 is ₩488,000 with Rocket Delivery.
 
@@ -117,15 +111,13 @@ The listing reads **LG, Whisen Objet Collection, dehumidifier, 20L**. The price 
 
 **Best scenario:** a buyer who values brand service and design around a ₩500,000 budget.
 
-<p><a href="https://link.coupang.com/a/jDzaoCEJl7" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the LG Whisen 20L on Coupang →</strong></a></p>
-
 ### 3. Lotte Aluminium dehumidifier 20L — ₩183,200
 
 ![Lotte Aluminium dehumidifier 20L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/uTCqvwu0vrZJQqgouQ6FkF26eTdGSt-HvX6TXL_0Hu_vKet1cbyZXUsunW7qUN40RujTtyHRTPNqdqsH6UUiFdMSguCji5OgxJM25XQaS9fosM3icZNaTG2_DB20N28YRZz4QdJaI8AYkVoRXtk-R2imvlcGLWzvl94j48NQ7NV596cJJsbYILC90jcdjDUV8ZLJ5bu5-c8s33M3gT3DOwqnHzYLs4pXmLvhUYUGmpf1L7qaQFBQZIHizB27DkgCWQqGat_m1yRQZhxycOOdA-_0vmBHpaJKoGbmtKcFpCwUWy5BxlktBR9C_xlpdwSv4qlcYnQQb2HyYyGtEalZ8QD5PMa6s4ZFFK_N9Ip5Ik6FT86GieHpAjcoDBKSr2LTJ1wKFGr76F4sDPgbMTh9Xc9DoOEpoo9ZCerAqwKQTmQQ5QolAtUkDsoQCZNIbcRkrDpfq8khPhpqOBzz3WO4aX8Xn5tW_3tVop-k__PTlSr-XUIaL8zuYpB3NUXxMHRW_N4Y-3wvtqLd-JtioJMSzsVA)
 
 The listing reads **Lotte Aluminium, dehumidifier, 20L**. The price checked on 20 December 2026 is ₩183,200 with Rocket Delivery.
 
-**Strengths:** the lowest price among 20L units (₩183,200) for starting large-capacity dehumidifying.
+**Strengths:** the cheapest among 20L units (₩183,200) for starting large-capacity dehumidifying.
 
 **Limits:** check noise, power draw, inverter or not and tank size on the listing.
 
@@ -135,8 +127,6 @@ The listing reads **Lotte Aluminium, dehumidifier, 20L**. The price checked on 2
 
 ### 4. Carries home dehumidifier 20L Grade 1 CDHC-200AOLLOXH — ₩326,320
 
-![Carries home dehumidifier 20L Grade 1 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/vKVHS7k7n_SBR5qKvKER2blqVl2U5gZlUgrLqnECiHovpJjjMEJYbJz4BCtB-tBkqd0z1L7v2JS8udEpskx_e2estR8yBaoHx2wbMy35an3tVeWQy7Z9xaXsZ7dLXUKiP8cVt9gEEL9O46lGWdojFnVJ-rsmorevsEaQAw7KcsMiXzcfqS3sIy0fPaak-03mgPuK33gB3jEThzlnTH24GPpD-I3mI9_jjF-LMKNMem55r-6o-f5fmuL8_bLL1Dor2Kc-TFofC7W4N_lBUuqaT2g_sWr26p3GFCBzU4w9QWqgXhcGF0sG9ouxUexfNjWj1vTzd-XkaVxNM8awNdTVwa7D_NLAKP-okwsdBwkqFCLU2-oLJVQC0rPLIqxh1x53CXMHnFUuS3_hL-ZtQmogCQDiYGoJfchkgyKuTqlQOEdyJgJIvyXSSUulfM48n1zX0kCraG_m80Sq9Xx5IhM6AGiAr8OUunJhphR5Wee-7vZAfX5tSgeB5ndcb7xfAIHNwDX2CRasfjdUXoAoA5wqLs6jcKMK3sCksA==)
-
 The listing reads **Carries, home dehumidifier, 20L, Grade 1, CDHC-200AOLLOXH**. The price checked on 20 December 2026 is ₩326,320.
 
 **Strengths:** a 20L Carries model with a Grade 1 efficiency label, easy to compare on power cost.
@@ -144,8 +134,6 @@ The listing reads **Carries, home dehumidifier, 20L, Grade 1, CDHC-200AOLLOXH**.
 **Limits:** no Rocket Delivery badge, so check shipping time; power draw, noise and tank need checking on the listing.
 
 **Best scenario:** a Korean-brand 20L unit with a Grade 1 efficiency marker.
-
-<p><a href="https://link.coupang.com/a/jDzaoOreQm" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Carries 20L Grade 1 on Coupang →</strong></a></p>
 
 ### 5. Han Kyung Hee 20L dehumidifier HE-D720W — ₩220,700
 
@@ -167,8 +155,6 @@ AliExpress has mostly **1–2L portable mini dehumidifiers** rather than large c
 
 ### 1. Air Dehumidifier Portable Mute (home, bedroom, kitchen, EU/US plug) — $175.06
 
-![Air Dehumidifier Portable Mute (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfa6096cc2dc47df805178cc2ce33c03Y.png)
-
 The listing reads **Air Dehumidifier Portable Mute Moisture Absorbers Machine Air Dryer For Home Bedroom Office Kitchen Deodorizer Dryer EU/US plug**. It was 6% off the $187.14 list at $175.06, with 1,426 recent orders and a 93.1% rating.
 
 **Strengths:** a portable low-noise dehumidifier with 1,426 orders and plug options.
@@ -177,11 +163,7 @@ The listing reads **Air Dehumidifier Portable Mute Moisture Absorbers Machine Ai
 
 **Best scenario:** secondary moisture control for a closet, bathroom or one corner of a bedroom.
 
-<p><a href="https://s.click.aliexpress.com/e/_c41j4JVb" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the portable dehumidifier on AliExpress →</strong></a></p>
-
 ### 2. Portable mini dehumidifier 2.2L tank (living room, bedroom) — $209.12
-
-![Portable mini dehumidifier 2.2L (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S01620cd9355542ca800ffde9e896fceai.jpg)
 
 The listing reads **Portable Mini Dehumidifier 2.2L Water Tank for Living Room Bedroom Indoor Home Use - Efficient Air Moisture Absorber**. It was $209.12 (1% off, 119 recent orders, 90.8% rating).
 
@@ -191,11 +173,7 @@ The listing reads **Portable Mini Dehumidifier 2.2L Water Tank for Living Room B
 
 **Best scenario:** someone specifically wanting a 2L-class tank portable unit.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MKRDv7" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 2.2L mini dehumidifier on AliExpress →</strong></a></p>
-
 ### 3. 1000ml portable dehumidifier (home, office, RV) — $161.00
-
-![1000ml portable dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
 
 The listing reads **1pc 1000ml Portable Dehumidifier for Home Office and RV Eliminate Damp Mold and Moisture Easy to Use and Energy Efficient**. It was 67% off the $487.88 list at $161.00, with 1,226 recent orders and a 92.3% rating.
 
@@ -205,11 +183,7 @@ The listing reads **1pc 1000ml Portable Dehumidifier for Home Office and RV Elim
 
 **Best scenario:** secondary moisture control for a closet, RV or room corner.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MEeFPX" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 1000ml dehumidifier on AliExpress →</strong></a></p>
-
 ### 4. 2026 New Silent Dehumidifier (EU plug) — $138.09
-
-![2026 New Silent Dehumidifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Se016e6ff79454137b539473cf1ac843f3.jpg)
 
 The listing reads **2026 New Silent Dehumidifier EU Plug Air Dryer Moisture Absorber Deodorizer for Home Office Bedroom Kitchen**. It was 50% off the $276.18 list at $138.09, with 248 recent orders and a 98.0% rating.
 
@@ -218,8 +192,6 @@ The listing reads **2026 New Silent Dehumidifier EU Plug Air Dryer Moisture Abso
 **Limits:** marked EU plug, so it may not fit a Korean 220V socket without an adapter; check earthing.
 
 **Best scenario:** trying a low-noise mini dehumidifier for a bedroom or office cheaply.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3vtjnbJ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the silent dehumidifier on AliExpress →</strong></a></p>
 
 ## Midea MAD50C1ZWS vs Korean 20L dehumidifiers
 
@@ -247,22 +219,23 @@ Cost is power (kW) × hours × tariff. At 515W, 10 hours is about 5.15kWh; at 69
 
 Rarely. Units with 1000ml–2.2L tanks are secondary devices for closets, bathrooms and RVs. For a whole studio or living room, or laundry drying, use a Korean 20L dehumidifier (Lotte Aluminium ₩183,200, Han Kyung Hee ₩220,700, Winix ₩371,400).
 
-## Related guides
-
-- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — choosing dehumidifier capacity.
-- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head) — a purifier to pair with a dehumidifier.
-- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — the opposite job, humidifying.
-- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer dehumidifier use.
-- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist) — pre-install checks for humidity and cooling.
-## Final verdict
+## Bottom line: what to buy in a Korean 220V home instead
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
 | Midea MAD50C1ZWS (US 50-pint) | A US 110V basement needing a 50-pint unit | Korean 220V home without a transformer or needing Korean service |
 | Winix Bbosong inverter 20L (₩371,400) | A Korean-brand inverter 20L | Budget is in the ₩200,000s or the body is too large |
 | LG Whisen Objet Collection 20L (₩488,000) | Valuing LG service and design | The ₩500,000 price is too much |
-| Lotte Aluminium 20L (₩183,200) | Starting 20L dehumidifying at the lowest price | Noise, efficiency or inverter is unchecked |
+| Lotte Aluminium 20L (₩183,200) | Starting 20L dehumidifying at the lowest cost | Noise, efficiency or inverter is unchecked |
 | Carries 20L Grade 1 (₩326,320) | Wanting a Grade 1 marker with 20L | Rocket Delivery or shipping speed matters most |
 | Han Kyung Hee 20L HE-D720W (₩220,700) | A low ₩200,000s 20L with Rocket Delivery | Noise or tank size is unchecked |
 
 The Midea MAD50C1ZWS is **a US 110V basement 50-pint dehumidifier** that looks slightly larger than Korean 20L units on paper. In a Korean 220V home, transformer, service and certification make it hard to recommend. In Korea, choose by budget and service among **Lotte Aluminium ₩183,200 (cheapest), Han Kyung Hee ₩220,700 (value), Winix ₩371,400 and LG ₩488,000**.
+
+**Further reading**
+
+- [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide)
+- [Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost](/en/blog/2026-small-room-air-purifiers-head-to-head)
+- [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)
+- [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide)
+- [Window or wall air conditioner: a 7-step pre-purchase checklist on area, frame, power and install cost](/en/blog/2026-window-wall-ac-checklist)

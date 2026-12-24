@@ -53,7 +53,7 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 | 듀플렉스 11L | 118,000원 | 압축식 11L | 가정용 제습기 | 원룸·침실 메인 |
 | 트리아이나 12L | 146,010원 | 압축식 12L | 저소음 대용량, 자동건조 | 거실·지하실·넓은 방 |
 
-표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·쿠폰에 따라 달라집니다. "4계절 겸용" 같은 판매 제목 문구는 판매자 표기이므로 실제 사용 환경의 한계를 각 제품 구간에서 설명했습니다.
+표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·판매처 프로모션에 따라 달라집니다. "4계절 겸용" 같은 판매 제목 문구는 판매자 표기이므로 실제 사용 환경의 한계를 각 제품 구간에서 설명했습니다.
 
 ## 쿠팡에서 실제로 판매 중인 제습기 5종
 
@@ -73,8 +73,6 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 ### 2. LANGDOO 제습기 1.7L 저소음 30dB D1C (7색 무드등) — 103,100원
 
-![LANGDOO 1.7L 저소음 30dB 미니 제습기 D1C (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Oj4vs0N_9L_PWMmfOnF4qg7JLZJhkzyARTlu3GiO99dC9zfy7jh4N_I_79j-5yFoOxhjZQHdjfjSmmiCcd8bJk8KxKXb8a-ptAq_ZNK9OtT9zNRBziu5BCMEi_V5yI67MHzANVE-CgQH6hnYaVG59IF0RGbnPuNZx0bt1YQ9tJqcwEM2p8AUeIlZS6-kYzB5sb8tNedn3XH7cr4IFmwRNIY4YpNb75v2dU4-mJOjqOFm7p9vCVjI6cliMOMSRIBnt6oclpdx99K6ws6N0-LFq1MRxfUq4rWl8U7rmOKZODYFGxIIGDbjG0gI6SOyCRZxKy7zqJ3DndqFVypj2LL0kHvdkyo7kj7coMbSBJp6T20UL49_1xOnuAdwTmT2QmekpzpsObSFP18iJxGmfKrQzKqCjBOYqyBYUDhUTTDgwPFszjLpyG0b1saOmFRxXPVyuwsI3pS118KVnXUQNm6CWn_yOLVKorOOUIdcxX10dn10ZmxJVYE-qFMZ5qS8q041vwj_PPqUxPr6V23bbR1SJ9o-dbYY184xZ8ATTQ6sOw==)
-
 쿠팡 판매 제목에 LANGDOO 제습기 1.7L, 저소음 30dB, 가정용, 원룸·욕실·옷장·드레스룸, 자동 전원 차단, 7색 무드등 미니 제습기, 모델명 D1C가 적힌 모델입니다. 103,100원으로 로켓배송 표시가 있습니다. 30dB 저소음 표기가 있어 침실·수면용이나 아기가 있는 집에서 눈에 두기 좋고, 물통이 차면 자동으로 전원이 차단되는 기능이 표기돼 있습니다. 다만 물통이 1.7L로 작아 침실처럼 습기가 많은 공간에서는 물을 자주 비워야 하고, 펠티어 방식 미니 제습기 특성상 넓은 방의 메인 제습기로는 부족합니다. 실제 소음과 1시간 제습량은 판매 페이지에서 확인하세요.
 
 **강점:** 30dB 저소음 표기와 자동 전원 차단, 무드등 기능으로 침실·옷장·욕실에 두기 좋습니다.
@@ -83,11 +81,7 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 **추천 시나리오:** 침실·옷장·욕실처럼 작은 공간에서 소음을 덜 내는 미니 제습기를 원하고, 물통 비우는 일이 부담되지 않는 사람.
 
-<p><a href="https://link.coupang.com/a/jDtlhnrtHo" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LANGDOO D1C 현재 가격 보기 →</strong></a></p>
-
 ### 3. EXTEDRG 제습기 2.8L 강력제습 D9 (4계절 겸용) — 116,900원
-
-![EXTEDRG 2.8L 강력제습 제습기 D9 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/BUliHM4EMsQz2-Y1BX4jJcPzQzzHeAiApGW-E2Ivf76b307qKmx3xpeK2ILeM0maPOJKjUGF-qjBRNFDhzdlFx1iSPBn49S5zJBJ5pWWB0R475nmhWF_5zz6s7z1IiDScWw4ofa_d2-X_wDw1gMHHe16_aqD-wctd_xx89vEl9AgQ92-A_s4d8XcKBRMr9voa_7RsK9xaN5mpfyLmCDECe3npMBMjdMXxk2EQD25uB7Knq5vqUWe7d_Kl4hIMf6Aub9Wav-gSdYFs49uW6s3GPOQxenpy9wz5UuPA1E4neU9w5cgXaOoPHBJhM8xURihyXIoBFtlGYIwUbvEspFgMFxKqcL7rl6i5ZsLkCOW7gthuzsTFaZaR2XZfD8o9ABSsM2RQSaU4wSlxO9KcrS4UFCWt1hHxAVAVP7pi7ODpS2TikPjGgmW4opxu9tZARBuzfeLEMnG89ZKX24t0ZCaOv1KzX9JghilBS77XYM18HF12GnFbqdZTvt7fCj6PxBUAVe7wihlt_SsQ1gg5s0OPXRXtGmWmYRQ)
 
 쿠팡 판매 제목에 EXTEDRG 제습기 2.8L, 강력제습, 가정용, 저소음, 원룸·침실·욕실·미니 제습기, 4계절 겸용, 모델명 D9이라고 적힌 모델입니다. 116,900원으로 로켓배송 표시가 있습니다. 2.8L 물통은 이 글의 미니 제습기 중 가장 커서 물 비우는 횟수를 줄여 주며, "4계절 겸용"이라고 적혀 있지만 이 가격대 미니 제습기는 대부분 펠티어 방식이므로 겨울철 난방이 꺼진 추운 공간에서는 성능이 떨어질 수 있습니다. 침실·원룸의 보조 제습기나 욕실·드레스룸 관리용으로 보고, 넓은 거실·지하실 전체를 담당하려면 압축식 11–12L 모델을 비교하세요.
 
@@ -96,8 +90,6 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 **한계:** 가격은 10만 원대 중반으로 미니 제습기 중 높은 편이며, 넓은 공간의 제습량은 부족합니다. 저온 성능 한계는 판매 페이지에서 확인하세요.
 
 **추천 시나리오:** 원룸·침실·욕실에서 물통이 큰 미니 제습기를 찾고, 방 전체보다 부분 제습을 우선하는 사람.
-
-<p><a href="https://link.coupang.com/a/jDtlhsmvcq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 EXTEDRG D9 현재 가격 보기 →</strong></a></p>
 
 ### 4. 듀플렉스 제습기 11L — 118,000원
 
@@ -115,8 +107,6 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 ### 5. 트리아이나 가정용 제습기 12L (저소음·대용량·자동건조) — 146,010원
 
-![트리아이나 가정용 제습기 12L 저소음 대용량 자동건조 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/DfF_ohOB_qyRWgGoDZBztVpBTX0kwVZzmFfu6opubNhEfATzs_Ke-jFietU-P3Bh45ghhHLig3uC3tEPJMLAlMTEKyakmj1Fs51poXUm34cc4gbjPSQp3GdjboAteqNUF5O5jq7OOeXuOlzzQ6n8ntCL3DckUxM6rt9ziyAaGd-EPstckfCMh8ZPPRs8D63u-HNscDuBgcZZyz0xhFTH4l4MDH8G8LCLzCGUXlFql7ap2Z4oHf7QQ1Hh-IeuyKMKWntcx1PkTMCZjlzudrAXNTn3NMXqd9giha1ZW6ilGku1n_Ik9tCq4_ojVUPNJpq3DxKnJiQlvm68R7hEQWXd02rqQz04exomHmFPsMw1V6iekrCLjpqa_uoUbt8jEVy4KJWu-dzwHhlH_2lITUbg0nFMBtlo25tFWArQhyM1EIpBKGonPQ_ig2AHDFbHEqv96UlQ0mchpMXWCYqmwMWzjcliSjPDlw1LhENV4cSsuP09Bwis5cQvQm8LvVL9ppJNQuerdxQ0U2JyTjl2p9pe1r0g5eLMi4sJSZDe7Qq7dqJKGQ==)
-
 쿠팡 판매 제목에 트리아이나 가정용 제습기 12L, 저소음, 대용량, 자동건조라고 적힌 압축식 제습기입니다. 146,010원으로 로켓배송 표시가 있습니다. 12L 용량과 자동건조 기능을 내세워, 듀플렉스 11L보다 조금 더 큰 용량과 자동건조를 원하는 사람에게 맞습니다. 거실·지하실·넓은 방의 제습에 여유가 있고, 세탁물 건조에도 쓸 수 있습니다. 다만 판매 제목에 소음 수치(dB)와 물통 용량, 연속 배수 지원 여부가 적혀 있지 않으므로 상세 페이지에서 확인하고, 압축식 특성상 기온이 낮은 베란다·지하실에서는 성능이 줄어들 수 있습니다.
 
 **강점:** 12L 대용량과 자동건조 기능을 14만 원대에 챙길 수 있고, 거실·지하실·빨래 건조까지 커버합니다.
@@ -125,38 +115,23 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 **추천 시나리오:** 거실·지하실·넓은 방의 습기를 본격적으로 관리하고, 자동건조 기능을 원하는 가정.
 
-<p><a href="https://link.coupang.com/a/jDtlhCcCsK" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 트리아이나 12L 제습기 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 휴대용 제습기 4종 (2026년 12월 20일 조회)
 
 ### 1. 휴대용 무소음 제습기 (가정·침실·사무실·주방용) — $26.23
-
-![휴대용 무소음 제습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sdfa6096cc2dc47df805178cc2ce33c03Y.png)
 
 표시 정가 $28.03에서 6% 할인된 $26.23, 최근 주문 수 1,426건으로 조회된 휴대용 제습기입니다. 판매 제목에 가정·침실·사무실·주방용, 휴대용, 무소음, 제습기, 건조기, 탈취라고 적혀 있습니다. 옷장·욕실·책상 옆에 두는 소형 제습기로, 쿠팡의 미니 제습기와 비슷한 포지션입니다. 다만 한국 전원(220V)·플러그 규격과 실제 물통 용량, 국내 A/S 여부를 판매 페이지에서 확인하세요.
 
 ### 2. 1000ml 휴대용 제습기 (가정·사무실·RV용) — $24.11
 
-![1000ml 휴대용 제습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S72e4fb4f398241a8bbfbc5ed63dc0cefH.jpg)
-
 표시 정가 $73.08에서 67% 할인된 $24.11, 최근 주문 수 1,226건으로 조회된 1000ml 휴대용 제습기입니다. 판매 제목에 가정·사무실·RV용, 습기·곰팡이 제거, 에너지 효율이라고 적혀 있습니다. 물통 1L급 소형이라 옷장·캠핑카·작은 방 보조용에 맞습니다. 할인율이 높게 표시되지만 정가 표기는 판매자 기준이므로, 실제 용량과 소비전력·전원 규격을 확인하세요.
 
 ### 3. TINSOL 1300ml 스마트 음이온 제습기 (타이머·공기 건조) — $23.49
-
-![TINSOL 1300ml 스마트 음이온 제습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S1db90e88bb044d36935641a93321fb9fZ.jpg)
 
 표시 정가 $49.99에서 53% 할인된 $23.49, 최근 주문 수 166건으로 조회된 1300ml 제습기입니다. 판매 제목에 스마트 음이온, 습기·곰팡이 제거, 에너지 절약 타이머, 공기 건조라고 적혀 있습니다. 1.3L 물통과 타이머를 갖춘 미니 제습기로, 침실·옷장 보조용으로 쓸 만합니다. 다만 "음이온" 기능은 제습 성능과 별개인 부가 기능으로 보고, 실제 제습량·소음·전원 규격을 판매 페이지에서 확인하세요.
 
 ### 4. 샤오미 미지아 스마트 홈 제습기 13L (저소음, 3L 물통, 앱 제어) — $153.58
 
-![샤오미 미지아 스마트 홈 제습기 13L (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sd5ca99bf22e44580b0306876d142edffu.jpg)
-
 표시 정가와 같은 $153.58, 최근 주문 수 264건으로 조회된 13L급 제습기입니다. 판매 제목에 저소음, 3L 물통, 앱 제어, 스마트 홈 제습기라고 적혀 있습니다. 13L급 압축식 제습기를 앱 제어와 함께 원할 때의 해외 구매 옵션이지만, 한국 전원·플러그 규격, 한국어 앱/설명서 지원, 국내 A/S 여부를 반드시 확인해야 합니다. 쿠팡의 국내 브랜드 11–12L 모델(11만–14만 원대)과 비교해 배송·보증을 감안한 뒤 결정하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Lo70Y5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 휴대용 제습기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3c8UMQv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 1000ml 제습기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3CLqNgv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TINSOL 제습기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c2y3QP3J" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 미지아 13L 제습기 현재 가격 보기 →</strong></a></p>
 
 ## 하루 전기료 계산과 사용 환경
 
@@ -164,7 +139,7 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 **겨울 사용 팁:** 실내 빨래를 말릴 때는 제습기를 빨래 근처에 두고 방문을 닫으면 건조가 빨라집니다. 창문 결로가 생기는 방은 난방 온도를 급격히 떨어뜨리지 않으면서 제습기를 함께 돌리는 것이 좋습니다. 기온이 낮은 베란다·지하실은 압축식도 성능이 줄어들므로, 사용 전에 판매 페이지의 사용 온도 범위를 확인하세요.
 
-## 구매 전 체크리스트
+## 제습기 결제 전에 확인할 다섯 가지
 
 1. **용도를 정한다.** 옷장·욕실·책상 옆은 1–3L 미니, 침실·거실·지하실은 11–12L 압축식.
 2. **물통 용량과 배수 방식을 확인한다.** 물통이 작으면 자주 비워야 하고, 연속 배수 호스 지원 여부를 확인하세요.
@@ -194,14 +169,7 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 
 한국 전원(220V·60Hz)과 플러그 규격, 한국어 설명서·앱 지원, 국내 A/S 여부를 확인해야 합니다. 휴대용 미니 제습기는 보조용으로 괜찮지만, 메인 제습기는 국내 브랜드 A/S가 되는 쿠팡 모델이 안전합니다.
 
-## 관련 가이드
-
-- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review) — 대용량 제습기 단일 모델의 용량·소음·전기요금을 살펴봤습니다.
-- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 겨울 실내 공기질을 함께 관리하는 공기청정기 비교입니다.
-- [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 실내 건조와 세탁 환경을 함께 보는 세탁기 가이드입니다.
-- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 2026 여름 주방용 정수기 5종 — 상판형·싱크대 하부 설치, 필터 교체 비용, TDS 저감, 무더위 수분 보충 시나리오별 추천.
-- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 소형 공기청정기 3종을 맞대결했습니다.
-## 최종 평가
+## 결론: 공간과 방식으로 고른 제습기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -212,3 +180,11 @@ publishedAt: '2026-07-01T01:41:46.782Z'
 | 트리아이나 12L (146,010원) | 거실·지하실·넓은 방의 12L 대용량과 자동건조를 원한다 | 예산이 12만 원 이하이거나 판매 페이지 소음·배수 확인을 하지 않았다 |
 
 제습기는 **쓸 공간 → 방식(펠티어·압축식) → 물통·배수 → 소음** 순으로 고르면 실패가 적습니다. 옷장·욕실·책상 옆은 4만 원대 DB-DH7, 침실 저소음 미니는 LANGDOO D1C, 물통이 큰 미니는 EXTEDRG D9, 침실·원룸 전체는 듀플렉스 11L, 거실·지하실은 트리아이나 12L이 각각 무리 없는 선택입니다. 알리익스프레스 제품은 전원·보증·배송 기간을 감안해 보조용으로만 보고, 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 옵션을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면](/ko/blog/2026-dehumidifiers-midea-mad50c1-review)
+- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide)
+- [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide)
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide)
+- [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head)
