@@ -39,8 +39,6 @@ Here is the price baseline. On 20 December 2026 in Korea, the 65-inch LG OLED ev
 
 So the same "65-inch 2026 model" costs 500,000–800,000 won more in OLED than in Mini LED. Whether that is worth it depends on how bright your living room is and how you watch. A good TV lasts five to seven years, so the goal is matching panel strengths to the room you actually watch in, not to the showroom.
 
-## At-a-glance comparison: LG OLED evo C6 vs Samsung Neo QLED QN90H (Korea QNH80)
-
 | Factor | LG OLED evo C6 (2026) | Samsung Neo QLED QN90H (US 2026) / QNH80 (Korea 2026) |
 | --- | --- | --- |
 | Panel | WOLED (OLED EX class), per-pixel light | Quantum Mini LED full-array LCD (VA) |
@@ -58,29 +56,19 @@ Measured brightness varies by outlet because test modes and window sizes differ.
 
 ## 1. LG OLED evo C6 — the 2026 OLED baseline
 
-### Strengths
-
 The core of the C6 is per-pixel light. Letterbox bars stay truly black, shadow detail in dark scenes survives, and there is no halo around bright objects on dark backgrounds. RTINGS called the C6 excellent for mixed usage — it shines in a dark room and still "gets bright enough to handle some glare during the day". Brightness rose over the C5: TechRadar measured 1,438 nits on a 10% window in Filmmaker Mode (C5: 1,180 nits) and 245 nits on a full-screen HDR field (C5: 195 nits). In nearly all-white scenes the automatic brightness limiter steps in, but small highlights are clearly stronger.
 
 For gamers the port suite is the main draw. RTINGS confirmed that all four HDMI ports on the C6 carry the full 48Gbps HDMI 2.1 bandwidth. Native refresh is 120Hz, rising to 165Hz for PC gaming, with G-Sync compatibility, FreeSync, HDMI Forum VRR, ALLM, HGiG and Dolby Vision Gaming. choose.tv measured input lag at about 5ms at 120Hz and 14ms at 60Hz, and RTINGS called it "incredibly low". The processor is the α11 Gen 3, the OS is webOS 26, and LG promises five years of software updates through its Re:New program (RTINGS).
 
 Know the panel split too. According to RTINGS and TechRadar, the 42–65 inch C6 uses an OLED-EX-class panel similar to the 2025 C5, while the 77 and 83 inch sizes are a separate model, the C6H, with a brighter RGB tandem panel. Do not assume a 77-inch C6 has the same panel as the 65-inch.
 
-### Weaknesses
+**Strengths:** per-pixel contrast and wide viewing angles, letterbox bars without blooming, four 48Gbps HDMI 2.1 ports, 165Hz on PC and VRR.
 
-Reflections are the biggest weakness. RTINGS rated the C6's reflection handling only "just okay", and TechRadar noted that the reflective screen can be an issue in bright conditions. In a living room with a large window ahead of the TV, a dark screen mirrors the room by day. Because OLED response is so fast, RTINGS also flagged "very noticeable stutter" on slow camera pans. There is no HDR10+, no DTS passthrough and no Dolby Vision 2. Leaving a fixed news ticker or game HUD on for hours every day keeps a small burn-in risk, reduced — not eliminated — by pixel refresh and screen-shift routines.
+**Weaknesses:** reflections are the biggest weakness. RTINGS rated the C6's reflection handling only "just okay", and TechRadar noted that the reflective screen can be an issue in bright conditions. In a living room with a large window ahead of the TV, a dark screen mirrors the room by day. Because OLED response is so fast, RTINGS also flagged "very noticeable stutter" on slow camera pans. There is no HDR10+, no DTS passthrough and no Dolby Vision 2. Leaving a fixed news ticker or game HUD on for hours every day keeps a small burn-in risk, reduced — not eliminated — by pixel refresh and screen-shift routines.
 
-### Analysis takeaway
+**Takeaway:** the C6 is a strong "65-inch OLED for a dark room". With 10% HDR highlights around 1,350–1,550 nits, "OLED is dim" no longer holds, but full-screen brightness (245 nits) is still below Mini LED and reflections remain a weakness in a sunlit room. For a dedicated media room, a living room or bedroom with curtains, or a desk setup mixing PC and console, the C6 is the 2026 OLED baseline. In Korea it costs 2.63–2.99 million won at 65 inches — more than a million won above the 2025 C5 (Coupang 1,587,480 won, stand option). If you do not need the extra brightness or 165Hz, C5 stock is still a good buy.
 
-The C6 is a strong "65-inch OLED for a dark room". With 10% HDR highlights around 1,350–1,550 nits, "OLED is dim" no longer holds, but full-screen brightness (245 nits) is still below Mini LED and reflections remain a weakness in a sunlit room. Four full-bandwidth HDMI 2.1 ports at up to 165Hz with VRR make it close to a complete spec sheet for a household with a PS5, Xbox Series X and gaming PC on one TV.
-
-### Verdict
-
-For a dedicated media room, a living room or bedroom with curtains, or a desk setup mixing PC and console, the C6 is the 2026 OLED baseline. In Korea it costs 2.63–2.99 million won at 65 inches — more than a million won above the 2025 C5 (Coupang 1,587,480 won, stand option). If you do not need the extra brightness or 165Hz, C5 stock is still a good buy.
-
-## 2. Samsung Neo QLED QN90H (Korea 2026 QNH80) — the bright-room, anti-reflection card
-
-### Strengths
+## 2. Samsung Neo QLED QN90H (Korea 2026 QNH80) — the bright-room card
 
 The QN90H is a 2026 Neo QLED 4K sold only in 65, 75 and 85 inches (US). Samsung's US page lists it at $1,199.99 for 65 inches, $1,499 for 75 and $1,999 for 85 (prices checked 20 November 2026). Specs: Quantum Mini LED full-array backlight, NQ4 AI Gen 2 processor, 4K 144Hz on PC, four HDMI inputs with one eARC, 30W two-channel Dolby Atmos and Tizen. The most visible difference is the matte Glare Free coating. RTINGS found the 2025 QN90F's matte finish "significantly reduces glare from windows and lights", and Samsung says the 2026 QN90H carries the same Glare Free name. Bright Room TVs (12 November 2026) summarized it as "essentially the QN80H with the glare problem solved", the coating being the clearest listed difference.
 
@@ -88,27 +76,17 @@ The Korean 2026 QNH80 (KQ65QNH80AFXKR) launched at 2,590,000 won and hit 2,156,1
 
 The bright-room argument is clear. Mini LED pushes full-screen brightness far above a typical OLED, and the matte coating scatters window and lamp reflections rather than mirroring them. For daytime sports, news tickers and HDR demos it does not have to fight glare the way a glossy OLED does. For a family TV left on for hours, there is also no burn-in worry over fixed logos.
 
-### Weaknesses
+**Strengths:** high full-screen brightness with a matte coating, little burn-in concern over fixed logos, HDR10+ and 4K 144Hz inputs.
 
-First, there was no public lab measurement of the QN90H as of 11 November 2026. Bright Room TVs noted that no lab had published brightness, blooming, input lag or motion figures for it yet. The usable reference is its predecessor: TechRadar measured the 2025 QN90F at about 2,000 nits on a 10% window (cited by BeastCompare). But the QN90F listed at $2,499 for 65 inches — $1,300 above the QN90H — and ran up to 165Hz.
-
-Second, Mini LED blooming. Bright subtitles, stars and highlights on dark backgrounds can halo. RTINGS saw "noticeable haloing around very bright areas" on the QN80H; the QN90H is unmeasured. Owners also debate whether the matte finish softens blacks and dulls colour in a fully dark room (Bright Room TVs cited Reddit posts, not measurements).
-
-Third, viewing angles. RTINGS measured the 65-inch QN80H as a VA panel, so colour and contrast can shift at the far ends of a wide sofa. The QN90H's panel has not been confirmed. There is no Dolby Vision, the built-in sound is a modest 30W two-channel system (budget for a soundbar), and there is no G-Sync listing.
+**Weaknesses:** first, there was no public lab measurement of the QN90H as of 11 November 2026. Bright Room TVs noted that no lab had published brightness, blooming, input lag or motion figures for it yet. The usable reference is its predecessor: TechRadar measured the 2025 QN90F at about 2,000 nits on a 10% window (cited by BeastCompare). But the QN90F listed at $2,499 for 65 inches — $1,300 above the QN90H — and ran up to 165Hz. Second, Mini LED blooming: bright subtitles, stars and highlights on dark backgrounds can halo. RTINGS saw "noticeable haloing around very bright areas" on the QN80H; the QN90H is unmeasured. Owners also debate whether the matte finish softens blacks and dulls colour in a fully dark room (Bright Room TVs cited Reddit posts, not measurements). Third, viewing angles: RTINGS measured the 65-inch QN80H as a VA panel, so colour and contrast can shift at the far ends of a wide sofa, and the QN90H's panel has not been confirmed. There is no Dolby Vision, the built-in sound is a modest 30W two-channel system (budget for a soundbar), and there is no G-Sync listing.
 
 One Korea-specific caution: the Korean QNH80's public spec sheet does not carry the "Glare Free" wording — it lists Supreme Mini LED Dimming (Danawa/Enuri specs, 20 December 2026). Whether the Korean model has the same anti-reflection coating as the US QN90H should be confirmed in a store.
 
-### Analysis takeaway
-
-The QN90H/QNH80 is a sensible "65-inch Mini LED for a bright living room". At about 2.15 million won in Korea it undercuts the C6 (2.63–2.99 million won) by 500,000–800,000 won. But with no lab data yet for the 2026 QN90H and a different coating label on the Korean QNH80, seeing reflections and angles in person is the condition for buying it.
-
-### Verdict
-
-If your TV faces a window or you watch a lot of daytime content in a family living room, Neo QLED fits. If you close the curtains for evening movies or want colour to hold at the end of the sofa, the C6 is better. Clearance 2025 stock (65QN80F, 65QN90) at around 1.6 million won is a good budget alternative.
+**Takeaway:** the QN90H/QNH80 is a sensible "65-inch Mini LED for a bright living room". At about 2.15 million won in Korea it undercuts the C6 (2.63–2.99 million won) by 500,000–800,000 won. But with no lab data yet for the 2026 QN90H and a different coating label on the Korean QNH80, seeing reflections and angles in person is the condition for buying it. If your TV faces a window or you watch a lot of daytime content in a family living room, Neo QLED fits. If you close the curtains for evening movies or want colour to hold at the end of the sofa, the C6 is better. Clearance 2025 stock (65QN80F, 65QN90) at around 1.6 million won is a good budget alternative.
 
 There is a third path. The Sony Bravia 8 II pairs an OLED panel with Google TV and Sony processing. Tom's Guide measured 1,584 nits on a 10% HDR window, 103 nits SDR, 16.3ms input lag and Delta-E 3.59. If you prefer Google TV's app row and Google Assistant to webOS or Tizen, it is worth a look.
 
-## Scenario winners: closer to what you actually watch
+## Scenario winners and screen-size math
 
 | Scenario | Winner | Why |
 | --- | --- | --- |
@@ -119,11 +97,7 @@ There is a third path. The Sony Bravia 8 II pairs an OLED panel with Google TV a
 | Wide sofa where off-angle viewing matters | LG OLED evo C6 | OLED holds colour and contrast at steep angles; the QN90H's panel is unconfirmed |
 | A 65-inch TV on a 1.6 million-won budget | 2025 LG C5 (Coupang 1,587,480 won) or Samsung 65QN80F (Coupang from 1,585,020 won) | Clearance stock; some brightness and refresh gains given up |
 
-## Screen size: at 3 metres, 65–75 inches is the starting point
-
-RTINGS' size-to-distance table, updated 3 June 2026, puts a 65-inch TV at 8 ft 10 in (2.69m) for a 30° field of view (mixed viewing) and 1.98m for 40° (cinema). A 55-inch is 2.27m/1.67m, a 75-inch 3.10m/2.28m, a 77-inch 3.18m/2.34m and an 85-inch 3.51m/2.59m. RTINGS also notes that dividing the viewing distance in inches by 1.6 gives the screen size for a 30° field of view. Korean retail and manufacturer guidance lists about 2.0m as the recommended distance for a 65-inch (screen diagonal in cm × 1.2).
-
-In short:
+Screen size follows viewing distance. RTINGS' size-to-distance table, updated 3 June 2026, puts a 65-inch TV at 8 ft 10 in (2.69m) for a 30° field of view (mixed viewing) and 1.98m for 40° (cinema). A 55-inch is 2.27m/1.67m, a 75-inch 3.10m/2.28m, a 77-inch 3.18m/2.34m and an 85-inch 3.51m/2.59m. RTINGS also notes that dividing the viewing distance in inches by 1.6 gives the screen size for a 30° field of view. Korean retail and manufacturer guidance lists about 2.0m as the recommended distance for a 65-inch (screen diagonal in cm × 1.2).
 
 - **Sofa 2.0–2.5m from the TV:** 55–65 inches is realistic. A 65-inch at that distance is close to the 40° cinema angle.
 - **2.7–3.0m:** 65 inches is spot on for 30°, and 75–77 inches is a candidate if you love movies.
@@ -131,7 +105,7 @@ In short:
 
 Before mounting anything, put painter's tape on the wall for the footprint and check the cabinet and stand width. The Korean 2026 QNH80 65-inch has a 1210mm stand and a 1443×831×52mm body. The LG C6 65-inch spec sheet lists 1441×826×45mm and 16.6kg (18.4kg with stand).
 
-## HDMI 2.1: if you never play 4K/120Hz games, 40Gbps ports are not your deciding spec
+## HDMI 2.1 and smart OS: decide what you connect
 
 Netflix, YouTube and Disney+ streaming is fine over HDMI 2.0 (18Gbps) even at 4K. HDMI 2.1 matters when you connect a PS5, Xbox Series X or gaming PC for 4K/120Hz (or higher), VRR, ALLM and an eARC soundbar.
 
@@ -139,47 +113,42 @@ Netflix, YouTube and Disney+ streaming is fine over HDMI 2.0 (18Gbps) even at 4K
 - **Samsung QN90H:** four HDMI inputs rated up to 4K/144Hz, one eARC. Bright Room TVs lists VRR, ALLM, HGiG and Game Motion Plus support, but no G-Sync listing.
 - **Cables:** an HDMI 2.1 port is not enough if the cable is 2.0 (18Gbps); you may lose 4K/120Hz or VRR. On Coupang in Korea, 8K 48Gbps HDMI 2.1 cables run from 5,000 won (Homeplanet) to 36,000 won (Belkin, 2m). Short runs under 2m often work fine with cheap cables, but longer in-wall runs benefit from thicker shielding.
 
-## Smart OS: webOS 26 vs Tizen vs Google TV
+For the smart OS, pick the ecosystem you already use.
 
 - **LG webOS 26:** fast navigation and app switching, with the pointer Magic Remote; LG promises five years of updates.
 - **Samsung Tizen:** a full-screen hub that works well with Samsung phones and SmartThings. The 2026 QNH80 spec adds Zigbee/Matter, AI voice, AI Smart Home and AI live translation.
 - **Google TV:** strongest for Google Assistant and Chromecast users, and found on models such as the Sony Bravia 8 II.
 
-All three run Netflix, YouTube, Disney+ and the major services. Pick the one that matches the voice assistant and phone ecosystem you already use.
+All three run Netflix, YouTube, Disney+ and the major services.
 
-## HDMI 2.1 cables and TV accessories on AliExpress (20 December 2026)
+## Alternative TVs and accessories checked on Coupang and AliExpress
 
-The 65-inch LG C6 and Korean 2026 QNH80 did not show clear single-product Coupang listings on 20 December 2026, so their prices in this guide come from LG's mall, Danawa and Enuri. Because the TVs themselves were not offered through the AliExpress affiliate API in USD/US either, the cards below are the verified HDMI 2.1 cables, wall mount and soundbar that the API returned. All figures are USD listing data retrieved on 20 December 2026 and change often.
+Prices and official images below were retrieved through the affiliate APIs on 20 December 2026. The 65-inch LG C6 and Korean 2026 QNH80 did not show clear single-product Coupang listings that day, so their 2026 prices come from LG's mall, Danawa and Enuri. Below are the Coupang 2025 and budget TVs and the accessories that were verified, with links on the two most useful alternative TVs.
+
+### LG 65-inch OLED65C5AUA stand model — ₩1,587,480
 
 ![HDMI 2.1 cable, 8K/60Hz and 4K/120Hz, 48Gbps — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S2a85c804dfe34022bd28e3228749bc21C.jpg)
 
-**HDMI-Compatible 2.1 Cable Ultra High-speed 8K/60Hz 4K/120Hz For Xiaomi Mi XBox PS5 HDR10+ Dolby Vision 48Gbps HDMI-Compatible 8K** — Dianchuangjia Store · $4.42 (list $9.41, −52%) · 96.5% buyer rating · 512 orders · checked 20 December 2026. The highest-volume cable in this guide; confirm the length option and that the seller's 48Gbps claim is printed on the cable.
+**LG 4K UHD OLED TV, 163 cm (65-inch), OLED65C5AUA, stand, delivery install** — ₩1,587,480 on Coupang on 20 December 2026 (varies by option and date). The 2025 C5 65-inch costs more than a million won less than the 2026 C6. Per-pixel OLED contrast, four HDMI 2.1 ports and 120Hz native refresh are unchanged, so it is a good pick if you do not need the newest brightness or 165Hz.
 
 <p><a href="https://s.click.aliexpress.com/e/_c4b4lomp" target="_blank" rel="sponsored nofollow noopener"><strong>Check the HDMI 2.1 cable on AliExpress →</strong></a></p>
 
-![8K HDMI 2.1 white cable for monitors, TVs and projectors — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S3012fde6682c4fa38b005a56995c555b7.png)
-
-**8K HDMI Cable White HDMI 2.1 High-Speed Data Cable for Monitors, TVs, and Projectors Supports 8K at 60Hz** — Sbtool Selected Store · $6.09 (list $6.92, −11%) · 98.6% buyer rating · 302 orders · checked 20 December 2026. A white cable that disappears against a light wall or cabinet; good for a console connected to a wall-mounted TV.
-
-<p><a href="https://s.click.aliexpress.com/e/_c38Urkpr" target="_blank" rel="sponsored nofollow noopener"><strong>Check the white 8K HDMI cable on AliExpress →</strong></a></p>
+### Samsung 65-inch 2025 Neo QLED 65QN80F — from ₩1,585,020
 
 ![8K HDMI 2.1 braided cable with selectable lengths — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sacea15c8289e41eda4c1ff2a7879e17d6.jpg)
 
-**8K HDMI Cable 2.1, Available Lengths for Selection, Ultra High Speed HDMI Cable Braided Cord 48Gbps, 8K@60Hz / 4K@120Hz ARC 3D** — FDBOY FDBOY Official Store · $2.26 (list $2.57, −12%) · 94.7% buyer rating · 103 orders · checked 20 December 2026. The cheapest verified 48Gbps cable here; check the selected length before ordering because the price varies by option.
+**Samsung 65-inch (165 cm) 2025 Neo QLED slim-bezel 4K UHD smart TV 65QN80F, stand, delivery install** — ₩1,585,020–₩1,668,450 by option on Coupang on 20 December 2026. The 2025 Neo QLED 65-inch costs over ₩500,000 less than the 2026 QNH80 (low 2,156,180 won) and is a strong way to get Mini LED brightness for a bright room at a lower budget.
 
 <p><a href="https://s.click.aliexpress.com/e/_c4mmynaH" target="_blank" rel="sponsored nofollow noopener"><strong>Check the braided 8K HDMI cable on AliExpress →</strong></a></p>
 
-![Ultra-slim flat tilting TV wall mount for 30–75 inch TVs — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S5218f7604ed047c1820e7ead6e2a8feaG.jpg)
+### Also checked the same day
 
-**Ultra Slim Flat TV Wall Mount Bracket for 30-75 Inch LED LCD Tilting TV Bracket** — Rambos UNHO Store · $26.49 (list $33.11, −19%) · 90.0% buyer rating · 24 orders · checked 20 December 2026. A tilting low-profile mount for 30–75 inch TVs; check your TV's VESA pattern (QNH80 400×300mm, LG C6 65-inch 300×200mm) and weight (roughly 16.6–17.2kg) before ordering.
-
-<p><a href="https://s.click.aliexpress.com/e/_c31ZWlMh" target="_blank" rel="sponsored nofollow noopener"><strong>Check the TV wall mount on AliExpress →</strong></a></p>
-
-![ULTIMEA 7.1 surround soundbar with wireless subwoofer for TV — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S13b52a360b744af8b6af06023bf8b8ea0.jpg)
-
-**ULTIMEA 7.1 Surround Sound System Sound bar for TV with APP Control, Home Cinema Bluetooth Speaker with 6.5" Wireless Subwoofer** — ULTIMEA Official Store · $186.12 (list $399.99, −53%) · 100.0% buyer rating · 6 orders · checked 20 December 2026. The QN90H's built-in audio is only 30W two-channel; an eARC soundbar such as this is the simplest upgrade. Check voltage (220V in Korea) and warranty before buying.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4tD9lHL" target="_blank" rel="sponsored nofollow noopener"><strong>Check the ULTIMEA soundbar on AliExpress →</strong></a></p>
+- **LG 77-inch 2026 OLED77C6 — ₩3,390,500–₩3,673,950:** the 2026 77-inch; as noted above, the 77 and 83-inch sizes are a separate C6H model with a brighter RGB tandem panel. A large-screen candidate for film viewing at 3m or more.
+- **Samsung 65-inch QLED 65Q7F — ₩826,050:** wall-mount, delivery install. A regular QLED 65-inch rather than Neo QLED, so brightness and local dimming are lower, but it is a budget way to get a 65-inch 4K smart TV in the ₩820,000 range.
+- **Homeplanet UHD 8K HDMI v2.1 cable — from ₩5,000:** the cheapest entry among 48Gbps 8K-marked cables (price varies by length, Rocket Delivery).
+- **Acer HDMI 2.1 cable 2m — ₩15,900:** 8K 60Hz, 4K 120Hz and 48Gbps markings for console and PC connection (Rocket Delivery).
+- **Belkin 4K Ultra High Speed HDMI 2.1 cable black 2m, AV10175bt2MBKV2 — ₩36,000:** a 48Gbps branded cable (Rocket Delivery).
+- **North Bayou P6 large TV wall bracket — ₩38,000:** Samsung and LG compatible (Rocket Delivery). Before wall-mounting, check TV weight (65-inch C6 about 16.6kg, QNH80 17.2kg) and VESA pattern (Samsung QNH80 400×300mm, LG C6 65-inch 300×200mm); on drywall, wood reinforcement or professional installation is advised.
 
 ## FAQ
 
@@ -207,14 +176,7 @@ Not necessarily identical. The Korean QNH80 spec lists 4K 144Hz, NQ4 AI Gen 2, S
 
 On a 1.6 million-won budget, yes. On 20 December 2026 Coupang listed the LG 65C5 stand model at 1,587,480 won and the Samsung 65QN80F from 1,585,020 won. The C6 adds brightness and 165Hz, and the 2026 QNH80 adds a newer processor and features, but the fundamentals — OLED contrast, Mini LED brightness — remain good on the 2025 models. If you do not need the new features, clearance stock is good value.
 
-## Related guides
-
-- [Sixty-Five-Inch TVs for Winter Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide) — Five TVs compared for summer sports glare, HDMI 2.1 gaming, and HDR brightness with AC-on…
-- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — Five French-door fridges compared by cu ft per household, Energy Star kWh, open-kitchen n…
-- [Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?](/en/blog/2026-gaming-consoles-scenario-guide) — Scenario picks for summer indoor gaming — SSD storage, platform exclusives, Game Pass vs…
-- [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — Five USB-C hubs for laptop travel and summer WFH: PD pass-through watts, 4K HDMI, port mi…
-- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — Five budget monitors compared by panel type, resolution, refresh rate, and ergonomics. Wo…
-## Final verdict
+## Dark room or bright room: the TV decision
 
 | If you... | Choose | Skip if... |
 | --- | --- | --- |
@@ -223,14 +185,14 @@ On a 1.6 million-won budget, yes. On 20 December 2026 Coupang listed the LG 65C5
 | Prefer Google TV and Sony processing | Sony Bravia 8 II | Budget is tight and brand premium is not needed |
 | Need a 65-inch TV around 1.6 million won | 2025 LG C5 or Samsung 65QN80F | You must have the newest brightness, 165Hz or 2026 features |
 
-### Who should buy
+**Who should buy:**
 
 - **Evening movie and console gamers who can control room light:** the LG OLED evo C6 65-inch is the 2026 OLED baseline, with four 48Gbps HDMI 2.1 ports, 165Hz on PC and Dolby Vision.
 - **Bright-room households with daytime viewing and window glare:** the Samsung Neo QLED QN90H/QNH80 brings Mini LED brightness and a matte coating (confirm the Korean QNH80 in store).
 - **A house with PS5, Xbox and a gaming PC on one TV:** the C6's four full-bandwidth HDMI 2.1 ports and 165Hz give the most headroom.
 - **A 65-inch TV around 1.6 million won:** the 2025 LG C5 (1,587,480 won) or Samsung 65QN80F (from 1,585,020 won) are strong alternatives.
 
-### Who should skip
+**Who should skip:**
 
 - **A living room with direct sun and no curtains:** the glossy OLED C6 reflects a sunlit room and is dimmer full-screen than Mini LED. Look at Neo QLED or a matte-coated model.
 - **Wide-seat off-angle viewing and perfect blacks are dealbreakers:** Mini LED shifts colour at steep angles and can show blooming; choose OLED.
@@ -238,3 +200,5 @@ On a 1.6 million-won budget, yes. On 20 December 2026 Coupang listed the LG 65C5
 - **You do not need the newest brightness, 165Hz or 2026 features:** 2025 clearance stock is 500,000–1,000,000 won cheaper.
 
 Ownership-cost note: electricity costs barely differ between the two panel types in normal use. The bigger cost swings are screen size (stepping from 65 to 75–77 inches adds a million won or more), wall mounting, a soundbar and extended warranty. Before buying, confirm the exact model number in your screen size, the HDMI 2.1 port count and the smart OS version; prices and specs vary by region and seller.
+
+For related reading on the same criteria: the 65-inch TVs compared across brightness, refresh rate and installation in the [65-inch TV buying guide](/en/blog/2026-television-buying-guide), consoles to pair with a 4K TV in the [gaming console scenario guide](/en/blog/2026-gaming-consoles-scenario-guide), a desktop monitor in the [budget monitor buying guide](/en/blog/2026-budget-monitors-buying-guide), laptop port expansion in the [USB-C hubs buying guide](/en/blog/2026-usb-c-hubs-buying-guide), and refrigerators for one to four people in the [refrigerators buying guide](/en/blog/2026-refrigerators-buying-guide).
