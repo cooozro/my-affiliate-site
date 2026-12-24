@@ -21,8 +21,8 @@ updatedAt: '2026-12-21T09:17:31.573Z'
 coverImage: >-
   /images/posts/2026-usb-c-hubs-caldigit-ts4-review/caldigit-ts4-dock-official-cover.jpg
 coverImageAlt: >-
-  CalDigit TS4 Thunderbolt 4 docking station official product photo for the
-  CalDigit TS4 review
+  CalDigit TS4 Thunderbolt 4 laptop docking station official product photo for
+  the CalDigit TS4 review
 coverImageAltKo: CalDigit TS4 썬더볼트 4 도킹스테이션 공식 상품 이미지 — CalDigit TS4 독 리뷰 대표 제품 컷
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
