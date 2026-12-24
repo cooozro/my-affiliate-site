@@ -3337,6 +3337,49 @@
       "contentHash": "2ebbbbacccabcfbdf215f9a3c56287e1fe2d82087cd6a34b2ecd4b39386e6203",
       "provider": "pexels",
       "registeredAt": "2026-12-24T08:25:34.545Z"
+    },
+    {
+      "slug": "2026-air-fryers-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T09:14:10.345Z"
+    },
+    {
+      "slug": "2026-air-fryers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/39556649/pexels-photo-39556649.jpeg",
+      "assetKey": "pexels:39556649",
+      "hash": "92a003720c52dbef24d668afa8515b1eb247b077c41a2b7aa33b93e222f7ee4f",
+      "contentHash": "92a003720c52dbef24d668afa8515b1eb247b077c41a2b7aa33b93e222f7ee4f",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T09:14:54.178Z"
+    },
+    {
+      "slug": "2026-air-fryers-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T09:14:54.184Z"
+    },
+    {
+      "slug": "2026-air-fryers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/8879639/pexels-photo-8879639.jpeg",
+      "assetKey": "pexels:8879639",
+      "hash": "fc34dd58fe998ba5be3525c22e68e7b0c23a777a4d5dc5de47a13a7dbba8ccda",
+      "contentHash": "fc34dd58fe998ba5be3525c22e68e7b0c23a777a4d5dc5de47a13a7dbba8ccda",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T09:15:12.626Z"
+    },
+    {
+      "slug": "2026-air-fryers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/8879642/pexels-photo-8879642.jpeg",
+      "assetKey": "pexels:8879642",
+      "hash": "3e3b17889bd04a2ec86c3364164ac19b82082b3f924fba4894514cd978ef5c4b",
+      "contentHash": "3e3b17889bd04a2ec86c3364164ac19b82082b3f924fba4894514cd978ef5c4b",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T09:15:12.787Z"
     }
   ]
 }

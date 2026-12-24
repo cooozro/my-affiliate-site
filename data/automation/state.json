@@ -1,5 +1,5 @@
 {
-  "topicIndex": 14,
+  "topicIndex": 3,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -22,7 +22,8 @@
     "smart-home-cameras",
     "television",
     "dishwashers",
-    "air-fryers"
+    "air-fryers",
+    "washing-machines"
   ],
   "lastPublishAt": "2026-12-24T06:50:22.993Z",
   "nextPublishAt": "2026-12-24T08:07:42.867Z",
@@ -648,11 +649,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "gaming-consoles",
-      "cluster": "gaming",
-      "at": "2026-12-20T23:48:29.471Z"
-    },
-    {
       "id": "oral-care",
       "cluster": "wellness",
       "at": "2026-12-21T01:51:11.434Z"
@@ -810,6 +806,12 @@
       "category": "kitchen",
       "taxonomyGroup": "주방가전/조리",
       "at": "2026-12-24T08:25:54.916Z"
+    },
+    {
+      "id": "washing-machines",
+      "category": "large-appliances",
+      "taxonomyGroup": "대형가전/세탁·건조",
+      "at": "2026-12-24T09:15:44.648Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1195,6 +1197,17 @@
       "fallbackReason": null,
       "keyword": null,
       "at": "2026-12-24T08:25:54.853Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "air-fryers",
+      "toneVariant": "scenario-first",
+      "slug": "2026-air-fryers-model-deep-dive",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": null,
+      "at": "2026-12-24T09:15:44.576Z"
     }
   ],
   "modelPickHistory": [
