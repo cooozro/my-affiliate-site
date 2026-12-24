@@ -42,7 +42,7 @@ automationBuffer: false
 ---
 ## Editorial Overview
 
-> AI Pick & Report rebuilds this checklist from a **single case study**: one adult in a 28 m² sealed-window rental who tried to “finish the summer cart” in one weekend — electric fan, air purifier, air fryer, wireless earbuds, and a robot vacuum — then discovered the dock, fryer drawer, and nightstand purifier could not coexist on the same floor plan. As of {{today}}, we treat that failure as methodology, not anecdote. Cross-category order beats brand prestige when lease rules, circuit amps, and three-year TCO decide comfort.
+> AI Pick & Report rebuilds this checklist from a **single case study**: one adult in a 28 m² sealed-window rental who tried to “finish the summer cart” in one weekend — electric fan, air purifier, air fryer, wireless earbuds, and a robot vacuum — then discovered the dock, fryer drawer, and nightstand purifier could not coexist on the same floor plan. As of July 24, 2026, we treat that failure as methodology, not anecdote. Cross-category order beats brand prestige when lease rules, circuit amps, and three-year TCO decide comfort.
 
 This is **not** a five-model scorecard. It is a pre-purchase gate for solo summer living across five anchors only.
 
@@ -56,7 +56,7 @@ When **not** to use this checklist: you already own central HVAC with built-in f
 
 Cross-category anchors covered here: **electric fans**, **air purifiers**, **air fryers**, **wireless earbuds**, and **robot vacuums**. No dehumidifier, no portable AC model shootout — those belong in adjacent guides once cooling path and circuit headroom are clear.
 
-Reference prices and consumable SKUs reflect public OEM and major-storefront listings as of {{today_locale}}. KRW examples use live FX at {{usd_krw_rate}} (accessory-tier illustration near **{{krw:29.99}}**).
+Reference prices and consumable SKUs reflect public OEM and major-storefront listings as of July 24, 2026. KRW examples use live FX at {{usd_krw_rate}} (accessory-tier illustration near **{{krw:29.99}}**).
 
 ### Case framing: one weekend, five carts
 
@@ -136,7 +136,7 @@ We do **not** claim proprietary seller APIs or private commerce databases. Specs
    **What to check:** Which outlets share a breaker. On a typical **15 A / 120 V** loop, plan roughly **1,800 W** continuous headroom. Sketch fridge + microwave + fryer (kitchen), purifier + chargers (bedroom), fan + laptop (living).  
    **Why it matters:** Solo apartments often look “empty” of appliances until summer stacks heat loads. The case breaker trip happened not because any single device was defective — because preheat and portable cooling overlapped. Circuit mistakes create food waste, restart friction, and landlord disputes that dwarf brand differences over three years.  
    **Red flag:** Daisy-chaining fryer, kettle, and cooling gear on one strip because the only free socket sits behind the nightstand.  
-   **Editorial read:** Amp mapping is free insurance; do it before any cart checkout on {{today}}.  
+   **Editorial read:** Amp mapping is free insurance; do it before any cart checkout on July 24, 2026.  
    **A limitation listed in official docs:** “Bundle deals” that ignore shared circuits are the fastest path from unboxing joy to Monday frustration.
 
 8. **Noise budget: stack sleep speeds, not max CFM marketing**  
@@ -147,7 +147,7 @@ We do **not** claim proprietary seller APIs or private commerce databases. Specs
    **A limitation listed in official docs:** Buying a quieter tower after ignoring schedule controls on the robot is backwards TCO: fix schedules first.
 
 9. **Build a three-year consumables sheet before treating sticker price as total cost**  
-   **What to check:** OEM filter part numbers and prices, robot bag count per box, earbud tip kits, estimated summer kWh for fan/fryer/cooling path. Add them beside purchase price as of {{today}}.  
+   **What to check:** OEM filter part numbers and prices, robot bag count per box, earbud tip kits, estimated summer kWh for fan/fryer/cooling path. Add them beside purchase price as of July 24, 2026.  
    **Why it matters:** Sealed-window summers make filters and bags land in the same billing cycle as electricity. A cheaper purifier with expensive biannual filters can lose on TCO to a slightly pricier unit with longer life. The case buyer’s “finished cart” looked affordable until month-two filter and bag SKUs arrived. Editorial standard: if year-three parts approach about 40% of purchase across the stack, reorder categories or simplify.  
    **Red flag:** “Low cost of ownership” claims with no part numbers, or “filter included” that is a one-time demo pad.  
    **Editorial read:** Spreadsheet honesty beats cart momentum — especially on weekend flash deals.  
@@ -219,7 +219,7 @@ Buy the purifier after temperature control, but only buy the fryer after you map
 
 ### How do I estimate three-year TCO without a proprietary price database?
 
-Add public OEM filter and bag MSRPs × expected annual changes, plus a rough summer kWh guess from nameplate watts × hours. Compare that sum to sticker price as of {{today}}. If consumables approach a large share of purchase across the five-category stack, simplify (e.g., stick vacuum instead of auto-empty) before chasing brand upgrades.
+Add public OEM filter and bag MSRPs × expected annual changes, plus a rough summer kWh guess from nameplate watts × hours. Compare that sum to sticker price as of July 24, 2026. If consumables approach a large share of purchase across the five-category stack, simplify (e.g., stick vacuum instead of auto-empty) before chasing brand upgrades.
 
 ### Why does this case-study checklist put pass-through width above any category “best of” list?
 
@@ -240,7 +240,7 @@ When every gate here passes and you need model-level CFM tables, CADR shortlists
 - [Portable SSD Specs Decoded: USB Speed Tiers, TBW, and Backup Routines That Hold Up](/en/blog/2026-portable-ssd-explainer) — USB Gen tiers, TBW endurance, and backup workflows for vacation photos, dorm moves, and s…
 ## Final Verdict
 
-The case-study apartment did not fail because the brands were wrong. It failed because **five categories checked out before one floor plan was taped**. For one-person summer rentals, priority stays: **lane clearance → fan/cooling path → CADR-fit purifier → circuit-safe air fryer → earbuds noise budget → robot only with dock space** — then a three-year sheet for filters, bags, and kWh as of {{today}}.
+The case-study apartment did not fail because the brands were wrong. It failed because **five categories checked out before one floor plan was taped**. For one-person summer rentals, priority stays: **lane clearance → fan/cooling path → CADR-fit purifier → circuit-safe air fryer → earbuds noise budget → robot only with dock space** — then a three-year sheet for filters, bags, and kWh as of July 24, 2026.
 
 On a cost-effectiveness basis, this report would rather own three categories that clear every gate than five that fight each other nightly. Cross-category value is the stack you still run through sealed-window weeks in year three — not the cart that looked complete on a single Sunday.
 

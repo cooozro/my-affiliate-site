@@ -39,13 +39,34 @@ import {
   hasEditorialOverviewSection,
   hasFinalVerdictSection,
   hasMethodologySection,
-  hasRelatedGuidesSection,
+  listH2Headings,
 } from "./content-body-utils.mjs";
 const WHO_SHOULD_BUY_PATTERN =
   /(Who should buy|이런 분께 추천|이런 분에게 추천)/i;
 const WHO_SHOULD_SKIP_PATTERN =
   /(Who should skip|이런 분은 패스)/i;
 const CONCLUSION_PATTERN = /##\s*(결론|Conclusion)/i;
+const MIN_INTERNAL_BLOG_LINKS = 3;
+// Closing decision/verdict heading — any natural wording counts as long as the
+// article ends with a clear recommendation section. The old fixed label
+// ("Final Verdict" / "최종 평가") is accepted but no longer the only option.
+const DECISION_HEADING_RE =
+  /(verdict|bottom line|final (?:word|call|takeaway|recommendation|pick|buy)|decision|conclusion|who should (?:buy|skip)|buy or skip|should you buy|worth (?:it|buying)|총평|결론|최종|판단|추천|결정|사야|건너뛰|패스)/i;
+
+function countInternalBlogLinks(body, selfSlug) {
+  const seen = new Set();
+  for (const match of String(body ?? "").matchAll(INTERNAL_BLOG_LINK_RE)) {
+    const target = match[1];
+    if (target === selfSlug || seen.has(target)) continue;
+    seen.add(target);
+  }
+  return seen.size;
+}
+
+export function hasDecisionSection(body) {
+  if (hasFinalVerdictSection(body)) return true;
+  return listH2Headings(body).some((heading) => DECISION_HEADING_RE.test(heading));
+}
 const SCENARIO_PATTERN =
   /##\s*(Scenario:\s|시나리오:\s)/i;
 const SCENARIO_HEADER_RE = /^##\s*(Scenario:|시나리오:)/;
@@ -214,11 +235,14 @@ function auditShared(root, slug, locale, raw, profile, options) {
     return issues;
   }
 
-  // Analysis methodology belongs on /about. Editorial Overview is no longer a required stamp;
-  // section order comes from per-draft variants.
+  // Analysis methodology belongs on /about. Neither Editorial Overview nor a fixed
+  // "Related guides" heading is required (repeated fixed H2s = scaled-content signal).
+  // The substance stays: at least 3 internal links to other published posts.
 
-  if (!hasRelatedGuidesSection(body)) {
-    issues.push(`${label}: missing Related guides / 관련 가이드 internal links section`);
+  if (countInternalBlogLinks(body, slug) < MIN_INTERNAL_BLOG_LINKS) {
+    issues.push(
+      `${label}: needs at least ${MIN_INTERNAL_BLOG_LINKS} internal links to other published posts (/en/blog/… or /ko/blog/…) — any natural section, no fixed heading required`,
+    );
   }
 
   return { issues, body, label };
@@ -236,8 +260,8 @@ function auditBuyingGuide(body, label) {
     issues.push(`${label}: missing comparison table`);
   }
 
-  if (!hasFinalVerdictSection(body)) {
-    issues.push(`${label}: missing Final Verdict section`);
+  if (!hasDecisionSection(body)) {
+    issues.push(`${label}: missing a closing verdict / decision section (any natural heading — e.g. verdict, bottom line, 총평, 결론)`);
   }
 
   if (!WHO_SHOULD_BUY_PATTERN.test(body)) {
@@ -270,13 +294,13 @@ function auditHeadToHead(body, label) {
 
   if (
     !/(Scenario winners|시나리오별 승자|Scenario winner)/i.test(body) &&
-    !hasFinalVerdictSection(body)
+    !hasDecisionSection(body)
   ) {
-    issues.push(`${label}: missing Scenario winners or Final Verdict section`);
+    issues.push(`${label}: missing Scenario winners or a closing verdict / decision section`);
   }
 
-  if (!hasFinalVerdictSection(body)) {
-    issues.push(`${label}: missing Final Verdict section`);
+  if (!hasDecisionSection(body)) {
+    issues.push(`${label}: missing a closing verdict / decision section (any natural heading — e.g. verdict, bottom line, 총평, 결론)`);
   }
 
   return issues;
@@ -310,8 +334,8 @@ function auditScenarioGuide(body, label) {
     issues.push(`${label}: missing comparison table`);
   }
 
-  if (!hasFinalVerdictSection(body)) {
-    issues.push(`${label}: missing Final Verdict section`);
+  if (!hasDecisionSection(body)) {
+    issues.push(`${label}: missing a closing verdict / decision section (any natural heading — e.g. verdict, bottom line, 총평, 결론)`);
   }
 
   return issues;
@@ -342,8 +366,8 @@ function auditChecklist(body, label) {
     issues.push(`${label}: checklist needs at least 7 numbered items (found ${listItems})`);
   }
 
-  if (!hasFinalVerdictSection(body)) {
-    issues.push(`${label}: missing Final Verdict section`);
+  if (!hasDecisionSection(body)) {
+    issues.push(`${label}: missing a closing verdict / decision section (any natural heading — e.g. verdict, bottom line, 총평, 결론)`);
   }
 
   return issues;
@@ -397,8 +421,8 @@ function auditModelDeepDive(body, label, data = {}, options = {}) {
     issues.push(`${label}: missing Who should skip / 이런 분은 패스 section`);
   }
 
-  if (!hasFinalVerdictSection(body)) {
-    issues.push(`${label}: missing Final Verdict section`);
+  if (!hasDecisionSection(body)) {
+    issues.push(`${label}: missing a closing verdict / decision section (any natural heading — e.g. verdict, bottom line, 총평, 결론)`);
   }
 
   const bodyImgs = countInBodyPostImages(body);

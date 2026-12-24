@@ -4,7 +4,7 @@ title: >-
   on the same scorecard
 description: >-
   Checklist head-to-head at a $300 cap—CADR/$, CFM/W, Wh/$, and IP×runtime with
-  reference MSRP checked {{today}}.
+  reference MSRP checked December 24, 2026.
 date: '2026-12-24'
 tags:
   - under 300 home tech
@@ -44,7 +44,7 @@ coverImageSourceUrl: >-
 
 ## Editorial Overview
 
-Run this page when **one spend (about $300 / about {{krw:300}})** must choose between unrelated home-tech aisles: budget monitors, electric fans, air purifiers, power banks, and Bluetooth speakers. We score each lane on **its own efficiency metric** (not brand halo), using manufacturer sheets and major-retailer list prices verified **{{today}}**. Sourcing rules live on [/about](/en/about)—no seller-only dashboards and no lab claims.
+Run this page when **one spend (about $300 / about {{krw:300}})** must choose between unrelated home-tech aisles: budget monitors, electric fans, air purifiers, power banks, and Bluetooth speakers. We score each lane on **its own efficiency metric** (not brand halo), using manufacturer sheets and major-retailer list prices verified **December 24, 2026**. Sourcing rules live on [/about](/en/about)—no seller-only dashboards and no lab claims.
 
 **Three-line takeaway:** (1) Rank candidates on **CADR per dollar, CFM per watt, watt-hours per dollar, and IP rating × playback hours**. (2) **Sealed winter rooms** often need filtration or air mixing before portable audio. (3) Hold **15–20%** of the cap for filters, arms, and PD cables so “under $300” survives checkout.
 
@@ -64,7 +64,7 @@ Queries like **best home tech under 300 dollars cross category comparison 2026**
 | Portable power | Slim 10K pack | Wh per $ | Winter trips + laptop |
 | Audio | Indoor smart speaker | IP × runtime | You lack rugged portable sound |
 
-*Reference list prices as of {{today}}. Street promos move totals—re-check carts.*
+*Reference list prices as of December 24, 2026. Street promos move totals—re-check carts.*
 
 ---
 
@@ -78,7 +78,7 @@ Queries like **best home tech under 300 dollars cross category comparison 2026**
 | Power bank | UGREEN 145W 25K class | about $79–$99 / {{krw:79}}–{{krw:99}} | Wh per $ | Pocket weight |
 | Speaker | JBL Clip 5 / Sony SRS-XB100 class | about $49–$59 / {{krw:49}}–{{krw:59}} | IP67 × hours | No desk upgrade |
 
-*Checked {{today}} against published spec PDFs and listed MSRP—not live seller APIs.*
+*Checked December 24, 2026 against published spec PDFs and listed MSRP—not live seller APIs.*
 
 ---
 
@@ -88,7 +88,7 @@ Queries like **best home tech under 300 dollars cross category comparison 2026**
 
 Retail endcaps love **$279–$299.99** / {{krw:299.99}} because they eat the whole mental budget. One maxed monitor can erase a **purifier + circulator** pair that improves sleep faster when your screen is merely small, not unreadable.
 
-### What the same $300 buys in late {{today_locale}} versus last winter
+### What the same $300 buys in late December 24, 2026 versus last winter
 
 Monitor dollars stretch: 27-inch IPS lists that sat nearer $240 twelve months ago often land **$169–219** today. **20K–25K mAh** packs with **65–145 W** USB-C peaks routinely list **under $99**. Compact true-HEPA boxes commonly sit **$149–169** before holiday coupons. Fans and clip speakers improve slowly—wins are motor efficiency and tighter **IP67** seals, not half-price headlines.
 
@@ -102,7 +102,7 @@ Numbers come from manufacturer PDFs, Energy Guide tags where posted, and open re
 
 ### Ranked scorecard with category column
 
-| Rank | Category | Representative class | MSRP ({{today}}) | Checklist hook | 3-year note |
+| Rank | Category | Representative class | MSRP (December 24, 2026) | Checklist hook | 3-year note |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Monitor | HP M27fw 27" FHD IPS | about $199 | Daily pixel hours | Budget arm if low |
 | 2 | Purifier | Coway Airmega 150 | about $159 | CADR / $ | Filter packs yearly |
@@ -110,13 +110,13 @@ Numbers come from manufacturer PDFs, Energy Guide tags where posted, and open re
 | 4 | Fan | Lasko 3300 box fan | about $59 | CFM / W | Low kWh |
 | 5 | Speaker | JBL Clip 5 | about $59 | IP67 × hours | Outdoor wear |
 
-### Reference MSRP snapshot as of {{today}}
+### Reference MSRP snapshot as of December 24, 2026
 
 Table rows are **class anchors**, not carts. Sales tax, HDMI, and first filter packs belong in the same spreadsheet; otherwise rank order flips when accessories appear.
 
 **Worked purifier TCO:** Assume **$159** hardware + **$45/year** genuine filter × 3 years → **$294** before electricity—nearly the whole cap. Run auto/sleep modes in bedrooms, not 24/7 turbo beside renovation dust.
 
-*Verified against published specs (checked {{today}}).*
+*Verified against published specs (checked December 24, 2026).*
 
 ---
 
@@ -400,4 +400,4 @@ At **$300 / {{krw:300}}**, fund the lane that clears the **most weekly friction 
 
 Shoppers who need **whole-home HVAC or window AC** should not pretend a **$300** basket replaces zoning. Anyone without **15–20% accessory headroom** should delay until filters, arms, and PD cables fit in the same cart. If **travel rhythm is zero**, skip premium banks and speakers until desk and air lanes are solved.
 
-**Bottom line:** Treat $300 as a **checklist-driven priority auction across categories**—win with spec efficiency (CADR/$, CFM/W, Wh/$, IP × runtime), then verify carts on {{today}} listings before checkout.
+**Bottom line:** Treat $300 as a **checklist-driven priority auction across categories**—win with spec efficiency (CADR/$, CFM/W, Wh/$, IP × runtime), then verify carts on December 24, 2026 listings before checkout.

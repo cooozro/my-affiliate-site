@@ -44,6 +44,7 @@ Run before commit: `npm run content:validate`
 - **Varied headlines** — avoid repeating `2026 가성비 X TOP 5 — …` on every post; see `scripts/lib/editorial-standards.mjs`
 - **Honest sourcing** — never claim proprietary seller APIs or fake database field names (`sale_price_usd`, `판매자 API`, etc.); cite public manufacturer specs, listed prices, and open reviews. Methodology belongs on `/about`.
 - **Section variants** — each draft is assigned one of 3 H2 skeletons per content profile so posts do not share a single spine. Vary sentence structure, transitions, and table layout versus other articles on this site.
+- **Unique H2 stack per article** — write headings for this article's own models, price band and question; never reuse another post's heading list. Do not stamp the fixed labels `Editorial Overview / 편집부 개요`, `Related guides / 관련 가이드`, `Final Verdict / 최종 평가`, or `Key takeaways / 핵심 정리` on every post (only the functional FAQ heading `## FAQ` / `## 자주 묻는 질문` is fixed). Do not write a topic, model pair, or shortlist an existing post already covers (last 30 days especially).
 - Both **`en.md` and `ko.md`** for every public post
 - **Korean Hangul only** — no Hanja/CJK ideographs in `ko.md` (use `과대`, `독창적`, etc.). Auto-repair + validation: `scripts/lib/guardian/content-policy.mjs`
 - Semantic headings (`##`, `###`), tables for comparisons, internal links where natural
@@ -55,7 +56,7 @@ Run before commit: `npm run content:validate`
 Editorial results (shopping malls filtered out) share these reader-value signals; the writer prompt (`scripts/automation/writer-system-prompt.mjs` + `prompts.mjs`, source `scripts/lib/guardian/serp-insight.mjs`) requires them:
 
 - **Quick answer first** — 3-line takeaway or at-a-glance table right after the intro (not a cloned "Editorial Overview" label)
-- **Checked-on date + source footnote under every comparison/TCO table** — use `{{today}}` / `{{today_ko}}` placeholders when `liveData: true`
+- **Checked-on date + source footnote under every comparison/TCO table** — use `{{today_ko}}` (KO) / `{{today_locale}}` (EN) placeholders when `liveData: true`
 - **Decision order** — what to decide first → second → third (e.g. station → mop → sensors → home layout)
 - **Situation → pick → why table** — maps real home situations to a model and a one-line reason
 - **Why roundups disagree** — short editorial judgment paragraph on test conditions, station tier and price snapshot
@@ -77,7 +78,7 @@ For posts with `liveData: true` in frontmatter, the site resolves at render time
 
 | Placeholder | Example output |
 | --- | --- |
-| `{{today}}` | June 25, 2026 |
+| `{{today}}` | June 25, 2026 (legacy alias — prefer `{{today_ko}}` / `{{today_locale}}`) |
 | `{{today_ko}}` | 2026년 6월 25일 |
 | `{{today_locale}}` | Locale-aware date |
 | `{{usd_krw_rate}}` | Current USD/KRW (Frankfurter API) |
@@ -85,7 +86,7 @@ For posts with `liveData: true` in frontmatter, the site resolves at render time
 
 A data disclaimer is shown automatically below the cover image.
 
-**Do not hardcode exchange rates or “as of” dates** in `liveData` posts. If the FX API is down, the renderer must show the official-retailer fallback — never a invented USD/KRW number.
+**Do not hardcode exchange rates** in `liveData` posts — keep `{{usd_krw_rate}}` / `{{krw:…}}` so the renderer shows the live rate (and the official-retailer fallback if the FX API is down; never an invented USD/KRW number). **Write the checked-on date as the actual date the specs were verified** (the post's `date`) — the bare `{{today}}` token was retired on 2026-12-24 and replaced with that fixed check date in existing posts; use `{{today_ko}}` / `{{today_locale}}` only when a live render date is genuinely intended.
 
 Every article also shows a **transparency notice**: the report is a spec + open-review cross-check, not a hands-on lab test of a physical unit.
 

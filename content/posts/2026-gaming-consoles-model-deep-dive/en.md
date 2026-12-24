@@ -43,7 +43,7 @@ publishedAt: '2026-12-22T00:14:51.000Z'
 ---
 ## Editorial Overview
 
-Sony positions the **PlayStation 5 Pro** as a mid-generation refresh for players who already own a 4K TV and want higher, more stable frame rates in games that ship Pro-specific graphics modes. This deep-dive stays on one SKU: we cross-check Sony’s published hardware notes, listed US MSRP, PS Plus subscription tiers, and open reviews—without claiming hands-on lab measurements. Pricing context refreshes on **{{today_locale}}**; where USD matters we pair list prices with **{{krw:699.99}}**-style conversions at **{{usd_krw_rate}}**.
+Sony positions the **PlayStation 5 Pro** as a mid-generation refresh for players who already own a 4K TV and want higher, more stable frame rates in games that ship Pro-specific graphics modes. This deep-dive stays on one SKU: we cross-check Sony’s published hardware notes, listed US MSRP, PS Plus subscription tiers, and open reviews—without claiming hands-on lab measurements. Pricing context refreshes on **December 22, 2026**; where USD matters we pair list prices with **{{krw:699.99}}**-style conversions at **{{usd_krw_rate}}**.
 
 **Editorial read:** We weighted **install size growth** (100GB+ blockbusters), **whether your TV can actually use 120Hz HDMI 2.1**, and **three-year subscription cost** alongside the console MSRP. If you only play a few Sony exclusives a year, the console can be the smaller bill.
 
@@ -51,7 +51,7 @@ Sony positions the **PlayStation 5 Pro** as a mid-generation refresh for players
 
 Winter indoor hours—dry heated rooms, year-end downtime, and travel weeks stuck in hotels—push a lot of households toward a single “living-room gaming” box. The PS5 Pro enters that conversation not as a brand-new generation, but as a **faster GPU + larger internal SSD** upgrade path for people already deep in PlayStation libraries.
 
-Sony lists the PS5 Pro at **$699.99** in the US. On **{{today}}**, that converts to about **{{krw:699.99}}** at **{{usd_krw_rate}}**—before tax, accessories, or regional bundles. The base **PlayStation 5 Slim** and **Xbox Series X** still anchor the market below that price, which makes the Pro a **marginal-performance** buy unless your game backlog or display justifies the premium.
+Sony lists the PS5 Pro at **$699.99** in the US. On **December 22, 2026**, that converts to about **{{krw:699.99}}** at **{{usd_krw_rate}}**—before tax, accessories, or regional bundles. The base **PlayStation 5 Slim** and **Xbox Series X** still anchor the market below that price, which makes the Pro a **marginal-performance** buy unless your game backlog or display justifies the premium.
 
 ## At-a-glance spec sheet
 
@@ -61,7 +61,7 @@ Sony lists the PS5 Pro at **$699.99** in the US. On **{{today}}**, that converts
 
 | Item | PlayStation 5 Pro (Sony published) | What it means in a real setup |
 | --- | --- | --- |
-| US MSRP | $699.99 (listed) | About **{{krw:699.99}}** at **{{usd_krw_rate}}** on **{{today}}** |
+| US MSRP | $699.99 (listed) | About **{{krw:699.99}}** at **{{usd_krw_rate}}** on **December 22, 2026** |
 | Internal storage | 2TB SSD | More room for 80–120GB AAA installs before adding USB storage |
 | Optical drive | Not included; disc drive sold separately | Budget a drive if you buy physical discs |
 | Video output | Up to 4K at higher frame rates in supported titles; 8K output listed for future-facing TVs | Needs HDMI 2.1 bandwidth and a TV that accepts 4K/120Hz |
@@ -106,7 +106,7 @@ The Pro is built for **4K displays with HDMI 2.1**. If your TV tops out at 4K/60
 
 Multiplayer on PlayStation still routes through **PS Plus Essential** at minimum. **Extra** adds a rotating catalog; **Premium** adds classics and streaming trials in supported regions.
 
-Sony’s US list pricing for **PS Plus Extra** has been **$29.99 per month** in many periods—about **{{krw:29.99}}** at **{{usd_krw_rate}}** on **{{today}}**. Over three years, paying monthly at that tier adds **roughly $1,080** before tax, independent of the console price. That is not a hidden fee; it is the difference between “buying a box” and “renting a library.” Game Pass on Xbox uses different tiers—see the rival section below.
+Sony’s US list pricing for **PS Plus Extra** has been **$29.99 per month** in many periods—about **{{krw:29.99}}** at **{{usd_krw_rate}}** on **December 22, 2026**. Over three years, paying monthly at that tier adds **roughly $1,080** before tax, independent of the console price. That is not a hidden fee; it is the difference between “buying a box” and “renting a library.” Game Pass on Xbox uses different tiers—see the rival section below.
 
 | Cost line (illustrative, US list) | Year 1 | Years 1–3 |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ Microsoft’s **Xbox Series X** remains the clean rival: similar 4K positioning,
 
 | Topic | PlayStation 5 Pro | Xbox Series X |
 | --- | --- | --- |
-| List hardware anchor | $699.99 (~{{krw:699.99}}) | Lower MSRP band (check current bundles on **{{today}}**) |
+| List hardware anchor | $699.99 (~{{krw:699.99}}) | Lower MSRP band (check current bundles on **December 22, 2026**) |
 | Internal storage | 2TB | 1TB (expandable via storage cards) |
 | Disc drive | Optional add-on | Included on typical retail SKU |
 | Subscription pitch | PS Plus Extra about $29.99/mo (~{{krw:29.99}}) | Game Pass tiers vary—compare before locking in |
@@ -177,7 +177,7 @@ Only if you want the catalog subscription on top of multiplayer. Essential cover
 
 You may notice **faster loads** and **slightly steadier frame pacing** in some Pro modes, but you will not unlock 120Hz output the TV cannot display. The upgrade shines when the display and HDMI chain support higher refresh and VRR.
 
-### Is the PS5 Pro worth it over the PS5 Slim in late {{today}}?
+### Is the PS5 Pro worth it over the PS5 Slim in late December 22, 2026?
 
 Worth it if storage and specific Pro patches solve problems you have today—not hypothetical future titles. If your Slim still has free SSD space and your games look fine, waiting for a bundle or spending the difference on a TV upgrade often improves the experience more per dollar.
 
@@ -192,4 +192,4 @@ Worth it if storage and specific Pro patches solve problems you have today—not
 
 **Verdict: wait for most upgraders; buy if storage and named Pro patches are already blocking you.**
 
-The PlayStation 5 Pro is a credible mid-gen refinement—**2TB**, stronger ray tracing headroom, and a clear path for Sony-first players. At **$699.99** (~**{{krw:699.99}}** on **{{today}}**) plus optional disc hardware and **PS Plus** tiers that can run **$29.99/month** (~**{{krw:29.99}}**), it is easy to pay twice: once for silicon, again for subscriptions. Skip if you are platform-agnostic on a 60Hz TV; upgrade if your PS5’s SSD is full and the games you play today already advertise Pro modes.
+The PlayStation 5 Pro is a credible mid-gen refinement—**2TB**, stronger ray tracing headroom, and a clear path for Sony-first players. At **$699.99** (~**{{krw:699.99}}** on **December 22, 2026**) plus optional disc hardware and **PS Plus** tiers that can run **$29.99/month** (~**{{krw:29.99}}**), it is easy to pay twice: once for silicon, again for subscriptions. Skip if you are platform-agnostic on a 60Hz TV; upgrade if your PS5’s SSD is full and the games you play today already advertise Pro modes.

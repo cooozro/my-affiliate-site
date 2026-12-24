@@ -7,12 +7,10 @@ import path from "path";
 import matter from "gray-matter";
 
 import { MIN_EN_BODY_BYTES } from "./content-profiles.mjs";
+import { insertBeforeFinalH2Section } from "./content-body-utils.mjs";
 import { inferPostTopic } from "./infer-post-topic.mjs";
 import { writeLocaleFileWithBump } from "./post-updated-at.mjs";
 import { listPublishedSlugs } from "./content-quality.mjs";
-
-const INSERT_BEFORE_RE =
-  /^##\s*(Related guides|관련 가이드|Final Verdict|최종 평가|Conclusion|결론)\s*$/m;
 
 const SUPPLEMENT_BY_CLUSTER = {
   "air-conditioning": {
@@ -97,20 +95,13 @@ export function expandEnglishBodyIfNeeded(body, slug, data, options = {}) {
     return { body: trimmed, changed: false, repairs };
   }
 
-  let newBody;
-  const match = trimmed.match(INSERT_BEFORE_RE);
-  if (match?.index != null) {
-    newBody = `${trimmed.slice(0, match.index).trimEnd()}\n\n${supplement}${trimmed.slice(match.index).trimStart()}`;
-  } else {
-    newBody = `${trimmed}\n\n${supplement}`.trim();
-  }
+  // Insert before the body's final H2 section (whatever its label is) instead of
+  // anchoring on fixed H2 labels like Related guides / Final Verdict / Conclusion.
+  let newBody = insertBeforeFinalH2Section(trimmed, supplement);
 
   if (enBodyBytes(newBody) < minBytes && !alreadyHasSupplement(newBody, GENERIC_SUPPLEMENT.heading)) {
     const generic = buildSupplementBlock("general");
-    const genericMatch = newBody.match(INSERT_BEFORE_RE);
-    if (genericMatch?.index != null) {
-      newBody = `${newBody.slice(0, genericMatch.index).trimEnd()}\n\n${generic}${newBody.slice(genericMatch.index).trimStart()}`;
-    }
+    newBody = insertBeforeFinalH2Section(newBody, generic);
   }
 
   if (newBody === trimmed) {

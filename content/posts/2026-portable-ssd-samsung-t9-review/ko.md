@@ -186,13 +186,13 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 <p><a href="https://s.click.aliexpress.com/e/_c3lAh3hT" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 마그네틱 SSD 현재 가격 보기 →</strong></a></p>
 
-### 3. Kodak X200 포터블 SSD (USB 3.1 Type-C, 256GB약 2TB) — $412.89
+### 3. Kodak X200 포터블 SSD (USB 3.1 Type-C, 256GB–2TB) — $412.89
 
 ![Kodak X200 포터블 SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S3e1c0b210fd34dfe8e60fb9c4802a7dfX.jpg)
 
 판매 제목에 **Kodak X200 Portable SSD, 2TB 1TB 512GB 256GB, USB 3.1 Type C, External Solid State Drive for PS4 Laptop MacBook PC**라고 적힌 리스팅입니다. 표시 정가 $860.19에서 52% 할인된 $412.89로 조회됐고, 최근 주문 수 397건, 평점 98.0%입니다.
 
-**장점:** 평점 98.0%의 Kodak 브랜드 포터블 SSD로, 256GB약 2TB 옵션과 USB 3.1 Type-C를 표기합니다.
+**장점:** 평점 98.0%의 Kodak 브랜드 포터블 SSD로, 256GB–2TB 옵션과 USB 3.1 Type-C를 표기합니다.
 
 **한계:** USB 3.1 Type-C(10Gbps 이하) 체급이라 T9의 2,000MB/s보다 느리고, 옵션별 가격·관부가세 확인이 필요합니다.
 

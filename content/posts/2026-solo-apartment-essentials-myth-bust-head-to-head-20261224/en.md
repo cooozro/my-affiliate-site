@@ -3,9 +3,9 @@ title: >-
   Myth check: solo apartment essentials—fans, purifiers, earbuds, air fryers,
   and robot vacs that earn shelf space
 description: >-
-  Cross-category head-to-head for 1-person studios: cooling myths, 15–25 m²
-  CADR, transit earbuds, countertop cooking load, and dock footprint—checked
-  {{today}}.
+  Cross-category head-to-head for studios: cooling myths, 15–25 m² CADR,
+  transit earbuds, countertop cooking load, and dock footprint—checked
+  December 24, 2026.
 date: '2026-12-24'
 tags:
   - solo apartment
@@ -21,6 +21,7 @@ writingMode: benchmark
 toneVariant: myth-bust
 draft: true
 liveData: true
+automationBuffer: false
 createdAt: '2026-12-24T00:45:10.000Z'
 imageSearchKeywords:
   - small apartment living room essentials
@@ -43,7 +44,7 @@ coverImageSourceUrl: >-
 
 ## Editorial Overview
 
-This head-to-head lines up **five starter lanes** for one-person apartments—electric fans, air purifiers, wireless earbuds, air fryers, and robot vacuums—using public datasheets and major-retailer list prices verified **{{today}}**. Winter sealed windows, fin-style heat, and holiday travel push **filtration and commute audio** ahead of summer-only cooling fantasies. Spec cross-check rules live on [/about](/en/about); we do not operate a private seller database.
+This head-to-head lines up **five starter lanes** for one-person apartments—electric fans, air purifiers, wireless earbuds, air fryers, and robot vacuums—using public datasheets and major-retailer list prices verified **December 24, 2026**. Winter sealed windows, fin-style heat, and holiday travel push **filtration and commute audio** ahead of summer-only cooling fantasies. Spec cross-check rules live on [/about](/en/about); we do not operate a private seller database.
 
 **Three-line takeaway:** (1) A studio fails on **outlet maps and aisle width**, not on missing a seventh gadget list. (2) **Circulation plus filtration** usually beats one oversized cooling purchase when windows stay shut. (3) Budget **HEPA packs, mop pads, and dock clearance**—solo flats hide accessories nowhere.
 
@@ -65,7 +66,7 @@ Search results for *single person apartment essential appliances buying guide 20
 | Counter cooking | Ninja AF101 vs Cosori Lite 2.1 qt | about $70–$100 / {{krw:70}}–{{krw:100}} | Basket liters vs depth | Stove heat loads the room |
 | Floor care | Roborock Q5 Max+ class vs eufy L60 class | about $280–$450 / {{krw:280}}–{{krw:450}} | Dock depth + coverage/h | Crumbs under desk daily |
 
-*Reference MSRP snapshots as of {{today}}. Bundles move street prices—re-check carts before paying.*
+*Reference MSRP snapshots as of December 24, 2026. Bundles move street prices—re-check carts before paying.*
 
 ---
 
@@ -221,7 +222,7 @@ Self-empty docks add **35–45 cm depth** plus **bag or dust-bin purchases**. Bu
 | Air fryers | Ninja AF101 or Cosori Lite 2.1 qt | You eat out seven nights or share a full-size oven |
 | Robot vacuums | Roborock Q5 Max+ class (mapping) / eufy L60 class (budget dock) | Floor is **<50% clear** nightly or you own a great stick already |
 
-*Checked against manufacturer specs and public list prices {{today}}.*
+*Checked against manufacturer specs and public list prices December 24, 2026.*
 
 ---
 
@@ -250,7 +251,7 @@ Who should skip the whole bundle: **frequent movers** with furnished kitchens, *
 
 ## Why roundups disagree on solo-apartment lists
 
-Editorial roundups split because **test rooms differ**: a 12 m² carpeted bedroom rewards different CADR than a 25 m² concrete studio. Some labs prioritize **dB(A) at turbo**; renters prioritize **landlord-safe install**. Price snapshots from **{{today}}** drift with holiday bundles—re-check before treating a roundup rank as law.
+Editorial roundups split because **test rooms differ**: a 12 m² carpeted bedroom rewards different CADR than a 25 m² concrete studio. Some labs prioritize **dB(A) at turbo**; renters prioritize **landlord-safe install**. Price snapshots from **December 24, 2026** drift with holiday bundles—re-check before treating a roundup rank as law.
 
 ---
 

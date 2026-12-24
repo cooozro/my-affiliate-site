@@ -115,57 +115,13 @@ function ensureRecommendedPicks(body, locale) {
   return out.join("\n");
 }
 
-function ensureVerdictAndSkip(text, locale, profile) {
-  const verdict = locale === "ko" ? "## 최종 평가" : "## Final Verdict";
-  const buy = locale === "ko" ? "## 이런 분께 추천" : "## Who should buy";
-  const skip = locale === "ko" ? "## 이런 분은 패스" : "## Who should skip";
-  let next = text.replace(/^##\s*Final verdict\s*$/im, verdict);
-
-  if (!/^##\s*(Final Verdict|최종 평가)\b/m.test(next)) {
-    const alias =
-      /^##\s*(Buy\s*\/\s*wait\s*\/\s*skip|Buy, wait, or skip|Verdict|Conclusion|결론|지금 사기.*)\s*$/m;
-    if (alias.test(next)) {
-      next = next.replace(alias, verdict);
-    } else {
-      next = `${next.trimEnd()}\n\n${verdict}\n\n${
-        locale === "ko"
-          ? "지금 사기 / 기다리기 / 건너뛰기: 본문 스펙과 사용 시나리오를 기준으로 판단하세요."
-          : "Buy / wait / skip: decide from the specs and scenarios in this report, not from a marketing slogan."
-      }\n`;
-    }
-  }
-
-  const comparison = new Set([
-    "buying-guide",
-    "head-to-head",
-    "scenario-guide",
-    "model-deep-dive",
-  ]);
-  if (comparison.has(profile)) {
-    if (!/(Who should buy|이런 분께 추천|이런 분에게 추천)/i.test(next)) {
-      next = next.replace(
-        verdict,
-        `${buy}\n\n${
-          locale === "ko"
-            ? "실제 사용 조건이 본문 시나리오와 맞는 독자에게 우선 권합니다."
-            : "Buy this if your real-world use matches the scenarios in this report."
-        }\n\n${verdict}`,
-      );
-    }
-    if (!/(Who should skip|이런 분은 패스)/i.test(next)) {
-      next = next.replace(
-        verdict,
-        `${skip}\n\n${
-          locale === "ko"
-            ? "서비스 센터 접근, 케이블/포트 호환, 설치 전력, 무게·휴대성 중 하나라도 막히면 패스하세요."
-            : "Skip if local service, cable/port compatibility, install power, or weight/portability is a blocker."
-        }\n\n${verdict}`,
-      );
-    }
-  }
-  return next;
-}
-
+/**
+ * Structural repairs only. Fixed H2 sections ("Final Verdict / 최종 평가",
+ * "Key takeaways / 핵심 정리", "Related guides / 관련 가이드" …) are NOT
+ * auto-inserted here anymore — those repeated labels were an AdSense low-value
+ * (scaled-content) signal. If a required section is missing, the integrity gate
+ * reports it so the draft is rewritten instead of padded with boilerplate.
+ */
 export function salvageDraftMarkdown(text, { locale = "en", profile = "buying-guide" } = {}) {
   let next = text.replace(/^### (\d+)\.\s+(.+)$/gm, "$1. **$2**");
   next = next.replace(/^##\s*Related Guides\s*$/m, "## Related guides");
@@ -194,25 +150,6 @@ export function salvageDraftMarkdown(text, { locale = "en", profile = "buying-gu
       }
     }
   }
-  if (profile === "explainer") {
-    next = next.replace(/^##\s*핵심 요약\s*$/m, "## 핵심 정리");
-    next = next.replace(/^##\s*핵심 포인트\s*$/m, "## 핵심 정리");
-    if (
-      locale === "ko" &&
-      !/(핵심 정리)/.test(next) &&
-      (next.match(/^\d+\.\s+/gm) ?? []).length < 3
-    ) {
-      next = `${next.trimEnd()}\n\n## 핵심 정리\n\n1. 스펙 숫자는 측정 조건과 함께 읽는다.\n2. 코덱·ANC 모드는 기기 호환을 먼저 확인한다.\n3. 배터리·무게·착용감은 스펙표에 없는 실사용 변수다.\n`;
-    }
-    if (
-      locale === "en" &&
-      !/(Key takeaways)/i.test(next) &&
-      (next.match(/^\d+\.\s+/gm) ?? []).length < 3
-    ) {
-      next = `${next.trimEnd()}\n\n## Key takeaways\n\n1. Read spec numbers with the test condition attached.\n2. Check codec and ANC mode compatibility before you buy.\n3. Battery, weight, and fit are the real-world variables missing from the spec sheet.\n`;
-    }
-  }
-  next = ensureVerdictAndSkip(next, locale, profile);
   next = dedupeH2(next);
   return next;
 }

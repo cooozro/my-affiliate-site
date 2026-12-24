@@ -30,7 +30,7 @@ updatedAt: '2026-12-21T09:17:31.608Z'
 
 ## Work Through These Checks in Sequence
 
-Power bank specs look simple—mAh, watts, ports—but shopping in the wrong order leads to a heavy brick that charges slowly and barely survives a year. As of {{today}}, the most useful checklist still starts with capacity and power delivery, then port mix, then safety and long-term cost. This sequence keeps you from overspending on a headline mAh number while ignoring the port and certification details that decide whether a bank can actually refill your phone, tablet, or laptop.
+Power bank specs look simple—mAh, watts, ports—but shopping in the wrong order leads to a heavy brick that charges slowly and barely survives a year. As of August 26, 2026, the most useful checklist still starts with capacity and power delivery, then port mix, then safety and long-term cost. This sequence keeps you from overspending on a headline mAh number while ignoring the port and certification details that decide whether a bank can actually refill your phone, tablet, or laptop.
 
 Editorial read: A power bank is not just a battery; it is a regulated power-delivery device. The capacity printed on the box is not the capacity your phone receives, and the fastest advertised wattage only works if the cable, phone, and output port all support the same protocol. Our cross-check of manufacturer spec sheets and public owner reviews repeatedly surfaces the same pain points—slow recharging, unrealistic wattage labels, and missing airline documentation.
 

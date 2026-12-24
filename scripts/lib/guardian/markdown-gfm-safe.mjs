@@ -52,8 +52,11 @@ export function repairGfmTildeRanges(text, options = {}) {
   // $90~$120, $0~$250
   replace(/\$(\d[\d,]*)~\$(\d[\d,]*)/g, (_m, a, b) => `$${a}–$${b}`);
 
-  // 4~6, 1~4 (title ranges)
-  replace(/(\d)~(\d)/g, (_m, a, b) => `${a}–${b}`);
+  // Ranges: 4~6, 1~4, and unit-suffixed ranges such as 12만~13만 원,
+  // 94,610원~131,040원, 45W~100W, 6개월~1년, 3~5인, 10~11인치.
+  // (Previously only digit~digit matched, so "12만~13만" fell through to the
+  // approximation rule below and became "12만약 13만".)
+  replace(/([0-9A-Za-z가-힣%)])~(\d)/g, (_m, a, b) => `${a}–${b}`);
 
   // 100갤런/~3개월
   replace(/\/~(\d)/g, (_m, d) => `/약 ${d}`);

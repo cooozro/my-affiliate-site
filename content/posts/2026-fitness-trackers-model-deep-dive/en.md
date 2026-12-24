@@ -53,13 +53,13 @@ publishedAt: '2026-12-22T23:29:34.673Z'
 
 The **Fitbit Charge 6** is the band-shaped option Google positions between ultra-cheap AliExpress trackers and full smartwatches: built-in GPS, Google Maps and Wallet shortcuts on Android, and sleep stages that look clinical on the app chart. This deep-dive stays on that single SKU—heart-rate behavior during indoor winter workouts, sleep logs in heated bedrooms, and what the Fitbit/Google app stack actually syncs—without claiming we wore a lab unit for weeks.
 
-**Editorial read:** We weighted **listed US price (about $159.99 → about {{krw:159.99}} at {{usd_krw_rate}} on {{today_locale}})**, **whether Fitbit Premium is optional for your goals**, and **three-year battery-plus-subscription math** against a sub-$50 band. Verified against manufacturer spec sheets and major retailer listings checked **{{today}}**—not a chest-strap validation study in our office.
+**Editorial read:** We weighted **listed US price (about $159.99 → about {{krw:159.99}} at {{usd_krw_rate}} on December 23, 2026)**, **whether Fitbit Premium is optional for your goals**, and **three-year battery-plus-subscription math** against a sub-$50 band. Verified against manufacturer spec sheets and major retailer listings checked **December 23, 2026**—not a chest-strap validation study in our office.
 
 ## Introduction
 
 Budget fitness tracker ads all promise “clinical” heart rate and “advanced” sleep, but wrist PPG sensors behave differently on a treadmill under a gym heater than in a cool outdoor run. Winter adds another layer: dry indoor air, holiday travel across time zones, and radiators that keep bedrooms warm enough to shorten deep-sleep segments on paper even when you feel fine.
 
-The Charge 6 matters in that conversation because it is one of the few **sub-$200 bands with onboard GPS**, active-zone minutes tied to Google’s ecosystem, and a long update path under Google ownership. Street pricing still floats near **$159.99** in the US; treat **about {{krw:159.99}}** as a planning number until you confirm your retailer on **{{today}}**. The question is not “is Fitbit a good brand?” but whether **this band’s sensor stack and subscription boundary** beat a **$40 Xiaomi band** for the way you actually train and sleep between December trips.
+The Charge 6 matters in that conversation because it is one of the few **sub-$200 bands with onboard GPS**, active-zone minutes tied to Google’s ecosystem, and a long update path under Google ownership. Street pricing still floats near **$159.99** in the US; treat **about {{krw:159.99}}** as a planning number until you confirm your retailer on **December 23, 2026**. The question is not “is Fitbit a good brand?” but whether **this band’s sensor stack and subscription boundary** beat a **$40 Xiaomi band** for the way you actually train and sleep between December trips.
 
 ## At-a-glance spec sheet
 
@@ -81,7 +81,7 @@ The Charge 6 matters in that conversation because it is one of the few **sub-$20
 | Subscription | Fitbit Premium optional (about $9.99/mo or about $79.99/yr US list) | Advanced sleep insights partly paywalled |
 | Release window | 2023 launch; still current band tier late 2026 | Charge 5 owners gain little reason to upgrade |
 
-*Sources: Fitbit product page and US big-box spec blocks, cross-checked {{today}}.*
+*Sources: Fitbit product page and US big-box spec blocks, cross-checked December 23, 2026.*
 
 ## Design and everyday use
 
@@ -110,7 +110,7 @@ The Charge 6 keeps the **infinitely adjustable sport band** silhouette Fitbit re
 | Outdoor winter jog | GPS track + HR often stabilizes after 5–10 min warm-up | Wear band above wrist bone; sync after run |
 | Strength supersets | Motion artifact confuses PPG | Pause logging or ignore live HR for sets |
 
-*Checked {{today}} against Fitbit feature list and third-party DC Rainmaker-style band reviews summarized in open sources.*
+*Checked December 23, 2026 against Fitbit feature list and third-party DC Rainmaker-style band reviews summarized in open sources.*
 
 ### Sleep tracking in dry, heated rooms
 

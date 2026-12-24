@@ -93,10 +93,11 @@ export function scorePost(postsRoot, slug, options = {}) {
   if (/편집부\s*해석|Editorial read/.test(koBody + enBody)) judge += 5;
   if (CONCERN.test(koBody + enBody)) judge += 4;
   if (/총비용|총\s*소유|3년\s*운영|total cost of ownership|three-year/i.test(koBody + enBody)) judge += 3;
-  if (/최종 평가|Final Verdict/.test(koBody) || /Final Verdict/.test(enBody)) judge += 5;
+  // Fixed-H2 bonuses removed (2026-12-24): "Final Verdict / 최종 평가" (was +5) and
+  // "Editorial Overview / 편집부 개요" (was +4) rewarded the repeated template labels
+  // the writer prompt forbids. Score judge/structure on substance, not label stamps.
 
   let struct = 0;
-  if (/편집부 개요|Editorial Overview/.test(koBody + enBody)) struct += 4;
   if (/직접 실물 기기를 테스트한 리뷰가 아닙니다|not a hands-on review|투명성 고지|Transparency/.test(koBody + enBody)) struct += 4;
   if (tables >= 3) struct += 4;
   else if (tables >= 1) struct += 2;
