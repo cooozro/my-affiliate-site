@@ -85,7 +85,6 @@ The listing reads ipTIME, home cam, 3 megapixels, fixed type, home CCTV, baby ca
 
 ### 2. AMSKY home cam for home CCTV (indoor, Wi-Fi, 2K, 360-degree pan) — ₩29,900
 
-![AMSKY 2K 360-degree home cam (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/vD6feRpcy8pz_ts5vJ9geq8xr9ShCgrulqSo579RxiUMV-KWfc7A6JMVVFyQp9ODdZVBTf1vDaI4U3wpcQyq6usuXnyhaBUXqVQ32TU4SgNl0mzXsFK2GnWNSqOZanWXF5VmmqnnrkjAw_0eIhlIHOci58udv_lHn3yx45CUHyh0Wug0CuUMmdd9lmbs033qG1GBrpKyjqMeiEnZKIzlkm0Lwnh6X8TNII3kIdPF1cq6zYT22Z37ZBta6jtUAy1M59aVh50C8dSyIXU4r_iR2OXwxf4MYHk7oNxKpktQjf-bhwd0n_d6ID06JzAL75vbwYfF9f1DvdCrhW4cBQ1Ukwt4_wzlI3JWKqFcZOUe_ErY9X9nnnkszP7efAuO4gcZkUTJtTamxQ2g1vlLD4VUQBRZTflWFgxuKA_AWP4dJhiS4wvMw7HeELRlEo3yfC2ILr8e8hnTpuP98G8mDspCbJXVZQQAFLOrmpRpGmzAtEh3SJkazXRmEqHIbH5cax6eOtB_vtmu0TzFXujlzwBaJPALJ-GEhsr0djgRplZwUPA_SA==)
 
 The listing reads AMSKY, home cam, home CCTV camera, indoor, Wi-Fi, 2K, 360-degree rotation. The checked price was ₩29,900 with Rocket Delivery. A value pan model with 2K and 360-degree rotation under ₩30,000, suited to sweeping a whole room or following movement. Check on the product page whether pan range and tracking can be set in the app, and whether it has night mode and two-way audio.
 
@@ -95,11 +94,9 @@ The listing reads AMSKY, home cam, home CCTV camera, indoor, Wi-Fi, 2K, 360-degr
 
 **Recommended scenario:** A pan camera under ₩30,000 to sweep a whole room.
 
-<p><a href="https://link.coupang.com/a/jDvA8YaPxQ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current AMSKY 2K home cam price on Coupang →</strong></a></p>
 
 ### 3. TP-Link home security Wi-Fi camera Tapo C110 — ₩39,800
 
-![TP-Link home security Wi-Fi camera Tapo C110 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/DEMKooaWyeIZQwWUDIoIgqwfIPAMKbbvKuXX9kjz5Smg32hSG62d86c-PwuPtJL3WULTPSqjMOjuFBvGfV4lpuk1PiKTbykn1F4pBjQPLckU-uQwujqHgP2qkdYc3PHCvSeJCEytuADePBgY-W60--ErC9iNCxj0iOCyxE9m2dTwFpyjDbbnW-GUuSX7MU1bjwlAfCNLbJiehrrjDm1zcIz10yVmCqVMwonWntqMbZR-egV7xuhzomAYp0jOVhrjT3Hn8avnz1ZAFoC_15IANMj72LKmuQuFYjBGkLhjIrPQ6aYCBWLPVZVQ43Qd4z4NN7hgAEsGdPwQYjNvhfMF5w6avXVKlYeMl1iVj6c8cPi8k_QM-WfZaUT6noqy55LaWV8-2EFZTTpEgy0UcOaueo_MKJWlo9OlWZq3q63iSu15TjgGogaJ2rVRJ9MiqsD1UdBoHcG_kNI0Nt1Ie8_J6-peKTH8Qj8757K5cd_7KPcCdtVj6kPnIxDkbALxHZ1BpbJniKVNF2pcUsjeINc52ofAh8ZwEh4O4A==)
 
 The listing reads TP-Link, home security Wi-Fi camera, Tapo C110. The checked price was ₩39,800 with Rocket Delivery. It is a basic indoor camera in the TP-Link Tapo app ecosystem, so several cameras can be managed on one screen. Resolution, field of view, night mode and storage are not in the title, so confirm them on the product page and in the Tapo app plan details.
 
@@ -109,7 +106,6 @@ The listing reads TP-Link, home security Wi-Fi camera, Tapo C110. The checked pr
 
 **Recommended scenario:** Building an indoor camera setup managed through the Tapo app.
 
-<p><a href="https://link.coupang.com/a/jDvA84JEk0" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current TP-Link Tapo C110 price on Coupang →</strong></a></p>
 
 ### 4. TP-Link 4K 8MP indoor pan AI home security Wi-Fi camera Tapo C250 — ₩78,700
 
@@ -127,7 +123,6 @@ The listing reads TP-Link, 4K 8 megapixels, indoor, pan, AI, home security Wi-Fi
 
 ### 5. TP-Link 2K QHD magnetic-base wireless security camera, indoor/outdoor, Tapo C425 — ₩119,000
 
-![TP-Link Tapo C425 2K QHD wireless camera (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/zI-u86ssmvsBBdkXzIztr-9DtXzgmE8aP0U0tddl9qIxy57ejFmhcUNRlwpHeO5ewovyqWT5eIsPtxgIQl_5g4uX_Ocu3CQyp8HXbApdS3auMq6mD4AdUzAOSx42DJqx4Y_xzrWPTJAJJ65kVDTrNeO8Vo1zRhPLO2ISR7OnYXoDBm2DuBs7pDGaCkqkYB85X6_nzSXeyUfD8C8ufrdSg9jThDgZTrhUwL_J8tmzXwlMwAYvBX4jRsD4vg7-qtJJTRrCjEgFGNnA0mE_Ho4_OW9pQQbPl6M_3qCy6ITNyUrM5cTDV2edxEEmH5p1i17SGtJ_AwonQssyBPHRB1WbZDwcolerXVf4q88f6JYvkMDV_rEIBN813enORkJ4s7Lnom6UoNL_VvgWD2J0M_7rn0Pr_sGPHxM5gY_bBcnRRpJsXAWnD2DWsXpe-6CDuvdalqViuUQlaEROdPfTpSt5WlIS3xRxxSgqAKCffc1FQxI342ml3nXcmF_JH1qCBOdXLCW6okHphhg=)
 
 The listing reads TP-Link, 2K QHD, magnetic base, wireless security camera, indoor/outdoor, Tapo C425. The checked price was ₩119,000 with Rocket Delivery. Its magnetic base and wireless design install without wiring and it works indoors and outdoors for the entryway, balcony or yard. As a battery model, battery life is limited and drains faster in cold winter outdoor use — check charging interval and the water- and dust-resistance rating on the product page.
 
@@ -137,13 +132,11 @@ The listing reads TP-Link, 2K QHD, magnetic base, wireless security camera, indo
 
 **Recommended scenario:** Installing a wireless indoor/outdoor camera at an entryway or balcony without an outlet.
 
-<p><a href="https://link.coupang.com/a/jDvA9hEylw" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current TP-Link Tapo C425 price on Coupang →</strong></a></p>
 
 ## Four home cameras and accessories on AliExpress (20 December 2026)
 
 ### 1. Boykeep 2K pet and baby camera (5G/2.4GHz Wi-Fi, 360 pan-tilt, two-way audio, night vision) — $15.01
 
-![Boykeep 2K indoor camera (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S028078a061764ddb934cf961af19f5f83.png)
 
 The listing reads Boykeep, 2K, pet and baby camera, 5G/2.4GHz Wi-Fi, indoor security, 360-degree pan-tilt, two-way audio, night vision. It showed 4,938 recent orders at $15.01, a 49% discount from $30.03. A value indoor camera listing 2K, 360 pan, two-way audio and night vision for around $15. App quality, cloud fees and local usability should be checked on the product page.
 
@@ -153,11 +146,9 @@ The listing reads Boykeep, 2K, pet and baby camera, 5G/2.4GHz Wi-Fi, indoor secu
 
 **Recommended scenario:** Low-cost indoor monitoring of a room or a pet area.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3sEnYr3" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Boykeep 2K camera price on AliExpress →</strong></a></p>
 
 ### 2. 4K 8MP Wi-Fi PTZ outdoor camera (dual lens, dual screen, AI auto tracking, iCSee) — $22.07
 
-![4K 8MP Wi-Fi PTZ outdoor camera (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S920ca2adde4545a3b404c8f0593b06d9g.jpg)
 
 The listing reads 4K 8MP HD Wi-Fi PTZ camera, outdoor, 4MP dual lens, dual screen, AI auto tracking, IP camera, CCTV, audio and video, iCSee app. It showed 8,219 recent orders at $22.07, a 50% discount from $44.14. A dual-lens, dual-screen, auto-tracking outdoor PTZ camera for watching a yard or parking area in one unit. For outdoor installation, check water and dust resistance, power wiring and app security settings.
 
@@ -167,11 +158,9 @@ The listing reads 4K 8MP HD Wi-Fi PTZ camera, outdoor, 4MP dual lens, dual scree
 
 **Recommended scenario:** Low-cost outdoor PTZ coverage of a yard or parking space.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3STi3RR" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current 4K PTZ camera price on AliExpress →</strong></a></p>
 
 ### 3. Mini portable Wi-Fi camera (compact, remote monitoring) — $12.86
 
-![Mini portable Wi-Fi camera (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbc0a0f503bef4da38aa8afb66892d1a6j.jpg)
 
 The listing reads mini portable remote Wi-Fi camera, compact, surveillance cam for home security. It showed 5,195 recent orders at $12.86, a 2% discount from $13.18. An ultra-compact camera for a corner or a desk; the title does not list 360 rotation or 2K. Because it is tiny and inconspicuous, use it only at home and get consent before filming anyone else.
 
@@ -181,11 +170,9 @@ The listing reads mini portable remote Wi-Fi camera, compact, surveillance cam f
 
 **Recommended scenario:** A small secondary camera for a desk or shelf.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4Cubi3T" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current mini Wi-Fi camera price on AliExpress →</strong></a></p>
 
 ### 4. No-drill CCTV camera wall mount — $1.64
 
-![No-drill CCTV camera wall mount (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S184f326cf62049ba809ef87af0ca3657t.jpg)
 
 The listing reads universal non-drilling wall mount for CCTV camera, durable, space-saving holder. It showed 7,502 recent orders at $1.64, a 50% discount from $3.28. It is an accessory that sticks a camera to a wall or door frame without screws — useful in rented flats where drilling is difficult. Check that it holds the camera weight and clean the surface before sticking; do not use it for heavy outdoor cameras.
 
@@ -195,7 +182,6 @@ The listing reads universal non-drilling wall mount for CCTV camera, durable, sp
 
 **Recommended scenario:** Mounting an indoor camera on a wall in a rented flat without drilling.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MnpBhF" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current camera wall mount price on AliExpress →</strong></a></p>
 
 ## FAQ
 
@@ -223,22 +209,7 @@ RTSP is a standard for a camera to stream video to a NAS or NVR for direct recor
 
 Lithium batteries lose capacity in low temperatures and drain faster. A wireless model such as the Tapo C425 (₩119,000) may need more frequent charging outdoors in winter, so check battery life and low-temperature operation on the product page. If you can run mains power to the entryway or balcony, a powered model is easier to maintain.
 
-## Related guides
-
-- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — indoor appliance scenarios for empty-home cleaning and pet hair.
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — a one-pass guide to family home appliances and safety.
-- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — winter fire and power safety for an empty home.
-- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — safety checks before leaving home empty.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — managing winter indoor air and pet environments.
-## Key takeaways
-
-1. **Set resolution by room size.** Rooms and entryways are fine at 2K (3–4MP); 4K (8MP) matters for zooming into a large living room or yard.
-2. **Storage directly drives running cost.** microSD has no subscription but can vanish with the camera; cloud fees and retention must be checked in the app.
-3. **Night quality depends more on night mode and lighting than resolution.** Look for "night mode" or "full-colour night vision" in the title.
-4. **Privacy settings come first.** Set a strong password, two-factor authentication, sharing limits and a privacy cover before installing.
-5. **Plan power and placement realistically.** Mains cameras need an outlet; battery wireless cameras need frequent charging in cold winter outdoors.
-
-## Final Verdict
+## Bottom line: matching a home IP camera to your rooms and storage
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -249,3 +220,19 @@ Lithium batteries lose capacity in low temperatures and drain faster. A wireless
 | TP-Link Tapo C425 2K QHD wireless (₩119,000) | An indoor/outdoor wireless camera at an entryway without an outlet | You have not checked battery interval, winter drain or water rating |
 
 Home IP cameras are easiest to choose in the order **resolution (2K or 4K) → storage (microSD, cloud, NAS) → night mode → privacy settings → power and installation**. For the cheapest indoor camera see the ipTIME 3MP (₩24,550), for a pan entry the AMSKY 2K (₩29,900), for Tapo app integration the C110 (₩39,800), for 4K indoors the Tapo C250 (₩78,700), and for wireless indoor/outdoor the Tapo C425 (₩119,000). Prices are as checked on 20 December 2026 — confirm the final price and subscription fees in the listing and app before checkout.
+
+**Key takeaways**
+
+1. **Set resolution by room size.** Rooms and entryways are fine at 2K (3–4MP); 4K (8MP) matters for zooming into a large living room or yard.
+2. **Storage directly drives running cost.** microSD has no subscription but can vanish with the camera; cloud fees and retention must be checked in the app.
+3. **Night quality depends more on night mode and lighting than resolution.** Look for "night mode" or "full-colour night vision" in the title.
+4. **Privacy settings come first.** Set a strong password, two-factor authentication, sharing limits and a privacy cover before installing.
+5. **Plan power and placement realistically.** Mains cameras need an outlet; battery wireless cameras need frequent charging in cold winter outdoors.
+
+**Further reading**
+
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide)
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide)
+- [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist)
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide)

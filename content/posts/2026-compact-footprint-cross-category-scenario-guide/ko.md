@@ -59,18 +59,16 @@ automationBuffer: true
 
 ![한경희 초저소음 냉풍기 4L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp)
 
-판매 제목에 **한경희, 초저소음, AI음성인식, 냉풍기, 저소음 BLDC모터, 에어쿨러, 타워형, 4L, 리모컨, 얼음팩**이라고 적힌 모델입니다. 조회 가격은 159,900원이고 무료배송 표시가 있습니다. 타워형으로 바닥 한 칸에 세워 두고 4L 물통과 얼음팩으로 공기를 식히는 방식입니다.
+판매 제목에 **한경희, 초저소음, AI음성인식, 냉풍기, 저소음 BLDC모터, 에어쿨러, 타워형, 4L, 리모컨, 얼음팩**이라고 적힌 모델입니다. 조회 가격은 159,900원이고 배송 조건 표시가 있습니다. 타워형으로 바닥 한 칸에 세워 두고 4L 물통과 얼음팩으로 공기를 식히는 방식입니다.
 
 **알리익스프레스 대안:** 3 in 1 미니 휴대용 에어쿨러 (5홀 가습, LED 야간등, 1–3시간 타이머, $6.13)
 
-![3 in 1 미니 휴대용 에어쿨러 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbacc4dcb62d8401fbfb6f18d0e789e36y.jpg)
 
 최근 주문 수 2,757건으로 조회된 데스크톱용 미니 에어쿨러입니다. 표시 정가 $13.32에서 54% 할인된 $6.13이며, 책상·침대 옆 협탁에 올리는 크기입니다. 본체 냉방력보다 손 닿는 곳의 바람을 식히는 보조 용도에 맞습니다.
 
 **구매 또는 건너뛰기:** 방 전체를 냉방하려면 압축기식 에어컨이 필요하고, 냉풍기는 보조 냉방이라는 점을 받아들일 수 있으면 159,900원 타워형이 수면 시간대에 적합합니다. 협탁 위 미니 보조가 필요하면 알리 3 in 1($6.13)을 더하세요.
 
 <p><a href="https://link.coupang.com/a/jDxpXc5BaC" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 한경희 냉풍기 4L 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3NyeOQ1" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 3 in 1 미니 에어쿨러 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 장마철 원룸·욕실 빨래 때문에 집이 눅눅할 때
 
@@ -78,20 +76,16 @@ automationBuffer: true
 
 **추천: EXTEDRG 제습기 2.8L 강력제습 미니 제습기 D9 (116,900원)**
 
-![EXTEDRG 미니 제습기 2.8L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/oPI_8zke_0aKCZKboN7gk5K8KpWcrFX6_xrACbirpqAe3hzzRp6XEznZgJQNI3CbpfTJN5ik5jkqfmLWaxljnhoAUeX0PD1WKSaVKZG1BIJ1E3X1TAo55JfVmbjrRTAQ8LetdIEC8BpxXvVAHFeN4RVhShoC0z_0SLQVsbwfsOLJCfnEo-8xZrtw82usbNVlMQ7EpWhNOozytQ19FO_rLcg3zU_2N0GqzYZ_3u6OWqH33ovceBXMYSH-Gx4fHtLV7fo2YP3dmHSGx5BtgHzt_JMYzcGi09ywQwjXotWSFbwgtm87YkoOCHOWwTJMpqM1PYz4h2TpI47qNUVkpsZM3HV2eYzHV6SJF1kY3muMCLna8uZPI0XxtDztVahQp9sH827ogg6Ds32ABY_hgOtDUBh8ckPBmyCdHG_csn6jEZBo12RNce2Ibf4KO1nKCw3QpAGNLCG_YqS6em-H8SFvESCAQYzJnYRcSBqKJu2kqkhijIu1Yit0Um_xWPfjHdbYAomAgKqGGrO85o4Tj6xAw_oBis-Oy4U=)
 
 판매 제목에 **EXTEDRG, 제습기, 2.8L, 강력제습, 가정용, 저소음, 원룸, 침실, 욕실, 미니 제습기, 4계절겸용, D9**라고 적힌 모델입니다. 조회 가격은 116,900원이고 로켓배송 표시가 있습니다. 2.8L 물통으로 침실·욕실 한 곳을 집중 제습하는 크기입니다.
 
 **알리익스프레스 대안:** USB 플러그 미니 제습기 (침실·욕실·옷장용, $15.45)
 
-![USB 미니 제습기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S0c2b0aecfa974656975e39a1bb97c596o.jpg)
 
 판매 제목에 **Household Mini Dehumidifier, Bedroom Dryer, Portable Mute, Quick Moisture Absorber, Bathroom, Closet, Desiccant, USB Plug**라고 적힌 리스팅입니다. 최근 주문 수 152건, 표시 정가 $32.87에서 53% 할인된 $15.45로 조회됐습니다. USB 전원으로 쓰는 소형 제습기로, 옷장·신발장·책상 아래처럼 아주 좁은 공간이 대상입니다.
 
 **구매 또는 건너뛰기:** 침실·욕실 한 곳의 습기를 본격적으로 잡으려면 116,900원 EXTEDRG 2.8L가 맞고, 옷장·신발장·서랍처럼 아주 작은 공간에는 알리 USB 미니($15.45)를 보조로 두세요. 물통을 비우는 횟수와 소음은 판매 페이지에서 확인해야 합니다.
 
-<p><a href="https://link.coupang.com/a/jDxpXhsbim" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 EXTEDRG 미니 제습기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3kLu4ih" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 USB 미니 제습기 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 좁은 주방에서 오븐 없이 한 끼 만들어 먹을 때
 
@@ -99,20 +93,16 @@ automationBuffer: true
 
 **추천: 홈플래닛 에어프라이어 5L (39,990원)**
 
-![홈플래닛 에어프라이어 5L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/TdzJ1GTbwx9OvM5uTbeLdUyVPNrZtAZlM7NC-zcMCC5vxMi_tHTdKOezslzx0zqjR1KU4BGBfQG2Z8ZGDAbkSIh_Tz7GU5ik6PZgonSNuguJLq9Ef37ljM8TxfIwAeEDG8jr-xQigXZD8_iaOU1wDtabPhPpYop1LMLgiZagkFf_KjHdcdy5FsjREyb4ELvkiWcSHSZEkCcyVtCNkrnPNMYjdfMTEpjPo6NsCT2CDOD7vCdD_a8SvOm2ZZxil8pGj2phZxI5PintbN-JqtB4TKpwP5qDXFjGEBQo1OaPjEcY2gFvFUbWUxzm4MY9e_7pOIi-2RgH6qa14HzRYmdcMA94Z2rzhdmMPRnhAVoC8i650iBwGOkkAtH4CX9uRmLwYaypG_cBa--pWhoYIxZtcNEwX8fKpHdBgZCSv5r7AfvFo3XEVJv_-yW7XpDUAk367mH3JTxVVpWJHGiMXGasPmcLuHoo_sZWcbC8TbEzRXUezDzN_LUmZJZQM2cmdS0Y8um5iyRmBic0Vro6cB6ZJ8i7h0lSjdFIRBQVL1AuHv_FJ8pD03w0RUtDqPgKyRnZLJaTbv87OfmwY-74vw==)
 
 판매 제목에 **홈플래닛, 에어프라이어, 5L**이라고 적힌 모델입니다. 조회 가격은 39,990원이고 로켓배송 표시가 있습니다. 5L 바스켓은 1–2인분 간식과 소형 단백질을 굽기 좋은 크기이고, 4만 원 안팎의 가격이 특징입니다.
 
 **알리익스프레스 대안:** ARIER 휴대용 에어프라이어 3.0L (24V, 원터치, $53.17)
 
-![ARIER 휴대용 에어프라이어 3.0L (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5b2ee4fd869d44e58d8501d05429431bQ.jpg)
 
 판매 제목에 **ARIER Portable Air Fryer, 24V, 3.0L, One-click Easy Operation, Multicooker, for Truck, Ship, Travel, RV, Camping**이라고 적힌 리스팅입니다. 최근 주문 수 38건, 표시 가격 $53.17로 조회됐습니다. 3.0L 소형이지만 **24V 전원**을 표기한 휴대용 제품이라, 가정용 220V 콘센트에 바로 꽂는 형태인지(어댑터 포함 여부)를 판매 페이지에서 확인해야 합니다.
 
 **구매 또는 건너뛰기:** 집 주방의 메인 에어프라이어로는 5L 홈플래닛(39,990원)이 용량·로켓배송 면에서 안전합니다. 알리 ARIER 3.0L($53.17)은 차량·RV·캠핑용 24V 제품이라는 점을 확인한 뒤에만 보조로 고르세요.
 
-<p><a href="https://link.coupang.com/a/jDxpXkTpEO" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈플래닛 에어프라이어 5L 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3p906bx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ARIER 3.0L 에어프라이어 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 1–2인 매일 밥, 조리대 한 자리가 아까울 때
 
@@ -120,20 +110,16 @@ automationBuffer: true
 
 **추천: 제벤 디지털 마카롱 밥솥 2–3인용 EUR-RM300W (화이트, 42,900원)**
 
-![제벤 디지털 마카롱 밥솥 2–3인용 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/pJ9VUYE13lQnRYccpBM9VyXeJdCCCkyEG5GDXWzqoY6HGwLw-FTbCpu03teR49aBEsgvtrScyzhqa310OExR27Sv28-eJwwXzxIz8jDzUZCa8dFvJe6OBN8uShlIs8it1KOfwExF1YvHqn4Ha6_TUNvF0zmiyyxyVD3KVnhrrWzh8HBEOlXeH4ARCTWcoFKe6jrs5nbzmPUFXPwHsDKYjl3JHhHHEK7f7qSF_PEnHAFEekMHAyPyXr-HAkoztgCdCDLwuSpPzdoQCN3GxeBUh6LpIkZz2jzPJc7zyp94F3AFmo6ZUB8eJ2yF6dPZNx8JdXJ78WmHFb399LjOEdV3-yLMyW7W4bGC9kWeEeGTj6JkEibSyf5fglEmzwZn4mmksjLDWyoyH-5HA-On-rHLHvWwY4mBHpt0RO1mJ8zLic5ZRbk4If_bXzN6RlWAKiCm0BTOpkuZE0AWaEaX6xTzMRalauJpb2wWfBojlFhR1FsV8a0ffHoEFAZBSs0Gvs8iYOqR5szDA1Q=)
 
 판매 제목에 **제벤, 디지털 마카롱 밥솥, 2–3인용, EUR-RM300W, 화이트**라고 적힌 모델입니다. 조회 가격은 42,900원이고 로켓배송 표시가 있습니다. 2–3인용(1–2컵) 소형으로, 1–2인 가구가 먹을 만큼만 짓고 보온을 길게 하지 않을 때 맞습니다.
 
 **알리익스프레스 대안:** 1.7L 전기밥솥 (단층·2단 겸용, 220V, $10.43)
 
-![1.7L 전기밥솥 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sd86b58b1371c4aa8a7a6127f40b7df4fF.jpg)
 
 판매 제목에 **1.7L Electric Rice Cooker, Single/Double Layer, 220V, Multi Cooker, Non-Stick, Smart Mechanical, Steamed Rice Pot**라고 적힌 리스팅입니다. 최근 주문 수 420건, 표시 정가 $11.89에서 12% 할인된 $10.43로 조회됐습니다. 1.7L 용량에 220V 전원을 표기한 기계식 전기밥솥입니다.
 
-**구매 또는 건너뛰기:** 매일 안정적으로 밥을 짓고 A/S를 기대하려면 제벤 42,900원가 맞고, 밥솥 기능이 단순해도 최저가로 1.7L를 원하면 알리 제품($10.43)을 보세요. 두 제품 모두 상부 증기 배출 여유를 남겨 두어야 합니다.
+**구매 또는 건너뛰기:** 매일 안정적으로 밥을 짓고 A/S를 기대하려면 제벤 42,900원가 맞고, 밥솥 기능이 단순해도 가장 저렴한 1.7L를 원하면 알리 제품($10.43)을 보세요. 두 제품 모두 상부 증기 배출 여유를 남겨 두어야 합니다.
 
-<p><a href="https://link.coupang.com/a/jDxpXp3Zue" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 제벤 마카롱 밥솥 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c45Ov5mN" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 1.7L 전기밥솥 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 책상·틈새 먼지, 매일 2분이면 끝내고 싶을 때
 
@@ -147,14 +133,12 @@ automationBuffer: true
 
 **알리익스프레스 대안:** MIJIA 차량용·틈새 핸디 청소기 MJXCQ01QW (21kPa, 150mL, 2400mAh, $57.97)
 
-![MIJIA 핸디 청소기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbd46bdf1fdc5484aae4733822e160137k.png)
 
 판매 제목에 **MIJIA Car Vacuum Cleaner MJXCQ01QW, 21kPa Suction, 150mL Dust Cup, 2400mAh Battery, Washable Filter Element**라고 적힌 리스팅입니다. 최근 주문 수 6,478건, 표시 정가 $115.95에서 50% 할인된 $57.97로 조회됐습니다. 흡입력 21kPa·먼지통 150mL·2,400mAh 배터리를 표기한 차량용 핸디 청소기입니다.
 
 **구매 또는 건너뛰기:** 가격과 로켓배송을 우선하면 홈플래닛(27,990원), 흡입력 수치(21kPa)와 세척 필터를 표기한 제품을 원하면 MIJIA($57.97)가 맞습니다. 해외 AS·충전 규격은 판매 페이지에서 확인하세요.
 
 <p><a href="https://link.coupang.com/a/jDxpXuGJeC" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈플래닛 무선 핸디 청소기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c33c7LeV" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 MIJIA 핸디 청소기 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -178,14 +162,7 @@ automationBuffer: true
 
 220V 지원 여부, 플러그 모양, KC 인증 또는 동등 표기, 배송 기간과 반품 조건을 판매 페이지에서 확인하세요. 가열·전동 제품(에어프라이어·밥솥·청소기)은 접지·누전 차단기 사용도 함께 고려해야 합니다.
 
-## 관련 가이드
-
-- [컴팩트 풋프린트 대결: 이동식 에어컨·제습기·에어프라이어·밥솥·로봇청소기, 누가 바닥을 덜 먹나](/ko/blog/2026-compact-footprint-cross-category-head-to-head-guide) — 같은 소형 가전을 카테고리별로 맞대결한 글입니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 가전을 한 번에 정리하는 시나리오입니다.
-- [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 좁은 집 대형 가전 비교입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기 용량과 종류를 설명합니다.
-- [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 에어프라이어 구매 전 체크리스트입니다.
-## 최종 평가
+## 결론: 좁은 집 다섯 시나리오별 기준점
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -197,7 +174,15 @@ automationBuffer: true
 | 알리 3 in 1 미니 에어쿨러 ($6.13) | 협탁 위 미니 보조 냉방이 필요하다 | 방 냉방을 기대하거나 전원·인증을 확인하지 않았다 |
 | 알리 USB 미니 제습기 ($15.45) | 옷장·신발장 작은 공간을 보조 제습한다 | 침실 전체 제습을 기대한다 |
 | 알리 ARIER 3.0L 에어프라이어 ($53.17) | 차량·RV·캠핑용 24V 제품이 필요하다 | 가정용 220V로 바로 쓰려 하거나 어댑터를 확인하지 않았다 |
-| 알리 1.7L 전기밥솥 ($10.43) | 최저가 1.7L 기계식 밥솥이 필요하다 | 브랜드 AS·보증을 원한다 |
+| 알리 1.7L 전기밥솥 ($10.43) | 가장 저렴한 1.7L 기계식 밥솥이 필요하다 | 브랜드 AS·보증을 원한다 |
 | 알리 MIJIA 핸디 청소기 ($57.97) | 흡입력 21kPa 표기와 세척 필터를 원한다 | 해외 AS·충전 규격을 확인하지 않았다 |
 
 좁은 집 가전은 **불편의 우선순위 → 놓을 자리 → 관리 난이도 → 가격** 순서로 고르면 실패가 적습니다. 수면 냉방은 한경희 4L(159,900원), 장마철 습기는 EXTEDRG 2.8L(116,900원), 한 끼는 홈플래닛 에어프라이어 5L(39,990원), 매일 밥은 제벤 마카롱(42,900원), 틈새 먼지는 홈플래닛 핸디 청소기(27,990원)가 각 시나리오의 기준점입니다.
+
+**함께 읽으면 좋은 글**
+
+- [컴팩트 풋프린트 대결: 이동식 에어컨·제습기·에어프라이어·밥솥·로봇청소기, 누가 바닥을 덜 먹나](/ko/blog/2026-compact-footprint-cross-category-head-to-head-guide)
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer)
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide)
+- [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist)

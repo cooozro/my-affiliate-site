@@ -37,8 +37,6 @@ automationBuffer: true
 ---
 > **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on storage capacity, laundry throughput, viewing distance, indoor air circulation, and floor-care sharing in a 3–5 person household — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
-## Families of three to five: appliances break down when one unit cannot keep up
-
 Going from one person to three or five changes how appliances fall short. A solo home feels missing things; a family feels **one unit being overwhelmed by the load**. The fridge door opens dozens of times a day, the washer takes a larger load at once, opinions diverge over the TV remote, and the air purifier and vacuum have to keep up with bodies and footprints.
 
 For each of the five scenarios a 3–5 person household runs into, this guide pairs **one main product you can buy on Coupang with a secondary or accessory product on AliExpress**. Every price was checked on 20 December 2026 and varies by delivery installation and option.
@@ -69,11 +67,9 @@ More people mean more laundry, but a washer drum has a ceiling. Running winter b
 
 **Recommended pick: LG Tromm 21kg front-load washer with delivery installation (₩965,150)**
 
-![LG Tromm 21kg front-load washer with delivery installation (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/aYpv2uMWeHbowzPXafJ6awZYiGCw1FHTSTQomTsikh_u0KLRdSBuZqL1f6_p41-nGjggCFDr0DJyQcbXrW7POF7Pq3qsDrNa6rJIEYv1QOWeMWDgrucpXAiLGCJ77uIXFEtOWpG1JYFpzkRftrwZWhOYw_KoEhXphUKQe6xRCIy54_EevtPM56o5iJ2K5gf_c2Ff1cqkizHvH16gmdWPji83b7BeZ-D6Xk_6c_C0kD0rVDawo0vy-JGCHxekJV5BJMsgNHmn6H10T6jpvKL9z1rYqkh4DSQvNMjqtdK0UaQq3HJm0qmKnqgZZGPV2c2tpeZACodCW280ZKlUoa0UT8rPoHMmgSA5QwTzhs1uXjacYNDgFrGb7uKhyLGXXRLpOrBhfjRkq-PjOghwOnVlDEvhBIWRpXN2vlJ2lS5muKmqKHEEA8_Vy6m-5kc5dXmMTmepoiA6L8gA0BbOzHsXTlgRwWede5VyIh_WJXYW8Bat5vYgPjkaOZeTfnqOCI1Mdu7CkYAGvEc-rZtWjUPfmVEa)
 
 A 21kg LG Tromm drum washer whose listing includes delivery installation. That drum fits a week of family laundry or a duvet run for three to five people, and LG's Korean service network makes installation and drain questions easier. The catch is footprint: a 21kg machine is wide and deep, so measure the laundry-room door, drain position, and clearance to the wall first. If you also want drying, compare a washer-dryer combo separately; for washing alone, a dedicated 21kg unit is simpler to buy and maintain.
 
-<p><a href="https://link.coupang.com/a/jDreluZ7nM" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the LG Tromm 21kg washer on Coupang →</strong></a></p>
 
 ## Scenario: A shared living-room TV — 65 inches and its accessories
 
@@ -81,25 +77,19 @@ For a family, the living-room TV is less about the biggest panel and more about 
 
 **Recommended pick: Samsung 65U8000F 163cm (65-inch) Crystal UHD 4K smart TV (₩649,970)**
 
-![Samsung 65-inch 65U8000F Crystal UHD 4K smart TV (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/-pwHGseePgcQYK4P-rcMv-PWtsSlecjsgDHY19ys3_LK1bEMOmyD90xEr7hbLvlQX4KRrEB0kkBFoTd_Gnql3Kx9rTJCfETe6X1NdFavyCCmfESdmnkKqln9qeIO9PeJIWteViyIB4kvJLdKWN7Lb1pnvP99_7nMRxuRQCvZtAi8RRZvWn02CM06B923AjdAcIb2ObxfDRF-olmwcWWM4DRHyiKkOVKvVFJF63Oomzqnhw1E-NBLM8X78nKm44qjSQOynh9vtYtsNgJyayeJG_56cKqUtlYcYjWNjrzm3H9CSWrTV8LO4Obfn8mVQ6hXe5oaAphW8-vpukk_oeYaXmwCFaawAIqQhH6cFCMfV9STq-bbdXDHUGixBwIoVvjzm15B-30Ac1j3hQCe7OqOMj-TxVYMTtZnmgQt3ckNsZFbt2T8YFB_5lfmqtFOLMaJK_JDje3RJPmbBaeF5zTV3r9WNU1zoSwIfLqD4a8ZMX1EbqVK7pIoGw6sP2l1DGl4nKjjHAW7IHHi0nu7-ycnoqFDA01WrA2edJ9E7Pz4JKI02J4E)
 
 A 163cm (65-inch) 4K UHD smart TV whose listing carries the 65U8000F model name and a localised (domestic-market) note. In the mid-₩600,000 range it covers the basics for a family living room. One caution: localised sets can differ from official Korean models in warranty, initial setup, and app region, so read the warranty terms and setup notes on the listing before ordering. Stand and wall-mount options are priced separately — decide the installation type first.
 
 **AliExpress support product 1:** Android 16 smart TV box (Allwinner H313, 2GB+16GB) — $28.80
 
-![Android 16 smart TV box streaming player (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf49b97bc3fc744dd8e6bdd5f4d30d806Q.jpg)
 
 An Android TV box rated 98.0% with 3,459 orders. Plug it into an older TV's HDMI port to add streaming apps and Wi-Fi without replacing the set. Note that high-definition playback certification (Widevine) for services such as Netflix can vary by device and app version, so check Korean language support and app compatibility in the details before ordering.
 
 **AliExpress support product 2:** Universal 26–63 inch TV wall-mount bracket — $21.14
 
-![Universal 26–63 inch TV wall mount bracket (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S27682e52f6c94767a2a5112fe6c96e78u.jpg)
 
 A wall-mount bracket rated 91.6% with 248 orders. When hanging a 65-inch TV, confirm the VESA pattern and weight limit. Since this listing says up to 63 inches, it may not exactly match a 65-inch set — check your TV's VESA hole spacing, weight, and wall material before buying. On drywall, anchors and stud placement matter most.
 
-<p><a href="https://link.coupang.com/a/jDremQsbCK" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Samsung 65U8000F on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4T0KWq1" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Android TV box on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4UemnKV" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the TV wall mount on AliExpress →</strong></a></p>
 
 ## Scenario: Air quality with windows shut and more people indoors
 
@@ -107,18 +97,14 @@ With three to five people, closed windows, and heating on, CO2, cooking odors, a
 
 **Recommended pick: Samsung BlueSky 3100 air purifier, 33.1 m² (₩199,000)**
 
-![Samsung BlueSky 3100 air purifier 33.1 m² (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Xek2XuhTrE77z8YMXaJAB7IeWV-ukCkjwTl5RUNpXbJK6nLBxFlsAGzKbpgjuKkBYwJHHe0jcCtjfeqSgKM5_06Nht5siX7MLG-RX6OyF4fUvEHJFbhP-es6WR7U-wOuBIA_GUA8wkr-krSr__yJHaF75O0p5nxgcz_fTBCUu_2KqB_nMNp664fXjSEmsgSs-vkozYAD4SnPGgOjveiftmx8B3wSez2W1Tc2uxUgO5nI0ksqbe6TRb4slPmO9tDd-12hvnDxLnCrjc8epnTBc79Wcor4NcmYHqGINWXKgj7fhf2-TlOXpWGMwFnY4CeNCuMo676FCAIKFb7ZtDRmaKz0MNQCswaqNP3BiwUW8ZRIqi5U2pZ0bN8d2q9-a3JwHmldvgJz833xJzW-JR9PDUmHzZ3rQNicBKRb2yTWMNwmcONdLyWLhWkK9jpsLnw-0YmQ1XvDk7gjSaK-yG05w-atRW-Z9_MApYjxbXdDdRO9XDIXYfsN4kYaobPu-eBsXpcN8PV9F_GmWoY4_JKwEUjiIA==)
 
 The BlueSky 3100 carries a 33.1 m² coverage rating, a good fit for one side of a living room or a medium bedroom. Because it uses official Samsung filters, replacement timing and purchase channels are easy to find. Around ₩200,000 it is an affordable way to manage living-room air for three to five people. Remember 33.1 m² is a standard-test figure; if the kitchen and living room are fully open or the ceiling is high, one unit may fall short. Check filter interval and noise figures on the listing.
 
 **AliExpress alternative:** HEPA-filter negative-ion aroma air purifier — $54.36
 
-![HEPA-filter negative-ion aroma air purifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa9a092c1c84c4946816b36bfdcf656cdI.jpg)
 
 An air purifier rated 98.0% with 511 orders. The title advertises a HEPA filter, negative ions, and an aroma function to reduce smoke and odors. It is priced well as a helper for a small room, entryway, or bathroom. For a whole living room, airflow and filter area are likely too small, and reordering filters means finding the same seller again.
 
-<p><a href="https://link.coupang.com/a/jDreocdTNs" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Samsung BlueSky 3100 on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3rHVlW9" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the HEPA air purifier on AliExpress →</strong></a></p>
 
 ## Scenario: Footprints spike — floor care with a cordless stick vacuum
 
@@ -132,18 +118,16 @@ A domestically distributed cordless stick vacuum whose title lists a BLDC motor 
 
 **AliExpress alternative:** VAKERR X15 Pro 750W cordless vacuum — $116.38
 
-![VAKERR X15 Pro 750W cordless vacuum cleaner (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sd3f708d62b7d4252a0d806b09ad5af14g.png)
 
 A cordless vacuum rated 99.2% with 2,126 orders. Its title claims 750W, 75KPa suction, 80 minutes of runtime, and suitability for pet hair and carpets. Those are seller figures: check Korean user reviews, service availability, and that the plug is 220V. At this price it is attractive as a value secondary vacuum rather than a long-term flagship.
 
 <p><a href="https://link.coupang.com/a/jDrepuPYJM" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Vibre V25000 on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3W1mp93" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the VAKERR X15 Pro on AliExpress →</strong></a></p>
 
 ## Three mistakes families make when buying appliances
 
 First, **buying on capacity alone and forgetting installation**. A 427L fridge or a 21kg washer may not fit through the front door, stairs, or elevator. Second, **assuming a TV and its accessories will just work together**. Check the HDMI inputs on a 65-inch set, the VESA pattern for a wall mount, and app certification for a TV box before buying. Third, **trusting the battery headline on a vacuum**. Maximum runtime is usually quoted at low power; compare it with the floor area you actually clean.
 
-## Pre-purchase checklist
+## What to check before paying for a family appliance
 
 1. **Measure the delivery path first.** Compare front-door width, elevator diagonal, and kitchen or laundry door widths with the dimensions on the listing for the fridge and washer.
 2. **Confirm whether delivery installation is included.** The same model often has a separate installation-fee option.
@@ -169,14 +153,7 @@ A common guide is 1.5 to 2.5 times the screen diagonal. For 65 inches (163cm) th
 
 No. Headline runtime is usually measured at low power; maximum power drains much faster. For a family cleaning the living room and kitchen in one pass, whether a spare battery is included and how big the dustbin is matter more than the quoted battery figure.
 
-## Related guides
-
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — compare priorities for a one-person home.
-- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — Five compact-appliance scenarios compare cooling, humidity, cooking, rice, and floor care…
-- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — washer-dryer combos versus dedicated washers.
-- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — a closer look at fridge sizing and install conditions.
-- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — how to judge adding a robot vacuum as a household grows.
-## Final Verdict
+## Bottom line: the main pick for each family scenario and what to check
 
 | Scenario | Recommended product | Review concern |
 | --- | --- | --- |
@@ -187,3 +164,11 @@ No. Headline runtime is usually measured at low power; maximum power drains much
 | Floor care | Vibre V25000 cordless stick (₩168,000) | Check maximum-power runtime and whether a spare battery is included |
 
 For a family of three to five, the best appliance is not the highest spec but the one that fits **your delivery path and the load it must handle at once**. Start with installation dimensions for the fridge and washer, options and VESA for the TV, and filters and batteries for the purifier and vacuum. Prices here were checked on 20 December 2026 — confirm the final amount on the listing before checkout.
+
+**Further reading**
+
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide)
+- [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide)
+- [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide)
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison)

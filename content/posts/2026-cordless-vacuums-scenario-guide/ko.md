@@ -30,8 +30,6 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 무게·흡입력 표기, 먼지통 비움 방식, 구성품, 소모품 호환, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
-## 겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오
-
 겨울에는 창문을 닫고 난방을 켜 두기 때문에 바닥 먼지가 가라앉지 않고 실내를 떠다닙니다. 난방으로 건조해진 공기와 정전기 때문에 머리카락·반려 털·미세먼지가 바닥과 카펫에 더 잘 붙습니다. 여기에 연말 손님맞이 대청소까지 겹치면, 무선 스틱 청소기 한 대로 얼마나 오래·편하게 쓸 수 있는지가 체감을 가릅니다.
 
 이 글은 2026년 12월 20일 쿠팡에서 판매 중인 무선 스틱 청소기 다섯 모델(홈리아 90D, 한경희 파워포스, 비브르 V25000, 차이슨 AI TOWER, 샤크 에보파워시스템 부스트+ LC751KRLV)을 겨울 청소 시나리오별로 나누어 정리했습니다. 같은 날 알리익스프레스에서 조회한 4종은 알리 대안·호환 소모품으로 넣었습니다. 판매 제목에 없는 흡입력(Pa)·배터리 시간·무게 수치는 지어내지 않고 "판매 페이지 확인"으로 표시했습니다.
@@ -54,12 +52,10 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 
 **알리익스프레스 대안:** Uwant V500 Ultra 자동 먼지 비움 무선 청소기, 28,000Pa, UV-C, 그린 라이트 먼지 시각화 ($129.47)
 
-![Uwant V500 Ultra 무선 청소기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5a5975667bb34ad4b1fcc547863e52ebz.jpg)
 
 판매 제목에 Uwant V500 Ultra, 자동 먼지 비움, 반려동물 청소, UV-C 살균 램프, 28,000Pa, 100° 그린 라이트 먼지 시각화, 소형 무선 핸드헬드라고 적힌 리스팅입니다. 최근 주문 수 1,997건, 표시 정가 $144.89에서 10% 할인된 $129.47로 조회됐습니다. 홈리아 90D와 비슷한 가격대(약 18만 원 상당)에 자동 먼지 비움 도크·UV-C·그린 라이트를 표기한 모델로, 초기 투자 대비 편의 기능이 많은 편입니다. 다만 해외 배송·플러그(220V)·AS 부재를 감안해야 하므로, 빠른 배송과 국내 AS를 원하면 홈리아 90D가 안전합니다.
 
 <p><a href="https://link.coupang.com/a/jDvBsnNTlk" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 홈리아 90D 무선청소기 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3BZ1mjj" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Uwant V500 Ultra 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 난방 켜는 겨울 거실, 정전기 먼지와 침구
 
@@ -71,12 +67,8 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 
 **알리익스프레스 대안:** Dyson V7·V8 호환 프리필터 + HEPA 포스트필터 키트 ($3.29)
 
-![Dyson V7·V8 호환 필터 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sfc91c5e7fb6f4abaab0b216480524b26B.jpg)
 
 판매 제목에 Dyson V7·V8 코드리스 청소기용 교체 프리필터·포스트필터(프리필터 + HEPA 포스트필터 키트)라고 적힌 리스팅입니다. 최근 주문 수 1,957건, 표시 정가 $6.58에서 50% 할인된 $3.29로 조회됐습니다. 이미 다이슨 V7·V8을 쓰고 있다면, 겨울철 미세먼지·반려 털을 자주 빨아들이면서 막힌 필터를 저렴하게 교체할 수 있는 소모품입니다. 다이슨 본체가 아닌 **호환 필터**이므로 본인 모델(V7·V8)을 확인하고 주문하세요.
-
-<p><a href="https://link.coupang.com/a/jDvBsilInQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 한경희 파워포스 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c364zDjr" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Dyson V7·V8 필터 키트 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 반려동물 털갈이, 침구·카펫 털
 
@@ -88,12 +80,8 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 
 **알리익스프레스 대안:** HTMCK 다이렉트 드라이브 교체 헤드 (V7·V8·V10·V11·V15 호환, LED 먼지 표시) ($20.39)
 
-![HTMCK 다이렉트 드라이브 교체 헤드 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S4879a6d40e474e2f94d71237c3fe40df7.png)
 
 판매 제목에 HTMCK 다이렉트 드라이브 교체 청소기 헤드, LED 먼지 표시, Dyson V7·V8·V10·V11·V15 코드리스 청소기 호환 이라고 적힌 리스팅입니다. 최근 주문 수 1,788건, 표시 정가 $40.78에서 50% 할인된 $20.39로 조회됐습니다. 다이슨을 쓰는 집에서 헤드가 마모됐거나 반려동물 털용 모터 헤드를 추가하고 싶을 때 쓰는 **호환 교체 헤드**입니다. 호환 모델(V7~V15)을 꼭 확인하고, 정품이 아닌 호환 부품이라는 점을 감안하세요.
-
-<p><a href="https://link.coupang.com/a/jDvBst8dR6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 비브르 V25000 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4X51trn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HTMCK 교체 헤드 현재 가격 보기 →</strong></a></p>
 
 ## 시나리오: 연말 손님맞이 대청소, 자동 먼지 비움
 
@@ -105,18 +93,14 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 
 **알리익스프레스 대안:** Dyson V10·SV12 호환 HEPA 필터 ($3.59)
 
-![Dyson V10·SV12 호환 HEPA 필터 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S83efdaa5a8684f4ba8026055022958ces.jpg)
 
 판매 제목에 Dyson V10·SV12 필터 HEPA 액세서리, 세척 가능 필터, 교체용 청소 부품이라고 적힌 리스팅입니다. 최근 주문 수 1,953건, 표시 정가 $3.71에서 3% 할인된 $3.59로 조회됐습니다. 다이슨 V10·SV12 사용자가 대청소 후 필터를 교체·예비로 챙길 수 있는 호환 HEPA 필터입니다. 모델명 V10·SV12 호환을 확인하고, 세척 가능 필터라도 완전히 건조한 뒤 끼우세요.
-
-<p><a href="https://link.coupang.com/a/jDvBsyuNZQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 차이슨 AI TOWER 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3pTOKMN" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Dyson V10 HEPA 필터 현재 가격 보기 →</strong></a></p>
 
 ## 넓은 집·계단·카펫이면: 샤크 에보파워시스템 부스트+ LC751KRLV (666,950원)
 
 ![샤크 에보파워시스템 부스트+ 무선 스틱 청소기 LC751KRLV (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/PQ-vVdNjRSggHRCFPbJhzWy8zdDSyHDuPa9Bjmlv8Ryu4DqHsjB6ciQ0EZb_v8JnRisOdTP-usAstVxIaVb-nJZ4cgWwutVziU3eYrBJq0AZ3SfmaKL0GsFNQrBL1oi7t38qRAYF6e14METdkrWxHqkeGPAzuIgVUzTgmpEPDzg5Pem6X9QpjyCA-7b0D5JEfrGFnar5QaOAVSXEGP1K1oJ9R633E2JOh9mJwaxnmj00JLYHyQk224dXuI1bTIIqprN7dt0rtg1iUwpINAepi9Jgl0aseCwr_xu7GCa23NVsFLURhDYruCcZypl2p_IWDVztGAJb0clfYkFFhfo5t44iNwcTfYvn2i2kSfEzJb1SOcUd6p0Ob0MGZS6864nfkj9O4qRLOshUEmwR5n0u49cH2JyBMQJa4YmTPFSCmxkyA-W8yYonzbq0Hp0mhDcIt5tw8obsCJzfyqPAT-yY4cLdX3Gzod6G9jqRvPw0Vwf1J1_rSFhAOfqGA4TiZmKBhJqtCYSTQZmW8P4adlaG2k5er0aQRQM=)
 
-판매 제목에 샤크, 에보파워시스템 부스트+, 무선 스틱 청소기, 라이트 라벤더, 모델명 LC751KRLV라고 적힌 플래그십 모델입니다. 조회 가격은 666,950원이고 무료배송 표시가 있습니다. 넓은 집·계단·카펫이 있는 집에서 배터리 시간과 흡입력, 거치 도크까지 한 번에 갖추고 싶을 때 검토할 만한 상위 모델입니다. 다만 정확한 무게·배터리 시간·먼지통 용량·소모품 가격은 판매 제목에 없으므로 판매 페이지에서 확인하고, 66만 원대 가격만큼 자주 쓰는 집인지 먼저 따져 보세요.
+판매 제목에 샤크, 에보파워시스템 부스트+, 무선 스틱 청소기, 라이트 라벤더, 모델명 LC751KRLV라고 적힌 플래그십 모델입니다. 조회 가격은 666,950원이고 배송 조건 표시가 있습니다. 넓은 집·계단·카펫이 있는 집에서 배터리 시간과 흡입력, 거치 도크까지 한 번에 갖추고 싶을 때 검토할 만한 상위 모델입니다. 다만 정확한 무게·배터리 시간·먼지통 용량·소모품 가격은 판매 제목에 없으므로 판매 페이지에서 확인하고, 66만 원대 가격만큼 자주 쓰는 집인지 먼저 따져 보세요.
 
 <p><a href="https://link.coupang.com/a/jDvBsE3CM1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샤크 LC751KRLV 현재 가격 보기 →</strong></a></p>
 
@@ -124,7 +108,7 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 
 예산이 10만 원 안팎이라면 한경희 파워포스(90,780원)나 홈리아 90D(109,800원)로 시작하고, 반려동물 털·구성품까지 원하면 비브르 V25000(168,000원), 자동 먼지 비움이 필요하면 차이슨 AI TOWER(190,000원), 넓은 집·계단까지 커버하려면 샤크 LC751KRLV(666,950원)를 보세요. 알리익스프레스는 본체(Uwant V500 Ultra $129.47)보다 **다이슨 호환 필터·헤드($3.29약 $20.39)** 가 실속 있는 선택지입니다. 소모품은 반드시 본인 청소기 모델명(V7·V8·V10·V12 등)을 확인한 뒤 주문하세요.
 
-## 사기 전 체크리스트
+## 무선청소기 결제 전에 확인할 다섯 가지
 
 1. **무게와 사용 시간을 확인한다.** 계단·침구 청소가 많으면 무거운 본체는 금방 피로해집니다. 판매 페이지의 무게(kg)와 최대 사용 시간(분)을 봅니다.
 2. **먼지통 비움 방식을 확인한다.** 자동 먼지 비움 도크는 편하지만 도크 크기·전원 콘센트·봉투(먼지봉투) 비용이 추가됩니다.
@@ -154,14 +138,7 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 
 자동 먼지 비움 도크는 청소기가 도크에 올라왔을 때만 모터를 잠깐 돌려 먼지를 흡입합니다. 대기 전력은 모델마다 다르므로 판매 페이지의 소비전력·대기전력 표기를 확인하세요. 도크가 크고 전원 콘센트가 필요하므로 거치할 자리를 먼저 재 두는 것이 좋습니다.
 
-## 관련 가이드
-
-- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 로봇청소기와 스틱 청소기를 함께 쓰는 조합입니다.
-- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 겨울 실내 먼지·필터 관리입니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족이 늘 때 바닥 관리 장비를 나누는 방법입니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 청소기까지 한 번에 맞추는 우선순위입니다.
-- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 도크와 물걸레 관리를 기준으로 한 로봇청소기 비교입니다.
-## 최종 평가
+## 결론: 집 구조와 먼지 종류에 맞춘 무선청소기 선택
 
 | 시나리오 | 추천 제품 | 검토 시 우려 |
 | --- | --- | --- |
@@ -172,3 +149,11 @@ publishedAt: '2026-07-09T05:23:27.620Z'
 | 넓은 집·계단·카펫 | 샤크 LC751KRLV (666,950원) | 가격이 높고 무게·소모품 비용 확인 필요 |
 
 겨울 무선 청소기는 **집 평수와 바닥재 → 반려동물·침구 여부 → 먼지통 비움 방식 → 구성품·소모품 → 가격** 순서로 고르면 실패가 적습니다. 10만 원 안팎은 한경희 파워포스(90,780원)나 홈리아 90D(109,800원), 반려 털은 비브르 V25000(168,000원), 자동 먼지 비움은 차이슨 AI TOWER(190,000원), 넓은 집은 샤크 LC751KRLV(666,950원)를 보세요. 가격은 2026년 12월 20일 조회 시점 기준이므로 결제 전 판매 페이지에서 최종 가격과 구성을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 로봇청소기와 스틱 청소기를 함께 쓰는 조합입니다.
+- [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 겨울 실내 먼지·필터 관리입니다.
+- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족이 늘 때 바닥 관리 장비를 나누는 방법입니다.
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸에서 청소기까지 한 번에 맞추는 우선순위입니다.
+- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 도크와 물걸레 관리를 기준으로 한 로봇청소기 비교입니다.
