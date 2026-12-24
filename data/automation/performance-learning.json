@@ -1,27 +1,27 @@
 {
   "schema": "aipick.performance-learning/1",
-  "generatedAt": "2026-12-24T10:29:50.160Z",
-  "snapshotGeneratedAt": "2026-12-24T10:29:50.160Z",
-  "snapshotSha256": "945b2bcc229bcb92bf90638ca215c2c1dd2a47c80fa8103d4e6ceb303c68bba4",
-  "mode": "COLLECTING",
+  "generatedAt": "2026-12-24T13:31:00.436Z",
+  "snapshotGeneratedAt": "2026-12-24T13:31:00.436Z",
+  "snapshotSha256": "9095cb7ad95fd77c0478a3303e91c37363a38f7358d192e89bce5f0391fa77fe",
+  "mode": "ACTIVE",
   "cohorts": {
     "v1_legacy": {
-      "posts": 57,
-      "indexable": 54,
-      "views28d": 65,
-      "impressions28d": 0,
+      "posts": 34,
+      "indexable": 31,
+      "views28d": 39,
+      "impressions28d": 238,
       "clicks28d": 0,
-      "avgCtr": null,
-      "avgPosition": null
+      "avgCtr": 0,
+      "avgPosition": 24
     },
     "v2_phase2": {
-      "posts": 44,
-      "indexable": 43,
-      "views28d": 59,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgCtr": null,
-      "avgPosition": null,
+      "posts": 67,
+      "indexable": 66,
+      "views28d": 85,
+      "impressions28d": 362,
+      "clicks28d": 2,
+      "avgCtr": 0.0055,
+      "avgPosition": 9.7,
       "byBatch": {
         "batch-01": {
           "posts": 11,
@@ -36,28 +36,46 @@
           "posts": 10,
           "indexable": 10,
           "views28d": 8,
-          "impressions28d": 0,
+          "impressions28d": 22,
           "clicks28d": 0,
-          "avgCtr": null,
-          "avgPosition": null
+          "avgCtr": 0,
+          "avgPosition": 29.8
         },
         "batch-03": {
           "posts": 12,
           "indexable": 11,
           "views28d": 20,
-          "impressions28d": 0,
+          "impressions28d": 31,
           "clicks28d": 0,
-          "avgCtr": null,
-          "avgPosition": null
+          "avgCtr": 0,
+          "avgPosition": 6.4
+        },
+        "batch-04": {
+          "posts": 11,
+          "indexable": 11,
+          "views28d": 10,
+          "impressions28d": 34,
+          "clicks28d": 0,
+          "avgCtr": 0,
+          "avgPosition": 5.6
+        },
+        "batch-05": {
+          "posts": 12,
+          "indexable": 12,
+          "views28d": 16,
+          "impressions28d": 29,
+          "clicks28d": 0,
+          "avgCtr": 0,
+          "avgPosition": 8.7
         },
         "batch-08": {
           "posts": 11,
           "indexable": 11,
           "views28d": 21,
-          "impressions28d": 0,
-          "clicks28d": 0,
-          "avgCtr": null,
-          "avgPosition": null
+          "impressions28d": 246,
+          "clicks28d": 2,
+          "avgCtr": 0.0081,
+          "avgPosition": 9
         }
       }
     },
@@ -74,10 +92,10 @@
       "posts": 18,
       "indexable": 0,
       "views28d": 12,
-      "impressions28d": 0,
+      "impressions28d": 1,
       "clicks28d": 0,
-      "avgCtr": null,
-      "avgPosition": null
+      "avgCtr": 0,
+      "avgPosition": 5
     }
   },
   "thresholds": {
@@ -103,20 +121,86 @@
     "autoApply": false,
     "topicWeightApplied": false,
     "gateRelaxation": false,
-    "modeNote": "COLLECTING: signals are recorded, but topic weights, lessons and candidate auto-application stay at 0 until minimum sample is met.",
+    "modeNote": "ACTIVE: signals meet minimum sample; proposals still require PR review.",
     "candidateRule": "gateRelaxation=true candidates are dropped as BLOCKED_GATE_RELAXATION."
   },
   "signals": {
     "highPerforming": [],
-    "lowCtrHighImpression": [],
-    "strikingDistance": [],
+    "lowCtrHighImpression": [
+      {
+        "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
+        "cohort": "v2_phase2",
+        "contentProfile": "head-to-head",
+        "sampleStatus": "SUFFICIENT",
+        "evidence": {
+          "impressions28d": 116,
+          "clicks28d": 0,
+          "ctr28d": 0,
+          "position28d": 8.3,
+          "views28d": 2
+        },
+        "topQueries": [],
+        "scope": "TITLE_AND_META_ONLY",
+        "score": 4.87
+      },
+      {
+        "slug": "tozo-s8-aura",
+        "cohort": "v2_phase2",
+        "contentProfile": "editorial",
+        "sampleStatus": "SUFFICIENT",
+        "evidence": {
+          "impressions28d": 112,
+          "clicks28d": 2,
+          "ctr28d": 0.0179,
+          "position28d": 9.3,
+          "views28d": 8
+        },
+        "topQueries": [],
+        "scope": "TITLE_AND_META_ONLY",
+        "score": 0.69
+      }
+    ],
+    "strikingDistance": [
+      {
+        "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
+        "cohort": "v2_phase2",
+        "contentProfile": "head-to-head",
+        "sampleStatus": "SUFFICIENT",
+        "evidence": {
+          "impressions28d": 116,
+          "clicks28d": 0,
+          "ctr28d": 0,
+          "position28d": 8.3,
+          "views28d": 2
+        },
+        "topQueries": [],
+        "scope": "INTENT_AND_SECTION_PATCH",
+        "score": 4.87
+      },
+      {
+        "slug": "tozo-s8-aura",
+        "cohort": "v2_phase2",
+        "contentProfile": "editorial",
+        "sampleStatus": "SUFFICIENT",
+        "evidence": {
+          "impressions28d": 112,
+          "clicks28d": 2,
+          "ctr28d": 0.0179,
+          "position28d": 9.3,
+          "views28d": 8
+        },
+        "topQueries": [],
+        "scope": "INTENT_AND_SECTION_PATCH",
+        "score": 0.69
+      }
+    ],
     "notIndexed": [],
     "zeroViewReview": [
       {
         "slug": "2026-budget-power-banks-guide",
         "views28d": 0,
-        "ageDays": 181,
-        "cohort": "v1_legacy",
+        "ageDays": 182,
+        "cohort": "v2_phase2",
         "contentProfile": "buying-guide"
       },
       {
@@ -137,7 +221,7 @@
         "slug": "2026-refrigerators-buying-guide",
         "views28d": 0,
         "ageDays": 168,
-        "cohort": "v1_legacy",
+        "cohort": "v2_phase2",
         "contentProfile": "buying-guide"
       },
       {
@@ -168,27 +252,101 @@
       "minImpressions28d": 100,
       "minAgeDaysZeroViewReview": 14,
       "evaluatedPosts": 97,
-      "sufficientImpressionsPosts": 0,
-      "insufficientSamplePosts": 97,
-      "status": "INSUFFICIENT_SAMPLE"
+      "sufficientImpressionsPosts": 2,
+      "insufficientSamplePosts": 95,
+      "status": "SUFFICIENT"
     }
   },
   "improvementCandidates": [
     {
       "schema": "aipick.improvement-candidate/1",
       "id": "aipick-20261224-001",
-      "createdAt": "2026-12-24T10:29:50.160Z",
+      "createdAt": "2026-12-24T13:31:00.436Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-24T10:29:50.160Z",
-        "snapshotSha256": "945b2bcc229bcb92bf90638ca215c2c1dd2a47c80fa8103d4e6ceb303c68bba4",
+        "generatedAt": "2026-12-24T13:31:00.436Z",
+        "snapshotSha256": "9095cb7ad95fd77c0478a3303e91c37363a38f7358d192e89bce5f0391fa77fe",
         "window": "28d",
-        "cohort": "v1_legacy"
+        "cohort": "v2_phase2"
+      },
+      "signal": "LOW_CTR",
+      "evidence": {
+        "cohort": "v2_phase2",
+        "slugs": [
+          "2026-compact-footprint-cross-category-head-to-head-guide",
+          "tozo-s8-aura"
+        ],
+        "queries": [],
+        "metrics": {
+          "posts": 2,
+          "maxImpressions28d": 116,
+          "minCtr28d": 0
+        }
+      },
+      "targetModule": "aipick:scripts/automation/writer-system-prompt.mjs",
+      "proposal": "PERFORMANCE FEEDBACK 절에 LOW_CTR 교훈 한 줄 추가 제안: 노출은 있으나 클릭이 낮았던 검색어를 다음 글 제목·첫 문단 앞쪽에 두고, 무엇을 알 수 있는지 구체 범위·이득을 담는다(자극 표현·보장 금지). 합격 임계·게이트는 변경 없음.",
+      "riskClass": "PROMPT_ONLY",
+      "gateRelaxation": false,
+      "status": "PROPOSED",
+      "links": {
+        "pr": null,
+        "appliedAt": null,
+        "rolledBackAt": null
+      }
+    },
+    {
+      "schema": "aipick.improvement-candidate/1",
+      "id": "aipick-20261224-002",
+      "createdAt": "2026-12-24T13:31:00.436Z",
+      "siteKey": "aipick",
+      "source": {
+        "snapshot": "data/automation/post-performance.json",
+        "generatedAt": "2026-12-24T13:31:00.436Z",
+        "snapshotSha256": "9095cb7ad95fd77c0478a3303e91c37363a38f7358d192e89bce5f0391fa77fe",
+        "window": "28d",
+        "cohort": "v2_phase2"
+      },
+      "signal": "STRIKING_DISTANCE",
+      "evidence": {
+        "cohort": "v2_phase2",
+        "slugs": [
+          "2026-compact-footprint-cross-category-head-to-head-guide",
+          "tozo-s8-aura"
+        ],
+        "queries": [],
+        "metrics": {
+          "posts": 2,
+          "maxImpressions28d": 116,
+          "avgPosition28d": 8.8
+        }
+      },
+      "targetModule": "aipick:scripts/automation/writer-system-prompt.mjs",
+      "proposal": "PERFORMANCE FEEDBACK 절에 STRIKING_DISTANCE 교훈 한 줄 추가 제안: 4~20위 질의의 의도를 제목만이 아니라 H2 섹션에서 직접 답·비교 기준·예외로 보강한다. 합격 임계·게이트는 변경 없음.",
+      "riskClass": "PROMPT_ONLY",
+      "gateRelaxation": false,
+      "status": "PROPOSED",
+      "links": {
+        "pr": null,
+        "appliedAt": null,
+        "rolledBackAt": null
+      }
+    },
+    {
+      "schema": "aipick.improvement-candidate/1",
+      "id": "aipick-20261224-003",
+      "createdAt": "2026-12-24T13:31:00.436Z",
+      "siteKey": "aipick",
+      "source": {
+        "snapshot": "data/automation/post-performance.json",
+        "generatedAt": "2026-12-24T13:31:00.436Z",
+        "snapshotSha256": "9095cb7ad95fd77c0478a3303e91c37363a38f7358d192e89bce5f0391fa77fe",
+        "window": "28d",
+        "cohort": "v2_phase2"
       },
       "signal": "ZERO_VIEW",
       "evidence": {
-        "cohort": "v1_legacy",
+        "cohort": "v2_phase2",
         "slugs": [
           "2026-budget-fitness-trackers-checklist",
           "2026-budget-power-banks-guide",
@@ -201,12 +359,49 @@
         "queries": [],
         "metrics": {
           "posts": 7,
-          "maxAgeDays": 181
+          "maxAgeDays": 182
         }
       },
       "targetModule": "aipick:scripts/adsense-quality-score.mjs",
       "proposal": "무유입(zero-view) 글 누적 관측 — 길이 가점(6,500자+ 25점)과 실적의 상관을 재검토하는 가중 조정 안을 제안. 합격 임계 75는 유지하며 게이트 완화는 없음.",
       "riskClass": "HEURISTIC_WEIGHT",
+      "gateRelaxation": false,
+      "status": "PROPOSED",
+      "links": {
+        "pr": null,
+        "appliedAt": null,
+        "rolledBackAt": null
+      }
+    },
+    {
+      "schema": "aipick.improvement-candidate/1",
+      "id": "aipick-20261224-004",
+      "createdAt": "2026-12-24T13:31:00.436Z",
+      "siteKey": "aipick",
+      "source": {
+        "snapshot": "data/automation/post-performance.json",
+        "generatedAt": "2026-12-24T13:31:00.436Z",
+        "snapshotSha256": "9095cb7ad95fd77c0478a3303e91c37363a38f7358d192e89bce5f0391fa77fe",
+        "window": "28d",
+        "cohort": "v2_phase2"
+      },
+      "signal": "LOW_CTR",
+      "evidence": {
+        "cohort": "v2_phase2",
+        "slugs": [
+          "2026-compact-footprint-cross-category-head-to-head-guide",
+          "tozo-s8-aura"
+        ],
+        "queries": [],
+        "metrics": {
+          "lowCtrPosts": 2,
+          "strikingDistancePosts": 2,
+          "notIndexedPosts": 0
+        }
+      },
+      "targetModule": "selahim:blogger_automation/v2/adsense_approval.py",
+      "proposal": "aipick watchout·approval_plan_prompt_lines에 '검색 질의를 H2에서 직답' 문구를 가산 제안. D2 밴드·D1 B' 제휴 상한·_PROMO는 변경 대상 아님(오너 결정 사항). 게이트 완화 없음.",
+      "riskClass": "GATE_STRENGTHEN",
       "gateRelaxation": false,
       "status": "PROPOSED",
       "links": {

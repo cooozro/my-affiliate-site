@@ -1,9 +1,9 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-24T10:29:50.160Z",
+  "generatedAt": "2026-12-24T13:31:00.436Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "7d131ec5"
+    "gitHead": "3e539e57"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
@@ -11,8 +11,8 @@
   },
   "summary": {
     "total": 119,
-    "v1_legacy": 57,
-    "v2_phase2": 44,
+    "v1_legacy": 34,
+    "v2_phase2": 67,
     "v2_new": 0,
     "noindex_hold": 18,
     "indexable": 97
@@ -33,11 +33,11 @@
       "firstPublishedAt": "2026-07-01T07:26:11.000Z"
     },
     "2026-air-fryers-checklist": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "checklist",
       "topicId": "air-fryers",
       "topicCluster": null,
@@ -131,11 +131,11 @@
       "firstPublishedAt": "2026-07-10T05:25:29.985Z"
     },
     "2026-bluetooth-speakers-sony-xg500-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "model-deep-dive",
       "topicId": "bluetooth-speakers",
       "topicCluster": "audio",
@@ -243,11 +243,11 @@
       "firstPublishedAt": "2026-09-01T02:36:55.338Z"
     },
     "2026-budget-power-banks-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "buying-guide",
       "topicId": "meta-power-banks",
       "topicCluster": "power",
@@ -341,11 +341,11 @@
       "firstPublishedAt": "2026-06-25T08:00:00.000Z"
     },
     "2026-clothes-dryers-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "clothes-dryers",
       "topicCluster": null,
@@ -355,11 +355,11 @@
       "firstPublishedAt": "2026-07-15T06:38:55.823Z"
     },
     "2026-coffee-machine-types-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "buying-guide",
       "topicId": "coffee-machines",
       "topicCluster": "kitchen",
@@ -369,11 +369,11 @@
       "firstPublishedAt": "2026-09-02T01:56:55.980Z"
     },
     "2026-coffee-machines-head-to-head": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "head-to-head",
       "topicId": "coffee-machines",
       "topicCluster": null,
@@ -383,11 +383,11 @@
       "firstPublishedAt": "2026-07-07T03:34:46.035Z"
     },
     "2026-coffee-machines-model-deep-dive": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "model-deep-dive",
       "topicId": "coffee-machines",
       "topicCluster": "kitchen",
@@ -397,11 +397,11 @@
       "firstPublishedAt": "2026-12-23T00:47:12.898Z"
     },
     "2026-compact-dishwasher-vs-portable-washer": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "head-to-head",
       "topicId": "meta-compact-footprint-appliances",
       "topicCluster": "cross-cutting",
@@ -467,11 +467,11 @@
       "firstPublishedAt": "2026-07-09T05:23:27.620Z"
     },
     "2026-countertop-ice-makers-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "ice-makers",
       "topicCluster": "kitchen-appliances",
@@ -509,11 +509,11 @@
       "firstPublishedAt": "2026-08-20T07:48:44.525Z"
     },
     "2026-dishwashers-explainer": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "explainer",
       "topicId": "dishwashers",
       "topicCluster": null,
@@ -733,11 +733,11 @@
       "firstPublishedAt": "2026-07-02T03:15:31.755Z"
     },
     "2026-gan-charger-65w-100w-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "buying-guide",
       "topicId": "usb-c-chargers",
       "topicCluster": "power-accessories",
@@ -747,11 +747,11 @@
       "firstPublishedAt": "2026-12-20T02:52:13.178Z"
     },
     "2026-garment-steamers-handheld-irons-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "garment-steamers",
       "topicCluster": "laundry-care",
@@ -789,11 +789,11 @@
       "firstPublishedAt": "2026-12-22T05:40:57.427Z"
     },
     "2026-induction-cooktops-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "induction-cooktops",
       "topicCluster": null,
@@ -929,11 +929,11 @@
       "firstPublishedAt": "2026-07-03T07:10:50.785Z"
     },
     "2026-portable-power-stations-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "buying-guide",
       "topicId": "portable-power-stations",
       "topicCluster": "power-charging",
@@ -943,11 +943,11 @@
       "firstPublishedAt": "2026-07-18T08:40:18.328Z"
     },
     "2026-portable-ssd-explainer": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "explainer",
       "topicId": "portable-ssd",
       "topicCluster": null,
@@ -957,11 +957,11 @@
       "firstPublishedAt": "2026-07-05T03:33:06.533Z"
     },
     "2026-portable-ssd-samsung-t9-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "model-deep-dive",
       "topicId": "portable-ssd",
       "topicCluster": "accessories",
@@ -985,11 +985,11 @@
       "firstPublishedAt": "2026-06-27T07:15:04.000Z"
     },
     "2026-power-banks-anker-737-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "model-deep-dive",
       "topicId": "power-banks",
       "topicCluster": "accessories",
@@ -999,11 +999,11 @@
       "firstPublishedAt": "2026-12-20T05:32:30.169Z"
     },
     "2026-refrigerators-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "refrigerators",
       "topicCluster": "large-appliances",
@@ -1013,11 +1013,11 @@
       "firstPublishedAt": "2026-07-09T03:51:46.000Z"
     },
     "2026-rice-cookers-explainer": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "explainer",
       "topicId": "rice-cookers",
       "topicCluster": null,
@@ -1321,11 +1321,11 @@
       "firstPublishedAt": "2026-09-08T17:53:58.171Z"
     },
     "2026-washing-machines-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "washing-machines",
       "topicCluster": "large-appliances",
@@ -1349,11 +1349,11 @@
       "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
     "2026-washing-machines-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "scenario-guide",
       "topicId": "washing-machines",
       "topicCluster": null,
@@ -1363,11 +1363,11 @@
       "firstPublishedAt": "2026-07-10T07:11:46.885Z"
     },
     "2026-water-purifiers-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-05",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T12:02:04.000Z",
+      "rewriteCommit": "3e539e5",
       "contentProfile": "buying-guide",
       "topicId": "water-purifiers",
       "topicCluster": "kitchen-appliances",
@@ -1573,11 +1573,11 @@
       "firstPublishedAt": "2026-08-12T04:33:58.635Z"
     },
     "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-04",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T11:42:57.000Z",
+      "rewriteCommit": "f6f6045",
       "contentProfile": "head-to-head",
       "topicId": "bluetooth-speakers",
       "topicCluster": "audio",
