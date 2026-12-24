@@ -74,8 +74,6 @@ The title does not state power draw, temperature range, presets, coating, or dis
 
 ### 2. Hira Visible 5L air fryer HR-1002 — ₩38,900
 
-![Hira Visible 5L air fryer HR-1002 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/u_7LjodISyVlr65zu5_sypXuQz94RwwNmQE5AqFAJTc3HQGxh-Lh1J_pgxT3uvd_EVIdaWdRMnv-d-gtHwvRokWOaXagNJsbcCojWdx7yCqb7gXt0sbZVj8WAPfCDFjuJ1mudE3DKvpZwtQ9nCD5TBpacmudizeoH2C5TAzZVoWk8Xp8mEdeu9ZZXy_Idz41-DxRtAQIW-_OnR8W-lZgp1vYaLNGGgV0yE9hO1qpHlEjpzsRhB2FoY8a0BySM3grEKpEBzZhCQKv4hUhNaBtrHk6KSzPiiECogyl1xLo6raBvmxMeVhkPFFtOqDrHqSklrIypK5AbMvjYPKHYgJd_3mbxvYv1RaS3XxBpAjfG0s10vOo-_3SkisT9aIaZ9OopyrA3O-p3b92xkCA21ZyqND3aX3-ilrPz2-Y2ogCr-D6azCtb_RuRSKQ0TcNoK0NqmNFYZPG2sFchootSiIPx77Ba9xoLnuwZEWbz30mJphvnqlaXfVh4wuSsj475oPJSrJ1r0dr__iKXEGw5Xx5dCETk0yBaR0c)
-
 The listing names Hira, Visible 5L air fryer, model HR-1002 and black. At ₩38,900 with Rocket Delivery, "Visible" refers to a transparent window so you can see cooking progress without opening the basket.
 
 Power, temperature range, coating and cleaning compatibility are not in the title. A window lets you avoid opening and dropping temperature, but the window collects grease. Check the window material and whether the basket detaches on the listing.
@@ -86,11 +84,7 @@ Power, temperature range, coating and cleaning compatibility are not in the titl
 
 **Recommended scenario:** Watching food cook so it does not burn.
 
-<p><a href="https://link.coupang.com/a/jDusMRvq5Q" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Hira Visible 5L price on Coupang →</strong></a></p>
-
 ### 3. OYEAH quiet air fryer 5.0L (visible window) — ₩49,800
-
-![OYEAH quiet air fryer 5.0L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/6xSViF3ENAYOgReV6_4DF4-V7TUdJlhxjHqhxsN59_ghRXdpJn935998_0K_QMK7AOdLcnEYF5PCnW-Kigf_ypZ3QaNAEG1RJkM8GVAkVYfBnrz5cFvAEweYj1jQ71WoYNoDWbtSfLYX_GMWk384aSJRnSTnBSzlV9WBuAboi7-CD7SE3Ktbco7oxBgpnwlejqGKTwtGAiHRkBcLZfydMVc4CksRqICucy9v8h3SjjBP6LRJY7GE_Sqwt6MH7-sGTpbeRQe42KV6g2udE0j7AixPk9pw8GXX9qMWFzCTATVBnViqucNygA29UJaCpVaKnPVQ6pFYwdTERxwkp1DRw1-uX2bfhM083J1WZ4XC4MnNpCebPTraSj8fCKB5pcRxKqN9l5DyOMaH6-5wPm5w9tOnqBr35mLEOs2s6uckgYkUskcz9m-M4beTJZq7J8w5pkNi9xMtub3OfUK0jUsSYRYq7-cnZbSf0wDrN7kvThVFy4kj1Ijsz-gZOk3SUUZijMs_AFqeEUQ7XuolyUZf21hW1WE2vOjE)
 
 The listing names OYEAH, quiet air fryer, 5.0L, visible, large capacity and black. At ₩49,800 with Rocket Delivery, it combines 5L with low-noise and visible-window labels.
 
@@ -102,11 +96,7 @@ The listing names OYEAH, quiet air fryer, 5.0L, visible, large capacity and blac
 
 **Recommended scenario:** Reducing kitchen noise while still watching the food.
 
-<p><a href="https://link.coupang.com/a/jDusMWVRmK" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current OYEAH 5.0L price on Coupang →</strong></a></p>
-
 ### 4. Hira large visible air fryer 9.2L HR-WF-2300 — ₩64,900
-
-![Hira 9.2L visible air fryer HR-WF-2300 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/4bU7kNQhYXTMK_lJ4cGPU980t-7pddBLG0bU8JPA3pGiYrkVzOtd1-ICu_LfHx2NUWQXx9xIzAHVJ5RTZR7WDCJ9NjXWo9VWbdQSjXo8WXbi6jq_JH2izn7JcAmqFC0ycLguqkkSBOLdY_ihrz5EaE9wIH9TqBjeJzwjq-hyV6VX1fpgtvRR78WEgkcOoiz8vSE30lZJoKDIIh-JV1Ry1kT1PScojDX54-xkf_f0dRhguT7YoQHaQQSu0MaEepLAX-5g9tzSb01Gz2Ah4s08_OT0VAIJoeTT_XPOJb8XprKvUW7NxdJMkFXUnUF0QbOjmPPcD0y2paR1Me31TyLGEili-I-D78u2udMrNR2U_MAcKK9OU0EeTeTSl9CAA4vCvUhtikkhgkVVd5yIrV930yDVxsir_zeIGsKcA3YNcbePpDhhTvyzWkaEneOvzMIQLBc4GFAbM1GT5jZLe0BzCI16fCOzYWUp1lCGYkZjeADeqUJE1g5Rh3pLdgW5bp4NOvGPECudHoVx7wD7BKZxO6ZOs8HKeSI=)
 
 The listing names Hira, large capacity, Visible 9.2L air fryer, model HR-WF-2300 and mixed colour. At ₩64,900 with Rocket Delivery, 9.2L suits a family of three or four cooking several portions at once.
 
@@ -117,8 +107,6 @@ At 9.2L the body can be large and heavy, so measure counter width and storage fi
 **Limits:** Body size and weight, power and coating need checking on the listing.
 
 **Recommended scenario:** A family of three or four cooking a large batch at once.
-
-<p><a href="https://link.coupang.com/a/jDusM2XeAm" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Hira 9.2L price on Coupang →</strong></a></p>
 
 ### 5. Shinil dual-heating oven-style air fryer 15L full set — ₩68,900
 
@@ -140,8 +128,6 @@ Oven styles are roomier than baskets, letting you use several trays or bake, but
 
 ### 1. Air fryer disposable paper liners (round, 50/100) — $1.82
 
-![Round air fryer paper liners (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S8be908a56ad84a1a8a53993f80b40cf09.jpg)
-
 The listing names disposable non-stick air fryer paper liners, round, 50/100 sheets. It showed 6,539 recent orders at $1.82 after 66% off the $5.36 list price. They line the basket to cut grease and crumbs and shorten cleaning.
 
 Match liner diameter to the basket, and avoid covering the food completely so air still circulates. Diameter (for example 16cm or 20cm) is not in the title — check the listing. Choose between 50 and 100 sheets to suit your use.
@@ -152,11 +138,7 @@ Match liner diameter to the basket, and avoid covering the food completely so ai
 
 **Recommended scenario:** 5L owners who want less basket washing.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2w1PLLR" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current paper liners price on AliExpress →</strong></a></p>
-
 ### 2. Silicone air fryer pot (reusable) — $2.04
-
-![Silicone air fryer pot (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sddec2450df0248c1943763db3dc13fc4S.jpg)
 
 The listing names a silicone air fryer liner pot, basket cooking gadget, reusable, non-stick baking tray and pizza pan. It showed 5,695 recent orders at $2.04 after 50% off the $4.09 list price. It is a reusable pot instead of paper liners.
 
@@ -168,11 +150,7 @@ Size (diameter and depth) must match the basket, and check whether the base has 
 
 **Recommended scenario:** Reusable liner instead of disposable paper.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3z8K0eD" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current silicone pot price on AliExpress →</strong></a></p>
-
 ### 3. 2-in-1 oil spray dispenser — $2.40
-
-![2-in-1 oil spray dispenser (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S2f58af872ca94c7a8a17f2986ec398dep.jpg)
 
 The listing names a 2-in-1 oil spray dispenser, olive oil spray bottle, for air fryer, BBQ and baking. It showed 13,312 recent orders at $2.40 after 52% off the $5.00 list price — the most orders among the four picks. It sprays oil evenly to cut how much oil you pour.
 
@@ -184,11 +162,7 @@ Check plastic material, heat resistance and leaks on the listing. It is for spra
 
 **Recommended scenario:** Light, even oil on dumplings and fries.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2z6Rs4l" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current oil sprayer price on AliExpress →</strong></a></p>
-
 ### 4. Rectangle air fryer paper liners (50/100) — $1.94
-
-![Rectangle air fryer paper liners (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S7e9bd650003a4b4e8f0b6dd9368eae06e.jpg)
 
 The listing names disposable air fryer paper liners, rectangle, kitchen baking, oilproof, for microwave and BBQ. It showed 5,732 recent orders at $1.94 after 65% off the $5.64 list price. Rectangular liners fit square baskets and oven-style trays.
 
@@ -200,9 +174,7 @@ Rectangles suit oven styles and square baskets (9.2L, 15L) but may fold or be sm
 
 **Recommended scenario:** Oven-style 15L or large square-basket owners.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4sRdmGH" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current rectangle liners price on AliExpress →</strong></a></p>
-
-## The seven pre-purchase checks
+## Seven checks before you buy an air fryer
 
 1. **Match basket capacity to household size.** Check: 3.5–5L for one or two, 5–9L for three or four, 15L and up for oven-style. Example: 5L fits frozen fries and nuggets for one or two. **Why it matters:** too small means cooking in two batches; too large means more preheat, more cleaning and more counter space. **Red flag:** "large capacity" with no litre figure.
 2. **Check power draw and the circuit.** Check: rated wattage (often 1,300–1,800W class) and what else is on the same outlet (microwave, air conditioner, electric kettle). **Why it matters:** an air fryer draws a lot, and sharing a circuit can trip the breaker. **Red flag:** no wattage figure, or several high-power appliances on one power strip.
@@ -234,14 +206,14 @@ Paper liners are convenient and disposable but cost money over time and must mat
 
 A peeled basket sticks and can expose metal, so check whether the maker sells a replacement basket. To extend coating life, wash with a soft sponge rather than steel wool, and follow the listing on dishwasher compatibility.
 
-## Related guides
+### More kitchen appliance guides to read next
 
 - [Bidet seat checklist: water pressure, drying, toilet fit, and IP rating in seven checks](/en/blog/2026-bidets-checklist) — Checked 20 December 2026: Homeplanet, Cuckoo, Blooming, Daelim Bath and American Standard…
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — kitchen capacity planning.
 - [Portable vs Built-In Induction Cooktops: Wattage, Circuits, and Pan Fit](/en/blog/2026-induction-cooktops-buying-guide) — kitchen circuit and power context for the air fryer.
 - [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — choosing other kitchen appliances.
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
-## Final Verdict
+## Air fryer final recommendation: match capacity and kitchen conditions first
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

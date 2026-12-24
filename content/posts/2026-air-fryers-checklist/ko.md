@@ -73,8 +73,6 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 ### 2. 히라 보이는 5L 에어프라이어 HR-1002 — 38,900원
 
-![히라 보이는 5L 에어프라이어 HR-1002 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/u_7LjodISyVlr65zu5_sypXuQz94RwwNmQE5AqFAJTc3HQGxh-Lh1J_pgxT3uvd_EVIdaWdRMnv-d-gtHwvRokWOaXagNJsbcCojWdx7yCqb7gXt0sbZVj8WAPfCDFjuJ1mudE3DKvpZwtQ9nCD5TBpacmudizeoH2C5TAzZVoWk8Xp8mEdeu9ZZXy_Idz41-DxRtAQIW-_OnR8W-lZgp1vYaLNGGgV0yE9hO1qpHlEjpzsRhB2FoY8a0BySM3grEKpEBzZhCQKv4hUhNaBtrHk6KSzPiiECogyl1xLo6raBvmxMeVhkPFFtOqDrHqSklrIypK5AbMvjYPKHYgJd_3mbxvYv1RaS3XxBpAjfG0s10vOo-_3SkisT9aIaZ9OopyrA3O-p3b92xkCA21ZyqND3aX3-ilrPz2-Y2ogCr-D6azCtb_RuRSKQ0TcNoK0NqmNFYZPG2sFchootSiIPx77Ba9xoLnuwZEWbz30mJphvnqlaXfVh4wuSsj475oPJSrJ1r0dr__iKXEGw5Xx5dCETk0yBaR0c)
-
 판매 제목에 히라, 보이는 5L 에어프라이어, 모델명 HR-1002, 블랙이라고 적힌 모델입니다. 조회 가격은 38,900원이고 로켓배송 표시가 있습니다. "보이는"이라는 이름처럼 투명창으로 조리 중인 음식 상태를 볼 수 있는 5L 모델입니다.
 
 판매 제목에는 소비전력, 온도 범위, 코팅 종류, 세척 호환이 없습니다. 투명창이 있는 모델은 조리 중 열고 닫지 않아 온도 하강을 줄일 수 있지만, 창 부분의 세척·기름때 관리가 필요합니다. 판매 페이지에서 창 재질과 바스켓 분리 세척 방식을 확인하세요.
@@ -85,11 +83,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 **추천 시나리오:** 조리 중 음식이 타지 않게 보면서 익히고 싶은 경우.
 
-<p><a href="https://link.coupang.com/a/jDusMRvq5Q" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 히라 보이는 5L 현재 가격 보기 →</strong></a></p>
-
 ### 3. OYEAH 저소음 에어프라이어 5.0L (시각화 대용량) — 49,800원
-
-![OYEAH 저소음 에어프라이어 5.0L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/6xSViF3ENAYOgReV6_4DF4-V7TUdJlhxjHqhxsN59_ghRXdpJn935998_0K_QMK7AOdLcnEYF5PCnW-Kigf_ypZ3QaNAEG1RJkM8GVAkVYfBnrz5cFvAEweYj1jQ71WoYNoDWbtSfLYX_GMWk384aSJRnSTnBSzlV9WBuAboi7-CD7SE3Ktbco7oxBgpnwlejqGKTwtGAiHRkBcLZfydMVc4CksRqICucy9v8h3SjjBP6LRJY7GE_Sqwt6MH7-sGTpbeRQe42KV6g2udE0j7AixPk9pw8GXX9qMWFzCTATVBnViqucNygA29UJaCpVaKnPVQ6pFYwdTERxwkp1DRw1-uX2bfhM083J1WZ4XC4MnNpCebPTraSj8fCKB5pcRxKqN9l5DyOMaH6-5wPm5w9tOnqBr35mLEOs2s6uckgYkUskcz9m-M4beTJZq7J8w5pkNi9xMtub3OfUK0jUsSYRYq7-cnZbSf0wDrN7kvThVFy4kj1Ijsz-gZOk3SUUZijMs_AFqeEUQ7XuolyUZf21hW1WE2vOjE)
 
 판매 제목에 OYEAH, 저소음 에어프라이어, 5.0L, 시각화, 대용량, 블랙이라고 적힌 모델입니다. 조회 가격은 49,800원이고 로켓배송 표시가 있습니다. 5L 용량에 저소음과 시각화(보이는 창)를 함께 표기한 모델입니다.
 
@@ -101,11 +95,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 **추천 시나리오:** 주방 소음을 줄이면서 음식 상태를 보고 싶은 경우.
 
-<p><a href="https://link.coupang.com/a/jDusMWVRmK" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 OYEAH 5.0L 현재 가격 보기 →</strong></a></p>
-
 ### 4. 히라 대용량 보이는 에어프라이어 9.2L HR-WF-2300 — 64,900원
-
-![히라 대용량 보이는 에어프라이어 9.2L HR-WF-2300 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/4bU7kNQhYXTMK_lJ4cGPU980t-7pddBLG0bU8JPA3pGiYrkVzOtd1-ICu_LfHx2NUWQXx9xIzAHVJ5RTZR7WDCJ9NjXWo9VWbdQSjXo8WXbi6jq_JH2izn7JcAmqFC0ycLguqkkSBOLdY_ihrz5EaE9wIH9TqBjeJzwjq-hyV6VX1fpgtvRR78WEgkcOoiz8vSE30lZJoKDIIh-JV1Ry1kT1PScojDX54-xkf_f0dRhguT7YoQHaQQSu0MaEepLAX-5g9tzSb01Gz2Ah4s08_OT0VAIJoeTT_XPOJb8XprKvUW7NxdJMkFXUnUF0QbOjmPPcD0y2paR1Me31TyLGEili-I-D78u2udMrNR2U_MAcKK9OU0EeTeTSl9CAA4vCvUhtikkhgkVVd5yIrV930yDVxsir_zeIGsKcA3YNcbePpDhhTvyzWkaEneOvzMIQLBc4GFAbM1GT5jZLe0BzCI16fCOzYWUp1lCGYkZjeADeqUJE1g5Rh3pLdgW5bp4NOvGPECudHoVx7wD7BKZxO6ZOs8HKeSI=)
 
 판매 제목에 히라, 대용량, 보이는 9.2L 에어프라이어, 모델명 HR-WF-2300, 혼합색상이라고 적힌 모델입니다. 조회 가격은 64,900원이고 로켓배송 표시가 있습니다. 9.2L 용량은 3–4인 가족이 한 번에 여러 조각을 굽기 좋은 크기입니다.
 
@@ -116,8 +106,6 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 **한계:** 본체 크기·무게와 소비전력·코팅 표기를 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 3–4인 가족이 한 번에 많은 양을 조리하는 경우.
-
-<p><a href="https://link.coupang.com/a/jDusM2XeAm" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 히라 9.2L 현재 가격 보기 →</strong></a></p>
 
 ### 5. 신일 듀얼히팅 에어프라이어 오븐형 15L 대용량 풀세트 — 68,900원
 
@@ -139,8 +127,6 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 ### 1. 에어프라이어 종이호일 (원형, 50/100매) — $1.82
 
-![에어프라이어 종이호일 원형 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S8be908a56ad84a1a8a53993f80b40cf09.jpg)
-
 판매 제목에 에어프라이어 일회용 종이호일, 논스틱, 원형, 50/100매라고 적힌 리스팅입니다. 최근 주문 수 6,539건, 표시 정가 $5.36에서 66% 할인된 $1.82로 조회됐습니다. 바스켓에 깔아 기름과 부스러기 세척을 줄이는 소모품입니다.
 
 종이호일은 바스켓 지름에 맞는 크기를 골라야 하고, 공기 순환을 위해 음식이 종이에만 덮이지 않도록 해야 합니다. 판매 제목에 지름(예: 16cm·20cm)이 적혀 있지 않으니 판매 페이지에서 확인하세요. 50매와 100매 옵션 중 필요한 수량을 고르면 됩니다.
@@ -151,11 +137,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 **추천 시나리오:** 바스켓 세척을 줄이고 싶은 1–2인용 5L 사용자.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2w1PLLR" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 종이호일 현재 가격 보기 →</strong></a></p>
-
 ### 2. 실리콘 에어프라이어 용기 (재사용) — $2.04
-
-![실리콘 에어프라이어 용기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sddec2450df0248c1943763db3dc13fc4S.jpg)
 
 판매 제목에 실리콘 에어프라이어 라이너 포트, 바스켓 조리 도구, 재사용 가능, 논스틱 베이킹 트레이, 피자 팬이라고 적힌 리스팅입니다. 최근 주문 수 5,695건, 표시 정가 $4.09에서 50% 할인된 $2.04로 조회됐습니다. 종이호일 대신 재사용하는 실리콘 용기입니다.
 
@@ -167,11 +149,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 **추천 시나리오:** 종이호일 대신 재사용 용기를 원하는 사용자.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3z8K0eD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 실리콘 용기 현재 가격 보기 →</strong></a></p>
-
 ### 3. 2-in-1 오일 스프레이 디스펜서 — $2.40
-
-![2-in-1 오일 스프레이 디스펜서 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S2f58af872ca94c7a8a17f2986ec398dep.jpg)
 
 판매 제목에 2-in-1 오일 스프레이 디스펜서, 올리브 오일 스프레이 보틀, 에어프라이어·바비큐·베이킹용이라고 적힌 리스팅입니다. 최근 주문 수 13,312건, 표시 정가 $5.00에서 52% 할인된 $2.40으로 조회돼 이 글의 알리 4종 중 주문 수가 가장 많습니다. 기름을 고르게 분사해 과다한 기름 사용을 줄이는 용기입니다.
 
@@ -183,11 +161,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 **추천 시나리오:** 군만두·감자튀김 등에 기름을 적게, 고르게 바르고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2z6Rs4l" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 오일 스프레이 현재 가격 보기 →</strong></a></p>
-
 ### 4. 에어프라이어 사각 종이호일 (50/100매) — $1.94
-
-![에어프라이어 사각 종이호일 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S7e9bd650003a4b4e8f0b6dd9368eae06e.jpg)
 
 판매 제목에 에어프라이어 일회용 종이호일, 사각형, 주방 베이킹, 내유성, 전자레인지·바비큐용이라고 적힌 리스팅입니다. 최근 주문 수 5,732건, 표시 정가 $5.64에서 65% 할인된 $1.94로 조회됐습니다. 사각 바스켓·오븐형 트레이에 깔기 좋은 사각 종이호일입니다.
 
@@ -199,9 +173,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 **추천 시나리오:** 오븐형(15L)이나 대용량 사각 바스켓 사용자.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4sRdmGH" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 사각 종이호일 현재 가격 보기 →</strong></a></p>
-
-## 구매 전 체크리스트 7가지
+## 에어프라이어를 사기 전에 확인할 일곱 가지
 
 1. **바스켓 용량(리터)을 가구 인원에 맞춘다.** 확인: 1–2인은 3.5–5L, 3–4인은 5–9L, 오븐형은 15L 이상을 봅니다. 예: 5L는 냉동 감자·너겟 1–2인분에 맞습니다. **이유:** 용량이 작으면 두 번 나눠 조리해야 하고, 너무 크면 예열·세척 시간이 늘고 주방 자리를 차지합니다. **피해야 할 신호:** 용량 표기 없이 "대용량"만 강조하는 리스팅.
 2. **소비전력(W)과 전원 회로를 확인한다.** 확인: 정격 소비전력(보통 1,300–1,800W급)과 같은 콘센트에 물리는 다른 고전력 기기(전자레인지·에어컨·전기포트)를 봅니다. **이유:** 에어프라이어는 열풍을 만드는 고전력 기기라 같은 회로에 다른 고전력 제품이 물리면 차단기가 내려갈 수 있습니다. **피해야 할 신호:** 소비전력 표기 없음, 문어발 멀티탭에 여러 고전력 기기 연결.
@@ -233,14 +205,14 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 
 코팅이 벗겨진 바스켓은 음식이 달라붙고 금속이 드러날 수 있으므로, 제조사에서 교체 바스켓을 구할 수 있는지 확인하세요. 평소에는 금속 수세미 대신 부드러운 스펀지로 씻고, 식기세척기 사용 가능 여부를 판매 페이지에서 확인해 지키는 것이 코팅 수명을 늘립니다.
 
-## 관련 가이드
+### 함께 보면 좋은 주방 가전 글
 
 - [비데 7가지 체크: 수압·건조·변기 규격·방수 등급까지](/ko/blog/2026-bidets-checklist) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·쿠쿠·블루밍·대림바스·아메리칸스탠다드 비데 5종과 알리 4종을 체크리스트로 정리합니다.
 - [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전 용량 계산 참고입니다.
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 에어프라이어와 함께 주방 회로·전력 조건을 볼 때 참고하세요.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 주방 가전을 함께 고를 때의 기준입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙을 읽는 방법입니다.
-## 최종 평가
+## 에어프라이어 최종 추천: 용량과 주방 조건부터 맞추는 판단
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

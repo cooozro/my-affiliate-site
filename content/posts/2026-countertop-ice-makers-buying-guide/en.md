@@ -60,7 +60,7 @@ This guide compares five countertop ice makers sold on Coupang on 20 December 20
 | Airrex AJ-1717H | ₩294,000 | 17kg, full stainless, auto-clean, direct-water ready | Bullet/cube class | Frequent guests and small offices |
 | Magic Chef nugget 17kg | ₩699,800 | Nugget, smart, self-cleaning, low noise, 17kg | Nugget (pellet) | Home café, cocktails, chewable ice fans |
 
-Prices are Coupang listings from 20 December 2026 and vary by option, coupon, and delivery. Output figures shown are those on the listing titles; actual output can drop with water temperature, room temperature, and ice-size settings.
+Prices are Coupang listings from 20 December 2026 and vary by option, seller promotions, and delivery. Output figures shown are those on the listing titles; actual output can drop with water temperature, room temperature, and ice-size settings.
 
 ## Five countertop ice makers actually on sale on Coupang
 
@@ -70,7 +70,7 @@ Prices are Coupang listings from 20 December 2026 and vary by option, coupon, an
 
 The Coupang listing names the Cuckoo portable ice maker — a portable model. At ₩119,860 with a Rocket Delivery label it is the cheapest of the five here. Portable ice makers fill from a removable water tank, so they sit on a counter, dining table, or camping table without sink plumbing. That makes it a good fit for weekend home cafés or only taking it out when guests come. The title does not state daily output (kg/24h) or self-cleaning, so check the detail page; a small tank also means more frequent refills.
 
-**Strengths:** Lowest price among the five, with brand service and Rocket Delivery. Tank design makes moving and storage simple.
+**Strengths:** The cheapest of the five, with brand service and Rocket Delivery. Tank design makes moving and storage simple.
 
 **Limits:** Output can be slower than high-capacity models, and self-cleaning or direct-water support needs checking on the listing. On busy days you may have to wait for ice.
 
@@ -80,8 +80,6 @@ The Coupang listing names the Cuckoo portable ice maker — a portable model. At
 
 ### 2. Duplex mini home ice maker, self-cleaning, 12kg, DP-IM1200 — ₩129,000
 
-![Duplex mini home ice maker, self-cleaning, 12kg, DP-IM1200 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0vBQrRpNspoIzu7V0iMlKUToM8SLP1lcoOCSQA6xy726bum_QThwLcYDzRtFT62949SnSHByFwPjblLrTtdpMydA6-5WaR0MZMpY8qeyquZp3xLXrfh2GlXyJu9Jjl7fziAG-XW36vjZLEXHY4mgOh1Ow-4gx1SXqtEZfmPrMqF2p49ze-OhYPM880SkZi0c7SMxlCkJARTa8MiGARdqqFIV_b_brH-_kjim1x_lkzK65kl2TONwOaujdyG1_K4cLZZmi2Uq7pfIXMbCCATR10WTYt6_fzd62JnAQJ73t7no8zNQeKEDf-mdvgYqjq4Nt6g4pm5o7B_DimZ79bPWD-_dM1O_i05WDmqeEmfx_bwML3cXofuvem6NzEnwrQq3xmiEVsSAS8AuACIBCmvgIBlzDk7pCMb9axt0750fSFeWzyBoybhtfXCv7ONGwM92kf0b8_M6NP-sqegi3YJrVgHnt-aaHRSTnY2Xl-flg-QTAV05pgXKnIwfzh9BAyoAKq3rSDSSDj9vE36fhKZ3tMkXWjcx9nxxkPms-m11rjFyfg==)
-
 The Coupang listing names the Duplex mini home ice maker, self-cleaning, 12kg of ice, model DP-IM1200. At ₩129,000 with a free-shipping label. The 12kg-per-day figure gives a two-adult household room to drink cold beverages all day. Self-cleaning is listed, making scale care easier. Note that 12kg is under standard conditions; output drops in hot weather or with warm water. Check tank and storage-bin capacity and noise on the detail page.
 
 **Strengths:** 12kg output and self-cleaning for around ₩130,000. A good size for a studio or one- or two-person kitchen.
@@ -90,11 +88,7 @@ The Coupang listing names the Duplex mini home ice maker, self-cleaning, 12kg of
 
 **Recommended scenario:** One- or two-person homes using ice daily who want less cleaning work.
 
-<p><a href="https://link.coupang.com/a/jDtjFK7Ffg" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Duplex DP-IM1200 price on Coupang →</strong></a></p>
-
 ### 3. Shinil three-level ice-size stainless ice maker SIM-R120BH — ₩188,000
-
-![Shinil three-level ice-size stainless ice maker SIM-R120BH (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/AWWuseu3XGurFqrhATZ5Q8vWG03MMcKli3spFWM2m8Z6azVu2ECMHiJiDc94B1oVs83zzspc64JkO8hdYkkRPa2iWlKSG1pVQILaciwDQreWnQK8sS9in-NFyEo0agq8YtpDhiRuyKm48t7GouN8uWAJ06LuxNutUr67SuL8dRw0RnCq7fCDAk3RPDJwWAbxPOE4sF6Ir61TKoib17Q9J56LyGIWB8wiEOOQB5LdckOu6n3zYhpfknp6LMcW4tYQc-nrkCl7vi32soNBiSpU-dbLdfKJY2P2tEZbFU6lMZFjVpBb730q_mMlAbLM0KGqJjADC0znF-XRaP6kpObLbhJrutmHnQvcmiIEyrBgEkpqgZ9KqcCMISqE46yKEP0evvudeX0nOHhBa2a0oMAwUNT15NZJBmJpjjdCp-2FGnNyZk-RLuJpNUXm_Mm_a1X8gLwjP2mRfhiXct9LJX8W2UB7VRfbMHq2qSoJEww676INwgGprhG8RvFaMdjj7EjMgbUE_28iNLdUUiAyw19iuQELYYjybio=)
 
 The Coupang listing names the Shinil three-level ice-size stainless steel ice maker, model SIM-R120BH. At ₩188,000 with a Rocket Delivery label. It offers three ice-size settings and a stainless steel finish, which suits homes that want to change ice size by drink or prefer a finish where scale shows less. The model code includes R120, but confirm the exact daily output and tank capacity on the listing page. Stainless still needs periodic cleaning and draining.
 
@@ -104,11 +98,7 @@ The Coupang listing names the Shinil three-level ice-size stainless steel ice ma
 
 **Recommended scenario:** Homes that want adjustable ice size, stainless construction, and Korean brand service.
 
-<p><a href="https://link.coupang.com/a/jDtjFPI2Oy" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Shinil SIM-R120BH price on Coupang →</strong></a></p>
-
 ### 4. Airrex 17kg full-stainless ice maker AJ-1717H (auto-clean, direct-water ready) — ₩294,000
-
-![Airrex 17kg full-stainless ice maker AJ-1717H (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/1Nb2hSZ9_VNLfZAn1Im2fy2IKnmhE8iOH2_TwcT3SsjA0z390EGjAd5vZeLL1HAEG8AnpWH95p7knNzt1M2X__3-KSyD25_HTVbvd3vDgTYFxpDqz76B1ZqXLjjySkH7eZQvw9FsN22pBEuDbU7cV3xSHwRd-Is2Dw2X3fmXZBbIj-1QS-g_5gOlqkMAzoZyw-rlwUtnaAdNK7gn4SQejSy-5s4xm822WQ3pPT8fC5aR9AeMN2TZMYNz7-WGbquGGzfzqkepK1p_Qga8e_Drqh2MCpXkyDG2lhlKuZFKtV6Kykuvt9DVSwehZcTswcpqTPQqIJ1z1XAaa0TqYIlXkTcLa_s4VZf0WaPji6u8crd98qQezIcFN11wCqsJE6MyM_xVuKnOkS2ye7RX0Zy60BamfMyqd4Iwvute1cDtI98FU_wN1OjsUr1I3DrTwBygXZa_cm3GgzugBZEIKLxKcyKK83P1S5WqHGTpiJsIQwOEwBfRSk8S4p10uK9-ffWlqCU0dOvGZJ3Fsat1EVSQNBCVlIcExaTBPQ==)
 
 The Coupang listing names the Airrex 17kg ice maker, full stainless ice rods, auto-clean function, free A/S, direct-water ready, model AJ-1717H. At ₩294,000 with a Rocket Delivery label. The 17kg-per-day figure suits homes with frequent guests, households of three to five, or small office kitchens. Direct-water connection is listed as available, which cuts tank refills, though you must first check water supply position, hose, and drain conditions. Full stainless ice components and auto-clean help hygiene.
 
@@ -117,8 +107,6 @@ The Coupang listing names the Airrex 17kg ice maker, full stainless ice rods, au
 **Limits:** Installation prep differs between tank use and direct-water plumbing, and the body may be larger and noisier. Check the free A/S period on the listing.
 
 **Recommended scenario:** Homes with frequent guests or small offices that want plenty of ice all day and may plumb in direct water.
-
-<p><a href="https://link.coupang.com/a/jDtjGFbA1A" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Airrex AJ-1717H price on Coupang →</strong></a></p>
 
 ### 5. Magic Chef nugget smart self-cleaning ice maker 17kg — ₩699,800
 
@@ -138,38 +126,25 @@ The Coupang listing names the Magic Chef nugget smart self-cleaning low-noise fa
 
 ### 1. Mini portable countertop ice maker (home, dorm, office, camping; automatic square ice) — $81.36
 
-![Mini portable countertop ice maker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Se4552a48f2fd454897e406099a0f031fh.jpg)
-
 This compact ice maker showed $81.36, 52% off a $169.50 list price, with 32 recent orders. The title lists home, dorm, office, camping, and car use and automatic square ice. It is cheaper than Korean-brand machines on Coupang, but check Korean 220V power and plug type, Korean manual, and A/S availability on the listing; also account for overseas shipping time and return costs. Consider it only as a cheap secondary option.
 
 ### 2. Mini ice maker (home, dorm, student; compact countertop) — $126.73
-
-![Mini ice maker for home, dorm, and students (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S8156e807a537425b9b6f40684f48cb62A.png)
 
 This compact ice maker showed $126.73, 10% off a $140.81 list price, with 6 recent orders. The title lists home, dorm, and student use in a compact countertop design. Compared with Coupang Korean-brand models (Cuckoo, Duplex) at a similar price, it loses on delivery, A/S, and warranty; unless there is a special reason for an overseas model, Coupang is safer. Listed here for price reference only.
 
 ### 3. Nugget countertop pebble ice maker (15kg/24H, self-cleaning, 3.4L tank) — $220.40
 
-![Nugget countertop pebble ice maker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S529f0d417c1d459e8a8d37bfea5ade41S.jpg)
-
 This nugget ice maker showed $220.40, 10% off a $244.89 list price, with 2 recent orders. The title lists 15kg/24H, self-cleaning, and a 3.4L tank. It is far cheaper than the Magic Chef nugget machine on Coupang (₩699,800), but two recent orders is very low and overseas power and warranty issues apply. Mentioned only as a comparison point; for a main ice maker, choose a Coupang model with Korean service.
 
 ### 4. LMETJMA silicone ice tray, set of 2 (64 nuggets, storage bin included) — $8.29
 
-![LMETJMA silicone ice tray set of 2, 64 nuggets (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S75b8e0c92bd44ae696e82d994af8ec21w.jpg)
-
 This silicone ice tray showed $8.29, 11% off a $9.41 list price, with 272 recent orders. The title lists two stackable trays, 64 nuggets, and a storage bin. It can make a batch of small ice in the freezer without a machine or top up the ice maker when it runs low. Silicone releases ice easily, but wash it well first so no odor carries over, and check the bin seal.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3hWdAJ7" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current mini ice maker price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3pUOeVn" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current compact ice maker price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3dZMJAz" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current nugget ice maker price on AliExpress →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3dU9FS9" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current silicone ice tray price on AliExpress →</strong></a></p>
 
 ## Three-year cost and usage habits
 
 For a countertop ice maker, usage matters more than the purchase price. If you buy about three 2kg bags of convenience-store ice a week, that adds up to hundreds of thousands of won over three years. Using 1–2kg daily makes a 12–17kg model easy to pay off. If you only make ice at weekends, a ₩120,000-class Cuckoo or Duplex is enough. For nugget ice fans, the Magic Chef nugget model fits, but paying back ₩700,000 means highballs, cocktails, or iced drinks almost daily. Estimate electricity by multiplying rated power by daily hours, and add self-cleaning, cleaning solution, and filter costs (for direct-water) over three years.
 
-## Pre-purchase checklist
+## Five checks before buying a countertop ice maker
 
 1. **Check daily output and storage.** The kg/24h figure is under standard conditions, so also read the ice-bin capacity.
 2. **Choose tank or direct water.** Direct water needs supply and drain positions; a tank needs refilling often.
@@ -199,14 +174,14 @@ Even with self-cleaning, drain and rinse the interior about once a week. Run a c
 
 Drain all water, dry the interior, and cover it to keep dust out. Before the next season, discard the first one or two batches of ice and rinse with fresh water for hygiene.
 
-## Related guides
+### More kitchen and home café guides
 
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — water and filter criteria that go with an ice maker.
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — Checked 20 December 2026: Midea, Cooing, Carrier, Samsung Bespoke and LG Dios refrigerato…
 - [Capsule, Semi-Auto, or Fully Automatic? A Coffee Machine Myth-Busting Guide](/en/blog/2026-coffee-machine-types-buying-guide) — coffee machine types and common myths explained.
 - [Capsule vs semi-auto vs fully automatic coffee machines: brew time and upkeep](/en/blog/2026-coffee-machines-head-to-head) — coffee machines to pair with a home café counter.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — how summer heat raises ice demand at home.
-## Final Verdict
+## Countertop ice maker final recommendation: pick by ice shape and daily output
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |

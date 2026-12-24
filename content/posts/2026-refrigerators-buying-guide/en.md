@@ -63,9 +63,9 @@ This guide compares five refrigerators on sale on Coupang on 20 December 2026 (M
 
 ![Midea refrigerator 173L MDRT237FGO01 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/YzVSwQ9oDJBIdPzbYxJRLeREzC_cIZpw63yXMgw09Q74gOWxaYYX6U2EimUE_VOYWwehQBQmqwf0EW0AMuY1t57zb_CNywzKbG98qfsByxmmEelEHAYJBy3W66gh-zmxl2NIZza5xn2EHVNsaEmc0c931oDeM7Z_aLei2qs3HuyiHvnP-m-TmtwhJMjwrwjP_xeo56TAhnvPEDOl8cs5QHLC3Nx25ol3N0bo8Lw11cB5HlAjCZRvM5FX8MDVcGBI4iZQh5trgGZCXSr_ASmxN9jqOsIjt81BjpvLO6jqULKvEuRCO5-miHK8axekp43zlVIoZvtuGfecQ0bnEW9cVkcLKAM76kiIKyC6ELhUP9mRk6x3iw7jImfsHFMDN7s7965JcDMTSFJRtdbCiDucCYwIAHL8Wj_QnwveuTZ4ivS3OvqE1PpY8KkhsYhuJ3blQatuDn689_JeBzIK8579KnZmajmdulYCNSdn9Pts0Nu8csrdvgd1S5FCOX-OzDTec4gLNv9m9k2tWeBOKjoLIB1iJihE13RG)
 
-The listing reads Midea, refrigerator, 173L, model MDRT237FGO01. The checked price was ₩231,900 with Rocket Delivery and free shipping. It is the cheapest **173L compact refrigerator** of the five, fitting a one-person studio or officetel with limited kitchen space. 173L is realistic for one person shopping once or twice a week, and it is small enough to bring in without delivery installation. Check freezer position, door swing, energy class and noise on the product page.
+The listing reads Midea, refrigerator, 173L, model MDRT237FGO01. The checked price was ₩231,900 with Rocket Delivery. It is the cheapest **173L compact refrigerator** of the five, fitting a one-person studio or officetel with limited kitchen space. 173L is realistic for one person shopping once or twice a week, and it is small enough to bring in without delivery installation. Check freezer position, door swing, energy class and noise on the product page.
 
-**Strengths:** A 173L compact refrigerator for ₩231,900 with Rocket Delivery and free shipping.
+**Strengths:** A 173L compact refrigerator for ₩231,900 with Rocket Delivery.
 
 **Limits:** Too small for two or more people; energy class, kWh and noise are not in the title.
 
@@ -75,9 +75,7 @@ The listing reads Midea, refrigerator, 173L, model MDRT237FGO01. The checked pri
 
 ### 2. Cooing Combi 205L two-door refrigerator, delivery installed, REF-C210S — ₩305,000
 
-![Cooing Combi 205L two-door refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/IKoG9sXt6SCSoBhIIM1tCBq_bOaOtN1PZuj4jKynvOP8CP3DefGYYndI2xmNXB1HSi64edl8cHxuBYTsAhRR1oCIO6o6W7KWBUcEy3lL7T_lsjnDmxVRc3GOtj8DZZ-gOUwkZtl3qjtRkzfnow-JVfeQhx1dZy0ubZG1khBn3N49tvD3Vh7N9fe_g7X4XsQx5sUZf-8HKNcVwqlywfVyWVoq3VIoXqj43CPio1W-uulMWn6J4BbbtJ5Hoi1QhoZqI840MxK7PLCW24KUJPJbY9CvSVFB05yOY5aMNWh1egtyiZgSGXcXMgHifWmaBkKnpd9ckkkqWoQ6G9Gw_Nay0d5rQUzjWKPZXiLljoCMwL8Uovm587INKuN40Am1i6CFDZBPO0boIS6oqIRGDaNOeyX_R1V5_DWPm0E5ebF3CeMnBmleHjqzE7xYP1PvAsBQqiNXXSClPnZZf46PJKfxTbFRFUi2xc4v5GAwjBeSv8jegs6Y-lB-ORhkUo6qNaloumsCKeturfJw)
-
-The listing reads Cooing, Combi, 205L, two-door refrigerator, delivery installed, model REF-C210S. The checked price was ₩305,000 with Rocket Delivery and free shipping. A 205L two-door combi separates fridge and freezer well for one or two people in an officetel, and **delivery installation** is included. It adds about 31L over the Midea 173L while staying in the low ₩300,000s. Check cooling type, energy class and noise (dB) on the product page.
+The listing reads Cooing, Combi, 205L, two-door refrigerator, delivery installed, model REF-C210S. The checked price was ₩305,000 with Rocket Delivery. A 205L two-door combi separates fridge and freezer well for one or two people in an officetel, and **delivery installation** is included. It adds about 31L over the Midea 173L while staying in the low ₩300,000s. Check cooling type, energy class and noise (dB) on the product page.
 
 **Strengths:** 205L, two doors and delivery installation for ₩305,000.
 
@@ -85,15 +83,13 @@ The listing reads Cooing, Combi, 205L, two-door refrigerator, delivery installed
 
 **Recommended scenario:** A one- or two-person home wanting a 200L-class fridge with a separate freezer and delivery installation.
 
-<p><a href="https://link.coupang.com/a/jDvBLBHywe" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Cooing Combi 205L price on Coupang →</strong></a></p>
-
 ### 3. Carrier Clawind Fit-in 427L 4-door refrigerator — ₩649,000
 
 ![Carrier Clawind Fit-in 427L 4-door refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/sZmkKlfPL-a4ACIhsd3EJbTNwFtt1uYZLA7Fob_bJLmjBXNWPHXYzyuXB1P0d3mO4QOdyE9Y855S4-lspJ_6jwPkDy7wqHn4ILRi1bvVFvwJHxNwGGWB9ERy8d7MiZsipmEp4LwEQt9v-euArIL7S0Z-J4al63FtPz4Zr1kE9e4_CybNXwSKSNBvJ44ywiSevPLU3a8jBYaPh3KxtLFGV-2n_P1icCqi6wR7ryTCBEkYHE9cWcNsH9SmTzZdmxx3SBYqJgmJv_reDd9zpdgir48TRjoMuE4Jp2jpd5pJZfZZlQ1H8UARrj93qGWNLqWFAoR0OwNNgVdjbDRszx6cIcLRmoltUuK1HHeDiFy3765pFlaTjq7aNcj8weMeugcUMS1wl0OH6IKMN7oAyimladSuB9owwMrBWPFm5Yt_tiG7I1VvSSG45fA9oxrA4GP4l7lh407F5gq_gkoUYU231CDrpYv8CFIQDvhNpi1ci4FwuqraTCxiU7FtbElCBIH2QGeAShGQvN2Fuq5vam3s6qhmVT8=)
 
-The listing reads Carrier, Clawind Fit-in, 427L, 4-door refrigerator. The checked price was ₩649,000 with Rocket Delivery and free shipping. It is the **four-door baseline for three or four people**, bringing a 427L four-door model in around ₩650,000. Four doors split fridge and freezer into several compartments for easy sorting, but even with "Fit-in" in the name you need to check the minimum width and depth for your installation. Confirm delivery installation, energy class and noise on the product page.
+The listing reads Carrier, Clawind Fit-in, 427L, 4-door refrigerator. The checked price was ₩649,000 with Rocket Delivery. It is the **four-door baseline for three or four people**, bringing a 427L four-door model in around ₩650,000. Four doors split fridge and freezer into several compartments for easy sorting, but even with "Fit-in" in the name you need to check the minimum width and depth for your installation. Confirm delivery installation, energy class and noise on the product page.
 
-**Strengths:** A 427L 4-door refrigerator for ₩649,000 with Rocket Delivery and free shipping.
+**Strengths:** A 427L 4-door refrigerator for ₩649,000 with Rocket Delivery.
 
 **Limits:** 427L can be short for four or more; delivery installation and noise need checking.
 
@@ -103,9 +99,7 @@ The listing reads Carrier, Clawind Fit-in, 427L, 4-door refrigerator. The checke
 
 ### 4. Samsung Bespoke 852L two-door side-by-side refrigerator, colour selectable, delivery installed — ₩1,119,000
 
-![Samsung Bespoke 852L two-door side-by-side refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/GTDgdn34xwc5XuPBGYLWD1irgocmtbQMSJ1rBNB33eWRP3P0Qn9Ts26-3oEI6-QDvD1iHed0v3Pit5rd2RFXB65RO_1WSjOK-DOJOJRfDK0VLZ7K33hO_bkwV5oUqf44C9neXryRXL0g2rO9dy4y4ErsWmvmSZrr1UVAD_HCmOnK668Eeepdiu5MIg5Rd-gd-4GA9r6EEk-PGnmLpanhOIn94LDwaMfGFKxssuzzKqPScDGC8pNL-bsENmyEV_gaPjIAr1hTEtwS4n93FIxj1s3VSnNybpf0mFCCw6hOejJe6gyY1VL2CeXvy9Zx5Etx7rT-LBL0euiu18ILg5Hl2wfKrFz3VOKF9IgC17t8vk7j3aOCXywMkHwJmB4hiZbTi_kRmM3n3cAdkUCic3t4DS8vrO7loUDmeUVRqTLlRrnViPb6KYVF0moOySs6z65jy6LLI0D7aemRXxdtnbKyMM9nJjjmmUg-R6jajj9K5Nu6DdZoqwqCr3yqYqGrW7YL4rHw2VdTQcq-YxYce3Ru2yEG4w==)
-
-The listing reads colour selectable, Samsung, Bespoke, 852L, two-door side-by-side refrigerator, delivery installed. The checked price was ₩1,119,000 with Rocket Delivery and free shipping. An 852L side-by-side fits four or more people storing kimchi, side dishes, drinks and frozen food in bulk. It is "colour selectable", so you choose a colour when ordering — confirm the selected colour, model code and installation schedule. Exact power draw, energy class and noise (dB) can be checked on the product page.
+The listing reads colour selectable, Samsung, Bespoke, 852L, two-door side-by-side refrigerator, delivery installed. The checked price was ₩1,119,000 with Rocket Delivery. An 852L side-by-side fits four or more people storing kimchi, side dishes, drinks and frozen food in bulk. It is "colour selectable", so you choose a colour when ordering — confirm the selected colour, model code and installation schedule. Exact power draw, energy class and noise (dB) can be checked on the product page.
 
 **Strengths:** Samsung Bespoke 852L side-by-side with delivery installation for ₩1,119,000.
 
@@ -113,13 +107,9 @@ The listing reads colour selectable, Samsung, Bespoke, 852L, two-door side-by-si
 
 **Recommended scenario:** A household of four or more wanting an 800L-class side-by-side in the low ₩1.1 million range.
 
-<p><a href="https://link.coupang.com/a/jDvBLK0wj6" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Samsung Bespoke 852L price on Coupang →</strong></a></p>
-
 ### 5. LG Dios AI Objet Collection 832L side-by-side refrigerator, delivery installed — ₩1,250,000
 
-![LG Dios AI Objet Collection 832L side-by-side refrigerator (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/grvN9DEgIBZZaZIeglQZjrPiXPq_E28phNwjewG9LA4MJFXgZhKYlni7v_Nd4zjhgkCwEYsKAZqOE5T2O_2aibwUq9p2XAq6GZjpbD9IT08T-hmZ1f59vIp5DO_eH39gsl5fgSrPjj2mcLDG8kRcuYfNSI60wXkE4J20omKHbc3w515zsydZV5Yc7bYYT4YU5mRpyA7-K-d2f8iPu0FOkMHc-bJWKWJBTVSLc6BpumFAmxnOq3kzEOxGA7enRi7yHe9mUO8-wLMUrN32XgCWYJ0YJe8R2DVHD8PG3kUTdkGBu5klz0DrzQ5Npd9MVsLZXrf03m2_h7F5-QFH8Ga9Q-37407odargM51s879VVpTHrd4apYsRkfmA_RGPDxbBjx9K2EbFsQUNHNo2KysN1HJeoljkMfOcq7oDaRcPU_UTeULqdr0mXYDKAwtPcx2RFk4xdfVM0nX4XwLX1UuxlzR6W6fKZqUMOHtmtirgRoWz6P4c-SGMH_A4bBW7OcaPZyO53ygc9Ohn9WDDI1DgTXgxJQ==)
-
-The listing reads LG Electronics, Dios AI Objet Collection, 832L side-by-side refrigerator, delivery installed. The checked price was ₩1,250,000 with Rocket Delivery and free shipping. It is the most expensive of the five, an **832L side-by-side** for buyers who prioritise the LG Dios AI line and Objet Collection design. Compared with the Samsung Bespoke 852L (₩1,119,000) it has 20L less capacity and costs about ₩130,000 more, so compare design, brand preference and AI features on the product page before deciding.
+The listing reads LG Electronics, Dios AI Objet Collection, 832L side-by-side refrigerator, delivery installed. The checked price was ₩1,250,000 with Rocket Delivery. It is the most expensive of the five, an **832L side-by-side** for buyers who prioritise the LG Dios AI line and Objet Collection design. Compared with the Samsung Bespoke 852L (₩1,119,000) it has 20L less capacity and costs about ₩130,000 more, so compare design, brand preference and AI features on the product page before deciding.
 
 **Strengths:** LG Dios AI 832L side-by-side with Objet Collection design and delivery installation.
 
@@ -127,15 +117,11 @@ The listing reads LG Electronics, Dios AI Objet Collection, 832L side-by-side re
 
 **Recommended scenario:** A household of four or more prioritising kitchen design and LG Dios AI features.
 
-<p><a href="https://link.coupang.com/a/jDvBLQ63c5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LG Dios AI Objet Collection 832L price on Coupang →</strong></a></p>
-
 ## Four refrigerator accessories on AliExpress (20 December 2026)
 
 Main 400L and 800L refrigerators with Korean delivery installation are hard to find on AliExpress. Instead, four accessories for checking temperature, organising and deodorising are useful for the price.
 
 ### 1. Refrigerator and freezer dial thermometer, 2 pcs (red pointer) — $2.89
-
-![Refrigerator and freezer dial thermometer, 2 pcs (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S17ed390b8c624150bffd5e1be17a9e5bZ.jpg)
 
 The listing reads refrigerator and freezer thermometer, 2 pcs, classic large dial, red pointer, accurate temperature gauge. It showed 2,711 recent orders at $2.89, a 52% discount from $6.03. The fridge compartment is usually recommended at 0–5°C and the freezer at -18°C or below; an in-door thermometer shows how actual temperature differs from the setting. Useful when checking a new refrigerator's settings.
 
@@ -145,11 +131,7 @@ The listing reads refrigerator and freezer thermometer, 2 pcs, classic large dia
 
 **Recommended scenario:** Checking the real temperature of a new fridge or freezer and adjusting settings.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4E9cxVL" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current fridge thermometer price on AliExpress →</strong></a></p>
-
 ### 2. Clear refrigerator organiser dividers (5, 10, 15 or 20 pcs, adjustable) — $1.39
-
-![Clear refrigerator organiser dividers (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sf87cb4b84a4249fb95c1ef6d3929cd4ek.jpg)
 
 The listing reads sturdy clear refrigerator organiser dividers, 5, 10, 15 or 20 pcs, adjustable fridge storage, space-saving for kitchen cabinets. It showed 6,391 recent orders at $1.39, a 50% discount from $2.77. They clip onto shelves so small bottles and side-dish containers do not tip over — especially useful on the wide shelves of an 800L refrigerator. Check shelf thickness and clip fit on the product page.
 
@@ -159,11 +141,7 @@ The listing reads sturdy clear refrigerator organiser dividers, 5, 10, 15 or 20 
 
 **Recommended scenario:** Splitting a wide refrigerator shelf into sections for small containers and drinks.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3Y6FU1r" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current fridge dividers price on AliExpress →</strong></a></p>
-
 ### 3. 3-tier rolling egg storage container (24 eggs) — $2.90
-
-![3-tier rolling egg storage container (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S883c3b68d89c4bfa91681192107f5a788.jpg)
 
 The listing reads 3-tier rolling egg storage container, for refrigerator, holds 24 eggs, organiser rack, large-capacity kitchen and fridge storage box. It showed 26,204 recent orders at $2.90, a 2% discount from $2.97. Eggs stack in three tiers and roll out one at a time from the bottom, using shelf space vertically. It has the highest order count among the AliExpress items here.
 
@@ -173,11 +151,7 @@ The listing reads 3-tier rolling egg storage container, for refrigerator, holds 
 
 **Recommended scenario:** Buying eggs in bulk and organising the fridge shelf vertically.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3QO5XnJ" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current rolling egg holder price on AliExpress →</strong></a></p>
-
 ### 4. Refrigerator deodoriser balls, 3 pcs (activated carbon) — $3.42
-
-![Refrigerator deodoriser balls, 3 pcs (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sc5036d6261fb451fb7074f28bbab2773x.jpg)
 
 The listing reads refrigerator deodorant, 3 pcs set, activated-carbon fridge odour removal balls, kitchen tool. It showed 214 recent orders at $3.42, a 53% discount from $7.28. Activated carbon adsorbs fridge odours; with only about 200 orders, check item condition and replacement interval on the page. Sealing food and cleaning regularly come first — deodoriser balls are a supporting measure.
 
@@ -186,8 +160,6 @@ The listing reads refrigerator deodorant, 3 pcs set, activated-carbon fridge odo
 **Limits:** Only 214 recent orders; odour control starts with sealing and cleaning.
 
 **Recommended scenario:** Adding a cheap secondary deodoriser to reduce fridge smells.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4MQaOMN" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current fridge deodoriser balls price on AliExpress →</strong></a></p>
 
 ## Picking again by use case
 
@@ -201,7 +173,7 @@ The listing reads refrigerator deodorant, 3 pcs set, activated-carbon fridge odo
 
 **Accessories:** Fridge thermometer ($2.89), dividers ($1.39), egg holder ($2.90) and deodoriser balls ($3.42) add up to under $10 and make the refrigerator easier to use.
 
-## Pre-purchase checklist
+## Five checks before buying a refrigerator
 
 1. **Set capacity (litres) by household size.** 170–250L for one, 400–500L for three to four, and 800L-class for four or more. An oversized fridge adds power and installation burden.
 2. **Check the energy efficiency rating and monthly cost.** Look at the rating and monthly consumption (kWh) on the product page; even a top-rated model uses more if it is larger.
@@ -231,14 +203,14 @@ If stairs, lift or entryway width block a large refrigerator, a ladder truck or 
 
 No. Even at the same top grade, a larger capacity uses more kWh. The grade only makes sense when comparing models of similar size, so check monthly consumption (kWh) and estimated monthly cost on the product page. Door openings and temperature settings also affect the real bill.
 
-## Related guides
+### More kitchen and home appliance guides
 
 - [Countertop Ice Makers: Nugget vs Bullet Ice, Daily Output, and Three-Year Cost](/en/blog/2026-countertop-ice-makers-buying-guide) — ice and frozen storage alongside the fridge.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — the laundry scenarios that go with the fridge.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — fitting out appliances for a larger household.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — criteria for small studio refrigerators.
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — reading kitchen appliance specs.
-## Final Verdict
+## Refrigerator final recommendation: choose by household size and capacity
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |
