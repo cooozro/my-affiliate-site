@@ -1,5 +1,5 @@
 {
-  "topicIndex": 31,
+  "topicIndex": 0,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -18,7 +18,8 @@
     "fitness-trackers",
     "coffee-machines",
     "electric-blankets",
-    "laptops"
+    "laptops",
+    "smart-home-cameras"
   ],
   "lastPublishAt": "2026-12-24T02:54:59.680Z",
   "nextPublishAt": "2026-12-24T03:48:01.881Z",
@@ -637,11 +638,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "usb-c-chargers",
-      "cluster": "power-accessories",
-      "at": "2026-12-20T02:52:13.190Z"
-    },
-    {
       "id": "power-banks",
       "cluster": "accessories",
       "at": "2026-12-20T05:32:30.176Z"
@@ -795,6 +791,12 @@
       "category": "cross-cutting",
       "cluster": "price-tier-300",
       "at": "2026-12-24T02:54:59.691Z"
+    },
+    {
+      "id": "smart-home-cameras",
+      "category": "smart-home",
+      "taxonomyGroup": "IT/게이밍",
+      "at": "2026-12-24T02:58:22.673Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1136,6 +1138,17 @@
       "fallbackReason": null,
       "keyword": "best home tech under 300 dollars cross category comparison 2026",
       "at": "2026-12-24T02:51:04.768Z"
+    },
+    {
+      "writingMode": "benchmark",
+      "contentProfile": "head-to-head",
+      "topicId": "meta-solo-apartment-essentials",
+      "toneVariant": "checklist-hook",
+      "slug": "2026-meta-solo-apartment-essentials-benchmark-head-to-head-20261224",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": "single person apartment essential appliances buying guide 2026",
+      "at": "2026-12-24T02:58:22.501Z"
     }
   ],
   "modelPickHistory": [

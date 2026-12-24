@@ -3260,6 +3260,23 @@
       "contentHash": "4e3258cd73874492caabf55f0ecf9cf8d17ece16749b21aced56d4833c835213",
       "provider": "pexels",
       "registeredAt": "2026-12-24T02:50:31.193Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-benchmark-head-to-head-20261224",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T02:57:22.155Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-benchmark-head-to-head-20261224",
+      "url": "https://images.pexels.com/photos/41380024/pexels-photo-41380024.jpeg",
+      "assetKey": "pexels:41380024",
+      "hash": "7442c2bdd89416ae53996e02cfab7e1cc777f2662f4339bddc7bcc0b4babf23e",
+      "contentHash": "7442c2bdd89416ae53996e02cfab7e1cc777f2662f4339bddc7bcc0b4babf23e",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T02:57:35.342Z"
     }
   ]
 }
