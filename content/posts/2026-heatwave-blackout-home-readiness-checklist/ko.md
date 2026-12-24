@@ -53,7 +53,7 @@ automationBuffer: true
 | 6 | 조명·정보 수신 | 충전식 랜턴·라디오 | 판매 페이지 | 촛불·개방 화염 사용 금지 |
 | 7 | 휴대폰·물·식품 | 20,000mAh 이상 보조배터리 | 판매 페이지 | 물·상온 보관 식품·복용 약 |
 
-## 구매 전 체크리스트 7단계
+## 폭염 정전에 대비해 미리 정할 일곱 가지
 
 1. **정전 알림·소통 경로를 먼저 정한다.** 확인: 스마트폰에 지자체·한국전력 정전 알림 채널, 가족 연락처, 집 주소를 메모해 둡니다. **이유:** 정전 직후에는 통신 기지국도 배터리로 버티기 때문에 통화·데이터가 불안정해질 수 있어, 누구에게 어디로 연락할지 미리 정해 두지 않으면 정보가 끊깁니다. **피해야 할 신호:** 소통 계획 없이 비상용품만 사 두는 것.
 2. **시원한 장소로 이동하는 계획을 적어 둔다.** 확인: 가까운 냉방 쉼터·무더위 쉼터·친척 집, 도보 거리, 엘리베이터가 멈췄을 때의 계단 이용 가능 여부를 봅니다. **이유:** 폭염 정전의 위험은 집 안 체온 상승에서 커지므로, 에어컨이 없을 때 몇 시간 안에 어디로 이동할지 정해 두어야 합니다. **피해야 할 신호:** 아파트 고층에서 엘리베이터 정지·계단 이동을 고려하지 않은 계획.
@@ -79,9 +79,9 @@ automationBuffer: true
 
 ![에코플로우 리버2 맥스 512Wh (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/nPk7_7usgNJIYThKnEmE3fo4TzVspxAuuSixl_8Bqns-ln570XbpaSpaGuXZCUyyNpyIlNoOSyfEGdi_RZwNSWR7VhfxA5dTSebOM05IEpAFOKBDj_rwF7_FwdPX2jBlS-0TYxweKmEsxJVCkHbDhHoXf4FR6BlInq6SRwVbusyP9Y4NCTz3PTTe7YosLhW4S91vFEwq0Nj0u1uz7hv_9239ahhvAamddI9GOEsb5V6kOxkA56w0klLpfuMmHbMBsKSuvIbkp14LYFmlf5RPzR5TH8iV1XFRYp1SWDQ-NCo_kdv8mFoPGOoMuf9TDW7dERduAPzR0oL3N0VUtPsYR_I1nGIlaxADI-i21-9eCsMIaKAktwqq5ObvsDknlTHbAYMY2yrinB3fdSQVHziCTB7dV2TSG2NuANBe8RLrkkJoI0pRFp8QpLvfycDv9wBDC3AIxda0vAjiuWuPcI0igkw0-RIOzYxpzGhtT-kdPkoW_jF2h_pnXQQnZmuqo3TXsgRQoCXuWgVcjv7H-lzx5ZgItMxk09dMxOiKA1-yKeI=)
 
-판매 제목에 **에코플로우, 올인원 인산철 파워뱅크, 리버2 맥스, 512Wh, 캠핑·차박·낚시, 220V 배터리**라고 적힌 모델입니다. 조회 가격은 599,660원이고 무료배송 표시가 있습니다(로켓배송 표시는 없음). 512Wh 인산철 배터리에 220V 출력을 표기한 가정용 비상 전력 후보입니다.
+판매 제목에 **에코플로우, 올인원 인산철 파워뱅크, 리버2 맥스, 512Wh, 캠핑·차박·낚시, 220V 배터리**라고 적힌 모델입니다. 조회 가격은 599,660원이고 배송 조건 표시가 있습니다(로켓배송 표시는 없음). 512Wh 인산철 배터리에 220V 출력을 표기한 가정용 비상 전력 후보입니다.
 
-**장점:** 512Wh 인산철 파워스테이션을 599,660원에 무료배송으로 받아, 정전 시 조명·휴대폰·노트북·소형 선풍기를 함께 돌릴 여유가 있습니다.
+**장점:** 512Wh 인산철 파워스테이션을 599,660원에 배송 조건 표시로 판매해, 정전 시 조명·휴대폰·노트북·소형 선풍기를 함께 돌릴 여유가 있습니다.
 
 **한계:** 연속 출력(W)·무게·충전 시간은 판매 페이지에서 확인해야 하고, 냉장고처럼 고출력 가전을 오래 돌리기에는 부족할 수 있습니다.
 
@@ -91,8 +91,6 @@ automationBuffer: true
 
 ### 2. 유그린 넥소드 릴케이블 165W 보조배터리 20000mAh (PB726) — 89,520원
 
-![유그린 넥소드 20000mAh 165W 보조배터리 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/J0kSqEuSNCVgxWzXJ3-7Ziuv9sctSvT5IfEGzLycdWszvPyJTtIPXq0geVla2DK6eK-CyfyyB3WZ-pvxp1GWFN0RkgNwPMuHvtGR34jm1lNHTynwSpThr99uNZdaNzpe5zF3KwYe6HbXtf8UpPtZXjSJkmC53GZXF61Yc8_UlQwRvKwRYueLU1AONVybBOlmWhneAKpQQv5NzsQwuUradyre6cT8BOZX_0yStbBBqs-pSRdZURkbvVBQhVVc2aLiy4xlTvjC0yitk0ZTetpZnbRRDdTFB9BQY9Z1Ken3S4lTMM-tMtk98ggTv22ak3lwFoXZ2xK7y1l0AfnEgir6ikw3O1HZP7w8YdVQ10n1En48g0lxnggtmoWhSEy73ZnGRNk5dzwt5a2x0yiCzrOVHV7HZdDlU96s8cscCvEZVjh9OYxN_z6D7SlxD_24Tvd8x8gJLtjmKZaiGVcGAUal49JILLhcXMtJJTox895j4VEH6ifTI0iygr-iKAUVa12mMSK5YNL9Tdc=)
-
 판매 제목에 **유그린, 넥소드, 릴케이블 시리즈, PD PPS, 대용량 165W 고속충전 보조배터리, 20000mAh, 그레이, PB726**이라고 적힌 모델입니다. 조회 가격은 89,520원이고 로켓배송 표시가 있습니다. 20,000mAh 용량과 165W 고속충전을 표기한 보조배터리입니다.
 
 **장점:** 20,000mAh·165W 보조배터리를 89,520원에 로켓배송으로 받아, 정전 시 휴대폰·노트북을 여러 번 충전할 수 있습니다.
@@ -101,11 +99,7 @@ automationBuffer: true
 
 **추천 시나리오:** 파워스테이션 없이도 휴대폰·노트북 충전을 우선 확보하려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDxqk3XIQK" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 유그린 넥소드 20000mAh 현재 가격 보기 →</strong></a></p>
-
 ### 3. Keebright 5000mAh 태양광 충전식 캠핑랜턴 (4패널 접이식, 방수) — 17,800원
-
-![Keebright 태양광 충전식 캠핑랜턴 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/VPudB9ZifEPrJM7pVNuFMBCWGpTQLURulZSWQwiubBCY_RVEI4UbYf43rTF4iJ7pJx4WTZ5ZldkufJdPzOv9WMT88UlJfdct6I7yH48Ff400UePeorUoxsUUf653HgADn26s0_mN5omqI8hoojs4KTFE9pwflUkbxHNGASitvs7bzfkUa2bs0jg25ABfJlGXfXXmmJBkVbKAXWgS942z7FnLu1Q7jcsWaF7-7PDP1IS1Y9dTY7HWthMpl7aqQhfPpCDLmrBLTgu-VvvR0F_ICxZTId7cbgGBAtSgArDKbKpG00cjZTCU7OsyqRUEXZw5ffRrfXeV0wcr_e0aO5qzPdSJSF3DLUaEhxXj8jgyh0qrp8dr--nI2han9lMjfQzj-mvwIPtsPcAWxNZwgLMHxxTFANsxYBXQ1MyIZR02QxmCCD9IAVm7-kFuMpNzvy87acQ3KqGsW6ZxeIqHyaZQA3kDFWEtiaOpKZtxxfJbiuJkjmu0XqxCA5Jxl3ZJIFS4uaDJQ6rL2jE2sodsjNWSmwmqUZ7_J3Y=)
 
 판매 제목에 **Keebright, 5000mAh, 무단 밝기조절, 3in1, 태양광 충전식 캠핑랜턴, 메인등·측면등 동시점등, 4패널 접이식 LED, 차박·캠핑조명, 방수, GL-4-380-KO**라고 적힌 모델입니다. 조회 가격은 17,800원이고 로켓배송 표시가 있습니다.
 
@@ -114,8 +108,6 @@ automationBuffer: true
 **한계:** 실제 사용 시간·밝기(루멘)·방수 등급 수치는 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 정전 시 거실·방 조명으로 쓸 충전식 랜턴이 필요한 경우.
-
-<p><a href="https://link.coupang.com/a/jDxqk8MT3Q" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Keebright 캠핑랜턴 현재 가격 보기 →</strong></a></p>
 
 ### 4. 신일 접이식 탁상용 무선 선풍기 SIF-D07AO (자동회전, 화이트) — 39,800원
 
@@ -133,8 +125,6 @@ automationBuffer: true
 
 ### 5. WORK KING 재난가방 생존키트 (블랙) — 56,980원
 
-![WORK KING 재난가방 생존키트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/CHD9i6VZH5j4w9TyCP7OsyqGmSlqWXHqTTeuYIkX31T-hgQxCBPb50b9RhOOTxqItS-jOwYcfgDYVYataUK9ODYM-FoJGbmczigttRvNoYk9M_CX6ZZGcBm9b63gctPj-BRC_5VSs0cT3O37JWNkPiCQrz1VVflATGQ2uiQZsX-6U8mmvEqCL2CpNXVYKty6iRCmPBre_G2DtluQ1zbG3ngeZ1_1fWOIrfJ-1fqJuomzI7gGtkRWdSH9KGp2DpZVnVU9DIeMYvtxFHOMFsURYnXQ4bfIUuZOzU7onC353QIwZF22haOpbZmDr0WIN1dpnmM9q1B0sVfRwVFiyHvz0jTvJ9PhoyA3LQFiNEiaB4p_vjF7hHYTCbd97dcAGCHo2gj8W5R0DSBp-VcqPxJ0t4N2HySuvFG5CotBwkNgDx_TkrvSYVCZTeEKZNvikWhIzcFmK5W5tDNsY_5zbHb-Nc3yRW3FI5HoOSspFLUMD6jwlSGzrboxrUXHdnP2lZVuZ7CPLiMZdWF9YRhKD9BOcR7CMeez_Hv82w==)
-
 판매 제목에 **WORK KING, 군용 재난가방, 생존키트, 장비, 구호 세트, 응급 물품, 야생 용품, 생존키트, 블랙**이라고 적힌 제품입니다. 조회 가격은 56,980원이고 로켓배송 표시가 있습니다. 응급·생존 용품을 한 가방에 묶은 세트입니다.
 
 **장점:** 응급·생존 용품 세트를 56,980원에 로켓배송으로 받아, 무엇을 챙길지 빠뜨리기 쉬운 가구가 기본 구성을 갖추기 좋습니다.
@@ -143,15 +133,11 @@ automationBuffer: true
 
 **추천 시나리오:** 정전·재난 대비 응급 가방을 처음 준비하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDxqlixREO" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 WORK KING 재난가방 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 비상용품 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 국내 A/S가 없는 대신 **태양광·수동발전 라디오와 4000mAh 랜턴, 12000mAh 캠핑 팬, UGREEN 파워뱅크**가 저렴하게 있습니다. 아래 4종은 달러 표시 가격이며, 전원·플러그·인증은 주문 전에 판매 페이지에서 확인하세요.
 
 ### 1. 4000mAh 태양광·핸드크랭크 비상 라디오 (AM/FM·손전등·보조배터리) — $22.82
-
-![태양광·핸드크랭크 비상 라디오 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S8dfcbe2333ca489d8a5df99f44c13720b.jpg)
 
 판매 제목에 **4000mAh Emergency Portable Solar Power Radio, Hand Crank Charging, AM/FM Weather Radio, LED Flashlight, Bank, Phone Charger**라고 적힌 리스팅입니다. 최근 주문 수 6,566건, 표시 가격 $22.82(할인율 0%)로 조회됐습니다. 태양광·수동발전 충전과 AM/FM 라디오, 손전등, 휴대폰 충전 기능을 표기한 비상 라디오입니다.
 
@@ -161,11 +147,7 @@ automationBuffer: true
 
 **추천 시나리오:** 정전 시 정보 수신과 조명·충전을 한 대로 해결하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3kqOZEl" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 비상 라디오 현재 가격 보기 →</strong></a></p>
-
 ### 2. LED 캠핑랜턴 4000mAh 500LM (타입C·자석·4모드) — $5.37
-
-![LED 캠핑랜턴 4000mAh (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sd57e390995304dbe8ef17f504d4b949cP.jpg)
 
 판매 제목에 **LED Camping Lantern, 4000mAh, 500LM, Type C Rechargeable, Magnetic Work Light, Stepless Dimming, 4 Modes, Portable Emergency Lamp**라고 적힌 리스팅입니다. 최근 주문 수 11,300건, 표시 정가 $11.19에서 52% 할인된 $5.37로 조회됐습니다.
 
@@ -175,11 +157,7 @@ automationBuffer: true
 
 **추천 시나리오:** 정전 시 냉장고 옆·책상에 붙여 쓰는 보조 조명이 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3HR6djP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 LED 캠핑랜턴 현재 가격 보기 →</strong></a></p>
-
 ### 3. 12000mAh 캠핑 팬 (천장·텐트 겸용, 리모컨·LED) — $18.21
-
-![12000mAh 캠핑 팬 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S55566ae80bf5472f8bf83f8a65a94a7cW.png)
 
 판매 제목에 **12000mAh Portable Ceiling Fans, Outdoor Camping Fan, Tent Air Circulator Cooler, Rechargeable Electric Fan, Remote Control, LED Light**라고 적힌 리스팅입니다. 최근 주문 수 9,789건, 표시 정가 $37.94에서 52% 할인된 $18.21로 조회됐습니다. 12,000mAh 배터리와 리모컨·LED 조명을 표기한 캠핑용 서큘레이터 팬입니다.
 
@@ -189,11 +167,7 @@ automationBuffer: true
 
 **추천 시나리오:** 정전 중 거실·텐트에 매달아 쓰는 대용량 배터리 팬이 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3cj0xxX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 12000mAh 캠핑 팬 현재 가격 보기 →</strong></a></p>
-
 ### 4. UGREEN Nexode 25000mAh 200W 파워뱅크 — $68.07
-
-![UGREEN Nexode 25000mAh 200W 파워뱅크 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S12b17fcfc3274bae82dfbb60a24693965.jpg)
 
 판매 제목에 **UGREEN Nexode 200W 25000mAh Power Bank, Portable PD External Battery, PowerBank for Macbook Pro, iPad, Fast Charge Power Station**이라고 적힌 리스팅입니다. 최근 주문 수 4,357건, 표시 정가 $183.98에서 63% 할인된 $68.07로 조회됐습니다. 25,000mAh 용량과 200W PD 출력을 표기한 대용량 보조배터리입니다.
 
@@ -202,8 +176,6 @@ automationBuffer: true
 **한계:** 항공 반입 가능 Wh(보통 100Wh 이하)와 충전 규격·정품 여부·국내 A/S는 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 노트북까지 충전할 대용량 보조배터리를 정전 대비로 준비하려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4O5eBnf" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN 25000mAh 파워뱅크 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -227,14 +199,7 @@ automationBuffer: true
 
 개방 화염은 화재·화상 위험이 커서 쓰지 않는 것이 원칙입니다. Keebright 태양광 랜턴(17,800원)이나 알리 4000mAh LED 랜턴($5.37)처럼 충전식 LED 조명을 손 닿는 곳에 두고, 비상 라디오($22.82)로 정보를 받으세요.
 
-## 관련 가이드
-
-- [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — 여름 에어컨 설치 조건을 점검하는 글입니다.
-- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 예비 전력 용량·출력을 고르는 글입니다.
-- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 보조배터리 용량·출력 기준입니다.
-- [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide) — 정전 대비 충전기를 고르는 기준입니다.
-- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방·전력 대비 용품입니다.
-## 최종 평가
+## 결론: 신호·이동 계획부터 예비 전력까지 점검 순서
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -249,3 +214,11 @@ automationBuffer: true
 | 알리 UGREEN 25000mAh ($68.07) | 노트북용 대용량 보조배터리가 필요하다 | 항공 반입·정품·국내 A/S를 확인하지 않았다 |
 
 폭염 정전 대비는 **신호·이동 계획 → 가족 역할 → 예비 전력(Wh) → 냉방 보조 → 조명·라디오 → 휴대폰·물·약** 순서로 점검하면 빠지는 항목이 줄어듭니다. 예비 전력은 에코플로우 리버2 맥스(599,660원), 휴대폰 충전은 유그린 넥소드(89,520원), 조명은 Keebright 랜턴(17,800원)이나 알리 라디오($22.82), 냉방 보조는 신일 무선 선풍기(39,800원), 응급 세트는 WORK KING(56,980원)이 기준점입니다.
+
+**함께 읽으면 좋은 글**
+
+- [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist)
+- [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide)
+- [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide)
+- [GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나](/ko/blog/2026-gan-charger-65w-100w-guide)
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide)

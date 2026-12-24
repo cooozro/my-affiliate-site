@@ -48,7 +48,7 @@ The article covers five products sold on Coupang in Korea (all corded) and five 
 
 ## Corded vs cordless: suction, runtime, and weight trade-offs
 
-Bedding vacuums split into corded and cordless (battery) types. All five Coupang picks here are corded, and all five AliExpress picks are cordless, which changes what each is good at.
+Bedding vacuums split into corded and cordless (battery) types. All five Coupang picks here are corded, and four of the five AliExpress picks are cordless (the fifth, Mijia, is a 220 V corded unit), which changes what each is good at.
 
 **Corded units** use 300–600 W to drive a motor (often BLDC) and list 11,000–18,000 Pa of suction. With no battery limit they can move from bed to mattress to sofa, and many add warm-air or hot-air drying. The cost is dragging a 4–5 m cord and possibly needing an extension for a far bed.
 
@@ -114,8 +114,6 @@ The lowest-priced corded bedding vacuum here. It lists 300 W, 12,000 Pa suction,
 
 ### 3. HanKyungHee NightClean UV Bedding Vacuum HEVS-D100 — 89,000 won
 
-![HanKyungHee NightClean UV Bedding Vacuum HEVS-D100 (official Coupang Partners API image)](https://ads-partners.coupang.com/image1/g87DDK5w42FJ7aHWg-LU1HJgwxQmKlohbZiT-5tAXwOmwM2uQzk79hKCJqlaec6qP4GryJsa5AxaapTQILX0RlNrCowmMpieaIax-_nXrWZ7iI2Bbj_4Mn5RBOqbJ1baJsG1xVuXr-R3owp4_vwDhw0Ezm3lsmgvU5pYfr7L8PkB9klBZ8NCP48Uoh2QGvmeXlII-JPO-7B-Y8tMxsBD8HXK-6spi1N5r-Ez5SwSoU4vYQwI137Zr-1cDJGPE-qjx2INFeWVt72sbRIvpdWcPFBYLZMNtaRkKB8WJIpaSZTQbaW8GXefhXuBXZA4Uw9amHoeGZLlc2k-FJG4JJQ4UTFto195zljsMQGopm9HNCBjm9eqwXjd3JRjbURjdzD7SlZY0koaLgVHimUv902hWGmM6_PyXN9P0ta2gtjQ3FtbXGsCGagkQsHQVgdIpStG7lJV3yc9A5ylbDs01ZfyJJ_fqMu8Y8w-fLTv7qRwsGtMMaGoD_DANfAImXRzeWUOkxZ--FqNincFOjEpuzNN4wJDBuUjISVwST-CKEs4Pnz79g==)
-
 A corded bedding vacuum from HanKyungHee. It lists 350 W, 11,000 Pa suction, a UV-C lamp, a rotating brush at 3,000 rpm, three-stage HEPA filtration, and a surface sensor. The sensor switches the UV lamp off when the unit lifts from bedding, and the cup and filter can be washed. Size 265×125×245 mm, KC safety HU073101-23006A, RF assessment R-R-CiP-EP1285-CB, 2023 model. Filters are recommended for replacement every five to six months.
 
 **Strengths:** The surface sensor handles UV safety, with three-stage HEPA, a washable cup, and a rotating brush. Domestic brand service is available.
@@ -124,11 +122,7 @@ A corded bedding vacuum from HanKyungHee. It lists 350 W, 11,000 Pa suction, a U
 
 **Buying scenario:** A one- or two-person home that wants light UV and rotating-brush care for mattresses, duvets, and fabric sofas.
 
-<p><a href="https://link.coupang.com/a/jDrtiBEkdE" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the HanKyungHee HEVS-D100 on Coupang →</strong></a></p>
-
 ### 4. Teendow Bedding Vacuum MV12 (2026) — 149,900 won
-
-![Teendow Bedding Vacuum MV12 (official Coupang Partners API image)](https://ads-partners.coupang.com/image1/d3oNjzr2sKia8Wd6d8KaPlg3hY7uDI5ubO7gDg87iDrsLjwisPlGeNLwkEjUbuEyG8u--XoCgpn8P4aaiq9BzpfrCnV9NlpCJsEbKUp7ViNyY1XnEcb_6XPJSFCZzAb9e5YdcNLAvkODh9qBCkEOCG_Gt2XAyJ4WCF_B2Akcd-BWTDMI4H2fWLKOZU5I5rvIPIJirZI9vT-gJkQdGcmADxqbk5MBxPd3eK6zMgUAOKaft2eoMctfjtk7qEUdxcQEKhE3fDWiUsyOQVh2JAU2DhcfI-OTadENpx8Jcp1iidlpqkkLvq4nD7beVgFcxZCkM01tvWHGR4XqjpgvjmJ-sPcb0s1oi5742evrcLIGOq7TMyP2MMu9WweJ9bCqJCCkx-JxzYAzMUodSjh3nR51UaSw3alwWF_EXV3wopMHdHjy09du3MHZXBlgbegwvb0elsDO3vc_eRU_kzdqcyDlvIQgc6hvmKu6It_vw5gxIAVtCrqyMfgSx2dGTs8SsGFsSaRPhVCAK73xQ8UZVFepzfT8n7qddvwr)
 
 Teendow's 2026 corded bedding vacuum. It lists a 500 W BLDC motor, 16,000 Pa suction, 120,000 beats per minute (by the maker's calculation), UV-C, 60°C hot-air drying, five-stage filtration, a surface sensor, and a washable dust cup and filter. Cord 4 m, weight 2.1 kg, 300×236×183 mm, KC safety HU072675-26005, RF assessment R-R-hU1-MV12.
 
@@ -138,11 +132,7 @@ Teendow's 2026 corded bedding vacuum. It lists a 500 W BLDC motor, 16,000 Pa suc
 
 **Buying scenario:** A home that wants fast beating plus warm-air drying, or a shopper looking for a 16,000 Pa model.
 
-<p><a href="https://link.coupang.com/a/jDrtlKzAUC" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Teendow MV12 on Coupang →</strong></a></p>
-
 ### 5. Leovi 600 W Fabric Cleaner V6-E — 199,900 won
-
-![Leovi 600 W Fabric Cleaner V6-E (official Coupang Partners API image)](https://ads-partners.coupang.com/image1/1b9HsSO39_cgqGad1Q4TIFyvm3FefNtCCgt_PEJ9l5ZXNGrVoU1f0iGcS4mnCo4QF10PM5HN66R2-L0_BArJ6eKeqJLeJNd1rp7GkwFu-vO2R7eh_h90OR3--CBu--7odfJEwgtSHoQYG8rZEObNNcnCo8LcGzpZ7ynFTT-YTkX_LDs92wwk_BH0dTyI04zjLH8pRihMf1mg8144pp8PYPl7zv_Kl73B4IGxK576xRkxrvn2s-X-POxUI7VzXQCMdyNgIPSUC6qhrPWNJeOLOjt01sI-A6OBnOwdrdb9TCHu1ClJml7rbQKtlTnF2hIZo6BrvLd6EDfapAV0a7mPWWyxbEly377FjwsuS3wuG1mRymi9D9Mxzb_j5CW4C3ua9ZZ5-xHEIEZRtpVrsomauepxI2paa8sKXtXj2v8n_tfgiMyKryd_rJxeiFeFe3eK3_j2YilkM7Q7fKhJxMf9cvdtzjerodDBegu6FXEeKk4cjbPV9kZ2Q3setOuYYDeSIykjPbV6Uu6ci6FVml1EcfbADK-H54YMNw==)
 
 A wet/dry fabric cleaner that sprays water and extracts it from carpets, bedding, and sofas. It lists 600 W and 18 kPa suction. Rather than featuring a UV lamp or vibration pad in the name, it focuses on wet cleaning.
 
@@ -152,25 +142,13 @@ A wet/dry fabric cleaner that sprays water and extracts it from carpets, bedding
 
 **Buying scenario:** A buyer who wants a combined cleaner for stains and odours on carpets, sofas, and mattresses, not just bedding dust.
 
-<p><a href="https://link.coupang.com/a/jDrtoV4BXg" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Leovi V6-E on Coupang →</strong></a></p>
-
 ## Five AliExpress listings retrieved on 20 December 2026
 
-These five listings are live on AliExpress as retrieved through the AliExpress Affiliate API on 20 December 2026. Prices are in US dollars and change with promotions. All five are cordless, and none states battery capacity or runtime in the title, so check the detail page.
-
-| Listing | Type | Specs in title or detail | Store | Price (20 Dec 2026) | Orders / rating |
-| --- | --- | --- | --- | --- | --- |
-| MIJIA Mite Remover 2 (MJCMY02DY) | Corded 220 V, 350 W | 12,000 Pa, 12,000 beats/min three-zone, 254 nm UV, 50°C hot air, 1.63 kg | MIJIA Smart-Technology Store | $70.89 (was $150.83, 53% off) | 238 / 98.0% |
-| 12KPa UV Wireless Mattress Vacuum | Cordless | 12 kPa, UV, handheld | Stone's Store | $41.59 (was $83.16, 49% off) | 15 / 98.0% |
-| Amzany 5-in-1 Cordless Mattress Vacuum | Cordless | 16 kPa, UV-C, ultrasonic | Shop1105747865 Store | $41.29 (was $87.85, 52% off) | 11 / 100.0% |
-| Wireless Mattress Vacuum (UV-C, HEPA) | Cordless | 12 kPa, UV-C, HEPA, ultrasonic vibration | Reliable Source Store | $21.45 (was $48.19, 55% off) | 7 / 100.0% |
-| Wireless Mattress Vacuum (UV-C, HEPA, budget) | Cordless | 12 kPa, UV-C, HEPA, ultrasonic vibration | Shop1105240312 Store | $12.69 (was $30.31, 58% off) | 266 / 84.8% |
+These five listings are live on AliExpress as retrieved through the AliExpress Affiliate API on 20 December 2026. Prices are in US dollars and change with promotions. Four of the five are cordless, and none states battery capacity or runtime in the title, so check the detail page.
 
 ### 6. MIJIA Mite Remover 2 (MJCMY02DY) — $70.89
 
-![MIJIA Mite Remover 2 (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S3727ef0a493942f482376f08d5e349f4r.png)
-
-The second-generation Xiaomi Mijia bedding vacuum. It is a China-market 220 V corded unit (350 W) with 12,000 Pa suction, 12,000 three-zone beats per minute, a 254 nm UV lamp, 50°C hot-air drying, four-stage cyclonic filtration (99% filtration efficiency listed), and a 0.3 L transparent dust cup. Weight 1.63 kg, 239×230.5×144 mm, noise ≤78 dB. The maker cites third-party tests for 99% sterilisation and 90% mite removal. Filters are recommended for replacement every two to three months and must dry completely after washing.
+The second-generation Xiaomi Mijia bedding vacuum, sold by MIJIA Smart-Technology Store. It is a China-market 220 V corded unit (350 W) with 12,000 Pa suction, 12,000 three-zone beats per minute, a 254 nm UV lamp, 50°C hot-air drying, four-stage cyclonic filtration (99% filtration efficiency listed), and a 0.3 L transparent dust cup. Weight 1.63 kg, 239×230.5×144 mm, noise ≤78 dB. The maker cites third-party tests for 99% sterilisation and 90% mite removal. Filters are recommended for replacement every two to three months and must dry completely after washing.
 
 **Strengths:** The most recognised brand among the AliExpress picks with steady orders (238) and a 98.0% rating. At 1.63 kg it is light and combines beating, UV, suction, and hot air.
 
@@ -178,13 +156,9 @@ The second-generation Xiaomi Mijia bedding vacuum. It is a China-market 220 V co
 
 **Buying scenario:** A dollar shopper who wants a branded bedding vacuum, or one unit with beating, UV, suction, and hot air.
 
-<p><a href="https://s.click.aliexpress.com/e/_c35qJsUz" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the MIJIA Mite Remover 2 on AliExpress →</strong></a></p>
-
 ### 7. 12KPa UV Wireless Mattress Vacuum — $41.59
 
-![12KPa UV Wireless Mattress Vacuum (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S0016c0408e6a4b32928d3234c19830a3e.png)
-
-A cordless handheld bedding vacuum listing 12 kPa suction and a UV lamp. The title does not state battery capacity, runtime, or filter type. It is $41.59, 49% off the $83.16 original price, with 15 orders and a 98.0% rating.
+A cordless handheld bedding vacuum from Stone's Store listing 12 kPa suction and a UV lamp. The title does not state battery capacity, runtime, or filter type. It is $41.59, 49% off the $83.16 original price, with 15 orders and a 98.0% rating.
 
 **Strengths:** A cordless unit with 12 kPa and UV in the mid-$40s. Easy to move between bed and sofa without a cord.
 
@@ -192,13 +166,9 @@ A cordless handheld bedding vacuum listing 12 kPa suction and a UV lamp. The tit
 
 **Buying scenario:** A shopper who dislikes cords and wants light cleaning across bed and sofa — after verifying the detail page.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3A96cmZ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 12KPa UV Wireless Mattress Vacuum on AliExpress →</strong></a></p>
-
 ### 8. Amzany 5-in-1 Cordless Mattress Vacuum — $41.29
 
-![Amzany 5-in-1 Cordless Mattress Vacuum (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Se8e5d0e4e1c24280a1eb5da36138d89fF.jpg)
-
-A cordless bedding vacuum from Amzany. The title lists 16 kPa suction, a UV-C lamp, ultrasonic technology, and 5-in-1 cordless design. It is $41.29, 52% off the $87.85 original price, with 11 orders and a 100.0% rating.
+A cordless bedding vacuum from Amzany, sold by Shop1105747865 Store. The title lists 16 kPa suction, a UV-C lamp, ultrasonic technology, and 5-in-1 cordless design. It is $41.29, 52% off the $87.85 original price, with 11 orders and a 100.0% rating.
 
 **Strengths:** The highest listed suction among the cordless picks at 16 kPa, with UV-C and ultrasonic claims.
 
@@ -206,13 +176,9 @@ A cordless bedding vacuum from Amzany. The title lists 16 kPa suction, a UV-C la
 
 **Buying scenario:** Comparing cordless units with the highest listed suction in dollars.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3niKpch" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Amzany 5-in-1 Cordless Mattress Vacuum on AliExpress →</strong></a></p>
-
 ### 9. Wireless Mattress Vacuum (UV-C, HEPA, 12 kPa) — $21.45
 
-![Wireless Mattress Vacuum UV-C HEPA (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sc73a20163df44fa496d87c3f8d8f010da.png)
-
-A cordless handheld bedding vacuum whose title lists 12 kPa suction, a UV-C lamp, a HEPA filter, ultrasonic vibration, and use on beds, sofas, car seats, and carpets. It is $21.45, 55% off the $48.19 original price, with 7 orders and a 100.0% rating.
+A cordless handheld bedding vacuum from Reliable Source Store whose title lists 12 kPa suction, a UV-C lamp, a HEPA filter, ultrasonic vibration, and use on beds, sofas, car seats, and carpets. It is $21.45, 55% off the $48.19 original price, with 7 orders and a 100.0% rating.
 
 **Strengths:** 12 kPa, UV-C, and HEPA in the low-$20s.
 
@@ -220,21 +186,15 @@ A cordless handheld bedding vacuum whose title lists 12 kPa suction, a UV-C lamp
 
 **Buying scenario:** Trying a cordless bedding vacuum on a minimal budget while accepting new-listing risk.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3xPOc8d" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Wireless Mattress Vacuum UV-C HEPA on AliExpress →</strong></a></p>
-
 ### 10. Wireless Mattress Vacuum (UV-C, HEPA, 12 kPa, budget) — $12.69
 
-![Wireless Mattress Vacuum UV-C HEPA budget (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S2c3cadec404a438bacb7b05f40027a428.png)
-
-The same 12 kPa, UV-C, HEPA, ultrasonic-vibration style of cordless vacuum as item 9, but at $12.69 and with more orders (266). It is 58% off the $30.31 original price, and the buyer rating is 84.8%.
+From Shop1105240312 Store: the same 12 kPa, UV-C, HEPA, ultrasonic-vibration style of cordless vacuum as item 9, but at $12.69 and with more orders (266). It is 58% off the $30.31 original price, and the buyer rating is 84.8%.
 
 **Strengths:** The cheapest cordless bedding vacuum here and the most ordered among the cordless picks (266).
 
 **Limits:** The 84.8% rating is the lowest in this guide. Budget battery and motor components are likely, so read reviews for whether suction and runtime match the listing.
 
 **Buying scenario:** A cheapest-possible cordless unit for a guest bed or car seat, accepting the lower rating.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4rDhOdB" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the budget Wireless Mattress Vacuum on AliExpress →</strong></a></p>
 
 ## Pick by scenario
 
@@ -250,16 +210,6 @@ The same 12 kPa, UV-C, HEPA, ultrasonic-vibration style of cordless vacuum as it
 | Cheapest cordless | $12.69 Wireless | $12.69, 266 orders (84.8% rating) |
 
 Bedding vacuums are often designed for bedding, mattresses, and fabric only, not as a replacement for a stick vacuum on floors. Treat UV as a hygiene helper and rely on the debris you see in the dust cup as the real feedback.
-
-## Pre-purchase checklist
-
-1. **Read suction (Pa), power (W), and motor (BLDC) together.** A suction figure without power or motor makes conditions hard to verify.
-2. **Check beating rate and rotating brush.** 8,000 vibrations/min (Shinil) and 60,000–120,000 beats/min (Panasonic, Teendow) use different bases, so read them with power and head design.
-3. **Check UV-C wavelength and the surface sensor.** Look for a 254 nm UV-C lamp and a sensor that turns it off when lifted. Treat UV as a helper.
-4. **Check filtration stages, washability, and replacement cycle.** HEPA, cyclone, steel mesh; rinseable cup; filter replacement every two to six months and its cost.
-5. **For corded, check cord length (4–5 m); for cordless, check runtime and weight.** Most cordless AliExpress listings omit battery and runtime from the title.
-6. **Check KC marks, plug, and voltage.** KC numbers are confirmed for Panasonic MC-DC10W (R-R-PKL-MC-DC10W046), Shinil SVC-BCL20 (SU072968-23001), HanKyungHee HEVS-D100 (HU073101-23006A), and Teendow MV12 (HU072675-26005). For AliExpress, check 220 V, plug, and KC status.
-7. **Use it on the right fabric.** Wet cleaning (Leovi V6-E) is not for water-sensitive fabrics (dry-clean S or X codes), and UV bedding vacuums are not for uneven fabric, coated textiles, leather, or electric blankets.
 
 ## FAQ
 
@@ -283,14 +233,7 @@ The Mijia Mite Remover 2 is a China-market 220 V corded unit, so a plug adapter 
 
 Detach the cup and filter, rinse under running water, and let them dry fully in the shade before refitting. Do not dry them in a washing machine, hair dryer, or microwave, which can deform them. Filters are often consumables, recommended for replacement every two to six months (five to six months for HanKyungHee HEVS-D100, two to three for Mijia). HanKyungHee advises 30-minute intervals to avoid overheating, and Mijia says to dry the filter completely after washing.
 
-## Related guides
-
-- [Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K Numbers](/en/blog/2026-action-cameras-buying-guide) — Checked 20 December 2026: DJI Osmo Action 2, 4 and 5 Pro, an Inavi egg cam and GoPro Hero…
-- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide) — Cordless stick vacuums compared by use scenario.
-- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — Five compact air purifiers compared by CADR fit and filter cost.
-- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — Winter bed-heating mats compared by running cost and safety marks.
-- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — Robot vacuum picks by floor plan and household.
-## Final Verdict
+## Bottom line: corded suction or cordless convenience for bedding care
 
 | Product | Buy if | Skip if |
 | --- | --- | --- |
@@ -312,3 +255,11 @@ For a branded corded unit, the **Panasonic MC-DC10W (129,000 won)** is the best 
 ### Who should skip
 
 If you expect UV alone to lift dust out of bedding, skip any model without beating or a rotating brush and proper filtration. New AliExpress listings with single-digit orders (7, 11, 15) are not first-buy recommendations. If 199,900 won feels high for the Leovi V6-E, its price has dipped into the low 100,000s, so waiting is reasonable. Avoid wet cleaning on water-sensitive fabrics (dry-clean only) and avoid bedding vacuums or UV on uneven fabric, coated textiles, leather, or electric blankets.
+
+**Further reading**
+
+- [Action Cams for Travel: Depth Rating, Stabilization, and Mounts Beat 4K Numbers](/en/blog/2026-action-cameras-buying-guide)
+- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide)
+- [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide)
+- [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide)
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide)

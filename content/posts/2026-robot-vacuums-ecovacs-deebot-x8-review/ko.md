@@ -1,7 +1,7 @@
 ---
 title: '에코백스 디봇 X8 프로 옴니 리뷰: 오즈모 롤러와 18,000Pa, 지금도 살 가치가 있을까'
 description: >-
-  에코백스 디봇 X8 프로 옴니를 2026년 12월 국내 최저가, 18,000Pa, 오즈모 롤러, 스테이션 유지비, 2026년 신형
+  에코백스 디봇 X8 프로 옴니를 2026년 12월 국내 판매가, 18,000Pa, 오즈모 롤러, 스테이션 유지비, 2026년 신형
   T90·X11 프로 옴니와 비교했습니다.
 date: '2026-12-23'
 tags:
@@ -38,7 +38,7 @@ publishedAt: '2026-12-22T22:11:35.478Z'
 
 에코백스 디봇 X8 프로 옴니(DEEBOT X8 PRO OMNI)는 2024년 IFA에서 X8 패밀리로 처음 공개되고 2025년 2월 5일 국내에 출시된 모델입니다. 국내 출시가는 1,390,000원이었습니다. 이 제품이 주목받은 이유는 바닥을 닦는 동안 롤러 물걸레를 스스로 씻는 '오즈모 롤러(OZMO ROLLER)' 때문이었습니다. 에코백스가 회전형 패드 대신 롤러를 단 첫 모델로, 16개의 노즐이 깨끗한 물을 계속 뿌리고 스크레이퍼가 오수를 긁어내는 구조입니다.
 
-2026년 12월 20일 기준으로 제품의 위치는 크게 달라졌습니다. 다나와 최저가는 2026년 12월 17일 갱신 기준 557,560원이고, 쿠팡에는 567,270원에 올라와 있습니다. 미국 아마존은 $699.99(정가 $1,099.99, 36% 할인, 평점 3.4/5·평가 222개, 2026년 12월 17일 확인)이며, 미국 최저가는 2026년 9월 22일 $599.99였습니다. 에코백스 미국 공식몰은 품절 상태입니다. 같은 기간 에코백스는 2026년 1월에 X11 프로 옴니(19,500Pa)와 T90 프로 옴니(30,000Pa)를 내놓았고, X8 패밀리의 뒤를 잇는 X9 프로 옴니(16,600Pa)도 2025년에 나와 있습니다.
+2026년 12월 20일 기준으로 제품의 위치는 크게 달라졌습니다. 다나와에 표시된 최저 판매가는 2026년 12월 17일 갱신 기준 557,560원이고, 쿠팡에는 567,270원에 올라와 있습니다. 미국 아마존은 $699.99(정가 $1,099.99, 36% 할인, 평점 3.4/5·평가 222개, 2026년 12월 17일 확인)이며, 미국 판매가 하한은 2026년 9월 22일 $599.99였습니다. 에코백스 미국 공식몰은 품절 상태입니다. 같은 기간 에코백스는 2026년 1월에 X11 프로 옴니(19,500Pa)와 T90 프로 옴니(30,000Pa)를 내놓았고, X8 패밀리의 뒤를 잇는 X9 프로 옴니(16,600Pa)도 2025년에 나와 있습니다.
 
 그래서 2026년 12월의 질문은 "X8 프로 옴니가 좋은 로봇청소기인가"가 아니라 "55만–57만 원에 팔리는 2025년형 플래그십이 지금도 살 가치가 있나"입니다. 결론을 먼저 적으면, 롤러 물걸레와 4L 정수·4L 오수 스테이션, 40–75℃ 온수 세척을 55만 원대에 원한다면 여전히 가격 대비 강력합니다. 다만 80만 원 이상을 지불해야 하거나 문턱이 2cm가 넘고 카펫·낮은 가구가 많은 집이라면 2026년 신형이나 다른 모델이 낫습니다.
 
@@ -69,7 +69,7 @@ publishedAt: '2026-12-22T22:11:35.478Z'
 
 본체는 353 × 351.5 × 98mm, 5.3kg입니다. 스테이션은 350 × 477 × 533mm, 7.6kg으로 바닥 면적이 35 × 48cm가량 되고, 물을 채우면 무게가 더 늘어납니다. 전원 콘센트 근처에 이만큼의 공간을 비워 둬야 합니다. 스테이션 위에는 4L 정수통과 4L 오수통이 나란히 올라가 있어 손으로 들고 분리하기 쉽습니다.
 
-본체 높이 98mm는 로봇청소기 중에서는 낮은 편이지만, 2026년 기준으로는 최저가 아닙니다. 에코백스 T50 프로 옴니(81mm), 드리미 X50 울트라(89mm)가 더 낮아 소파나 침대 밑이 10cm 안팎인 집에서는 차이가 납니다. 문턱 통과 높이는 20mm로, 드리미 X50 울트라(단일 42mm, 2단 최대 60mm)나 에코백스 T90·X11 프로 옴니(단일 24mm, 연속 40mm)보다 낮습니다. 현관 턱이나 베란다 미닫이 레일이 2cm를 넘는 집이라면 문턱 앞에서 멈추거나 지나가지 못할 수 있으니 실측해 보는 편이 좋습니다.
+본체 높이 98mm는 로봇청소기 중에서는 낮은 편이지만, 2026년 기준으로 가장 낮은 높이는 아닙니다. 에코백스 T50 프로 옴니(81mm), 드리미 X50 울트라(89mm)가 더 낮아 소파나 침대 밑이 10cm 안팎인 집에서는 차이가 납니다. 문턱 통과 높이는 20mm로, 드리미 X50 울트라(단일 42mm, 2단 최대 60mm)나 에코백스 T90·X11 프로 옴니(단일 24mm, 연속 40mm)보다 낮습니다. 현관 턱이나 베란다 미닫이 레일이 2cm를 넘는 집이라면 문턱 앞에서 멈추거나 지나가지 못할 수 있으니 실측해 보는 편이 좋습니다.
 
 물걸레 리프팅은 10mm입니다. 카펫을 만나면 롤러를 들어 올려 젖은 자국을 남기지 않지만, 롤러가 원통형이라 카펫에서 분리해 버리는 회전형 패드 모델만큼 깔끔하게 카펫을 다루지는 않습니다. 에코백스는 카펫을 먼저 흡입하고 나중에 물걸레질하는 '카펫 퍼스트' 기능으로 보완합니다.
 
@@ -88,7 +88,7 @@ publishedAt: '2026-12-22T22:11:35.478Z'
 
 소유자 평판은 엇갈립니다. 2026년 12월 17일 아마존 평점은 3.4/5(평가 222개)로, 전문 리뷰의 호평과 달리 그리 높지 않습니다. 249개 소유자 댓글을 정리한 집계에서는 흡입력 칭찬 30%, 물걸레 칭찬 28%인 반면 고장 언급 20%, 작동 중단 10%, 항법 문제 11%, 고객지원 불만 9%가 나왔습니다. "닦는 성능은 좋은데 유지보수와 내구성에서 실망했다"는 반응이 섞여 있다고 읽으면 됩니다.
 
-## 2026년 라인업 속 위치: T90·X11 프로 옴니, T50 프로 옴니와 비교
+## 2026년 라인업과 드리미 X50 울트라 비교: T90·X11·T50 프로 옴니
 
 2026년 12월 20일 쿠팡에서 확인한 에코백스 라인업 가격은 아래와 같습니다. 같은 에코백스 안에서 X8 프로 옴니의 자리를 가늠해 볼 수 있습니다.
 
@@ -107,29 +107,17 @@ publishedAt: '2026-12-22T22:11:35.478Z'
 
 ### 에코백스 디봇 T90 프로 옴니 — 849,000원
 
-![에코백스 디봇 T90 프로 옴니 로봇청소기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/ToUU4M2vKzVuWqp5Tk5j53KfCHP9RxTcw5S093iB725rWpU8h5xuyz2SJPw1aKywDWb7yzbQTGox37FlEsxWmznqs6_KB7LnNanTx338rLhkWKSua-iXlveZDDMTDpucet_VjBsU7QhowBRN6eb4aAdFDIdlWvDMj1zQYIOAFpj4vYiz3XXdewnLaOScnrI-_48nvWeJDyZvb07VBFNmcOhwnKVZYFsf1Yj-lKDoDuPzgxfyYrk9HiT314P6jnK9MObX110vR6E59KnByO0jAtRhzc86KrzTmmBHC3BSS_Z7w3v1bfc98LcNm7WHCzwxIm23-_TIbGMcurwzJtVBHFBfYdS8o7yHJWiBbJzhjjKUnzjSGrUu0eACj2s4_bt0FgvI-EkWD9nBhnRfMqf8W0VkhpSfFWEj0-f7NybeZlSXU8RR3uzmmHcsZDq8g--9AkMiX3Z7vwjhJy4QpImof60fXar1ZydM4s_xfYhfJMq1dXIunERm4lYWgYm7s3taRD6uNmwQ728TDDYzvfxuwbE7IjVObmDoG8va6-UFrbtDfUVN0RVpHmpSsLsYym4jpQDCAuxQgOS-sC0=)
-
 2026년 1월 국내에 나온 신형으로, 흡입력 30,000Pa, 롤러 길이 27cm(이전 세대보다 50% 길다고 에코백스는 설명), 높이 95mm, 문턱 단일 24mm·연속 40mm, 걸레 세척 75℃를 표기합니다. X8 프로 옴니보다 약 28만 원 비쌉니다. 흡입력·문턱·롤러 길이에서 한 단계 앞서므로, 문턱이 높거나 카펫이 많은 집이라면 이 가격 차를 지불할 이유가 생깁니다.
-
-<p><a href="https://link.coupang.com/a/jCSy0CMu4q" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 에코백스 T90 프로 옴니 현재 가격 보기 →</strong></a></p>
 
 ### 에코백스 디봇 X11 프로 옴니 — 1,065,840원
 
-![에코백스 디봇 X11 프로 옴니 로봇청소기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/pJvh7-2taNt5WIuCpL-c8nCAMUxkKbaHOJ6mz6tRIQcLw848wiklm6ULRAgLg79DmEtoK8U9tALGnE-yQ_W9B_VRyl5jL2DNULQNmZsHyv-JEAMnRv9tkjLOxieHZYjxzc43QcRDweC2R4FSje-uY8gapgX1gyxrS3kDvnWX0cjGfVBqy-b-Gx0ANVRo_MyxYrzDBMrnnCKunwOlR8ZhjoH7gLZ5_DEzdZBNKTRPpaOuAsrvZms2wUQp5oz2d7TmH_-gyRiEuug5bedhos_52MEd9eyqJtYgQBhbdtipf0IApgTSR0Lsg9xiNlMwVKqBIPXIjM38flXdst0BUNkLN1ksVuqOZEkNgXAHu-u4PyhYMY2DVA0_AWeeO8OEL12q543LDufrDhkGLlE2aQIw7I8j9uhh9S8JzuTGgbDe9_suIrwZT7WYSn5BjG0FMkxJ-96dJPbh0E6YK682DaA85lvuVGFeiJ9ZDgtqb2ytFNX8zaXMcPRjo5XFvkUjaFgjDd4lXd4yjgvF3Z0IWhjvU6dJxYY=)
-
 흡입력 19,500Pa, 문턱 단일 24mm·연속 40mm, 걸레 세척 75℃, '파워부스트' 고속 충전(3분에 배터리 13%)을 표기하는 2026년 상위 모델입니다. 쿠팡 가격은 1,065,840원(로켓배송)으로 X8 프로 옴니의 두 배 가까이 됩니다. 30평대 이하 아파트라면 이 가격 차를 정당화하기 어렵다는 평가가 많습니다.
-
-<p><a href="https://link.coupang.com/a/jCSy0IBqPk" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 에코백스 X11 프로 옴니 현재 가격 보기 →</strong></a></p>
 
 ### 에코백스 디봇 T50 프로 옴니 — 499,000원
 
-![에코백스 디봇 T50 프로 옴니 회전형 물걸레 로봇청소기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/CHucOrLIWWUXnqrYCOj-5BftiD3M0_mbNrsAguVzySTDq6taXxawRlG6rfkTrVNB3Ri3dJPfT_WeqaXv9P_0ldqoRt-ArSz1saFO0E9l6D6EoaL8jGLitjwYdq1ItAz54zxi3PX_ruD53JJMgQKcy5ttDla6CkPjH4e6BAROo7DIOKT3F1sAQzMh7CkZuX9LUYsEoLlWCM0x3ojI4Vcr-ENzcWmUW-kVidGBNIVhxWQr2kS3ihVfrWjIbMXo1ATz_aqXcgWYobtox0B9ljUOjsTura5JpTdr_pMk80ztxoQmeM4g1BowGZYFbyTNLc2yKugO3Z2I6uYZF9fPeozTXPaX6TsqcNJSQmbXhsXwhRjW28LKnmg2Arysdysq6T2VGPUaPYWkHnkcUbMYSHwi7t605fIAth4p7uPEoLD_TwQaupipsHB0GZrazRg-MW-PuZvtiireMWoT3nr35KpnvMpNo3335RirRuXUjq27W5nRki8B4lsB_SE1vPRYCmpUG2Fm5Y0f6V3qhHQc5xz-e0vvGQ==)
-
 흡입력 15,000Pa, 회전형 패드 2장, 높이 81mm로 이 표에서 가장 낮습니다. 쿠팡 가격 499,000원(로켓배송)으로 X8 프로 옴니보다 7만 원가량 쌉니다. 소파·침대 밑이 8–9cm인 집이라면 높이에서 이득을 보고, 롤러 물걸레보다 회전형 패드를 선호한다면 후보가 됩니다. 대신 흡입력은 15,000Pa로 X8보다 낮고, 롤러처럼 실시간으로 걸레를 씻지는 않습니다.
 
-<p><a href="https://link.coupang.com/a/jCSy0Mc3QP" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 에코백스 T50 프로 옴니 현재 가격 보기 →</strong></a></p>
-
-## 경쟁 모델 비교: 드리미 X50 울트라
+### 경쟁 모델: 드리미 X50 울트라
 
 2025–2026년 같은 가격대에서 가장 자주 비교되는 상대는 드리미 X50 울트라입니다. RTINGS는 2026년 11월 17일 갱신 비교에서 "낮은 가구 밑 청소는 X50이 눈에 띄게 낫고, 얼룩 제거와 하드플로어 이물질 흡입은 X8이 크게 앞서며, 장애물 회피는 X50이 훨씬 낫다"고 정리했습니다.
 
@@ -192,14 +180,7 @@ RTINGS는 X8 프로 옴니의 반복 비용이 높은 편이라고 적습니다.
 
 먼지통 필터는 2주에 한 번 세척, 스테이션 먼지봉투는 앱 알림이 뜰 때(보통 1–3개월), 롤러 물걸레는 30–90일마다 세척 점검, 걸레 세척 트레이는 30–60일마다 점검하는 식입니다. 반려동물이 있으면 봉투 교체가 더 잦아집니다. 쿠팡의 호환 21종 세트는 26,900원이며, 정품 부품가는 이와 다릅니다.
 
-## 관련 가이드
-
-- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison) — 아파트에 맞는 세 가지 로봇청소기의 흡입력, 매핑, 물걸레 기능, 유지보수를 비교합니다. 예산과 평면도에 맞는 제품을 찾아보세요.
-- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 25–55㎡ 아파트 시나리오별 추천 — 흡입력·LiDAR 매핑·물걸레 유지보수·여름 냉방 중 실내 먼지까지, 공개 스펙 기준 편집부 비교.
-- [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review) — Anker 737 파워뱅크(PowerCore 24K)를 2026년 12월 가격, 기내 반입 규정, 실측 효율, Anker A1695·A110A·Baseus Bl…
-- [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — 2026년 키크론 Q1 Pro를 리뷰합니다: 가스켓 마운트, 무선, QMK/VIA 지원, 빌드 품질. 스펙, 성능, 구매 추천 대상과 건너뛸 대상을 확인하세요.
-- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 여름 무선 스틱 청소기 시나리오 — 냉방 먼지, 휴가 전후 청소, 반려 털, 방학 생활 먼지를 공개 스펙 기준으로 비교.
-## 최종 평가
+## 결론: 디봇 X8 프로 옴니, 55만 원대에서 살 가치가 있을까
 
 | 모델 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -222,3 +203,11 @@ RTINGS는 X8 프로 옴니의 반복 비용이 높은 편이라고 적습니다.
 - **손이 거의 가지 않는 완전 자동을 기대합니다:** 자동 청소 후에도 롤러·먼지통에 이물질이 남을 수 있고, 필터·오수통·트레이·센서를 직접 관리해야 합니다. 기본형은 물통 자동 급수·배수도 되지 않습니다.
 
 결론적으로 2026년 12월의 에코백스 디봇 X8 프로 옴니는 "55만 원대에 팔리는 2025년형 플래그십"으로서 가치가 있습니다. 하드플로어 얼룩과 롤러 물걸레, 4L 물통 스테이션을 원하고 문턱·높이 조건이 맞는다면 쿠팡 567,270원이나 다나와 최저 557,560원은 합리적인 가격입니다. 반대로 80만 원 이상을 내야 하거나 문턱이 높고 카펫이 많은 집이라면 2026년 신형 T90 프로 옴니로 눈을 돌리는 편이 낫습니다.
+
+**함께 읽으면 좋은 글**
+
+- [아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지](/ko/blog/2026-apartment-robot-vacuum-comparison)
+- [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide)
+- [Anker 737 파워뱅크(PowerCore 24K) 리뷰: 140W·86.4Wh는 지금도 살 만한가](/ko/blog/2026-power-banks-anker-737-review)
+- [키크론 Q1 Pro 리뷰: 가스켓 마운트 무선 커스텀 키보드의 가치는?](/ko/blog/2026-mechanical-keyboards-keychron-q1-pro-review)
+- [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide)

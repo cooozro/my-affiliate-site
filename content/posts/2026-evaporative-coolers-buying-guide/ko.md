@@ -110,35 +110,25 @@ automationBuffer: true
 
 ### 3. 쿠오레 10L 이동형 기화식 냉풍기 (5단 풍속·리모컨) — 179,000원
 
-![쿠오레 10L 이동형 기화식 냉풍기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/cNGPdrcbLxilPiFkcJNf07LC9-3zePxlDyEVqH9sgBUxKhMEb2RXRT9y5eabGVtvmnsffeVLoV60f--l7DNbrkxAGvOhLRkvG43KTlYmBY9VvJrvEwlRpoNKADiXxHFtpzjZHWsSu7C5mJ-rX7ayQiK9quaclwNMFHYT5y4sT-XHH-1KzOT8chnEjDnD7xBrKGFaUUMGCZZXZB8j-vdVMXr23fihnh4pzfLBnlSAtgoBtcFYYPv09-vvFOUXEOK_ntFtYbDFDNzx-BOAmX92eyUWmItuKzZzPK5cnjyaMrUBeqh1jASqJVRH07cK0UoQkeFtWWN_nwCa-sSdMFy-AMAABEl23mjcL9EB9NzAXc8Mdh1P0f9UNV5hfwd8nNRxFe5vWh-9ETELa2HufgOeEkuvaQraRiICgF7BZ9tU8cG7GqYcPnUJw1o8e6ep9ml-Zt4JppKWwnVweBxk8Jr95lBKaESpTwT64RYQuyL7AVjjNbio0NpWORPGnRaKN1IaM5oEnReyZL7_sPUtCNyCuNfy6G43xdoP-6MTkIirmz8V_Js=)
+판매 제목에 **쿠오레, 10L, 이동형, 기화식 냉풍기, 에어쿨러, 5단 풍속, 리모컨, 자연풍, 원룸, 사무실**이라고 적힌 모델입니다. 조회 가격은 179,000원이고 배송 조건 표시가 있습니다(로켓배송 표시는 없음). 10L 물통에 5단 풍속·리모컨·자연풍을 표기한 기화식 냉풍기입니다.
 
-판매 제목에 **쿠오레, 10L, 이동형, 기화식 냉풍기, 에어쿨러, 5단 풍속, 리모컨, 자연풍, 원룸, 사무실**이라고 적힌 모델입니다. 조회 가격은 179,000원이고 무료배송 표시가 있습니다(로켓배송 표시는 없음). 10L 물통에 5단 풍속·리모컨·자연풍을 표기한 기화식 냉풍기입니다.
-
-**장점:** 10L·5단 풍속·리모컨·자연풍을 표기한 기화식 냉풍기를 179,000원에 무료배송으로 받습니다.
+**장점:** 10L·5단 풍속·리모컨·자연풍을 표기한 기화식 냉풍기를 179,000원에 배송 조건이 표시된 상품입니다.
 
 **한계:** 풍량(CFM)·소비전력·소음과 로켓배송 여부를 감안해야 하며, 습한 날에는 냉방 체감이 약해집니다.
 
 **추천 시나리오:** 원룸·사무실에서 리모컨과 5단 풍속을 갖춘 10L 냉풍기를 찾는 경우.
 
-<p><a href="https://link.coupang.com/a/jDxqElgzAq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠오레 10L 기화식 냉풍기 현재 가격 보기 →</strong></a></p>
-
 ### 4. 한경희 타워형 냉풍기 3.5L IA-LF1250 (AI자동건조·저소음모터) — 209,000원
 
-![한경희 타워형 냉풍기 3.5L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/8c6GZZMTMRBpNE1v8bg-xBvO6-aBG5uvk4dwXLJZ49wvrWE4ZegLj5aqz7thqlj3KVQLDjPlBPajFCJcJePC3riOCpKjULIwtnelIU118IigKj3X_RJLj3rUfdo3pNM9cF_SV99kqjIQ7wDUhJNTnQKpKTyjd1uNYAat0h54m4JLNeuB-nqn9rfSEgZVItFIKDioawGT_U1epmZvlHWU5Oq4LvYIKrHc50WH9u6MBsaJpusPK90iwqrT2F0Wd-5cQpAw5RuIUF48jZuO5vom41BvG8kmrBQE9S8mlFiDUVyPuwJqquPfdS1fn5aqaDrPi3PmVsfU8mPWcvgNtAc41Br_2TU-evpIU3ugdJ2SgStD2_i3972LuB369QR3huVtr0KVrNZFJyWXs7s5Cy2QArlXZygGPsD_tZ00DS2kgBoqfOI9Hi2C9DcGmgzcmW_ZvBpYrknmkiXvHAG1z-EhLQor_BzBwAUVoewsr1t3sIiqK6qGtksQUok-BvsX2yUtKdlNNCxtJ8fK-g_ccs-XVrSR-wKIY_xPWYguV6877ugh54WKvyjaa8AYsqQ=)
+판매 제목에 **한경희, 냉풍기, 저소음모터, 에어쿨러, 타워형, 3.5L, 얼음팩, 업소용, 퓨어화이트, IA-LF1250, AI자동건조**라고 적힌 모델입니다. 조회 가격은 209,000원이고 배송 조건 표시가 있습니다(로켓배송 표시는 없음). 타워형 3.5L 물통에 저소음모터·AI자동건조·얼음팩을 표기합니다.
 
-판매 제목에 **한경희, 냉풍기, 저소음모터, 에어쿨러, 타워형, 3.5L, 얼음팩, 업소용, 퓨어화이트, IA-LF1250, AI자동건조**라고 적힌 모델입니다. 조회 가격은 209,000원이고 무료배송 표시가 있습니다(로켓배송 표시는 없음). 타워형 3.5L 물통에 저소음모터·AI자동건조·얼음팩을 표기합니다.
-
-**장점:** 한경희 타워형 냉풍기를 209,000원에 무료배송으로 받고, 저소음모터·AI자동건조 기능을 표기합니다.
+**장점:** 한경희 타워형 냉풍기를 209,000원에 배송 조건이 표시되고, 저소음모터·AI자동건조 기능을 표기합니다.
 
 **한계:** 3.5L 물통은 10L 모델보다 리필이 잦고, 풍량·소비전력·소음 수치는 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 거실·침실 한쪽에서 조용한 타워형 냉풍기를 쓰려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDxqEplyz6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 한경희 타워형 냉풍기 현재 가격 보기 →</strong></a></p>
-
 ### 5. 화레이 업소용 대형 냉풍기 — 299,000원
-
-![화레이 업소용 대형 냉풍기 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/OAs6cUmpJxRjztXnOGDP9ctC1x71tdvAvm9qefqdOD6Nlp3MsDOmZbhQcrKTAbINYTLhDUrTKL0YVeN9Y5pojYapOBy3fCHgY9ACqbm1heBnL2tgzprk2-GfmT9GjeuiYIFEfVQfWLbRHRydiu6uyZNOhpA42CUnmTGBrmpIQS-l_r7G1q0mOxnRco_VFlmy9FVIEi_IPjCDDjx7GLUN9Tn-dRSAFupFl4qS0B5PoK-4Z9pZU_6hEIPxh_QJP0ZsVvQT7orpZ22wmEy93KdEpZTP_i8xszlJb2Flc4mAPja7i3778V_z8KoR5GlTDsB2lRAu-jpFHnYBBn-PvEyxfpPh68xmhDyDhVIzQyVV7kyJWifOKtRIsLuO2ns6KIPMPcqoe7yj7oxVpgZCuHfiavZmFPsKUu_UdhN4vPznYBtElRAfBLHmEAUI8y0eyMjRolDcoGTmUNSJc91zWk-wnmRvMGcd3qSiLBSywHnT-UoAxGngo6GvcTyfMLdGGDRMmVdEx-LeiIrVPwCfIZdvMMSEGw==)
 
 판매 제목에 **화레이, 업소용, 대형 냉풍기**라고 적힌 모델입니다. 조회 가격은 299,000원이고 로켓배송 표시가 있습니다. 매장·작업장처럼 넓은 공간을 겨냥한 업소용 대형 냉풍기입니다.
 
@@ -148,15 +138,11 @@ automationBuffer: true
 
 **추천 시나리오:** 매장·작업장·행사장에서 대형 냉풍기가 필요한 경우.
 
-<p><a href="https://link.coupang.com/a/jDxqEu1xbo" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 화레이 업소용 대형 냉풍기 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 기화식 쿨러·미니 냉풍기 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 국내 A/S가 없다는 대신 **스웜프 쿨러와 3 in 1 미니 냉풍기, 배터리 타워형 냉풍기**가 낮은 달러 가격으로 있습니다. 아래 4종은 달러 표시 가격이며, 전원·플러그·인증은 주문 전에 판매 페이지에서 확인하세요.
 
 ### 1. 기화식 에어 쿨러 (100° 회전, 2.11갤런, 1–7시간 타이머) — $36.91
-
-![기화식 에어 쿨러 스웜프 쿨러 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S76192856aac64d5d8adf69ef9d9285134.jpg)
 
 판매 제목에 **Evaporative Air Cooler, 100° Oscillation, Swamp Cooler, with Remote Control, 2 Ice Boxes, 2.11 Gal Water Tank, 1-7H Timer, 3 Wind**라고 적힌 리스팅입니다. 최근 주문 수 42건, 표시 정가 $73.83에서 50% 할인된 $36.91로 조회됐습니다. 2.11갤런(약 8L) 물통과 얼음팩 2개, 리모컨, 1–7시간 타이머를 표기한 기화식 쿨러입니다.
 
@@ -166,11 +152,7 @@ automationBuffer: true
 
 **추천 시나리오:** 환기되는 방이나 테라스에서 리모컨·타이머가 있는 기화식 쿨러를 저렴하게 시도하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3HADqeD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 기화식 에어 쿨러 현재 가격 보기 →</strong></a></p>
-
 ### 2. 3 in 1 휴대용 에어쿨러 (가습·6단 풍속) — $10.28
-
-![3 in 1 휴대용 에어쿨러 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6ce093eb9680484c81f9c519a88a650fg.jpg)
 
 판매 제목에 **3 in 1 Portable Air Cooler with Humidifier, 6 Wind Speed, Fast Cooling, Air Conditioner Misting Fan, for Home Office Kitchen Desktop**이라고 적힌 리스팅입니다. 최근 주문 수 135건, 표시 정가 $21.41에서 52% 할인된 $10.28로 조회됐습니다. 가습 겸용·6단 풍속을 표기한 데스크톱용 미니 에어쿨러입니다.
 
@@ -180,11 +162,7 @@ automationBuffer: true
 
 **추천 시나리오:** 책상·주방 조리대 위에서 쓰는 미니 보조 냉풍기가 필요한 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MyTL2N" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 3 in 1 에어쿨러 현재 가격 보기 →</strong></a></p>
-
 ### 3. 3 in 1 가습 냉풍기 (6단 풍속·LED 야간등) — $10.71
-
-![3 in 1 가습 냉풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S1acc0bf276f942718443e79f8dfdd51aJ.png)
 
 판매 제목에 **3 In 1 Household Fan Air Conditioner, Portable 6-gear Air Cooler, LED Night Light, Humidifier, Air Adjustment Fan, Office Home Fan**이라고 적힌 리스팅입니다. 최근 주문 수 300건, 표시 정가 $21.86에서 51% 할인된 $10.71로 조회됐습니다. LED 야간등과 6단 풍속을 표기한 가습 겸용 미니 냉풍기입니다.
 
@@ -194,11 +172,7 @@ automationBuffer: true
 
 **추천 시나리오:** 침대 옆·책상에서 야간등 겸용 미니 냉풍기를 찾는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4DUUdG1" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 3 in 1 가습 냉풍기 현재 가격 보기 →</strong></a></p>
-
 ### 4. 타워형 무날개 냉풍기 (3600mAh 배터리·5단 풍속·리모컨) — $25.23
-
-![타워형 무날개 냉풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa2f72735937948178b6cb6705960c891e.jpg)
 
 판매 제목에 **Tower Fan, Strong Wind Cooling, 3600mAh Bladeless Portable Air Conditioner, with Remote Control, Quiet, 5 Speeds, for Home Office Room**이라고 적힌 리스팅입니다. 최근 주문 수 82건, 표시 정가 $50.45에서 50% 할인된 $25.23로 조회됐습니다. 3,600mAh 배터리와 5단 풍속·리모컨을 표기한 무날개 타워형 휴대용 냉풍기입니다.
 
@@ -207,8 +181,6 @@ automationBuffer: true
 **한계:** 배터리 사용 시간·풍량·물통 유무·플러그·인증은 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 콘센트가 없는 자리에서 배터리로 쓰는 타워형 보조 냉풍기가 필요한 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3DkmS6Z" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 타워형 무날개 냉풍기 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -232,22 +204,7 @@ automationBuffer: true
 
 화레이 업소용 대형(299,000원)은 풍량이 필요한 매장·작업장용이라 크기·소음·소비전력이 가정용과 다릅니다. 집에서는 10L 이동식(42,980원, 179,000원)이나 타워형(209,000원)이 맞고, 가격은 낮아도 본체 크기와 설치 자리를 먼저 확인하세요.
 
-## 관련 가이드
-
-- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 선풍기와 냉풍기를 함께 보는 기준입니다.
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 습한 날 냉풍기 대신 볼 제습기입니다.
-- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 냉방 용품을 함께 고르는 글입니다.
-- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방별 에어컨 설치 조건입니다.
-- [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head) — 냉풍기의 대안인 이동식·창문형 에어컨 비교입니다.
-## 핵심 정리
-
-1. **냉풍기는 습도에 성능이 크게 좌우된다.** 습도 60% 이상인 날에는 보조용으로 보고 에어컨·제습기를 우선합니다.
-2. **문·창을 열어 습기를 내보낼 수 있는 공간에 맞다.** 밀폐 아파트에는 부적합합니다.
-3. **물통 용량은 리필 횟수다.** 10L(42,980원, 179,000원)는 3.5L(209,000원)보다 덜 채웁니다.
-4. **가격대별 기준점은 아르킨 미니(20,000원)·FC08-26AR(42,980원)·쿠오레 10L(179,000원)·한경희 타워(209,000원)·화레이 업소용(299,000원)이다.**
-5. **알리는 저렴한 스웜프 쿨러·미니 냉풍기 대안이다.** 전압·플러그·인증을 확인해야 합니다.
-
-## 최종 평가
+## 결론: 습도와 환기, 물통 용량 순으로 고른 냉풍기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -261,3 +218,11 @@ automationBuffer: true
 | 알리 타워형 무날개 냉풍기 ($25.23) | 배터리로 쓰는 타워형 보조가 필요하다 | 배터리 시간·풍량·인증을 확인하지 않았다 |
 
 냉풍기는 **습도와 환기 가능 여부 → 사용 공간(미니·10L 이동식·타워·업소용) → 물통 용량 → 가격** 순서로 고르면 실패가 적습니다. 미니는 아르킨(20,000원), 가성비 10L는 FC08-26AR(42,980원), 리모컨 10L는 쿠오레(179,000원), 조용한 타워는 한경희(209,000원), 업소용은 화레이(299,000원)가 기준점입니다.
+
+**함께 읽으면 좋은 글**
+
+- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide)
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide)
+- [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide)
+- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide)
+- [이동식 vs 창문형 에어컨, 원룸에서 무엇이 더 시원하고 오래 아끼는가](/ko/blog/2026-portable-vs-window-ac-head-to-head)

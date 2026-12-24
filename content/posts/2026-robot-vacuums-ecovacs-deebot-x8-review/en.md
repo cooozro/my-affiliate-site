@@ -90,7 +90,7 @@ Independent reviews broadly agree. It is strong on hard floors and stains, and w
 
 Owner sentiment is more mixed. On 17 December 2026 the Amazon.com rating was 3.4/5 from 222 ratings — not high, despite the strong expert reviews. An aggregation of 249 owner comments found 30% praising suction and 28% praising mopping, but 20% mentioning a failure, 10% saying the unit broke or died, 11% reporting navigation problems and 9% complaining about customer support. Read that as "great mopping, but maintenance and durability disappoint some owners."
 
-## Where it sits in the 2026 lineup: T90 PRO OMNI, X11 PRO OMNI and T50 PRO OMNI
+## The 2026 lineup and the Dreame X50 Ultra: T90, X11 and T50 PRO OMNI compared
 
 The Korean Coupang prices checked on 20 December 2026 show how Ecovacs' own lineup frames the X8.
 
@@ -103,7 +103,7 @@ The Korean Coupang prices checked on 20 December 2026 show how Ecovacs' own line
 
 The T90 PRO OMNI, launched in Korea in January 2026, lists 30,000Pa, a 27cm roller that Ecovacs says is 50% longer than before, a 95mm body, 24mm single / 40mm continuous threshold clearance and 75°C mop washing. At 849,000 won it costs about 280,000 won more than the X8; that premium buys suction, threshold clearance and a longer roller, which matters if your home has high sills or a lot of carpet. The X11 PRO OMNI adds 19,500Pa, 24/40mm thresholds and a "PowerBoost" fast charge (13% in three minutes) for 1,065,840 won — nearly twice the X8's price. The T50 PRO OMNI is 81mm tall with two spinning pads and 15,000Pa at 499,000 won; it fits under lower furniture, but it does not rinse its mop while working and offers less suction. On 20 December 2026 the robot itself was not available on AliExpress through the affiliate API, so this edition compares them by Korean retail prices rather than linking them.
 
-## How it compares to one rival: Dreame X50 Ultra
+### The one rival: Dreame X50 Ultra
 
 The rival most often compared with the X8 PRO OMNI in 2025–2026 is the Dreame X50 Ultra. A 17 November 2026 RTINGS comparison concluded that the X50 performs noticeably better under low furniture, the X8 is significantly better at stain removal and hard-floor debris pickup, and the X50 has much better obstacle avoidance.
 
@@ -146,12 +146,6 @@ Genuine Ecovacs parts cost more; third-party compatible parts are common. On Ali
 
 <p><a href="https://s.click.aliexpress.com/e/_c38OTTFR" target="_blank" rel="sponsored nofollow noopener"><strong>Check the X8 Pro Omni-compatible roller mop on AliExpress →</strong></a></p>
 
-![Ecovacs Original Cleaning Solution for DEEBOT X8 series and other models — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S3b4b7039fbb04c4296eb7bbb2c5d5750R.png)
-
-**Ecovacs Original Cleaning Solution for Deebot X11 / T50 / N30 OMNI / X9 / X8 PRO OMNI/ X12 PRO OMNI/ T8/ T9/ T30S/T30C/T50 Pro** — RoboSpare Direct Store · $32.69 (list $80.10, −59%) · 8 orders · no buyer rating yet · checked 20 December 2026. The listing image labels it "Original Cleaning Solution" and lists the DEEBOT X8 Series as compatible. It is a liquid consumable, so check the seller's shipping and expiry information.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4nmGPXf" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Ecovacs original cleaning solution on AliExpress →</strong></a></p>
-
 ## FAQ
 
 ### Should I buy the X8 PRO OMNI or the T90 PRO OMNI?
@@ -178,14 +172,7 @@ Hair pickup itself is strong: Vacuum Wars measured 97% pet-hair pickup, close to
 
 Wash the robot filter every two weeks, replace the station dust bag when the app prompts (typically every one to three months), check and wash the roller mop every 30–90 days, and check the wash tray every 30–60 days. Pets shorten bag life. In Korea, a compatible 21-piece set (main brush, six side brushes, four filters, three roller mops, six dust bags, one cleaning brush) was listed on Coupang at 26,900 won on 20 December 2026; genuine parts cost more.
 
-## Related guides
-
-- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison) — Compare suction, mapping, mop features, and maintenance across three robot vacuums sized…
-- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide) — Scenario picks for studio and one-bedroom apartments — suction power, LiDAR mapping, mop…
-- [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — Anker 737 Power Bank (PowerCore 24K) review: 140W output, 86.4Wh carry-on limit, measured…
-- [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review) — We review the Keychron Q1 Pro in 2026: gasket mount, wireless, QMK/VIA support, and build…
-- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide) — Summer stick vacuums by scenario — AC dust, travel resets, pet shedding, and school-break…
-## Final Verdict
+## Bottom line: is the DEEBOT X8 PRO OMNI still worth it in the mid-500,000-won range?
 
 | Model | Buy if | Skip if |
 | --- | --- | --- |
@@ -208,3 +195,11 @@ Wash the robot filter every two weeks, replace the station dust bag when the app
 - **You expect nearly zero hands-on care:** rollers and dust bins can still need touching up after automatic cleaning, and filters, dirty water, trays and sensors need manual attention. The standard model does not refill or drain water by itself.
 
 In short, the Ecovacs DEEBOT X8 PRO OMNI in December 2026 is worth it as a 2025 flagship selling in the mid-500,000-won range. If you want hard-floor stain removal, a roller mop and a 4L-tank station, and your thresholds and furniture clearances fit, Coupang's 567,270 won or Danawa's low of 557,560 won is a reasonable price. If you would have to pay 800,000 won or more, or your home has high thresholds and a lot of carpet, move up to the 2026 T90 PRO OMNI instead.
+
+**Further reading**
+
+- [Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers](/en/blog/2026-apartment-robot-vacuum-comparison)
+- [Robot Vacuums for Studios to Large Flats: Four Scenarios Beyond Floor Area](/en/blog/2026-robot-vacuums-scenario-guide)
+- [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review)
+- [Keychron Q1 Pro Review: Is the Gasket-Mount Wireless Custom Still Worth It?](/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review)
+- [Winter cordless stick vacuums: heating dust, pet hair, and holiday-guest resets](/en/blog/2026-cordless-vacuums-scenario-guide)
