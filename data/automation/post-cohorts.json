@@ -1,29 +1,29 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-24T02:19:28.035Z",
+  "generatedAt": "2026-12-24T05:07:46.174Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "0aacf57"
+    "gitHead": "b5cc6df0"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
     "v2NewSince": "2026-12-24T12:00:00Z"
   },
   "summary": {
-    "total": 114,
-    "v1_legacy": 85,
-    "v2_phase2": 11,
+    "total": 115,
+    "v1_legacy": 53,
+    "v2_phase2": 44,
     "v2_new": 0,
     "noindex_hold": 18,
     "indexable": 95
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "buying-guide",
       "topicId": "action-cameras",
       "topicCluster": null,
@@ -159,11 +159,11 @@
       "firstPublishedAt": "2026-07-07T04:35:40.875Z"
     },
     "2026-budget-laptops-students-cpu-ram-display-battery": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "head-to-head",
       "topicId": "laptops",
       "topicCluster": "computing",
@@ -173,11 +173,11 @@
       "firstPublishedAt": "2026-08-29T02:59:34.854Z"
     },
     "2026-budget-mechanical-keyboards-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "buying-guide",
       "topicId": null,
       "topicCluster": null,
@@ -187,11 +187,11 @@
       "firstPublishedAt": "2026-06-26T08:03:41.000Z"
     },
     "2026-budget-monitors-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "buying-guide",
       "topicId": null,
       "topicCluster": null,
@@ -201,11 +201,11 @@
       "firstPublishedAt": "2026-06-27T01:16:46.000Z"
     },
     "2026-budget-monitors-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "scenario-guide",
       "topicId": "budget-monitors",
       "topicCluster": "displays",
@@ -215,11 +215,11 @@
       "firstPublishedAt": "2026-09-07T01:30:06.658Z"
     },
     "2026-budget-noise-cancelling-headphones-anc-codecs-explainer": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "explainer",
       "topicId": "noise-cancelling-headphones",
       "topicCluster": "audio",
@@ -285,11 +285,11 @@
       "firstPublishedAt": "2026-06-26T02:57:56.000Z"
     },
     "2026-budget-tablets-reading-video-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "scenario-guide",
       "topicId": "tablet-budget",
       "topicCluster": "tablets",
@@ -299,11 +299,11 @@
       "firstPublishedAt": "2026-08-22T02:33:09.027Z"
     },
     "2026-budget-wireless-earbuds-spec-comparison": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "buying-guide",
       "topicId": "wireless-earbuds",
       "topicCluster": "audio",
@@ -313,11 +313,11 @@
       "firstPublishedAt": "2026-09-07T05:33:56.614Z"
     },
     "2026-budget-wireless-earbuds-top5": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "buying-guide",
       "topicId": "meta-wireless-earbuds",
       "topicCluster": "audio",
@@ -397,11 +397,11 @@
       "firstPublishedAt": "2026-08-14T01:37:15.074Z"
     },
     "2026-compact-footprint-cross-category-head-to-head-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "head-to-head",
       "topicId": "meta-compact-footprint-head-to-head",
       "topicCluster": "capacity-tier",
@@ -411,11 +411,11 @@
       "firstPublishedAt": "2026-07-17T02:23:36.986Z"
     },
     "2026-compact-footprint-cross-category-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "scenario-guide",
       "topicId": "meta-compact-footprint-scenario",
       "topicCluster": "capacity-tier",
@@ -439,11 +439,11 @@
       "firstPublishedAt": "2026-07-18T03:46:35.985Z"
     },
     "2026-cordless-vacuums-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "scenario-guide",
       "topicId": "cordless-vacuums",
       "topicCluster": null,
@@ -537,11 +537,11 @@
       "firstPublishedAt": "2026-07-03T02:11:09.745Z"
     },
     "2026-electric-toothbrush-water-flosser-gift-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "buying-guide",
       "topicId": "oral-care",
       "topicCluster": "wellness",
@@ -579,11 +579,11 @@
       "firstPublishedAt": "2026-07-17T06:30:01.360Z"
     },
     "2026-family-3-5-home-essentials-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "scenario-guide",
       "topicId": "meta-family-3-5-person",
       "topicCluster": "household-family",
@@ -775,11 +775,11 @@
       "firstPublishedAt": "2026-07-16T02:44:53.000Z"
     },
     "2026-laptops-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "buying-guide",
       "topicId": "laptops",
       "topicCluster": null,
@@ -789,11 +789,11 @@
       "firstPublishedAt": "2026-07-06T03:36:25.166Z"
     },
     "2026-massage-guns-year-end-gift-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "buying-guide",
       "topicId": "massage-guns",
       "topicCluster": "wellness",
@@ -803,11 +803,11 @@
       "firstPublishedAt": "2026-12-20T10:12:19.147Z"
     },
     "2026-mechanical-keyboards-keychron-q1-pro-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "model-deep-dive",
       "topicId": "mechanical-keyboards",
       "topicCluster": "peripherals",
@@ -859,11 +859,11 @@
       "firstPublishedAt": "2026-12-24T02:54:58.142Z"
     },
     "2026-mini-projectors-home-cinema-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "buying-guide",
       "topicId": "portable-projectors",
       "topicCluster": "home-entertainment",
@@ -873,11 +873,11 @@
       "firstPublishedAt": "2026-12-21T07:20:24.268Z"
     },
     "2026-monitor-light-bars-desk-lighting-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "buying-guide",
       "topicId": "monitor-light-bars",
       "topicCluster": "home-office",
@@ -887,11 +887,11 @@
       "firstPublishedAt": "2026-12-21T09:17:30.886Z"
     },
     "2026-noise-cancelling-headphones-head-to-head": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "head-to-head",
       "topicId": "noise-cancelling-headphones",
       "topicCluster": null,
@@ -1041,11 +1041,11 @@
       "firstPublishedAt": "2026-08-15T10:58:23.783Z"
     },
     "2026-smart-home-cameras-explainer": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "explainer",
       "topicId": "smart-home-cameras",
       "topicCluster": null,
@@ -1053,6 +1053,20 @@
       "noindex": false,
       "draft": false,
       "firstPublishedAt": "2026-07-08T07:17:54.698Z"
+    },
+    "2026-smart-home-cameras-model-deep-dive": {
+      "cohort": "v1_legacy",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "smart-home-cameras",
+      "topicCluster": "smart-home",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
     "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224": {
       "cohort": "noindex_hold",
@@ -1111,11 +1125,11 @@
       "firstPublishedAt": "2026-12-24T00:56:15.312Z"
     },
     "2026-solo-apartment-home-essentials-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "scenario-guide",
       "topicId": "meta-solo-apartment-essentials",
       "topicCluster": "household-solo",
@@ -1167,11 +1181,11 @@
       "firstPublishedAt": "2026-06-30T08:14:30.000Z"
     },
     "2026-summer-budget-tablets-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "buying-guide",
       "topicId": "tablet-budget",
       "topicCluster": null,
@@ -1209,11 +1223,11 @@
       "firstPublishedAt": "2026-07-21T02:01:11.150Z"
     },
     "2026-television-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "buying-guide",
       "topicId": "television",
       "topicCluster": null,
@@ -1237,11 +1251,11 @@
       "firstPublishedAt": "2026-07-11T13:27:19.499Z"
     },
     "2026-usb-c-hubs-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "buying-guide",
       "topicId": "usb-c-hubs",
       "topicCluster": null,
@@ -1251,11 +1265,11 @@
       "firstPublishedAt": "2026-07-06T02:59:37.169Z"
     },
     "2026-usb-c-hubs-caldigit-ts4-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "model-deep-dive",
       "topicId": "usb-c-hubs",
       "topicCluster": "accessories",
@@ -1307,11 +1321,11 @@
       "firstPublishedAt": "2026-07-10T05:30:48.298Z"
     },
     "2026-webcams-checklist": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "checklist",
       "topicId": "webcams",
       "topicCluster": null,
@@ -1321,11 +1335,11 @@
       "firstPublishedAt": "2026-07-04T01:56:28.535Z"
     },
     "2026-webcams-elgato-facecam-pro-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "model-deep-dive",
       "topicId": "webcams",
       "topicCluster": "peripherals",
@@ -1335,11 +1349,11 @@
       "firstPublishedAt": "2026-12-20T00:00:00.000Z"
     },
     "2026-webcams-remote-work-head-to-head": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "head-to-head",
       "topicId": "webcams",
       "topicCluster": "peripherals",
@@ -1405,11 +1419,11 @@
       "firstPublishedAt": "2026-12-20T08:02:08.791Z"
     },
     "2026-wireless-earbuds-head-to-head": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:37.000Z",
+      "rewriteCommit": "c8984d7",
       "contentProfile": "head-to-head",
       "topicId": "wireless-earbuds",
       "topicCluster": null,
@@ -1433,11 +1447,11 @@
       "firstPublishedAt": "2026-08-11T00:00:00.000Z"
     },
     "aipick-editorial-review-tozo-nc9-pro-ldac": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "editorial",
       "topicId": null,
       "topicCluster": null,
@@ -1517,11 +1531,11 @@
       "firstPublishedAt": "2026-08-17T03:04:42.008Z"
     },
     "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-02",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T03:39:45.000Z",
+      "rewriteCommit": "f7e4721",
       "contentProfile": "head-to-head",
       "topicId": "television",
       "topicCluster": "large-appliances",
@@ -1573,11 +1587,11 @@
       "firstPublishedAt": "2026-08-26T00:00:00.000Z"
     },
     "tozo-s8-aura": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-08",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T04:58:47.000Z",
+      "rewriteCommit": "538ffa2",
       "contentProfile": "editorial",
       "topicId": null,
       "topicCluster": null,

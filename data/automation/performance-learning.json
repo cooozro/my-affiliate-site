@@ -1,23 +1,23 @@
 {
   "schema": "aipick.performance-learning/1",
-  "generatedAt": "2026-12-24T02:19:28.035Z",
-  "snapshotGeneratedAt": "2026-12-24T02:19:28.035Z",
-  "snapshotSha256": "6c19f2e902a8eb9e831eace46ab50b922948aa07a9c1cec1d0f92209fced6a2a",
+  "generatedAt": "2026-12-24T05:07:46.174Z",
+  "snapshotGeneratedAt": "2026-12-24T05:07:46.174Z",
+  "snapshotSha256": "1483f9d07c7142d28366943fe5fec227375ca9a8f8bc71941cbc8e475f3c29d6",
   "mode": "COLLECTING",
   "cohorts": {
     "v1_legacy": {
-      "posts": 85,
-      "indexable": 84,
-      "views28d": 115,
+      "posts": 53,
+      "indexable": 52,
+      "views28d": 66,
       "impressions28d": 0,
       "clicks28d": 0,
       "avgCtr": null,
       "avgPosition": null
     },
     "v2_phase2": {
-      "posts": 11,
-      "indexable": 11,
-      "views28d": 10,
+      "posts": 44,
+      "indexable": 43,
+      "views28d": 59,
       "impressions28d": 0,
       "clicks28d": 0,
       "avgCtr": null,
@@ -27,6 +27,33 @@
           "posts": 11,
           "indexable": 11,
           "views28d": 10,
+          "impressions28d": 0,
+          "clicks28d": 0,
+          "avgCtr": null,
+          "avgPosition": null
+        },
+        "batch-02": {
+          "posts": 10,
+          "indexable": 10,
+          "views28d": 8,
+          "impressions28d": 0,
+          "clicks28d": 0,
+          "avgCtr": null,
+          "avgPosition": null
+        },
+        "batch-03": {
+          "posts": 12,
+          "indexable": 11,
+          "views28d": 20,
+          "impressions28d": 0,
+          "clicks28d": 0,
+          "avgCtr": null,
+          "avgPosition": null
+        },
+        "batch-08": {
+          "posts": 11,
+          "indexable": 11,
+          "views28d": 21,
           "impressions28d": 0,
           "clicks28d": 0,
           "avgCtr": null,
@@ -109,7 +136,7 @@
       {
         "slug": "2026-refrigerators-buying-guide",
         "views28d": 0,
-        "ageDays": 167,
+        "ageDays": 168,
         "cohort": "v1_legacy",
         "contentProfile": "buying-guide"
       },
@@ -131,7 +158,7 @@
         "slug": "2026-webcams-remote-work-head-to-head",
         "views28d": 0,
         "ageDays": 110,
-        "cohort": "v1_legacy",
+        "cohort": "v2_phase2",
         "contentProfile": "head-to-head"
       }
     ],
@@ -150,12 +177,12 @@
     {
       "schema": "aipick.improvement-candidate/1",
       "id": "aipick-20261224-001",
-      "createdAt": "2026-12-24T02:19:28.035Z",
+      "createdAt": "2026-12-24T05:07:46.174Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-24T02:19:28.035Z",
-        "snapshotSha256": "6c19f2e902a8eb9e831eace46ab50b922948aa07a9c1cec1d0f92209fced6a2a",
+        "generatedAt": "2026-12-24T05:07:46.174Z",
+        "snapshotSha256": "1483f9d07c7142d28366943fe5fec227375ca9a8f8bc71941cbc8e475f3c29d6",
         "window": "28d",
         "cohort": "v1_legacy"
       },

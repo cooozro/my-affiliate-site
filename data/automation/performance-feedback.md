@@ -1,9 +1,12 @@
-PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026. 12. 24. 오전 11:19):
+PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026. 12. 24. 오후 2:07):
 - Blog totals: 7d 38 views / 28d 138 views; affiliate_click 7d 0 / 28d 0. Language split (7d): EN 34 vs KO 3.
 - Strong topics (repeat depth, fresh angles, similar format): tozo-s8-aura (avg 28d 8, total 8); meta-wireless-earbuds (avg 28d 7, total 7); water-purifiers (avg 28d 4, total 4); air-purifiers (avg 28d 3, total 6).
 - Top articles: "TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals" [tozo-s8-aura] 7d 4 / 28d 8 views, 0 clicks | "Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options" [2026-budget-smartphones-scenario-guide] 7d 2 / 28d 3 views, 0 clicks | "Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost" [2026-air-purifiers-guide] 7d 2 / 28d 2 views, 0 clicks | "Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?" [2026-gaming-consoles-scenario-guide] 7d 2 / 28d 2 views, 0 clicks | "USB-C hubs: pass-through watts and port mix before the port count" [2026-usb-c-hubs-buying-guide] 7d 2 / 28d 2 views, 0 clicks.
 - Weak coverage (zero 28d views — do not clone the same thin angle; only revisit with a clearly better comparison, fresher prices, deeper FAQ): space-heaters (1 post), refrigerators (1 post), power-banks (1 post), portable-projectors (1 post).
 - Low-performing posts (avoid repeating their angle/outline): "Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp" 28d 0 | "Budget Fitness Trackers: 7 Checks Before You Buy One" 28d 0 | "Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks" 28d 0 | "Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide" 28d 0 | "Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?" 28d 0.
 - Priority language: English (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.
-- Search performance (GSC): not connected (GSC_SITE_URL 미설정) — GA4 only.
+- Search performance (GSC): not connected (GSC HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "Google Search Console API has not been used in project 676936449800 before or it is disabled. Enable it by visiting https://console.) — GA4 only.
 - Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body.
