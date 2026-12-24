@@ -1,0 +1,38 @@
+{
+  "slug": "2026-refrigerators-model-deep-dive",
+  "hash": "4920abbe482b47b5e9f1c20ac1766f9286177472997843582a64dc09c78318ae",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, feature original buying scenarios, clear affiliate disclosures, and maintain complete locale parity without policy risks.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, doorway tactics, or policy violations. Balanced review of a major appliance."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides concrete dimensions, capacity math, winter heating/humidity scenarios, and clear buyer decision criteria."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, upfront affiliate disclosures present in both EN (AliExpress) and KO (Coupang Partners) editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are carefully framed around manufacturer specs, KEMCO/Energy Star standards, and practical trade-offs without absolute guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions thoroughly cover the Samsung Bespoke 4-door refrigerator line, matching structure, tables, FAQs, and purchasing advice tailored to each region."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T20:20:14.241Z"
+}
