@@ -1,0 +1,201 @@
+{
+  "schema": "aipick.performance-learning/1",
+  "generatedAt": "2026-12-24T02:19:28.035Z",
+  "snapshotGeneratedAt": "2026-12-24T02:19:28.035Z",
+  "snapshotSha256": "6c19f2e902a8eb9e831eace46ab50b922948aa07a9c1cec1d0f92209fced6a2a",
+  "mode": "COLLECTING",
+  "cohorts": {
+    "v1_legacy": {
+      "posts": 85,
+      "indexable": 84,
+      "views28d": 115,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgCtr": null,
+      "avgPosition": null
+    },
+    "v2_phase2": {
+      "posts": 11,
+      "indexable": 11,
+      "views28d": 10,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgCtr": null,
+      "avgPosition": null,
+      "byBatch": {
+        "batch-01": {
+          "posts": 11,
+          "indexable": 11,
+          "views28d": 10,
+          "impressions28d": 0,
+          "clicks28d": 0,
+          "avgCtr": null,
+          "avgPosition": null
+        }
+      }
+    },
+    "v2_new": {
+      "posts": 0,
+      "indexable": 0,
+      "views28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgCtr": null,
+      "avgPosition": null
+    },
+    "noindex_hold": {
+      "posts": 18,
+      "indexable": 0,
+      "views28d": 12,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgCtr": null,
+      "avgPosition": null
+    }
+  },
+  "thresholds": {
+    "MIN_IMPRESSIONS_IMPROVE": 100,
+    "LOW_CTR": 0.02,
+    "STRIKING_POSITION_MIN": 4,
+    "STRIKING_POSITION_MAX": 20,
+    "NEW_TOPIC_MIN_IMPRESSIONS": 30,
+    "NEW_TOPIC_POSITION": 20,
+    "HIGH_PERFORMING_MIN_IMPRESSIONS": 100,
+    "HIGH_PERFORMING_CTR": 0.05,
+    "HIGH_PERFORMING_POSITION": 3,
+    "HIGH_PERFORMING_POSITION_CTR": 0.03,
+    "HIGH_VIEWS_NO_CLICK_VIEWS7D": 10,
+    "ZERO_VIEW_MIN_AGE_DAYS": 14,
+    "NOT_INDEXED_MIN_AGE_DAYS": 7,
+    "COLLECTING_MIN_VIEWS28D": 100,
+    "GSC_LAG_DAYS": 3,
+    "EVAL_WINDOW_DAYS": 14,
+    "COHORT_OUTCOME_MIN_IMPRESSIONS": 50
+  },
+  "policy": {
+    "autoApply": false,
+    "topicWeightApplied": false,
+    "gateRelaxation": false,
+    "modeNote": "COLLECTING: signals are recorded, but topic weights, lessons and candidate auto-application stay at 0 until minimum sample is met.",
+    "candidateRule": "gateRelaxation=true candidates are dropped as BLOCKED_GATE_RELAXATION."
+  },
+  "signals": {
+    "highPerforming": [],
+    "lowCtrHighImpression": [],
+    "strikingDistance": [],
+    "notIndexed": [],
+    "zeroViewReview": [
+      {
+        "slug": "2026-budget-power-banks-guide",
+        "views28d": 0,
+        "ageDays": 181,
+        "cohort": "v1_legacy",
+        "contentProfile": "buying-guide"
+      },
+      {
+        "slug": "2026-summer-ac-buying-checklist",
+        "views28d": 0,
+        "ageDays": 178,
+        "cohort": "v1_legacy",
+        "contentProfile": "checklist"
+      },
+      {
+        "slug": "2026-robot-vacuums-scenario-guide",
+        "views28d": 0,
+        "ageDays": 175,
+        "cohort": "v1_legacy",
+        "contentProfile": "scenario-guide"
+      },
+      {
+        "slug": "2026-refrigerators-buying-guide",
+        "views28d": 0,
+        "ageDays": 167,
+        "cohort": "v1_legacy",
+        "contentProfile": "buying-guide"
+      },
+      {
+        "slug": "2026-flagship-smartphone-deep-dive",
+        "views28d": 0,
+        "ageDays": 128,
+        "cohort": "v2_phase2",
+        "contentProfile": "buying-guide"
+      },
+      {
+        "slug": "2026-budget-fitness-trackers-checklist",
+        "views28d": 0,
+        "ageDays": 111,
+        "cohort": "v2_phase2",
+        "contentProfile": "checklist"
+      },
+      {
+        "slug": "2026-webcams-remote-work-head-to-head",
+        "views28d": 0,
+        "ageDays": 110,
+        "cohort": "v1_legacy",
+        "contentProfile": "head-to-head"
+      }
+    ],
+    "highViewsNoClick": [],
+    "newTopicDemand": [],
+    "sampleSummary": {
+      "minImpressions28d": 100,
+      "minAgeDaysZeroViewReview": 14,
+      "evaluatedPosts": 95,
+      "sufficientImpressionsPosts": 0,
+      "insufficientSamplePosts": 95,
+      "status": "INSUFFICIENT_SAMPLE"
+    }
+  },
+  "improvementCandidates": [
+    {
+      "schema": "aipick.improvement-candidate/1",
+      "id": "aipick-20261224-001",
+      "createdAt": "2026-12-24T02:19:28.035Z",
+      "siteKey": "aipick",
+      "source": {
+        "snapshot": "data/automation/post-performance.json",
+        "generatedAt": "2026-12-24T02:19:28.035Z",
+        "snapshotSha256": "6c19f2e902a8eb9e831eace46ab50b922948aa07a9c1cec1d0f92209fced6a2a",
+        "window": "28d",
+        "cohort": "v1_legacy"
+      },
+      "signal": "ZERO_VIEW",
+      "evidence": {
+        "cohort": "v1_legacy",
+        "slugs": [
+          "2026-budget-fitness-trackers-checklist",
+          "2026-budget-power-banks-guide",
+          "2026-flagship-smartphone-deep-dive",
+          "2026-refrigerators-buying-guide",
+          "2026-robot-vacuums-scenario-guide",
+          "2026-summer-ac-buying-checklist",
+          "2026-webcams-remote-work-head-to-head"
+        ],
+        "queries": [],
+        "metrics": {
+          "posts": 7,
+          "maxAgeDays": 181
+        }
+      },
+      "targetModule": "aipick:scripts/adsense-quality-score.mjs",
+      "proposal": "무유입(zero-view) 글 누적 관측 — 길이 가점(6,500자+ 25점)과 실적의 상관을 재검토하는 가중 조정 안을 제안. 합격 임계 75는 유지하며 게이트 완화는 없음.",
+      "riskClass": "HEURISTIC_WEIGHT",
+      "gateRelaxation": false,
+      "status": "PROPOSED",
+      "links": {
+        "pr": null,
+        "appliedAt": null,
+        "rolledBackAt": null
+      }
+    }
+  ],
+  "blockedCandidates": [],
+  "cohortOutcomes": [],
+  "cohortOutcomesNote": "Empty until a cohort's post-rewrite window is complete (rewrittenAt + GSC lag 3d + 14d window). Empty is not 'no effect'.",
+  "claims": {
+    "performanceInferred": false,
+    "causalClaim": false,
+    "revenueAllocatedToPosts": false,
+    "observedDeltaNotCausal": true
+  }
+}
