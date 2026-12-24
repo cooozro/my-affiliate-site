@@ -1,8 +1,10 @@
 name: Post performance snapshot
 
-# GA4 per-post views + affiliate_click events → data/automation/post-performance.json
-# + performance-feedback.md, consumed by the admin dashboard and the writing
-# module (topic picker / prompts / CTA guidance).
+# GA4 per-post views + affiliate_click events (+ GSC search metrics when
+# vars.GSC_SITE_URL is set; unset ⇒ fail-closed, GA4 only) →
+# data/automation/post-performance.json + performance-feedback.md +
+# post-cohorts.json + performance-learning.json, consumed by the admin dashboard
+# and the writing module (topic picker / prompts / CTA guidance).
 
 on:
   schedule:
@@ -22,6 +24,7 @@ jobs:
     env:
       GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
       GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
     steps:
       - uses: actions/checkout@v6
         with:
