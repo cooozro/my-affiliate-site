@@ -31,8 +31,13 @@ export const PRICE_FALLBACK_KO =
 
 const UNRESOLVED_PLACEHOLDER_RE =
   /\{\{\s*(?:usd_krw_rate|today|today_ko|today_locale|krw:[^}]+)\s*\}\}/gi;
+// `0{3,}원` must stay a standalone zero placeholder: the lookbehind keeps it
+// from matching the tail of a valid thousands-grouped KO price
+// (e.g. `232,000원` / `1,250,000원` / `10,000원`) or a plain number
+// (`50000원`, `232000원`), which used to be rewritten into the fallback notice.
+// Mirrors the lib/site-engine.ts fix (PR #9).
 const FAKE_PRICE_RE =
-  /\$\s*XX\b|\$\s*\?\?|₩\s*\?+|가격\s*(미정|확인중|TBD)|TBD\s*price|0{3,}원|lorem\s*price/gi;
+  /\$\s*XX\b|\$\s*\?\?|₩\s*\?+|가격\s*(미정|확인중|TBD)|TBD\s*price|(?<![,\d])0{3,}원|lorem\s*price/gi;
 
 export function priceFallbackText(locale) {
   return locale === "ko" ? PRICE_FALLBACK_KO : PRICE_FALLBACK_EN;
