@@ -18,8 +18,9 @@
  *   the result records why (status: "skipped_no_keys" / "no_relevant_products").
  * - Only products returned by the partner APIs are used. Links must be on the
  *   provider's approved host and images must be on the provider's official CDN.
- * - Enrichment is idempotent: a post that already contains affiliate links is
- *   skipped ("already_present").
+ * - Enrichment is idempotent per edition: an edition that already contains
+ *   affiliate links is skipped ("already_present"); an edition still missing
+ *   them is retried on later runs.
  */
 
 import crypto from "crypto";
@@ -122,6 +123,64 @@ const TOPIC_EXCLUDE_TERMS = {
   "budget-smartphones": ["공신폰", "공부폰", "학생폰", "인터넷불가"],
 };
 
+/**
+ * Off-intent phrases per topic (lowercase; matched on word boundaries against
+ * the product name). These share a category word with the topic but are not
+ * the main appliance: accessories, spare parts, other machine classes, or
+ * look-alikes.
+ *
+ * Verified against live AliExpress EN results (2026-12-24): e.g. a
+ * "5800PSI High Pressure Washer Hose … For Karcher Bosch Lavor Nilfisk" was
+ * attached to the Bosch dishwasher deep-dive because the model code "800"
+ * matched inside "5800PSI" and "Bosch" matched its compatibility list.
+ * "dishwasher safe" items (bowls, racks, towels) are the other big false hit.
+ */
+const TOPIC_BLOCKED_TERMS = {
+  dishwashers: [
+    // pressure-washer parts and generic "washers"
+    "pressure washer", "high pressure", "high-pressure", "washer hose", "car wash",
+    "car washing", "car washer", "karcher", "lavor", "nilfisk", "parkside",
+    "foam cannon", "foam gun", "washer lance", "washer nozzle", "washer gun",
+    "quick connect", "m22", "adapter", "connector", "nozzle", "hose", "pipe",
+    // dishwasher parts, accessories and consumables
+    "dishwasher safe", "cutlery basket", "basket", "gasket", "door seal", "seal",
+    "valve", "pump", "motor", "board", "pcb", "replacement part", "spare part",
+    "repair part", "replacement", "repair", "used", "accessory", "accessories",
+    "detergent", "rinse aid", "descaler", "filter", "salt", "tablet",
+    "rack", "holder", "organizer", "storage", "container", "basin", "sink",
+    "vegetable", "fruit", "chopstick", "soap", "dinnerware", "plate", "bowl",
+    "mug", "kettle", "mixer", "frother", "egg", "steamer", "flour", "taco",
+    "bottle", "sterilizer", "towel", "brush", "sticker", "toy",
+    "cup washer", "glass rinser",
+    // other machine classes (restaurant hood machines, USB gadgets)
+    "commercial", "industrial", "restaurant", "hotel", "catering", "hood type",
+    "hood-type", "ultrasonic", "usb",
+  ],
+  television: [
+    // remotes, stands, brackets, furniture
+    "remote", "bracket", "mount", "wall mount", "stand legs", "legs base",
+    "tabletop feet", "stand base", "tv stand", "tv cart", "easel", "cabinet",
+    "entertainment center", "wall lamp",
+    // boards, lights, cables, used parts
+    "backlight", "led strip", "led backlight", "strip for", "main board",
+    "mainboard", "motherboard", "power board", "logic board", "t-con", "tcon",
+    "controller board", "control board", "replacement", "spare part", "repair",
+    "tester", "used", "one connect", "cable", "cord", "ribbon",
+    // covers, cases, gadgets and look-alikes
+    "phone case", "case for", "case cover", "cover", "protector", "tempered glass",
+    "screen protector", "sleeve", "dollhouse", "miniature", "toy", "blind box",
+    "figure", "ornament", "cosplay", "costume", "sticker", "keychain", "mask",
+    "smart glasses", "glasses", "projector", "tv stick", "tv box", "set top box",
+    "set-top box", "carplay", "streamer", "chromecast", "fire tv stick", "dongle",
+    "antenna", "adapter", "encoder", "kvm", "splitter", "capture card",
+    "signage", "advertising", "whiteboard", "digital photo frame", "photo frame",
+    "smart mirror", "mirror", "enclosure", "tv cover", "transparent",
+    "switcher", "trolley", "photography", "studio",
+    "headrest", "car roof", "flip-down", "suv", "vehicle", "for bus", "for rv",
+    "nintendo", "switch oled", "for switch",
+  ],
+};
+
 const TOPIC_CATEGORY_TERMS = {
   television: { ko: ["TV", "텔레비전", "스마트TV"], en: ["tv", "television", "oled", "qled"] },
   refrigerators: { ko: ["냉장고"], en: ["refrigerator", "fridge"] },
@@ -144,6 +203,12 @@ const TOPIC_CATEGORY_TERMS = {
   "robot-vacuums": { ko: ["로봇청소기", "청소기"], en: ["robot vacuum", "vacuum"] },
   "wireless-earbuds": { ko: ["이어폰", "이어버드"], en: ["earbuds", "earphones"] },
 };
+
+/** Exclude + off-intent phrases for a topic (used by the relevance guard). */
+export function topicBlockedTerms(topicId) {
+  const id = String(topicId ?? "");
+  return [...(TOPIC_EXCLUDE_TERMS[id] ?? []), ...(TOPIC_BLOCKED_TERMS[id] ?? [])];
+}
 
 const TOPIC_SEARCH_QUERIES = {
   "coffee-machines": { ko: "에스프레소 커피머신", en: "espresso coffee machine" },
@@ -179,11 +244,14 @@ const TOPIC_SEARCH_QUERIES = {
   "portable-ac": { ko: "이동식 에어컨", en: "portable air conditioner" },
   "window-ac": { ko: "창문형 에어컨", en: "window air conditioner" },
   "air-fryer": { ko: "에어프라이어", en: "air fryer" },
-  television: { ko: "스마트 TV", en: "smart TV" },
+  // EN category queries measured against live AliExpress search (2026-12-24):
+  // bare "smart TV" / "dishwasher" return accessories and unrelated items,
+  // while these return real TV sets and real built-in dishwashers.
+  television: { ko: "스마트 TV", en: "Smart TV 55 inch 4K" },
   refrigerators: { ko: "냉장고", en: "refrigerator" },
   bidets: { ko: "비데", en: "bidet toilet seat" },
   "water-purifiers": { ko: "정수기", en: "water purifier" },
-  dishwashers: { ko: "식기세척기", en: "dishwasher" },
+  dishwashers: { ko: "식기세척기", en: "built-in dishwasher" },
   "flagship-smartphones": { ko: "삼성 갤럭시 스마트폰", en: "5G smartphone" },
 };
 
@@ -219,6 +287,28 @@ const STOPWORDS = new Set([
   "가이드", "리뷰", "비교", "추천", "최고", "최신", "정리", "안내", "모델", "제품",
 ]);
 
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+/**
+ * True when `phrase` occurs in the (already lowercased) haystack as whole
+ * words: "800" must not match "5800PSI", "tv" must not match "cctv" or
+ * "outfit". Non-Latin text (Korean) keeps plain substring matching.
+ */
+function containsPhrase(haystackLower, phrase) {
+  const needle = String(phrase ?? "").trim().toLowerCase();
+  if (!needle) return false;
+  if (!/^[a-z0-9]+(?:[^a-z0-9]+[a-z0-9]+)*$/.test(needle)) {
+    return haystackLower.includes(needle);
+  }
+  const pattern = needle
+    .split(/[^a-z0-9]+/)
+    .map(escapeRegExp)
+    .join("[^a-z0-9]+");
+  return new RegExp(`(^|[^a-z0-9])${pattern}([^a-z0-9]|$)`).test(haystackLower);
+}
+
 export function tokenize(text) {
   const raw = String(text ?? "").toLowerCase();
   const out = new Set();
@@ -238,12 +328,17 @@ export function tokenize(text) {
   return [...out];
 }
 
-function escapeHtml(value) {
+/**
+ * Attribute-safe URL for affiliate hrefs. Unlike escapeHtml it keeps `&` as
+ * is: the guardian content-policy repair turns every `&amp;` back into `&`
+ * unconditionally, which used to rewrite freshly injected drafts right after
+ * the Gemini pre-review and made them "Gemini review stale".
+ */
+function escapeAttrUrl(value) {
   return String(value ?? "")
-    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
     .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+    .replace(/>/g, "&gt;");
 }
 
 function escapeAlt(value) {
@@ -619,9 +714,10 @@ export function selectRelevantProducts(products, query, options = {}) {
   const queryTokens = [...new Set([...tokenize(query), ...aliasTokens])];
   if (queryTokens.length === 0) return [];
 
-  const modelMode = Boolean(options.modelMode);
   const normList = (arr) =>
     [...new Set((arr ?? []).map((s) => String(s ?? "").trim().toLowerCase()).filter(Boolean))];
+  const modelMode = Boolean(options.modelMode);
+  const blockedTerms = normList(options.blockedTerms ?? []);
   const brandTokens = modelMode
     ? normList([...(options.brandTokens ?? []), ...aliasTokens])
     : [];
@@ -637,17 +733,20 @@ export function selectRelevantProducts(products, query, options = {}) {
   const scored = [];
   products.forEach((product, index) => {
     const nameNorm = String(product.name ?? "").toLowerCase();
-    const qHits = queryTokens.filter((tok) => nameNorm.includes(tok) && !countedTokens.has(tok));
+    // Off-intent guard: accessories, spare parts and look-alike products are
+    // dropped before any token matching, however strong the token overlap is.
+    if (blockedTerms.some((term) => containsPhrase(nameNorm, term))) return;
+    const qHits = queryTokens.filter((tok) => containsPhrase(nameNorm, tok) && !countedTokens.has(tok));
 
     if (modelMode) {
-      const brandHit = brandTokens.some((t) => nameNorm.includes(t));
-      const modelHits = modelTokens.filter((t) => nameNorm.includes(t));
-      const categoryHits = categoryTerms.filter((t) => nameNorm.includes(t));
+      const brandHit = brandTokens.some((t) => containsPhrase(nameNorm, t));
+      const modelHits = modelTokens.filter((t) => containsPhrase(nameNorm, t));
+      const categoryHits = categoryTerms.filter((t) => containsPhrase(nameNorm, t));
       let accept;
       if (codeTokens.length > 0) {
         // Model has a distinctive code (A17, Charge 6, 300S, PS5): it must appear
         // together with brand or category context (blocks random "...6..." items).
-        const codeHit = codeTokens.some((t) => nameNorm.includes(t));
+        const codeHit = codeTokens.some((t) => containsPhrase(nameNorm, t));
         accept = codeHit && (brandHit || categoryHits.length > 0);
       } else {
         // Model deep-dive: a product needs brand/model/category context.
@@ -750,7 +849,7 @@ function buildProductSection(locale, products, data, dates) {
       ? (product.provider === "coupang" ? "쿠팡에서 현재 가격 보기 →" : "알리익스프레스에서 현재 가격 보기 →")
       : (product.provider === "coupang" ? "Check the current price on Coupang →" : "Check the current price on AliExpress →");
     lines.push(
-      `<p><a href="${escapeHtml(product.url)}" target="_blank" rel="sponsored nofollow noopener"><strong>${linkLabel}</strong></a></p>`,
+      `<p><a href="${escapeAttrUrl(product.url)}" target="_blank" rel="sponsored nofollow noopener"><strong>${linkLabel}</strong></a></p>`,
     );
     lines.push("");
   });
@@ -854,7 +953,7 @@ async function collectProductsForLocale(locale, data, options) {
           ? [data.modelPickBrand, ...brandAliases(data.modelPickBrand)].flatMap((b) => [b, ...tokenize(b)])
           : [];
         const topicTerms = TOPIC_CATEGORY_TERMS[String(data?.topicId ?? "")]?.[locale] ?? [];
-        const excludeTerms = TOPIC_EXCLUDE_TERMS[String(data?.topicId ?? "")] ?? [];
+        const blockedTerms = topicBlockedTerms(data?.topicId);
         const categoryTerms = modelMode
           ? [...topicTerms, ...(TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")]?.[locale] ? [TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")][locale]] : [])]
           : [];
@@ -883,9 +982,8 @@ async function collectProductsForLocale(locale, data, options) {
           modelTokens,
           codeTokens,
           categoryTerms,
-        }).filter(
-          (p) => !excludeTerms.some((term) => String(p.name ?? "").toLowerCase().includes(term.toLowerCase())),
-        );
+          blockedTerms,
+        });
         const perQueryCap =
           (locale === "en" && modelMode) || (!hasModel && primary.length > 1) ? 1 : maxProducts;
         let takenThisQuery = 0;
@@ -931,9 +1029,14 @@ export async function enrichPostWithAffiliateProducts(slug, options = {}) {
     return { status: "missing_files", slug, message: "en.md / ko.md not found" };
   }
 
-  const currentLinks = countAffiliateLinks(en.content) + countAffiliateLinks(ko.content);
-  if (currentLinks > 0 && !options.force) {
-    return { status: "already_present", slug, links: currentLinks };
+  // Only skip when BOTH editions already carry links. A draft can end up with
+  // links in one edition only (e.g. KO got Coupang listings while the EN
+  // AliExpress search came back empty); the missing edition must stay
+  // eligible for a retry on later runs.
+  const enLinks = countAffiliateLinks(en.content);
+  const koLinks = countAffiliateLinks(ko.content);
+  if (enLinks > 0 && koLinks > 0 && !options.force) {
+    return { status: "already_present", slug, links: enLinks + koLinks };
   }
 
   const status = affiliateKeyStatus(options.env ?? process.env);

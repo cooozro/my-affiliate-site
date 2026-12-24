@@ -17,6 +17,7 @@ const {
   searchCoupang,
   selectRelevantProducts,
   buildAffiliateQueries,
+  topicBlockedTerms,
 } = await import("../lib/affiliate-products.mjs");
 
 const ENV = {
@@ -300,7 +301,10 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   const en = fs.readFileSync(path.join(root, "content/posts", slug, "en.md"), "utf8");
   const ko = fs.readFileSync(path.join(root, "content/posts", slug, "ko.md"), "utf8");
 
-  assert.ok(ko.includes("https://link.coupang.com/re/AFFSDP?lptag=AF0000000&amp;pageKey=1"));
+  // hrefs keep a raw `&` (the guardian policy repair turns every `&amp;` into
+  // `&`, which used to make a freshly enriched draft "Gemini review stale").
+  assert.ok(ko.includes("https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1"));
+  assert.ok(!ko.includes("&amp;pageKey=1"));
   assert.ok(ko.includes("![브레빌 바리스타 익스프레스 임프레스 커피머신 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/breville.jpg)"));
   assert.ok(ko.includes('rel="sponsored nofollow noopener"'));
   assert.ok(ko.includes("> **제휴 고지:**"));
@@ -379,6 +383,148 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.ok(gate.errors.some((e) => /top affiliate disclosure is missing/.test(e)));
   assert.ok(gate.errors.some((e) => /missing rel="sponsored/.test(e)));
   assert.ok(gate.errors.some((e) => /ko\.md.*top affiliate disclosure/.test(e)));
+}
+
+// ── 9. Off-intent relevance guard (live AliExpress examples, 2026-12-24) ────
+{
+  // Dishwashers: the 5800PSI pressure-washer hose that got injected into the
+  // Bosch 800 Series deep-dive, plus the other junk the EN query returned.
+  const DISH_PRODUCTS = [
+    { name: "5~50m 5800PSI High Pressure Washer Hose Water Cleaning Extension Hose Car Washing Hose For Karcher Bosch Lavor Nilfisk Patriot" },
+    { name: "24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, Smart Touch, Energy Efficient, Ultra Quiet 42dB" },
+    { name: "Custom Fast Cycle Commercial Hood Dishwasher, Industrial Automatic Dishwashing Machine for Restaurant Kitchen" },
+    { name: "Dishwasher Cutlery Basket For Bosch Siemens AEG Kenmore Whirlpool Kitchenaid" },
+    { name: "Stainless Steel Mixer Bowl Flat Bottom Dishwasher Safe Comfortable Handle" },
+    { name: "Mini Ultrasonic Sink Dishwasher USB Portable Dish Washer for Household Kitchen" },
+    { name: "Countertop Dishwasher, Portable Mini Dishwasher, 5 Wash Modes" },
+  ];
+  const dishPicked = selectRelevantProducts(DISH_PRODUCTS, "built-in dishwasher", {
+    blockedTerms: topicBlockedTerms("dishwashers"),
+  });
+  assert.deepEqual(
+    dishPicked.map((p) => p.name),
+    [DISH_PRODUCTS[1].name, DISH_PRODUCTS[6].name],
+    "only real dishwasher main units may survive the guard",
+  );
+
+  // Model mode (Bosch 800 Series SHPM88Z75N): "800" must not match inside
+  // "5800PSI" and the compatibility list "For Karcher Bosch Lavor" is not a brand hit.
+  const modelOpts = {
+    modelMode: true,
+    brandTokens: ["bosch"],
+    modelTokens: ["800", "shpm88z75n"],
+    codeTokens: ["800", "shpm88z75n"],
+    categoryTerms: ["dishwasher"],
+  };
+  const modelProducts = [
+    { name: "5~50m 5800PSI High Pressure Washer Hose Water Cleaning Extension Hose Car Washing Hose For Karcher Bosch Lavor Nilfisk Patriot" },
+    { name: "00631200 Dishwasher Drain Pump Motor Assembly for Bosch Dishwasher Drain Pump Replacement Part PS11704799" },
+  ];
+  assert.equal(
+    selectRelevantProducts(modelProducts, "Bosch dishwasher", { ...modelOpts, blockedTerms: [] }).length,
+    0,
+    "code token 800 must be matched on word boundaries (5800PSI is not an 800 Series)",
+  );
+  assert.equal(
+    selectRelevantProducts(modelProducts, "Bosch dishwasher", {
+      ...modelOpts,
+      blockedTerms: topicBlockedTerms("dishwashers"),
+    }).length,
+    0,
+  );
+
+  // Television: remotes, stands, cable/board parts, phone cases and dollhouse
+  // toys are off-intent; real TV sets pass.
+  const TV_PRODUCTS = [
+    { name: "Replacement Voice Remote Control XMRM-ML for Xiaomi Smart TV Q2 55 65 Inch 4K QLED" },
+    { name: "For Hisense 55E3G Smart LED TV Tabletop Feet Stand Legs Base" },
+    { name: "Silicone Protective Case for Samsung QLED TV BN59-01311 Remote Control Cover" },
+    { name: "New TV Main Board Replacement Parts for Samsung TV 75QN900A" },
+    { name: "LED Backlight Strip For TCL 55\" TV 55S401 55S403 55S405" },
+    { name: "Peaky TV Show Phone Case For Samsung S26 Ultra" },
+    { name: "Playable Mini TV 1:12 Scale Dollhouse Television" },
+    { name: "for Master Tech Japan 43 50 55 65 Inch 4K Smart LED TV China Price in Pakistan New Products Television" },
+    { name: "4K Ultra HD Smart TV - 43/55/65/75 Inch LCD Internet Television for Home Entertainment" },
+  ];
+  const tvPicked = selectRelevantProducts(TV_PRODUCTS, "Smart TV 55 inch 4K", {
+    blockedTerms: topicBlockedTerms("television"),
+  });
+  assert.deepEqual(
+    tvPicked.map((p) => p.name),
+    [TV_PRODUCTS[7].name, TV_PRODUCTS[8].name],
+    "TV accessories and look-alikes must be rejected; real TV sets stay",
+  );
+
+  // Whole-word token match: "tv" must not hide inside "cctv" (or "outfit").
+  const cctv = selectRelevantProducts(
+    [
+      { name: "Hiseeu 4CH 4K PoE NVR CCTV Surveillance Camera System Kit" },
+      { name: "Women Pattern Print 2 Piece Outfit Sweatshirt Ant Set" },
+      { name: "Samsung 65-inch QLED TV" },
+    ],
+    "smart TV",
+  );
+  assert.equal(cctv.length, 1);
+  assert.equal(cctv[0].name, "Samsung 65-inch QLED TV");
+
+  // Category queries chosen from live EN results (2026-12-24).
+  const dishQ = buildAffiliateQueries({ title: "x", topicId: "dishwashers", tags: [] }, "en");
+  assert.ok(dishQ.primary.some((s) => /built-in dishwasher/i.test(s)), "dishwashers EN query must be the measured built-in dishwasher phrase");
+  const tvQ = buildAffiliateQueries({ title: "x", topicId: "television", tags: [] }, "en");
+  assert.ok(tvQ.primary.some((s) => /Smart TV 55 inch 4K/i.test(s)), "television EN query must be the measured Smart TV 55 inch 4K phrase");
+  // Model deep-dive: the topic query becomes the fallback tier, not primary.
+  const modelDishQ = buildAffiliateQueries(
+    { modelPickBrand: "Bosch", modelPickName: "800 Series SHPM88Z75N", topicId: "dishwashers", title: "x", tags: [] },
+    "en",
+  );
+  assert.deepEqual(modelDishQ.fallback, ["built-in dishwasher"]);
+}
+
+// ── 10. Partial-edition retry: only the edition without links is retried ────
+{
+  const { root, slug } = makeTempRoot();
+  const koPath = path.join(root, "content", "posts", slug, "ko.md");
+  const enPath = path.join(root, "content", "posts", slug, "en.md");
+  fs.writeFileSync(
+    koPath,
+    fs.readFileSync(koPath, "utf8").replace(
+      "## 자주 묻는 질문",
+      '<p><a href="https://link.coupang.com/a/x" rel="sponsored nofollow noopener">보기</a></p>\n\n## 자주 묻는 질문',
+    ),
+    "utf8",
+  );
+  const aliRowWithQuery = { ...ALI_ROW, promotion_link: "https://s.click.aliexpress.com/e/_test-burr?aff=1&channel=2" };
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    if (u.includes("api-gateway.coupang.com")) {
+      return jsonResponse({ rCode: "0", data: { productData: [] } });
+    }
+    if (u.includes("api-sg.aliexpress.com")) {
+      return jsonResponse({ resp_result: { resp_code: 200, result: { products: [aliRowWithQuery] } } });
+    }
+    return new Response("not found", { status: 404 });
+  };
+  const out = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl,
+    now: new Date("2026-12-24T09:30:00Z"),
+  });
+  assert.equal(out.status, "enriched", "EN must be retried even though KO already has links");
+  assert.equal(out.locales.ko.status, "already_present");
+  assert.equal(out.locales.en.status, "enriched");
+  const en = fs.readFileSync(enPath, "utf8");
+  assert.ok(en.includes('href="https://s.click.aliexpress.com/e/_test-burr?aff=1&channel=2"'));
+  assert.ok(!en.includes("&amp;channel=2"), "affiliate href must not HTML-escape the query separator");
+
+  // Once both editions have links the whole post is skipped again.
+  const again = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl,
+    now: new Date("2026-12-24T09:30:00Z"),
+  });
+  assert.equal(again.status, "already_present");
 }
 
 console.log("affiliate-products.test.mjs: all tests passed");
