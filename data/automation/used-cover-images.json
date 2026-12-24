@@ -3417,12 +3417,11 @@
     },
     {
       "slug": "2026-induction-cooktops-model-deep-dive",
-      "url": "https://images.pexels.com/photos/7045353/pexels-photo-7045353.jpeg",
-      "assetKey": "pexels:7045353",
+      "assetKey": null,
       "hash": null,
       "contentHash": null,
-      "provider": "pexels",
-      "registeredAt": "2026-12-24T20:22:56.294Z"
+      "provider": null,
+      "registeredAt": "2026-12-24T23:18:43.066Z"
     },
     {
       "slug": "2026-induction-cooktops-model-deep-dive",
@@ -3431,7 +3430,15 @@
       "hash": "985f688271c1237079c2e9a50e575b5b2b9e61d4ae1e6de9ed343fc30c25a366",
       "contentHash": "985f688271c1237079c2e9a50e575b5b2b9e61d4ae1e6de9ed343fc30c25a366",
       "provider": "pexels",
-      "registeredAt": "2026-12-24T20:23:34.909Z"
+      "registeredAt": "2026-12-24T23:19:20.280Z"
+    },
+    {
+      "slug": "2026-induction-cooktops-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T23:19:20.318Z"
     },
     {
       "slug": "2026-induction-cooktops-model-deep-dive",
@@ -3440,16 +3447,16 @@
       "hash": "2594185bf2c4d175975da06d979d6ab203c369a659d72465b81667c584ae618b",
       "contentHash": "2594185bf2c4d175975da06d979d6ab203c369a659d72465b81667c584ae618b",
       "provider": "pexels",
-      "registeredAt": "2026-12-24T20:23:51.648Z"
+      "registeredAt": "2026-12-24T23:19:38.657Z"
     },
     {
       "slug": "2026-induction-cooktops-model-deep-dive",
-      "url": "https://images.pexels.com/photos/35747335/pexels-photo-35747335.jpeg",
-      "assetKey": "pexels:35747335",
-      "hash": "3c7ca03e47a2f395ccb64e8962ebf406d2f734686cacacfbb6415aea002b34b2",
-      "contentHash": "3c7ca03e47a2f395ccb64e8962ebf406d2f734686cacacfbb6415aea002b34b2",
+      "url": "https://images.pexels.com/photos/7045353/pexels-photo-7045353.jpeg",
+      "assetKey": "pexels:7045353",
+      "hash": "01e0867e87d5fb94b44871ab662ce4b6085380f2d17b6736a1849d47b511c163",
+      "contentHash": "01e0867e87d5fb94b44871ab662ce4b6085380f2d17b6736a1849d47b511c163",
       "provider": "pexels",
-      "registeredAt": "2026-12-24T20:23:51.756Z"
+      "registeredAt": "2026-12-24T23:19:38.793Z"
     }
   ]
 }
