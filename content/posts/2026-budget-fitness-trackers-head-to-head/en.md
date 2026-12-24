@@ -53,8 +53,6 @@ This head-to-head compares five budget trackers on sale on Coupang on 20 Decembe
 
 ## 1. Xiaomi Smart Band 11 Active — ₩39,600
 
-![Xiaomi Smart Band 11 Active (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/HGtd5flVk_2ibXFhHNObu-KhacgHU26BkSv01VP6fLvZuAXEWr8GjB4c4Eb45rrvq8gqCNSewhbogXTD5fLzhuazc3Z2_PcrW6QwU_hsTv2YTd_Gp_SiLBhJQO6SVCIaqgnj_U4t-KWZ_Eq7hSbo6m2gkeUKK49eeKFgnNZ30QxzrLm7x7n-XLp9gp8G6w3jNbhyqCem-EeqUkMs9ChcClvgYI-HnrbhGKBEvUG3IJEDmb-qjjiaTaT66q2DJkaDm8OwqOik108XdR5ZGQaRAhXZqMCNCkH7Qm8oxzSCrHW_TwhwVvDIebGXyfkkCV656KQG8LRrIiSloy_EJK9sbjCKy1l83P5ws1qjHtw1iIVuefi8I9zum-lYWhWD2LyRX9O_FPrf3jkqkeeqHmdHu7bo8bxDzK3zJ2W4EGgxtXcK15e1qKzVFhjZNyceEMA36rveDdFCz7HWZTif180Aq9owzNGMLJJnyRA91pER-6BiK5UkcaE-o6gkYA_aCYp62VYRv-lnHHiJRDphkCK35LwaXYw=)
-
 The listing reads Xiaomi Smart Band 11 Active. The checked price on 20 December 2026 was ₩39,600 with Rocket Delivery. It is the cheapest of the five and a starting point if you only want basic steps, sleep and heart-rate records without a large screen. "Active" may be a simpler derivative of the standard Band 11, so compare screen size, GPS, water resistance and battery hours on the product page.
 
 **Strengths:** The cheapest way to get into the Xiaomi Band 11 line at ₩39,600 with Rocket Delivery.
@@ -62,8 +60,6 @@ The listing reads Xiaomi Smart Band 11 Active. The checked price on 20 December 
 **Limits:** Screen and feature differences from the standard model, GPS, battery and water resistance need checking on the listing.
 
 **Recommended scenario:** Starting step and sleep tracking under ₩40,000 when you always carry your phone anyway.
-
-<p><a href="https://link.coupang.com/a/jDvAwhqBAy" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Xiaomi Band 11 Active price on Coupang →</strong></a></p>
 
 ## 2. Xiaomi Band 11 — ₩64,600
 
@@ -95,37 +91,27 @@ The listing reads Amazfit Bip 6 smartwatch. The checked price was ₩119,000 wit
 
 ## 4. Fitbit Inspire 3 fitness tracker (Japanese official, LS) — ₩118,690
 
-![Fitbit Inspire 3 fitness tracker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/0U7mz77FBirUfqnO0c7PdUzLLJKOJafkJG-L69DW26xas5pkpvcPndSXjxBwpu2sQNzbIJOidKqWEunqV3xpDOEuPKNkZH2WCINOD1pygUeNKhjZZkVwiGaQLBfWrzoSXloybahcID0jLXhUv1sQDzdfVELTeaPzRYxaATg49_DEKA5YWv0uJZB7DSuaQkNvx4KgaVvgGeXw_5KR1gAItFkQJWc8kClpchu7h2azontXbBgZ8T78W8mi5AmazfcuhHpspqWcIeeGUJR-R16OAos4Mq0RaI7ezSp4t1Z5hxMqj_q6wR65qzvBsP5dLJI--qI5hP-vkltjmSF6nEwUAcmZ78fmfOMG85otjbA2h0VSTgR0ZQA2-Tp4rxKZDcvpAzESqdgwn9aE2RinYNKCHu_QZPIb3n0--g4ulVeWjUb_kKs-Z8Izu6Hw9Itr7deJNGXAaTSX1_Slp9DgTbRdZG6P3Bu7WhclFsiM9G3myt8mb83h_YShvekw6vn-egMl8FwkNexujnxNMtOOXD39MVU5M0ISR9-5XVlA0TCrIfDcCHzr)
+The listing reads Fitbit Inspire 3 fitness tracker, Midnight ZenBlack, FRCJK, LS size and Japanese official product. The checked price was ₩118,690 with delivery included per the listing. It brings the basic Fitbit band under ₩120,000, but because it is labelled a **Japanese official product**, check how domestic service and warranty apply on the listing. Some detailed Fitbit app features connect to a paid Premium subscription, so decide whether basic records are enough or you want the subscription too.
 
-The listing reads Fitbit Inspire 3 fitness tracker, Midnight ZenBlack, FRCJK, LS size and Japanese official product. The checked price was ₩118,690 with free shipping. It brings the basic Fitbit band under ₩120,000, but because it is labelled a **Japanese official product**, check how domestic service and warranty apply on the listing. Some detailed Fitbit app features connect to a paid Premium subscription, so decide whether basic records are enough or you want the subscription too.
-
-**Strengths:** Fitbit Inspire 3 at ₩118,690 with free shipping and an LS band.
+**Strengths:** Fitbit Inspire 3 at ₩118,690 with delivery included, in an LS band.
 
 **Limits:** Japanese official product, so local service and warranty need checking; some Fitbit app features tie to Premium.
 
 **Recommended scenario:** Trying the Fitbit app ecosystem and sleep and heart-rate records in a budget band.
 
-<p><a href="https://link.coupang.com/a/jDvAwwyu9k" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Fitbit Inspire 3 price on Coupang →</strong></a></p>
-
 ## 5. Fitbit Charge 6 fitness tracker smart watch — ₩220,100
 
-![Fitbit Charge 6 fitness tracker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/Nf7QXkau3fXEv4AHNTVW2DXKyTK9QEbE0i6ajgUdi5vbv7giar1BNqREodqGhlMUJKjsmeaGzq2iyrCJeC063AnHWfJK7swXYk1YwIsCIHexLrEctHRW4KYOATZkdFx_tdjOxJOYt1ddTEJHTtsoRBQfPME_hlWCeNxEA7je1YKQmk20yCK5ZPQ-sJAgYLYx7YLRk_nK4ySswdHZHgj3I2qQ9vysGNsQIUh-LMWsZeSAFKhOy8fEy9MrUoVt2BEEbHoABMuYcz4JCfaJmJirSVrSMYrOpeMrCvnPeN0ejulEIEBFEjcAvRGUpwvBFHfE0e-6x8oDfW_cMp1YsZElEapABnPh-Itro04dxojyy1jqvaR5bYM6HcHqMFz0pfssfuKKlj6D4jAlsoH8Z0uc69RkYXU0XqKFp83UP8Xr4OG5OjjWmiHBiVxRDB-F2CZs3dA0CXi2KTLP9py3pezDVTeCe98CdkSUGVFOsoapBw0HkgbiphGwjJ6WRIUNebyckGquIdRzpfsR0w1ONlPBXYH4uaHiSQuCq0Bt5knC6lmIBRYC)
+The listing reads Fitbit Charge 6 fitness tracker smart watch. The checked price was ₩220,100 with delivery included per the listing. It is the most expensive of the Coupang picks but the upper band-style model in Fitbit's line with more sensors and features. At over ₩220,000 it overlaps with smartwatches, so confirm that GPS, heart-rate accuracy and subscription features are what you need.
 
-The listing reads Fitbit Charge 6 fitness tracker smart watch. The checked price was ₩220,100 with free shipping. It is the most expensive of the Coupang picks but the upper band-style model in Fitbit's line with more sensors and features. At over ₩220,000 it overlaps with smartwatches, so confirm that GPS, heart-rate accuracy and subscription features are what you need.
-
-**Strengths:** Fitbit's upper Charge line with free shipping.
+**Strengths:** Fitbit's upper Charge line with delivery included per the listing.
 
 **Limits:** Highest price here, and some features tie to a Fitbit Premium subscription.
 
 **Recommended scenario:** Existing Fitbit users or people who want to track sleep and workouts over the long term.
 
-<p><a href="https://link.coupang.com/a/jDvAwAFwWG" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Fitbit Charge 6 price on Coupang →</strong></a></p>
-
-## Four secondary options on AliExpress (20 December 2026)
+**Four secondary options on AliExpress (20 December 2026)**
 
 ### 1. Zeblaze Btalk 3 PRO smartwatch (1.43-inch AMOLED, Bluetooth call, IP68) — $37.73
-
-![Zeblaze Btalk 3 PRO smartwatch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6f3b8207f09c4832a8284994f8e327d5B.jpg)
 
 The listing reads Zeblaze Btalk 3 PRO, 1.43-inch AMOLED, Bluetooth calling, health and fitness tracker, IP68 waterproof smartwatch. It showed 8,710 recent orders at $37.73, a 52% discount from $78.61. A 1.43-inch AMOLED screen, Bluetooth calling and IP68 water resistance for around $38 is worth comparing with Xiaomi and Amazfit on Coupang if screen and calling matter most.
 
@@ -135,11 +121,7 @@ The listing reads Zeblaze Btalk 3 PRO, 1.43-inch AMOLED, Bluetooth calling, heal
 
 **Recommended scenario:** Trying a large AMOLED screen and calls under ₩50,000.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3uNsatB" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Zeblaze Btalk 3 PRO price on AliExpress →</strong></a></p>
-
 ### 2. COOSPO HW9 heart-rate sensor armband (HR zones, calories, BLE5.0 and ANT+) — $23.27
-
-![COOSPO HW9 heart-rate sensor armband (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Scbee21099c6340ed9863015de5b30162C.png)
 
 The listing reads COOSPO HW9 HRM sensor armband, heart-rate zones and calories, fitness running, BLE5.0 and ANT+, compatible with Peloton, Zwift and Wahoo. It showed 6,634 recent orders at $23.27, a 7% discount from $25.25. It is an upper-arm heart-rate sensor rather than a smartwatch or band, used to pair with exercise machines for more accurate heart-rate logging. Note that it has no screen, steps or sleep tracking.
 
@@ -149,11 +131,7 @@ The listing reads COOSPO HW9 HRM sensor armband, heart-rate zones and calories, 
 
 **Recommended scenario:** Home workouts, indoor cycling or treadmills that can pair with a separate heart-rate sensor.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4UgPaRL" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current COOSPO HW9 price on AliExpress →</strong></a></p>
-
 ### 3. LAXASFIT smartwatch (2.01-inch HD, Bluetooth call, LED torch, heart rate) — $9.52
-
-![LAXASFIT smartwatch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sc707b4fedcde4187b6154251bfa4ae8fC.png)
 
 The listing reads LAXASFIT, 2.01-inch HD screen, LED torch, outdoor, Bluetooth calling, heart-rate monitor, sports smartwatch. It showed 8,648 recent orders at $9.52, a 52% discount from $19.84. It offers a large two-inch screen, torch and calling for under ₩10,000. At that price, expect sensor accuracy, battery and app polish to be below mainstream trackers — treat it as a secondary or trial watch rather than your main training record.
 
@@ -163,11 +141,7 @@ The listing reads LAXASFIT, 2.01-inch HD screen, LED torch, outdoor, Bluetooth c
 
 **Recommended scenario:** A very cheap large-screen watch to try out or use as a backup.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3BSfYoV" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current LAXASFIT smartwatch price on AliExpress →</strong></a></p>
-
 ### 4. Y68 smartwatch (heart rate, oxygen, sleep monitoring) — $3.12
-
-![Y68 smartwatch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa4468916f3854d3a9f8bb53af9734ad17.jpg)
 
 The listing reads Y68 smartwatch, men and women, heart rate, oxygen, blood pressure and sleep monitoring for iOS and Android. It showed 7,439 recent orders at $3.12, a 66% discount from $9.18. It is an ultra-cheap watch, and although the title mentions blood pressure, it is not a medical device. Do not use its health readings for medical decisions; treat it as a steps-and-notifications gadget.
 
@@ -176,8 +150,6 @@ The listing reads Y68 smartwatch, men and women, heart rate, oxygen, blood press
 **Limits:** Not medical grade; sensor accuracy, app quality and durability are limited.
 
 **Recommended scenario:** Trying an ultra-cheap notifications and clock watch.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4LajX17" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Y68 smartwatch price on AliExpress →</strong></a></p>
 
 ## Scenario winners
 
@@ -192,7 +164,7 @@ The listing reads Y68 smartwatch, men and women, heart rate, oxygen, blood press
 | Home workout heart-rate accuracy | COOSPO HW9 ($23.27) | Dedicated armband heart-rate sensor |
 | Cheapest trial | Y68 ($3.12) | A ₩3,000-class smartwatch for reference use |
 
-## Pre-purchase checklist
+**Winter-workout checks before you buy**
 
 1. **Check whether GPS is built in.** Bands often rely on the phone's GPS. If you want routes without carrying a phone, choose a watch or band with built-in GPS.
 2. **Check the water-resistance rating.** For winter workouts or showers, look at the IP68 or 5ATM rating on the product page. If the title states no rating, keep it away from water until you check.
@@ -222,14 +194,15 @@ Bands are light with a slim strap and comfortable for sleep, but the screen is s
 
 The device works with the Fitbit app and Korean settings, but service and warranty may follow Japanese procedures. Check on the Coupang listing whether local service is available and what the warranty period is. If you want local distribution and fast service, choose a model with a clear local seller.
 
-## Related guides
+**Further reading**
 
 - [Budget Fitness Trackers: 7 Checks Before You Buy One](/en/blog/2026-budget-fitness-trackers-checklist) — the checklist to run before this comparison.
 - [Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names](/en/blog/2026-budget-wireless-earbuds-top5) — earbuds to wear for winter workouts.
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — budget phones to pair with a band.
 - [Budget ANC Headphones: How Deep Noise Cancellation Really Goes Under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer) — headphones for winter commutes and workouts.
 - [Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift](/en/blog/2026-massage-guns-year-end-gift-buying-guide) — recovery gifts after winter workouts.
-## Final Verdict
+
+## Picks by budget and the December 2026 verdict
 
 | Model | Recommended situation | Review concern |
 | --- | --- | --- |

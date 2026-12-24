@@ -62,29 +62,19 @@ The Coupang listing names the PlayStation 5 Disc Edition and model code CFI-1018
 
 **AliExpress alternative:** PS5-compatible RGB wireless gamepad with turbo, vibration, and programmable buttons ($28.46)
 
-![PS5-compatible RGB wireless gamepad (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5dc5cdbd0ffa4a75977b8ee6a028a338M.jpg)
-
 This PS5-compatible wireless gamepad showed 3,439 recent orders. At $28.46 it costs far less than a genuine DualSense, making it an easy second controller for when friends come over. Note that "DualSense vibration" in the seller title is a seller claim and does not guarantee the same haptics or trigger resistance as the original. If authentic feel matters, keep the original as the main pad and make this the spare.
 
 <p><a href="https://link.coupang.com/a/jDtiCLBSdE" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current PlayStation 5 Disc Edition price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3Ha06Fx" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current PS5-compatible gamepad price on AliExpress →</strong></a></p>
 
 ## Scenario: Exclusives, storage expansion, and subscriptions — Xbox Series X
 
 **Recommended pick: Microsoft Xbox Series X 1TB Standard (₩1,299,000)**
 
-![Microsoft Xbox Series X 1TB Standard (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/44Fgegaf7Ht964zC4wadx8tB5ioQy96gOgxBJxE30YP7ZDiav3GUw84hVxxghxcHzVyOv3gDQnnuefNynq4mmXF3k3GzIEciIczPy9gouVCtfiQDHJOW4dzWIX-_KmHk9UCjhk5IMPmc3pGgC82RzOfjWx_pSmAbjnAGwlOXioJK3Nj94BakWBP7-y36eT_gRip8IhdSjqvzbAj35-QXkdVuN7roa2dV2QbtrGvORhQ91TkwJJ76ufbBxWji64c9VfLeNO2aMeN4SYvEaR8af__OaXBXLSWh-zYHG8Dm9H4UjmPfFmHoqiyHdBMkesWZAFk5PIO9P2hiFD_-68SmP4FZsqB6CHgI8G5X1IIDUCtpffHzYNonkK5EXNNxaNKWV69C5NdScCbvOSJI97ReQEyb2E-53CYKCy_JqAuf5iWq5w2mxXE0MmQkPjVjz8rGiWJ8VvASQkLHuSuPSAcD0zsx73dP1dgNk2UbSBPOu07fVQa4PUvaf6kLiUAdOwzQWPsqMob96xBF_5m5KexevhC9I3UPMYkA1nF0Aw7vAwgacheY)
-
 The Coupang listing names the Microsoft Xbox Series X 1TB Standard. The quoted price is ₩1,299,000 with a free-shipping label. It comes with 1TB of base storage, and Game Pass lets you rotate through many games — the main advantage of the Xbox line. Search results also show officially imported used and refurbished units, so the same Series X varies widely in price by condition and warranty. If you want a new unit, confirm the condition and warranty on this listing; if you consider used, check the seller history and return terms first. Fewer exclusives can be a drawback, so write down the games you actually want first.
 
 **AliExpress alternative:** Universal wireless gamepad storage case for PS5, PS4, Switch Pro, and Xbox One ($2.06)
 
-![Universal gamepad storage case for PS5, PS4, Switch Pro, and Xbox One (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S46f426359be34d48bb340e05b885584fk.png)
-
 This universal controller case showed 5,911 recent orders at $2.06, 52% off a $4.30 list price. It is a cheap accessory for storing a controller that would otherwise gather dust or for keeping spare pads together. At this price the inner padding may be thin, so treat it as dust and scratch protection rather than drop protection. Adding it with the Xbox keeps controller storage tidy.
-
-<p><a href="https://link.coupang.com/a/jDtiCQ5pme" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Xbox Series X 1TB price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c414RvOz" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current gamepad storage case price on AliExpress →</strong></a></p>
 
 ## Scenario: Subscriptions, saving budget, family exclusives — Nintendo Switch OLED
 
@@ -96,35 +86,25 @@ The Coupang listing names the Nintendo Switch OLED. The quoted price is ₩559,0
 
 **AliExpress alternative:** GameSir Nova Lite wireless gamepad with Hall Effect sticks, for Switch, Android, iOS, PC, and Steam ($15.37)
 
-![GameSir Nova Lite wireless gamepad (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S2765ced7f81c4a1db7eb80f4bb034b0aw.png)
-
 This Bluetooth gamepad showed 14,682 recent orders at $15.37, 52% off a $32.02 list price. The seller title lists Hall Effect sticks and Switch, PC, and Steam support, so it works as a second pad for the Switch OLED or for PC gaming. It is far cheaper than an official Pro Controller, but Switch-only features such as HD rumble or amiibo may be limited. Keep the official pad for main play and this one as a spare or PC pad.
 
 <p><a href="https://link.coupang.com/a/jDtiCV1bJ6" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Nintendo Switch OLED price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3QIx6mv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current GameSir Nova Lite price on AliExpress →</strong></a></p>
 
 ## Scenario: Bedroom and handheld play — small screen, light weight
 
 **Recommended pick: Nintendo Switch Lite HDH-001 (₩598,000)**
 
-![Nintendo Switch Lite HDH-001 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/XUT6AONVAUgC0VRgXSmvlwNNU3N3FKXQoTA_42n6eU9S12qNu_STpmGpnjl8zT0QmF1EOq-kbnI7ZHvLPPSiyWmkeY01xykYN7Bh3Z3_aqJviXG_GFWC879ZIqiDUTxHLQVkPYzAtTU0rZ3um0Z8pFohh7ZBkF2jMyxfADbNjQenLUWJOHr3m3enCyUTwYJ8vZzhjAotdRVjMYhgDU78NUBKB9rFfUzkIsibAgqaXtlCI4lmVeVgHDVwHbPjaW9084JzluoItPFyK4sdeEmGnMbIIsOp8nHuRHa2axzXHaiUK3oHV0Y3fTuBKcYRY1TPwr7LHy6EKho6DT3VjY8SUKd8kYxxVHqz0M9vtOoD8xYEJDw29m4cpYDDXQ1tJ3xNxFKwkHj9wGLOg0k246ngJpyIXbPJzmySe7bgyW8w1eFTlUOJyVu5kOY8GHkZa5JLpj-cAAAb3Sl5qKsymEqXjBVDnhhumyk0l-T3c882uONvrbyp3Gx-9MtEpK47sbDafetufjgm9uuoQIoO3MmO27_lVziqkleyjjjzGSZ7jcmB6g==)
-
 The Coupang listing names the Nintendo Switch Lite HDH-001. The quoted price is ₩598,000 with a free-shipping label. It is the handheld-only model in the Switch family, focused on playing in your hands without TV output. It suits playing in bed or on the move. Note that it cannot output to a TV, and some games require extra Joy-Con controllers, so check how your intended games are controlled before buying. At a similar price, compare it with the dockable Switch OLED before deciding.
 
 **AliExpress alternative:** R36S retro handheld game console, 3.5-inch, open-source ArkOS ($29.19)
 
-![R36S retro handheld game console (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S3c548d6c9cdc4d158f7a1af15fefa8dd9.jpg)
-
 This retro handheld showed 8,769 recent orders at $29.19, 50% off a $58.37 list price. The seller title lists a 3.5-inch screen and the open-source ARKOS system. It is not a replacement for the Switch Lite, but a cheap secondary option for playing classic games on the go. Because it is emulator-based, you must supply game ROM files yourself, and official warranty or support is unlikely. Treat it as a hobby device and check for early defects right after delivery.
-
-<p><a href="https://link.coupang.com/a/jDtiC0Wde8" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Nintendo Switch Lite price on Coupang →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c43cP1Lr" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current R36S retro console price on AliExpress →</strong></a></p>
 
 ## Budget order: split the console, games, and accessories
 
 Consoles blow the budget easily if you look only at the console price. PS5 and Xbox Series X cost around ₩1 million, so budget roughly ₩1.3–1.5 million including two or three games, a second controller, and storage expansion. The Switch OLED is around ₩550,000 and delivers a lot if you often play with family or friends. The Switch Lite suits solo handheld use without a TV; at around ₩600,000, compare it once more with the dockable OLED model. Filling spare controllers from AliExpress-compatible products cuts cost sharply, but keep the main pad official.
 
-## Pre-purchase checklist
+## Five checks before paying for a console this winter
 
 1. **Check the living-room TV.** Confirm 4K and 120Hz support and the number of HDMI 2.1 ports to see whether PS5 or Xbox advantages are usable.
 2. **Write down five games you want.** Check the platform's exclusive list and subscription inclusion before choosing the console.
@@ -150,14 +130,14 @@ They cost far less, but official-only features (haptic feedback, analog trigger 
 
 Keep objects away from the vents. If the console sits in a closed TV cabinet, open the door or move it onto a shelf. Dust buildup raises fan noise and heat, so clean the vents regularly.
 
-## Related guides
+**Further reading**
 
 - [Hot-Water, Carbon, and Electric Mats: A Winter Bed-Heating Buying Guide](/en/blog/2026-winter-heating-mats-guide) — Compare hot-water, carbon, and electric mats by running cost, KC safety marks, and wash c…
 - [Sixty-Five-Inch TVs for Winter Sports, Streaming, and HDMI 2.1 Gaming](/en/blog/2026-television-buying-guide) — how to choose the 4K TV that connects to your console.
 - [Budget Tablets for Travel, Reading, and Break Study: Galaxy Tab A9 to Teclast T65](/en/blog/2026-summer-budget-tablets-buying-guide) — tablet alternatives for light portable gaming.
 - [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — panel and refresh-rate criteria for a 27-inch console monitor.
 - [Budget Laptop for College: Five Coupang Picks and Four AliExpress Options Compared](/en/blog/2026-budget-laptops-students-cpu-ram-display-battery) — budget laptops that pair with PC Game Pass.
-## Final Verdict
+## Final picks for the four winter-break scenarios
 
 | Scenario | Recommended product | Review concern |
 | --- | --- | --- |

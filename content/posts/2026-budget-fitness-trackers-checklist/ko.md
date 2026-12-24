@@ -32,11 +32,9 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 3만–7만 원대 피트니스 트래커는 사양표만 보면 다 비슷해 보입니다. 하지만 막상 며칠 써 보면 심박수 정확도, 수면 추적, 앱 연동에서 차이가 납니다. 이 체크리스트는 플래그십 스마트워치 가격을 내지 않고 일상 활동을 기록하고 싶은 분을 위한 것입니다. 2026년 12월 20일 쿠팡에서 조회한 5종과 알리익스프레스 4종의 판매 제목 표기를 근거로, 구매 전에 확인할 항목을 일곱 가지로 정리했습니다. 판매 제목에 없는 수치는 지어내지 않았고 판매 페이지 확인 항목으로 남겼습니다.
 
-## 이 체크리스트를 사용해야 할 때
+## 3만–7만 원대 트래커, 무엇을 먼저 확인하나
 
 가성비 트래커는 디테일에서 약점을 숨기는 경우가 많습니다. 특히 심박수 센서, 수면 단계 분석, 동반 앱의 연동성이 대표적입니다. 쿠팡에서 조회한 **샤오미 미밴드 11(68,800원)**과 **미밴드 11 액티브(39,600원)**, **화웨이 밴드 10 국제 버전(71,440원)**, **Fitbit Inspire 3(118,690원)**, **QCY 스마트워치 GT PRO(37,510원)**처럼 가격대가 넓은 후보를 비교하면서 아래 7가지를 확인해 보세요.
-
-## 구매 전 확인 사항
 
 1. **심박수 센서 사양을 확인한다**
 
@@ -134,8 +132,6 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 ### 3. 화웨이 밴드 10 스마트 워치 국제 버전, 한국어 지원 — 71,440원
 
-![화웨이 밴드 10 국제 버전 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qRxTTqdVyfGb8WLuqRJhkfTfirwaeIKxujjKJZ7PoZXvtXVZKe8ps0en6Cs_gd1WAHU7hWUtUKOMYGNpQJXWkv_NoU0yF4iGa3aOfki0QNXUwUv3JqERWoUojW260_wWcp5ZronrFddnXO5C3Y2xJC0Y3Q4HesnPsQKXbUJReifVmnHJsh2OX7XJ1PQgA6WfvZzwzHtqmSNmkXEdZlaXX5f5YmmSkgWjKIGJ-PRE-axjLMdH4XIsTuPpRxK30DZrbua0AEOG0qqEMIsFwunk4voOwCiEU3M4RefM9OyrgceCd8hxpzoYkFsMIrxxhuRgOAetHtYHkos_c-jIBhDEOPaMXPrtVTRYzBNxiGDOi46ZXaRu6YoafEi8cSD4sopvJkoMfpyQLfg5krF_nqH8Sj5uzgAFMKTbNvRCS2oLCEUU7ek6-TX709c55zDzTpSYMpQQtrPblVs5ZMfQeKoR2FUMJQ4AJGbwLULrERRt7_EYdVfyJdkUlBM_iaURhb9E17lK69iyloUS1UDHTNrsxr79cPoQUTXJHDMUqZrLk9_87g==)
-
 판매 제목에 **화웨이 밴드 10 스마트 워치 국제 버전, 한국어 지원**이라고 적힌 모델입니다. 조회 가격은 71,440원입니다.
 
 **장점:** 한국어 지원을 명시한 국제 버전 밴드 모델입니다. 화웨이 밴드 라인은 밴드형 트래커로 알려져 있습니다.
@@ -144,11 +140,7 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 **추천 시나리오:** 한국어 지원을 표기한 밴드형 트래커를 찾는 경우.
 
-<p><a href="https://link.coupang.com/a/jDA98QyerY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 화웨이 밴드 10 현재 가격 보기 →</strong></a></p>
-
 ### 4. Fitbit Inspire 3 피트니스 트래커 — 118,690원
-
-![Fitbit Inspire 3 피트니스 트래커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/rn3au1-lG1YqpAIGrvWj81smCAh5fqOAOkIN3xBInw0p78vbgwLjsT_B9DvkqR_URzlDMp00k0D3KGth35BJ_spVZfee8v5-xnmjpvgdwD13YSTtonRr0YGfEYwwTVjuFVplSkLQPR0W2K10d10XKbKl2oIO-W9IltKvC6Yh0uB9CPRv5BEOA0qEWolnmuRPWKCzc4upB651NcjWNnNFGAHvmc1F1BkiTIrQiuKuBwlSswL_S1ADkQk0ZV75eKdRIfOmWOcjsSYDfiKa8dXsVOIIQgPiNdxhNc3IzddP0HdvPJyGnaa3Fde80tNQHGWzRIc2cigUNgV4hiOp5iNtDjmMiUnE3mWPbNZxsyExiGRMzvXdWplPzxqcutmKeva0kuRS0OVM8KIFPjBULfH02V53qwZ9dvV1BAwnJTb0GKp0tgiX57AhbyVW6JFnOQlNzUD_jCzDv1-hXIq3C-x1BchJkpouZ7fNufkInHwnuefeBsAE1oKLVTORk1SIZHxVUUbjSCAjecG8ya4AwVprqXdSE8ffq7QHDZG2gY_IQMXktek=)
 
 판매 제목에 **Fitbit Inspire 3 피트니스 트래커, Midnight ZenBlack, LS사이즈, 일본 정규품**이라고 적힌 제품입니다. 조회 가격은 118,690원입니다.
 
@@ -158,11 +150,7 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 **추천 시나리오:** 앱 생태계와 브랜드를 중시하면서 12만 원 예산을 잡은 경우.
 
-<p><a href="https://link.coupang.com/a/jDA98V2sc8" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Fitbit Inspire 3 현재 가격 보기 →</strong></a></p>
-
 ### 5. QCY 스마트워치 GT PRO — 37,510원
-
-![QCY 스마트워치 GT PRO (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/zsRNY-GcvWYP2Vt-zkjOMLVhGPW-V6GS2TB4LwJCXMf5QOHPpmoJiJ_Ps24aqXfn1uzuF-qx-DvTcdQVvhACTpOrsMPKrQ6KVNT2qZ8CYEjcGSrMMgwol9XbzOE4rHxNTbcuC0tlVda6HFX9E6OrE3p_ru87tw6UT-c7p8Nfky78zYitsWALwnCubay1AA-LFTfqFUaovjx11pJ5ZyYRcZwD8RTyMmWal13230UpHK37qB1lvRYSNE4wZpo-IkyM49adYAtOLGW9PFvol34oLo3HZ2oAdAJXWODXYxd1umTl_aEXFE2UEHqNokQwqWNeP-4IsCbULE2mAZWPZJufRllYDn6ZlHa1icI-_78QM42ZEkP-NQNaQc221QtSRW7_Qc9mBko30Hq3AI44D3E6px8mZC4HbzetHOy8ZfneDrMD2OlgwrBj__uHskHq4MIWnXdHMTcj_DbCiD_iT5JF6X0x8Qul35ABzSwawsLcZmMe_v3xwzQmXRAG7-HDSefUcb8UGulOJhebgcT1P1pphGVM0C9FfAZqVvk2wh3EkYcsqBDGgG_D23r8zQ==)
 
 판매 제목에 **QCY 스마트워치 GT PRO**라고 적힌 모델입니다. 조회 가격은 37,510원이고 로켓배송 표시가 있습니다.
 
@@ -170,17 +158,11 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 **한계:** 판매 제목에 화면·센서·배터리 상세가 없어 판매 페이지 확인이 필요합니다.
 
-**추천 시나리오:** 최저가로 스마트워치형 트래커를 써 보고 싶은 경우.
-
-<p><a href="https://link.coupang.com/a/jDA981eodE" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 QCY 스마트워치 GT PRO 현재 가격 보기 →</strong></a></p>
-
-## 알리익스프레스에서 조회한 트래커·스마트워치 4종 (2026년 12월 20일 조회)
+**추천 시나리오:** 가장 저렴한 스마트워치형 트래커를 써 보고 싶은 경우.
 
 알리익스프레스에서는 **AMOLED 화면과 방수 등급을 판매 제목에 직접 적은 저가 스마트워치**가 많이 검색됩니다. 가격은 달러 표시이고 해외 배송·보증은 주문 전에 확인해야 합니다.
 
 ### 1. HAYLOU Solar Lite 2 (AMOLED, 150+ 스포츠 모드) — $26.86
-
-![HAYLOU Solar Lite 2 스마트워치 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5b32563f66cf4b9ebf9db09d01f69eaf2.jpg)
 
 판매 제목에 **HAYLOU Solar Lite 2 Smartwatch, 1.43'' AMOLED Display, 24h Health Monitoring, 150+ Sports Modes, Voice Calling, 1ATM**이라고 적힌 리스팅입니다. 표시 가격은 $26.86(정가 $55.96에서 52% 할인), 최근 주문 수 3,878건, 평점 98.0%입니다.
 
@@ -190,11 +172,7 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 **추천 시나리오:** 2만 원대(달러 기준)로 AMOLED 화면 스마트워치를 입문하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3bpkDLX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 HAYLOU Solar Lite 2 현재 가격 보기 →</strong></a></p>
-
 ### 2. Zeblaze Btalk 3 PRO (AMOLED, IP68) — $37.73
-
-![Zeblaze Btalk 3 PRO 스마트워치 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6f3b8207f09c4832a8284994f8e327d5B.jpg)
 
 판매 제목에 **Zeblaze Btalk 3 PRO Smart Watch, 1.43" AMOLED, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof**라고 적힌 리스팅입니다. 표시 가격은 $37.73(정가 $78.61에서 52% 할인), 최근 주문 수 8,676건, 평점 98.0%입니다.
 
@@ -204,11 +182,7 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 **추천 시나리오:** AMOLED·IP68 표기를 갖춘 스마트워치를 4만 원대(달러 기준)로 찾는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MVnzyp" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Zeblaze Btalk 3 PRO 현재 가격 보기 →</strong></a></p>
-
 ### 3. Global Version Xiaomi Smart Band 11 Active — $65.72
-
-![Xiaomi Smart Band 11 Active (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sba31649ec3e84e778f1016369acfb8bbH.jpg)
 
 판매 제목에 **Global Version Xiaomi Smart Band 11 Active, Up to 21-day battery life, 5ATM Water Resistance**라고 적힌 리스팅입니다. 표시 가격은 $65.72, 최근 주문 수 548건, 평점 95.7%입니다.
 
@@ -218,11 +192,7 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 
 **추천 시나리오:** 5ATM 방수와 긴 배터리를 표기한 미밴드를 해외 구매로 비교하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3vxlcvP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Smart Band 11 Active 현재 가격 보기 →</strong></a></p>
-
 ### 4. Amazfit Balance 46mm (듀얼밴드 GPS, 수면 코치) — $218.40
-
-![Amazfit Balance 스마트워치 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sc686b749b7034fc09130f707da21cd72M.jpg)
 
 판매 제목에 **Amazfit Balance 46mm Smart Watch, Sleep Coach, Dual-Band GPS, 150+ Sports Modes, Readiness**라고 적힌 리스팅입니다. 표시 가격은 $218.40(정가 $273.00에서 20% 할인), 최근 주문 수 1,297건, 평점 97.2%입니다.
 
@@ -231,8 +201,6 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 **한계:** 이 글의 후보 중 가장 비싸고, 스마트워치형이라 밴드형보다 무겁습니다.
 
 **추천 시나리오:** 러닝 GPS와 수면 분석을 함께 원하고 예산을 20만 원대까지 쓸 수 있는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Xf9tId" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Amazfit Balance 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -262,20 +230,21 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 - **4만–8만 원:** 샤오미 미밴드 11(68,800원), 화웨이 밴드 10 국제 버전(71,440원), 알리 Zeblaze Btalk 3 PRO($37.73).
 - **8만 원 이상:** Fitbit Inspire 3(118,690원), 알리 Amazfit Balance($218.40).
 
-## 이런 분께 추천 / 이런 분은 패스
+## 가성비 트래커, 누구에게 맞고 누구는 피해야 하나
 
 **이런 분께 추천:** 4만–12만 원 예산으로 활동량·수면·심박수를 기록하고, 스마트폰 앱과 함께 쓰는 가성비 트래커를 찾는 분.
 
 **이런 분은 패스:** 정밀한 의료 수준 심박 측정이나 프로 선수용 GPS 성능이 필요하면 가성비 모델로는 부족합니다. 국내 A/S와 정품 보증이 필수라면 알리 제품보다 쿠팡 로켓배송 제품을 고르세요. 수영을 자주 한다면 1ATM 표기 제품은 피하고 5ATM 이상을 확인하세요.
 
-## 관련 가이드
+**함께 보면 좋은 글**
 
 - [샤오미 밴드 11 vs 어메이즈핏 Bip 6 vs 핏빗, 겨울 운동에서 누가 이기나](/ko/blog/2026-budget-fitness-trackers-head-to-head) — 트래커 모델을 직접 비교한 글입니다.
 - [저가형 무선 이어버드: 배터리·코덱·ANC 스펙을 다섯 모델로 비교하다](/ko/blog/2026-budget-wireless-earbuds-spec-comparison) — 운동용 이어버드를 함께 고르려면 참고하세요.
 - [가성비 폰, 실제로 뭘 사야 할까? 5종 비교와 세 가지 실전 시나리오](/ko/blog/2026-budget-smartphones-scenario-guide) — 트래커와 함께 쓸 스마트폰 기준입니다.
 - [30만 원대 스마트폰, 칩셋·업데이트·배터리로 다섯 모델 비교](/ko/blog/2026-budget-smartphones-under-300) — 예산 스마트폰 비교입니다.
 - [출퇴근 TWS 맞대결: 소니 WF-C700N·갤럭시 버즈3 FE·리버티 4 NC·리버티5](/ko/blog/2026-wireless-earbuds-head-to-head) — 이어버드 모델 비교입니다.
-## 최종 평가
+
+## 4만–12만 원 트래커, 예산별 최종 선택
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -283,7 +252,7 @@ coverImageAltKo: 여름 야외 운동의 피트니스 트래커
 | 샤오미 미밴드 11 액티브 (39,600원) | 4만 원 이하 입문 | 고급 수면 분석이 필요하다 |
 | 화웨이 밴드 10 국제 버전 (71,440원) | 한국어 지원 밴드를 찾는다 | 국내 정품 보증이 필요하다 |
 | Fitbit Inspire 3 (118,690원) | 앱 생태계와 브랜드를 중시한다 | 8만 원 이하 예산이다 |
-| QCY 스마트워치 GT PRO (37,510원) | 최저가 스마트워치형 | 상세 사양을 사전에 확인하고 싶다 |
+| QCY 스마트워치 GT PRO (37,510원) | 가장 저렴한 스마트워치형 | 상세 사양을 사전에 확인하고 싶다 |
 | 알리 HAYLOU Solar Lite 2 ($26.86) | 2만 원대 AMOLED 입문 | 수영에 쓸 계획이다(1ATM) |
 | 알리 Zeblaze Btalk 3 PRO ($37.73) | AMOLED·IP68 표기 | 장기 내구성을 따진다 |
 | 알리 Xiaomi Smart Band 11 Active ($65.72) | 5ATM·21일 배터리 표기 | 국내 가격과 비교한다 |

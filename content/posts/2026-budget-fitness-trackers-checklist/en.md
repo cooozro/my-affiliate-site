@@ -32,11 +32,9 @@ publishedAt: '2026-09-04T02:16:59.736Z'
 
 Budget fitness trackers in the ₩30,000–₩70,000 range look alike on a spec sheet. After a few days of use, though, differences in heart-rate accuracy, sleep tracking and app sync show up. This checklist is for shoppers who want everyday activity tracking without paying flagship smartwatch prices. It is built on the listing claims of five trackers found on Coupang on 20 December 2026 and four found on AliExpress the same day, and it gathers what to check before buying into seven points. Figures the titles do not state are left as items to verify on the product page rather than invented.
 
-## When to use this checklist
+## What to check on a ₩30,000–₩70,000 tracker first
 
 Budget trackers often hide weaknesses in the details — heart-rate sensors, sleep-stage analysis and app integration in particular. Compare the wide price spread on Coupang — **Xiaomi Smart Band 11 (₩68,800)**, **Smart Band 11 Active (₩39,600)**, **Huawei Band 10 global version (₩71,440)**, **Fitbit Inspire 3 (₩118,690)** and **QCY Smartwatch GT Pro (₩37,510)** — against the seven checks below.
-
-## Before you order
 
 1. **Check the heart-rate sensor specification**
 
@@ -134,8 +132,6 @@ The listing reads **Xiaomi Smart Band 11 Active**. The checked price is ₩39,60
 
 ### 3. Huawei Band 10 global version, Korean language support — ₩71,440
 
-![Huawei Band 10 global version (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/qRxTTqdVyfGb8WLuqRJhkfTfirwaeIKxujjKJZ7PoZXvtXVZKe8ps0en6Cs_gd1WAHU7hWUtUKOMYGNpQJXWkv_NoU0yF4iGa3aOfki0QNXUwUv3JqERWoUojW260_wWcp5ZronrFddnXO5C3Y2xJC0Y3Q4HesnPsQKXbUJReifVmnHJsh2OX7XJ1PQgA6WfvZzwzHtqmSNmkXEdZlaXX5f5YmmSkgWjKIGJ-PRE-axjLMdH4XIsTuPpRxK30DZrbua0AEOG0qqEMIsFwunk4voOwCiEU3M4RefM9OyrgceCd8hxpzoYkFsMIrxxhuRgOAetHtYHkos_c-jIBhDEOPaMXPrtVTRYzBNxiGDOi46ZXaRu6YoafEi8cSD4sopvJkoMfpyQLfg5krF_nqH8Sj5uzgAFMKTbNvRCS2oLCEUU7ek6-TX709c55zDzTpSYMpQQtrPblVs5ZMfQeKoR2FUMJQ4AJGbwLULrERRt7_EYdVfyJdkUlBM_iaURhb9E17lK69iyloUS1UDHTNrsxr79cPoQUTXJHDMUqZrLk9_87g==)
-
 The listing reads **Huawei Band 10 smart watch global version, Korean language support**. The checked price is ₩71,440.
 
 **Strengths:** An international band model that explicitly lists Korean language support.
@@ -144,11 +140,7 @@ The listing reads **Huawei Band 10 smart watch global version, Korean language s
 
 **Best for:** a band-style tracker with Korean language listed.
 
-<p><a href="https://link.coupang.com/a/jDA98QyerY" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Huawei Band 10 on Coupang →</strong></a></p>
-
 ### 4. Fitbit Inspire 3 fitness tracker — ₩118,690
-
-![Fitbit Inspire 3 fitness tracker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/rn3au1-lG1YqpAIGrvWj81smCAh5fqOAOkIN3xBInw0p78vbgwLjsT_B9DvkqR_URzlDMp00k0D3KGth35BJ_spVZfee8v5-xnmjpvgdwD13YSTtonRr0YGfEYwwTVjuFVplSkLQPR0W2K10d10XKbKl2oIO-W9IltKvC6Yh0uB9CPRv5BEOA0qEWolnmuRPWKCzc4upB651NcjWNnNFGAHvmc1F1BkiTIrQiuKuBwlSswL_S1ADkQk0ZV75eKdRIfOmWOcjsSYDfiKa8dXsVOIIQgPiNdxhNc3IzddP0HdvPJyGnaa3Fde80tNQHGWzRIc2cigUNgV4hiOp5iNtDjmMiUnE3mWPbNZxsyExiGRMzvXdWplPzxqcutmKeva0kuRS0OVM8KIFPjBULfH02V53qwZ9dvV1BAwnJTb0GKp0tgiX57AhbyVW6JFnOQlNzUD_jCzDv1-hXIq3C-x1BchJkpouZ7fNufkInHwnuefeBsAE1oKLVTORk1SIZHxVUUbjSCAjecG8ya4AwVprqXdSE8ffq7QHDZG2gY_IQMXktek=)
 
 The listing reads **Fitbit Inspire 3 fitness tracker, Midnight ZenBlack, LS size, Japanese official product**. The checked price is ₩118,690.
 
@@ -158,11 +150,7 @@ The listing reads **Fitbit Inspire 3 fitness tracker, Midnight ZenBlack, LS size
 
 **Best for:** buyers who value the app ecosystem and brand with a budget around ₩120,000.
 
-<p><a href="https://link.coupang.com/a/jDA98V2sc8" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Fitbit Inspire 3 on Coupang →</strong></a></p>
-
 ### 5. QCY Smartwatch GT Pro — ₩37,510
-
-![QCY Smartwatch GT Pro (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/zsRNY-GcvWYP2Vt-zkjOMLVhGPW-V6GS2TB4LwJCXMf5QOHPpmoJiJ_Ps24aqXfn1uzuF-qx-DvTcdQVvhACTpOrsMPKrQ6KVNT2qZ8CYEjcGSrMMgwol9XbzOE4rHxNTbcuC0tlVda6HFX9E6OrE3p_ru87tw6UT-c7p8Nfky78zYitsWALwnCubay1AA-LFTfqFUaovjx11pJ5ZyYRcZwD8RTyMmWal13230UpHK37qB1lvRYSNE4wZpo-IkyM49adYAtOLGW9PFvol34oLo3HZ2oAdAJXWODXYxd1umTl_aEXFE2UEHqNokQwqWNeP-4IsCbULE2mAZWPZJufRllYDn6ZlHa1icI-_78QM42ZEkP-NQNaQc221QtSRW7_Qc9mBko30Hq3AI44D3E6px8mZC4HbzetHOy8ZfneDrMD2OlgwrBj__uHskHq4MIWnXdHMTcj_DbCiD_iT5JF6X0x8Qul35ABzSwawsLcZmMe_v3xwzQmXRAG7-HDSefUcb8UGulOJhebgcT1P1pphGVM0C9FfAZqVvk2wh3EkYcsqBDGgG_D23r8zQ==)
 
 The listing reads **QCY Smartwatch GT Pro**. The checked price is ₩37,510 with Rocket Delivery.
 
@@ -170,17 +158,11 @@ The listing reads **QCY Smartwatch GT Pro**. The checked price is ₩37,510 with
 
 **Limits:** Screen, sensor and battery details are missing from the title; check the product page.
 
-**Best for:** trying a smartwatch-style tracker at the lowest price.
-
-<p><a href="https://link.coupang.com/a/jDA981eodE" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the QCY Smartwatch GT Pro on Coupang →</strong></a></p>
-
-## Four trackers and smartwatches found on AliExpress (checked 20 December 2026)
+**Best for:** trying a smartwatch-style tracker at the lowest outlay.
 
 On AliExpress, many **budget smartwatches that put AMOLED screens and water resistance ratings right in the title** come up. Prices are in US dollars; check overseas shipping and warranty before ordering.
 
 ### 1. HAYLOU Solar Lite 2 (AMOLED, 150+ sports modes) — $26.86
-
-![HAYLOU Solar Lite 2 smartwatch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S5b32563f66cf4b9ebf9db09d01f69eaf2.jpg)
 
 The listing reads **HAYLOU Solar Lite 2 Smartwatch, 1.43" AMOLED Display, 24h Health Monitoring, 150+ Sports Modes, Voice Calling, 1ATM**. It showed $26.86 (52% off $55.96), 3,878 recent orders and a 98.0% rating.
 
@@ -190,11 +172,7 @@ The listing reads **HAYLOU Solar Lite 2 Smartwatch, 1.43" AMOLED Display, 24h He
 
 **Best for:** an AMOLED smartwatch entry in the mid-$20s.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3bpkDLX" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the HAYLOU Solar Lite 2 on AliExpress →</strong></a></p>
-
 ### 2. Zeblaze Btalk 3 PRO (AMOLED, IP68) — $37.73
-
-![Zeblaze Btalk 3 PRO smartwatch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6f3b8207f09c4832a8284994f8e327d5B.jpg)
 
 The listing reads **Zeblaze Btalk 3 PRO Smart Watch, 1.43" AMOLED, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof**. It showed $37.73 (52% off $78.61), 8,676 recent orders and a 98.0% rating.
 
@@ -204,11 +182,7 @@ The listing reads **Zeblaze Btalk 3 PRO Smart Watch, 1.43" AMOLED, Bluetooth Cal
 
 **Best for:** an AMOLED and IP68 smartwatch in the high-$30s.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4MVnzyp" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Zeblaze Btalk 3 PRO on AliExpress →</strong></a></p>
-
 ### 3. Global Version Xiaomi Smart Band 11 Active — $65.72
-
-![Xiaomi Smart Band 11 Active (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sba31649ec3e84e778f1016369acfb8bbH.jpg)
 
 The listing reads **Global Version Xiaomi Smart Band 11 Active, Up to 21-day battery life, 5ATM Water Resistance**. It showed $65.72, 548 recent orders and a 95.7% rating.
 
@@ -218,11 +192,7 @@ The listing reads **Global Version Xiaomi Smart Band 11 Active, Up to 21-day bat
 
 **Best for:** comparing a 5ATM, long-battery band bought overseas.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3vxlcvP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Smart Band 11 Active on AliExpress →</strong></a></p>
-
 ### 4. Amazfit Balance 46mm (dual-band GPS, sleep coach) — $218.40
-
-![Amazfit Balance smartwatch (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sc686b749b7034fc09130f707da21cd72M.jpg)
 
 The listing reads **Amazfit Balance 46mm Smart Watch, Sleep Coach, Dual-Band GPS, 150+ Sports Modes, Readiness**. It showed $218.40 (20% off $273.00), 1,297 recent orders and a 97.2% rating.
 
@@ -231,8 +201,6 @@ The listing reads **Amazfit Balance 46mm Smart Watch, Sleep Coach, Dual-Band GPS
 **Limits:** The most expensive pick here, and a smartwatch that is heavier than a band.
 
 **Best for:** running GPS and sleep analysis with a budget in the low-$200s.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Xf9tId" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Amazfit Balance on AliExpress →</strong></a></p>
 
 ## FAQ
 
@@ -262,20 +230,21 @@ With care, plan for two to three years. Battery wear, strap wear and continued a
 - **₩40,000–₩80,000:** Xiaomi Smart Band 11 (₩68,800), Huawei Band 10 global version (₩71,440), AliExpress Zeblaze Btalk 3 PRO ($37.73).
 - **Over ₩80,000:** Fitbit Inspire 3 (₩118,690), AliExpress Amazfit Balance ($218.40).
 
-## Who should buy and who should skip
+## Who a budget tracker fits — and who should skip it
 
 **Who should buy:** anyone with a ₩40,000–₩120,000 budget who wants to track activity, sleep and heart rate alongside a phone app.
 
 **Who should skip:** medical-grade heart-rate precision or pro-athlete GPS needs are beyond budget models. If local service and genuine warranty are essential, choose Coupang Rocket Delivery picks over AliExpress. If you swim often, avoid the 1ATM listing and check 5ATM or higher.
 
-## Related guides
+**Further reading**
 
 - [Xiaomi Band 11 vs Amazfit Bip 6 vs Fitbit: which budget tracker wins winter workouts](/en/blog/2026-budget-fitness-trackers-head-to-head) — a direct tracker comparison.
 - [Budget Wireless Earbuds: Battery, Codec and ANC Specs Across Five Models](/en/blog/2026-budget-wireless-earbuds-spec-comparison) — workout earbuds to pair with the tracker.
 - [Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options](/en/blog/2026-budget-smartphones-scenario-guide) — the phone to pair with the tracker.
 - [Phones Around ₩300,000: Chipset Tier, Update Years, and Battery Compared](/en/blog/2026-budget-smartphones-under-300) — budget smartphone comparison.
 - [Commute TWS Head-to-Head: Sony WF-C700N vs Galaxy Buds3 FE vs Liberty 4 NC and 5](/en/blog/2026-wireless-earbuds-head-to-head) — model-by-model earbud comparisons.
-## Final verdict
+
+## Budget trackers from ₩37,510 to ₩118,690: the final pick by budget
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
