@@ -99,7 +99,7 @@ Anker 737 파워뱅크(PowerCore 24K, 모델 A1289)는 2022년 말에 나온 140
 
 737의 86.4Wh는 100Wh 이하이므로 기내에 들고 타는 데는 문제가 없습니다. 그러나 2026년 국내 항공사에서는 보조배터리를 꽂아 쓸 수 없습니다. 737의 쓸모는 공항 대기실, 기차, 장시간 행사장, 정전 대비, 그리고 기내 사용 규정이 다른 해외 항공사가 남습니다. 해외 항공사도 규정이 제각각이므로 탑승 전에 해당 항공사 규정을 확인해야 합니다.
 
-## 2026년 12월 쿠팡에서 본 Anker 737과 대안들
+### 2026년 12월 쿠팡에서 본 Anker 737과 대안들
 
 2026년 12월 20일 쿠팡에서 확인한 가격입니다. 쿠팡에는 Anker 737이 로켓배송이 아닌 3자 판매자 상품으로 238,000원에 올라와 있습니다. 같은 날 미국 아마존 가격($109.99)과 비교하면 국내 구매는 부담이 큰 편입니다. 같은 시기 쿠팡에서 함께 볼 수 있는 2025–2026년 모델은 아래와 같습니다. 가격은 조회 시점 기준이며 달라질 수 있습니다.
 
@@ -109,7 +109,7 @@ Anker 737 파워뱅크(PowerCore 24K, 모델 A1289)는 2022년 말에 나온 140
 
 <p><a href="https://link.coupang.com/a/jCSy0dRA60" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Anker 737 PowerCore 24K 현재 가격 보기 →</strong></a></p>
 
-### Anker 랩탑 파워뱅크 25,000mAh 165W (A1695) — 99,900원
+#### Anker 랩탑 파워뱅크 25,000mAh 165W (A1695) — 99,900원
 
 ![앤커 랩탑 파워뱅크 25000mAh 165W 보조배터리 A1695 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/PmXSnAs3ZlIBVERLPu6jR4dTD0I0JfToo0kFyS5hALb9zprM414DmjSnjVOnF1HuRidYBks7mJ883KZNnFnyYk_A-e9Ot6_WIRFqaF8cWKeeoWpnk24G-lVm2Ai7bSszJrN5MSHb3Koc__7vZ0pCbJnqcd-hZCOHKjByLqQuSfbPD9XzRbYB2B7IxmGwCQNf5xpncGkgQAHK5pc5HUCpxv0qezO07PvLoDrQsF5uLjb_ipa9ZvyBg7ehzd1KkN6FcGemEOayhXrKWu2Xvguz1EdZm-CK6C30JttW5TZWTLjCIyovzN2JKEJj-R9d07UhZs8IFyqZ05pJNvfSoMUZBxebTWTtLDjP0blOwUEjwnTi3BOl9WHarQZVh_A3PLAyle4V_qfClEl-9TViG6jwWJjE4bjqPD79FopT0sJHmISMCHoY_p7YnTR2QBgpQvE1Ny-7Jn47Y9plEpFUIraZusHpq7z1GOAsKcrGyBbyHl6y9BKKB7LC9RiMocEDAakRWVrFfm3JtO9zAJAvfw9xv793agswhBA=)
 
@@ -117,21 +117,13 @@ Anker 737 파워뱅크(PowerCore 24K, 모델 A1289)는 2022년 말에 나온 140
 
 <p><a href="https://link.coupang.com/a/jCSy0iSxae" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Anker 랩탑 파워뱅크 25K 165W 현재 가격 보기 →</strong></a></p>
 
-### Anker Prime Power Bank 26,250mAh 300W (A110A) — 219,900원
-
-![앤커 프라임 파워뱅크 26250mAh 300W 보조배터리 A110A (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/XTD5I0VE1M0jQ5uaXfsYpoRCR_pm_c9zqrweuZwEdY6IicC2T79uM8UK8RuCZLDkSAOgrPtAMdvlqEGKYmuzXOK631EhKhIHJM-iUBH1FbsyH6Z5gS4UssbSjEdQyDn1jEktUu8NnEOWyCF9whMNZ42KfPm8imAJfgLaQIZu1sjgoc3-rdvTX8SXaes9TfWCff2qQLOULnR70sG_5y5sz86R6ReUUCh94pxuz3oDu5y67DQL4mfI4qnC2w5M0n_Ztsd1BtmmEmBDGbeosRCnYvvxHtXQ0vmR2P4gLD7_gD1gA9fFCAPBqzMpKYiV-swQ0qzEdI2WfY2ySgHUaB3rP9kuZeF2Xl4Gk7owyPJPCM06O4iwCCuv7-Oj-PhHM2TFVWf4Wp9kTpQwkPF_UfFbqdgOHnh3PdZaxUcRbNHoBTzMc_oXLBb-rpKHUSL8T8QmD5tBb2qo_7ZpYDAoZOF3KiJ_3QSX-_soia22MOR8RHODU3r_DzuEKfKXt3J9Q1qzA2scXsH1kvEjRXiMwRoAIWZY38y3W0A=)
+#### Anker Prime Power Bank 26,250mAh 300W (A110A) — 219,900원
 
 26,250mAh(99.75Wh), USB-C 1개당 최대 140W, USB-C 2개와 USB-A 1개 합산 최대 300W 출력, 두 USB-C를 함께 쓰는 최대 250W 입력, 600g, 약 160 × 63 × 38mm. 2026년 1월 국내에 등록된 모델로, 737과 같은 140W 단일 포트 출력을 내면서 용량과 합산 출력은 더 큽니다. 2026년 12월 20일 쿠팡에서 219,900원(로켓배송)으로, 쿠팡의 737 가격보다 오히려 낮습니다. 대신 600g으로 여전히 묵직하고, 99.75Wh는 100Wh에 아주 가깝습니다.
 
-<p><a href="https://link.coupang.com/a/jCSy0oAyzc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Anker Prime 26K 300W 현재 가격 보기 →</strong></a></p>
-
-### Baseus Blade H1 PD 100W 20,000mAh — 79,000원
-
-![베이스어스 블레이드 H1 PD 100W 20000mAh 보조배터리 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/QaU77YRDXbvVZZZ7Qam31t1-aSzLGdBLjW6HRvr9gzqdy5xkn_gS01NFdwwgntj_2Ol9EJhKxolI6zfL8x2syGTsUPaUBABur7lQTB3hq9OxNsq2ujXnDYEZwtK47NHfJFw7SAeqBk4erYdJpbEMvhsA7gpn_GbHiwRjvaXGDizY2BJf4Fpawz9poB3Julbo7sE_7XCkf4Dy8b1YR_D7G5SkzS1Y0U9D62PO7OYKA0CAeoZeCoEpCNpfGyGIXDVOSTXmnwW74mMSQ7kgH3k9RpCYBn8vguAtepU4VEm_qUno_qrieWjGx9ODSiVKr0TPEAvNF6-4xHhizckh7yAzLnMjNqnStfO-r3jH2L0KborVgKECGBYD07aNkLidrcvNDeFXBOnqv6eUhSkbKJqoIvCTwX0Gkgbw8l_eeO4EPW9JVyL9ay6sMdezE68_5b2vlhe-Fxy4ufMOeOAQMarKPSUO8TYBUyLZRC1D_qf-EKa_vOD9OZnqxAZTlYFIR5eYKbBVRNjf64oggdqztQRQK3BjU8YlktV80A0K9VZTX16Cpsg=)
+#### Baseus Blade H1 PD 100W 20,000mAh — 79,000원
 
 20,000mAh(74Wh), USB-C 1개 최대 100W, USB-C 2개와 USB-A 2개(USB-A 30W), 자체 충전 입력 최대 60W, 두께 약 17.8mm, 무게 약 445g(제조사·판매처 표기에 따라 445–506g)의 슬림형입니다. 2026년 12월 20일 쿠팡에서 79,000원(로켓배송 아님)으로 이 글의 네 제품 중 가장 쌉니다. 얇은 가방에 넣기 좋지만, 100W 상한과 60W 입력(완충 약 1.5시간)은 737보다 한 단계 낮습니다.
-
-<p><a href="https://link.coupang.com/a/jCSy0tg5NQ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Baseus Blade H1 100W 현재 가격 보기 →</strong></a></p>
 
 ## 경쟁 모델 비교: Anker 737 vs Baseus Blade H1 100W
 
@@ -174,22 +166,18 @@ Blade H1은 두께, 무게, 가격에서 737을 앞섭니다. 대신 USB-C 최�
 
 표기 용량은 셀 기준이고, 실제로 꺼내 쓰는 에너지는 변환 손실 때문에 더 적습니다. TechRadar의 측정에서 737은 140W에서 73.1Wh(85%), 100W에서 77.1Wh(89%), 20W에서 75.3Wh(87%)를 쓸 수 있었습니다. 16인치 맥북 프로의 내장 배터리는 100Wh급이므로 한 번도 가득 채우지 못하고, 14인치 맥북 프로(약 70Wh)나 맥북 에어라면 한 번 이내, 아이폰 16 프로는 4번 안팎으로 잡으면 됩니다.
 
-### 충전 속도가 60W에서 멈추는 경우가 있나요?
-
-케이블과 기기 쪽을 먼저 확인해야 합니다. USB-C 케이블이 3A(60W) 정격이면 60W가 상한이고, 60W를 넘으려면 5A e-marker 케이블(100W 또는 240W EPR 표기)이 필요합니다. USB-A 포트를 함께 쓰거나 두 USB-C 포트를 동시에 쓰면 출력이 나뉘어 노트북 쪽 와트가 내려갑니다. 기기가 요청하는 전력이 65W나 100W로 낮은 경우에도 그 이상은 나가지 않습니다. Anker 고객지원 문서도 140W에는 PD 3.1 지원 케이블과 기기가 필요하다고 적습니다.
-
 ### 패스스루 충전과 디스플레이는 어떤 주의점이 있나요?
 
 패스스루는 USB-C 포트에서만 되고, 737을 충전하는 동안 USB-A 포트는 출력되지 않습니다. 패스스루 출력은 최대 90W 수준이며, 정전 시 끊김 없이 전원을 넘겨주는 UPS처럼 쓰기에는 맞지 않습니다. 디스플레이를 항상 켜 두면 0.36W를 계속 써서 24시간에 배터리의 약 15%가 빠진다고 Anker가 안내합니다. 쓰지 않을 때는 화면을 끄고, 장기간 보관할 때는 50% 내외 충전 상태를 유지하는 편이 좋습니다.
 
-## 관련 가이드
+### 함께 보면 좋은 충전·저장장치 글
 
 - [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 삼성 T9 포터블 SSD를 실사용 관점에서 살펴봅니다. USB 3.2 Gen 2x2 속도, TBW 내구성, 실제 백업 작업 흐름, 구매 추천 대상과 건너뛰어야…
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
 - [파워스테이션, 256Wh부터 1,000Wh까지 — 캠핑·정전에 맞는 용량과 출력 고르기](/ko/blog/2026-portable-power-stations-buying-guide) — 여름 캠핑·로드트립·장마철 정전용 파워스테이션을 용량 우선으로 비교합니다 — 인산철 수명, 충전 시간, 3년 사이클당 비용까지 따집니다.
 - [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
-## 최종 평가
+## Anker 737 총평: 140W가 필요한 사람만 사는 이유
 
 | 모델 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -202,7 +190,7 @@ Blade H1은 두께, 무게, 가격에서 737을 앞섭니다. 대신 USB-C 최�
 
 - **140W PD 3.1 노트북을 쓰고, 기내 반입 기준(100Wh 이하)을 지키며 140W 단일 포트가 필요합니다:** 16인치 맥북 프로(2021년 이후)나 28V/5A 입력을 받는 노트북이 대상입니다. 86.4Wh·140W·1시간 자체 충전의 조합은 2026년에도 드뭅니다.
 - **와트를 눈으로 확인하며 배터리 건강을 관리하고 싶습니다:** 컬러 디스플레이에서 포트별 출력, 남은 시간, 배터리 사이클·건강 상태를 볼 수 있습니다.
-- **국내 최저가보다 해외 구매를 활용할 수 있습니다:** 2026년 12월 20일 기준 미국 아마존 $109.99(AnkerDirect)가 쿠팡 238,000원보다 확실히 저렴합니다. 환율과 배송·관세를 넣어도 유리한지 계산해 보세요.
+- **국내 판매가보다 해외 구매가 유리합니다:** 2026년 12월 20일 기준 미국 아마존 $109.99(AnkerDirect)가 쿠팡 238,000원보다 확실히 저렴합니다. 환율과 배송·관세를 넣어도 유리한지 계산해 보세요.
 
 ### 이런 분은 패스
 

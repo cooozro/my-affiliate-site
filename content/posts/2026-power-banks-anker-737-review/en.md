@@ -103,7 +103,7 @@ Airline rules went further. From 26 January 2026, Korean Air, Asiana Airlines, J
 
 At 86.4Wh the 737 is under 100Wh, so it can still go in the cabin. But on Korean carriers in 2026 you cannot plug anything into it in flight. Its useful ground is airport lounges, trains, long event days, outages, and foreign carriers whose rules differ. Check your airline before flying; rules vary.
 
-## What the December 2026 prices look like on AliExpress
+### What the December 2026 prices look like on AliExpress
 
 Prices below were read through the AliExpress Affiliate API on 20 December 2026. The 737 itself is listed on AliExpress only by third-party stores in our results: prices ranged from $105.69 to $247.59, with zero or one order and no buyer rating. The cheapest was $105.69 (list $150.99, 30% off) from New Bee 3C Store with one order and no rating yet; check the seller's warranty and return terms before ordering. The two newer Anker models that compete with it in Korea — the A1695 ($119.99 on Anker's US store) and the A110A ($229.99, sold out on Anker's US store at check) — did not come back as power banks in the AliExpress API results, so this guide does not link them. Two 100W+ 20,000mAh alternatives from Baseus's official store and a UGREEN seller did appear and are listed below. Prices and buyer signals change often.
 
@@ -113,7 +113,7 @@ Prices below were read through the AliExpress Affiliate API on 20 December 2026.
 
 <p><a href="https://s.click.aliexpress.com/e/_c4c4d0jF" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Anker 737 Power Bank on AliExpress →</strong></a></p>
 
-### Baseus 100W Power Bank 20,000mAh with built-in cables — $89.99
+#### Baseus 100W Power Bank 20,000mAh with built-in cables — $89.99
 
 ![Baseus 100W Power Bank 20000mAh with dual built-in USB-C cables — official AliExpress listing image from BASEUS Official Store](https://ae-pic-a1.aliexpress-media.com/kf/S8e5f5e52a94d485c9493593dd10f1d95j.jpg)
 
@@ -121,13 +121,9 @@ Prices below were read through the AliExpress Affiliate API on 20 December 2026.
 
 <p><a href="https://s.click.aliexpress.com/e/_c4VcqNov" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Baseus 100W 20,000mAh Power Bank on AliExpress →</strong></a></p>
 
-### UGREEN 145W Power Bank 20,000mAh with built-in cable — $67.19
-
-![UGREEN 145W Power Bank 20000mAh with built-in cable — official AliExpress listing image from Outlet Brand Store](https://ae-pic-a1.aliexpress-media.com/kf/Se4f8488e3b4847e4bcdb70efe1362945C.jpg)
+#### UGREEN 145W Power Bank 20,000mAh with built-in cable — $67.19
 
 **UGREEN Power Bank 20000mAh Large Capacity 145W Fast Charging Built-in Cable 3C Certified Mini Portable External Battery Charger** — Outlet Brand Store · $67.19 (list $103.37, −35%) · 100.0% buyer rating · 51 orders · checked 20 December 2026. It is the cheapest 100W-plus option here and the listing shows a built-in cable and a 72Wh marking on the product image. Treat the 145W figure as the listing's claim for the combined or peak output until you read its port-sharing table.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Jt41QV" target="_blank" rel="sponsored nofollow noopener"><strong>Check the UGREEN 145W 20,000mAh Power Bank on AliExpress →</strong></a></p>
 
 ## How it compares to one rival: Baseus Blade 100W
 
@@ -178,14 +174,14 @@ Check the cable and the device first. A 3A USB-C cable caps output at 60W; to go
 
 Pass-through works only over USB-C, and the USB-A port does not output while the 737 is being recharged. Pass-through output tops out around 90W, and it is not a UPS — it will not hand over power without interruption during an outage. Leaving the display always on draws 0.36W and uses about 15% of the battery over 24 hours, according to Anker's FAQ. Turn the screen off when it is not needed, and if you store the pack for a long time, keep it around half charged.
 
-## Related guides
+### Charging and storage guides to read next
 
 - [Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups](/en/blog/2026-portable-ssd-samsung-t9-review) — Hands-on look at the Samsung T9 Portable SSD: USB 3.2 Gen 2x2 speeds, TBW endurance, real…
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — Five budget power banks compared by capacity, USB-C PD, weight, certifications, and retur…
 - [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — Capacity-first picks for summer camping, road trips, and outages — LiFePO4 cycle life, re…
 - [Student laptops: CPU, RAM, screen brightness, and battery — what to check first](/en/blog/2026-laptops-buying-guide) — Five budget student laptops on CPU tier, RAM upgrades, display nits, and battery for summ…
 - [USB-C hubs: pass-through watts and port mix before the port count](/en/blog/2026-usb-c-hubs-buying-guide) — Five USB-C hubs for laptop travel and summer WFH: PD pass-through watts, 4K HDMI, port mi…
-## Final Verdict
+## Anker 737 bottom line for December 2026
 
 | Model | Buy if | Skip if |
 | --- | --- | --- |

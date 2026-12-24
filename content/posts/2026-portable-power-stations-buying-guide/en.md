@@ -95,17 +95,13 @@ The listing reads **EcoFlow, all-in-one LiFePO4 power bank, River 2, 256Wh, camp
 
 ### 2. Jackery 300Plus portable camping battery — ₩379,000
 
-![Jackery 300Plus portable power station (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/hoGG69W7oFLwrA9XhkDTnaaoaMpaqNc9hYWqZMXi1URM7bz9iFJzjsghyuBCRWiyOe-GMX7hXX2TwwfcSfkyFKto5ankXYx00kaLlOPv8T0X06ZcvFXh9e5IrUqk3pQLNYJr9ejDrkyT041EqTq2o4cWkIUBTZjEzx1-UD_ovVtmvFXQ2f5u9170g4NB1rehMwWLBo1Upls7gKX8C-fWXMg_Tv6a_i7zZymQyiBy3K4aPvEEKyRkXdXDyDQhgiMr1WWNwOUaHVbS05iK1hQYf3VlCAXEdBK6CAMj_WwGv6XxfQkBcP8WVGRlaYZaPTzJrhu00lq7r6AadxU1kPKOxzzTb13EzWKoV5wf0V35fWZB-hWWZu0IgoFpF9AxlV5NYfZ3EOai6eVvwmhWqLIy9KdrIYlJwrNpIkj6MTs8o_vyNRaoQtqICxX6PTK_P7zwxJ68Rbm5aa60Yq1cR8m_vcYKGrqSYAlO5OSzyfBnh4Lj0aoy0tXLpfaVqNB3RKuIIRzOunEQk8vAlanMuX0p-hvzGx2VtXvJC1KZ4OWeGdlhygs=)
+The listing reads **Jackery, 300Plus, portable camping battery, pocket fan included**. The checked price was ₩379,000 and shipping terms are shown on the listing (no Rocket Delivery badge). It is a compact portable model from Jackery.
 
-The listing reads **Jackery, 300Plus, portable camping battery, pocket fan included**. The checked price was ₩379,000 with free shipping (no Rocket Delivery badge). It is a compact portable model from Jackery.
-
-**Strengths:** A Jackery 300Plus at ₩379,000 with free shipping and a bundled pocket fan.
+**Strengths:** A Jackery 300Plus at ₩379,000 (shipping terms on the listing) and a bundled pocket fan.
 
 **Limits:** Wh, output in W, battery chemistry and weight are not in the title, so the product page spec table is essential.
 
 **Best for:** A buyer prioritising brand and portability in a compact station.
-
-<p><a href="https://link.coupang.com/a/jDxpDaiz2O" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Jackery 300Plus on Coupang →</strong></a></p>
 
 ### 3. BLUETTI Elite30V2 220V portable power bank 600W 288Wh — ₩429,000
 
@@ -123,39 +119,29 @@ The listing reads **BLUETTI, Elite30V2, 220V, portable power bank, 600W, 288Wh**
 
 ### 4. EcoFlow all-in-one LiFePO4 power bank River 2 Pro 768Wh — ₩748,000
 
-![EcoFlow River 2 Pro 768Wh (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/vZULCA0-kMT6wwQ9vYBcudYaRz3I8wA2nE4aCTS3sT-LZoM4uZUXZVfd9ylDpIG8Fdg-7BEQR2FDXyWBqBOv-oreyj_wUTgZmLZBEHk7WPL16iI3OePmIPBdIj6-UCBz5eY7AWIJKhwyVgi8HKjPg9HVfFUtr9nd_hryLDbsJHPn5ucsINqs25HnABIzgvpmWbcL7xAk9pzvHvHKT1VCkjohdGlR89g1AkaNawS9Ys8mYBmZMg3w6QtjVTMM0ssRmHlTSf7yVMkPGtXdCQ-YKFo4sMtyTmi1n5jiYLnqriVg_zEt68WHKJe7Ws3rTVlBcrKgtgKcWtbGhM69ye21xgbW-bQq6MJe4_sSr29vzhs_2OzW9G1EDLnHP-QApcHLc_HP1FmwjpV2usTtpI7_YNjlWXgx_hlNAObZAif5I9NmYt-zEgBXPhzQ0j4TcptS_LwT6fKBczVSUUXSV7qL3F1Bkb3fS_QkdxKvJOy2FzplkVzvkA8B8gUrvNNsSFInPvqizhmt12pppojzmkpnz5T13XbX9MTBO-b7egFG1eE=)
+The listing reads **EcoFlow, all-in-one LiFePO4 power bank, River 2 Pro, camping, 220V battery, 768Wh**. The checked price was ₩748,000 and shipping terms are shown on the listing (no Rocket Delivery badge). It is the larger River 2 model with a 768Wh LiFePO4 battery.
 
-The listing reads **EcoFlow, all-in-one LiFePO4 power bank, River 2 Pro, camping, 220V battery, 768Wh**. The checked price was ₩748,000 with free shipping (no Rocket Delivery badge). It is the larger River 2 model with a 768Wh LiFePO4 battery.
-
-**Strengths:** A 768Wh LiFePO4 station at ₩748,000 with free shipping, enough headroom for two to three people and one appliance for a day.
+**Strengths:** A 768Wh LiFePO4 station at ₩748,000 (shipping terms on the listing), enough headroom for two to three people and one appliance for a day.
 
 **Limits:** It costs more than twice the late-₩300,000 River 2 (256Wh), and output in W, weight and charge time need checking on the product page.
 
 **Best for:** Running a laptop, lights, a fan and a small appliance overnight with 768Wh.
 
-<p><a href="https://link.coupang.com/a/jDxpDfcUVg" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the EcoFlow River 2 Pro on Coupang →</strong></a></p>
-
 ### 5. Jackery 1000v2 LiFePO4 all-in-one power bank — ₩949,000
 
-![Jackery 1000v2 LiFePO4 power bank (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/0QZWOqipMSyc7ooP0Y8sP2xVzks3pQuB8DS-QPugp2RVb3vfmaMEpo7a-m2KxAjL23qh8VRCf9REUKTRjpRTx4aSTm_1lod9JtlzW_gP43mfwDlU9ICdx_LLOUx1gAxLdWiuU1ugXUIKU-lI15cs2nudMFu3nuqFK_nMgC0XEHytHpByfgyvC3h_J8SmJt7h3V3uaV5gadDEm0EWQyCsyN7ESynH02CgaIRKYiXIOd4pRmA2imdOTadBShztqbLcEp5S3rMGGmxNh7EZEMvT-sx4Kt63OuavfSNYzs2jRWcDEClZtdnbmG_hE8WK1pzmlblTWsfSkKxQ_7EBFYxi7DaVZAAxDIAtKGQQaKpQ-soE3xyeXsX85_uDXjTRTaMTu6zzh43A0CKL2oCajeeuqKQmtNR4B-UvXPFY2TcrWqeeEjxJv1TYbb5AWiZSf8UJ85f9psUKcoCznd4oVUfSmF1qC8-od0Aq-9MPRurvedOWmD0uC5GfEUaqJvrIu3z8Jt6UGAaxCB_wGZeM7ESDur6CNf4d9gmwkaOFtGQDQ4Ffc8s=)
+The listing reads **Jackery, 1000v2, LiFePO4, all-in-one power bank, camping, road trip, fishing, pocket fan included**. The checked price was ₩949,000 and shipping terms are shown on the listing (no Rocket Delivery badge). It is the large-capacity model in Jackery's LiFePO4 line.
 
-The listing reads **Jackery, 1000v2, LiFePO4, all-in-one power bank, camping, road trip, fishing, pocket fan included**. The checked price was ₩949,000 with free shipping (no Rocket Delivery badge). It is the large-capacity model in Jackery's LiFePO4 line.
-
-**Strengths:** A Jackery LiFePO4 1000v2 at ₩949,000 with free shipping, giving room for families of three or more and longer outages.
+**Strengths:** A Jackery LiFePO4 1000v2 at ₩949,000 (shipping terms on the listing), giving room for families of three or more and longer outages.
 
 **Limits:** It is the most expensive here, and Wh, output in W and weight are not in the title and must be checked on the product page.
 
 **Best for:** Family camping or preparing for long blackouts with large capacity.
-
-<p><a href="https://link.coupang.com/a/jDxpDlauEC" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Jackery 1000v2 on Coupang →</strong></a></p>
 
 ## Four power stations to consider on AliExpress (checked 20 December 2026)
 
 AliExpress has no Korean visit installation or local warranty, but it has **192–716.8Wh stations at low dollar prices**. The four below are priced in US dollars; confirm 220V, plug, certification and real continuous output on the product page before ordering.
 
 ### 1. 400W 220V portable solar generator 192Wh — $77.66
-
-![400W 192Wh portable solar generator (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S0dffd2ab237949f095431cc74e2455efx.jpg)
 
 The listing title reads **400W 220V Portable Solar Generator 192Wh, Emergency Outage Backup, Camping & Road, Solar/Wall/Car Charge**. It showed 23 recent orders at $77.66 (discount 1%). It is a compact station stating 192Wh, 400W and solar, wall and car charging.
 
@@ -165,11 +151,7 @@ The listing title reads **400W 220V Portable Solar Generator 192Wh, Emergency Ou
 
 **Best for:** Trying a lowest-cost station for phones, lights and a small fan.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3ssxtRR" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 400W 192Wh station on AliExpress →</strong></a></p>
-
 ### 2. 400W 220V portable charging station 192Wh — $85.56
-
-![400W 192Wh portable charging station (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sb7ab15712a024cd5999f535b852e06623.jpg)
 
 The listing title reads **400W Portable Charging Station 220V 192Wh, Outdoor Power Supply, Supports Solar Charging, Suitable for Household Energy**. It showed 21 recent orders, with a listed original price of $161.43 discounted 47% to $85.56. It states 192Wh, 400W and solar charging support.
 
@@ -179,11 +161,7 @@ The listing title reads **400W Portable Charging Station 220V 192Wh, Outdoor Pow
 
 **Best for:** Adding a cheap 192Wh backup power unit.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3tWAjkD" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 400W 192Wh charging station on AliExpress →</strong></a></p>
-
 ### 3. Portable LiFePO4 power station (300W, peak 1680W) — $134.26
-
-![Portable LiFePO4 power station (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sca8220ea9c0847c3b47730f6807d4650U.jpg)
 
 The listing title reads **Portable Power Station, LiFePO4 Battery, 300W, Peak 1680W, AC Output, for Outdoor Camping Travel Home Emergency**. It showed 234 recent orders, with a listed original price of $362.85 discounted 63% to $134.26. It states a LiFePO4 battery and 300W (peak 1680W) AC output.
 
@@ -193,11 +171,7 @@ The listing title reads **Portable Power Station, LiFePO4 Battery, 300W, Peak 16
 
 **Best for:** Finding a mid-low-priced station that states LiFePO4.
 
-<p><a href="https://s.click.aliexpress.com/e/_c34W9tjr" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the LiFePO4 300W station on AliExpress →</strong></a></p>
-
 ### 4. 800W/600W 220V power station 716.8Wh — $136.28
-
-![800W/600W 716.8Wh power station (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Scda0b31b0d774186b37c6a728602f2e38.jpg)
 
 The listing title reads **New 800W 600W Portable Power Station 220V 716.8Wh, Solar Generator, Backup Power Bank for Outdoor Camping Home Emergency RV Travel**. It showed 41 recent orders, with a listed original price of $272.57 discounted 50% to $136.28. It states 716.8Wh with 800W/600W output.
 
@@ -206,8 +180,6 @@ The listing title reads **New 800W 600W Portable Power Station 220V 716.8Wh, Sol
 **Limits:** Overseas support, plug, certification, battery chemistry and real continuous output need checking on the product page, and it may be heavy.
 
 **Best for:** Getting 700Wh-class capacity on a tight budget.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3T4sq2v" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 716.8Wh power station on AliExpress →</strong></a></p>
 
 ## Frequently asked questions
 
@@ -231,14 +203,14 @@ It can, but a fridge draws high power at startup and uses hundreds of Wh easily.
 
 Check 220V, plug shape, KC certification or equivalent, and grounding on the product page. Large battery products also involve shipping and warranty rules; accept that local service will be difficult if something goes wrong.
 
-## Related guides
+## Blackout and camping power guides to read next
 
 - [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — choosing carry-on power banks by Wh and PD.
 - [Camping, Shower, Picnic: Pick a Bluetooth Speaker by IP Rating and Watts](/en/blog/2026-summer-bluetooth-speakers-guide) — speakers to pair with camping power.
 - [Anker 737 Power Bank (PowerCore 24K) Review: Is 140W Still Worth the Carry Weight?](/en/blog/2026-power-banks-anker-737-review) — a single large power-bank review.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — summer outage and heat supplies.
 - [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — ordering power, light and charging for an outage.
-## Key takeaways
+## Five power station takeaways
 
 1. **Calculate the Wh you need.** Lights, charging and a laptop point to 256–288Wh; adding small appliances points to 768Wh or more.
 2. **W is continuous output.** At 600W (Bluetti Elite30V2), high-draw kettles and induction hobs are limited.
@@ -246,7 +218,7 @@ Check 220V, plug shape, KC certification or equivalent, and grounding on the pro
 4. **Confirm Wh and W on the product page when the title omits them.** The Jackery 300Plus and 1000v2 do not state Wh in the title.
 5. **AliExpress is a cheap alternative, but check voltage, certification and support.** The 716.8Wh model is a low-cost large-capacity option.
 
-## Final Verdict
+## Power station bottom line by capacity and use
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

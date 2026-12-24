@@ -78,11 +78,11 @@ TBW가 중요한 경우는 영상 편집 스크래치 디스크처럼 매일 대
 
 ![샌디스크 E31 V3 포터블 외장 SSD (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/KICv9_EuOwOskws2KDDoZKp8KY5HJ4dLCgbfUf3lxqtBY9Hg_9G4F0PPFltAnjPZIA70bkHnzx-097njgLIySNS-ulmqck4jnFDPOHCBTXnc0sFZz9gNm1KmOqTpoVAiY2gMuFCOtHowSW-NFZ82fgvsjaxTB5FM1U1EWDM3gucZamMRC91dtBOTULwQs2ntfX5qS7V9Sb9JzoYu86r0EmAZ31_6OhFiwgWHoDsU1Yl_Bgf7a_Vac0G8WOME3SfoMepRKjzhcT36-ShTK9WEuVbpltbi1IooEsAUnEZiSadNMVy_92TFY_EvsXnWpJWHCbAHWJn6qNNxVDY0FKo2RRRlhuXQskRyaNiC4fyHDebqWMgj7M1HLjAzGMeYNdO22axMCXW_82k7uJ-fuF7Uh2C5meRscRvThziImOVQnTBtwZYUuIdXPxudp7nVWKdHo1Ls0eqYWi4CWbPKTK5OVZst2MMPt11e1qaOhfKVmhIe9BSSCPxt9d6uEyeJw9g94w_lNxFYesZfOa3FyQUC7RkGQwTbUE2n8HJ8pjB7lIPzWg_7)
 
-판매 제목에 샌디스크 코리아 공식 포터블 외장 SSD E31 V3, USB 3.2 Gen 2, 보관 파우치·휴대용 클립 특별구성이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 149,200원이고 무료배송 표시가 있습니다. USB 3.2 Gen 2(10Gbps) 표기의 입문~중급 모델로, 이 글의 쿠팡 5종 중 가장 저렴합니다.
+판매 제목에 샌디스크 코리아 공식 포터블 외장 SSD E31 V3, USB 3.2 Gen 2, 보관 파우치·휴대용 클립 특별구성이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 149,200원으로 조회됐고 배송 조건은 판매 페이지에서 확인할 수 있습니다. USB 3.2 Gen 2(10Gbps) 표기의 입문~중급 모델로, 이 글의 쿠팡 5종 중 가장 저렴합니다.
 
 판매 제목에는 저장용량(1TB·2TB 등)과 TBW·보증 연수가 적혀 있지 않으므로, 주문 전 판매 페이지에서 용량 옵션과 보증 조건을 확인해야 합니다. 10Gbps 등급은 10Gbps 케이블과 10Gbps USB-C 포트에서 성능이 나옵니다. 파우치·클립이 포함된 특별구성으로 휴대와 보관이 편합니다.
 
-**장점:** 149,200원에 USB 3.2 Gen 2 표기와 파우치·클립 구성을 무료배송으로 받습니다.
+**장점:** 149,200원에 USB 3.2 Gen 2 표기와 파우치·클립 구성을 갖춘 구성입니다.
 
 **한계:** 저장용량·TBW·보증 연수가 제목에 없어 판매 페이지 확인이 필요합니다.
 
@@ -91,8 +91,6 @@ TBW가 중요한 경우는 영상 편집 스크래치 디스크처럼 매일 대
 <p><a href="https://link.coupang.com/a/jDutp2knW8" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샌디스크 E31 V3 현재 가격 보기 →</strong></a></p>
 
 ### 2. 샌디스크 익스트림 포터블 외장 SSD e61 — 302,480원
-
-![샌디스크 익스트림 포터블 외장 SSD e61 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/TnErTZdIN5rEHibTTj_62iNdYC-2mBi670gPVQ7TcleSAOy3sWYxIGHGva-vWKPJJM4G4sZTV9RLXJl-wsmi9AudslsjuFFGkGClhSbTCXO1BoYxbswl1ASTsHl5CAqR26MNmsW7Sg_p-lC2QV4BxyCulrEvgxw1YxWqTUc1M-3Yd-o3z9t2jQnUc-GTX3gkSGwGF1zkm5TeTLb87_FE2MRpyTSLR2NLm_x1IVDgidyBPezYvSzvUoKwskqmpuxbW2IiuwJl0PjPmj941IC5DT6Mnuu2b2fcKMgroWVqApNO50M-HVPruuDnUzxEM1FUvQAZlQCmsDRDGJotZcNS5KeQlzpmQKUkLyIeMdf-BOQi0YAMwxgrR2adQp_spensSTfYkXNwdvf1UonIjQybvJq2Oab7JORqkygXltPVxeqL73rovFATOIL9qDFNmb5SDCxJo97LQKFyA0fSPGMWhk4_xt-mALZu8I3U2Rx4lS1OrTI_-cbEoIw0hkvUa492KhEzATgUSj8c3CPwxeRIfGWW6ygqoGaPUpUZbBaIHGgdoDKb)
 
 판매 제목에 샌디스크 익스트림 포터블 외장 SSD e61이라고 적힌 모델입니다. 조회 가격은 302,480원이고 로켓배송 표시가 있습니다. 샌디스크의 익스트림 라인에 속하는 휴대용 SSD입니다.
 
@@ -104,11 +102,7 @@ TBW가 중요한 경우는 영상 편집 스크래치 디스크처럼 매일 대
 
 **추천 시나리오:** 출발 직전에 로켓배송으로 신뢰할 브랜드 SSD를 받아야 하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDutp6rpKu" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 샌디스크 익스트림 e61 현재 가격 보기 →</strong></a></p>
-
 ### 3. MOVESPEED SP20 2100MB/s USB 3.2 Gen2 외장 SSD — 339,000원
-
-![MOVESPEED SP20 2100MB/s USB 3.2 Gen2 외장 SSD (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Gwf5C8IF9IFc4CuFG5hJUZBsruisqzQdYAw8N4otSCHplGmFwdCS2i13f4qRNWSJayrULzQD8eqKQOO2zRMT2Kt_8X51bqepkGJzCIRc8TiS_wWa3kiu20IDyAHTFdrlLgeKBQ5uP6ZopzJQov9dl-ZbUvqldPtAVRK7L1b9oFM6jD5I9TvP18cPUDibrluuNfkmWMaSVoDveQSKmbWGu34HHRqE5Uk1Ma-_3H4U5fu0wU0xsLebsTSKKk1Km209mTgIpqv5ACU6tk9ZQDuwiW8z4UBbC9JTu-VPcgtfJeVbBNDGAsm2kQWSPOj8qjG0yxzff8iW7VpU2gixb8PZqsCFH0f3qOMkHIDVdahYBvpS4NdnGaql-plMkc_iuhiFf3iaV0JsevjgAU63dlnLDoMEyJV7gjEbNV3-P_EraJIP-d5xq-UyM4-fYAqZ1pJiS8TSuwkQJzojJNDmaPhaKl_5E3-RSXjHyvsQ8wwWksKiGQITefdy8PlEcTkOnRUD0aOJiVACI89S7oQJnRFhCwGCEcKEmXc=)
 
 판매 제목에 MOVESPEED SP20, 2100MB/s, 초고속 USB 3.2 Gen2 외장 SSD, 스마트폰·노트북·PC 호환, 은색이라고 적힌 모델입니다. 조회 가격은 339,000원이고 로켓배송 표시가 있습니다. 판매 제목에 1TB 용량과 2100MB/s 속도를 표기한 모델입니다.
 
@@ -119,8 +113,6 @@ TBW가 중요한 경우는 영상 편집 스크래치 디스크처럼 매일 대
 **한계:** 2100MB/s 표기의 기준 인터페이스(Gen 2x2 등)와 내 PC 포트 지원을 확인해야 합니다.
 
 **추천 시나리오:** 20Gbps급 포트가 있는 PC에서 밝혀진 스펙을 확인하고 빠른 이동을 원하는 경우.
-
-<p><a href="https://link.coupang.com/a/jDutqdGk9I" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 MOVESPEED SP20 현재 가격 보기 →</strong></a></p>
 
 ### 4. 삼성전자 포터블 외장 SSD T9 USB 3.2 Gen 2x2 1TB 정품 — 390,000원
 
@@ -140,8 +132,6 @@ TBW가 중요한 경우는 영상 편집 스크래치 디스크처럼 매일 대
 
 ### 5. 삼성전자 외장 SSD P9 USB4 Gen 3x2 1TB MU-PJ1T0G/WW — 460,000원
 
-![삼성전자 외장 SSD P9 USB4 Gen 3x2 1TB (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/wEWYi01PfTFQKtJXwGHMrmfOr8gLSlIrg4bH74zq0ruK-g59OGk34aIAz1rs-XTxvf1gfUQufEmFz3VuiFC9t0MEpXiPvIyPpmV2ndMo3BxkeYxReQ7R0bi4ZNc0Ttz4mUOpgtuO1DUJbyZAOHYWsol7CydWgkdjSx6RHvka-aplGh47VGAbHf3peNX4o9YJPqTvl241av5ROtpO4C-E8-_AE8FR9yLN0Ck3eVWDDCcdipcK7KlDqtynU5pz1ypFx6SjPyRLLh3v6DJd41SizSHKVwtOjQaM1oCHAGDmdD60tNeImTLqi7goxQtAjxZU1-6--J5K4IGDtS24vEbxKf6WCCZ5FlpRlqFZ9_8wsmsI-c-k9xv4IZwe2W2EsMn8e3jgxsvD0zOm4Jx85VF8AzrgoE6fmmzjhpFDIl3byWVPDixKRGjGmlJVETI7lNMLae3yLb-RQFxNASD_Nl2_apnPEgo8SzCJ89r7QZq3Xsh2-HZIqBlPGKSKtWt3ATpEhEMjAlFYagf4o27uV6YnI1Z4zbi0mA0=)
-
 판매 제목에 삼성전자 외장 SSD P9, USB4 Gen 3x2, 1TB, 모델명 MU-PJ1T0G/WW라고 적힌 모델입니다. 조회 가격은 460,000원입니다. 이 글의 쿠팡 5종 중 유일하게 USB4(40Gbps)를 표기한 모델입니다.
 
 USB4 Gen 3x2(40Gbps)는 이론 약 5,000MB/s급으로, 이 글의 SSD 중 가장 높은 등급입니다. 다만 40Gbps 성능을 쓰려면 PC에 USB4·썬더볼트 호환 포트가 있어야 하고, 40Gbps를 지원하는 케이블이 필요합니다. 일반 USB 3.2 포트에 꽂으면 하위 등급으로 동작하므로, 내 PC의 포트를 먼저 확인하세요.
@@ -152,13 +142,9 @@ USB4 Gen 3x2(40Gbps)는 이론 약 5,000MB/s급으로, 이 글의 SSD 중 가장
 
 **추천 시나리오:** 영상 편집 등 대용량 파일을 40Gbps급으로 빠르게 옮기는 경우.
 
-<p><a href="https://link.coupang.com/a/jDutqonWqO" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 P9 1TB 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 SSD·인클로저·케이블 4종 (2026년 12월 20일 조회)
 
 ### 1. ORICO 1TB External SSD (최대 1050MB/s, USB C&A 2-in-1 케이블) — $72.64
-
-![ORICO 1TB 외장 SSD (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb0d68a1f090c42f19fb851bb65e15b0dO.png)
 
 판매 제목에 ORICO 1TB 외장 SSD, 최대 1050MB/s·550MB/s, 행잉 홀 디자인, USB C&A 2-in-1 케이블이라고 적힌 리스팅입니다. 최근 주문 수 400건, 표시 정가 $151.34에서 52% 할인된 $72.64로 조회됐습니다. 1TB 용량에 1050MB/s를 표기한 가성비 모델입니다.
 
@@ -170,11 +156,7 @@ USB4 Gen 3x2(40Gbps)는 이론 약 5,000MB/s급으로, 이 글의 SSD 중 가장
 
 **추천 시나리오:** 1TB 10Gbps SSD를 알리 가격으로 구하고, 내 포트 조건을 확인할 수 있는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4FKUPop" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 1TB SSD 현재 가격 보기 →</strong></a></p>
-
 ### 2. ORICO M.2 NVMe SSD 인클로저 (10Gbps, 최대 8TB) — $11.97
-
-![ORICO M.2 NVMe SSD 인클로저 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sdecba2df6ac044d5bb4fb86f824cd119F.jpg)
 
 판매 제목에 ORICO M.2 NVMe SSD 인클로저, USB 3.1 Gen 2(10Gbps), PCIe 외장 어댑터, 2230·2242·2260·2280 M.2 SSD용, 최대 8TB 지원이라고 적힌 리스팅입니다. 최근 주문 수 1,747건, 표시 정가 $23.94에서 49% 할인된 $11.97로 조회됐습니다.
 
@@ -186,11 +168,7 @@ USB4 Gen 3x2(40Gbps)는 이론 약 5,000MB/s급으로, 이 글의 SSD 중 가장
 
 **추천 시나리오:** 남는 M.2 NVMe SSD를 10Gbps 외장 SSD로 활용하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2zhgyJL" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ORICO 인클로저 현재 가격 보기 →</strong></a></p>
-
 ### 3. Hagibis 2230 M.2 NVMe SSD 인클로저 (USB 3.2 Gen 2, 10Gbps) — $17.10
-
-![Hagibis 2230 M.2 NVMe SSD 인클로저 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S336d528b95e44679872b29d4f86a33efz.jpg)
 
 판매 제목에 Hagibis 2230 M.2 NVMe SSD 인클로저, USB 3.2 Gen 2 to PCI-E, 2242 외장 SSD, 아이폰 17 프로·노트북용이라고 적힌 리스팅입니다. 최근 주문 수 2,170건, 표시 정가 $34.20에서 50% 할인된 $17.10으로 조회됐습니다. 작은 2230·2242 길이 M.2 NVMe SSD를 넣는 슬림 인클로저입니다.
 
@@ -202,11 +180,7 @@ USB4 Gen 3x2(40Gbps)는 이론 약 5,000MB/s급으로, 이 글의 SSD 중 가장
 
 **추천 시나리오:** 2230 M.2 NVMe SSD를 작은 외장 SSD로 활용하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c36TQmDX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Hagibis 인클로저 현재 가격 보기 →</strong></a></p>
-
 ### 4. UGREEN USB4 USB-C to USB-C 케이블 (40Gbps, 240W) — $8.27
-
-![UGREEN USB4 USB-C 케이블 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sec4c2862ebcb498bbcadc28dc982edc34.jpg)
 
 판매 제목에 UGREEN USB4 USB C to USB C 케이블, 40Gbps, 8K, 240W PD3.1, 데이터·영상 케이블, 맥북·아이폰·아이패드·모니터·독용이라고 적힌 리스팅입니다. 최근 주문 수 3,988건, 표시 정가 $10.10에서 18% 할인된 $8.27로 조회됐습니다. 40Gbps 데이터 전송을 표기한 USB4 케이블입니다.
 
@@ -217,8 +191,6 @@ SSD가 빠르기만 하고 케이블이 5Gbps·10Gbps급이면 속도는 케이�
 **한계:** SSD·포트가 40Gbps를 지원할 때만 이점이 있고, 10Gbps SSD에는 과합니다.
 
 **추천 시나리오:** USB4·40Gbps SSD의 예비·교체 케이블이 필요한 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4Lw0LK5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN USB4 케이블 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -246,14 +218,14 @@ TBW는 보증 기간 동안 견디도록 표기한 총 기록량입니다. 일�
 
 차가운 실외에서 꺼낸 SSD는 바로 연결하기보다 실내에서 잠시 두었다가 쓰는 것이 안전합니다. 떨어뜨리거나 밟히지 않게 가방 안쪽 방수 주머니에 보관하고, 케이블은 예비로 한 개 더 챙기세요. 백업은 SD카드·SSD·클라우드처럼 두 곳 이상에 나누어 두는 것이 좋습니다.
 
-## 관련 가이드
+### SSD·노트북과 함께 보면 좋은 점검 글
 
 - [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 이 글에 나온 삼성 T9을 단독으로 리뷰한 글입니다.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 노트북과 SSD를 연결할 허브 선택 기준입니다.
 - [대학생 예산 노트북, 중고·신품 5종과 알리 4종을 CPU·RAM·화면으로 비교](/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery) — SSD를 쓸 노트북의 포트·저장공간 기준입니다.
 - [액션캠 고르기: 방수 깊이·손떨림 보정·마운트 호환이 4K 해상도보다 먼저다](/ko/blog/2026-action-cameras-buying-guide) — 4K 촬영분을 옮길 카메라 선택 기준입니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 촬영 장비와 함께 챙기는 보조배터리 기준입니다.
-## 핵심 정리
+## 휴대용 SSD 선택 요약: 속도·내구·백업
 
 1. **속도는 포트·케이블·SSD가 모두 맞아야 나온다.** 10Gbps SSD에는 10Gbps 포트와 케이블, 40Gbps SSD에는 USB4·썬더볼트 포트와 40Gbps 케이블이 필요합니다.
 2. **USB 등급을 먼저 정한다.** 사진·4K 백업은 10Gbps(USB 3.2 Gen 2)로 충분하고, 20Gbps·40Gbps는 편집실 간 대용량 이동에 맞습니다.
@@ -261,7 +233,7 @@ TBW는 보증 기간 동안 견디도록 표기한 총 기록량입니다. 일�
 4. **인클로저는 별도 SSD가 필요하다.** 남는 M.2 NVMe SSD의 길이(2230·2242·2280)와 프로토콜을 확인해야 합니다.
 5. **백업은 3-2-1로 나눈다.** SD카드·SSD·클라우드(또는 외장하드)처럼 서로 다른 매체·장소에 사본을 두고, 케이블 예비를 챙깁니다.
 
-## 최종 평가
+## 휴대용 SSD 총평: 포트 등급부터 정하는 순서
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

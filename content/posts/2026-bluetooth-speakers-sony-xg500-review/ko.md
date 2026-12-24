@@ -84,7 +84,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 ![Sony SRS-XG500 휴대용 스피커 후면·상단 포트 구성 (공식 제품 이미지)](/images/posts/2026-bluetooth-speakers-sony-xg500-review/sony-xg500-press-body-2.webp)
 
-## 이런 분께 추천 / 이런 분은 패스
+## SRS-XG500을 사야 하는 사람과 건너뛰어야 하는 사람
 
 **이런 분께 추천:**
 - 야외 파티·캠핑에서 **30시간 배터리와 IP66 방수**를 갖춘 대형 스피커가 이미 있거나 구할 수 있는 분.
@@ -114,8 +114,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 ### 2. 소니 무선 스피커 SRS-XE300 (IP67, 24시간) — 175,890원
 
-![소니 SRS-XE300 무선 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/1xutWUSZDQjP6ui110PdcLnRSD87VUsNCN4ehf458W5jynDtn0JJSI0oDPWhD7na_UxrmaHDYSHbiYmCx5JVOvN8iVsUXlo6Xp7bO-jmiXOSzVZ80LaZW3o8nU5k3kf7ilt4z70EAFQpPyyrqSTQce6Vo9tp9YwWBOME19dwvL4wXr95uuKsothjCipsrYZ7ehy9bbKNt-O_gg7Aj7dBDZLkrzTJ9Oo7iM2InSsOnSYeR4aQ_mrrjfRQJWWOjTWYPe-bNdyaMPe1wY09qxNlzocPf-YRPk4MmwaDYF5jCjlVO559uLJst86SVFPuKiFxkBPLVI0nqEfykVXwVUhHWhgkkSqZ5qD7D_AI7X5DkgWmwpYrX8OiVzVN3Zf1X8BnKB-tSrYWKYhmV4IYj2oOiYNPLRgaKjzoGyMwBJ0PzQBb-EBqWeNO-isa3jENzjzBIvEAzLyW6W3zKjtoIEaHQb4Zxd8CYyuSzUEXOOiE-vCbsQa-XKGvD0AXwWbafH-3-Whxj4RvstsVnS2TCU4OoFGmho6I8IbBQnwbRTPu7MuQTWA=)
-
 판매 제목에 **소니 무선 스피커 SRS-XE300, 방수 IP67, 넓은 청취 에리어, 핸즈프리 통화, 롱 24시간, 블랙**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 175,890원입니다.
 
 **장점:** 소니 브랜드에 IP67 방수와 24시간 재생, 핸즈프리 통화를 표기해 XG500보다 가볍고 저렴한 소니 휴대용 스피커입니다.
@@ -124,11 +122,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 **추천 시나리오:** 소니 스피커를 더 가벼운 휴대용으로 사려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzarE6kVg" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 소니 SRS-XE300 현재 가격 보기 →</strong></a></p>
-
 ### 3. 소니 얼트 필드 3 블루투스 스피커 SRS-ULT30 — 189,000원
-
-![소니 SRS-ULT30 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/nySmpqvZRaExnGEEn4StNYBmdCO7wpLnrpzdjwKAhaSVP9hWD5ZnwCK8tsWx0nd7gwyQ1ESIPoqIuc7Bpz29uVF_rgzGR5HQp4FV3PDhIzJfM6PQylivQVmBY5TDAScR5C3Pq98sN9Y7c5T7_bm6RqBegb8haws8ETlVfxO4XZhkIjDlX7ZyW8-lIzuRou5uv5yxY2II_raUUeKHDzhqB_sd-Ufl7TXORj9NoRoZ6eY2acvTNFOgc2zsht35mQaPxoyXK-RTK8q9gDd0kWp6C2EsO2RZjAN5GPypwjgZrsi9wQIa3H7N7PMR0DAenerQxbCz2k1YZLxNutZyz4fMPhrC72RrxRHqTxDckSVixAGS-wsinAUGiI_9vd2p-t2xDzJfhAUihEnTdjWnUp5ZoxBAeyWBmwHyOThqBMZxaoY-iwny3KWb-6F7gdHFUwva_hEq_-GFMjON8zp59jmIJmthVFJWhgJKNwJawEVWLb7tvnvMLlnM7w3Jh7dFmknida_oOWY2uUQhqGN075M9O3nxZPaF)
 
 판매 제목에 **소니, 얼트 필드 3, 블루투스 스피커, SRS-ULT30**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 189,000원이고 로켓배송 표시가 있습니다.
 
@@ -138,11 +132,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 **추천 시나리오:** 소니 브랜드의 최신 라인을 로켓배송으로 받고 싶은 경우.
 
-<p><a href="https://link.coupang.com/a/jDzarMzKAS" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 소니 SRS-ULT30 현재 가격 보기 →</strong></a></p>
-
 ### 4. 보스 사운드링크 플렉스 2 블루투스 스피커, 샌드스톤 — 179,000원
-
-![보스 사운드링크 플렉스 2 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/e-4TiYZDWBiY-M9ue22TDqAfw3v3Z_lLuQuzWqbmKwAPbJSAGRvWJpbW73Hme6awPhzD5FdFpfqufUALxqhWdZv0Z5kQQ_WLGnzA-cWiRGZaR6KYTnPglBw81B0Kh7_mUuFqRCTpWIUFyC2oUfFYlpfExA0U3nI7O-2_Aku7tXcOXTsYzSDNsWYiV7SGIfU5jVe53esfKSxD1s-VeNp8K14lTfGCyxLx6ez74SH2p5ajGdgg1v08c1unrNMVDlUGy5_jWvqzkY9ojGFr8aW2zKT7TuQXZBZ3K2d12GP2uI_vjGL3Btz4G0CdzeVBh6wxiGa-3e1c8FQJxzxPkGt2lwjVQfPie61u33h9zVRZsynEbMHbVmwVUopOFcm55Ktye0PXsjlSf_xf9GICLx2NgLsrFM54tTwgzsQKBseQ3oygmnP72A47PWbJA8oKHxp54kQtkEDW-oO7sKJgZtbXffTVb8odGxlBlKoBAFahIkOwdNB9ZAmAHjz1XI4BiTwlS5veBdle8jXPc5pYHbmwhz15fWx9Hg==)
 
 판매 제목에 **보스, 사운드링크 플렉스 2, 블루투스 스피커, Bose SoundLink Flex 2, 샌드스톤**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 179,000원입니다.
 
@@ -152,11 +142,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 **추천 시나리오:** 브랜드 사운드와 작은 크기를 중시하는 휴대용 스피커.
 
-<p><a href="https://link.coupang.com/a/jDzarQ3xbE" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 보스 사운드링크 플렉스 2 현재 가격 보기 →</strong></a></p>
-
 ### 5. 쇼핑닥터 소니 SRS-XG500 블루투스 스피커 어깨 스트랩 보호 케이스 — 40,490원
-
-![소니 SRS-XG500 어깨 스트랩 보호 케이스 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/lCadVU7VID8GAsUwlCuu4krcwWaUx817Ey4BGiUBOh5Fl69yn-lKVEhPtUPqywajUE0Lu1SXNmDByYRa-lgt2Al3g7rJYqLsHmYAUT1_vHsIaxajjvSchrXMcU00GTloQWWxE0EhTuxUsxtLgQoQ_47Gv4iIKj8Xv2vg1bJcZTQ9uF-2VW3ijWx6k2urIVjhaj5THJ5xzFP72o5eEomc7l92ud4CfDvkTNQcsYMv7BaLWO7W3BFlXble_rFArEJx5Gb0f0-vGkIBZaC4tyFiXwNm9wANzB88XZqj2lOsdTJiF8j5j11S83Gc8p8rWBjJ7e-jSneGyuhV_Qubs5wPwGDaYW_l0tM2bJpuLzjdHUtcjTjSGUSNwp-mIJX3jkn-QljESf9soyJzfYoPlklnq4KZn8SXoYOa6-KGgBEr2qFzdFrfKV5cIQwQLGpDKQVCUUQ3jFGKlTqKhD2cpHIBrNaAOgoYy1zs8-OlsMqCKxvI1LpuAkfUVUD8yHXBelfhSxqGjl8kllVVx1wlvMArx5hY)
 
 판매 제목에 **쇼핑닥터, 소니 SRS-XG500, 블루투스 스피커, 어깨 스트랩, 보호 케이스**라고 적힌 액세서리입니다. 2026년 12월 20일 조회 가격은 40,490원이고 로켓배송 표시가 있습니다.
 
@@ -166,15 +152,11 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 **추천 시나리오:** 이미 XG500을 가지고 있거나 구했을 때, 무거운 본체를 들고 다니기 편하게 보호 케이스를 씌우려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzarVWvS0" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 XG500 케이스 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 포터블 파티 스피커 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 Ortizan·Tribit·샤오미 같은 포터블 스피커가 쿠팡보다 저렴하게 있습니다. 아래 4종은 달러 표시 가격이며, 방수 등급·출력·배터리 시간은 판매 페이지에서 확인하세요.
 
 ### 1. Ortizan X8 Pro 방수 블루투스 스피커 (40W, TWS 페어링) — $160.49
-
-![Ortizan X8 Pro 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S377918cb09d84fd2abdf09435e95154bN.jpg)
 
 판매 제목에 **Ortizan X8 Pro Waterproof Bluetooth Speaker, Portable Powerful Sound Box, Bass Boost, Dual Pairing True Wireless Speaker, TF/AUX in**이라고 적힌 리스팅입니다. 표시 정가 $334.36에서 52% 할인된 $160.49로 조회됐고, 최근 주문 수 2,999건, 평점 98.0%입니다.
 
@@ -183,8 +165,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 **한계:** 해외 배송·인증 확인이 필요하고, XG500의 마이크·기타 입력과 30시간 배터리와는 기능이 다릅니다.
 
 **추천 시나리오:** 쿠팡 JBL CHARGE6(199,000원)보다 낮은 가격으로 파티용 포터블 스피커를 찾는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c2zfHHW5" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Ortizan X8 Pro 현재 가격 보기 →</strong></a></p>
 
 ### 2. Ortizan 블루투스 스피커 40W (30시간, IP7, Bluetooth 5.3) — $140.56
 
@@ -202,8 +182,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 ### 3. Tribit PocketGo 포터블 스피커 (IP68, Bluetooth 6.0, 앱 EQ) — $121.45
 
-![Tribit PocketGo 포터블 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca0ebabf0014487bd6ae9da289772ef8.jpg)
-
 판매 제목에 **Tribit PocketGo Portable Bluetooth Speaker, IP68 Waterproof, BT6.0, Built-in Mic, TWS, APP EQ for Outdoor Pool Party Camping Travel**이라고 적힌 리스팅입니다. 표시 정가 $253.02에서 52% 할인된 $121.45로 조회됐고, 최근 주문 수 2,422건, 평점 98.0%입니다.
 
 **장점:** IP68·Bluetooth 6.0·앱 EQ·내장 마이크를 표기한 2,422건 주문·98.0% 평점 모델입니다.
@@ -212,11 +190,7 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 **추천 시나리오:** 가벼운 휴대성과 IP68 방수를 중시하는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3E6WGKv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Tribit PocketGo 현재 가격 보기 →</strong></a></p>
-
 ### 4. Xiaomi Sound Party 무선 블루투스 스피커 — $87.34
-
-![Xiaomi Sound Party 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S658cd84d72b345e8b7da7cbb157c9851q.jpg)
 
 판매 제목에 **Xiaomi Sound Party Wireless Bluetooth Speaker, Portable Smart Home Audio System with Powerful Bass And Long Battery Life**라고 적힌 리스팅입니다. 표시 정가 $150.58에서 42% 할인된 $87.34로 조회됐고, 최근 주문 수 627건, 평점 95.9%입니다.
 
@@ -225,8 +199,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 **한계:** 주문 수 627건으로 적고, 출력·배터리 시간·방수 등급 세부 수치는 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 가장 낮은 가격으로 파티용 샤오미 스피커를 시도하려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3sZS2WD" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Xiaomi Sound Party 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -250,14 +222,14 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 2026년 12월 20일 쿠팡에서는 XG500 전용 케이스·스트랩만 조회됐습니다. 국내에서 바로 살 수 있는 대안은 JBL CHARGE6(199,000원, IP68·24시간·보조배터리·Auracast), 소니 SRS-XE300(175,890원, IP67·24시간), 소니 SRS-ULT30(189,000원), 보스 사운드링크 플렉스 2(179,000원)입니다.
 
-## 관련 가이드
+## 스피커와 저장장치, 함께 보면 좋은 점검 글
 
 - [삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가](/ko/blog/2026-portable-ssd-samsung-t9-review) — 음악·영상 라이브러리를 담을 외장 SSD입니다.
 - [갤럭시 Z 폴드6 심층 점검: 7.6인치 메인 화면·IP48·S펜, 지금 가격에서 사도 될까](/ko/blog/2026-flagship-smartphones-galaxy-z-fold-6-review) — 스피커에 블루투스로 붙일 스마트폰 리뷰입니다.
 - [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 파티에서 영상 소스로 쓸 태블릿 가이드입니다.
 - [갤럭시 S26 울트라·아이폰 17 프로·픽셀 10 프로: 지금 업그레이드할 가치를 가격으로 따져보기](/ko/blog/2026-flagship-smartphone-deep-dive) — LDAC·Bluetooth 소스가 될 플래그십 폰 비교입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 야외 파티·여름 가전 조합입니다.
-## 최종 평가
+## SRS-XG500 총평: 2026년 말 선택 기준
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

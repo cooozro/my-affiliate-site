@@ -69,9 +69,9 @@ USB PD(Power Delivery)는 충전기, 케이블, 기기 세 가지가 서로 협�
 | UGREEN Nexode Air 65W GaN Charger | USB-C 2개 | 싱글 포트 65W(이미지: "Single Port 65W Max") | PD3.2, AVS, PPS, Ultra-Mini, 접이식 플러그, 74×74×29mm | $53.70 (정가 $67.12, −20%) | 95.0% | 95 | Ugreen Official Store |
 | Anker Prime GaN Charger 100W 3 Ports | USB-C 2개 + USB-A 1개 | 100W(이미지: "Each USB-C Port Delivers a Full 100W of Power") | GaN, PD, ActiveShield 2.0, 접이식 플러그, 라벨 모델 A2688 | $70.79 (정가 $117.98, −39%) | 등록된 평점 없음 | 17 | SONICEDGE Store |
 
-가격과 할인율은 알리익스프레스가 2026년 12월 19일 각 리스팅에 표시한 미국 달러 값이고, 표의 "정가"는 해당 리스팅에 표시된 원래 가격이지 시간에 따라 추적한 가격이 아닙니다. 주문 수는 같은 시점에 알리익스프레스가 각 리스팅에 대해 반환한 주문량 수치이고, 평점은 해당 리스팅의 긍정 피드백 비율입니다. 네 리스팅 중 제목이나 상품 이미지에 포트별 와트 표를 표시한 곳은 없었으므로, 계획할 수 있는 멀티포트 출력은 리스팅에 적힌 총 출력뿐입니다. 멀티포트 65–67W 충전기 두 개와 100W Anker의 경우, 구매 전에 리스팅 페이지에서 분배 값을 확인하십시오.
+가격·할인율·주문 수·평점은 알리익스프레스가 2026년 12월 19일 각 리스팅에 표시한 값이고, 표의 "정가"는 리스팅에 표시된 원래 가격입니다. 네 리스팅 중 포트별 와트 표를 보여 준 곳은 없었으므로, 계획할 수 있는 멀티포트 출력은 리스팅에 적힌 총 출력뿐입니다. 멀티포트 65–67W 충전기 두 개와 100W Anker는 구매 전에 리스팅 페이지에서 분배 값을 확인하십시오.
 
-이 공백을 염두에 두고 표를 읽어야 합니다. 65W나 67W라는 대표 숫자는 케이블을 두 개 이상 꽂으면 두세 포트에 나뉘므로, 휴대폰을 충전하는 동안 노트북 포트가 그 숫자를 그대로 유지하지는 않습니다. Baseus Mini 100W는 USB-C 포트가 하나뿐이어서 100W가 설계상 단일 기기 숫자입니다. Anker Prime은 USB-C 두 개와 USB-A 한 개에 100W 대표 숫자를 붙였고, 리스팅 이미지는 USB-C 포트마다 100W를 낸다고 적지만 세 개를 모두 연결했을 때 두 번째와 세 번째 기기에 얼마가 남는지는 보여 주지 않습니다.
+그래서 65W·67W·100W라는 대표 숫자는 케이블을 두 개 이상 꽂으면 져 버린다고 읽어야 합니다. Baseus Mini 100W는 USB-C 포트가 하나뿐이어서 100W가 설계상 단일 기기 숫자이고, Anker Prime은 USB-C 포트마다 100W를 낸다고 적지만 세 개를 모두 연결했을 때 나머지 두 포트에 얼마가 남는지는 보여 주지 않습니다.
 
 ### 1. Baseus Mini 100W Fast Charger — 싱글 포트 가격 최강자
 
@@ -107,41 +107,21 @@ Baseus 67W GaN Charger Mini는 이 그룹의 3포트 선택지입니다. 리스�
 
 ### 3. UGREEN Nexode Air 65W GaN Charger — 울트라 미니 본체에 USB-C 2포트
 
-<figure class="aipick-figure"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sc02bb500921c415bbdfa95f7afc02ebc3.jpg" alt="USB-C 포트 2개와 접이식 플러그가 달린 UGREEN Nexode Air 65W GaN 충전기 — 알리익스프레스 공식 상품 이미지" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>UGREEN Nexode Air 65W GaN Charger — 알리익스프레스 리스팅 공식 상품 이미지(Ugreen Official Store).</figcaption></figure>
+Ugreen Official Store의 $53.70(정가 $67.12, 20% 할인)·구매자 평점 95.0%·주문 95건 리스팅으로, 2026년 12월 19일 조회 기준입니다. 74×74×29mm 접이식 본체에 USB-C 포트 2개를 담았고 USB-A 포트는 없습니다. 리스팅 제목에 PD3.2·AVS·PPS를 밝힌 유일한 후보이며, 상품 이미지는 싱글 포트 65W와 아이폰 17 프로 맥스 약 68%·맥북 에어 M4 약 51%의 30분 예시, Thermal Guard 초당 200회 온도 모니터링을 표시합니다. 모두 판매자 수치이고 2포트 와트 분배는 공개하지 않습니다.
 
-**리스팅 제목:** "【Ultra Mini】UGREEN Nexode Air 65W GaN Charger PD3.2 AVS PPS For iPhone 18 17 ProMax Samsung S26 Ultra iPad Tablet Macbook Laptop" — Ugreen Official Store · $53.70 (정가 $67.12, 20% 할인) · 구매자 평점 95.0% · 주문 95 · 2026년 12월 19일 알리익스프레스 조회 기준.
-
-UGREEN Nexode Air 65W는 이 글의 울트라 미니 선택지입니다. 리스팅 이미지는 74×74×29mm 크기, 90° 접이식 플러그, "Airpyra stacked tech"로 기존 모델보다 64% 작다는 주장을 제시합니다. USB-C 포트가 두 개이고 USB-A 포트는 없습니다. 제목에는 PD3.2, AVS, PPS가 적혀 있어 네 리스팅 중 제목에 PPS를 명시한 유일한 제품입니다. 리스팅 상품 이미지는 "Single Port 65W Max Fast Charging"이라고 적고 iPhone 17 Pro Max 약 68%, MacBook Air M4 약 51%의 30분 예시를 보여 주며, Thermal Guard 초당 200회 온도 모니터링도 표시합니다. 판매자 수치이고, 리스팅은 2포트 와트 분배를 공개하지 않습니다.
-
-**강점:** 접이식 74×74×29mm 본체에 USB-C 포트 2개, Ugreen Official Store 직판입니다. PD3.2, AVS, PPS가 모두 리스팅 제목에 있고, PPS는 삼성 Galaxy 휴대폰이 초고속 충전에 쓰는 프로토콜이라 이 그룹에서 PPS 지원이 가장 분명히 표기된 리스팅입니다. 95.0% 구매자 평점도 견실하고, 싱글 포트 65W 출력은 MacBook Air급 노트북에 맞습니다.
-
-**한계:** $53.70으로 3포트 67W Baseus보다 비싸고, 20% 할인은 네 리스팅 중 가장 작습니다. 구매 이력은 Baseus 두 리스팅에 비해 얇습니다(주문 95건, 평점 95.0%). USB-A 포트가 없고, USB-C 기기 두 개를 꽂으면 리스팅이 분배 숫자를 주지 않으므로 휴대폰을 함께 꽂은 채 노트북이 65W를 유지한다고 가정하기 전에 리스팅 페이지를 확인하십시오.
-
-**분석 요약:** 울트라 미니 접이식 65W 본체, USB-C 포트 2개, 제목에 PD3.2·AVS·PPS를 밝힌 리스팅을 원하는 분께 추천합니다. 더 높은 가격과 얇은 구매자 이력은 감수해야 합니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4X4K5Bn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UGREEN Nexode Air 65W GaN Charger 현재 가격 보기 →</strong></a></p>
+**장점:** 95.0% 평점과 제목에 PPS가 명시된 유일한 후보입니다. **한계:** 3포트 Baseus 67W보다 비싸고 구매 이력(주문 95건)이 얇습니다.
 
 ### 4. Anker Prime GaN Charger 100W 3 Ports — USB-C 100W, 얇은 구매자 이력
 
-<figure class="aipick-figure"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb0e800999edd48959822a3ae0acde30cf.jpg" alt="USB-C 포트 2개와 USB-A 포트 1개가 달린 Anker Prime GaN Charger 100W 3 Ports — 알리익스프레스 공식 상품 이미지" loading="lazy" style="max-width:100%;height:auto;" /><figcaption>Anker Prime GaN Charger 100W 3 Ports — 알리익스프레스 리스팅 공식 상품 이미지(SONICEDGE Store).</figcaption></figure>
+SONICEDGE Store의 $70.79(정가 $117.98, 39% 할인)·등록된 평점 없음·주문 17건 리스팅으로, 2026년 12월 19일 조회 기준입니다. USB-C 포트 2개와 USB-A 포트 1개를 단 100W 멀티포트 충전기입니다. 리스팅 이미지에는 "Each USB-C Port Delivers a Full 100W of Power", "Anker Prime Charger (100W, 3 Ports, GaN), Model: A2688" 라벨, 96W 싱글 포트 대비 52% 작다는 주장, ActiveShield 2.0 하루 3,000,000회 모니터링, 접이식 플러그, 14인치 맥북 프로(M3 Pro) 30분 50% 예시(자체 연구실 테스트)가 나옵니다. E-Marker 케이블 안내도 자사 이미지에 있으며, 포트별 분배는 공개하지 않습니다.
 
-**리스팅 제목:** "Anker Prime GaN Charger 100W 3 Ports USB C PD Fast Charger Multi Port Wall Power Adapter for Laptops IPhone Samsung Smartphones" — SONICEDGE Store · $70.79 (정가 $117.98, 39% 할인) · 등록된 구매자 평점 없음 · 주문 17 · 2026년 12월 19일 알리익스프레스 조회 기준.
-
-Anker Prime은 이 비교에서 유일한 100W 멀티포트 충전기입니다. 리스팅 이미지에는 USB-C 포트 두 개와 USB-A 포트 하나가 보이며, "Each USB-C Port Delivers a Full 100W of Power"라는 문구와 "Anker Prime Charger (100W, 3 Ports, GaN), Model: A2688"이라고 인쇄된 라벨이 있습니다. 리스팅은 또한 본체가 기존 96W 싱글 포트 충전기보다 52% 작다고 주장하고, ActiveShield 2.0 온도 모니터링 하루 3,000,000회(초당 약 35회), 접이식 플러그, 더 두꺼운 프롱, 14인치 MacBook Pro(M3 Pro) 30분 50% 충전 예시(자체 연구실 테스트라고 설명)를 보여 줍니다. 자사 이미지에는 최적의 100W 충전을 위해 E-Marker 케이블을 쓰라는 안내도 추가되어 있습니다. 리스팅은 두세 기기를 연결했을 때의 포트별 분배를 보여 주지 않습니다.
-
-**강점:** 리스팅에 따르면 USB-C 포트 두 개가 각각 최대 100W이고 USB-A 포트 하나가 더해진, 접이식 콤팩트 본체입니다. ActiveShield 2.0과 접이식 플러그 설계가 리스팅에 있으며, 14인치 MacBook Pro나 다른 100W 울트라북이 싱글 포트 100W를 그대로 필요로 할 때 분명한 선택입니다. 39% 할인으로 표시된 정가에서 $47.19를 깎습니다.
-
-**한계:** 이 글에서 가장 비싼 $70.79이고, Anker 자사 스토어가 아닌 제3자 스토어 SONICEDGE Store가 판매하므로 주문 전에 판매자 보증, 반품 정책, 정품 여부를 확인하십시오. 구매자 근거는 네 제품 중 가장 얇습니다(주문 17건, 등록된 평점 없음). 100W 대표 숫자도 세 포트가 모두 바쁠 때 두 번째, 세 번째 포트가 얼마를 받는지는 알려 주지 않으며, 30분 50% 수치는 판매자의 자체 연구실 주장입니다.
-
-**분석 요약:** USB-C 포트 하나에서 100W, 그리고 콤팩트한 한 덩어리에 3포트를 원할 때의 선택입니다. 가격과 얇은 구매자 이력을 보면, Baseus 리스팅의 더 탄탄한 이력보다 싱글 포트 상한을 중시하는 14인치 MacBook Pro나 100W 울트라북 사용자에게 가장 의미가 있습니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c40JiPbn" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Anker Prime GaN Charger 100W 3 Ports 현재 가격 보기 →</strong></a></p>
+**장점:** USB-C 하나당 100W 표기와 3포트를 접이식 콤팩트 본체에 담았습니다. **한계:** 이 글에서 가장 비싸고, Anker 자사가 아닌 SONICEDGE Store가 판매하며 구매 이력이 가장 얇습니다(주문 17건, 평점 없음).
 
 ## 와트가 아니라 들고 가는 구성으로 고른다
 
 | 충전할 것 | 먼저 볼 제품 | 이유 |
 | --- | --- | --- |
-| 노트북 한 대, 케이블 하나, 최저 가격 | Baseus Mini 100W Fast Charger | USB-C 포트 하나로 100W, $34.41로 최저가이자 최대 주문량 |
+| 노트북 한 대, 케이블 하나, 최저 가격 | Baseus Mini 100W Fast Charger | USB-C 포트 하나로 100W, $34.41로 가장 저렴하고 주문량도 최대 |
 | 노트북 + 휴대폰 + 이어폰 | Baseus 67W GaN Charger Mini | USB-C 2개 + USB-A 1개, $43.41, 구매자 평점 최고(97.4%) |
 | iPhone/iPad/MacBook Air 구성에 Galaxy 휴대폰 | UGREEN Nexode Air 65W GaN Charger | USB-C 2포트, 제목에 PD3.2·AVS·PPS 명시, 74×74×29mm 접이식 본체 |
 | 14인치 MacBook Pro나 100W 울트라북 + 기기 두 개 | Anker Prime GaN Charger 100W 3 Ports | USB-C 2개와 USB-A 1개에 100W, ActiveShield 2.0, 접이식 플러그 |
@@ -150,7 +130,7 @@ Anker Prime은 이 비교에서 유일한 100W 멀티포트 충전기입니다. 
 
 지역 플러그도 와트만큼 중요합니다. 접이식 미국식 납작한 핀 플러그는 어댑터 없이 영국이나 유럽 벽면 소켓에 맞지 않습니다. 알리익스프레스에서는 플러그 종류와 번들이 같은 리스팅 안의 별도 SKU 옵션인 경우가 많으므로, 지역 옵션을 고르거나 플러그 어댑터를 챙기십시오. 저전력용 여행 어댑터도 충전 사슬의 약한 고리가 될 수 있습니다.
 
-## 구매 전 체크리스트
+### 구매 전에 확인할 일곱 가지
 
 1. **노트북과 함께 온 어댑터를 확인한다.** 애플 공개 권장치는 MacBook Air 30–70W, 14인치 Pro 67–96W, 16인치 Pro 140W입니다. 쇼핑 전에 그 숫자를 적어 두십시오.
 2. **실제로 쓸 조합의 포트 목록과 포트 분배표를 읽는다.** "65W", "67W", "100W"는 리스팅이 달리 말하지 않는 한 단일 기기 숫자로 읽어야 합니다. 이 글의 네 리스팅은 포트별 분배를 공개하지 않습니다.
@@ -178,30 +158,18 @@ USB-C로 60W를 넘으면 필요합니다. 5A 케이블과 e-marker 칩이 있�
 
 PPS(Programmable Power Supply)는 기기가 고정 단계 대신 전압과 전류를 조금씩 조정해 요청할 수 있게 합니다. 삼성은 45W 초고속 충전 2.0에 PPS를 쓰므로 PPS를 지원하지 않는 충전기는 Galaxy 휴대폰을 더 느리게 충전합니다. 이 비교에서 UGREEN Nexode Air 65W 리스팅은 제목에 PPS(와 PD3.2 AVS)를 명시하고, Baseus 두 리스팅과 Anker Prime 제목은 PPS를 표기하지 않습니다. 45W Galaxy 충전을 가정하기 전에 고른 모델의 리스팅 설명을 확인하십시오.
 
-### 100W GaN 충전기에 3–4포트를 꽂으면 뜨겁지 않나요?
-
-따뜻해집니다. 높은 부하에서 정상입니다. 열은 충전기 설계로 다루며, 이 글의 각 리스팅도 나름의 냉각 주장을 합니다. Baseus Mini 100W는 520mm² 냉각 포일, 에어로겔 단열, 초당 1,000회 온도 모니터링을, Baseus 67W는 열전도 그래핀, BCT 3중 루프 냉각 시스템, TÜV Rheinland 안전 인증을, UGREEN Nexode Air 65W는 Thermal Guard 초당 200회 온도 모니터링을, Anker Prime 100W는 ActiveShield 2.0 하루 3,000,000회 모니터링을 적습니다. 모두 독립 연구소 결과가 아닌 판매자 진술입니다. 작동 중에는 충전기를 좁고 닫힌 공간에 두지 말고 덮지 마십시오.
-
-## 관련 가이드
+### 함께 보면 좋은 충전·주변기기 가이드
 
 - [예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드](/ko/blog/2026-budget-monitors-scenario-guide) — 업무, 게임, 겸용에 맞는 예산 모니터를 찾아보세요. 패널, 해상도, 주사율을 실제 2026년 모델로 설명합니다.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 캡슐·반자동·완전자동 커피 머신의 오해와 진실을 분리하고, 우유 거품기와 스케일 제거를 비교하며 2026년 추천 모델을 소개합니다.
 - [학생 노트북, CPU·RAM·화면 밝기·배터리 중 무엇을 먼저 볼까](/ko/blog/2026-laptops-buying-guide) — CPU·RAM 확장·디스플레이 nits·배터리 기준 학생용 가성비 노트북 5종. 여름 기숙사·방학·캠퍼스 시나리오 가이드.
 - [USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델](/ko/blog/2026-usb-c-hubs-buying-guide) — 여름 이동·방학 재택용 USB-C 허브 5종을 PD 통과 전력, 4K HDMI, 포트 구성, 노트북 호환 기준으로 비교한 구매 가이드입니다.
 - [비행기에 들고 탈 보조배터리, Wh·PD로 고르는 다섯 모델](/ko/blog/2026-budget-power-banks-guide) — 2026년 가성비 보조배터리 5종을 용량, USB-C PD 와트, 무게, 인증, 반품률 데이터로 비교했습니다. 여행·출퇴근별 최적 선택 가이드.
-## 최종 평가
+## GaN 충전기 총평: 내 가방 구성에 맞는 선택
 
 | 충전기 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
-| Baseus Mini 100W Fast Charger | USB-C 포트 하나로 100W를 최저가($34.41)에, 구매자 이력도 가장 탄탄하게 원한다 | 노트북과 함께 휴대폰·이어폰을 충전해야 한다 |
+| Baseus Mini 100W Fast Charger | USB-C 포트 하나로 100W를 가장 낮은 가격($34.41)에, 구매자 이력도 가장 탄탄하게 원한다 | 노트북과 함께 휴대폰·이어폰을 충전해야 한다 |
 | Baseus 67W GaN Charger Mini | 노트북·휴대폰·이어폰용으로 USB-C 2개와 USB-A 1개를 $43.41에 원한다 | 공개된 포트 분배나 67W 공유 상한을 넘는 노트북 포트가 필요하다 |
 | UGREEN Nexode Air 65W GaN Charger | 리스팅에 PPS/PD3.2가 명시된 USB-C 2포트 울트라 미니 접이식 65W 본체를 원한다 | USB-A 포트나 와트당 최저 가격을 원한다 |
 | Anker Prime GaN Charger 100W 3 Ports | 컴팩트한 본체에서 USB-C 100W와 3포트를 $70.79에 원한다 | 구매자 이력이 길거나 Anker 공식 스토어 리스팅을 원한다 |
-
-### 이런 분은 사세요
-
-노트북 한 대와 케이블 하나가 전부이고 최저가($34.41)와 최대 주문량(15,271), 구매자 평점 96.3%를 원하면 Baseus Mini 100W Fast Charger를 사십시오. USB-C 2개와 USB-A 1개, 3포트를 $43.41에 원하고 그룹 내 최고 구매자 평점 97.4%를 원하면 Baseus 67W GaN Charger Mini를 사십시오. 울트라 미니 접이식 65W 본체와 USB-C 2포트, 그리고 제목에 PD3.2·AVS·PPS를 밝힌 리스팅을 원하면 UGREEN Nexode Air 65W GaN Charger를 사십시오. 14인치 MacBook Pro나 100W 울트라북이 USB-C 100W를 그대로 쓰면서 포트 두 개를 더 원하면 Anker Prime GaN Charger 100W 3 Ports를 사십시오.
-
-### 이런 분은 거르세요
-
-노트북이 16인치 MacBook Pro이거나 140W를 요청하는 다른 기기라면 네 제품 모두 거르십시오. 140W 또는 240W EPR 충전기와 맞는 MagSafe 또는 240W 케이블이 필요합니다. 평소 세 기기를 한꺼번에 충전한다면 출력을 전혀 나눌 수 없는 싱글 포트 Baseus Mini 100W를 거르십시오. 휴대폰이 연결된 상태에서도 노트북 포트가 대표 와트를 그대로 유지해야 한다면 Baseus 67W와 UGREEN 65W를 거르십시오. 둘 다 포트별 분배를 공개하지 않습니다. Anker Prime은 사기 전에 판매자를 확인하십시오. SONICEDGE Store가 판매하며 주문이 17건뿐이고 아직 구매자 평점이 없으므로 보증과 반품 조건을 먼저 확인하십시오.
