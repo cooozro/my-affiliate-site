@@ -1,38 +1,38 @@
 {
   "slug": "2026-webcams-elgato-facecam-pro-review",
-  "hash": "818923e7d466d80bab009ce4c4563f23fb513caac694d4ca47af6d38dc905662",
+  "hash": "7b8c7220d76f6f5d347b90b9b5cbaa0ef82a1d9ad416233372eb1bef512c1f6e",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article provides an in-depth, well-researched review of the discontinued Elgato Facecam Pro in December 2026, comparing its specs, pricing, and practical value against current alternatives like the Facecam 4K and Logitech Brio 4K. Both English and Korean editions include clear disclosures, factu",
+  "summary": "The article is exceptionally well-researched, substantive, and maintains full parity between English and Korean editions. It includes clear affiliate disclosures, precise technical specs, realistic December 2026 pricing, and accurate comparisons.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Clean, substantive review content with no policy violations, spam, or misleading claims."
+      "note": "Zero AdSense risk. Completely policy-safe, original, and substantive review without spammy or deceptive tactics."
     },
     "originality": {
       "ok": true,
-      "score": 95,
-      "note": "Contains specific dates, SKUs, model numbers, aperture values, pricing comparisons, and specific retailer checks (Compuzone, Coupang, B&H)."
+      "score": 100,
+      "note": "Extremely high originality with concrete models, historical context, December 2026 pricing in USD and KRW, sensor comparisons, and detailed pros/cons."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosures are placed prominently at the very top of both English and Korean editions."
+      "note": "Clear affiliate disclosures are present right at the top of both the English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Accurately corrects common misconceptions (variable focus vs fixed focus, lack of HDR on Pro) and bases specs on official manufacturer documents."
+      "score": 100,
+      "note": "Claims are fully verifiable and cross-checked against official specs (variable focus, lack of HDR, sensor sizes, release dates)."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are comprehensive, structurally aligned, contain no stubs, and properly localize prices and retailer references."
+      "note": "Both English and Korean editions are complete, perfectly matched in structure, tables, and nuance, with zero placeholder text."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T02:47:35.010Z"
+  "reviewedAt": "2026-12-24T03:57:52.423Z"
 }

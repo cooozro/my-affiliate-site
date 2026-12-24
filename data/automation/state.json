@@ -1165,22 +1165,22 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T02:54:55.169Z",
+    "at": "2026-12-24T03:57:50.226Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (17min past slot, KST 2026-12-24)",
-        "severity": "error"
+        "message": "Publish ready but no post went live (9min past slot, KST 2026-12-24)",
+        "severity": "warning"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 2/6",
+        "message": "Draft buffer 1/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1723min",
+        "message": "Cursor replenish pending 1786min",
         "severity": "warning"
       }
     ],
@@ -1189,17 +1189,15 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-24T02:47:38.834Z",
-    "reason": "integrity-gate",
-    "triedSlugs": [
-      "2026-meta-under-300-cross-category-head-to-head"
-    ],
+    "at": "2026-12-24T03:57:52.691Z",
+    "reason": "daily-quota",
+    "triedSlugs": [],
     "deferredSkipped": 0,
-    "integritySkipped": 1,
+    "integritySkipped": 0,
     "geminiSkipped": 0,
     "diversitySkipped": 0,
     "quotaSkipped": 1,
-    "publishableCount": 2,
+    "publishableCount": 1,
     "publishEligibleCount": 1
   }
 }
