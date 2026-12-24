@@ -17,7 +17,7 @@ topicId: coffee-machines
 topicCluster: kitchen
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-23T04:27:36.621Z'
+updatedAt: '2026-12-24T10:14:50.224Z'
 coverImage: >-
   /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
 coverImageAlt: 하얀 머그컵에 에스프레소가 내려지는 커피 머신 클로즈업

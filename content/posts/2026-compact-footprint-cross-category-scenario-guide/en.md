@@ -35,7 +35,7 @@ coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp
-updatedAt: '2026-12-21T09:17:31.474Z'
+updatedAt: '2026-12-24T10:14:51.373Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 automationBuffer: true
 ---
@@ -67,7 +67,6 @@ The listing reads **HanKyoungHee, ultra-quiet, AI voice recognition, air cooler,
 
 **AliExpress alternative:** 3-in-1 mini portable air cooler (5-hole humidifier, LED night light, 1–3 hour timer, $6.13)
 
-
 It showed 2,757 recent orders at a listed original price of $13.32 discounted 54% to $6.13. It is a desktop-size cooler to sit on a desk or bedside table — for cooling the air within reach rather than the room.
 
 **Buy or skip:** To cool a whole room you need a compressor air conditioner; if you accept that an air cooler is supportive cooling, the ₩159,900 tower fits the bedtime window. For a mini unit on the bedside table, add the Ali 3-in-1 ($6.13).
@@ -80,16 +79,13 @@ In the rainy season, hanging laundry indoors raises humidity by itself, and a mo
 
 **Recommended: EXTEDRG 2.8L powerful mini dehumidifier D9 (₩116,900)**
 
-
 The listing reads **EXTEDRG, dehumidifier, 2.8L, powerful dehumidifying, home, low noise, studio, bedroom, bathroom, mini dehumidifier, four-season use, D9**. The checked price was ₩116,900 with a Rocket Delivery badge. A 2.8L tank is sized to dry one bedroom or bathroom spot.
 
 **AliExpress alternative:** USB-plug mini dehumidifier (bedroom, bathroom, closet, $15.45)
 
-
 The listing reads **Household Mini Dehumidifier, Bedroom Dryer, Portable Mute, Quick Moisture Absorber, Bathroom, Closet, Desiccant, USB Plug**. It showed 152 recent orders, with a listed original price of $32.87 discounted 53% to $15.45. Powered by USB, it targets very small spots such as a closet, shoe rack or under a desk.
 
 **Buy or skip:** For real humidity control in one bedroom or bathroom, the ₩116,900 EXTEDRG 2.8L is the pick; for a closet, shoe rack or drawer, add the Ali USB mini ($15.45) as a helper. Check how often you must empty the tank and the noise on the product page.
-
 
 ## Scenario: making one meal in a narrow kitchen without an oven
 
@@ -97,16 +93,13 @@ A studio kitchen counter often is under 60 cm wide, with no room for a full oven
 
 **Recommended: Homeplanet air fryer 5L (₩39,990)**
 
-
 The listing reads **Homeplanet, air fryer, 5L**. The checked price was ₩39,990 with a Rocket Delivery badge. The 5L basket fits one- or two-person snacks and small pieces of protein, at a price around ₩40,000.
 
 **AliExpress alternative:** ARIER portable air fryer 3.0L (24V, one-click, $53.17)
 
-
 The listing reads **ARIER Portable Air Fryer, 24V, 3.0L, One-click Easy Operation, Multicooker, for Truck, Ship, Travel, RV, Camping**. It showed 38 recent orders at $53.17. Despite the small 3.0L size, it states a **24V** power supply for portable use, so confirm on the product page whether it plugs into a home 220V outlet and whether an adapter is included.
 
 **Buy or skip:** As the home kitchen's main air fryer, the 5L Homeplanet (₩39,990) is safer for capacity and Rocket Delivery. Choose the Ali ARIER 3.0L ($53.17) only after confirming it is a 24V vehicle or RV product intended as a backup.
-
 
 ## Scenario: daily rice for one or two, when one worktop strip feels precious
 
@@ -114,16 +107,13 @@ For a one- or two-person household that cooks rice daily, the rice cooker is not
 
 **Recommended: Zeben Digital Macaron rice cooker 2–3 person EUR-RM300W (white, ₩42,900)**
 
-
 The listing reads **Zeben, Digital Macaron rice cooker, 2–3 person, EUR-RM300W, white**. The checked price was ₩42,900 with a Rocket Delivery badge. It is a 2–3 person (1–2 cups) compact cooker sized for one or two people who cook just enough for a meal and do not hold rice warm for long.
 
 **AliExpress alternative:** 1.7L electric rice cooker (single or double layer, 220V, $10.43)
 
-
 The listing reads **1.7L Electric Rice Cooker, Single/Double Layer, 220V, Multi Cooker, Non-Stick, Smart Mechanical, Steamed Rice Pot**. It showed 420 recent orders, with a listed original price of $11.89 discounted 12% to $10.43. It is a mechanical 1.7L cooker stating 220V power.
 
 **Buy or skip:** For dependable daily rice and support, the Zeben (₩42,900) fits; for the cheapest simple 1.7L cooker, look at the Ali unit ($10.43). Both need headroom above for steam.
-
 
 ## Scenario: desk and crevice dust you want to finish in two minutes
 
@@ -136,7 +126,6 @@ Hair on the desk, gaps between keys and dust between sofa cushions pile up becau
 The listing reads **Homeplanet, cordless handheld vacuum**. The checked price was ₩27,990 with a Rocket Delivery badge. At a late-₩20,000 price it is a cordless handheld you can pick up without fuss for desks, cars and gaps.
 
 **AliExpress alternative:** MIJIA handheld car and crevice vacuum MJXCQ01QW (21kPa, 150mL, 2400mAh, $57.97)
-
 
 The listing reads **MIJIA Car Vacuum Cleaner MJXCQ01QW, 21kPa Suction, 150mL Dust Cup, 2400mAh Battery, Washable Filter Element**. It showed 6,478 recent orders, with a listed original price of $115.95 discounted 50% to $57.97. It states 21kPa suction, a 150mL dust cup and a 2,400mAh battery.
 

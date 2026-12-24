@@ -31,7 +31,7 @@ coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A==
-updatedAt: '2026-12-21T09:17:35.439Z'
+updatedAt: '2026-12-24T10:14:51.183Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
 automationBuffer: true
 ---
@@ -75,20 +75,17 @@ automationBuffer: true
 
 **알리: Ice Air Cooler 12L Portable Air Conditioner with Remote Control — $117.60**
 
-
 판매 제목에 **Ice Air Cooler, 12L, Portable Air Conditioner, with Remote Control**이라고 적힌 리스팅입니다. 최근 주문 수 88건, 표시 가격 $117.60(할인율 0%)로 조회됐습니다. 12L 물통을 쓰는 리모컨 휴대용 에어쿨러로, 압축기식 에어컨이 아니라 물의 증발을 이용하는 냉풍기 계열입니다.
 
 **장점:** 88건 주문과 리모컨·12L 물통을 표기한 휴대용 냉방기를 $117.60에 구매할 수 있습니다.
 
 **한계:** 압축기식 이동식 에어컨이 아니어서 습한 날에는 냉방 체감이 약해지고, 플러그·전압·국내 AS를 확인해야 합니다.
 
-
 **승자:** 진짜 냉방(압축기식)과 방문설치가 필요하면 **오름컴퍼니(178,450원)**, 저렴한 보조 냉풍기와 물통 방식이면 **Ice Air Cooler($117.60)**입니다.
 
 ## 2. 제습기: 롯데알미늄 12L vs 1000ml 미니 제습기
 
 **쿠팡: 롯데알미늄 제습기 12L — 179,000원**
-
 
 판매 제목에 **롯데알미늄, 제습기, 12L**이라고 적힌 모델입니다. 조회 가격은 179,000원이고 로켓배송 표시가 있습니다. 12L 용량 표기의 제습기로, 습기 많은 침실·거실 한 곳을 집중적으로 제습할 때 후보가 됩니다. 12L가 하루 제습량 표기인지 물통 용량인지는 판매 페이지에서 확인해야 합니다.
 
@@ -98,9 +95,7 @@ automationBuffer: true
 
 **추천 시나리오:** 원룸·침실의 장마철 습기를 본격적으로 잡고 싶은 경우.
 
-
 **알리: 1000ml 휴대용 미니 제습기 — $24.11**
-
 
 판매 제목에 **1pc 1000ml Portable Dehumidifier for Home Office and RV, Eliminate Damp Mold and Moisture**라고 적힌 리스팅입니다. 최근 주문 수 1,226건, 표시 정가 $73.08에서 67% 할인된 $24.11로 조회됐습니다. 1,000ml 물통의 소형 휴대용 제습기입니다.
 
@@ -108,13 +103,11 @@ automationBuffer: true
 
 **한계:** 1L 물통은 습한 날 금방 차므로 침실 전체 제습용으로는 부족하고, 전원·플러그·인증 확인이 필요합니다.
 
-
 **승자:** 침실·거실 전체 제습은 **롯데알미늄 12L(179,000원)**, 옷장·욕실·책상 옆 작은 자리는 **1000ml 미니 제습기($24.11)**입니다.
 
 ## 3. 에어프라이어: OYEAH 4.5L vs 6L 에어프라이어
 
 **쿠팡: OYEAH 저소음 에어프라이어 4.5L 가정용 AF-4501 — 36,800원**
-
 
 판매 제목에 **OYEAH, 저소음 에어프라이어, 4.5L, 가정용, AF-4501, 즉시발열, 간편세척**이라고 적힌 모델입니다. 조회 가격은 36,800원이고 로켓배송 표시가 있습니다. 4.5L 바스켓은 1–2인 가구가 한 끼 간식·소형 단백질을 굽기 좋은 크기입니다.
 
@@ -124,16 +117,13 @@ automationBuffer: true
 
 **추천 시나리오:** 좁은 조리대에서 1–2인분 간식을 자주 만드는 경우.
 
-
 **알리: 6L 에어프라이어 터치스크린 — $16.84**
-
 
 판매 제목에 **6L Air fryer, Multi-functional intelligent touch screen oven, Large capacity**라고 적힌 리스팅입니다. 최근 주문 수 5건, 표시 정가 $28.07에서 40% 할인된 $16.84로 조회됐습니다. 6L 용량에 터치스크린을 표기한 에어프라이어입니다.
 
 **장점:** 6L·터치스크린 에어프라이어를 $16.84에 구매할 수 있어 가격 대비 용량이 큽니다.
 
 **한계:** 주문 수가 5건으로 적고, 6L는 4.5L보다 본체가 커서 좁은 조리대에는 오히려 부담이며 플러그·인증 확인이 필요합니다.
-
 
 **승자:** 좁은 조리대와 로켓배송은 **OYEAH 4.5L(36,800원)**, 큰 용량과 낮은 가격은 **6L 에어프라이어($16.84)**입니다.
 
@@ -155,20 +145,17 @@ automationBuffer: true
 
 **알리: 1.2L 미니 전기밥솥 (1–2인용) — $15.43**
 
-
 판매 제목에 **Mini Rice Cooker, Automatic Household Kitchen Electric Cooking Machine, 1-2 People, Food Warmer, Steamer, 1.2L**라고 적힌 리스팅입니다. 최근 주문 수 282건, 표시 정가 $32.14에서 52% 할인된 $15.43로 조회됐습니다. 1.2L 용량의 1–2인용 미니 전기밥솥입니다.
 
 **장점:** 1.2L 미니 밥솥을 $15.43에 구매할 수 있고, 282건 주문이 있습니다.
 
 **한계:** 가열 방식·제어 방식 표기가 없고, 해외 AS·플러그·인증을 감안해야 하며, 보온·찜 성능은 판매 페이지 확인이 필요합니다.
 
-
 **승자:** 브랜드·로켓배송·한국형 전원은 **쿠쿠 마시멜로 2인용(52,040원)**, 가장 저렴한 미니 밥솥은 **1.2L 미니 밥솥($15.43)**입니다.
 
 ## 5. 로봇청소기: 홈리아 클린스테이션 vs ABIR K30 자동비움 도크
 
 **쿠팡: 홈리아 로봇청소기 스마트 물걸레 청소 자동충전 클린스테이션 — 289,820원**
-
 
 판매 제목에 **홈리아, 로봇청소기, 스마트 물걸레 청소, 강력 흡입, 자동충전, 화이트, 클린스테이션**이라고 적힌 모델입니다. 조회 가격은 289,820원이고 로켓배송 표시가 있습니다. 물걸레 겸용 로봇청소기와 자동충전 도크(클린스테이션)를 함께 표기합니다.
 
@@ -178,16 +165,13 @@ automationBuffer: true
 
 **추천 시나리오:** 좁은 집에서 매일 바닥 청소를 자동화하고 싶은 경우.
 
-
 **알리: ABIR K30 로봇청소기 (자동비움 도크, 6500PA) — $190.00**
-
 
 판매 제목에 **Robot Vacuum Cleaner ABIR K30 with Auto-empty Dock, 6500PA Suction, Multi-Floor Maping, Customized Wet Dry Room Cleaning**이라고 적힌 리스팅입니다. 최근 주문 수 71건, 표시 정가 $950.00에서 80% 할인된 $190.00로 조회됐습니다. 자동비움 도크와 6500PA 흡입력을 표기한 물걸레 겸용 로봇청소기입니다.
 
 **장점:** 자동비움 도크·6500PA·물걸레 겸용을 표기한 로봇청소기를 $190.00에 구매할 수 있습니다.
 
 **한계:** 주문 수 71건과 해외 AS·플러그·인증을 감안해야 하고, 도크가 전동 먼지 비움인지 도크 크기는 판매 페이지 확인이 필요합니다.
-
 
 **승자:** 국내 AS·로켓배송은 **홈리아 클린스테이션(289,820원)**, 자동비움 도크와 낮은 가격은 **ABIR K30($190.00)**입니다.
 

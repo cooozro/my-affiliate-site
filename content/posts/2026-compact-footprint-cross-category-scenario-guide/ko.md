@@ -31,7 +31,7 @@ coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/-5lKX_0j6TrLslno-wj8hiZb824ZKfMwbs2UuBMBl_ZstlNyqWTcibk51D2EjsdT97-NJ5zk41bKhZlszR-7RE08V2yGN3RRwdASpAtkq0DmfMkDm01E4O4ymTBLiHiECmeD3YiB9z90f3s7WifofPYD0l4TQJzGXYVcr4kAGDFh3WJzcL4dlqSY_Qb6ufTEX7mH7316oGH6tb63jJtNkO_PcJMbx3qG-DTasmWhdDTDhbUI7SySWE6ftbABcobXCxgjPygsOve2M9hEn6j9FHX1mFQ2gGkElk_oYgSUllW0EdgQs-PbZNVB4-CNb7kTb5-ohuZOhzcHG2KzdFG4taTg3eGv19H3IHEq81XzE5x5w17M3erxAiLK68V8Np2ls8uAlTP3j0_9BpjBQviHRXJeWNUA0EZsPMCNa9GYCacUUPZBr7pfDVmR74NFbsO_lZysutj_gCAgfMkP4wSINLHaNvAhFOExzryJEa0KiUoE7UNfrI2ISHwhunSaaSdAD9bW3ZjYkXwW2MeIPx5eP_uKPKBdNOlPA599c6nAf4S3MHC3NoBPTzumR_9yv5OZcNEQiakNl7rp
-updatedAt: '2026-12-21T09:17:35.587Z'
+updatedAt: '2026-12-24T10:14:51.422Z'
 publishedAt: '2026-07-21T10:10:16.000Z'
 automationBuffer: true
 ---
@@ -63,7 +63,6 @@ automationBuffer: true
 
 **알리익스프레스 대안:** 3 in 1 미니 휴대용 에어쿨러 (5홀 가습, LED 야간등, 1–3시간 타이머, $6.13)
 
-
 최근 주문 수 2,757건으로 조회된 데스크톱용 미니 에어쿨러입니다. 표시 정가 $13.32에서 54% 할인된 $6.13이며, 책상·침대 옆 협탁에 올리는 크기입니다. 본체 냉방력보다 손 닿는 곳의 바람을 식히는 보조 용도에 맞습니다.
 
 **구매 또는 건너뛰기:** 방 전체를 냉방하려면 압축기식 에어컨이 필요하고, 냉풍기는 보조 냉방이라는 점을 받아들일 수 있으면 159,900원 타워형이 수면 시간대에 적합합니다. 협탁 위 미니 보조가 필요하면 알리 3 in 1($6.13)을 더하세요.
@@ -76,16 +75,13 @@ automationBuffer: true
 
 **추천: EXTEDRG 제습기 2.8L 강력제습 미니 제습기 D9 (116,900원)**
 
-
 판매 제목에 **EXTEDRG, 제습기, 2.8L, 강력제습, 가정용, 저소음, 원룸, 침실, 욕실, 미니 제습기, 4계절겸용, D9**라고 적힌 모델입니다. 조회 가격은 116,900원이고 로켓배송 표시가 있습니다. 2.8L 물통으로 침실·욕실 한 곳을 집중 제습하는 크기입니다.
 
 **알리익스프레스 대안:** USB 플러그 미니 제습기 (침실·욕실·옷장용, $15.45)
 
-
 판매 제목에 **Household Mini Dehumidifier, Bedroom Dryer, Portable Mute, Quick Moisture Absorber, Bathroom, Closet, Desiccant, USB Plug**라고 적힌 리스팅입니다. 최근 주문 수 152건, 표시 정가 $32.87에서 53% 할인된 $15.45로 조회됐습니다. USB 전원으로 쓰는 소형 제습기로, 옷장·신발장·책상 아래처럼 아주 좁은 공간이 대상입니다.
 
 **구매 또는 건너뛰기:** 침실·욕실 한 곳의 습기를 본격적으로 잡으려면 116,900원 EXTEDRG 2.8L가 맞고, 옷장·신발장·서랍처럼 아주 작은 공간에는 알리 USB 미니($15.45)를 보조로 두세요. 물통을 비우는 횟수와 소음은 판매 페이지에서 확인해야 합니다.
-
 
 ## 시나리오: 좁은 주방에서 오븐 없이 한 끼 만들어 먹을 때
 
@@ -93,16 +89,13 @@ automationBuffer: true
 
 **추천: 홈플래닛 에어프라이어 5L (39,990원)**
 
-
 판매 제목에 **홈플래닛, 에어프라이어, 5L**이라고 적힌 모델입니다. 조회 가격은 39,990원이고 로켓배송 표시가 있습니다. 5L 바스켓은 1–2인분 간식과 소형 단백질을 굽기 좋은 크기이고, 4만 원 안팎의 가격이 특징입니다.
 
 **알리익스프레스 대안:** ARIER 휴대용 에어프라이어 3.0L (24V, 원터치, $53.17)
 
-
 판매 제목에 **ARIER Portable Air Fryer, 24V, 3.0L, One-click Easy Operation, Multicooker, for Truck, Ship, Travel, RV, Camping**이라고 적힌 리스팅입니다. 최근 주문 수 38건, 표시 가격 $53.17로 조회됐습니다. 3.0L 소형이지만 **24V 전원**을 표기한 휴대용 제품이라, 가정용 220V 콘센트에 바로 꽂는 형태인지(어댑터 포함 여부)를 판매 페이지에서 확인해야 합니다.
 
 **구매 또는 건너뛰기:** 집 주방의 메인 에어프라이어로는 5L 홈플래닛(39,990원)이 용량·로켓배송 면에서 안전합니다. 알리 ARIER 3.0L($53.17)은 차량·RV·캠핑용 24V 제품이라는 점을 확인한 뒤에만 보조로 고르세요.
-
 
 ## 시나리오: 1–2인 매일 밥, 조리대 한 자리가 아까울 때
 
@@ -110,16 +103,13 @@ automationBuffer: true
 
 **추천: 제벤 디지털 마카롱 밥솥 2–3인용 EUR-RM300W (화이트, 42,900원)**
 
-
 판매 제목에 **제벤, 디지털 마카롱 밥솥, 2–3인용, EUR-RM300W, 화이트**라고 적힌 모델입니다. 조회 가격은 42,900원이고 로켓배송 표시가 있습니다. 2–3인용(1–2컵) 소형으로, 1–2인 가구가 먹을 만큼만 짓고 보온을 길게 하지 않을 때 맞습니다.
 
 **알리익스프레스 대안:** 1.7L 전기밥솥 (단층·2단 겸용, 220V, $10.43)
 
-
 판매 제목에 **1.7L Electric Rice Cooker, Single/Double Layer, 220V, Multi Cooker, Non-Stick, Smart Mechanical, Steamed Rice Pot**라고 적힌 리스팅입니다. 최근 주문 수 420건, 표시 정가 $11.89에서 12% 할인된 $10.43로 조회됐습니다. 1.7L 용량에 220V 전원을 표기한 기계식 전기밥솥입니다.
 
 **구매 또는 건너뛰기:** 매일 안정적으로 밥을 짓고 A/S를 기대하려면 제벤 42,900원가 맞고, 밥솥 기능이 단순해도 가장 저렴한 1.7L를 원하면 알리 제품($10.43)을 보세요. 두 제품 모두 상부 증기 배출 여유를 남겨 두어야 합니다.
-
 
 ## 시나리오: 책상·틈새 먼지, 매일 2분이면 끝내고 싶을 때
 
@@ -132,7 +122,6 @@ automationBuffer: true
 판매 제목에 **홈플래닛, 무선 핸디 청소기**라고 적힌 모델입니다. 조회 가격은 27,990원이고 로켓배송 표시가 있습니다. 2만 원대 후반의 무선 핸디형으로, 책상·차량·틈새 청소용으로 부담 없이 꺼내 쓸 수 있는 가격대입니다.
 
 **알리익스프레스 대안:** MIJIA 차량용·틈새 핸디 청소기 MJXCQ01QW (21kPa, 150mL, 2400mAh, $57.97)
-
 
 판매 제목에 **MIJIA Car Vacuum Cleaner MJXCQ01QW, 21kPa Suction, 150mL Dust Cup, 2400mAh Battery, Washable Filter Element**라고 적힌 리스팅입니다. 최근 주문 수 6,478건, 표시 정가 $115.95에서 50% 할인된 $57.97로 조회됐습니다. 흡입력 21kPa·먼지통 150mL·2,400mAh 배터리를 표기한 차량용 핸디 청소기입니다.
 

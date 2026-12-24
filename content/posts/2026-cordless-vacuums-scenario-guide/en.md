@@ -20,7 +20,7 @@ liveData: false
 imageSearchKeywords:
   - cordless stick vacuum cleaner
   - cordless vacuum hardwood floor
-updatedAt: '2026-12-20T12:22:41.244Z'
+updatedAt: '2026-12-24T10:14:51.849Z'
 coverImage: >-
   /images/posts/2026-cordless-vacuums-scenario-guide/cordless-stick-vacuum-cleaner-cover.jpg
 coverImageAlt: cordless stick vacuum cleaning a home floor
@@ -54,7 +54,6 @@ The listing reads Homea wireless vacuum, model 90D. The checked price on 20 Dece
 
 **AliExpress alternative:** Uwant V500 Ultra auto dust-emptying cordless vacuum, 28,000Pa, UV-C, 100° green-light dust visualisation ($129.47)
 
-
 The listing reads Uwant V500 Ultra, automatic dust emptying, pet cleaner, UV-C sanitising lamp, 28,000Pa, 100° green-light dust visualisation, compact wireless handheld. It showed 1,997 recent orders at $129.47, a 10% discount from $144.89. At a similar price to the Homea 90D (about ₩180,000 equivalent) it lists an auto-empty dock, UV-C and green light — more convenience features for the money. Weigh overseas shipping, plug type (220V) and no warranty; for fast delivery and local service, the Homea 90D is safer.
 
 <p><a href="https://link.coupang.com/a/jDvBsnNTlk" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current Homea 90D cordless vacuum price on Coupang →</strong></a></p>
@@ -69,7 +68,6 @@ The listing reads HanKyoungHee, strong suction, Power Force cordless vacuum, 202
 
 **AliExpress alternative:** Dyson V7/V8 compatible pre-filter and HEPA post-filter kit ($3.29)
 
-
 The listing reads replacement pre-filter and post-filter for Dyson V7/V8 cordless vacuums (pre-filter and HEPA post-filter kit). It showed 1,957 recent orders at $3.29, a 50% discount from $6.58. If you already use a Dyson V7 or V8, this is a cheap consumable to replace a clogged filter during winter fine-dust and pet-hair season. It is a **compatible filter**, not a Dyson vacuum — confirm your model (V7/V8) before ordering.
 
 ## Scenario: pet shedding on bedding and carpets
@@ -82,7 +80,6 @@ The listing reads latest Vibre cordless stick vacuum, BLDC, strong-suction vacuu
 
 **AliExpress alternative:** HTMCK direct-drive replacement head (V7, V8, V10, V11, V15 compatible, LED dust display) ($20.39)
 
-
 The listing reads HTMCK direct-drive replacement cleaner head, LED dust display, compatible with Dyson V7, V8, V10, V11 and V15 cordless vacuums. It showed 1,788 recent orders at $20.39, a 50% discount from $40.78. For Dyson owners whose head is worn or who want to add a motorised head for pet hair, this is a **compatible replacement head**. Confirm the compatible model (V7–V15) and note it is not a genuine part.
 
 ## Scenario: holiday-guest deep clean with automatic dust emptying
@@ -94,7 +91,6 @@ The listing reads HTMCK direct-drive replacement cleaner head, LED dust display,
 The listing reads latest Chaison AI auto-charging dust-emptying all-in-one smart tower cordless vacuum, AI TOWER, white. The checked price was ₩190,000 with Rocket Delivery. A whole-home clean before year-end guests is easier with an **auto-empty dock** that removes the chore of emptying the bin. The AI TOWER lists auto-charging, auto dust emptying and an all-in-one tower; check dock size, power connection, run time and suction on the product page. The title describes the base vacuum configuration, and a mop kit option may be sold separately, so confirm the selected option.
 
 **AliExpress alternative:** Dyson V10/SV12 compatible HEPA filter ($3.59)
-
 
 The listing reads Dyson V10/SV12 filter HEPA accessory, washable filter, replacement cleaning part. It showed 1,953 recent orders at $3.59, a 3% discount from $3.71. For Dyson V10 and SV12 owners, it is a compatible HEPA filter to swap in or keep spare after a deep clean. Confirm V10/SV12 compatibility, and dry a washed filter completely before refitting.
 

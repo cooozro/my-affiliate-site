@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: '11931271'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11931271/pexels-photo-11931271.jpeg?auto=compress&cs=tinysrgb&w=1280
-updatedAt: '2026-12-23T04:27:38.378Z'
+updatedAt: '2026-12-24T10:14:52.137Z'
 automationBuffer: true
 publishedAt: '2026-07-20T08:28:51.349Z'
 ---

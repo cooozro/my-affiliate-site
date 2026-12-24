@@ -1,38 +1,38 @@
 {
   "slug": "2026-television-model-deep-dive",
-  "hash": "3561cec6f03fd7df4098f73c7cbd89be6baac258280f694ecfec3ecd9f43ae68",
+  "hash": "2bc90f7cc70afcb1bce1e255700ae0151accc4942be3d783119674ea2e38f6bd",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "Both English and Korean editions of the article are exceptionally substantive, highly detailed, well-formatted, and completely free of AdSense or E-E-A-T policy risks. Clear affiliate disclosures are present in both languages, specs and dates are internally consistent, and complete locale parity is ",
+  "summary": "Both English and Korean editions of the television model deep-dive are substantive, accurate, and include clear local affiliate disclosures, strong comparative metrics, and full locale parity.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited topics, no misleading promises, no spammy keyword stuffing. Clean and professional tech review style."
+      "note": "No prohibited content, deceptive practices, or low-value boilerplate. Clear tech deep-dive with realistic editorial insights."
     },
     "originality": {
       "ok": true,
-      "score": 100,
-      "note": "Deeply substantive with concrete models, price bands, viewing distance math, power cost worked examples, and pros/cons tables."
+      "score": 95,
+      "note": "Provides concrete specs, pricing bands, distance-to-size calculations, power consumption math, and clear comparisons against rival models."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosure present right at the top in both the English and Korean editions."
+      "note": "Clear and prominent affiliate disclosures are present at the very top of both the English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 100,
-      "note": "Reasonable and verifiable spec references, properly contextualized as based on manufacturer specs and open reviews as of Dec 24, 2026."
+      "score": 95,
+      "note": "Claims are properly qualified as based on manufacturer specs and public reviews as of December 24, 2026, without making absolute or medical guarantees."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete, cover identical structures, features, pricing context, and cross-links without leftover placeholder notes."
+      "note": "Complete and accurate translation/adaptation across both EN and KO editions with matching structure and no draft markers."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T09:11:24.983Z"
+  "reviewedAt": "2026-12-24T10:14:36.352Z"
 }

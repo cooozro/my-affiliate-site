@@ -16,7 +16,7 @@ contentProfile: explainer
 topicId: electric-blankets
 topicCluster: home-appliances
 writingProvider: deepseek
-updatedAt: '2026-12-23T04:27:52.024Z'
+updatedAt: '2026-12-24T10:15:07.519Z'
 coverImage: >-
   /images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-hanil-official-cover.jpg
 coverImageProvider: coupang-partners

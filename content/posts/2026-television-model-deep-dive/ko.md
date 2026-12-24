@@ -4,7 +4,6 @@ description: >-
   삼성 S95F QD-OLED 스펙, 65인치 시청 거리, HDMI 2.1, 티젠 업데이트, 전력비—2026년 12월 24일 검증, 네오
   QLED급과 비교.
 date: '2026-12-24'
-createdAt: '2026-12-24T06:50:50.000Z'
 tags:
   - 삼성 S95F
   - QD-OLED
@@ -12,7 +11,7 @@ tags:
   - HDMI 2.1
   - 텔레비전
   - 겨울 시청
-draft: true
+draft: false
 noindex: true
 contentProfile: model-deep-dive
 writingMode: stable
@@ -39,7 +38,8 @@ coverImageProvider: pexels
 coverImageAssetId: 9807277
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/9807277/pexels-photo-9807277.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T09:11:27.465Z'
+updatedAt: '2026-12-24T10:14:42.229Z'
+publishedAt: '2026-12-24T10:14:42.229Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

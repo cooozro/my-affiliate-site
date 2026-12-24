@@ -6,7 +6,6 @@ description: >-
   Samsung S95F QD-OLED specs, 65-inch viewing distance, four HDMI 2.1 inputs,
   Tizen smart OS, and power math—checked December 24, 2026 vs LG Neo QLED class.
 date: '2026-12-24'
-createdAt: '2026-12-24T06:50:50.000Z'
 tags:
   - Samsung S95F
   - QD-OLED
@@ -14,7 +13,7 @@ tags:
   - HDMI 2.1
   - television
   - winter streaming
-draft: true
+draft: false
 noindex: true
 contentProfile: model-deep-dive
 writingMode: stable
@@ -43,9 +42,10 @@ coverImageProvider: pexels
 coverImageAssetId: 9807277
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/9807277/pexels-photo-9807277.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T06:54:40.042Z'
+updatedAt: '2026-12-24T10:14:42.229Z'
+publishedAt: '2026-12-24T10:14:42.229Z'
 ---
-> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links added to this article. Model choice follows public specs and listed prices—not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 ## Can OLED hold its own in a bright living room?
 
@@ -217,6 +217,22 @@ This is not a full head-to-head lab article—the site already runs cross-panel 
 | Best if… | You watch films/games in dim-to-moderate light | You watch daytime sports with windows open |
 
 **Why roundups disagree:** Some outlets score **peak window nits**; others score **color accuracy in Filmmaker Mode**; apartment testers weigh **reflection photos** more than lab patterns. The S95F wins composite scores for **mixed HDR gaming**; QN90D-class units win when **sun on the screen** is the everyday enemy.
+
+## Where to buy: Samsung S95F QD-OLED
+
+These listings were returned by the AliExpress affiliate APIs on 24 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. for Master Tech Japan 43 50 55 65 Inch 4K Smart LED TV China Price in Pakistan New Products Television — $168.31
+
+![for Master Tech Japan 43 50 55 65 Inch 4K Smart LED TV China Price in Pakistan New Products Television — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S909ad1210d704fc5922ac0d3f62ce8b3G.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mrwDgByBftnyy1wJLw6qpu6w12JGEOfaZHzvJSceKT7CUVDKDuZINndEkOSTQWdM7ZBGf8Zcdg3k6BPjpTy4EbXsds0D2mERja2V3gb9YFCWjCx3mDksLgcG1jGxJKZO8nr31syvKyp6n97vKheZa6dRJboAT1cQxbzFH88EaB798uPQPTU1zZtbIBmlBjAhjfBe01vMORbyIIUWMRvZzfBeKZ1Xv2qno2AUumW0IEM3FRhwichTYhkhaSNPkArxC4ZdJf0VMKo8ZqBieGrFXXGDNtQD83vdJ8GZln1K0qtbnE1EPplRpvyXqrxM6UQFIa5eYqp8T5KOl1lJD6XwD5PezMOeK1z3LoaXdaRyEI4xnmdhKDOkMPXhgTMaruU5zKw0SooXL2T9cW4JB3fiBXcfsaOGDAvewgEIWfKpbcWZn3kBQSVg2tbnlzVmbxwKTT5sSdGHkCWQiRKvKoP3vUwv9E52UD8NVYCsIQCnYAi8N9toG12dVUMQsqJR5CGDn0ejFpQ7fnAxwb7qkaUiI4i6GLkSBfQhV6H797qpAEmclsmvJrt6umRaFShXbrVF7yAkTcXoIGdYnIUvMLkTpmkL2UC5OqIExlJM38FH7bVIOxOXUbJHs0qyvgOhMY2rlfSbkongQB3jdn0xNLmHAzNstbYEetKL2sJOU6eRKYG9MhSaaScmfIjx7F88neRZNzAI4a8eGS6Qb" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. # for Big Size 48" 49" 50" 55" 65" 75" Curve LED TV 4K, Curved UHD 32 42 43 49 55 60 65 75 85 Inch Smart LED Television 4K TV — $696.03
+
+![# for Big Size 48" 49" 50" 55" 65" 75" Curve LED TV 4K, Curved UHD 32 42 43 49 55 60 65 75 85 Inch Smart LED Television 4K TV — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sec012a5bfe2a4293ba0eee980cd777d5o.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kjErdysCjhE1d43mcx3dHpGRiFpzB0WB3GTnLshL66k78DSWlIwN6BKCuQ0Lgxr21sNQ0ebdM5OdXGuE5OkOQpwIhJpXzH9Db9jSbBsCisanL6iLhSXCxTBnrPk38Py8NXQigzNx2IWuzXwkSLlUapWLJYzMkvr8RQC9kycKlPmLGMKkjoDB0HbnLwtfIfGYosZ1Rc1fpcVzW8Vp7JlAJwRiQuz2df48KP2DuwD45tlGu7K8ae5cSiYXdVJVV0li7fn2TrewxCbpJzY74qtKBYmGiKQGsatlXgvhUu4qgVFox3YZq9XFJGg5QL89IdS3eampbgmWM714ikRCvL5hwm2lkeDBv6WMuvdAtTB4kSvh7CAK3oetEWEEIARGXy9lQVW7UBVse4XGbHod8IT2a2QvTXfqx92lPOrlWcsN4NALbblUc0gXL4zlqWrqHGMAiFKMNBDng2m6hkZ2OghtjjhthVHSH7VhdI06engq4iU0yF266yXl3D8JEJoFBhqfRCfDy24rcLy0v3fYewFSYxyZzPElmUDR0xkON7iv1M4RRtkoQABTbk05g8supwBXcnihn6PsG8mQe0u37s8WahFujqCNVAOc9tLppPOb9YRV2oe2sAjnSSVd8BmaDDtgj1ZIQADYEZOTFSvOy7AIbO1OuLACbFazExmYl2dNAELNovVP2xfOukoqw7WpyH1QtyH6TGixCds5h" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

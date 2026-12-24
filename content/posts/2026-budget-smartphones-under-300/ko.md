@@ -17,7 +17,7 @@ coverImage: >-
   /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg
 coverImageAlt: 책상 위의 스마트폰
 coverImageCredit: Photo by Andrey Matveev / Pexels
-updatedAt: '2026-12-21T09:17:31.457Z'
+updatedAt: '2026-12-24T10:14:49.043Z'
 automationBuffer: true
 publishedAt: '2026-06-26T02:57:56.000Z'
 coverImageProvider: pexels
@@ -83,7 +83,6 @@ noindex: false
 
 **추천 시나리오:** 통신사 약정 없이 알뜰폰 유심으로 쓰는 부모님·학생용 폰.
 
-
 ### 3. 삼성전자 갤럭시 A17 자급제 SM-A175N — 318,950원
 
 ![삼성전자 갤럭시 A17 자급제 SM-A175N (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/RXhCUqmHrwnu-uplReyaIf-CokFgEeha8BvHhF7hlAgeoLYOpvj75_JKpYXTaji8oiK9t2xBKglwsUj7PT1_KxI8f9tPQTfvAESUZOozPHyyM0oBavMml0VlcENcVlCXp7_4pXUQD_Ba49pffKCuDD135Tkmcm1m69s7-zh8SQqs3feiSaZLk3SjffKuMPDP8X0pKUSeQ4Zf83kwGEcINJTHda7TsTymHxN3rU5hJ7k5yWbiCV0huS1iKDTGn2et5kcFHhvk8wqYfBnmLrYlaCthnlWJurP9rYlW7x1HCz8MnqiO7dOqn-9RKnNYWXPo4ZDyCbds7sUOfe2FDpkfwlZAtxhsDdzhygqsuNmwL_eVOwbj9E8QYOgbMnxzd8OyxqUDJL1UtnPXMyJE6o9bQ9dFzmsIrTO0LprtljRJWKJ38Zee0ywATZ2IFbkFEcHJvSWt2LjUbmV7giVs5_-UrBN7bn9Am9KoOAjVNGg78ZXpr6wJgvCj_koV5oi_Si9BxRklwDvqC5-51X6QVOoJBr3cu1_58egvXZJ4fZM4XaiW1zc=)
@@ -112,7 +111,6 @@ noindex: false
 
 **추천 시나리오:** 신품보다 카메라·성능을 우선하고, 리퍼 보증 조건을 확인할 수 있는 경우.
 
-
 ### 5. 모토로라 G56 5G 256GB 자급제 공기계 — 339,000원
 
 판매 제목에 모토로라 G56 5G, 256GB, 자급제 공기계 새상품이라고 적힌 모델입니다. 조회 가격은 339,000원이고 배송 조건 표시가 있습니다. 이 글의 쿠팡 5종 중 가장 비싸지만, 제목에 5G와 256GB 저장공간이 명시된 모델입니다.
@@ -124,7 +122,6 @@ noindex: false
 **한계:** 칩셋·배터리·국내 5G 밴드·업데이트 기간 확인이 필요합니다.
 
 **추천 시나리오:** 저장공간 256GB와 5G를 자급제 신품으로 34만 원 안팎에 원하는 경우.
-
 
 ## 알리익스프레스에서 고르는 30만 원 이하 스마트폰 4종 (2026년 12월 20일 조회)
 
@@ -140,7 +137,6 @@ noindex: false
 
 **추천 시나리오:** 국내 통신 호환을 확인한 뒤, 서브폰·여행용으로 가장 저렴한 스마트폰을 원하는 경우.
 
-
 ### 2. Blackview Wave 7C (6.56인치 HD+, 5000mAh, 64GB, IP54) — $137.06
 
 판매 제목에 6.56인치 HD+ IPS 디스플레이, 5000mAh, 64GB, IP54, 32MP 카메라, AI 폰이라고 적힌 리스팅입니다. 최근 주문 수 295건, 표시 정가 $152.29에서 10% 할인된 $137.06으로 조회됐습니다. 5000mAh와 IP54(생활 방수)를 표기한 보급형 모델입니다.
@@ -152,7 +148,6 @@ noindex: false
 **한계:** HD+ 해상도·64GB 저장공간은 아쉽고, 칩셋·램 표기가 없습니다.
 
 **추천 시나리오:** 통화·메시지·간단한 영상 위주로 저렴한 서브폰을 찾는 경우.
-
 
 ### 3. Cubot KingKong ES 5 (6.88인치 120Hz, 24GB 램, 256GB, 7000mAh) — $170.99
 
@@ -166,7 +161,6 @@ noindex: false
 
 **추천 시나리오:** 배터리와 저장공간을 최우선으로 하는 야외·여행용 서브폰.
 
-
 ### 4. realme P4 Lite (6.8인치 120Hz, 7000mAh, NFC) — $209.90
 
 판매 제목에 글로벌 버전, NFC, 7000mAh 배터리, 6.8인치 120Hz LCD 화면이라고 적힌 리스팅입니다. 최근 주문 수 233건, 표시 정가 $524.75에서 60% 할인된 $209.90으로 조회됐습니다. 이 글의 알리 4종 중 가장 비싸지만, 글로벌 버전·7000mAh·120Hz를 표기한 모델입니다.
@@ -178,7 +172,6 @@ noindex: false
 **한계:** 칩셋·램·저장용량·국내 호환·서비스 거점 확인이 필요합니다.
 
 **추천 시나리오:** 큰 화면과 대용량 배터리를 원하면서 글로벌 버전을 선호하는 경우.
-
 
 ## 용도별로 다시 맞춰 보는 선택
 

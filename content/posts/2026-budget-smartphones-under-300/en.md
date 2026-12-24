@@ -17,7 +17,7 @@ coverImage: >-
   /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg
 coverImageAlt: budget smartphone on a desk
 coverImageCredit: Photo by Andrey Matveev / Pexels
-updatedAt: '2026-12-21T09:17:31.456Z'
+updatedAt: '2026-12-24T10:14:48.994Z'
 automationBuffer: true
 publishedAt: '2026-06-26T02:57:56.000Z'
 coverImageProvider: pexels
@@ -83,7 +83,6 @@ The listing names Samsung Galaxy Jump 4, 128GB, model SM-M366, unused carrier-fr
 
 **Recommended scenario:** A parent's or student's phone on a prepaid SIM with no contract.
 
-
 ### 3. Samsung Galaxy A17 unlocked SM-A175N — ₩318,950
 
 ![Samsung Galaxy A17 unlocked SM-A175N (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/RXhCUqmHrwnu-uplReyaIf-CokFgEeha8BvHhF7hlAgeoLYOpvj75_JKpYXTaji8oiK9t2xBKglwsUj7PT1_KxI8f9tPQTfvAESUZOozPHyyM0oBavMml0VlcENcVlCXp7_4pXUQD_Ba49pffKCuDD135Tkmcm1m69s7-zh8SQqs3feiSaZLk3SjffKuMPDP8X0pKUSeQ4Zf83kwGEcINJTHda7TsTymHxN3rU5hJ7k5yWbiCV0huS1iKDTGn2et5kcFHhvk8wqYfBnmLrYlaCthnlWJurP9rYlW7x1HCz8MnqiO7dOqn-9RKnNYWXPo4ZDyCbds7sUOfe2FDpkfwlZAtxhsDdzhygqsuNmwL_eVOwbj9E8QYOgbMnxzd8OyxqUDJL1UtnPXMyJE6o9bQ9dFzmsIrTO0LprtljRJWKJ38Zee0ywATZ2IFbkFEcHJvSWt2LjUbmV7giVs5_-UrBN7bn9Am9KoOAjVNGg78ZXpr6wJgvCj_koV5oi_Si9BxRklwDvqC5-51X6QVOoJBr3cu1_58egvXZJ4fZM4XaiW1zc=)
@@ -112,7 +111,6 @@ Refurbished is not new. An A-grade is assigned by a cosmetic and functional insp
 
 **Recommended scenario:** You value camera and performance over new, and can verify the refurb warranty terms.
 
-
 ### 5. Motorola G56 5G 256GB unlocked carrier-free — ₩339,000
 
 The listing names Motorola G56 5G, 256GB, and unlocked carrier-free new unit. At ₩339,000 with delivery included it is the priciest of the five Coupang models, but 5G and 256GB storage are stated in the title.
@@ -124,7 +122,6 @@ The title has no chipset, battery capacity, screen size, or update period. Motor
 **Limits:** Chipset, battery, Korean 5G bands and update period need checking.
 
 **Recommended scenario:** 256GB storage and 5G as a new unlocked phone around ₩340,000.
-
 
 ## Four smartphones under ₩300,000 on AliExpress (20 December 2026)
 
@@ -140,7 +137,6 @@ Imported phones require checking Korean carrier bands (LTE and 5G), VoLTE suppor
 
 **Recommended scenario:** After confirming Korean network compatibility, the cheapest secondary or travel phone.
 
-
 ### 2. Blackview Wave 7C (6.56-inch HD+, 5000mAh, 64GB, IP54) — $137.06
 
 The listing names a 6.56-inch HD+ IPS display, 5000mAh, 64GB, IP54, a 32MP camera and "AI phone". It showed 295 recent orders at $137.06 after 10% off the $152.29 list price — a budget model stating 5000mAh and IP54 (splash resistance).
@@ -152,7 +148,6 @@ An HD+ panel looks less sharp than FHD+ at the same size, and 64GB can run short
 **Limits:** HD+ panel and 64GB are modest; chipset and RAM are not stated.
 
 **Recommended scenario:** Cheap secondary phone for calls, messages and light video.
-
 
 ### 3. Cubot KingKong ES 5 (6.88-inch 120Hz, 24GB RAM, 256GB, 7000mAh) — $170.99
 
@@ -166,7 +161,6 @@ Rugged phones trade thickness and weight for impact and water resistance. The ti
 
 **Recommended scenario:** An outdoor or travel secondary phone with battery and storage first.
 
-
 ### 4. realme P4 Lite (6.8-inch 120Hz, 7000mAh, NFC) — $209.90
 
 The listing names a global version, NFC, 7000mAh battery and a 6.8-inch 120Hz LCD screen. It showed 233 recent orders at $209.90 after 60% off the $524.75 list price. It is the priciest of the four AliExpress picks, but states global version, 7000mAh and 120Hz.
@@ -178,7 +172,6 @@ Chipset, RAM, storage and Android version are not in the title. 7000mAh helps ba
 **Limits:** Chipset, RAM, storage, Korean compatibility and service points need checking.
 
 **Recommended scenario:** A large screen and big battery from a global-version listing.
-
 
 ## Picking again by use case
 

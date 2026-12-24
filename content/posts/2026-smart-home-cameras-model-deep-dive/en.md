@@ -37,7 +37,7 @@ coverImageProvider: pexels
 coverImageAssetId: 30133501
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/30133501/pexels-photo-30133501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T06:50:21.579Z'
+updatedAt: '2026-12-24T10:15:01.627Z'
 publishedAt: '2026-12-24T06:50:21.579Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
@@ -236,3 +236,13 @@ Snow covering the panel stops charging until cleared. Low sun paths also reduce 
 **Verdict: buy for solar outdoor dual-view with local clips; skip if you need indoor 24/7 NVR or hate managing storage limits.**
 
 The eufy SoloCam S340 earns attention for **steerable dual-lens 3K**, **subscription-optional local recording**, and a **credible winter outdoor envelope** when solar gets real sun. The trade is architectural: **8 GB on-camera storage is tight**, **Wi-Fi is 2.4 GHz only**, and **motion-only capture** leaves deliberate gaps. Add **HomeBase S380 and a HDD** if year-end travel means you want **weeks of porch history** without Ring-style monthly tax. If your real need is a **heated-bedroom indoor cam**, shop the indoor checklist in our explainer instead—but for **porch and driveway proof during holiday travel**, this model is a coherent, spec-backed pick at about **$200–$350** all-in depending on hub and drive choices.
+
+## Who should buy
+
+- Shoppers whose room and install path match this eufy SoloCam S340 review
+- Anyone who wants noise, power, and install limits before buying
+
+## Who should skip
+
+- A portable or split unit fits the space better
+- Window or power constraints make this install unrealistic

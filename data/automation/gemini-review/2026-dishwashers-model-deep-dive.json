@@ -1,0 +1,38 @@
+{
+  "slug": "2026-dishwashers-model-deep-dive",
+  "hash": "478fbb2cfc68564a317ac93d71f34a1afbb01386ffda3f33327867762bbfd8ae",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions are comprehensive, feature clear affiliate disclosures, and correctly analyze the Bosch 800 Series dishwasher with specific specs, dimensions, noise metrics, and utility math without any policy violations.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Clean, highly informative review article adhering strictly to Google AdSense guidelines with no prohibited content or misleading claims."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides concrete specs, place settings, dB(A) ratings, utility cost math, and realistic trade-offs specific to the Bosch SHPM88Z75N model."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear and prominent affiliate disclosures are present at the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are carefully framed around manufacturer specifications and published Energy Guide bands, explicitly noting that tests are based on specs rather than in-house lab evaluations."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 95,
+      "note": "Full parity between EN and KO editions covering identical sections, comparative tables, FAQs, and purchasing considerations."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T10:14:37.953Z"
+}

@@ -32,7 +32,7 @@ coverImageProvider: pexels
 coverImageAssetId: '14971920'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/a-couple-watching-a-movie-displayed-on-a-wall-from-a-projector-next-to-a-christmas-tree-14971920/
-updatedAt: '2026-12-21T16:20:22.000Z'
+updatedAt: '2026-12-24T10:14:58.289Z'
 publishedAt: '2026-12-21T07:20:24.268Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published specs (native resolution, brightness standard, throw ratio), smart features, and listing prices — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
@@ -76,7 +76,7 @@ Prices are as retrieved through the Coupang Partners API on 20 December 2026 and
 | DS HY300 | 1280×720 (published spec for the HY300 family) | 120–150 ANSI (family spec) | 1.37:1 (family) | 180° angle adjust, Android, mirroring | ₩44,900 |
 | Auto-keystone mini projector Q7 | Not stated in the notice ("4K UHD support") | Not stated in the notice | Not stated (OEM material 1.36:1) | Android 13, angle adjust, auto keystone | ₩148,500 |
 | OBE Oray Go | 1920×1080 | 400 ISO lumens | 1.2:1 | VIDAA, built-in officially certified Netflix, 120° gimbal | ₩299,800 |
-| XGIMI MoGo 4 | 1920×1080 | 450 ISO lumens | 1.2:1 | Google TV (licensed Netflix), built-in battery | ₩717,990 |
+| XGIMI Mo Go 4 | 1920×1080 | 450 ISO lumens | 1.2:1 | Google TV (licensed Netflix), built-in battery | ₩717,990 |
 | XGIMI Horizon 20 Max | 3840×2160 | 5,700 ISO lumens | 1.2–1.5:1 | Google TV, RGB triple laser, optical zoom and lens shift | ₩3,831,000 |
 
 ### DS HY300 projector — ₩44,900

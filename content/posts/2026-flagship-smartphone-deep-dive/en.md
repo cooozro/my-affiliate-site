@@ -23,7 +23,7 @@ coverImageAlt: flagship smartphone on a desk for editorial comparison
 coverImageAltKo: 편집부 비교용 책상 위 플래그십 스마트폰
 coverImageCredit: Official press image courtesy of Apple (Press Kit / Media Gallery)
 coverImageProvider: press-kit
-updatedAt: '2026-12-21T09:17:37.181Z'
+updatedAt: '2026-12-24T10:14:54.724Z'
 publishedAt: '2026-08-18T02:09:25.841Z'
 automationBuffer: true
 ---
@@ -103,7 +103,6 @@ The listing reads **Google Pixel 10 Pro, smartphone, US version, unlocked unit**
 
 **Best scenario:** a buyer who can check carrier and warranty terms and wants the Pixel camera and software for the least money.
 
-
 ### 4. Asspuxk Pixel 10 Pro XL compatible magnetic ring stand case + film set — ₩13,900
 
 The listing reads **Asspuxk, Pixel 10 Pro XL compatible, magnetic ring stand, translucent matte case, strap, screen protector film, camera protector film set**. The price checked on 20 December 2026 is ₩13,900 with Rocket Delivery.
@@ -114,7 +113,6 @@ The listing reads **Asspuxk, Pixel 10 Pro XL compatible, magnetic ring stand, tr
 
 **Best scenario:** finishing case, film and camera protection for a Pixel 10 Pro XL for about ₩14,000.
 
-
 ### 5. Flat iPhone 17 clear magnetic case — ₩26,600
 
 The listing reads **Flat, iPhone 17, clear, magnetic case**. The price checked on 20 December 2026 is ₩26,600 with no Rocket Delivery badge.
@@ -124,7 +122,6 @@ The listing reads **Flat, iPhone 17, clear, magnetic case**. The price checked o
 **Limits:** ₩26,600 is not cheap, and it may be for the base iPhone 17 rather than the 17 Pro — check compatibility.
 
 **Best scenario:** showing an iPhone 17's colour while using MagSafe accessories.
-
 
 AliExpress has cases and MagSafe power banks for all three cheaper than Coupang. Prices are in dollars; select the exact model option and check delivery time.
 
@@ -140,7 +137,6 @@ The listing reads **Transparent Electroplated Magnetic Stand Case Cover For Sams
 
 **Best scenario:** adding a MagSafe stand and wireless-charging case to a Galaxy S26 Ultra cheaply.
 
-
 ### 2. iPhone 17 Pro compatible luxury matte magnetic case — $13.03
 
 ![iPhone 17 Pro compatible matte magnetic case (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sfc0976145db44623ba095eeb595fb025o.jpg)
@@ -153,7 +149,6 @@ The listing reads **Luxury Magnetic Matte Soft Phone Case For iPhone 17 Pro Max 
 
 **Best scenario:** a fingerprint-resistant matte case with MagSafe for an iPhone 17 Pro.
 
-
 ### 3. Pixel 10 Pro XL compatible MagSafe metal lens-frame case — $40.96
 
 The listing reads **Case For Google Pixel 10 Pro XL 11 Pixel11 For MagSafe Magnetic Cooling Honeycomb Mesh Protective Cover Metal Lens Frame Shell**. It was $40.96 (0% off, 879 recent orders, 94.1% rating).
@@ -164,7 +159,6 @@ The listing reads **Case For Google Pixel 10 Pro XL 11 Pixel11 For MagSafe Magne
 
 **Best scenario:** a Pixel 10 Pro XL wanting MagSafe and metal lens protection together.
 
-
 ### 4. UGREEN Magflow Air magnetic power bank 5000mAh (Qi2 15W, 20W) — $42.10
 
 The listing reads **UGREEN Ultra Slim 20W Qi2 15W Magnetic Power Bank 5000mAh Magflow Air PowerBank for Magsafe Wireless Charging for iPhone 17 Pro**. It was $42.10 (0% off, 2,991 recent orders).
@@ -174,7 +168,6 @@ The listing reads **UGREEN Ultra Slim 20W Qi2 15W Magnetic Power Bank 5000mAh Ma
 **Limits:** 5000mAh is about one phone charge, short for a full day; wireless charging depends on case thickness and alignment.
 
 **Best scenario:** a light top-up for a flagship phone still in its case.
-
 
 ## FAQ
 

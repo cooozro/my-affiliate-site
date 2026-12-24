@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: 16423102
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/16423102/pexels-photo-16423102.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-21T09:17:31.548Z'
+updatedAt: '2026-12-24T10:15:01.390Z'
 automationBuffer: true
 publishedAt: '2026-07-08T07:17:54.698Z'
 ---
@@ -85,7 +85,6 @@ The listing reads ipTIME, home cam, 3 megapixels, fixed type, home CCTV, baby ca
 
 ### 2. AMSKY home cam for home CCTV (indoor, Wi-Fi, 2K, 360-degree pan) — ₩29,900
 
-
 The listing reads AMSKY, home cam, home CCTV camera, indoor, Wi-Fi, 2K, 360-degree rotation. The checked price was ₩29,900 with Rocket Delivery. A value pan model with 2K and 360-degree rotation under ₩30,000, suited to sweeping a whole room or following movement. Check on the product page whether pan range and tracking can be set in the app, and whether it has night mode and two-way audio.
 
 **Strengths:** A 2K, 360-degree pan home cam for ₩29,900 with Rocket Delivery.
@@ -94,9 +93,7 @@ The listing reads AMSKY, home cam, home CCTV camera, indoor, Wi-Fi, 2K, 360-degr
 
 **Recommended scenario:** A pan camera under ₩30,000 to sweep a whole room.
 
-
 ### 3. TP-Link home security Wi-Fi camera Tapo C110 — ₩39,800
-
 
 The listing reads TP-Link, home security Wi-Fi camera, Tapo C110. The checked price was ₩39,800 with Rocket Delivery. It is a basic indoor camera in the TP-Link Tapo app ecosystem, so several cameras can be managed on one screen. Resolution, field of view, night mode and storage are not in the title, so confirm them on the product page and in the Tapo app plan details.
 
@@ -105,7 +102,6 @@ The listing reads TP-Link, home security Wi-Fi camera, Tapo C110. The checked pr
 **Limits:** Resolution, night performance and subscription structure are not in the title.
 
 **Recommended scenario:** Building an indoor camera setup managed through the Tapo app.
-
 
 ### 4. TP-Link 4K 8MP indoor pan AI home security Wi-Fi camera Tapo C250 — ₩78,700
 
@@ -123,7 +119,6 @@ The listing reads TP-Link, 4K 8 megapixels, indoor, pan, AI, home security Wi-Fi
 
 ### 5. TP-Link 2K QHD magnetic-base wireless security camera, indoor/outdoor, Tapo C425 — ₩119,000
 
-
 The listing reads TP-Link, 2K QHD, magnetic base, wireless security camera, indoor/outdoor, Tapo C425. The checked price was ₩119,000 with Rocket Delivery. Its magnetic base and wireless design install without wiring and it works indoors and outdoors for the entryway, balcony or yard. As a battery model, battery life is limited and drains faster in cold winter outdoor use — check charging interval and the water- and dust-resistance rating on the product page.
 
 **Strengths:** 2K QHD, magnetic-base wireless, indoor/outdoor Tapo C425 for ₩119,000 with Rocket Delivery.
@@ -132,11 +127,9 @@ The listing reads TP-Link, 2K QHD, magnetic base, wireless security camera, indo
 
 **Recommended scenario:** Installing a wireless indoor/outdoor camera at an entryway or balcony without an outlet.
 
-
 ## Four home cameras and accessories on AliExpress (20 December 2026)
 
 ### 1. Boykeep 2K pet and baby camera (5G/2.4GHz Wi-Fi, 360 pan-tilt, two-way audio, night vision) — $15.01
-
 
 The listing reads Boykeep, 2K, pet and baby camera, 5G/2.4GHz Wi-Fi, indoor security, 360-degree pan-tilt, two-way audio, night vision. It showed 4,938 recent orders at $15.01, a 49% discount from $30.03. A value indoor camera listing 2K, 360 pan, two-way audio and night vision for around $15. App quality, cloud fees and local usability should be checked on the product page.
 
@@ -146,9 +139,7 @@ The listing reads Boykeep, 2K, pet and baby camera, 5G/2.4GHz Wi-Fi, indoor secu
 
 **Recommended scenario:** Low-cost indoor monitoring of a room or a pet area.
 
-
 ### 2. 4K 8MP Wi-Fi PTZ outdoor camera (dual lens, dual screen, AI auto tracking, iCSee) — $22.07
-
 
 The listing reads 4K 8MP HD Wi-Fi PTZ camera, outdoor, 4MP dual lens, dual screen, AI auto tracking, IP camera, CCTV, audio and video, iCSee app. It showed 8,219 recent orders at $22.07, a 50% discount from $44.14. A dual-lens, dual-screen, auto-tracking outdoor PTZ camera for watching a yard or parking area in one unit. For outdoor installation, check water and dust resistance, power wiring and app security settings.
 
@@ -158,9 +149,7 @@ The listing reads 4K 8MP HD Wi-Fi PTZ camera, outdoor, 4MP dual lens, dual scree
 
 **Recommended scenario:** Low-cost outdoor PTZ coverage of a yard or parking space.
 
-
 ### 3. Mini portable Wi-Fi camera (compact, remote monitoring) — $12.86
-
 
 The listing reads mini portable remote Wi-Fi camera, compact, surveillance cam for home security. It showed 5,195 recent orders at $12.86, a 2% discount from $13.18. An ultra-compact camera for a corner or a desk; the title does not list 360 rotation or 2K. Because it is tiny and inconspicuous, use it only at home and get consent before filming anyone else.
 
@@ -170,9 +159,7 @@ The listing reads mini portable remote Wi-Fi camera, compact, surveillance cam f
 
 **Recommended scenario:** A small secondary camera for a desk or shelf.
 
-
 ### 4. No-drill CCTV camera wall mount — $1.64
-
 
 The listing reads universal non-drilling wall mount for CCTV camera, durable, space-saving holder. It showed 7,502 recent orders at $1.64, a 50% discount from $3.28. It is an accessory that sticks a camera to a wall or door frame without screws — useful in rented flats where drilling is difficult. Check that it holds the camera weight and clean the surface before sticking; do not use it for heavy outdoor cameras.
 
@@ -181,7 +168,6 @@ The listing reads universal non-drilling wall mount for CCTV camera, durable, sp
 **Limits:** Adhesion may fail on heavy cameras or rough surfaces; not for outdoor use.
 
 **Recommended scenario:** Mounting an indoor camera on a wall in a rented flat without drilling.
-
 
 ## FAQ
 

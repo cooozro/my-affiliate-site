@@ -35,7 +35,7 @@ coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/5yxodqbPquS7KSiL51c9ZQ7GvU_oNUSml1x-YoCK183xM7uXUqvibPg5dMcfH0RViYlMiJnF_ddAjP_VYqimgmOik4lKyuwJdTDCAk3iOJ3jamDby9VOFeKUDWG035hILR4VL58TVe72tdZov38zfANbr3PBN6a3A0SM89ImVxVJ61uC_PdrLm6XTRY2t6gi4LXt90w97SVTSaeI76BsHAA43WxvGuEPkcRCOLnhYNRNct7SAVzob8Ytdx1tjSsyt1IpBfvbrqWJ7N947XRtJUFDlbpQJal2FizyXyYODBYMHhCMWm7PeqrbVR1LFn6c8RpUadxI28Kw2rJNkS7PKvmoo36QLv1gkGvuCJH4KSuZM04wAKy48JdjbjXMW0kZgzK-0wY8VDEMz8kphAoz_1HNHn93I89CZXa8kmcxtcjdsIDXmZo-driSOq_zBocqJSAE4CiejLurKrV0nNd1ArlV29eUBCwicQsP8egNdGm1irOv4aCjkY-btZgNvGVLYmxHiUl-P6_-WkBA1QC3c2oI2A==
-updatedAt: '2026-12-21T09:17:31.472Z'
+updatedAt: '2026-12-24T10:14:51.134Z'
 publishedAt: '2026-07-17T02:23:36.986Z'
 automationBuffer: true
 ---
@@ -79,20 +79,17 @@ The listing reads **Orum, 13 m² (4-pyeong), mini portable air conditioner, sing
 
 **AliExpress: Ice Air Cooler 12L Portable Air Conditioner with Remote Control — $117.60**
 
-
 The listing title reads **Ice Air Cooler, 12L, Portable Air Conditioner, with Remote Control**. It showed 88 recent orders at $117.60 (discount 0%). It is a remote-controlled portable cooler with a 12L water tank — an evaporative air cooler, not a compressor air conditioner.
 
 **Strengths:** 88 orders, a remote and a 12L tank in a portable cooler for $117.60.
 
 **Limits:** Without a compressor, cooling feels weak on humid days; plug, voltage and local support need confirming.
 
-
 **Winner:** For true compressor cooling with visit installation, the **Orum (₩178,450)**; for a cheap backup evaporative cooler with a water tank, the **Ice Air Cooler ($117.60)**.
 
 ## 2. Dehumidifier: Lotte Aluminum 12L vs 1000ml mini dehumidifier
 
 **Coupang: Lotte Aluminum dehumidifier 12L — ₩179,000**
-
 
 The listing reads **Lotte Aluminum, dehumidifier, 12L**. The checked price was ₩179,000 with a Rocket Delivery badge. The 12L figure marks a dehumidifier for focused drying of one bedroom or living room; check on the product page whether 12L is daily extraction or tank capacity.
 
@@ -102,9 +99,7 @@ The listing reads **Lotte Aluminum, dehumidifier, 12L**. The checked price was �
 
 **Best for:** Tackling rainy-season humidity in a studio or bedroom properly.
 
-
 **AliExpress: 1000ml portable mini dehumidifier — $24.11**
-
 
 The listing title reads **1pc 1000ml Portable Dehumidifier for Home Office and RV, Eliminate Damp Mold and Moisture**. It showed 1,226 recent orders, with a listed original price of $73.08 discounted 67% to $24.11. It is a small portable unit with a 1,000ml tank.
 
@@ -112,13 +107,11 @@ The listing title reads **1pc 1000ml Portable Dehumidifier for Home Office and R
 
 **Limits:** A 1L tank fills quickly on damp days and cannot dry a whole bedroom; check power, plug and certification.
 
-
 **Winner:** For a whole bedroom or living room, the **Lotte Aluminum 12L (₩179,000)**; for a closet, bathroom or desk corner, the **1000ml mini dehumidifier ($24.11)**.
 
 ## 3. Air fryer: OYEAH 4.5L vs 6L air fryer
 
 **Coupang: OYEAH low-noise air fryer 4.5L, AF-4501 — ₩36,800**
-
 
 The listing reads **OYEAH, low-noise air fryer, 4.5L, home use, AF-4501, instant heating, easy clean**. The checked price was ₩36,800 with a Rocket Delivery badge. The 4.5L basket fits a one- or two-person household cooking snacks or a small piece of protein.
 
@@ -128,16 +121,13 @@ The listing reads **OYEAH, low-noise air fryer, 4.5L, home use, AF-4501, instant
 
 **Best for:** A one- or two-person household cooking snacks often on a narrow worktop.
 
-
 **AliExpress: 6L air fryer with touch screen — $16.84**
-
 
 The listing title reads **6L Air fryer, Multi-functional intelligent touch screen oven, Large capacity**. It showed 5 recent orders, with a listed original price of $28.07 discounted 40% to $16.84. It is a 6L air fryer with a touch screen.
 
 **Strengths:** A 6L touch-screen air fryer for $16.84, a lot of capacity for the price.
 
 **Limits:** Only 5 orders, and a 6L body is larger than 4.5L, which can overwhelm a narrow worktop; plug and certification need checking.
-
 
 **Winner:** For a narrow worktop and Rocket Delivery, the **OYEAH 4.5L (₩36,800)**; for more capacity at a low price, the **6L air fryer ($16.84)**.
 
@@ -159,20 +149,17 @@ The listing reads **Cuckoo, Marshmallow rice cooker, 2-person**. The checked pri
 
 **AliExpress: 1.2L mini electric rice cooker (1–2 people) — $15.43**
 
-
 The listing title reads **Mini Rice Cooker, Automatic Household Kitchen Electric Cooking Machine, 1-2 People, Food Warmer, Steamer, 1.2L**. It showed 282 recent orders, with a listed original price of $32.14 discounted 52% to $15.43. It is a 1.2L mini electric rice cooker for one or two people.
 
 **Strengths:** A 1.2L mini rice cooker at $15.43 with 282 orders behind it.
 
 **Limits:** No heating or control method is stated, overseas support, plug and certification are on you, and keep-warm and steaming performance need checking on the product page.
 
-
 **Winner:** For brand, Rocket Delivery and Korean power, **Cuckoo Marshmallow 2-person (₩52,040)**; for the cheapest mini cooker, the **1.2L mini rice cooker ($15.43)**.
 
 ## 5. Robot vacuum: Homea Clean Station vs ABIR K30 auto-empty dock
 
 **Coupang: Homea robot vacuum with smart mop cleaning, auto-charging Clean Station — ₩289,820**
-
 
 The listing reads **Homea, robot vacuum, smart mop cleaning, strong suction, auto-charging, white, Clean Station**. The checked price was ₩289,820 with a Rocket Delivery badge. It lists a mop-capable robot vacuum together with an auto-charging dock (Clean Station).
 
@@ -182,16 +169,13 @@ The listing reads **Homea, robot vacuum, smart mop cleaning, strong suction, aut
 
 **Best for:** Automating daily floor cleaning in a small home.
 
-
 **AliExpress: ABIR K30 robot vacuum (auto-empty dock, 6500PA) — $190.00**
-
 
 The listing title reads **Robot Vacuum Cleaner ABIR K30 with Auto-empty Dock, 6500PA Suction, Multi-Floor Maping, Customized Wet Dry Room Cleaning**. It showed 71 recent orders, with a listed original price of $950.00 discounted 80% to $190.00. It is a mop-capable robot vacuum that states an auto-empty dock and 6500PA suction.
 
 **Strengths:** An auto-empty dock, 6500PA and wet/dry cleaning stated for $190.00.
 
 **Limits:** Only 71 orders, plus overseas support, plug and certification to consider, and you need to confirm on the product page that the dock is powered dust emptying and how big it is.
-
 
 **Winner:** For local support and Rocket Delivery, the **Homea Clean Station (₩289,820)**; for an auto-empty dock at a lower price, the **ABIR K30 ($190.00)**.
 

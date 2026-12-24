@@ -30,7 +30,7 @@ coverImageProvider: pexels
 coverImageAssetId: 8533358
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8533358/pexels-photo-8533358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-21T09:17:31.561Z'
+updatedAt: '2026-12-24T10:15:03.073Z'
 publishedAt: '2026-07-08T02:58:57.557Z'
 automationBuffer: true
 ---
@@ -158,9 +158,9 @@ For e-books and carrying around, 8–9 inches; for video, lectures, and notes, 1
 | Samsung Galaxy Tab A9+ (₩285,000) | Buyers wanting a big screen and Samsung service under ₩300,000 | Budget buyers or anyone not checking the storage option |
 | Samsung Galaxy Tab A9 8.7-inch (₩272,490) | E-books, light video, and a carry-around secondary tablet | Anyone expecting a large lecture or note-taking screen |
 | Lenovo Tab 10.1 (₩229,000) | Buyers wanting a 10-inch entry tablet in the ₩220,000s | Anyone needing demanding games or video editing |
-| iMuz MuPad K11 LTE (₩274,550) | Users who need internet outdoors without Wi-Fi | Anyone who will only use Wi-Fi without an LTE plan |
+| i Muz Mu Pad K11 LTE (₩274,550) | Users who need internet outdoors without Wi-Fi | Anyone who will only use Wi-Fi without an LTE plan |
 | Teclast T65 13.4-inch ($174.10) | Buyers wanting a big 120Hz screen under about ₩250,000 | Anyone worried about domestic service or virtual RAM claims |
-| Cubot TAB KingKong Mini ($179.99) | Campers and outdoor users wanting long battery | Anyone who does not need an 8.68-inch rugged tablet |
+| Cubot TAB King Kong Mini ($179.99) | Campers and outdoor users wanting long battery | Anyone who does not need an 8.68-inch rugged tablet |
 | 10-inch Android 16 ($84.11) | A cheap 10-inch video tablet | Anyone whose work needs more than 3GB-class performance |
 | DS808 10-inch ($64.28) | The cheapest e-book and YouTube tablet | Anyone worried about Android 12 app compatibility |
 

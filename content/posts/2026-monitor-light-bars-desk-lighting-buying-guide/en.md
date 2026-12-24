@@ -29,7 +29,7 @@ coverImageCredit: Photo by juliane Monari / Pexels
 coverImageProvider: pexels
 coverImageAssetId: '30768272'
 coverImageSourceUrl: 'https://www.pexels.com/photo/cozy-workspace-with-monitor-and-snack-30768272/'
-updatedAt: '2026-12-21T18:17:29.000Z'
+updatedAt: '2026-12-24T10:14:58.530Z'
 publishedAt: '2026-12-21T09:17:30.886Z'
 ---
 > **Affiliate disclosure:** This guide includes Coupang Partners and AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product selection and comparison criteria are based on published manufacturer specs, listing data, safety-certification information, and price — not on commission rates. Coupang prices are from the Coupang Partners API on 20 December 2026 (Korean won); AliExpress prices, original prices, discount percentages, buyer ratings, order counts, and store names are from the AliExpress Affiliate API on the same day (US dollars), and both change often.
@@ -73,7 +73,7 @@ Prices are as retrieved through the Coupang Partners API on 20 December 2026 and
 
 | Model | Published specs | Mounting fit | Price (20 Dec 2026) |
 | --- | --- | --- | --- |
-| BenQ ScreenBar Halo 2 | Ra≥95, Rf≥96, 1,000+ lux at 50cm, 2700–6500K, front and rear lights, wireless dial | Flat and curved (1800R), 0.43–6cm | ₩231,570 |
+| Ben Q Screen Bar Halo 2 | Ra≥95, Rf≥96, 1,000+ lux at 50cm, 2700–6500K, front and rear lights, wireless dial | Flat and curved (1800R), 0.43–6cm | ₩231,570 |
 | Xiaomi 1S Mijia Monitor Light Bar (MJGJD02YL) | Ra95, 300lm (3,900K), 2700–6500K, 5W, Bluetooth remote | Up to 32mm | ₩39,900 |
 | Baseus 4th gen blue-light-blocking screen bar | 44.2cm, 3-step plus stepless brightness, 2700/4000/6300K (reviews), touch, rear mood light | Flat 5–40mm | ₩44,010 |
 | Elesense 2-in-1 Monitor Light E1132 | Ra95–97, 2700–6500K, 90 front and 48 rear LEDs, 7W, 50cm | Flat and curved (1800R), 0.5–6.3cm | ₩76,900 |

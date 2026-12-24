@@ -27,7 +27,7 @@ coverImageCredit: >-
   Staged category example image (not a photo of the actual product) Photo by
   Erik Mclean / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-21T08:48:27.000Z'
+updatedAt: '2026-12-24T10:14:55.198Z'
 automationBuffer: true
 publishedAt: '2026-12-20T23:48:29.465Z'
 ---
@@ -61,11 +61,9 @@ These prices were read through the AliExpress Affiliate API on 20 December 2026,
 
 **Lexar Play PRO microSD Express Card 1TB/512GB/256GB Ultra Fast 900MB/s 4K Video Memory Card for Nintendo Switch 2** — Lexar Global Store · $118.99 (list $237.94, −49%) · 100.0% buyer rating · 44 orders · checked 20 December 2026. Storage expansion is one of the biggest hidden costs on the Switch 2, and this is the official-store listing for the fastest microSD Express class the console accepts. The quoted price is the top-capacity listing; smaller capacities cost less.
 
-
 ### SanDisk microSD Express 256GB — $66.32
 
 **Original SanDisk microSD EXPRESS Card for Nintendo Switch 2 Up to 880MB/s Professional MicroSDXC EX Memory Card 256GB** — Huambo Storage Store · $66.32 (list $75.36, −11%) · 99.2% buyer rating · 472 orders · checked 20 December 2026. A 256 GB card that doubles the Switch 2's internal capacity. The seller is a third-party store with a long order history, so check that the listing is genuine SanDisk stock before buying.
-
 
 ### RUTI storage expansion card for Xbox Series X|S (1TB / 2TB) — $116.49
 
@@ -86,7 +84,6 @@ These prices were read through the AliExpress Affiliate API on 20 December 2026,
 ### 4-port USB hub for PS5 Slim disc — $7.16
 
 **4 Ports USB Hub for PS5 Slim Disc USB High-Speed Expansion Hub Charger USB Extender Compatible with PS5 Slim Console** — Global-Exclusive Store · $7.16 (list $8.14, −12%) · 91.8% buyer rating · 46 orders · checked 20 December 2026. A small accessory that plugs into the front of the PS5 Slim and adds USB ports for controllers, headsets or storage. Not essential, but the only PS5 Slim-specific item the affiliate API returned.
-
 
 ## Side by side: PS5 Slim, PS5 Pro, Xbox Series X and Switch 2
 

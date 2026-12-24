@@ -17,7 +17,7 @@ topicId: budget-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-21T09:17:31.455Z'
+updatedAt: '2026-12-24T10:14:48.806Z'
 coverImage: >-
   /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg
 coverImageAlt: 책상 위의 스마트폰
@@ -95,7 +95,6 @@ coverImageAltKo: 책상 위의 스마트폰
 
 **추천 시나리오:** 삼성 자급제 폰을 국내 정품·배송 편의와 함께 찾는 경우.
 
-
 ### 3. Google 픽셀 8a 공기계 잠금해제 자급제폰 — 647,000원
 
 ![Google Pixel 8a 자급제폰 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/YoYeLwIT1-uzDwBeYoxxGlf_He6HgrERmvGzPWD-v2Z0m0Kfx4uLz2NUed6XfB_PxPHHxS3idHQtClGuvnRq_DI3eebz-h_KvBXCyuJdl89ZR92ylEdPxcE9NIziXSEM5mWneiqQOCgY5Ibk8npuJCXYUDmWBcNhSp-JPcKFaRG1folK-TmT9kUqTCvzvxgL5xeAwskz8kr_ZSAmkSfwGMEDTbdB2NpHOeiYhdrcq24j7GCIEoca85kenwAIGVHcUi3mPexgPCTngVEdbUs_uRBKLgLIV11Sr6WiSMOuADszITGBg65DR541agoanMrkZjRDkXYfCA3rUUv1qvy7-Ff2mDcLJpuacDSl8VQQrqeImm75rG5sgFcSorFHfqJyhDUi_INuFYuiSwjTRMPOtot8scp7xDJ__INMUEVk_JCrq3Q0FtHPvZY_6VSPwfrPmObe9F0idjZrggjDq4dMvvOP37Tn_Gh6KJMysKzT568R23cmDzg9EcLQb2YNOtxAVsqHMg0y-i461TQhBG-zZ4RA5ZFalX0e4k1EBl-7irWOnYtrLOaVFO0I_SbbGFxj1Qij13Fnxf1MVxiOBEkLB0SalUPWaJJ3h2RicY0=)
@@ -122,7 +121,6 @@ coverImageAltKo: 책상 위의 스마트폰
 
 **추천 시나리오:** 큰 화면과 5G를 50만 원대로 원하는 경우.
 
-
 ### 5. 삼성전자 갤럭시 A25 자급제 (SM-A256N) — 189,000원
 
 판매 제목에 **삼성전자 갤럭시 A25 자급제, SM-A256N**이라고 적힌 모델입니다. 조회 가격은 189,000원입니다.
@@ -132,7 +130,6 @@ coverImageAltKo: 책상 위의 스마트폰
 **한계:** 저가 모델이라 고사양 게임이나 무거운 멀티태스킹에는 한계가 있고, 상세 성능은 판매 페이지 확인이 필요합니다.
 
 **추천 시나리오:** 두 번째 폰, 학생·부모님 보조 폰을 가장 저렴한 매물로 찾는 경우.
-
 
 알리익스프레스에서는 **샤오미 레드미 시리즈의 글로벌 버전**이 많이 검색됩니다. 가격은 달러 표시이며, 국내 통신망 호환·전원 어댑터·보증은 주문 전에 확인해야 합니다.
 
@@ -146,7 +143,6 @@ coverImageAltKo: 책상 위의 스마트폰
 
 **추천 시나리오:** 배터리와 화면을 우선하면서 35만 원대(달러 기준)를 원하는 경우.
 
-
 ### 2. Global Version Xiaomi Redmi Note 15 Pro 4G — $462.50
 
 판매 제목에 **Redmi Note 15 Pro 4G, 6.77" AMOLED, 45W, 6500mAh Battery, 200MP Camera, Helio G200-Ultra**라고 적힌 리스팅입니다. 표시 가격은 $462.50, 최근 주문 수 6,232건, 평점 95.9%입니다.
@@ -156,7 +152,6 @@ coverImageAltKo: 책상 위의 스마트폰
 **한계:** 4G 모델로 표기돼 있어 5G가 필수라면 다른 모델을 봐야 합니다.
 
 **추천 시나리오:** 카메라와 배터리 용량을 우선하고 5G는 양보할 수 있는 경우.
-
 
 ### 3. Global Version Xiaomi Redmi Note 17 4G — $495.16
 
@@ -168,7 +163,6 @@ coverImageAltKo: 책상 위의 스마트폰
 
 **추천 시나리오:** 큰 화면으로 영상을 오래 보려는 경우.
 
-
 ### 4. POCO X8 5G Global Version — $684.00
 
 판매 제목에 **POCO X8 5G, 8340mAh battery, 67W HyperCharge, Snapdragon 6s Gen 4, 6.83" 1.5K Display, NFC**라고 적힌 리스팅입니다. 표시 가격은 $684.00, 최근 주문 수 2,341건, 평점 97.2%입니다.
@@ -178,7 +172,6 @@ coverImageAltKo: 책상 위의 스마트폰
 **한계:** 알리 후보 중 가장 비싸고, 글로벌 버전의 국내 통신망 호환과 보증을 확인해야 합니다.
 
 **추천 시나리오:** 배터리와 성능을 함께 챙기면서 5G를 원하는 경우.
-
 
 ## 자주 묻는 질문
 

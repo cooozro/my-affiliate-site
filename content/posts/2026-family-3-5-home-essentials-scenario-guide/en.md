@@ -26,7 +26,7 @@ coverImageAlt: >-
 coverImageAltKo: 캐리어 클라윈드 피트인 427L 4도어 냉장고 공식 상품 이미지 — 3~5인 가족 가전 시나리오 대표 사진
 imageSearchKeywords:
   - family living room home appliances
-updatedAt: '2026-12-21T09:17:31.498Z'
+updatedAt: '2026-12-24T10:14:54.249Z'
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
@@ -67,9 +67,7 @@ More people mean more laundry, but a washer drum has a ceiling. Running winter b
 
 **Recommended pick: LG Tromm 21kg front-load washer with delivery installation (₩965,150)**
 
-
 A 21kg LG Tromm drum washer whose listing includes delivery installation. That drum fits a week of family laundry or a duvet run for three to five people, and LG's Korean service network makes installation and drain questions easier. The catch is footprint: a 21kg machine is wide and deep, so measure the laundry-room door, drain position, and clearance to the wall first. If you also want drying, compare a washer-dryer combo separately; for washing alone, a dedicated 21kg unit is simpler to buy and maintain.
-
 
 ## Scenario: A shared living-room TV — 65 inches and its accessories
 
@@ -77,19 +75,15 @@ For a family, the living-room TV is less about the biggest panel and more about 
 
 **Recommended pick: Samsung 65U8000F 163cm (65-inch) Crystal UHD 4K smart TV (₩649,970)**
 
-
 A 163cm (65-inch) 4K UHD smart TV whose listing carries the 65U8000F model name and a localised (domestic-market) note. In the mid-₩600,000 range it covers the basics for a family living room. One caution: localised sets can differ from official Korean models in warranty, initial setup, and app region, so read the warranty terms and setup notes on the listing before ordering. Stand and wall-mount options are priced separately — decide the installation type first.
 
 **AliExpress support product 1:** Android 16 smart TV box (Allwinner H313, 2GB+16GB) — $28.80
-
 
 An Android TV box rated 98.0% with 3,459 orders. Plug it into an older TV's HDMI port to add streaming apps and Wi-Fi without replacing the set. Note that high-definition playback certification (Widevine) for services such as Netflix can vary by device and app version, so check Korean language support and app compatibility in the details before ordering.
 
 **AliExpress support product 2:** Universal 26–63 inch TV wall-mount bracket — $21.14
 
-
 A wall-mount bracket rated 91.6% with 248 orders. When hanging a 65-inch TV, confirm the VESA pattern and weight limit. Since this listing says up to 63 inches, it may not exactly match a 65-inch set — check your TV's VESA hole spacing, weight, and wall material before buying. On drywall, anchors and stud placement matter most.
-
 
 ## Scenario: Air quality with windows shut and more people indoors
 
@@ -97,14 +91,11 @@ With three to five people, closed windows, and heating on, CO2, cooking odors, a
 
 **Recommended pick: Samsung BlueSky 3100 air purifier, 33.1 m² (₩199,000)**
 
-
 The BlueSky 3100 carries a 33.1 m² coverage rating, a good fit for one side of a living room or a medium bedroom. Because it uses official Samsung filters, replacement timing and purchase channels are easy to find. Around ₩200,000 it is an affordable way to manage living-room air for three to five people. Remember 33.1 m² is a standard-test figure; if the kitchen and living room are fully open or the ceiling is high, one unit may fall short. Check filter interval and noise figures on the listing.
 
 **AliExpress alternative:** HEPA-filter negative-ion aroma air purifier — $54.36
 
-
 An air purifier rated 98.0% with 511 orders. The title advertises a HEPA filter, negative ions, and an aroma function to reduce smoke and odors. It is priced well as a helper for a small room, entryway, or bathroom. For a whole living room, airflow and filter area are likely too small, and reordering filters means finding the same seller again.
-
 
 ## Scenario: Footprints spike — floor care with a cordless stick vacuum
 
@@ -117,7 +108,6 @@ Three to five people leave footprints and crumbs faster. For a cordless stick va
 A domestically distributed cordless stick vacuum whose title lists a BLDC motor and a broad accessory kit. Around ₩160,000 it is easy to move between living room, kitchen, and kids' room, and the included accessories let you start on crevices and beds in the same order. Battery time and weight listed on a product page depend on mode, so check runtime at maximum power and how the dustbin empties. If the whole family will use it daily, check whether a spare battery or charging stand is included.
 
 **AliExpress alternative:** VAKERR X15 Pro 750W cordless vacuum — $116.38
-
 
 A cordless vacuum rated 99.2% with 2,126 orders. Its title claims 750W, 75KPa suction, 80 minutes of runtime, and suitability for pet hair and carpets. Those are seller figures: check Korean user reviews, service availability, and that the plug is 220V. At this price it is attractive as a value secondary vacuum rather than a long-term flagship.
 

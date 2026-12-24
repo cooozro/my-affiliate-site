@@ -17,7 +17,7 @@ topicId: budget-smartphones
 topicCluster: smartphones
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-21T09:17:31.453Z'
+updatedAt: '2026-12-24T10:14:48.757Z'
 coverImage: >-
   /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg
 coverImageAlt: budget smartphone on a desk
@@ -95,7 +95,6 @@ The listing reads **Samsung Galaxy A37 carrier-free, SM-A376N**. The checked pri
 
 **Best for:** a Samsung carrier-free phone bought locally with delivery convenience.
 
-
 ### 3. Google Pixel 8a unlocked carrier-free phone — ₩647,000
 
 ![Google Pixel 8a carrier-free phone (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/YoYeLwIT1-uzDwBeYoxxGlf_He6HgrERmvGzPWD-v2Z0m0Kfx4uLz2NUed6XfB_PxPHHxS3idHQtClGuvnRq_DI3eebz-h_KvBXCyuJdl89ZR92ylEdPxcE9NIziXSEM5mWneiqQOCgY5Ibk8npuJCXYUDmWBcNhSp-JPcKFaRG1folK-TmT9kUqTCvzvxgL5xeAwskz8kr_ZSAmkSfwGMEDTbdB2NpHOeiYhdrcq24j7GCIEoca85kenwAIGVHcUi3mPexgPCTngVEdbUs_uRBKLgLIV11Sr6WiSMOuADszITGBg65DR541agoanMrkZjRDkXYfCA3rUUv1qvy7-Ff2mDcLJpuacDSl8VQQrqeImm75rG5sgFcSorFHfqJyhDUi_INuFYuiSwjTRMPOtot8scp7xDJ__INMUEVk_JCrq3Q0FtHPvZY_6VSPwfrPmObe9F0idjZrggjDq4dMvvOP37Tn_Gh6KJMysKzT568R23cmDzg9EcLQb2YNOtxAVsqHMg0y-i461TQhBG-zZ4RA5ZFalX0e4k1EBl-7irWOnYtrLOaVFO0I_SbbGFxj1Qij13Fnxf1MVxiOBEkLB0SalUPWaJJ3h2RicY0=)
@@ -122,7 +121,6 @@ The listing reads **Xiaomi Redmi Note 15 Pro Plus 5G smartphone, 6.83-inch, 8GB*
 
 **Best for:** a large 5G screen in the low-500,000 won range.
 
-
 ### 5. Samsung Galaxy A25 carrier-free (SM-A256N) — ₩189,000
 
 The listing reads **Samsung Galaxy A25 carrier-free, SM-A256N**. The checked price is ₩189,000.
@@ -132,7 +130,6 @@ The listing reads **Samsung Galaxy A25 carrier-free, SM-A256N**. The checked pri
 **Limits:** A budget model with limits for demanding games or heavy multitasking; check specs on the product page.
 
 **Best for:** a second phone or a low-cost family phone.
-
 
 On AliExpress, searches return many **global versions of the Xiaomi Redmi series**. Prices are in US dollars; check local network support, plug type and warranty before ordering.
 
@@ -146,7 +143,6 @@ The listing reads **Redmi Note 14S, 5000mAh, Helio G99, 200MP camera, 120Hz 6.67
 
 **Best for:** battery and display value in the mid-$300s.
 
-
 ### 2. Global Version Xiaomi Redmi Note 15 Pro 4G — $462.50
 
 The listing reads **Redmi Note 15 Pro 4G, 6.77" AMOLED, 45W, 6500mAh battery, 200MP camera, Helio G200-Ultra**. It showed $462.50, 6,232 recent orders and a 95.9% rating.
@@ -156,7 +152,6 @@ The listing reads **Redmi Note 15 Pro 4G, 6.77" AMOLED, 45W, 6500mAh battery, 20
 **Limits:** It is a 4G model; look elsewhere if 5G is a must.
 
 **Best for:** camera and battery capacity where 5G can be compromised.
-
 
 ### 3. Global Version Xiaomi Redmi Note 17 4G — $495.16
 
@@ -168,7 +163,6 @@ The listing reads **Redmi Note 17 4G, 128GB/256GB, 50MP, 6.99" FHD+ AMOLED, Snap
 
 **Best for:** long video viewing on a big screen.
 
-
 ### 4. POCO X8 5G Global Version — $684.00
 
 The listing reads **POCO X8 5G, 8340mAh battery, 67W HyperCharge, Snapdragon 6s Gen 4, 6.83" 1.5K display, NFC**. It showed $684.00, 2,341 recent orders and a 97.2% rating.
@@ -178,7 +172,6 @@ The listing reads **POCO X8 5G, 8340mAh battery, 67W HyperCharge, Snapdragon 6s 
 **Limits:** The priciest AliExpress pick here; check local network support and warranty for the global version.
 
 **Best for:** battery and performance together with 5G.
-
 
 ## FAQ
 

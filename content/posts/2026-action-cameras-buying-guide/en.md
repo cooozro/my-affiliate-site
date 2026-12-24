@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: 92723
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/92723/pexels-photo-92723.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-20T12:22:41.162Z'
+updatedAt: '2026-12-24T10:14:44.451Z'
 automationBuffer: true
 publishedAt: '2026-07-01T07:26:11.000Z'
 ---
@@ -76,7 +76,6 @@ The title does not state native depth or battery time. The Action 2 family is mo
 
 ### 2. Inavi National Geographic action cam egg (4K 30fps) — ₩219,000
 
-
 The listing names Inavi National Geographic action cam egg, ultra-light wearable and 4K 30fps camera. At ₩219,000 with Rocket Delivery, it is built around ultra-light wearability, with 4K 30fps stated.
 
 The title does not state depth, stabilization type, battery time or mount bundle. Light wearable models often use small sensors and batteries, so low light and long sessions can be limited. Check on the listing whether a waterproof case is included and what mounts come with it; for snorkelling, confirm the depth rating first.
@@ -86,7 +85,6 @@ The title does not state depth, stabilization type, battery time or mount bundle
 **Limits:** Depth, stabilization and battery are not in the title.
 
 **Recommended scenario:** Lightly clipping a camera to a cap or chest to record travel scenes.
-
 
 ### 3. DJI Osmo Action 4 Standard Set — ₩301,620
 
@@ -106,7 +104,6 @@ The title gives no depth, battery time, or stabilization details. Check DJI's of
 
 ### 4. DJI Osmo Action 5 Pro Standard Combo — ₩416,700
 
-
 The listing names DJI Osmo Action 5 Pro Standard Combo action cam. At ₩416,700 with Rocket Delivery, it is the upper model of the DJI Action line — deeper native waterproofing, improved stabilization and a larger sensor — in the Standard Combo.
 
 The title has no depth, battery time, or screen size figures. At ₩400,000+, compare against the Action 4 on DJI's official specs if your trip does not need deeper waterproofing. Check the combo's included accessories (batteries, mounts) on the listing.
@@ -117,9 +114,7 @@ The title has no depth, battery time, or screen size figures. At ₩400,000+, co
 
 **Recommended scenario:** Snorkelling and underwater trips where depth and stabilization come first.
 
-
 ### 5. GoPro Hero12 Black Creator Edition with head strap and QuickClip — ₩619,000
-
 
 The listing names GoPro Hero12 Black Creator Edition, head strap and QuickClip. At ₩619,000 with Rocket Delivery, it is the priciest of the five, bundling the GoPro accessory ecosystem with creator-oriented mounts.
 
@@ -131,11 +126,9 @@ The title does not state resolution, depth or battery time. GoPro has the widest
 
 **Recommended scenario:** You already own GoPro mounts, or frequently shoot head and chest vlogs.
 
-
 ## Four action cameras and mounts on AliExpress (20 December 2026)
 
 ### 1. SJCAM C100 Plus (4K, 30M waterproof, EIS) — $33.62
-
 
 The listing names SJCAM C100 Plus, 4K, 30M waterproof, 2.4G WiFi, EIS, for bicycle, helmet and motorcycle. It showed 1,907 recent orders at $33.62 after 18% off the $41.29 list price — an ultra-budget camera with 4K, 30M waterproofing and EIS at around ₩35,000.
 
@@ -147,9 +140,7 @@ The 30M rating needs checking for housing conditions, and in budget models EIS c
 
 **Recommended scenario:** A secondary camera for water sports where loss or damage is a real risk.
 
-
 ### 2. 4K action camera (1080P/30fps, 2.0-inch, 170°, waterproof case) — $17.59
-
 
 The listing names 4K, 1080P/30fps, WiFi, a 2.0-inch screen, 170° field of view, underwater waterproofing and helmet video. It showed 1,150 recent orders at $17.59 (1% off) — an entry camera at around ₩20,000.
 
@@ -161,9 +152,7 @@ Because the title lists 4K and 1080P/30fps together, check on the listing at wha
 
 **Recommended scenario:** A student or beginner filming short daytime clips cheaply.
 
-
 ### 3. TELESIN magnetic neck mount (GoPro, DJI Action, Insta360) — $8.91
-
 
 The listing names a TELESIN magnetic camera neck holder mount, hanging bracket, quick release, for GoPro 12/11/10, Action 4 and Insta360 X3. It showed 1,047 recent orders at $8.91 after 52% off the $18.56 list price. It hangs around the neck to give a chest-height point of view for hands-free vlogging.
 
@@ -175,9 +164,7 @@ Magnetic mounts hold differently depending on clothing thickness and can fall of
 
 **Recommended scenario:** Hands-free filming of walks, markets and food tours.
 
-
 ### 4. Helmet chin strap mount (GoPro, DJI Osmo, Insta360, SJCAM) — $2.12
-
 
 The listing names a motorcycle helmet chin strap mount for GoPro Hero 13/12/11/10/9/8, DJI Osmo, Insta360, SJCAM SJ4000 and AKASO. It showed 3,994 recent orders at $2.12 after 50% off the $4.25 list price. It is a strap that hangs a camera under the helmet chin.
 
@@ -188,7 +175,6 @@ Fitting can differ by helmet type (full-face or open-face), so look at the usage
 **Limits:** Helmet type and vibration transfer need considering.
 
 **Recommended scenario:** Motorcycle and bicycle riders mounting a camera to a helmet.
-
 
 ## Picking again by use case
 

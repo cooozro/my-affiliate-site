@@ -23,7 +23,7 @@ coverImage: /images/posts/2026-television-buying-guide/smart-tv-living-room-cove
 coverImageAlt: 여름 스포츠와 스트리밍을 위한 거실 스마트 TV
 coverImageCredit: Photo by Jens Kreuter / Unsplash
 coverImageAltKo: 여름 스포츠와 스트리밍을 위한 거실 스마트 TV
-updatedAt: '2026-12-23T04:27:48.360Z'
+updatedAt: '2026-12-24T10:15:03.601Z'
 automationBuffer: true
 publishedAt: '2026-07-10T11:32:02.328Z'
 ---
@@ -164,4 +164,4 @@ TV를 사고 나면 남는 건 연결과 설치는 별도 비용이라는 점입
 
 **이런 분은 패스:** 낮 직사광선이 강한 거실에서 OLED를 보려는 분, 번인과 벽걸이 설치비를 감수하기 어려운 분, 60만 원대 대화면 모델에서 4K 120Hz 게이밍이나 QLED급 색 표현을 기대하는 분은 기준을 다시 조정하는 편이 좋습니다.
 
-같은 기준으로 판단한 다른 글도 함께 볼 수 있습니다. 콘솔과 TV 조합은 [게이밍 콘솔 시나리오 가이드](/ko/blog/2026-gaming-consoles-scenario-guide), 거실과 함께 맞출 냉방·공기 가전은 [여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide), 3~5인 가구의 거실·생활 가전은 [3~5인 가족 가전 5시나리오](/ko/blog/2026-family-3-5-home-essentials-scenario-guide), 1인 원룸의 TV·오디오 우선순위는 [1인 원룸 가전 5시나리오](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide), 주방 정수기는 [정수기 구매 가이드](/ko/blog/2026-water-purifiers-buying-guide)에 정리했습니다.
+같은 기준으로 판단한 다른 글도 함께 볼 수 있습니다. 콘솔과 TV 조합은 [게이밍 콘솔 시나리오 가이드](/ko/blog/2026-gaming-consoles-scenario-guide), 거실과 함께 맞출 냉방·공기 가전은 [여름 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide), 3–5인 가구의 거실·생활 가전은 [3–5인 가족 가전 5시나리오](/ko/blog/2026-family-3-5-home-essentials-scenario-guide), 1인 원룸의 TV·오디오 우선순위는 [1인 원룸 가전 5시나리오](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide), 주방 정수기는 [정수기 구매 가이드](/ko/blog/2026-water-purifiers-buying-guide)에 정리했습니다.

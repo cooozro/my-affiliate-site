@@ -25,27 +25,14 @@
     "air-fryers",
     "washing-machines"
   ],
-  "lastPublishAt": "2026-12-24T06:50:22.993Z",
-  "nextPublishAt": "2026-12-24T08:07:42.867Z",
-  "scheduledGapHours": 1.29,
-  "publishCountToday": 4,
+  "lastPublishAt": "2026-12-24T10:14:43.675Z",
+  "nextPublishAt": "2026-12-24T22:39:00.000Z",
+  "scheduledGapHours": 1.65,
+  "publishCountToday": 5,
   "publishDateKst": "2026-12-24",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-24",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-small-room-air-purifiers-head-to-head",
-      "topic": {
-        "id": "air-purifiers",
-        "cluster": "home-appliances"
-      },
-      "at": "2026-08-15T10:58:23.783Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-small-room-air-purifiers-head-to-head",
-        "https://www.aipick.shop/ko/blog/2026-small-room-air-purifiers-head-to-head"
-      ]
-    },
     {
       "action": "publish",
       "slug": "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
@@ -643,16 +630,24 @@
         "https://www.aipick.shop/en/blog/2026-smart-home-cameras-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-smart-home-cameras-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-television-model-deep-dive",
+      "topic": {
+        "id": "television",
+        "cluster": "large-appliances"
+      },
+      "at": "2026-12-24T10:14:43.675Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-television-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-television-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "oral-care",
-      "cluster": "wellness",
-      "at": "2026-12-21T01:51:11.434Z"
-    },
     {
       "id": "garment-steamers",
       "cluster": "laundry-care",
@@ -812,14 +807,19 @@
       "category": "large-appliances",
       "taxonomyGroup": "대형가전/세탁·건조",
       "at": "2026-12-24T09:15:44.648Z"
+    },
+    {
+      "id": "television",
+      "cluster": "large-appliances",
+      "at": "2026-12-24T10:14:43.689Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-12-23",
+  "lastDailyContentAuditKst": "2026-12-24",
   "lastDailyContentAudit": {
-    "at": "2026-12-23T04:27:52.921Z",
-    "postsScanned": 98,
-    "autoRepairCount": 43,
-    "manualReviewCount": 1
+    "at": "2026-12-24T10:15:08.469Z",
+    "postsScanned": 102,
+    "autoRepairCount": 70,
+    "manualReviewCount": 0
   },
   "formatDeck": [
     "scenario-guide",
@@ -1224,12 +1224,12 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T09:11:15.521Z",
+    "at": "2026-12-24T10:14:28.278Z",
     "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (63min past slot, KST 2026-12-24)",
+        "message": "Publish ready but no post went live (126min past slot, KST 2026-12-24)",
         "severity": "error"
       },
       {
@@ -1239,12 +1239,12 @@
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 3/6",
+        "message": "Draft buffer 4/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 2099min",
+        "message": "Cursor replenish pending 2162min",
         "severity": "warning"
       }
     ],

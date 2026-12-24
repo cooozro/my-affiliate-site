@@ -24,7 +24,7 @@ imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment home
   - compact home appliances
-updatedAt: '2026-12-23T04:27:31.217Z'
+updatedAt: '2026-12-24T10:14:44.282Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-head-to-head/small-apartment-living-room-essentials-studio-apartment-cover.jpg
 coverImageAlt: 1인 원룸 일상 필수품이 놓인 소형 아파트 거실 인테리어
@@ -293,9 +293,9 @@ AHAM 식으로는 **CADR ≥ 면적(ft²)의 2/3**를 떠올리되, **천고 2.5
 
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 방별 쿠팡·알리 추천 쌍.
 - [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 침실 CADR·소음·필터.
-- [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 통근 가격대 코덱·ANC.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 바스켓·세척·와트.
 - [원룸·투룸 로봇청소기, 평수보다 먼저 따질 네 가지 시나리오](/ko/blog/2026-robot-vacuums-scenario-guide) — 평수보다 동선.
+- [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 통근 가격대 코덱·ANC.
 ## 최종 평가
 
 원룸은 **얇고·높고·스케줄형** 도구—순환, 필터, 자동 부스러기—에 맞습니다.

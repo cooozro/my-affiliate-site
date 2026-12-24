@@ -1,0 +1,38 @@
+{
+  "slug": "2026-air-fryers-model-deep-dive",
+  "hash": "a6e17bda98859da959f00bcb0f19a4093034e77e1efc23f96e5d147ea94518c6",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article pairs well in both English and Korean, providing substantive model specs, pricing ranges, TCO calculations, and honest pros/cons for the Ninja DZ401. Affiliate disclosures are present in both locales and the editorial tone is policy-safe.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or doorway-style padding. Helpful, substantive product review."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Contains concrete models, wattage, capacities, comparative tables, and scenario-based buying advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure present right at the top in both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Balanced claims with clear caveats about lab vs retail spec blocks and estimated energy calculations."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Full content parity between en.md and ko.md without stubs or missing sections."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T10:14:41.181Z"
+}
