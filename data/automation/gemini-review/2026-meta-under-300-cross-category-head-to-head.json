@@ -1,38 +1,38 @@
 {
   "slug": "2026-meta-under-300-cross-category-head-to-head",
-  "hash": "978c538b7e255a4283296998b2d03698986b006ccd1dd2524c879f461c27f47c",
+  "hash": "3896d7a49e904ee5565d1a813a7a5d35fa5d444f0990e9184e2d4dfcdfad2b18",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "Both EN and KO editions are comprehensive, policy-safe, feature clear affiliate disclosures, and maintain excellent parity with precise cross-category comparisons and efficiency metrics.",
+  "summary": "Both EN and KO editions are fully localized, feature clear affiliate disclosures, provide concrete and practical metrics (CADR/$, CFM/W, Wh/$, IP rating), and maintain high quality and policy safety.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is substantive, highly structured, and provides realistic consumer guidance without spammy tactics."
+      "note": "Content focuses on transparent, efficiency-based cross-category budget analysis without deceptive or prohibited claims."
     },
     "originality": {
       "ok": true,
-      "score": 100,
-      "note": "Exceptional use of cross-category efficiency ratios (CADR/$, CFM/W, Wh/$) and concrete scenarios."
+      "score": 95,
+      "note": "Provides concrete metrics, calculation breakdowns (TCO, Wh/$), real-world scenario matrices, and actionable buying advice."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear, policy-compliant affiliate disclosures are present at the top of both English and Korean editions."
+      "note": "Clear, upfront affiliate disclosures are present in both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 100,
-      "note": "No exaggerated, absolute, or medically unverifiable claims; figures and specs match across text and tables."
+      "score": 95,
+      "note": "Figures and reference MSRPs align logically with the text and stated dates."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Full structural and content parity between en.md and ko.md, cleanly localized for dates and currency."
+      "note": "Full parity achieved between English and Korean editions; both contain matching structure, tables, and product sections."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-23T20:30:14.109Z"
+  "reviewedAt": "2026-12-24T02:47:38.041Z"
 }

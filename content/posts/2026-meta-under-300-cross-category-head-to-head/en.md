@@ -29,7 +29,7 @@ imageSearchKeywords:
   - portable speaker power bank desk
 coverImage: >-
   /images/posts/2026-meta-under-300-cross-category-head-to-head/home-office-monitor-portable-charger-speaker-checklist-cover.jpg
-updatedAt: '2026-12-24T01:01:07.347Z'
+updatedAt: '2026-12-24T02:47:38.416Z'
 coverImageAlt: >-
   Home office desk with computer monitor, portable charger, and Bluetooth
   speaker arranged for a cross-category under-$300 checklist comparison

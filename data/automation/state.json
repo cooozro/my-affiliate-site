@@ -1134,8 +1134,8 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T00:56:11.662Z",
-    "issueCount": 3,
+    "at": "2026-12-24T02:47:32.596Z",
+    "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
@@ -1143,13 +1143,18 @@
         "severity": "warning"
       },
       {
+        "code": "draft-integrity-issues",
+        "message": "1 draft(s) have publish gate issues",
+        "severity": "warning"
+      },
+      {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 4/6",
+        "message": "Draft buffer 2/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1604min",
+        "message": "Cursor replenish pending 1715min",
         "severity": "warning"
       }
     ],
@@ -1158,17 +1163,17 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-22T05:14:07.128Z",
-    "reason": "gemini-review",
+    "at": "2026-12-24T02:47:38.834Z",
+    "reason": "integrity-gate",
     "triedSlugs": [
-      "2026-humidifiers-model-deep-dive"
+      "2026-meta-under-300-cross-category-head-to-head"
     ],
     "deferredSkipped": 0,
-    "integritySkipped": 0,
-    "geminiSkipped": 1,
+    "integritySkipped": 1,
+    "geminiSkipped": 0,
     "diversitySkipped": 0,
-    "quotaSkipped": 3,
-    "publishableCount": 4,
-    "publishEligibleCount": 3
+    "quotaSkipped": 1,
+    "publishableCount": 2,
+    "publishEligibleCount": 1
   }
 }
