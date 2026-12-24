@@ -1,5 +1,5 @@
 {
-  "topicIndex": 2,
+  "topicIndex": 17,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -24,7 +24,8 @@
     "dishwashers",
     "air-fryers",
     "washing-machines",
-    "refrigerators"
+    "refrigerators",
+    "induction-cooktops"
   ],
   "lastPublishAt": "2026-12-24T10:14:43.675Z",
   "nextPublishAt": "2026-12-24T22:39:00.000Z",
@@ -650,11 +651,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "portable-projectors",
-      "cluster": "home-entertainment",
-      "at": "2026-12-21T07:20:24.280Z"
-    },
-    {
       "id": "monitor-light-bars",
       "cluster": "home-office",
       "at": "2026-12-21T09:17:30.895Z"
@@ -814,6 +810,12 @@
       "category": "large-appliances",
       "taxonomyGroup": "대형가전/냉장고",
       "at": "2026-12-24T10:18:57.775Z"
+    },
+    {
+      "id": "induction-cooktops",
+      "category": "kitchen",
+      "taxonomyGroup": "주방가전/조리",
+      "at": "2026-12-24T14:47:58.520Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-24",
@@ -1221,6 +1223,17 @@
       "fallbackReason": null,
       "keyword": null,
       "at": "2026-12-24T10:18:57.698Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "refrigerators",
+      "toneVariant": "question-led",
+      "slug": "2026-refrigerators-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 refrigerator types buying guide 장단점",
+      "at": "2026-12-24T14:47:58.459Z"
     }
   ],
   "modelPickHistory": [

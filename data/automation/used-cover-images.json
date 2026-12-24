@@ -3397,6 +3397,23 @@
       "contentHash": "779beab26d1e8958a74a2b1df75aff77d41d63d43c087c25273ac86012554b4d",
       "provider": "pexels",
       "registeredAt": "2026-12-24T10:18:24.223Z"
+    },
+    {
+      "slug": "2026-refrigerators-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-24T14:47:11.363Z"
+    },
+    {
+      "slug": "2026-refrigerators-model-deep-dive",
+      "url": "https://images.pexels.com/photos/6987720/pexels-photo-6987720.jpeg",
+      "assetKey": "pexels:6987720",
+      "hash": "df29511fdfbb7018076af856f6b3cc3271d3cb5e2b81b7a8acbf0c460d1c1386",
+      "contentHash": "df29511fdfbb7018076af856f6b3cc3271d3cb5e2b81b7a8acbf0c460d1c1386",
+      "provider": "pexels",
+      "registeredAt": "2026-12-24T14:47:24.870Z"
     }
   ]
 }
