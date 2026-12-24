@@ -59,9 +59,9 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 ![마이디어 냉장고 173L MDRT237FGO01 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/YzVSwQ9oDJBIdPzbYxJRLeREzC_cIZpw63yXMgw09Q74gOWxaYYX6U2EimUE_VOYWwehQBQmqwf0EW0AMuY1t57zb_CNywzKbG98qfsByxmmEelEHAYJBy3W66gh-zmxl2NIZza5xn2EHVNsaEmc0c931oDeM7Z_aLei2qs3HuyiHvnP-m-TmtwhJMjwrwjP_xeo56TAhnvPEDOl8cs5QHLC3Nx25ol3N0bo8Lw11cB5HlAjCZRvM5FX8MDVcGBI4iZQh5trgGZCXSr_ASmxN9jqOsIjt81BjpvLO6jqULKvEuRCO5-miHK8axekp43zlVIoZvtuGfecQ0bnEW9cVkcLKAM76kiIKyC6ELhUP9mRk6x3iw7jImfsHFMDN7s7965JcDMTSFJRtdbCiDucCYwIAHL8Wj_QnwveuTZ4ivS3OvqE1PpY8KkhsYhuJ3blQatuDn689_JeBzIK8579KnZmajmdulYCNSdn9Pts0Nu8csrdvgd1S5FCOX-OzDTec4gLNv9m9k2tWeBOKjoLIB1iJihE13RG)
 
-판매 제목에 마이디어, 냉장고, 173L, 모델명 MDRT237FGO01이라고 적힌 소형 냉장고입니다. 조회 가격은 231,900원이고 로켓배송·무료배송 표시가 있습니다. 이 글의 다섯 모델 중 가장 저렴한 **173L 소형 냉장고**로, 1인 원룸·자취방·오피스텔처럼 주방 공간이 좁은 곳에 맞습니다. 173L는 1인 가구가 주 1–2회 장을 봐서 채우는 용도에 현실적인 용량이며, 방문설치 없이도 들일 수 있는 크기입니다. 냉동실 위치·문 열림 방향·에너지등급·소음은 판매 페이지에서 확인하세요.
+판매 제목에 마이디어, 냉장고, 173L, 모델명 MDRT237FGO01이라고 적힌 소형 냉장고입니다. 조회 가격은 231,900원이고 로켓배송 표시가 있습니다. 이 글의 다섯 모델 중 가장 저렴한 **173L 소형 냉장고**로, 1인 원룸·자취방·오피스텔처럼 주방 공간이 좁은 곳에 맞습니다. 173L는 1인 가구가 주 1–2회 장을 봐서 채우는 용도에 현실적인 용량이며, 방문설치 없이도 들일 수 있는 크기입니다. 냉동실 위치·문 열림 방향·에너지등급·소음은 판매 페이지에서 확인하세요.
 
-**장점:** 231,900원에 173L 소형 냉장고를 로켓배송·무료배송으로 받습니다.
+**장점:** 231,900원에 173L 소형 냉장고를 로켓배송으로 받습니다.
 
 **한계:** 2인 이상 가구에는 용량이 작고, 에너지등급·kWh·소음 표기가 제목에 없습니다.
 
@@ -71,9 +71,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 ### 2. 쿠잉전자 콤비 205L 2도어 냉장고 방문설치, REF-C210S — 305,000원
 
-![쿠잉전자 콤비 205L 2도어 냉장고 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/IKoG9sXt6SCSoBhIIM1tCBq_bOaOtN1PZuj4jKynvOP8CP3DefGYYndI2xmNXB1HSi64edl8cHxuBYTsAhRR1oCIO6o6W7KWBUcEy3lL7T_lsjnDmxVRc3GOtj8DZZ-gOUwkZtl3qjtRkzfnow-JVfeQhx1dZy0ubZG1khBn3N49tvD3Vh7N9fe_g7X4XsQx5sUZf-8HKNcVwqlywfVyWVoq3VIoXqj43CPio1W-uulMWn6J4BbbtJ5Hoi1QhoZqI840MxK7PLCW24KUJPJbY9CvSVFB05yOY5aMNWh1egtyiZgSGXcXMgHifWmaBkKnpd9ckkkqWoQ6G9Gw_Nay0d5rQUzjWKPZXiLljoCMwL8Uovm587INKuN40Am1i6CFDZBPO0boIS6oqIRGDaNOeyX_R1V5_DWPm0E5ebF3CeMnBmleHjqzE7xYP1PvAsBQqiNXXSClPnZZf46PJKfxTbFRFUi2xc4v5GAwjBeSv8jegs6Y-lB-ORhkUo6qNaloumsCKeturfJw)
-
-판매 제목에 쿠잉전자, 콤비, 205L, 2도어 냉장고, 방문설치, 모델명 REF-C210S라고 적힌 모델입니다. 조회 가격은 305,000원이고 로켓배송·무료배송 표시가 있습니다. 205L 2도어 콤비로, 1–2인 가구나 오피스텔에서 냉장·냉동을 분리해 쓰기 좋고 **방문설치**가 포함돼 있습니다. 마이디어 173L보다 약 31L 넉넉하면서 30만 원대 초반이라는 점이 장점입니다. 냉각 방식(직냉·간접냉각), 에너지등급, 소음(dB)은 판매 페이지에서 확인하세요.
+판매 제목에 쿠잉전자, 콤비, 205L, 2도어 냉장고, 방문설치, 모델명 REF-C210S라고 적힌 모델입니다. 조회 가격은 305,000원이고 로켓배송 표시가 있습니다. 205L 2도어 콤비로, 1–2인 가구나 오피스텔에서 냉장·냉동을 분리해 쓰기 좋고 **방문설치**가 포함돼 있습니다. 마이디어 173L보다 약 31L 넉넉하면서 30만 원대 초반이라는 점이 장점입니다. 냉각 방식(직냉·간접냉각), 에너지등급, 소음(dB)은 판매 페이지에서 확인하세요.
 
 **장점:** 305,000원에 205L 2도어 콤비와 방문설치를 챙깁니다.
 
@@ -81,15 +79,13 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **추천 시나리오:** 1–2인 가구·오피스텔에서 냉동 칸이 분리된 200L대 냉장고를 방문설치로 들이려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDvBLBHywe" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠잉전자 콤비 205L 현재 가격 보기 →</strong></a></p>
-
 ### 3. 캐리어 클라윈드 피트인 427L 4도어 냉장고 — 649,000원
 
 ![캐리어 클라윈드 피트인 427L 4도어 냉장고 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/sZmkKlfPL-a4ACIhsd3EJbTNwFtt1uYZLA7Fob_bJLmjBXNWPHXYzyuXB1P0d3mO4QOdyE9Y855S4-lspJ_6jwPkDy7wqHn4ILRi1bvVFvwJHxNwGGWB9ERy8d7MiZsipmEp4LwEQt9v-euArIL7S0Z-J4al63FtPz4Zr1kE9e4_CybNXwSKSNBvJ44ywiSevPLU3a8jBYaPh3KxtLFGV-2n_P1icCqi6wR7ryTCBEkYHE9cWcNsH9SmTzZdmxx3SBYqJgmJv_reDd9zpdgir48TRjoMuE4Jp2jpd5pJZfZZlQ1H8UARrj93qGWNLqWFAoR0OwNNgVdjbDRszx6cIcLRmoltUuK1HHeDiFy3765pFlaTjq7aNcj8weMeugcUMS1wl0OH6IKMN7oAyimladSuB9owwMrBWPFm5Yt_tiG7I1VvSSG45fA9oxrA4GP4l7lh407F5gq_gkoUYU231CDrpYv8CFIQDvhNpi1ci4FwuqraTCxiU7FtbElCBIH2QGeAShGQvN2Fuq5vam3s6qhmVT8=)
 
-판매 제목에 캐리어, 클라윈드 피트인, 427L, 4도어 냉장고라고 적힌 모델입니다. 조회 가격은 649,000원이고 로켓배송·무료배송 표시가 있습니다. 이 글의 다섯 모델 중 **3–4인 가구의 4도어 기준선**으로, 65만 원 안팎에 427L 4도어를 구매하는 것이 장점입니다. 4도어는 냉장·냉동 칸을 여러 개로 나눠 정리하기 좋지만, 모델명에 "피트인"이 붙어 있어도 설치 환경에 따라 최소 폭·깊이를 확인해야 합니다. 방문설치 포함 여부·에너지등급·소음은 판매 페이지에서 확인하세요.
+판매 제목에 캐리어, 클라윈드 피트인, 427L, 4도어 냉장고라고 적힌 모델입니다. 조회 가격은 649,000원이고 로켓배송 표시가 있습니다. 이 글의 다섯 모델 중 **3–4인 가구의 4도어 기준선**으로, 65만 원 안팎에 427L 4도어를 구매하는 것이 장점입니다. 4도어는 냉장·냉동 칸을 여러 개로 나눠 정리하기 좋지만, 모델명에 "피트인"이 붙어 있어도 설치 환경에 따라 최소 폭·깊이를 확인해야 합니다. 방문설치 포함 여부·에너지등급·소음은 판매 페이지에서 확인하세요.
 
-**장점:** 649,000원에 427L 4도어 냉장고를 로켓배송·무료배송으로 받습니다.
+**장점:** 649,000원에 427L 4도어 냉장고를 로켓배송으로 받습니다.
 
 **한계:** 4인 이상 대가구에는 427L가 부족할 수 있고, 방문설치 여부·소음 표기 확인이 필요합니다.
 
@@ -99,9 +95,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 ### 4. [색상선택형] 삼성전자 비스포크 852L 2도어 양문형 냉장고 방문설치 — 1,119,000원
 
-![삼성전자 비스포크 852L 2도어 양문형 냉장고 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/GTDgdn34xwc5XuPBGYLWD1irgocmtbQMSJ1rBNB33eWRP3P0Qn9Ts26-3oEI6-QDvD1iHed0v3Pit5rd2RFXB65RO_1WSjOK-DOJOJRfDK0VLZ7K33hO_bkwV5oUqf44C9neXryRXL0g2rO9dy4y4ErsWmvmSZrr1UVAD_HCmOnK668Eeepdiu5MIg5Rd-gd-4GA9r6EEk-PGnmLpanhOIn94LDwaMfGFKxssuzzKqPScDGC8pNL-bsENmyEV_gaPjIAr1hTEtwS4n93FIxj1s3VSnNybpf0mFCCw6hOejJe6gyY1VL2CeXvy9Zx5Etx7rT-LBL0euiu18ILg5Hl2wfKrFz3VOKF9IgC17t8vk7j3aOCXywMkHwJmB4hiZbTi_kRmM3n3cAdkUCic3t4DS8vrO7loUDmeUVRqTLlRrnViPb6KYVF0moOySs6z65jy6LLI0D7aemRXxdtnbKyMM9nJjjmmUg-R6jajj9K5Nu6DdZoqwqCr3yqYqGrW7YL4rHw2VdTQcq-YxYce3Ru2yEG4w==)
-
-판매 제목에 색상선택형, 삼성전자, 비스포크, 852L, 2도어 양문형 냉장고, 방문설치라고 적힌 대형 모델입니다. 조회 가격은 1,119,000원이고 로켓배송·무료배송 표시가 있습니다. 852L 양문형으로, 4인 이상 가구가 김치·반찬·음료·냉동식품을 대량으로 보관할 때 맞는 용량입니다. "색상선택형"이라 주문 시 색상을 고르는 구조이므로, 선택한 색상·모델 코드와 방문설치 일정을 확인하세요. 정확한 소비전력·에너지등급·소음(dB)은 판매 페이지에서 확인할 수 있습니다.
+판매 제목에 색상선택형, 삼성전자, 비스포크, 852L, 2도어 양문형 냉장고, 방문설치라고 적힌 대형 모델입니다. 조회 가격은 1,119,000원이고 로켓배송 표시가 있습니다. 852L 양문형으로, 4인 이상 가구가 김치·반찬·음료·냉동식품을 대량으로 보관할 때 맞는 용량입니다. "색상선택형"이라 주문 시 색상을 고르는 구조이므로, 선택한 색상·모델 코드와 방문설치 일정을 확인하세요. 정확한 소비전력·에너지등급·소음(dB)은 판매 페이지에서 확인할 수 있습니다.
 
 **장점:** 1,119,000원에 삼성 비스포크 852L 양문형과 방문설치를 챙깁니다.
 
@@ -109,13 +103,9 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **추천 시나리오:** 4인 이상 가구에서 800L대 대용량 양문형을 100만 원대 초반에 원하는 경우.
 
-<p><a href="https://link.coupang.com/a/jDvBLK0wj6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 비스포크 852L 현재 가격 보기 →</strong></a></p>
-
 ### 5. LG전자 디오스 AI 오브제컬렉션 832L 양문형 냉장고 방문설치 — 1,250,000원
 
-![LG전자 디오스 AI 오브제컬렉션 832L 양문형 냉장고 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/grvN9DEgIBZZaZIeglQZjrPiXPq_E28phNwjewG9LA4MJFXgZhKYlni7v_Nd4zjhgkCwEYsKAZqOE5T2O_2aibwUq9p2XAq6GZjpbD9IT08T-hmZ1f59vIp5DO_eH39gsl5fgSrPjj2mcLDG8kRcuYfNSI60wXkE4J20omKHbc3w515zsydZV5Yc7bYYT4YU5mRpyA7-K-d2f8iPu0FOkMHc-bJWKWJBTVSLc6BpumFAmxnOq3kzEOxGA7enRi7yHe9mUO8-wLMUrN32XgCWYJ0YJe8R2DVHD8PG3kUTdkGBu5klz0DrzQ5Npd9MVsLZXrf03m2_h7F5-QFH8Ga9Q-37407odargM51s879VVpTHrd4apYsRkfmA_RGPDxbBjx9K2EbFsQUNHNo2KysN1HJeoljkMfOcq7oDaRcPU_UTeULqdr0mXYDKAwtPcx2RFk4xdfVM0nX4XwLX1UuxlzR6W6fKZqUMOHtmtirgRoWz6P4c-SGMH_A4bBW7OcaPZyO53ygc9Ohn9WDDI1DgTXgxJQ==)
-
-판매 제목에 LG전자, 디오스 AI 오브제컬렉션, 832L 양문형 냉장고, 방문설치라고 적힌 모델입니다. 조회 가격은 1,250,000원이고 로켓배송·무료배송 표시가 있습니다. 이 글의 다섯 모델 중 가장 비싼 **832L 양문형**으로, LG 디오스 AI 라인과 오브제컬렉션 디자인을 우선할 때 선택지가 됩니다. 삼성 비스포크 852L(1,119,000원)보다 용량은 20L 적고 가격은 약 13만 원 높으므로, 디자인·브랜드 선호와 AI 기능 차이를 판매 페이지에서 비교한 뒤 결정하세요.
+판매 제목에 LG전자, 디오스 AI 오브제컬렉션, 832L 양문형 냉장고, 방문설치라고 적힌 모델입니다. 조회 가격은 1,250,000원이고 로켓배송 표시가 있습니다. 이 글의 다섯 모델 중 가장 비싼 **832L 양문형**으로, LG 디오스 AI 라인과 오브제컬렉션 디자인을 우선할 때 선택지가 됩니다. 삼성 비스포크 852L(1,119,000원)보다 용량은 20L 적고 가격은 약 13만 원 높으므로, 디자인·브랜드 선호와 AI 기능 차이를 판매 페이지에서 비교한 뒤 결정하세요.
 
 **장점:** LG 디오스 AI 832L 양문형을 오브제컬렉션 디자인과 방문설치로 받습니다.
 
@@ -123,15 +113,11 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **추천 시나리오:** 주방 인테리어와 LG 디오스 AI 기능을 우선하는 4인 이상 가구.
 
-<p><a href="https://link.coupang.com/a/jDvBLQ63c5" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 디오스 AI 오브제컬렉션 832L 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 냉장고 보조용품 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에서는 국내 방문설치가 되는 800L·400L대 냉장고 본체를 찾기 어렵습니다. 대신 냉장고 온도 확인·정리·탈취에 쓰는 보조용품 4종이 가격 대비 유용합니다.
 
 ### 1. 냉장고·냉동실 다이얼 온도계 2개입 (빨간 바늘) — $2.89
-
-![냉장고·냉동실 다이얼 온도계 2개입 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S17ed390b8c624150bffd5e1be17a9e5bZ.jpg)
 
 판매 제목에 냉장고·냉동실 온도계 2개, 클래식 대형 다이얼, 빨간 바늘, 정확한 온도 게이지라고 적힌 리스팅입니다. 최근 주문 수 2,711건, 표시 정가 $6.03에서 52% 할인된 $2.89로 조회됐습니다. 냉장실은 보통 0–5℃, 냉동실은 -18℃ 이하가 권장 범위인데, 문 안쪽 온도계로 실제 온도를 확인하면 설정 온도와 차이를 알 수 있습니다. 새 냉장고의 온도 설정을 점검할 때 유용합니다.
 
@@ -141,11 +127,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **추천 시나리오:** 새 냉장고·냉동고의 실제 온도를 확인하고 설정을 조정하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4E9cxVL" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 냉장고 온도계 현재 가격 보기 →</strong></a></p>
-
 ### 2. 투명 냉장고 정리 칸막이 (5·10·15·20개, 조절 가능) — $1.39
-
-![투명 냉장고 정리 칸막이 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sf87cb4b84a4249fb95c1ef6d3929cd4ek.jpg)
 
 판매 제목에 튼튼한 투명 냉장고 정리 칸막이 5·10·15·20개, 조절 가능한 냉장고 수납, 주방 캐비닛 공간 절약이라고 적힌 리스팅입니다. 최근 주문 수 6,391건, 표시 정가 $2.77에서 50% 할인된 $1.39로 조회됐습니다. 선반에 칸막이를 끼워 작은 병·반찬통이 넘어지지 않게 정리하는 액세서리로, 800L대 냉장고처럼 넓은 선반에서 특히 유용합니다. 선반 두께와 걸림 구조가 맞는지 판매 페이지에서 확인하세요.
 
@@ -155,11 +137,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **추천 시나리오:** 넓은 냉장고 선반을 작은 반찬통·음료로 나누어 정리하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3Y6FU1r" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 냉장고 칸막이 현재 가격 보기 →</strong></a></p>
-
 ### 3. 3단 롤링 계란 보관함 (24구) — $2.90
-
-![3단 롤링 계란 보관함 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S883c3b68d89c4bfa91681192107f5a788.jpg)
 
 판매 제목에 3단 롤링 계란 보관함, 냉장고용 24구, 계란 정리 랙, 대용량 주방·냉장고 보관함이라고 적힌 리스팅입니다. 최근 주문 수 26,204건, 표시 정가 $2.97에서 2% 할인된 $2.90으로 조회됐습니다. 계란을 3단으로 쌓아 두고 아래에서 하나씩 굴려 꺼내는 방식으로, 냉장고 칸을 세로로 활용합니다. 이 글의 알리 아이템 중 주문 수가 가장 많습니다.
 
@@ -169,11 +147,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **추천 시나리오:** 계란을 자주 사 두고 냉장고 칸을 세로로 정리하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3QO5XnJ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 롤링 계란 보관함 현재 가격 보기 →</strong></a></p>
-
 ### 4. 냉장고 탈취볼 3개입 (활성탄) — $3.42
-
-![냉장고 탈취볼 3개입 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sc5036d6261fb451fb7074f28bbab2773x.jpg)
 
 판매 제목에 냉장고 탈취제 3개입, 활성탄 냉장고 냄새 제거 볼, 주방 도구라고 적힌 리스팅입니다. 최근 주문 수 214건, 표시 정가 $7.28에서 53% 할인된 $3.42로 조회됐습니다. 활성탄으로 냉장고 안 냄새를 흡착하는 제품으로, 주문 수가 200건대로 적은 편이라 상품 상태·교체 주기를 판매 페이지에서 확인하세요. 냉장고 냄새는 음식 밀폐와 정기 청소가 우선이고, 탈취볼은 보조 수단으로 보는 것이 정확합니다.
 
@@ -182,8 +156,6 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 **한계:** 최근 주문 수가 214건으로 적고, 냄새 제거는 밀폐·청소가 우선입니다.
 
 **추천 시나리오:** 냉장고 냄새를 줄이는 보조 탈취제를 저렴하게 추가하려는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4MQaOMN" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 냉장고 탈취볼 현재 가격 보기 →</strong></a></p>
 
 ## 용도별로 다시 맞춰 보는 선택
 
@@ -197,7 +169,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 **보조용품:** 냉장고 온도계($2.89), 정리 칸막이($1.39), 계란 보관함($2.90), 탈취볼($3.42)은 총 $10 안쪽으로 냉장고 사용 편의를 높입니다.
 
-## 구매 전 체크리스트
+## 냉장고를 사기 전에 확인할 다섯 가지
 
 1. **가구 수에 맞는 용량(L)을 정한다.** 1인 170–250L, 3–4인 400–500L, 4인 이상 800L대가 기준입니다. 너무 큰 냉장고는 전기료와 설치 부담이 커집니다.
 2. **에너지소비효율등급과 월 전기료를 확인한다.** 판매 페이지의 에너지등급·월간 소비전력량(kWh)을 보고, 1등급이라도 용량이 크면 전기료가 더 나올 수 있음을 기억하세요.
@@ -227,14 +199,14 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 아니요. 같은 1등급이라도 용량이 크면 소비전력량(kWh)이 더 많습니다. 1등급은 같은 용량대 모델끼리 비교할 때 의미가 있으므로, 판매 페이지의 월간 소비전력량(kWh)과 예상 월 전기료를 함께 확인하세요. 문 여닫는 횟수와 설정 온도도 실제 전기료에 영향을 줍니다.
 
-## 관련 가이드
+### 함께 보면 좋은 주방·생활 가전 글
 
 - [카운터톱 제빙기, 너겟과 총알 얼음·하루 생산량·3년 비용으로 고르기](/ko/blog/2026-countertop-ice-makers-buying-guide) — 얼음·냉동 보관과 함께 볼 글입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 냉장고와 함께 쓰는 세탁기 시나리오입니다.
 - [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 대가구 가전을 함께 맞추는 글입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 소형 냉장고를 고르는 기준입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙 읽기입니다.
-## 최종 평가
+## 냉장고 최종 추천: 가구 수와 용량으로 고르기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

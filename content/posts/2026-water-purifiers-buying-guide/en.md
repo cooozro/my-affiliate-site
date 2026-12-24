@@ -56,7 +56,7 @@ This guide looks at five water purifiers on sale on Coupang on 20 December 2026 
 | Over-sink direct flow | Slown Handy OSH21PA01 (₩59,800) | No power; no drilling | Low (self-install) | Small sinks, tap-top placement |
 | Under-sink direct flow | 3M AP EASY COMPLETE (₩97,650) | No power; fits inside cabinet | Medium (self-install) | Owner-occupied homes using cooking water daily |
 | Visit-installed mini | CESCO Water Smart Fit Mini (₩160,550) | Power and drain, technician installs | Low (visit install) | Households that want less upkeep |
-| Pitcher | Brita Marella XL (₩29,610) | No power; keep in fridge | None | One or two people starting at the lowest price |
+| Pitcher | Brita Marella XL (₩29,610) | No power; keep in fridge | None | One or two people starting at the lowest upfront cost |
 
 ## Start with the type: where and how the water gets filtered
 
@@ -88,8 +88,6 @@ The listing reads **non-electric direct-flow purifier, countertop, 9-stage filtr
 
 ### 2. Slown direct-flow over-sink handset, basic set OSH21PA01 — ₩59,800
 
-![Slown over-sink handset direct-flow water purifier (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/j8aJiUXnoa1H1X7uj50o8KCNiTciKQiOKSKsi_QWLZze-c9KLEqEvr34BKyon8ZC1O2evXPlHhUrggZjee2nRvyUUwchGunctARNU2RWF11Qr8Kxk5eTUqSye83esaV0xQ4HE9E6sPQW0o1YXZZtPlzoNC2IVKs3jO3NoqTN1J8jpJ5BNVTGmPOssY1AS2gHvhxGn0vRhshRD5s4wPd9kBPtaz-IENKjT8XDxlv6tTm90s1tU2fRS0p8GYfoDyRPXBFPsK8NujOcDVE8pwHmp01DoIuk6S9d4ptIiHlx0A69lu8Vu5jp1Q02Lzvnrgx3XtdBPlLzVc5yZ5-CUzis60uvBxqqw99QNmTZewRjvgGSD7S2XcUMfotfj42yWp7VMIwITAaBFAe8F4TOrH9S9Mx5oVTJ_qDvfjkU8pVn1C23qlo3DXJCzLTt6grpPJ0m8tNVd2sWHhcGViMXtypsYR6HmGgLIxteWOoKA2pO4zJDFw7PV0OJkKSiy1ylgkHg1erFLXPykV5t92ubJvKI5FSMKGjAzADk)
-
 The listing reads **Slown, direct-flow purifier, over-sink handset, basic set, drill-free self-install, model OSH21PA01**. The checked price was ₩59,800 with a Rocket Delivery badge. Water is drawn from above the tap without opening the cabinet, which saves effort in a tight kitchen.
 
 **Strengths:** At ₩59,800 it is the second-cheapest of the five and states drill-free self-install, so it is easy to try in a rented kitchen.
@@ -98,11 +96,7 @@ The listing reads **Slown, direct-flow purifier, over-sink handset, basic set, d
 
 **Best for:** A studio or officetel with a cramped sink cabinet, wanting a small purifier above the tap.
 
-<p><a href="https://link.coupang.com/a/jDxnZF2xqK" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Slown over-sink purifier on Coupang →</strong></a></p>
-
 ### 3. 3M direct-flow under-sink water purifier AP EASY COMPLETE — ₩97,650
-
-![3M direct-flow under-sink water purifier AP EASY COMPLETE (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/ET3mVX95Zln8GTElEe0JqV21qhtkXM-HinKafquGvdbc6ySy2MfopIkFsKYeB64HPrhACxHiyxB8wvTd8uz9L-gY2cnIzpJ7y7llxTD24uCcRuKxP7bydPA0eonZJZBp5oo7aOW3CxIgXtAQejsZahtm4b1FQr-cWsfsVUdq-AFOFOfi4bBCFKRkVMEkF_YJHs0-xlGX9-qGs0us6CMaKSGwXofQIyiO2_oO0Ir3NA861lmF84kKfW5VW2qdqGCm3v4SV4pc1OxrF6FkV7t-jfh9lNpqpb4e0qaeV2YRA_ocI6NPxQbvxWaYXcoTnnRcF2q_2mveGMeuo9Jd6aos0Tcq0V9GTy8OTQNeKFZxypaPfsOwTLtUrloQ7L3en0KsAonEug3ldMAUtikBqnypttFPlBhZwlmziv7rX3UyqI4U2lC-ho9WQheTvEBT2znqYQvvjSK5LzBhzbpVMj2q7tU7asJsVU_1EbvxZpoVFfoxR_zNAcw6lzChqwC5gj1YIKQta4F1ihoRY16O1FTh-3oeFg==)
 
 The listing reads **3M, direct-flow under-sink water purifier, AP EASY COMPLETE, self-install**. The checked price was ₩97,650 with a Rocket Delivery badge. The body goes inside the sink cabinet and water is drawn through a drinking-water valve, which fits households that use filtered water for cooking and drinking throughout the day.
 
@@ -112,21 +106,15 @@ The listing reads **3M, direct-flow under-sink water purifier, AP EASY COMPLETE,
 
 **Best for:** An owner-occupied home where drilling is allowed and cooking water is used every day.
 
-<p><a href="https://link.coupang.com/a/jDxnZL19XM" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 3M under-sink purifier on Coupang →</strong></a></p>
-
 ### 4. CESCO Water Smart Fit Mini water purifier (visit installation) — ₩160,550
 
-![CESCO Water Smart Fit Mini water purifier (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/7KaKfKItPqBTelaa7Nyz12zFFBA7Wo-RMUpJkj_xL5KxRvCOt_a4FlwQhgqje5aB_XQbXaKFWuU-e556-EdZMFaYPOpu1KjOmL9Tnf5KIkXrnxQbepEAnQBGmpGCUEQwyts3_fU2YGsBt34KeajzzIyaERDVnDCxrks--_F1JQ8rGpcqkOtU2Pa36WoRaaRIMA7LUbzJcCFIlo41bbQ8MdJFFiGNOad5GAtCTRjoSPHs-BJxeZxZUjLRJ9fu7js5x02_e7MbQKemjSoo5l189FtXzmjR3NY_vxo_dFtDDyLGmUQOsVa28D_8YU-uiGAhSe_6UwvAkqM_OY-VVVH_5DRM35nGjph_DoQcR4EVIwa_1j2Wqm3P4J0Ah47zzideSxe-Nj1ZTEBpwQM6cehhAcIlhczE-aGydhJSzMV2G4ZGMVCHbUmUnzf202BHMtLcp-1M35V6rlgUVAE8fSCDcV1PjE7StTHAgMZXhJe8_QJD3yXMQBkDs88H4_gz4nk0LDXf7wTpTZI2txIw8T3N6Ycl-xiM--W9WHZM2Zbd_3bDlmus)
-
-The listing reads **CESCO Water Smart Fit Mini water purifier, visit installation**. The checked price was ₩160,550 with Rocket Delivery and free shipping badges. A technician comes to install it, so you do not handle plumbing or valves yourself — the clearest difference from the self-install models.
+The listing reads **CESCO Water Smart Fit Mini water purifier, visit installation**. The checked price was ₩160,550 with Rocket Delivery. A technician comes to install it, so you do not handle plumbing or valves yourself — the clearest difference from the self-install models.
 
 **Strengths:** Visit installation lowers the setup burden, and a managed-purifier brand's inspection routine is part of the appeal.
 
 **Limits:** Check the product page for contract length, monthly fees and cancellation terms beyond the listed price; the upfront amount is higher than self-install models.
 
 **Best for:** A parent's home or a household that wants installation and filter care handled by a technician.
-
-<p><a href="https://link.coupang.com/a/jDxnZR8GQK" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the CESCO Water Mini purifier on Coupang →</strong></a></p>
 
 ### 5. Brita Marella XL water filter pitcher, White — ₩29,610
 
@@ -148,8 +136,6 @@ AliExpress has almost no main purifier bodies with Korean visit-installation ser
 
 ### 1. Countertop hot and cold water purifier and dispenser (5L/H hot water, plug-and-play) — $214.11
 
-![Countertop hot and cold water purifier and dispenser (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sa4464b0df8f9485b939326c8611983cbl.jpg)
-
 The listing title reads **Countertop Water Purifier and Dispenser, Hot and Cold Dual-Temperature, Plug-and-Play, 5L/H Hot Water Output**. It showed 1 recent orders, with a listed original price of $351.00 discounted 39% to $214.11. It is a countertop dispenser that plugs in and states both hot and cold water output.
 
 **Strengths:** A hot-and-cold countertop unit at $214.11 with plug-and-play setup and no plumbing work.
@@ -158,11 +144,7 @@ The listing title reads **Countertop Water Purifier and Dispenser, Hot and Cold 
 
 **Best for:** Someone who wants hot and cold filtered water on the worktop without a Korean visit-installation contract.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4ktFP7f" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the countertop hot/cold purifier on AliExpress →</strong></a></p>
-
 ### 2. Pure UF water dispenser, 5-stage filtration, desktop — $123.92
-
-![Pure UF water dispenser with 5-stage filtration (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sd9dbe787052242f9b62e2085a9c3aac49.jpg)
 
 The listing title reads **Pure UF Water Dispenser, Portable Drinking Machine, Home Purifier, 5-Stage Filtration, Desktop Filter System**. It was priced at $123.92 (discount 0%, 2 recent orders). It is a powered desktop UF purifier that states a five-stage filter stack.
 
@@ -172,11 +154,7 @@ The listing title reads **Pure UF Water Dispenser, Portable Drinking Machine, Ho
 
 **Best for:** Trying a filtered desktop dispenser cheaply where an outlet is available.
 
-<p><a href="https://s.click.aliexpress.com/e/_c40K2dq5" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the UF water dispenser on AliExpress →</strong></a></p>
-
 ### 3. MIJIA faucet water purifier 2 (replaceable ceramic filter) — $17.68
-
-![MIJIA faucet water purifier 2 (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S009f3f7997c741e9bb56c1421ef0a33eB.jpg)
 
 The listing title reads **MIJIA Faucet Water Purifier 2 with Frosted Translucent Housing and Replaceable Ceramic Filter Cartridge for Kitchen Tap Water**. It showed 283 recent orders, with a listed original price of $36.84 discounted 52% to $17.68. It is a small filter that mounts on the end of the tap and uses a replaceable ceramic cartridge.
 
@@ -186,11 +164,7 @@ The listing title reads **MIJIA Faucet Water Purifier 2 with Frosted Translucent
 
 **Best for:** A studio kitchen where you only want a simple improvement in tap-water taste.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3YUUUOt" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the MIJIA faucet filter on AliExpress →</strong></a></p>
-
 ### 4. Under-sink ultrafiltration purifier (PVDF UF, 0.01 micron) — $13.63
-
-![Under-sink ultrafiltration water purifier (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S7d6afe37a5da407b985f011a8c2ae303R.jpg)
 
 The listing title reads **1000-2500L/H Under-Sink Ultrafiltration Water Purifier, PVDF UF Filter Machine 0.01 Micron, Stainless Steel Pre-Filter**. It was priced at $13.63 (discount 0%, 15 recent orders). It is an under-sink UF unit that also lists a stainless-steel pre-filter.
 
@@ -199,8 +173,6 @@ The listing title reads **1000-2500L/H Under-Sink Ultrafiltration Water Purifier
 **Limits:** Check the product page for the body, valve and hose contents and whether power is needed; matching Korean plumbing sizes is on you.
 
 **Best for:** An owner-occupied home where plumbing work is possible and a high-flow under-sink filter unit is wanted cheaply.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3mOMZnB" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the under-sink UF purifier on AliExpress →</strong></a></p>
 
 ## Frequently asked questions
 
@@ -224,22 +196,22 @@ Many countertop purifiers on AliExpress use 220V, but plug shape and certificati
 
 No. A visit-installed model like the CESCO Water Smart Fit Mini can carry a contract period, monthly fee, filter cycle and cancellation penalty beyond the product price. Check the conditions on the Coupang page and during the consultation before deciding.
 
-## Related guides
+### More kitchen water and air appliance guides
 
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — choosing the kitchen appliance that stores the water you filter.
 - [Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost](/en/blog/2026-air-purifiers-guide) — how to compare filter replacement costs.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — managing indoor humidity alongside a purifier.
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — preparing kitchen power and water together.
 - [Dishwasher place settings, dB, and liters: what the numbers really tell you](/en/blog/2026-dishwashers-explainer) — comparing water use in the same kitchen.
-## Key takeaways
+## Water purifier choice in five short statements
 
-1. **Pick the install type first.** No-drill rentals go for over-sink or countertop; owner-occupied homes for under-sink or visit install; the lowest price is a pitcher.
+1. **Pick the install type first.** No-drill rentals go for over-sink or countertop; owner-occupied homes for under-sink or visit install; the lowest upfront cost is a pitcher.
 2. **Non-electric countertop units avoid outlet and drain worries.** The PureBalance at ₩119,000 includes a year of filters, making the first year clear.
 3. **Visit installation is a service.** Check the contract period, monthly fee and cancellation terms along with the price.
 4. **Confirm voltage, plug and certification for AliExpress purifiers.** Desktop UF, countertop hot/cold and faucet filters are cheap, but overseas support is a trade-off.
 5. **First-year cost is body plus filters.** Compare included filter bundles and replacement cycles on the product page.
 
-## Final Verdict
+## Water purifier final recommendation: start from install type and daily volume
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

@@ -97,8 +97,6 @@ Philips' most basic handheld steamer. It lists 900 W, up to 18 g/min continuous 
 
 ### 2. Homeplanet Handheld Stand Steamer MW-801 — 26,990 won
 
-![Homeplanet Handheld Stand Steamer MW-801 (official Coupang Partners API image)](https://ads-partners.coupang.com/image1/NDkg62j_9tZcA4m9NNWs_9hSqft_Rklkd6F4U7zd0jqCRy77P80i9AZvKDHAP62ZJf7O6mXHvvI8Y7AocsiM7HpY-jWJoriO9qi2AkPZ3WpCBMz4Xd0knV_AisRmorunczu_LIqZihNuRuVj1DZckGeTS-WuOQaJNNt8b5OH8l1_wAysFPruuLCFeTHK1AJsDOHcvoQGI4k79WwU1PQifdBBf40uNMyQgqT8wkp4JkTQaXZvl2aAK5eAOyK1cqh55V0136IxqdDh7NAovLExNktvl5lbcqeT7ghcb7FPfIUfEarKwlv-RpIu1XwDxsxIE_ajFb7smsqqMkrOj-t9UkeK-YXU2aQE92r_AuOFSubi1g7pafgXkWiGDojgquJhcT6MrLxfL5VgjvC9nShBcp2uiKCKfOC895_9SzxS7cs31kneYj7-PG4hAY6NmtYzgfe18l3_RedGOuiLhY-en94ckRmit0Sl8KxLVStBDb3RI5tnpe1Flv5RNOxOejAn51Fi3E0X2z8Szph9eP_gxw==)
-
 The lowest-priced handheld steamer here. It lists 1,500 W, a 280 ml detachable tank, 14 steam holes, about 15 seconds of heat-up, 0.87 kg, and 113×276×160 mm. It supports instant steam, continuous steam with a lock switch, and vertical steaming, and the tank side doubles as a base so it stands upright. Fabric brush, fibre brush, water cup, and pouch are included; KC safety mark SU072237-20001.
 
 **Strengths:** Under 30,000 won for a 280 ml tank, 14 holes, and a self-standing body. More than 50,000 reviews back it up.
@@ -107,11 +105,7 @@ The lowest-priced handheld steamer here. It lists 1,500 W, a 280 ml detachable t
 
 **Buying scenario:** Minimal budget to quickly smooth shirts and T-shirts on the hanger.
 
-<p><a href="https://link.coupang.com/a/jDrsiBUQeG" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Homeplanet MW-801 on Coupang →</strong></a></p>
-
 ### 3. HanKyungHee Stand Steamer HSI-D1601A1 — 109,000 won
-
-![HanKyungHee Stand Steamer HSI-D1601A1 (official Coupang Partners API image)](https://ads-partners.coupang.com/image1/1HY5c7sJIjFSQ34U1GbN5TeBIhd0DPQrc5zQxJTL0lTM41uxgdeErrtojC17sGIzokZm6EbTqvCURde3iJhP-OwTCc8xiEcrApvB6YMfQlMFw59vL6jbFwF0_Lfpdwik_OeNDMQ9kwDNskx7x78ZLWedAjqaNo9bDaw8y-pOC3EgIFS96kioiDMB0yiEeiJ7kUq0ygInqQnmjCz_3tKTY61VoDlSR7pZCtwsXMdMLwZBjrVaW3mtZwQzB1CF4qFdbhktnTH87cFiu723WkQqXB-RYfvTq-gDFxmLZwhIFKLXWdSr5FK4xOr4bMviLsswZtWIh7kedRZgeehjAn-pMl-oejlZvcKg0Fn3nzSMGjPMaYbHiDbtqjlkh-v9Sh6QQ18e-0ikC1AFBD9zi-GABv28fsjudYcBp6ryu0pUhgdQ1Wprc5qWHEVqzNYvHfjNmyqPaA8QYLKb5w4AfnhHyd_PjUKkQ3DKzGQBB8yWmSJOc9P6TAR3LAiz_oBmFkle8SEtrDSTdYNnLGznx69-J9OBw04ppNME)
 
 A stand steamer with a pole and a pressing board. It lists 2,000–2,400 W, about 2 L tank, 10 steam levels, seven steam holes, and about one minute of heat-up. The board tilts to 45 and 90 degrees for pressing, and the unit includes height adjustment, a hanger, auto shutoff, overheat protection, and a drain valve. 220–240 V, KC safety certification HU071866-24014, RF assessment R-R-EhT-HJ3206, one-year warranty. A third-party measurement quoted by Nosearch reports 1,860 ml lasting 98 minutes.
 
@@ -120,8 +114,6 @@ A stand steamer with a pole and a pressing board. It lists 2,000–2,400 W, abou
 **Limits:** It takes floor space and has weight. Some sellers list tank capacity around 1 L while others list 2 L, so check the product-data sheet. Board cover thickness and material need a look at the detail page.
 
 **Buying scenario:** A household that keeps winter coats, suits, and knits and adjusts steam level by fabric.
-
-<p><a href="https://link.coupang.com/a/jDrslLcRI4" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the HanKyungHee HSI-D1601A1 on Coupang →</strong></a></p>
 
 ### 4. Philips Stand Steamer 3000 Series STE3170/80 — 127,410 won
 
@@ -139,8 +131,6 @@ Philips' stand steamer with an integrated StyleBoard. It lists 2,000 W, 40 g/min
 
 ### 5. CuZin iSTEAMER LONDON set — 179,000 won
 
-![CuZin iSTEAMER LONDON set (official Coupang Partners API image)](https://ads-partners.coupang.com/image1/jxz9THnZ8JjrQprSjxxpsRuTwYdJvPbF7Jbzn6n5YqqI5a3eLwmqpcbsi_hNpSr7IvBYj5O_kLjVyOzD3YEeD6qXhnQx1jgpB7Szc2khGAQkInPn6S20OLkLr9tZ1bUx5jpv15ISHq-28yTfojIRGna-lecT3i8HfyKDDh238ZiHwiqS2yvf5_kR0qogNqH_5XB28bn-vQhOMeikUcEjvdt5aRrAHfnhiDU2pIFGf7vg65hTwYf4AI1QyZxot4xsDnPtRoktlafvRTNQGSvJTmnDWHQou6NakkKeYZ9-Uo-i6NLtASMlAoDc1WGiwV16gCFD9Hq-M-LSzfVRK5BLiakthG7a-oN5hM0OZKxr04TSZHFx8tC6khETuZjNWsd1_3bOeglavch5MAUQ0LlIymrjfPOwlbFSQl5s_GbNN1eF_wRQAsYfr_C6ang5Ws8Cmdu9ca363UFbOD18AUjyl2BvFW5IalI0toXkdWjyKrb6x5ZgkwcZLDzQOD3__8-OCTe2BMYUL7AT0st5mbF4CcD_bSaPebk=)
-
 A premium gift set built around a light handheld steamer. It lists 1,500 W, 25-second heat-up, 580 g, an 85 ml tank, six steam holes, a steam face about 15 cm wide, and a 1.9 m cord. Manufacturer material says it emits 8–12 g/min of fine steam for up to about 10 minutes, enough for roughly ten dress shirts, and claims 99.9% sterilisation and 99% deodorising. The set includes the steamer, an assembly stand, a lint remover, and a leather bag.
 
 **Strengths:** Light at 580 g with 25-second heat-up, and the lint remover, stand, and leather bag make it a gift-ready set. Fine steam leaves fewer marks on knits and coats.
@@ -148,8 +138,6 @@ A premium gift set built around a light handheld steamer. It lists 1,500 W, 25-s
 **Limits:** The 85 ml tank and 8–12 g/min output are low for quickly steaming a thick coat. No horizontal pressing or steam-level control. At 179,000 won it is the most expensive handheld here.
 
 **Buying scenario:** Travel and business trips, or a year-end gift set with bag and lint remover.
-
-<p><a href="https://link.coupang.com/a/jDrsr8TG20" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the CuZin iSTEAMER LONDON set on Coupang →</strong></a></p>
 
 ## Five AliExpress listings retrieved on 20 December 2026
 
@@ -165,8 +153,6 @@ These five listings are live on AliExpress as retrieved through the AliExpress A
 
 ### 6. Xiaomi MIJIA Handheld Garment Steamer 2 — $36.19
 
-![Xiaomi MIJIA Handheld Garment Steamer 2 (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S814e6b5447514264b8d2d75a619fc0e9i.jpg)
-
 Xiaomi's second-generation foldable handheld steamer. Manufacturer material and the listing give 1,300 W rated power (some listings say 1,200 W), 26-second heat-up, 30 kPa pressurised steam, about 20±4 g/min, a 160 ml tank (six shirts), around 730 g, and a folding body (unfolded 172.5×92×237 mm, folded 243×92×108 mm). It has a ceramic-coated aluminium die-cast plate, vertical and flat steaming, and a claim of 99.99% bacteria and mite removal under test conditions.
 
 **Strengths:** With 3,045 orders it is the most ordered steamer in this guide. 26-second heat-up, 30 kPa pressurised steam, a 160 ml tank, and a folding body in the mid-$30s.
@@ -175,11 +161,7 @@ Xiaomi's second-generation foldable handheld steamer. Manufacturer material and 
 
 **Buying scenario:** A foldable steamer for shirts and knits, vertical or flat, around $35, or for tight storage.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4pReQcl" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Xiaomi MIJIA Handheld Garment Steamer 2 on AliExpress →</strong></a></p>
-
 ### 7. Handheld Steam Iron Garment Steamers — $42.39
-
-![Handheld Steam Iron Garment Steamers (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S1a7fec7630374b19893eac2758c846daN.jpg)
 
 A handheld steamer with 2,800 orders and a 97.1% rating, so plenty of buyers have used it. The title describes a handheld garment steamer for home and travel with multi-functional use, but does not state wattage, tank size, or heat-up time.
 
@@ -189,11 +171,7 @@ A handheld steamer with 2,800 orders and a 97.1% rating, so plenty of buyers hav
 
 **Buying scenario:** An inexpensive dollar-priced handheld with a long review history, on the condition that you verify the option details.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3Iy72pn" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Handheld Steam Iron on AliExpress →</strong></a></p>
-
 ### 8. Steam Iron Mini Portable Folding — $57.79
-
-![Steam Iron Mini Portable Folding (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sd02bc4c30bf344ce99eff08b8a3e106fo.jpg)
 
 A folding mini handheld steamer. The title says foldable, portable, and wet/dry, but gives no wattage, tank size, or heat-up time. The original price is $59.32 and the discount is only 2%.
 
@@ -203,25 +181,17 @@ A folding mini handheld steamer. The title says foldable, portable, and wet/dry,
 
 **Buying scenario:** A folding travel mini for a shopper willing to check the detail specs.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3NpNMXj" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Steam Iron Mini Portable Folding on AliExpress →</strong></a></p>
-
 ### 9. 2026 New Handheld Steam Iron Foldable — $29.27
-
-![2026 New Handheld Steam Iron Foldable (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S43999cf429c74507979f485579b85235t.jpg)
 
 A foldable handheld steamer whose title includes a hair-ball brush. It is $29.27, 55% off the $65.05 original price, with no wattage, tank, or heat-up figures in the title.
 
-**Strengths:** The lowest price among the folding listings here, with a hair-ball brush included.
+**Strengths:** The cheapest of the folding listings here, with a hair-ball brush included.
 
 **Limits:** Six orders and a 95.0% rating make it close to a new listing. No specs are listed, so check the detail page and inspect the label and certification on arrival.
 
 **Buying scenario:** Trying a folding mini on a minimal budget while accepting new-listing risk.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2yEgSHP" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 2026 New Handheld Steam Iron Foldable on AliExpress →</strong></a></p>
-
 ### 10. MIJIA Garment Steamer (stand) — $143.09
-
-![MIJIA Garment Steamer (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S7fefb442ce174528bedc1ccc807bc586L.jpg)
 
 A stand steamer listing under the Mijia name. The title mentions supercharged flat ironing and hanging use and an electric steam cleaner, but gives no wattage, tank, or steam rate. It is $143.09, 57% off the $337.19 original price, with 44 orders and a 97.5% rating.
 
@@ -231,14 +201,12 @@ A stand steamer listing under the Mijia name. The title mentions supercharged fl
 
 **Buying scenario:** Comparing a stand steamer in dollars because domestic stand models feel expensive — after checking the detail page.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3M55FPB" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the MIJIA Garment Steamer on AliExpress →</strong></a></p>
-
 ## Pick by scenario
 
 | Scenario | Look first at | Why |
 | --- | --- | --- |
 | Shirt creases before work, light | Philips STH1000/10 | 520 g, 35 s heat-up, 18 g/min, 2-year guarantee |
-| Lowest price, several shirts | Homeplanet MW-801 | 280 ml, 14 holes, self-standing |
+| Lower price, several shirts | Homeplanet MW-801 | 280 ml, 14 holes, self-standing |
 | Winter coats, suits, knits, 10 levels | HanKyungHee HSI-D1601A1 | 2 L, 10 levels, 45°/90° board |
 | Fast coat steaming, premium | Philips STE3170/80 | 40 g/min, tilting StyleBoard, fragrance infuser |
 | Travel or gift set | CuZin iSTEAMER LONDON | 580 g, 25 s, lint remover and bag included |
@@ -247,7 +215,7 @@ A stand steamer listing under the Mijia name. The title mentions supercharged fl
 
 With any steamer, do not put the garment straight into the wardrobe: hang it to cool and dry. Empty and dry the tank after use to reduce scale and odours.
 
-## Pre-purchase checklist
+## Seven checks before buying a garment steamer
 
 1. **Read steam rate (g/min) together with wattage.** A figure like 40 g/min needs the power behind it; units under 1,000 W usually list lower steam rates.
 2. **Check tank size (ml or L).** Handheld units run 85–280 ml; stand units around 2 L. Decide how many garments one fill should cover.
@@ -279,14 +247,14 @@ Check voltage and plug. Mijia Handheld Garment Steamer 2 is 220 V 50 Hz, which m
 
 Hanging a knit and steaming it can stretch it under its own weight, so lay it flat and steam gently at the lowest level. A steamer with steam-level control helps (HanKyungHee HSI-D1601A1 has 10 levels, Philips STE3170/80 has three), and handheld users can hold the head slightly off the fabric. Let the garment cool and dry completely before folding it away.
 
-## Related guides
+### More seasonal and home appliance guides
 
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — Five water purifiers for summer kitchens — countertop vs under-sink install, filter repla…
 - [Clothes dryers from 4 kg mini to 10 kg heat pump: five models by capacity and install type](/en/blog/2026-clothes-dryers-buying-guide) — Two dryer types compared for indoor laundry.
 - [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — Family appliances picked scenario by scenario.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — Solo studio appliances picked in one scenario guide.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — Washing-machine picks by use scenario.
-## Final Verdict
+## Garment steamer final recommendation: handheld or stand type?
 
 | Product | Buy if | Skip if |
 | --- | --- | --- |

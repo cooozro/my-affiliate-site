@@ -57,7 +57,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 | 나비엔매직 ERI-3603AF | 295,000원 | 빌트인 3구 | 매직 인덕션 3구 | 주방 리모델링·신축 아파트 |
 | 쿠첸 IH BLACK 3400 | 265,050원 | 빌트인 3구 방문설치 | IH BLACK 3400 3구 | 가성비 빌트인 3구로 교체하려는 집 |
 
-표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·쿠폰·설치비에 따라 달라집니다. 판매 제목에 와트(W)가 직접 적히지 않은 모델은 각 제품 구간에서 확인 방법을 안내했습니다.
+표의 가격은 2026년 12월 20일 조회 시점의 쿠팡 판매가이며, 옵션·판매처 프로모션·설치비에 따라 달라집니다. 판매 제목에 와트(W)가 직접 적히지 않은 모델은 각 제품 구간에서 확인 방법을 안내했습니다.
 
 ## 쿠팡에서 실제로 판매 중인 인덕션 5종
 
@@ -77,8 +77,6 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ### 2. 신일 프리미엄 인덕션 전기레인지 1구 SHL-M2000WT — 62,900원
 
-![신일 프리미엄 인덕션 전기레인지 1구 SHL-M2000WT 화이트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/cMl7gQZonZz3Xf8ecEFMNE9oOiLz4C54cwp80FDPvFTQD1ICuQgC02sfsd0oy8QSbjOUkeZvKNCnx9EfXprxDkd7y1GA0ZDn3MDnYyYU16cFmWBLwCwFXVQso7QaCTVRKNjAaKA4Awux7oyIxD5OA9_2V0vXe-N3KO8FC5BC5Vf9HOlvVE2ikYsKMpQbN6SlhBY6z-lZE_gZTMxZdNXQwzbx9aFBb4b4hKqrhrQ3lHg5md3YSxMoBKBwF77V0t0VxZbnZqSK5DEdaYuyReiiJuN6LAkWlVNPIjw6lEDF2g-av1gQw5q-WP4WjCLEZQvTsQM8YTn-TLa7Rk5iexpJEhimAi683SWGYBETI4KvU9zqa7iG5P628bqd3THbHORvNVtRNCPJwKgfh5RvmywB0ZuLUIIXtiSRxuhDIrN4XVLuCUPwJjDWIiB16Oh6J3kLp66kchU05SGc7FrXoJDQXLnUPwyxKgEVaJFBM1emr81bKgfjalhmdWYzxCxpO2RMJF8yS8rnXHzZZcGsJ3DECscleTJhxIk=)
-
 쿠팡 판매 제목에 신일 프리미엄 인덕션 전기레인지 1구, 프리스탠딩, 모델명 SHL-M2000WT, 화이트 색상이 적힌 모델입니다. 모델명에 M2000이 들어가 있지만, 정확한 정격 소비전력은 판매 페이지의 상세 표기에서 확인하는 것이 안전합니다. 62,900원으로 로켓배송 표시가 있고, 원룸·자취방에서 첫 인덕션으로 쓰거나 기존 가스레인지를 치우고 한 구만 남기려는 집에 맞습니다. 1구 모델은 냄비 하나만 올릴 수 있으므로, 국과 반찬을 동시에 하려면 2구 모델로 가야 합니다.
 
 **강점:** 1구 중에서는 무난한 가격대이고 흰색이라 작은 주방에서도 부담이 적습니다. 프리스탠딩이라 설치 공사가 필요 없습니다.
@@ -87,11 +85,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 **추천 시나리오:** 원룸·자취방에서 간단한 국·볶음·라면 조리 위주로 쓰고, 설치 없이 바로 쓰고 싶은 집.
 
-<p><a href="https://link.coupang.com/a/jDtjliJf6y" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 신일 SHL-M2000WT 현재 가격 보기 →</strong></a></p>
-
 ### 3. 해피콜 인덕션 슬림형 저소음 고화력 전기레인지 1구 — 54,900원
-
-![해피콜 인덕션 슬림형 저소음 고화력 전기레인지 1구 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/3XiBeEgscXGeOEih3TXTCnipMvjB_PKPKcfl-S2KzkZ5f1CgF_AyB9wypWmjx18GMwQ66gpQN7UvWoY5gKK3yZRqrMJYSvfEcAK5-xt7QisBwe8kWLTHPORxkrmjt7VQBgzDXhXuBVAUotdEtae4sM8LMONlEbUrzI_-hwApIs9RC0SAYhUi2PiIQ_ybdDV4Zk-KCmHiyQqInT1pCO-QoGIb4pcS8I9EY_3SsXWaaL-juQCUxJcrvMdTrnv_-gc7ro_280vrV9mB8c4bBGbRfYVoibdN_yUk0KQmhI8zIPJR5ob0i4gsF_d9E8Y3bKCIBz0DLCleAMTpVvdvCX99r450NpCoVa1h5TND0HFJrX2rgPGHFg_ll54bjamILZ5mtR4qKziPlvmoxtC4tTHaWPVEJSVyyVqFGceMm-hWFj8yGJ-FNB60-UNZTKsxT7lcce8i_boLE3DMJlQwuKe-hXwejwgtQsLPL_fJD5CUDn9xIZocxiFJQIguy0Wh8hp3JaAA6qHyaSLII2eO7MRQS9Xc8g==)
 
 쿠팡 판매 제목에 해피콜 인덕션 슬림형, 저소음, 고화력 1구 전기레인지가 적힌 모델입니다. 54,900원으로 이 글의 다섯 모델 중 가장 저렴하며, 로켓배송 표시가 있습니다. 슬림형이라 보관할 때 좁은 틈에 끼워 두기 좋고, 조리대 위에 올려 두었다가 안 쓸 때 치우기 편합니다. "고화력"은 판매자 표기이므로 정확한 와트와 팬 소음 수치는 판매 페이지에서 확인하는 것이 안전합니다. 냄비 바닥이 인덕션용(자성)인지 먼저 확인하세요.
 
@@ -101,11 +95,7 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 **추천 시나리오:** 예산 5만 원대에서 보조 인덕션을 하나 더 두거나, 좁은 원룸에서 보관이 쉬운 1구를 원하는 집.
 
-<p><a href="https://link.coupang.com/a/jDtjlmOe6e" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 해피콜 슬림 인덕션 현재 가격 보기 →</strong></a></p>
-
 ### 4. 나비엔매직 인덕션 3구 ERI-3603AF (빌트인) — 295,000원
-
-![나비엔매직 인덕션 3구 ERI-3603AF 빌트인 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/4DCEEyXTEqhk21GP4FHE5CaW5kiN4ZG-jun3hplS2qi0IU-inlJPZoOuk7zyS0KkSX_PxAkQspWY8oz1TcMAqlxzYrtk6GDmjXhnYG0WJ3Bhha89l-qgW1hckfjxZF9lFd7UdWqTC2GIJ8RgNZDVoqvBv4v_xYcJCzs1G2k-ljNxwi7gRpgglxqyvVecKPlUPy_noc_H8aS7KwX1aqi9OjfSKSlvtK3ealMflhXQNfzWGCy-JSX2APKL0PQ9-h8h0kbIhnJ-JUQxfFN8pq_K63Ck302FAzyjwYM2LA_UjowlXgX12285UX2xTcSxFk6f56YSfeh2ebvOBBICv4YesG3Ycp_ir2jaI-8jPr7NOHokIDtfN3fvbQmdGIVsmMYPfpCgbVE3sAXBP6tViTQNgzBqMLr9mF5Ja-_KWnyts87phYx9Dh2kt6iCqFHEhFVwWh1ZRVdJZTZcagKYR6tzk5Hvtct3Egtka_gForqvHKyN_EsCbLtYgW-P44NpURYliaCx0qE31g==)
 
 쿠팡 판매 제목에 나비엔매직 인덕션 3구, 모델명 ERI-3603AF, 빌트인이라고 적힌 모델입니다. 295,000원으로 로켓배송 표시가 있고, 기존 가스레인지나 하이라이트를 빼고 인덕션 3구로 교체하려는 주방에 맞습니다. 빌트인은 조리대 상판을 타공해 매립하는 방식이라 기존 상판의 타공 치수(가로·세로)와 모델의 설치 치수가 맞아야 하며, 방문설치 기사가 와이어링과 고정을 맡습니다. 3구 동시 사용 시 최대 소비 전력이 커지므로 전용 회로(보통 16A 이상)와 차단기 용량을 미리 확인하고, 고객센터에 설치비와 기존 타공 호환 여부를 문의하세요.
 
@@ -115,15 +105,13 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 **추천 시나리오:** 주방 리모델링이나 노후 레인지 교체로 빌트인 3구 인덕션을 30만 원 안팎에 들이려는 집.
 
-<p><a href="https://link.coupang.com/a/jDtjlswgvc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 나비엔매직 ERI-3603AF 현재 가격 보기 →</strong></a></p>
-
 ### 5. 쿠첸 IH BLACK 3400 3구 인덕션 (방문설치) — 265,050원
 
 ![쿠첸 IH BLACK 3400 3구 인덕션 방문설치 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/H3QRGTtlvTBz5nXoH_6iM8c_RcIXjPwgLelT4n7mN8C0dAjqrDWa9cbrNZ8yyNs9v-ADEpFQssLxSLxc9bCIguDv8y4B4YzGNAdijdEzkVx3o89_dEEtkWZbSiXssz5dD7VrF1chFmKRYhZB1MhbsktGeYLLF_BHzDayzb7NyVrFKW7HPZC_VTBI3SfdvH_lTQU1MXXHnf0F3PwY8xXwSeMDahpNJ7cbU0b4Ydwpxksg3Og1LXzetjfajduMvvsdzLpZLCzaFaJ7FCxIxtp8zueCrReELX3uPvZq4CEBwWCmTmh7s-lgPSQm2TKHhTZeGQhkutoTOXl8Q1xdhbK19riAMwC0X4_DoF7fYQSmVxE-tltSW0g1pybaCOytAgqcm59MLevcOY_C1pF9vlhc5kGTBipg1aRo7HWKuCM_ixeDaeBXUOmJEXxDyZerb3uOEfFJ4mg6UJJiPW9AUVludsmLRFXkdspoqxvVncIqjmMr77oxEk5hn_4jk-r2uQdrPOEW51gmbe3HHorRWPvimAUA)
 
-쿠팡 판매 제목에 쿠첸 IH BLACK 3400 3구 인덕션, 방문설치가 적힌 빌트인 모델입니다. 모델명에 3400이 들어가 있는데, 이는 보통 3구 합계 또는 최대 출력과 관련된 표기이므로 정확한 구별 와트는 판매 페이지에서 확인해야 합니다. 265,050원으로 이 글의 빌트인 3구 중 가장 저렴하고 로켓배송·무료배송 표시가 있습니다. 기존 쿠첸 레인지 교체나 첫 빌트인 인덕션을 가성비로 들이려는 집에 맞습니다. 다만 쿠첸 IH BLACK 3400은 검색 결과에서 판매 옵션에 따라 가격대가 달라지므로(조회 기준 265,050원–340,000원대), 결제 전 선택 옵션의 정확한 모델명과 가격을 확인하세요. 방문설치 비용과 타공 치수도 함께 문의해야 합니다.
+쿠팡 판매 제목에 쿠첸 IH BLACK 3400 3구 인덕션, 방문설치가 적힌 빌트인 모델입니다. 모델명에 3400이 들어가 있는데, 이는 보통 3구 합계 또는 최대 출력과 관련된 표기이므로 정확한 구별 와트는 판매 페이지에서 확인해야 합니다. 265,050원으로 이 글의 빌트인 3구 중 가장 저렴하고 로켓배송 표시가 있습니다. 기존 쿠첸 레인지 교체나 첫 빌트인 인덕션을 가성비로 들이려는 집에 맞습니다. 다만 쿠첸 IH BLACK 3400은 검색 결과에서 판매 옵션에 따라 가격대가 달라지므로(조회 기준 265,050원–340,000원대), 결제 전 선택 옵션의 정확한 모델명과 가격을 확인하세요. 방문설치 비용과 타공 치수도 함께 문의해야 합니다.
 
-**강점:** 브랜드 빌트인 3구 중 가격이 가장 낮고, 방문설치와 무료배송 표시가 있습니다. 검정 유리 상판으로 주방 인테리어가 단정해 보입니다.
+**강점:** 브랜드 빌트인 3구 중 가격이 가장 낮고, 방문설치와 로켓배송 표시가 있습니다. 검정 유리 상판으로 주방 인테리어가 단정해 보입니다.
 
 **한계:** 판매 옵션별로 모델명·가격 차이가 있고, 설치비·전용 회로·타공 호환을 확인해야 합니다. 3구 동시 사용 시 최대 전류가 크므로 다른 대형 가전과 같은 회로를 쓰지 마세요.
 
@@ -135,32 +123,19 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 ### 1. 샤오미 미지아 스마트 초슬림 인덕션 쿠커 (2100W, 앱 제어, 99단계) — $84.84
 
-![샤오미 미지아 스마트 초슬림 인덕션 쿠커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbb0a9d77a6604270a21b67353cbc2b0fS.jpg)
-
 판매 제목에 샤오미 미지아(Mijia) 스마트 초슬림 인덕션 쿠커, 앱 제어, 99단계 화력, 2100W, 두께 23mm가 적힌 리스팅입니다. 조회 가격은 $84.84이고 최근 주문 수 23건입니다. 23mm 초슬림 본체라 보관과 설치가 간단하고, 앱으로 화력·타이머를 제어하는 점이 특징입니다. 다만 한국 교류 220V·60Hz 환경과 플러그 모양(중국 규격 여부)을 판매 페이지에서 확인하고, 국내 브랜드 A/S가 없다는 점을 감안하세요. 스마트 기능이 필요 없다면 쿠팡의 국내 브랜드 1구가 더 단순한 선택입니다.
 
 ### 2. PESKOE 5000W 원형 인덕션 쿠커 (볼 형태, 절전) — $43.78
-
-![PESKOE 5000W 원형 인덕션 쿠커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5a36503082ea424fb1ac837efc5c8478o.png)
 
 표시 정가 $87.57에서 50% 할인된 $43.78로 조회된 PESKOE 5000W 원형(볼 형태) 인덕션 쿠커입니다. 판매 제목에 업소용·가정용, 훠궈용이라고 적혀 있습니다. 5000W는 일반 가정용 16A 회로에서 단독으로 쓰기에도 높은 출력이라, 전용 회로와 차단기 용량을 반드시 전기 공사 담당자에게 확인해야 합니다. 가정용 1–2인 조리에는 2,000W 안팎의 쿠팡 모델이 더 안전하고 보증도 기대할 수 있습니다.
 
 ### 3. 인덕션 실리콘 보호 매트 (22cm 원형, 4개) — $3.27
 
-![인덕션 실리콘 보호 매트 22cm 원형 4개 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S897c0cd06e3e439bb39d3d45bf33ae41e.jpg)
-
 표시 정가 $6.54에서 50% 할인된 $3.27, 최근 주문 수 1,498건으로 조회된 실리콘 보호 매트입니다. 인덕션 상판과 냄비 사이에 깔아 스크래치와 오염을 줄이는 용도로, 22cm 원형 4개 구성입니다. 인덕션 유리가 긁히는 것이 걱정되거나 냄비 밑면 자국이 신경 쓰일 때 쓸 만합니다. 다만 매트 두께로 인해 일부 인덕션의 냄비 감지가 느려질 수 있으니, 판매 페이지의 사용 가능 두께와 내 인덕션 상판 크기를 비교하세요.
 
 ### 4. LMETJMA 스테인리스 허니콤 프라이팬 (인덕션 겸용, 뚜껑 포함) — $17.84
 
-![LMETJMA 스테인리스 허니콤 프라이팬 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S582dcbe800cc459ea80c2768c1930843Z.jpg)
-
 표시 정가 $43.73에서 59% 할인된 $17.84, 최근 주문 수 724건으로 조회된 프라이팬입니다. 판매 제목에 스테인리스 허니콤 코팅, 인덕션·세라믹·전기·가스 겸용이라고 적혀 있습니다. 인덕션으로 옮기면서 기존 알루미늄 프라이팬을 쓸 수 없게 됐을 때 첫 프라이팬으로 부담이 적습니다. 다만 허니콤(육각 패턴) 코팅은 브랜드마다 품질 차이가 크고, 판매자 표기를 그대로 믿기보다 코팅 상태와 손잡이 고정을 도착 후 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c45nH4hJ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 샤오미 미지아 인덕션 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4cS5J93" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 PESKOE 인덕션 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c3TmhgoH" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 인덕션 보호 매트 현재 가격 보기 →</strong></a></p>
-<p><a href="https://s.click.aliexpress.com/e/_c4lKWAoV" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 LMETJMA 프라이팬 현재 가격 보기 →</strong></a></p>
 
 ## 주방 상황별 선택
 
@@ -198,14 +173,14 @@ publishedAt: '2026-07-16T02:44:53.000Z'
 
 전기 배선과 상판 고정 작업이 필요해 일반적으로 방문설치를 권합니다. 특히 3구 빌트인은 소비 전력이 커서 전용 회로와 접지 상태를 확인해야 합니다. 기존 상판 타공 치수와 새 모델의 설치 치수가 다르면 추가 공사가 필요할 수 있으니 주문 전에 문의하세요.
 
-## 관련 가이드
+### 함께 보면 좋은 주방 전력·조리 가전 글
 
 - [카운터톱 제빙기, 너겟과 총알 얼음·하루 생산량·3년 비용으로 고르기](/ko/blog/2026-countertop-ice-makers-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 쿠쿠·듀플렉스·신일·에어렉스·매직쉐프 제빙기 5종과 알리 대안을 얼음 모양, 생산량, 세척, 비용으로…
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — IH 가열 방식이 밥솥에서 어떤 차이를 만드는지 설명합니다.
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 주방 전원·설치 공간을 함께 보는 정수기 비교입니다.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 작은 주방 조리대 위에 올릴 가전을 고르는 기준입니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 인덕션과 같은 회로에 쓰기 전에 확인할 에어프라이어 전력 기준입니다.
-## 최종 평가
+## 인덕션 최종 추천: 설치 방식과 회로 용량으로 좁히기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |

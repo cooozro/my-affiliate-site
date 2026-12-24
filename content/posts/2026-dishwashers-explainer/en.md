@@ -48,31 +48,33 @@ This explainer uses five dishwashers on sale on Coupang on 20 December 2026 — 
 | Liters per cycle | The same water on every wash | Often the eco or light-soil program | Energy label, program notes |
 | Drying method | It just dries | Heated drying, door-release drying, residual heat | Product page drying features |
 
-## A place setting is not a plate count
+## Place settings, noise, water use, drying and install: five numbers to read correctly
+
+### A place setting is not a plate count
 
 A **place setting** is the test template used to rate a dishwasher: a bundle of a dinner plate, side plate, bowl, cup and cutlery counted as one setting. It is not a promise that twelve settings means twelve stockpots. Real loading is governed by **lower-rack height, whether there is a third rack, and foldable tines**.
 
 So a countertop model (Minix Mini 3-person, Samsung Bespoke countertop 6-person, Cuckoo The Slim 6-person) rated at three to six settings is telling you it is sized for a small household, while a built-in 12-person (LG Dios) or free-standing 14-person (Cuckoo Steam Shot) lives or dies by lower-rack layout for pots and frying pans. Look at the rack photos and the height-adjustment notes on the product page.
 
-## Which program is the dB(A) figure measured on?
+### Which program is the dB(A) figure measured on?
 
 Dishwasher noise is quoted in **dB(A)**. Lower is quieter, but most makers quote the figure under an **eco or quiet program**. Standard and intensive programs are often several dB louder, so when you run a heavy wash after guests the real noise can exceed the headline number.
 
 If your kitchen is open-plan or connected to the living room, noise matters when you run it in the evening or at night. Inside a built-in cabinet closed behind a door, it is less noticeable. For models whose titles carry no dB figure — all five Coupang models here do not — check the per-program noise on the product page.
 
-## The liter figure is usually the eco program
+### The liter figure is usually the eco program
 
 **Liters per cycle** is most often the value measured on an eco or light-soil program. Real use varies with load, soil level and program, and some models use sensors to adjust water. It is still a useful way to separate countertop and mini units from built-in and free-standing ones.
 
 A countertop model tends to run one small load a day, or two on a day with guests. For a household of four or more, a large built-in or free-standing model that runs once a day may use less water and power in total. Rather than the liter number, first ask **how many times a day you run it** and **whether dishes can wait and be batched**.
 
-## Drying methods: heated, door-release, residual heat
+### Drying methods: heated, door-release, residual heat
 
 The biggest everyday difference is the **drying method**. Heated drying warms the dishes to evaporate water; door-release drying cracks the door open at the end of the cycle to let moist air out; residual-heat drying saves electricity but tends to leave droplets on plastic.
 
 The Cuckoo Steam Shot free-standing 14-person states **Steam Shot** in its title, while the Samsung Bespoke countertop, Cuckoo The Slim and LG Dios do not state a drying method. Check each product page for drying features (heated, door-release, hot air and so on) and power draw. If the kitchen already runs hot or is closed up for winter, also check where the heat and moisture go during drying.
 
-## Install types: countertop, built-in, free-standing
+### Install types: countertop, built-in, free-standing
 
 A **countertop** machine sits on the worktop and comes in small 3–6 person sizes; many just connect to water and drain hoses beside the sink. Minix Mini 3-person, Cuckoo The Slim 6-person and Samsung Bespoke countertop 6-person belong here. No built-in space is needed and it moves with you.
 
@@ -98,8 +100,6 @@ The listing reads **Minix, mini dishwasher PRO, 3-person**. The checked price wa
 
 ### 2. Cuckoo 4-way 3D wash The Slim dishwasher, 6-person — ₩332,760
 
-![Cuckoo The Slim 6-person dishwasher (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/XhCUbbD-aPETAcqbXg-B5djvbFMDJeXLv8LTVUo3R6RPLMvi1Ldo2TEtEFdYuLLEtwrKFWFeYpK1I39jYq6xD9dkVtMDPMX3tP24gLfsRXLDkOZuOcvJe-Kn1swqvYS0Yej-H5BBfvk-qP5Gq-6i7St1_USNAtLsfbEvdjTSyn5S78Sa_6_O48mxwcSrBgdi96AnJxhkDVL8tTx7IePzv2RBtoKnl2z2Y5DP9jQ-TRhT1lkEhanjTNh2snXgep2Wd37vGLBAr-wJclYoNuAE-sT78Zc4n9tPkGOUUEM0WQDlXdeAcmaPLH9bukPG1wAwc_kMxSIVcFSi6Ln7DJmlXIIWvb3AsRhgdwaBUOVA8XRUqwzq9xa1n6YSHZ9QaMGPZ4wocd6brx5WBW7e0GlU8hiU-DNaXWVyyiwRgBMx4PeDyVTF3wsOx3qGOILLOrf_lqHO_tUjxCczL8uQkMNeLEVPu1KKAxudJXqeN3VCDND_PqrLoTlGoa480dgjZkuVaD7uMn7U5Rr1E_47Xe-2gfytxw==)
-
 The listing reads **Cuckoo, 4-way 3D wash, The Slim dishwasher, 6-person**. The checked price was ₩332,760 with a Rocket Delivery badge. Six settings with a stated four-way 3D wash structure suits a two- to three-person household running one daily load.
 
 **Strengths:** A Cuckoo 6-person dishwasher at ₩332,760 with a stated 4-way 3D washing structure.
@@ -108,29 +108,23 @@ The listing reads **Cuckoo, 4-way 3D wash, The Slim dishwasher, 6-person**. The 
 
 **Best for:** A two- to three-person household wanting more room than a 3-person unit at a reasonable price.
 
-<p><a href="https://link.coupang.com/a/jDxoCFmzVQ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Cuckoo The Slim 6-person on Coupang →</strong></a></p>
-
 ### 3. Samsung Bespoke countertop dishwasher, 6-person — ₩537,240
 
-![Samsung Bespoke countertop dishwasher 6-person (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/ucPpjnWRyQ_8ADUFuSdmk-aiAkhWLzYz-FhW6mJ4CxVh3-UkRxELDKnPFUITf60cTwoniqk4KvL9KyuyFKC5HO-c4opJQet6dTemSfiio55jaZdns1MdRkzbwUIj-pXtcqtKK8cAm9lJg4FmbleanRCfb4XR_t7cm_ehgeI3_mxcquqxwL6KPzrRoMSa_a93CCJFVt6O1rtFe-GteW7ILLrJQFyLSvp3q7B_yVSFvgRurTBMNWov_8fH2nmyc8JVB_nnE1tuNutrWMhDf3Y0mDxtVHOxndukXco9QJQ-Zs47bNdnVSK93JmYW14R3W7OtTHs8UNGPaPS1uG4JZEfExpPwJXc3V35QrL5jvm_8sXSkO09y0fYIjEdzP3sA9e3mPH_T0H4V0LqEsFm2WWQKemyr9msXKL49g_3-95juHUMAc7wtcAEPcQD4aynEd_oRaueCQ10bZI-sTrh1hQ-6EODhQTadRjvKgOVOPhbjER44txueYk8KQ7ICgMl5tc2Y-c_mrjxJ-vIrBuhcoYthM2HZw==)
+The listing reads **Samsung, Bespoke, countertop dishwasher, 6-person**. The checked price was ₩537,240 with Rocket Delivery. It is a six-setting countertop model built around the Bespoke design.
 
-The listing reads **Samsung, Bespoke, countertop dishwasher, 6-person**. The checked price was ₩537,240 with Rocket Delivery and free shipping badges. It is a six-setting countertop model built around the Bespoke design.
-
-**Strengths:** A Samsung Bespoke countertop 6-person unit delivered by Rocket with free shipping and no technician visit, backed by the brand's service network.
+**Strengths:** A Samsung Bespoke countertop 6-person unit delivered by Rocket with no technician visit, backed by the brand's service network.
 
 **Limits:** At ₩537,240 it is on the expensive side for a countertop unit, and dB, water use and drying method need checking on the product page.
 
 **Best for:** A two- to three-person household that prioritises design and brand while avoiding built-in work.
 
-<p><a href="https://link.coupang.com/a/jDxoCJtUUm" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung Bespoke 6-person countertop on Coupang →</strong></a></p>
-
 ### 4. LG Dios Objet Collection built-in dishwasher, 12-person — ₩722,200
 
 ![LG Dios Objet Collection built-in dishwasher 12-person (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/LErO4uoO_4qODY_lLAru3zz6gpIDxzGc2rIiEKAwFQz5_-726u17QPm_1Fx0M72SCWgHUgPMNaMMz9uuhwsrAReprEMH9xe4zjTxnWk5wIwGY-UhoB6ZIwQUMvamIhYCZ5PawxvYjzQ7Z0n-LGTsAfV9pOmfyHSgxusndjGo9GdWWhe_X7aeBubbppbU5Lr-6iSz-5DedTOwVxHJox4CZcrXEb43sdAi5ip6-uFMzVxJFw-SpNMjlKhyDVMt6LPk5VCBmD7cteLfKveDF-4tiD2gIdgIO5jZ9vnvPE74zBkipE63DrBxcsnOt6iMkPEy0M2bUUXHteNwOt8ApJzZOuDL4LzWWNUgqTp8Vrnu_uX0QXmyqTpGKc8JqiV5EXld1sb0wdeRx1j0IG4tMgA20u-CzQmXcq9wssAjYylecm59A2DCHQbNNUfkTuWYk0O-NURoKwsnoCiAy78XiGUgvVrKIOcLfsPQVxTCGfLiCKf8357w8Enlab0C9LkbmshQp7x6Wd4_Zq4J8lg=)
 
-The listing reads **LG, Dios Objet Collection, built-in dishwasher, 12-person**. The checked price was ₩722,200 with Rocket Delivery and free shipping badges. A 12-setting built-in unit suited to a family of four or more batching the day's dishes into one run.
+The listing reads **LG, Dios Objet Collection, built-in dishwasher, 12-person**. The checked price was ₩722,200 with Rocket Delivery. A 12-setting built-in unit suited to a family of four or more batching the day's dishes into one run.
 
-**Strengths:** An LG Dios 12-person built-in at ₩722,200 with free shipping and a large capacity backed by brand service.
+**Strengths:** An LG Dios 12-person built-in at ₩722,200 with a large capacity backed by brand service.
 
 **Limits:** Built-in space, plumbing and power work are required, and installation cost, visit conditions and dB and liter figures need checking on the product page.
 
@@ -140,25 +134,19 @@ The listing reads **LG, Dios Objet Collection, built-in dishwasher, 12-person**.
 
 ### 5. Cuckoo Steam Shot free-standing dishwasher, 14-person — ₩504,690
 
-![Cuckoo Steam Shot free-standing dishwasher 14-person (official image via Coupang Partners API)](https://ads-partners.coupang.com/image1/H2lL_PgN2r9sqY-FHyIYxp7OM0Bjr7GCk0ChRH8Ain4mYCN-qE2wuRAbGda63fpoSq2N3FyG1XelzlRvNjVIQRmQSteHUbi_yPSNBUs4Kgu0o82a6_cJ3M5z0wF1YIyvebA6hh47BV8d6-Mh4WSnF5z-VLfUgszCwNdCL2FX_HgCuJ9YpnRa5intfCfzkMp_OtxJ2JJPo9TDe6kbYMfGocEDjGtBNswoWpIPLoKJKmG0MM7TEUnspYFgsy9cSJWLojYav6aQHupfSAOPsn-XFeva6taziyuKSlHgONC8BJXtnmWcYlDxukK-ljRLhahxQkZosXJsHZz9InT6JwOvtQQGAvtCqxQq_LqHwoIIiZjqTEJ8qwG-IQzp3IlOtv5j1esowpEcjKcaG96fi6T4bzEuTP2aKix0trqQ57911MrDzSUBdzYb6F2CnVmfQRuvnI-plrbGcUvv24d1hRW6SPNDwx0fjVfWWtGpgtTSwC5Go26YHqTIn0a2jPt1a4ig0zBz2GxT1qyWxes7fUzK9xqkaA==)
+The listing reads **Cuckoo, Steam Shot, free-standing dishwasher, 14-person**. The checked price was ₩504,690 with Rocket Delivery. It stands on the floor without built-in work and suits large families or households that host often.
 
-The listing reads **Cuckoo, Steam Shot, free-standing dishwasher, 14-person**. The checked price was ₩504,690 with Rocket Delivery and free shipping badges. It stands on the floor without built-in work and suits large families or households that host often.
-
-**Strengths:** A 14-person capacity at ₩504,690 with free shipping and free-standing installation requiring no built-in construction.
+**Strengths:** A 14-person capacity at ₩504,690 with free-standing installation requiring no built-in construction.
 
 **Limits:** Needs a dedicated floor spot with water, drain and power connections; details on drying, noise and water use beyond Steam Shot need checking on the product page.
 
 **Best for:** A large family of four or more wanting a big dishwasher without built-in work.
-
-<p><a href="https://link.coupang.com/a/jDxoCSQGcu" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Cuckoo Steam Shot 14-person on Coupang →</strong></a></p>
 
 ## Four mini dishwashers and parts to consider on AliExpress (checked 20 December 2026)
 
 AliExpress has no built-in dishwasher with Korean visit installation. What it has is **installation-free countertop and mini dishwashers**, plus small items such as **ultrasonic cleaners and cutlery baskets**. The four below are priced in US dollars; confirm voltage, plug, water supply and drain conditions on the product page before ordering.
 
 ### 1. 110V/220V portable sink dishwasher (free-standing, installation-free) — $133.50
-
-![110V/220V portable sink dishwasher (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sae14bf65b5bd4ee0afd7ef72e56c1898r.jpg)
 
 The listing title reads **110V/220V Portable Sink Dishwasher, Small Free-standing, Installation-free Automatic Household Kitchen Ultrasonic Dishwasher A5**. It showed 41 recent orders, with a listed original price of $178.00 discounted 25% to $133.50. It states a small dishwasher that connects to a tap hose with no installation.
 
@@ -168,11 +156,7 @@ The listing title reads **110V/220V Portable Sink Dishwasher, Small Free-standin
 
 **Best for:** Someone trying a small dishwasher cheaply without a Korean visit-installation contract.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4S2doW1" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the portable sink dishwasher on AliExpress →</strong></a></p>
-
 ### 2. Transparent countertop mini dishwasher (high-temperature wash) — $109.80
-
-![Transparent countertop mini dishwasher (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S98466f50b0544a95b7c10a08dd5d6b097.jpg)
 
 The listing title reads **Transparent Household Countertop Mini Dishwasher, Portable Smart Automatic High-Temperature Dishwasher**. It showed 7 recent orders, with a listed original price of $180.00 discounted 39% to $109.80. It is a countertop mini with a see-through window that states high-temperature washing.
 
@@ -182,11 +166,7 @@ The listing title reads **Transparent Household Countertop Mini Dishwasher, Port
 
 **Best for:** A one- or two-person household wanting to wash small dishes and cups at high temperature on the worktop.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3wyzZqz" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the transparent mini dishwasher on AliExpress →</strong></a></p>
-
 ### 3. Mini ultrasonic dishwasher (also for fruit and vegetables) — $13.36
-
-![Mini ultrasonic dishwasher (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/Sabd8e3e938504e0f8491128408361d3fe.jpg)
 
 The listing title reads **Mini Ultrasonic Dishwasher, Portable Multifunctional Fruit Vegetable Dish Washer, Household Dish Washing Machine**. It showed 48 recent orders, with a listed original price of $13.95 discounted 4% to $13.36. It states an ultrasonic small cleaner for dishes and produce.
 
@@ -196,11 +176,7 @@ The listing title reads **Mini Ultrasonic Dishwasher, Portable Multifunctional F
 
 **Best for:** A secondary cleaning tool for small items such as cups, fruit and vegetables.
 
-<p><a href="https://s.click.aliexpress.com/e/_c36G6ebF" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the mini ultrasonic cleaner on AliExpress →</strong></a></p>
-
 ### 4. HTMCK detachable cutlery basket (dishwasher accessory) — $5.34
-
-![HTMCK detachable cutlery basket (official AliExpress image)](https://ae-pic-a1.aliexpress-media.com/kf/S5cd70c85d4fc4cf489b077a34a8a3c89l.png)
 
 The listing title reads **HTMCK Detachable Cutlery Basket for Dishwasher, Fork and Spoon Storage Organizer, Kitchen Dishwashing Accessory**. It showed 1,260 recent orders, with a listed original price of $11.37 discounted 53% to $5.34. It is a detachable cutlery basket to replace or add to the one in your dishwasher.
 
@@ -209,8 +185,6 @@ The listing title reads **HTMCK Detachable Cutlery Basket for Dishwasher, Fork a
 **Limits:** Check that the basket size and form fit your dishwasher's rack.
 
 **Best for:** When your current cutlery basket is too small or you need extra cutlery storage.
-
-<p><a href="https://s.click.aliexpress.com/e/_c2vtKEUl" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the HTMCK cutlery basket on AliExpress →</strong></a></p>
 
 ## Frequently asked questions
 
@@ -234,14 +208,14 @@ Built-in models need construction and are hard in a rental; countertop and mini 
 
 Heated drying adds heat and moisture to the kitchen, while door-release and residual-heat drying use less power but tend to leave droplets on plastic. Check kitchen ventilation and dish material, then confirm the drying method on the product page.
 
-## Related guides
+### More kitchen and home appliance guides
 
 - [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) — how to read appliance spec sheets.
 - [Winter washing machines: indoor drying, sports loads, and year-end laundry sprints](/en/blog/2026-washing-machines-scenario-guide) — comparing home appliance install and capacity.
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — kitchen water supply and purifiers alongside the dishwasher.
 - [Refrigerators for one to four people: capacity, running cost, and kitchen noise](/en/blog/2026-refrigerators-buying-guide) — choosing kitchen appliances by capacity and running cost.
 - [Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks](/en/blog/2026-air-fryers-checklist) — another kitchen appliance checklist.
-## Key takeaways
+## Five judgments that remain after reading the numbers
 
 1. **Place settings are a test template.** Real loading depends on lower-rack height, a third rack and foldable tines.
 2. **dB(A) is usually the eco or quiet program.** Intensive programs can be louder.
@@ -249,7 +223,7 @@ Heated drying adds heat and moisture to the kitchen, while door-release and resi
 4. **Drying method (heated, door-release, residual) drives daily feel.** Check the product page when the title omits it.
 5. **Choose install type first.** Rentals go countertop; large owner-occupied families built-in or free-standing.
 
-## Final Verdict
+## Dishwasher final call: choose by install type and daily dish volume
 
 | Product | Who should buy | Who should skip |
 | --- | --- | --- |

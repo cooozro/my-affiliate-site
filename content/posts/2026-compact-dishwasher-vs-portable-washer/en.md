@@ -45,7 +45,7 @@ Two chores dominate a small studio: **washing dishes** and **laundry**. Both com
 
 This head-to-head compares three countertop dishwashers on Coupang on 20 December 2026 (Minix Mini PRO 3-person, Cuckoo Marshmallow 3-person and Samsung Bespoke countertop 6-person) with two mini washers (Cooing 3kg, Daewoong automatic 3.5kg) on **space, capacity and installation**. It then lists four portable dishwashers and mini washers from AliExpress the same day as backup options. Product notes use only listing titles.
 
-## Comparison at a glance
+### Comparison at a glance
 
 | Item | Countertop dishwasher | Mini washing machine |
 | --- | --- | --- |
@@ -72,21 +72,15 @@ The listing reads **Minix, mini dishwasher, PRO, 3-person**. The price checked o
 
 ## 2. Cuckoo Marshmallow dishwasher 3-person — ₩277,000
 
-![Cuckoo Marshmallow dishwasher 3-person (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/DBb3TJRQuh3E_FYXDOD0Dg8g_jcbm8vCf2FvS3m5jn5jH-aqKLxC9W9-7adFnxqtt1Hx9s5MphnCMOSI0gmEbVSu5WVW7I1HjH5U3MJzLwIxFna_f0ZJhBJzV9hgac6hFhgq8UMFIStpbJ5ev1xdJsI1mWIxTSZaTzzGM7xT0ZMRBPq_Re61r-a6ps7R5SeWAHdkmL2A9Y6A6XGPgA5xJjmP0GHe0RICvrIBusGTYEZxZuATcIuRVXKDWI62TxGPBn14ISHcCD7hYgRNDBWrCp5NyfAOyjn1kCkaEroj-iG-K1qowlPOiAR92nXkUoOmLlsYYYPsSHROtiYAAyjwICEKHUCHCdrLF5BQAsNVfv7IxzA8qc0eFWYBuGfhckWpm3nxWKIOZOkFeje3K4KtYPgUix-4vf-mrS92PT0oHOcO-oz437RSl8wpTJeJXfjdJz0W_ez0FSgR-SWTAwRltRHMq_buRKewTGhrBTura3JgmlHuItYhz_-JocP5mziEHSDUsyfemd9z7WuPti7Hp85YFfc=)
-
 The listing reads **Cuckoo, Marshmallow, dishwasher, 3-person**. The price checked on 20 December 2026 is ₩277,000 with Rocket Delivery — the lowest dishwasher price in this comparison.
 
 **Strengths:** a Korean-brand Cuckoo 3-person countertop model for ₩277,000.
 
 **Limits:** the 3-person capacity limit applies, and hose contents, counter width, noise and drying should be checked on the listing.
 
-**Best scenario:** starting with a Korean-brand 3-person dishwasher at the lowest price.
-
-<p><a href="https://link.coupang.com/a/jDzaj23pBY" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Cuckoo Marshmallow dishwasher on Coupang →</strong></a></p>
+**Best scenario:** starting with a Korean-brand 3-person dishwasher at a budget price.
 
 ## 3. Samsung Bespoke countertop dishwasher 6-person — from ₩537,240
-
-![Samsung Bespoke countertop dishwasher 6-person (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/q_pC8MGuJ4D7ADCfqwsjuMKDyCHYTFLgBWsFb997_zCKQOXhosm7zNqeqVFq35hpf9i5abgvcJbIGhhCIGh_kArwrLVocL0pNhyOspLCQqKc3OqYg4bj6RlZe_fM0y2OuO-dVfGuu3YzluANO_QgA819Em_JJAzUoEHXJIqSSVIbViiOEzATdqVCoN0abKC4xpFepFcS9gLz0ieOCiKUFYucKSPutaj0091RKNASW0wzqHl-MRgUrf2yJSDoKhltLsJzlzaLqTzOudwp3UyI6vmh7n2wMEIGTAyF6uNDxua54bwCXUJFURfO8BGEhom-7GZjfU3l8G6I-KEOP-CsTCVooHXp_3rgDJSMevggrQef-h1H-4g8z3iiHbFoHl4F_O88AUVs40pCJiA0mXAfnjeIDwN0WbtsnRvDcqhPdIhZIyEHpdpUUL4Zef718nDsBdruxshrjIWoyebF4iPH83JQJj6mJBpuzMyakpkzsGscpR4kchFziXgetUHBhpSMDianMmnul-ptvWEIiLYO7tA=)
 
 The listing reads **Samsung, Bespoke, countertop dishwasher, 6-person**. On 20 December 2026 it was **from ₩537,240** (options around ₩575,280) with Rocket Delivery.
 
@@ -95,8 +89,6 @@ The listing reads **Samsung, Bespoke, countertop dishwasher, 6-person**. On 20 D
 **Limits:** about ₩200,000–250,000 more than a 3-person unit, and a 6-person countertop model is wider and taller, taking more counter space.
 
 **Best scenario:** a two- or three-person home that stacks dishes and runs one large load.
-
-<p><a href="https://link.coupang.com/a/jDzaj8f2e4" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung Bespoke 6-person dishwasher on Coupang →</strong></a></p>
 
 ## 4. Cooing mini washing machine 3kg with delivery installation LW30P1, white — ₩178,000
 
@@ -114,8 +106,6 @@ The listing reads **Cooing, mini washing machine, 3kg, delivery installation, LW
 
 ## 5. Daewoong automatic washing machine 3.5kg DWW-M500WS, white — ₩189,000
 
-![Daewoong automatic washing machine 3.5kg DWW-M500WS (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/dF0i0RY5q6mifw_YdAtTcMc3XuNqEHY7ObNOL9-m0qraCtv93CrpdN-e0ZDw8PG_fwWj07yiT_49oeYNa5Mx1_nlnRITY3NrTyzuNzML1kqWojFI8TdY2GftVDBTj7cMZFB4ucBkMjFyhXLaL-hjUUScyYL4vZUlsjQDDIPloX2m9kXyVCo0OwReppyr7nPFvSzGmUWHdAeIhujuv63NQ_1zqHrBIULQTC30Qw9tDsDRM0LDDqMnpd6Mc0YuEse1DRARqpdTMfCkbV8IndTcz59ucJcqf_dqh5RyT-_wTiKO7MuNW6lLp-wvD2BSk0wN8fVM_G4x_zL8_AtmDgofAbf6QKUL4jVO0xmmY0wEKBoAUfo2jbckJzO1hQM1kr9I1dWTZRLX2UA1xiyFf9u3vRLwAIkykQC_NOibj7gvuXMuKrLpeN8MXaP1dfCl3grVgcQUcOzAhEwUjxZZ3QvTNa6lORlq_D8otIQqrL9vaBYDb8ZPlEKRN_tOLzkPT7WY7x3xEI1wKFWhUkhfY25LoIBufumrnTpD)
-
 The listing reads **Daewoong, automatic washing machine, 3.5kg, white, DWW-M500WS**. The price checked on 20 December 2026 is ₩189,000 with Rocket Delivery. It is a 3.5kg automatic mini washer.
 
 **Strengths:** 0.5kg more capacity than the Cooing 3kg for only ₩11,000 more.
@@ -124,15 +114,11 @@ The listing reads **Daewoong, automatic washing machine, 3.5kg, white, DWW-M500W
 
 **Best scenario:** the same budget wanting 0.5kg more capacity or a three-person home washing small loads.
 
-<p><a href="https://link.coupang.com/a/jDzakjG860" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Daewoong 3.5kg washer on Coupang →</strong></a></p>
-
-## Four portable dishwashers and mini washers on AliExpress (checked 20 December 2026)
+### Four portable dishwashers and mini washers on AliExpress (checked 20 December 2026)
 
 AliExpress has **sink-side portable dishwashers, USB ultrasonic mini cleaners and 2L mini washers** much cheaper than Korean delivered appliances. Prices are in dollars; check size, power and drain method on the listing.
 
 ### 1. 110V/220V portable sink dishwasher A5 (installation-free, automatic) — $133.50
-
-![110V/220V portable sink dishwasher (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sae14bf65b5bd4ee0afd7ef72e56c1898r.jpg)
 
 The listing reads **110V/220V Portable Sink Dishwasher, Small Free-standing, Installation-free Automatic Household Kitchen Ultrasonic Dishwasher A5**. It was 25% off the $178.00 list at $133.50, with 41 recent orders and a 97.8% rating.
 
@@ -142,11 +128,7 @@ The listing reads **110V/220V Portable Sink Dishwasher, Small Free-standing, Ins
 
 **Best scenario:** trying a small one-person dishwasher below Coupang countertop prices.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3APcon3" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the portable sink dishwasher A5 on AliExpress →</strong></a></p>
-
 ### 2. 2L mini portable LED washing machine (2000mAh rechargeable) — $47.49
-
-![2L mini portable LED washing machine (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sab1bbedb7e10461ebb1b3b955b5bfaf3p.jpg)
 
 The listing reads **Mini Portable LED Washing Machine 2L White 2000mAh Rechargeable Turbine Laundry Cup for Children's Underwear Socks**. It was 52% off the $98.94 list at $47.49, with 1,657 recent orders and a 98.0% rating.
 
@@ -156,11 +138,7 @@ The listing reads **Mini Portable LED Washing Machine 2L White 2000mAh Rechargea
 
 **Best scenario:** small underwear and sock loads in a studio or on a trip where a washer cannot be installed.
 
-<p><a href="https://s.click.aliexpress.com/e/_c2y6Fxwd" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the 2L mini washer on AliExpress →</strong></a></p>
-
 ### 3. Mini ultrasonic dishwasher (fruit and vegetable washer) — $13.36
-
-![Mini ultrasonic dishwasher (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sabd8e3e938504e0f8491128408361d3fe.jpg)
 
 The listing reads **Mini Ultrasonic Dishwasher, Portable, Multifunctional Fruit Vegetable Dish Washer, Household Dish Washing Machine**. It was 4% off the $13.95 list at $13.36, with 48 recent orders and an 86.7% rating.
 
@@ -170,11 +148,7 @@ The listing reads **Mini Ultrasonic Dishwasher, Portable, Multifunctional Fruit 
 
 **Best scenario:** a quick helper to rinse fruit and vegetables before using the sink.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4Bhw61R" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the mini ultrasonic cleaner on AliExpress →</strong></a></p>
-
 ### 4. USB rotating turbo mini washer (clothes and fruit) — $5.95
-
-![USB rotating turbo mini washer (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S7e35c5cadc2b484ba4c1010d5a539342T.jpg)
 
 The listing reads **Mini Washing Machine, Portable USB Rotating Turbo Fruit Ultrasonic Dishwasher For Clothes Home Kitchen Travel**. It was $5.95 (0% off, 98 recent orders, 78.4% rating).
 
@@ -184,9 +158,7 @@ The listing reads **Mini Washing Machine, Portable USB Rotating Turbo Fruit Ultr
 
 **Best scenario:** a near-free experiment only.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3DUwwAZ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the USB mini washer on AliExpress →</strong></a></p>
-
-## Who should skip
+### Who should skip a countertop dishwasher or mini washer
 
 - **A studio with no counter space:** a countertop dishwasher needs space beside the sink, and a 3–3.5kg mini washer needs a floor spot with water and drain.
 - **A large household washing bedding or cooking for four:** 3–5kg mini washers and 3-person dishwashers are too small; choose a larger unit.
@@ -197,7 +169,7 @@ The listing reads **Mini Washing Machine, Portable USB Rotating Turbo Fruit Ultr
 
 | Situation | Pick | Why |
 | --- | --- | --- |
-| You have counter space and want to cut dishwashing | Cuckoo Marshmallow 3-person (₩277,000) | Lowest price among the countertop dishwashers |
+| You have counter space and want to cut dishwashing | Cuckoo Marshmallow 3-person (₩277,000) | Cheapest countertop dishwasher here |
 | Two or three people stacking dishes | Samsung Bespoke 6-person (from ₩537,240) | Largest 6-person capacity |
 | Daily small laundry in a studio | Cooing LW30P1 3kg (₩178,000) | Cheapest 3kg mini washer with delivery installation |
 | Same budget, 0.5kg more | Daewoong DWW-M500WS 3.5kg (₩189,000) | 3.5kg for ₩11,000 more |
@@ -226,19 +198,19 @@ Countertop dishwashers with hot washing and drying use more; a 3–3.5kg top-loa
 
 Ultrasonic mini cleaners suit fruit, vegetables and cups rather than greasy plates and pots. For real dishwashing, choose a proper countertop unit such as the Cuckoo Marshmallow (₩277,000) or Minix PRO (₩329,000).
 
-## Related guides
+### More compact-appliance comparisons
 
 - [When windows stay shut for weeks: a fan, dehumidifier, air fryer and bottle stack for summer heat](/en/blog/2026-summer-heat-bundle-buying-guide) — choosing summer appliances by role in a small home.
 - [Small-home appliances in five scenarios: cooling, humidity, quick meals, daily rice and crevice dust](/en/blog/2026-compact-footprint-cross-category-scenario-guide) — small-appliance combinations by room.
 - [Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?](/en/blog/2026-water-purifiers-buying-guide) — choosing a purifier for a small kitchen.
 - [Dehumidifiers in Winter: When a 1L Peltier Mini Beats a 12L Compressor](/en/blog/2026-dehumidifiers-guide) — helping laundry dry after a mini washer spin.
 - [Ultrasonic, evaporative or hybrid humidifier: which type fits a heated room without mould trouble?](/en/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — humidity and mould care in a studio.
-## Final verdict
+## Final call on countertop dishwasher vs mini washer for a small studio
 
 | Product | Recommended for | Skip if |
 | --- | --- | --- |
 | Minix Mini dishwasher PRO 3-person (₩329,000) | A Korean-brand 3-person countertop dishwasher | No counter space, or you need to wash a large frying pan at once |
-| Cuckoo Marshmallow 3-person (₩277,000) | Starting with a 3-person dishwasher at the lowest price | You need to wash more than one or two people's dishes at once |
+| Cuckoo Marshmallow 3-person (₩277,000) | Starting with a budget 3-person dishwasher | You need to wash more than one or two people's dishes at once |
 | Samsung Bespoke countertop 6-person (from ₩537,240) | More plates and pots in one run | The counter is narrow or the budget is in the ₩300,000s |
 | Cooing LW30P1 3kg mini washer (₩178,000) | Small daily loads with delivery installation in a studio | You expect it to wash bedding or big loads |
 | Daewoong DWW-M500WS 3.5kg (₩189,000) | 0.5kg more capacity for the same budget | There is no floor space or drain connection |

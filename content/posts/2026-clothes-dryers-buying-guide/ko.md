@@ -84,7 +84,7 @@ automationBuffer: true
 
 ![마이디어 히트펌프 건조기 8kg (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/1ohpL01q37C8ZXOK1rH5CtsPve8oBc8wFnJ98S3587WLdCAZJF06L21tdodxUTHGSVENdHxUSW3u_ZqLO8jEmYVaaILRXS6N4lQdNxvNJCUHotWBLUYWioht0n9AefiO-gltjxXB3UK6w_TyyOnFqGmvID63kLgMUeeNuw40H_E8edHNswJvkV1wQ4iGX-nQG_eGqO1rKUQBGxhb-4212a3RFne2oTdG1SmxLAIqIBDlVbobqrHL5wRQojeVc5SaH1SI0nihzxay_-rKsFo_m25UInlWQyQvd-5vYmBhzXN2THMEBCY42oq8yTIzHwZQRFRY4AagAJ7ZCSMqEJ11znsOl3dF6ry5wF0CeuC8UCVRzynQn39wS0UH4HEebG-V2Ts0Cx9yYCDMU-_9IT-mPjoSzs0nacPQRRqELZkfn-q4PIfMDw3arBjUrwwEDKtWj5dLuB99msH5cxwoho9nVkz30_ybfMfIFkor_l6dhlnnXdipve5FfTMQATF5pIVkp-YyqC3NDlkRyWXQcPUzqsmD)
 
-판매 제목에 **마이디어, 히트펌프 건조기, 8kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 419,680원이고 로켓배송·무료배송 표시가 있습니다. 3–4인 가구가 매일 돌리는 빨래를 감당할 8kg 용량에 히트펌프 방식을 41만 원대로 내놓은 가격대가 특징입니다.
+판매 제목에 **마이디어, 히트펌프 건조기, 8kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 419,680원이고 로켓배송 표시가 있습니다. 3–4인 가구가 매일 돌리는 빨래를 감당할 8kg 용량에 히트펌프 방식을 41만 원대로 내놓은 가격대가 특징입니다.
 
 **장점:** 8kg 히트펌프 건조기를 419,680원에 방문설치로 받으며, 10kg 프리미엄 모델보다 20만–40만 원 이상 저렴합니다.
 
@@ -96,9 +96,7 @@ automationBuffer: true
 
 ### 3. 쿠오레 히트펌프 저온제습 안심필터 빨래건조기 10kg (방문설치) — 476,520원
 
-![쿠오레 히트펌프 빨래건조기 10kg (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/9p9TmBdsXZ55hHdg9mX3mp25He-Ep9luBkQTdztcsr3aVsbDhKsAEY6Ppn9h-acrJaaPwPwO7ZJejrfNW502Nn3fTbi6t7GvzwoQqhAnYWxBhbtR84dzdldEz8mlT6jHPWgAdsLASAMUfCs8k0ybgzneXBzYLucdHxV1_pSroSY1sz5PE8tEDlN_YX3FGpA0upD-Ri7s-i7IlS9yA_hAZpu861STZRINJIV42LtxiBmErmRVlxQXlRa9Ve4u5wr40nbCVj47oCypzVe0iW57zwkPUwLkQrKbmUG1uAT_ZO16y0v2_415q1HrKi38dVXBruHttL65jg81GfHvLW4vkob00m3wEh2-r8j0EZeMnl3JTKk22FdPq0bURMfIm4aF2BXniVdZdQ9GkP88Tl1AsyoLOGXo4R-ycDmFa40xdy6ETV57tIpX-ArHz61kjPECxceDpeVhuhvBw2YAoHCg-QlbKbq7SEfu0Jlv__F_aH384mKrG8CYNaPS3wsQ7VFBxeMBtH0U8FTLOmQQyyJdg594Jw==)
-
-판매 제목에 **쿠오레, 히트펌프, 저온제습, 안심필터, 빨래건조기, 10kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 476,520원이고 로켓배송·무료배송 표시가 있습니다. 10kg 용량에 저온제습·안심필터를 표기해, 수건·침구를 자주 말리는 가구에 맞습니다.
+판매 제목에 **쿠오레, 히트펌프, 저온제습, 안심필터, 빨래건조기, 10kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 476,520원이고 로켓배송 표시가 있습니다. 10kg 용량에 저온제습·안심필터를 표기해, 수건·침구를 자주 말리는 가구에 맞습니다.
 
 **장점:** 10kg 히트펌프를 476,520원에 방문설치로 받고, 필터 관리 편의를 내세우는 안심필터 구성을 표기합니다.
 
@@ -106,13 +104,9 @@ automationBuffer: true
 
 **추천 시나리오:** 4인 가구에서 수건·겉옷·침구를 자주 돌리고 10kg 용량이 필요한 경우.
 
-<p><a href="https://link.coupang.com/a/jDxoi4fBzU" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠오레 히트펌프 10kg 현재 가격 보기 →</strong></a></p>
-
 ### 4. 삼성전자 건조기 9kg (방문설치) — 657,880원
 
-![삼성전자 건조기 9kg (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/NYqDyfFgmQTar97GNQ_xLMaI618H0kMV_EhyFvPDTJRlYzd4s26UjD9qqtZCG3lv04ET_EDmu6rj5wTlcbq5T43J5jz-2inSxLLGdoQ_1GM0OO5RVDlraSOL393cohlhJhemmWLdRFeFwOU0fAevBVS7OobHzqOkG2PrPBVo_jXVn_LYewjBlMmDTDbhpmUmoB8OoFc7nQMnRRxA5-En7mOg439IhXXJFU5IZuNG87uREE-S6Pi4zD8nksBuTKGGu0bp-jeKzHN70gHDIAllqlUEFziCZxmNsDvLhSc6bEzlOsL6MfZG8mrATGbA19W8it5V906TAQapIbWiU372fgRFsF2LHT4HKmVePmEgA12XoNN3cumUjMX2XBBvahrpON6qSNv8N7H7R9lzboRA5p0cnPIVxFNO0NivhPTvRd6j1r6KD70URDZhabjOCSEOLk-fTUtlNQbEUHyPAUWonjbXBbPe-JOfG4R1WLmL612fqCCM4M8SoBBURpQUbegIWMPVx8nqjaFwIEF_v_CgGS76)
-
-판매 제목에 **삼성전자, 건조기, 9kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 657,880원이고 로켓배송·무료배송 표시가 있습니다. 제목에 건조 방식(히트펌프 등)이나 부가 기능은 적혀 있지 않아, 판매 페이지에서 상세 스펙을 확인해야 합니다.
+판매 제목에 **삼성전자, 건조기, 9kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 657,880원이고 로켓배송 표시가 있습니다. 제목에 건조 방식(히트펌프 등)이나 부가 기능은 적혀 있지 않아, 판매 페이지에서 상세 스펙을 확인해야 합니다.
 
 **장점:** 삼성전자 브랜드 건조기 9kg을 방문설치로 받으며, 전국 서비스망과 부품 수급을 기대할 수 있습니다.
 
@@ -120,13 +114,9 @@ automationBuffer: true
 
 **추천 시나리오:** 브랜드 AS를 중요하게 여기고 9kg 기본 용량으로 가족 빨래를 말리려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDxojaqYW4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성전자 건조기 9kg 현재 가격 보기 →</strong></a></p>
-
 ### 5. LG전자 듀얼 인버터 히트펌프 트롬 건조기 10kg (방문설치) — 851,380원
 
-![LG전자 트롬 히트펌프 건조기 10kg (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/qJNRmPlkPvaibxDzqLUBwpeYGBY7gGRqtah27TCbglJ_LYUlpqM0jYffs6Tjs8pzHvhQgh0UPTW0a6zgvMGUsgZHznbNO5nar5AwqwdaajcXQWLwnR0lKiMDpfN4InLltBKlJy4ckliPgbsmYMC5LE18v0qwxAgXUp6DusZh5eHvhEHQVAaaG13u-woQVNZDlFwr8b_v4cT0c3SUJ9wxQKSORmKak5pZJJGvGQRtf8nrzVO-3GSOFSmc_pw8kwN1Cnrk_VI0sLJj6_lKKu9orSY_z9xplFXZzTGW5y9lOE41xOIboKOrGDph5ZV7wvQVpOb8rgC4crDx6cBbGoPWEo_2ilrA7lMPy7M9nCwlyKUkvpsXL316DLSJRA8rSpfxKbD77W7-hLFCea1iIF9F3U3lpOVcpMTMzPq5-cixPbUuRD5C4NERjvpZMMeSBdXoVMTDC9miQlyIQbG3VScsoNKenvX3WOkyKCXjyQvsShRNVLuayoWL1TmY5wC4WxIhwL0iL71FXVsMAVOkywZC_S9yLyyQQySyzmYdbU-xbe_kGg==)
-
-판매 제목에 **LG전자, 듀얼 인버터, 히트펌프, 트롬 건조기, 10kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 851,380원이고 로켓배송·무료배송 표시가 있습니다. 이 글의 쿠팡 모델 중 가장 비싸지만, 듀얼 인버터 히트펌프와 트롬 브랜드를 내건 10kg 프리미엄 라인입니다.
+판매 제목에 **LG전자, 듀얼 인버터, 히트펌프, 트롬 건조기, 10kg, 방문설치**라고 적힌 모델입니다. 조회 가격은 851,380원이고 로켓배송 표시가 있습니다. 이 글의 쿠팡 모델 중 가장 비싸지만, 듀얼 인버터 히트펌프와 트롬 브랜드를 내건 10kg 프리미엄 라인입니다.
 
 **장점:** 듀얼 인버터 히트펌프·10kg 용량을 표기한 LG 트롬 건조기를 방문설치로 받으며, A/S와 부품 수급이 안정적입니다.
 
@@ -134,15 +124,11 @@ automationBuffer: true
 
 **추천 시나리오:** 장기 사용과 브랜드 히트펌프를 우선하고 10kg 대용량 예산이 있는 가구.
 
-<p><a href="https://link.coupang.com/a/jDxojgfUHY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 트롬 히트펌프 10kg 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 휴대용 건조기·관리 아이템 4종 (2026년 12월 20일 조회)
 
 알리익스프레스에는 국내 방문설치·배수 조건까지 맞는 대형 히트펌프 건조기 본체가 사실상 없습니다. 대신 **220V 접이식 휴대용 건조기**, **배기구 청소 키트**, **양모 건조볼**처럼 소형·보조·관리 아이템이 있습니다. 아래 4종은 달러 표시 가격이고, 전압·플러그·인증은 주문 전에 판매 페이지에서 확인하세요.
 
 ### 1. 접이식 휴대용 전기 의류건조기 (리모컨·타이머) — $15.84
-
-![접이식 휴대용 전기 의류건조기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S877a5650b0d14e1187e4f1091029117fa.jpg)
 
 판매 제목에 **Portable Clothes Dryer, Folded Electric Clothing Dryer, Multifunctional Intelligent Timed Warm Laundry Dryer with Remote Control**이라고 적힌 리스팅입니다. 최근 주문 수 296건, 표시 가격 $15.84(할인율 0%)로 조회됐습니다. 접이식 소형 전열 건조기로 리모컨과 타이머 기능을 표기합니다.
 
@@ -152,11 +138,7 @@ automationBuffer: true
 
 **추천 시나리오:** 여행·출장·기숙사에서 소량 빨래를 빠르게 말리고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c4BzgdDL" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 접이식 휴대용 건조기 현재 가격 보기 →</strong></a></p>
-
 ### 2. 휴대용 전기 의류건조기 (UV 살균·접이식) — $18.15
-
-![UV 살균 접이식 휴대용 건조기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sc1d7409809b7472d9295c613b580e3b5u.jpg)
 
 판매 제목에 **Portable Clothing Dryer, Electric Portable Clothes Dryer, UV Sterilization, Folding Portable Clothing Dryer, Foldable Laundry Dryer**라고 적힌 리스팅입니다. 최근 주문 수 220건, 표시 정가 $53.40에서 66% 할인된 $18.15로 조회됐습니다. 접이식 본체에 UV 살균 기능을 표기한 소형 건조기입니다.
 
@@ -166,11 +148,7 @@ automationBuffer: true
 
 **추천 시나리오:** 아기 옷·속옷처럼 위생을 신경 쓰는 소량 빨래를 원룸에서 말리는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3FBR21f" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 UV 휴대용 건조기 현재 가격 보기 →</strong></a></p>
-
 ### 3. 배출구 청소 키트 (진공청소기 연결형·린트 제거) — $2.98
-
-![배출구 청소 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sb1fa721a085546fbb9375cc346874b04M.jpg)
 
 판매 제목에 **Dryer Vent Cleaner Kit, Vacuum Attachment, Bendable Dryer Lint Remover with Guide Wire, Dryer Lint Screen Cleaning Hose**라고 적힌 리스팅입니다. 최근 주문 수 727건, 표시 가격 $2.98(할인율 0%)로 조회됐습니다. 진공청소기에 연결해 배기 덕트·린트 필터 주변의 먼지를 빨아들이는 청소 도구입니다.
 
@@ -180,11 +158,7 @@ automationBuffer: true
 
 **추천 시나리오:** 배기형 건조기를 쓰거나, 건조기 주변 린트를 주기적으로 청소하고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3y4GrHx" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 배출구 청소 키트 현재 가격 보기 →</strong></a></p>
-
 ### 4. 재사용 양모 건조볼 3/6개입 — $2.13
-
-![재사용 양모 건조볼 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbc92786efbeb4cdbbe28155d50cbef47b.png)
 
 판매 제목에 **3/6Pcs Reusable Wool Dryer Balls, Reusable Fabric Softener, Laundry Accessories, Eco Friendly Washing Machine Home Supplies**라고 적힌 리스팅입니다. 최근 주문 수 1,200건, 표시 정가 $4.43에서 52% 할인된 $2.13로 조회됐습니다. 섬유유연제 대신 건조기 드럼에 넣어 쓰는 양모 볼입니다.
 
@@ -193,8 +167,6 @@ automationBuffer: true
 **한계:** 건조 시간을 크게 줄여 준다는 기대는 금물이며, 양모 알레르기가 있으면 피해야 합니다.
 
 **추천 시나리오:** 건조기 섬유유연제 사용을 줄이고 수건을 부드럽게 말리고 싶은 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4qFSAQh" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 양모 건조볼 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -218,22 +190,22 @@ automationBuffer: true
 
 220V 모델을 고르면 전원은 맞지만, 플러그 모양·전선 규격·인증 표시는 리스팅마다 다릅니다. 전열 제품인 만큼 접지 콘센트와 누전 차단기를 쓰고, 판매 페이지에서 220V·플러그·인증을 확인한 뒤 주문하세요.
 
-## 관련 가이드
+### 함께 보면 좋은 세탁·건조·계절 가전 글
 
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 건조기와 함께 쓰는 세탁기 선택 기준입니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 실내 건조와 결로를 함께 잡는 글입니다.
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide) — 겨울 침구 전기 요금을 함께 보는 글입니다.
 - [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide) — 실내 건조 환경의 먼지 관리입니다.
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 건조기·난방철 미세먼지 대응입니다.
-## 핵심 정리
+## 건조기 선택을 다섯 문장으로 정리
 
 1. **용량은 한 빨래의 양으로 고른다.** 1–2인은 4kg 안팎, 3–4인은 8–10kg, 이불까지는 9kg 이상이 기준입니다.
-2. **국내 최저가 히트펌프는 마이디어 8kg(419,680원).** 10kg가 필요하면 쿠오레 476,520원, 브랜드 프리미엄은 LG 트롬 851,380원입니다.
+2. **국내에서 가장 낮은 가격의 히트펌프는 마이디어 8kg(419,680원).** 10kg가 필요하면 쿠오레 476,520원, 브랜드 프리미엄은 LG 트롬 851,380원입니다.
 3. **방식 표기가 없는 모델은 판매 페이지에서 확인한다.** 삼성전자 9kg은 제목만으로 건조 방식을 단정할 수 없습니다.
 4. **미니 건조기는 소량 전용이다.** 위닉스 4kg은 고객직접설치라 배치 공간을 재야 하고, 이불에는 부족합니다.
 5. **알리는 보조·관리 아이템으로 쓴다.** 휴대용 접이식 건조기, 배기구 청소 키트, 양모 건조볼은 대형 건조기의 대체가 아닙니다.
 
-## 최종 평가
+## 건조기 최종 추천: 용량과 건조 방식으로 고르기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
