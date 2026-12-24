@@ -1,0 +1,38 @@
+{
+  "slug": "2026-smart-home-cameras-model-deep-dive",
+  "hash": "6c1431ab63a3f5ddb465b26f2dd5cd1a060625b86c7654cfc990bb3abb43c5a3",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides an original, well-researched deep dive into the eufy SoloCam S340 with concrete specs, pricing, and scenarios in both English and Korean. Affiliates and disclosures are present in both locales.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or low-value template patterns found. Clear model review."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Includes detailed lens specs, storage math, cost comparisons, scenarios, and buying advice."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosures are present at the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims match manufacturer specs and third-party reviews, correctly noting battery limitations and no 24/7 continuous recording."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 95,
+      "note": "Both English and Korean editions match in structure, content depth, and disclosures, with localized product links."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T06:50:20.933Z"
+}

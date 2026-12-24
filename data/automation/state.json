@@ -22,20 +22,14 @@
     "smart-home-cameras",
     "television"
   ],
-  "lastPublishAt": "2026-12-24T02:54:59.680Z",
-  "nextPublishAt": "2026-12-24T03:48:01.881Z",
-  "scheduledGapHours": 0.88,
-  "publishCountToday": 3,
+  "lastPublishAt": "2026-12-24T06:50:22.993Z",
+  "nextPublishAt": "2026-12-24T08:07:42.867Z",
+  "scheduledGapHours": 1.29,
+  "publishCountToday": 4,
   "publishDateKst": "2026-12-24",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-24",
   "history": [
-    {
-      "action": "write",
-      "slug": "2026-small-room-air-purifiers-head-to-head",
-      "at": "2026-08-14T06:09:24.112Z",
-      "topic": "air-purifiers"
-    },
     {
       "action": "publish",
       "slug": "2026-small-room-air-purifiers-head-to-head",
@@ -633,16 +627,24 @@
         "https://www.aipick.shop/en/blog/2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
         "https://www.aipick.shop/ko/blog/2026-meta-under-300-cross-category-scenario-matrix-head-to-head"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-smart-home-cameras-model-deep-dive",
+      "topic": {
+        "id": "smart-home-cameras",
+        "cluster": "smart-home"
+      },
+      "at": "2026-12-24T06:50:22.993Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-smart-home-cameras-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-smart-home-cameras-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "heating-mats",
-      "cluster": "home-appliances",
-      "at": "2026-12-20T08:02:08.798Z"
-    },
     {
       "id": "massage-guns",
       "cluster": "wellness",
@@ -799,6 +801,11 @@
       "category": "large-appliances",
       "taxonomyGroup": "대형가전/TV",
       "at": "2026-12-24T04:01:14.276Z"
+    },
+    {
+      "id": "smart-home-cameras",
+      "cluster": "smart-home",
+      "at": "2026-12-24T06:50:23.005Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1178,22 +1185,22 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T03:57:50.226Z",
+    "at": "2026-12-24T06:50:18.766Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (9min past slot, KST 2026-12-24)",
-        "severity": "warning"
+        "message": "Publish ready but no post went live (182min past slot, KST 2026-12-24)",
+        "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 1/6",
+        "message": "Draft buffer 2/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1786min",
+        "message": "Cursor replenish pending 1958min",
         "severity": "warning"
       }
     ],

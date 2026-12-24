@@ -4,14 +4,13 @@ description: >-
   유피 솔로캠 S340 스펙, 내장 8GB 저장, 태양광 배터리 계산, 홈베이스 S380 로컬 보안과 클라우드형 경쟁 모델 비교—2026년
   12월 24일 확인.
 date: '2026-12-24'
-createdAt: '2026-12-24T04:05:00.000Z'
 tags:
   - 유피 솔로캠 S340
   - 스마트홈 카메라
   - 로컬 저장
   - 태양광 보안 카메라
   - 겨울 여행
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: smart-home-cameras
@@ -36,7 +35,8 @@ coverImageProvider: pexels
 coverImageAssetId: 30133501
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/30133501/pexels-photo-30133501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T04:01:14.099Z'
+updatedAt: '2026-12-24T06:50:21.579Z'
+publishedAt: '2026-12-24T06:50:21.579Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

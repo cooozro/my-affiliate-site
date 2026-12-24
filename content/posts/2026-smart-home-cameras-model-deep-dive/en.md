@@ -6,14 +6,13 @@ description: >-
   eufy SoloCam S340 specs, on-device 8 GB storage, solar battery math, and
   HomeBase S380 privacy versus cloud rivals—checked 24 December 2026.
 date: '2026-12-24'
-createdAt: '2026-12-24T04:05:00.000Z'
 tags:
   - eufy SoloCam S340
   - smart home camera
   - local storage
   - solar security camera
   - winter travel
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: smart-home-cameras
@@ -38,7 +37,8 @@ coverImageProvider: pexels
 coverImageAssetId: 30133501
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/30133501/pexels-photo-30133501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T04:01:14.059Z'
+updatedAt: '2026-12-24T06:50:21.579Z'
+publishedAt: '2026-12-24T06:50:21.579Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
