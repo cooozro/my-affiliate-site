@@ -15,8 +15,9 @@ topicCluster: household-solo
 writingMode: benchmark
 toneVariant: checklist-hook
 draft: true
+noindex: true
 liveData: true
-automationBuffer: true
+automationBuffer: false
 createdAt: '2026-12-24T02:56:00.000Z'
 imageSearchKeywords:
   - small apartment living room essentials
