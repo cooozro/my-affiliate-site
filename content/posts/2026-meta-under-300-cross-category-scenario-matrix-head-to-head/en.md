@@ -18,9 +18,8 @@ topicId: meta-under-300-cross-category
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: scenario-first
-draft: true
+draft: false
 liveData: true
-createdAt: '2026-12-24T02:50:00.000Z'
 imageSearchKeywords:
   - budget home tech desk monitor fan
   - winter apartment desk setup gadgets
@@ -36,7 +35,8 @@ coverImageProvider: pexels
 coverImageAssetId: 7899236
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7899236/pexels-photo-7899236.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T02:51:04.570Z'
+updatedAt: '2026-12-24T02:54:58.142Z'
+publishedAt: '2026-12-24T02:54:58.142Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 

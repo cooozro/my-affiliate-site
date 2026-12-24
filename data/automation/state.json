@@ -20,27 +20,14 @@
     "electric-blankets",
     "laptops"
   ],
-  "lastPublishAt": "2026-12-24T00:56:16.941Z",
-  "nextPublishAt": "2026-12-24T02:37:33.854Z",
-  "scheduledGapHours": 1.69,
-  "publishCountToday": 2,
+  "lastPublishAt": "2026-12-24T02:54:59.680Z",
+  "nextPublishAt": "2026-12-24T03:48:01.881Z",
+  "scheduledGapHours": 0.88,
+  "publishCountToday": 3,
   "publishDateKst": "2026-12-24",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-24",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-compact-dishwasher-vs-portable-washer",
-      "topic": {
-        "id": "meta-compact-footprint-appliances",
-        "cluster": "cross-cutting"
-      },
-      "at": "2026-08-14T01:37:15.074Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-compact-dishwasher-vs-portable-washer",
-        "https://www.aipick.shop/ko/blog/2026-compact-dishwasher-vs-portable-washer"
-      ]
-    },
     {
       "action": "write",
       "slug": "2026-small-room-air-purifiers-head-to-head",
@@ -630,16 +617,25 @@
         "https://www.aipick.shop/en/blog/2026-solo-apartment-home-essentials-head-to-head-guide",
         "https://www.aipick.shop/ko/blog/2026-solo-apartment-home-essentials-head-to-head-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+      "topic": {
+        "id": "meta-under-300-cross-category",
+        "category": "cross-cutting",
+        "cluster": "price-tier-300"
+      },
+      "at": "2026-12-24T02:54:59.680Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+        "https://www.aipick.shop/ko/blog/2026-meta-under-300-cross-category-scenario-matrix-head-to-head"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "mechanical-keyboards",
-      "cluster": "peripherals",
-      "at": "2026-09-09T00:57:59.856Z"
-    },
     {
       "id": "usb-c-chargers",
       "cluster": "power-accessories",
@@ -793,6 +789,12 @@
       "category": "cross-cutting",
       "cluster": "household-solo",
       "at": "2026-12-24T00:56:16.955Z"
+    },
+    {
+      "id": "meta-under-300-cross-category",
+      "category": "cross-cutting",
+      "cluster": "price-tier-300",
+      "at": "2026-12-24T02:54:59.691Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-23",
@@ -1150,18 +1152,13 @@
   ],
   "dailyPublishCap": 5,
   "lastHealthCheck": {
-    "at": "2026-12-24T02:47:32.596Z",
-    "issueCount": 4,
+    "at": "2026-12-24T02:54:55.169Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (9min past slot, KST 2026-12-24)",
-        "severity": "warning"
-      },
-      {
-        "code": "draft-integrity-issues",
-        "message": "1 draft(s) have publish gate issues",
-        "severity": "warning"
+        "message": "Publish ready but no post went live (17min past slot, KST 2026-12-24)",
+        "severity": "error"
       },
       {
         "code": "low-draft-buffer",
@@ -1170,7 +1167,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1715min",
+        "message": "Cursor replenish pending 1723min",
         "severity": "warning"
       }
     ],

@@ -16,9 +16,8 @@ topicId: meta-under-300-cross-category
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: scenario-first
-draft: true
+draft: false
 liveData: true
-createdAt: '2026-12-24T02:50:00.000Z'
 imageSearchKeywords:
   - budget home tech desk monitor fan
   - winter apartment desk setup gadgets
@@ -32,7 +31,8 @@ coverImageProvider: pexels
 coverImageAssetId: 7899236
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7899236/pexels-photo-7899236.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T02:51:04.617Z'
+updatedAt: '2026-12-24T02:54:58.142Z'
+publishedAt: '2026-12-24T02:54:58.142Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

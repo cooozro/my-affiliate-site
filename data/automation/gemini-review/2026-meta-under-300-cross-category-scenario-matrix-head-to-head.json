@@ -1,0 +1,38 @@
+{
+  "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+  "hash": "9ea2d8e4700db5eda05517a05776c9159fbdc3f0d59b8552b1de55ddd91bbd72",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides an original cross-category $300 budget scenario matrix with concrete models, prices, and math (CADR/$, CFM/W, Wh/$). Both EN and KO editions include proper affiliate disclosures and maintain high editorial quality with full parity.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or doorway keyword stuffing. Clean editorial review of tech/home appliance budget tradeoffs."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Strong helpful content with explicit cross-aisle scenario comparisons, TCO math, and category-specific efficiency metrics."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear and conspicuous affiliate disclosures are present near the top of both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are framed realistically with published MSRP anchors, date stamps (December 24, 2026), and clear disclaimers regarding seller pricing fluctuations."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions match completely in structure, tables, guidance, and regional affiliate context."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-24T02:54:57.482Z"
+}
