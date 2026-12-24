@@ -66,15 +66,11 @@ Bose's portable Bluetooth speaker, the SoundLink Flex 2. At ₩179,000 it is the
 
 ### 2. JBL GO5 — ₩55,900
 
-![JBL GO5 portable Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/L4MIw70uJj1JsHDnL-dDP_WMjPkXNKbJr3HPi5C2CRqQFdNuzS_Q2jYgUpcQbxqHlJhQmyyaP_hSxRk1yM-57IEcxIv0evzJr6cmuMqYzl3QQy1eEQnS_mDZvlNml3-SSBDQLDHzWcrD3t0Whqe18oUZVz-Es2uTsQvOm9QjYXqFILJM-7Cd5onJ9VcynTSL8hRiI_hqmPnraTEjbfud-svNsdavEsnDyt0NjMJ-Eboy0rroe52D9B4udOp5MV6fzl9nthW479qi-rCkU06Fy3chshVfFeZ8xw_wnZHtdLWkg7qJRljEkHPYusSzpL6EeuiqLbZm4xpnjGK4FyEM0EQCS3zO2uLu7FBwZaVmMoyovSxSYNvhrYFiBcui0imVuTUt81CqhFG7gf-6LSwazCqr3GjHXgMyDd6FkqaMGFfhkV9t5zcnCTp7h7uAVpUNN_HSmHk8lxpUTKtpO9AIQNAzjR4PwUB-7ekht9G7JD-5Nn1sX4dGLAqmoCvL0WljWRni24lpDHy9wrxIJj7xYBkDsEinGcPAIDg1asOt2UO5h0U=)
-
 JBL's tiny GO5 portable speaker. At ₩55,900 it brings a brand speaker into the ₩50,000 range. Palm-sized, it fits a bag, bicycle, or hiking pack and sits neatly in a bathroom or on a balcony. As a tiny speaker, do not expect it to fill a large room.
 
 **Strengths:** Brand entry model in the ₩50,000s, small and portable.
 
 **Limits:** Bass and maximum volume are limited by the small body. For a group outdoors, a 40W-class unit is better.
-
-<p><a href="https://link.coupang.com/a/jDrfSBQVNY" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for JBL GO5 on Coupang →</strong></a></p>
 
 ### 3. Tronsmart T8 40W IPX7 camping speaker — ₩119,000
 
@@ -90,15 +86,11 @@ The listing title lists 40W output, IPX7 waterproofing, 18 hours of playback, LE
 
 ### 4. Tribit StormBox Micro 2 (BTS12S) — ₩75,800
 
-![Tribit StormBox Micro 2 BTS12S portable Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/n8ceGD5huIg60MRKn2riZiN1U-KTK1wGYdB-2XfDvL9bz7O2GGYjmpqYitSSZpMK4y_enTdL79Hcg8QN2N36Kjq6-FtirZw3-G7MxOxovAGmhQVf7pWQWx8vVmuu9ADeJtsNqc7aZ0DDIkOpTDH6ZGo75lqf8BP0-3o-1jaRT-1V5KavaDLCtaJchnEqHeu7tPDBCT_PI51R7S4axKy6JPEIMOffwMnFRklUGsPGAZqpfcFfBLvti45xreprqmKuEVN-GNk2kU9L6azXP9qoWKEP7I80uDD3MuidSyUcpoiWWst5DijLPHqJB3u3QRw8m8rQO5fcZehIPsbFINT3PHSoLWX8nJHWxN0dLznSPkdSc43dqGZifRd15RpPlLysMS62z2PqpnMWOMv9mlP2kliFocm1HCGccrSNCexiwzgispfUv47YvOyyP0tvAg0gd-mTBSaQeX8CyaeXsys1qvjCQWZy64_hauaMosEITFgOHfuTozG0oILhmz5293G4qEAeVM5xvTRsy7ELmShnBlMtt44yX2c=)
-
 Tribit's tiny StormBox Micro 2, model BTS12S. At ₩75,800 it costs a little more than the JBL GO5 but suits buyers wanting this brand and its mountable form. A good size to clip to a bag or bicycle. As a tiny model, loud outdoor party volume falls short of a 40W-class unit such as the Tronsmart T8.
 
 **Strengths:** Brand name in a mountable carry form in the ₩70,000s.
 
 **Limits:** Small-body volume limits; not enough for large outdoor gatherings.
-
-<p><a href="https://link.coupang.com/a/jDrfVfDtRc" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Tribit StormBox Micro 2 on Coupang →</strong></a></p>
 
 ## Four water-resistant speakers with established ratings on AliExpress (20 December 2026)
 
@@ -106,35 +98,19 @@ All four listings were pulled through the AliExpress affiliate API and hold rati
 
 ### 1. Tribit PocketGo IP68 waterproof speaker — $27.41
 
-![Tribit PocketGo IP68 waterproof portable Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca0ebabf0014487bd6ae9da289772ef8.jpg)
-
 The Tribit PocketGo carries a 98.0% rating and 2,422 orders. Its title lists IP68 dust/water protection, Bluetooth 6.0, a built-in mic, TWS, and an app EQ. Price was $27.41 against a listed $57.09. An attractive outdoor, pool, or camping pick if you want an IP68 claim and a known brand for under about ₩40,000. Domestic service is not available, and you should check the charging-port flap on arrival.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Pc45oZ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Tribit PocketGo on AliExpress →</strong></a></p>
 
 ### 2. Ortizan 40W IP7 waterproof speaker — $32.53
 
-![Ortizan 40W IP7 waterproof portable Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
-
 An Ortizan speaker rated 96.8% with 4,647 orders. Its title lists 40W output, 30 hours of playback, IP7 water resistance, and Bluetooth 5.3. Price was $32.53 against a listed $81.34. In dollars it undercuts domestic 40W-class units such as the Tronsmart T8, making it worth comparing when you want outdoor volume on a budget. Output and runtime are seller claims, so read reviews too.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4VqHI8d" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Ortizan 40W speaker on AliExpress →</strong></a></p>
 
 ### 3. ZEALOT S32 Pro LED wireless speaker — $26.26
 
-![ZEALOT S32 Pro LED wireless water-resistant speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S92b35c79db374bd8af678f246bea797en.jpg)
-
 The ZEALOT S32 Pro carries a 98.0% rating and 3,827 orders. Its title lists powerful bass, LED lighting, an outdoor subwoofer, and a waterproof sound box. Price was $26.26 against a listed $54.71. An affordable camping or party pick for buyers wanting LED light and bass claims. The title does not state a clear water rating, so avoid submerging it.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3AumWx7" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the ZEALOT S32 Pro on AliExpress →</strong></a></p>
 
 ### 4. Monster M3 magnetic clip-on mini speaker — $25.61
 
-![Monster M3 magnetic clip-on mini Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S4ba30d94b84f4cb39cadf440557f94b2e.jpg)
-
 The Monster M3 carries a 95.3% rating and 2,584 orders. Its title lists a magnetic clip-on design, Bluetooth 5.4, wearable outdoor/jobsite use, bass, and a mic. Price was $25.61 against a listed $51.23. A clip-on form that attaches magnetically to a collar or bag for personal listening. Small body — not enough volume for a group.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4Sf9LGp" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Monster M3 on AliExpress →</strong></a></p>
 
 ## Scenario picks: which speaker to choose
 
@@ -171,14 +147,7 @@ For a daily main speaker, a Coupang product with domestic service and fast deliv
 
 18 hours is the seller's figure and will be much shorter at maximum volume. For an all-day campsite, check that it can charge from a power bank over USB and listen at mid volume.
 
-## Related guides
-
-- [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review) — a closer look at a large outdoor speaker's volume and battery.
-- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: Which Portable Speaker Wins?](/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — three mid-size portable speakers head to head.
-- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
-- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide) — speakers compared at the same budget as other categories.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — studio audio choices alongside other appliances.
-## Final Verdict
+## Waterproof speaker decision table: match the place and the group
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -188,3 +157,11 @@ For a daily main speaker, a Coupang product with domestic service and fast deliv
 | Tribit Storm Box Micro 2 (₩75,800) | Buyers wanting a brand tiny speaker to hang on a bag or bike | Anyone filling a wide outdoor space with sound |
 
 Pick a Bluetooth speaker by **the water and dust where you'll use it and how many people will listen**. For groups at a campsite, the Tronsmart T8 or Ortizan 40W; for daily bathroom or kitchen use, the Bose SoundLink Flex 2 or Tribit PocketGo; for clipping to a bag, the Tribit StormBox Micro 2 or Monster M3. Prices were checked on 20 December 2026 — confirm the final price and option on the listing before checkout.
+
+**Further reading**
+
+- [Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?](/en/blog/2026-bluetooth-speakers-sony-xg500-review)
+- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300: Which Portable Speaker Wins?](/en/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300)
+- [[AIPICK Editorial Review] TOZO NC9 Pro Hands-on: Where Smart Display Meets LDAC](/en/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — A deep dive into the TOZO NC9 Pro. Discover how this earbuds model balances a smart displ…
+- [Under ₩300,000 Across Categories: What Each Product Type Gives Back](/en/blog/2026-under-300-cross-category-buying-guide)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)

@@ -63,8 +63,6 @@ automationBuffer: true
 
 ## 2. LG전자 휘센 오브제컬렉션 엣지 창호형 16.5㎡ (설치키트 포함) — 919,000원
 
-![LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 16.5㎡ 설치키트 세트 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA=)
-
 쿠팡 판매 제목에 16.5㎡(4.9평형) 창호형 에어컨과 설치키트 세트, 방문설치가 적힌 LG 휘센 오브제컬렉션 엣지입니다. 919,000원으로 이 글에서 가장 비싸지만, 방문설치와 설치키트가 포함되어 창호 시공과 초기 셋업을 전문 기사에게 맡길 수 있습니다. 창호형은 일반 창문형보다 외관을 정리하기 쉽고, LG 브랜드 서비스망을 기대할 수 있다는 점이 장점입니다.
 
 **강점:** 방문설치·설치키트 포함으로 설치 실패 위험이 낮고, 16.5㎡(4.9평형) 공간에 맞는 창호형 디자인과 LG 서비스가 강점입니다.
@@ -72,8 +70,6 @@ automationBuffer: true
 **한계:** 가격이 이동식의 두 배 수준이고, 전용 창호 시공이 가능한 창문인지 현장 확인이 필요합니다. 임대 가구라면 원상복구 가능 여부를 집주인·관리사무소와 먼저 확인하세요.
 
 **추천 시나리오:** 자가설치가 부담스럽고, 전용 창호 시공이 가능한 4–5평 원룸·침실을 브랜드 창문형으로 마무리하려는 가정.
-
-<p><a href="https://link.coupang.com/a/jDrfuVy7BA" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 LG 휘센 오브제컬렉션 엣지 현재 가격 보기 →</strong></a></p>
 
 ## 3. 카투어 쿨윈 에어리GO 저소음 일체형 이동식 에어컨 — 414,860원
 
@@ -91,8 +87,6 @@ automationBuffer: true
 
 ## 4. 웰템 WPC-1700 캠핑용 미니 이동식 에어컨 (4.5평) — 494,000원
 
-![웰템 WPC-1700 미니 이동식 에어컨 4.5평 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/rV9J2rD_tRgGSkv0rThrs63rR3htftlCJFF4twRxHRybiMPvBgI45Ydlls5hLHwMy17ZPrgJHOmmzm75WcA788Xrs5ZTrIL8vjbpJb80Dol1ZpS_EyVFIqjoThJegZw-L48ePtHPJjOmzUa0xr_GKoqj38GVLN_2gzPIzs1ARmYnPUFPKD6FBpJ2edWxqJ3Sjr5jsvqReWTx7vNGAM0iALIos5gFQ4uHBkMsgbXdP5MBhPLl2F0JmBZFqLQ3J6CIwqB4L_hlsyaqcI8KYAfm7tmvfkd5laHGa_cHyJ9fmtmka5wGUQLz0E0LamDNpeg22vzNFUhZvqlyaNYL_o8wVDIq3soyiVh_9XUUvyICl48ZQAzHlaMhwr9Szq5YwgDOn0BiJi3uJI-ipphG6wVHZytTOZxYHn8ut6F4W5BgEOP_b3nixymuQ51Ad_LxsB4mWPyXbhSk-3SCpTCWOsjMtCGJ55MRYdn3xue8YZX5C2bw4YD0TTdjRcZYedKq34Bxs2PmJ42wnQ==)
-
 쿠팡 판매 제목에 15㎡(4.5평), 캠핑용 미니 이동식 에어컨, 고객직접설치가 적힌 웰템 WPC-1700입니다. 가격은 494,000원으로 카투어 제품보다 조금 높지만, 4.5평이라는 명확한 적용 면적을 표기하고 있습니다. 캠핑·차박 같은 야외 사용을 겨냥한 미니 이동식이라, 텐트·작은 방처럼 좁은 공간에서 쓸 수 있습니다.
 
 **강점:** 적용 면적(15㎡)이 명확하고, 캠핑용이라는 용도가 분명해 이동식 중 용도 선택이 쉽습니다.
@@ -101,60 +95,29 @@ automationBuffer: true
 
 **추천 시나리오:** 캠핑·차박과 작은 방을 겸용하거나, 15㎡ 이하 공간만 확실히 시원하게 하려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDrfxAGvDM" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 웰템 WPC-1700 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 설치·밀폐 보조용품 5종 (2026년 12월 20일 조회)
 
-이동식 에어컨의 체감 냉방은 호스와 창문 틈을 얼마나 잘 막았는지에 달려 있습니다. 아래 다섯 리스팅은 알리익스프레스 제휴 API로 조회한 실제 판매 글입니다. **주의:** 호스 지름(5.1–5.9인치 등)과 창문 유형(슬라이딩·여닫이·틸트)이 제품마다 다르므로, 내 에어컨 호스 지름과 창문 구조를 먼저 재고 주문하세요.
+이동식 에어컨의 체감 냉방은 호스와 창문 틈을 얼마나 잘 막았는지에 달려 있습니다. 아래 다섯 리스팅은 알리익스프레스 제휴 API로 조회한 판매 정보입니다. **주의:** 호스 지름(5.1–5.9인치 등)과 창문 유형(슬라이딩·여닫이·틸트)이 제품마다 다르므로, 내 에어컨 호스 지름과 창문 구조를 먼저 재고 주문하세요.
 
 ### 1. 패딩형 이동식 에어컨 창문 씰 키트 (실버 코팅, 슬라이딩 창용) — $16.91
 
-![패딩형 이동식 에어컨 창문 씰 키트 실버 코팅 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S5128af166ef14154884030d1db03b225Q.png)
-
 평점 98.0%, 주문 수 850건의 창문 씰 키트입니다. 판매 제목에 패딩 처리된 실버 코팅 천으로 슬라이딩 창문과 배기 호스 주변을 감싼다고 적혀 있습니다. 가격은 $16.91로 할인 전 표시가 $33.81이고, 이동식 에어컨의 뜨거운 배기 호스를 슬라이딩 창에 고정할 때 쓰기 좋습니다. 다만 슬라이딩 창 전용인지 창문 틈 구조를 먼저 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3kOODfX" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 패딩 창문 씰 키트 현재 가격 보기 →</strong></a></p>
 
 ### 2. 조절식 창문 슬라이드 플레이트 + 배기 호스 키트 — $6.36
 
-![조절식 이동식 에어컨 창문 슬라이드 플레이트 키트 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sf38d4d3ecdbe40e8a6cea19f7c0d45ee5.jpg)
-
 평점 98.0%, 주문 수 1,699건의 창문 키트입니다. 판매 제목에 조절식 슬라이드 플레이트와 배기 호스 튜브 커넥터가 적혀 있습니다. 가격은 $6.36로 이 글의 부속품 중 가장 저렴합니다. 창문을 열고 플레이트를 끼운 뒤 호스를 연결하는 기본형으로, 미니 이동식 에어컨의 창문 마감을 처음 갖출 때 유용합니다. 호스 지름과 플레이트 조절 폭이 내 창문에 맞는지 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c42pDKUH" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 창문 슬라이드 플레이트 키트 현재 가격 보기 →</strong></a></p>
 
 ### 3. 15cm 플랫 조인트 배기 덕트 호스 어댑터 — $11.54
 
-![15cm 플랫 조인트 배기 덕트 호스 어댑터 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S30a9ca461bd14c30bac80e8df2e63bd2b.jpg)
-
 평점 93.8%, 주문 수 2,793건의 배기 호스 연결 부속입니다. 판매 제목에 15cm 플랫 마우스 조인트와 이동식 에어컨 창문 덕트 파이프 호스 인터페이스가 적혀 있습니다. 가격은 $11.54입니다. 기존 호스와 창문 플레이트 사이의 지름이 안 맞을 때 변환 어댑터로 쓰거나, 여분 호스를 늘릴 때 검토하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3EkKxyv" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 15cm 배기 덕트 어댑터 현재 가격 보기 →</strong></a></p>
 
 ### 4. 이동식 에어컨 호스 커넥터 (5.1–5.9인치) — $8.15
 
-![이동식 에어컨 호스 커넥터 5.1–5.9인치 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S9e334eb615fb4a929b6d8cb7e825023dy.png)
-
 평점 98.0%, 주문 수 5,029건의 호스 커넥터입니다. 판매 제목에 5.1인치·5.9인치 지름 파이프용 조인트라고 적혀 있습니다. 가격은 $8.15입니다. 호스와 호스, 호스와 배기구 사이를 이어 붙일 때 쓰며, 중고·이월 이동식 에어컨의 부속이 빠졌을 때 대체용으로 찾기 좋습니다. 주문 전 내 호스의 외경을 재어 5.1인치(약 13cm)와 5.9인치(약 15cm) 중 맞는 규격을 고르세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4MeuNFP" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 호스 커넥터 현재 가격 보기 →</strong></a></p>
 
 ### 5. 경사·틸트 창문용 방수 창문 씰 (3–4m) — $16.60
 
-![경사 창문용 방수 이동식 에어컨 창문 씰 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S66322e960b054a269fff51b09f0f4c1en.jpg)
-
 평점 91.6%, 주문 수 913건의 창문 씰입니다. 판매 제목에 경사·틸트 창문에도 쓸 수 있는 방수 천과 텐션 로프 고정 방식이 적혀 있습니다. 가격은 $16.60입니다. 여닫이·틸트 창처럼 위아래 틈이 생기는 창문에서 배기 호스 주변을 감싸는 용도로 쓸 수 있습니다. 설치 전 창문 유형과 씰 길이(3–4m)가 맞는지 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c42gJ2uz" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 경사 창문 씰 현재 가격 보기 →</strong></a></p>
-
-## 시나리오별 승자
-
-| 상황 | 승자 | 이유 |
-| --- | --- | --- |
-| 표준 창틀 창문이 있고 18.7㎡ 이하 원룸 | 캐리어 JAWB-006 (창문형) | 1등급 인버터·6평 표기·자가설치로 가격과 효율의 균형 |
-| 자가설치가 부담스럽고 4–5평 침실 | LG 휘센 오브제컬렉션 엣지 (창호형) | 설치키트·방문설치 포함, LG 서비스 |
-| 창틀 시공이 불가능한 임대 원룸 | 카투어 쿨윈 에어리GO (이동식) | 가장 낮은 가격, 방 간 이동 가능 |
-| 캠핑·차박과 15㎡ 이하 작은 방 | 웰템 WPC-1700 (미니 이동식) | 4.5평 명확한 면적, 이동식 용도에 최적 |
 
 ## 설치 전 체크리스트
 
@@ -182,20 +145,21 @@ automationBuffer: true
 
 아닙니다. 호스 지름(5.1인치·5.9인치 등)과 창문 유형(슬라이딩·틸트·여닫이)이 제품마다 다릅니다. 이 글의 키트는 슬라이딩 창문용과 틸트 창문용이 나뉘어 있으니, 내 에어컨 호스 외경과 창문 구조를 먼저 재고 판매 페이지의 호환 표기를 확인하세요.
 
-## 관련 가이드
-
-- [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist) — 적용 면적과 전기요금을 계산하는 방법을 다룹니다.
-- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·듀플렉스·신일·샤오미 선풍기 5종과 알리 휴대용 4종을 풍량, 소음, 소비전력, 가격으로 비교…
-- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide) — 방 크기와 창문 구조에 맞춘 창문형 선택 기준입니다.
-- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist) — 설치 전 창틀·전원·배기 조건을 점검합니다.
-- [LG LW1217ERSM 창문형 에어컨 리뷰: 12,000 BTU는 더운 방을 정말 시원하게 할까?](/ko/blog/2026-window-ac-lg-lw1217ersm-review) — 창문형 에어컨 단일 모델을 스펙과 한계로 뜯어봅니다.
-## 최종 평가
+## 원룸 에어컨 결정표: 창문형이 먼저냐, 이동식이 먼저냐
 
 | 모델 | 추천 상황 | 검토 시 우려 |
 | --- | --- | --- |
 | 캐리어 JAWB-006 (창문형) | 표준 창틀 창문이 있는 18.7㎡ 이하 원룸 | 자가설치 난이도와 창틀 호환 폭 확인이 필수다 |
 | LG 휘센 오브제컬렉션 엣지 (창호형) | 자가설치 없이 브랜드 창문형을 원하는 4–5평 침실 | 가격이 이동식의 두 배 수준이고 전용 창호 시공이 필요하다 |
-| 카투어 쿨윈 에어리GO (이동식) | 창틀 시공이 어려운 임대 원룸, 최저 가격 | 배기 호스 밀폐와 야간 소음을 확인해야 한다 |
+| 카투어 쿨윈 에어리GO (이동식) | 창틀 시공이 어려운 임대 원룸, 가장 낮은 가격 | 배기 호스 밀폐와 야간 소음을 확인해야 한다 |
 | 웰템 WPC-1700 (미니 이동식) | 캠핑·차박과 15㎡ 이하 작은 방 | 4.5평은 거실+침실 원룸 전체에 부족할 수 있다 |
 
 **결론:** 창문 시공이 가능하면 창문형(캐리어 JAWB-006 또는 방문설치를 원하면 LG 휘센 엣지)이 효율과 관리 면에서 유리합니다. 창틀 시공이 어렵거나 작은 방 하나만 시원하게 하고 싶다면 카투어 에어리GO나 웰템 WPC-1700을 고르되, 알리익스프레스 씰 키트로 배기 호스 틈을 반드시 막으세요. 가격은 2026년 12월 20일 조회 기준이므로 결제 전 판매 페이지에서 최종 가격과 옵션을 다시 확인하시길 권합니다.
+
+**함께 읽으면 좋은 글**
+
+- [겨울에 미리 재는 여름 에어컨 7가지 체크 — 설치·배기·전기료](/ko/blog/2026-summer-ac-buying-checklist)
+- [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide)
+- [창문형 에어컨 방별 가이드: 원룸·아이방·수면, 겨울에 미리 재는 설치 조건](/ko/blog/2026-window-ac-room-scenario-guide)
+- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist)
+- [LG LW1217ERSM 창문형 에어컨 리뷰: 12,000 BTU는 더운 방을 정말 시원하게 할까?](/ko/blog/2026-window-ac-lg-lw1217ersm-review)

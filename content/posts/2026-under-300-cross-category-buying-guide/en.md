@@ -22,7 +22,7 @@ imageSearchKeywords:
   - budget gadgets
   - home tech desk
 coverImage: '/images/posts/2026-under-300-cross-category-buying-guide/27-inch-qhd-gaming-monitor-cover.jpg'
-coverImageAlt: '27-inch QHD 165Hz gaming monitor official product photo for the under-300,000-won cross-category comparison guide'
+coverImageAlt: '27-inch QHD 165Hz gaming monitor official product photo for the budget gadgets under-300,000-won cross-category comparison guide'
 coverImageAltKo: '큐빅스 이트로이 27인치 QHD 165Hz 게이밍 모니터 공식 상품 이미지 — 30만 원 한도 교차 비교 가이드 대표 사진'
 coverImageCredit: '쿠팡 파트너스 공식 상품 이미지'
 coverImageSourceUrl: 'https://ads-partners.coupang.com/image1/4352LP9GjKsJwiKT46t_SghT4QNEbI-tg7i2mjwJk9lhk7eQjVNL8FWoOnhNY7EjdeDwvUeRh4F9YqleZbBsz4UnoG6Pe5Ifr5Oj7FeebxqNMF-5Q2npQISEE5jZ7q13VJyBpvA0HsxxR7t2ZwOIOdlrExCEsGzK5ZYYxDfHBe0pJCDIVqWu9AEq3rK5mVr6l8r5ua8vld43wPSkt2l1VTNQ8gSsmxBs3rR4Kf1mS32uRwgyIlFT_4HLHP9qDPRPph83n7F1Kd2uZEofIZ82MbgbrGexb5jW4WYnvZiNldXmeIA59pHqBI6r2d4tNFUOvV9-oLUJvRvZMs_6P-4LjDEj9kvVspzQM9XEy05sApllQKind_pACsY0qmY-AKi9I3XxfCxF1lRxoDhv0FYQyTxHT6qbIc4TqZxzHJ296yAw3eZ3kRCl46Jp0saaZ7zJDeeLiNs6ejTdnZbl5sallir52IaQ0xNblyvukdx9ZrnmlvyylbV5WBSBfwhUdd6UAbuBHQ9dNrZ3sFwbPkrRWrqsR3MMMyPw'
@@ -68,27 +68,15 @@ A gaming monitor whose title lists 27 inches, QHD, 165Hz, and 1ms response. At �
 
 ### 2. Shinil SIF-1214CPNK 30 cm (12-inch) stand fan — ₩49,900
 
-![Shinil 30 cm 12-inch stand fan SIF-1214CPNK (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/gKMwj_QptSSOK8cvgPBnj0rvgtj2U2jllzLyjyKgAs8QxU5KNTLDdbAKa51Q4yPwaCEKSezxBENI4CZWJK4oSt6GDkbhWnkTKe2lSBrZLNuW9mTkewI5Ye0c2DtSu6OBojw2PYSt8hS538WZwgFRiwyLrBG1Mcq3YZkQPyNJ0QGxNkNWjGk4lGawcjILaRNGRJB54Ws_9riM_DwsyATkC9FuqmESTbGKEUM8AvJ8Kv0_Rr9udpvZtnUcc8qEX9Vqn5uyifZDqoiLx8Mga_MqGfqIBrCkEYg__XUstAsn7fpIIV3v0Dr3gS_RgqkacBYOzY4PR_1AwKwcxAqcvgqGmCdgnneCDS3dwciOBVA-mAzI_w36cuRkOujgh68voJm0_15zuMXGOW8GOZUpxEcg_vs-1ZMzN8gl9Mo6IiwvoSOyOM5MapYi3XjqUXwP5v6hQ1tHqZgZ4wAAizEQT00cakBtfTXKi7J1K9fgNVeOSi43vJqbV0qlYiPyIDDFl5prqLL9g-8s2ANI)
-
 A fan is the category that leaves the most money in the ₩300,000 budget: this 12-inch domestic-brand stand fan is ₩49,900, about a sixth of the ceiling. Its height adjusts to reach a bed or desk, and blades and bases are easy to source. The trade-off is floor space and off-season storage.
-
-<p><a href="https://link.coupang.com/a/jDreHazqi4" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Shinil SIF-1214CPNK on Coupang →</strong></a></p>
 
 ### 3. UGREEN Nexode retractable-cable PD 165W power bank 20000mAh PB726 — ₩89,520
 
-![UGREEN Nexode 165W 20000mAh retractable-cable power bank PB726 (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/2hvmUyCGN_YGfMDk2gMGTIa34c9kK5FeqkJFblXkK5ocIlArXZmgqu1qGiypPQhTg6vyZUaACdYyXQT7ahtXlk7Nanu1Z_qeaeVfaolhxKJHidwX-nYDt7qQImeiZG94E6Zys_MLTKUI7Dh7-18ofRAZU-fdsudDjNmLu_5x3wSLXP3X-IfSPLpoSYq9wpvEW6NBIkgkw_NLBciS3PYqsTdN80kVZ5vyXI6V9ma5eTkIPm2Nl-6wc2rLXgHI_kDJvoEZecucQ15lzKTafHjj81x610U9AbtVZZhai5RuXq2Pz4b2f2jlcQ2WbrZkYABT8C_GUAg757veL5O-bJbIvcfsM5hqUb71--jgPrVr9GFQygPyvI4K6nuoqBu11FMbE0bDY1pWTRTwVr_unGgObgOf037iUqxsuhQm0ac6YYG9GLXpynOB4t9u5aJI1ZtNbVhqIxO5StxbA5pWCKZDvG1YBQ--WHAtptVlfDzk0rOaIkqTp3e-HuAF_hEXwF_yW4VAEjoPmVU=)
-
 A power bank whose title states PD PPS 165W output, a 20000mAh capacity, and a retractable built-in cable. At ₩89,520 it costs under a third of the budget and can charge a laptop, tablet, and phone at high wattage. The retractable cable removes the loose-cable hunt in your bag. Remember 165W only appears when both device and cable support the PD profile — check your laptop's USB-C voltage first.
-
-<p><a href="https://link.coupang.com/a/jDreIvaG9Q" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the UGREEN PB726 on Coupang →</strong></a></p>
 
 ### 4. Bose SoundLink Flex 2 Bluetooth speaker — ₩179,000
 
-![Bose SoundLink Flex 2 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/RH5-ym29M0dWhPKQRGSwziTh8fRxEuEvsMFLKLKMcstFCP6Et85FkaEjbq3hl9KVgHm7U2oRJrgPFYUbl5sCKXl2nMmwvpTfFrnLaCJTbcD2lrPFVDS9Ko9mDXnA01Ga53Lq9FIztXlCfrh8EtUsePr9-oRdAEiuJWuGUh9JHnxOwPkUMt11JKqsEBtRpSAqg_fy0hQ56KH7-GP_DEgCHAf0lPAai8cNRTzLTLe7I3lfOkHC_S0Q_Sz2Gab9k6obLHOfiUk2_EulkqqJ5Ib0OUJpx4posctt6NMWZkelFDlX3o34zObyZnBnFEBO1BLKVcsT8Mdzu5QUVPDKv0q-DL5J1c5GyD2Bqjc4HVKI_2tbXlAyHc5m_DBZvub0eb2sN3SfuNhXwt8B6ILewr172OxuHT-BWgN2Ww34x0HwLJTzKsi6BdqL7RqgvVYEE-jWJD8j2EDMAmlzN7yHUIqbnMU3YdjvlBlZz4-MfOVcbm_Flm_gsMgQ_tWB0utLJr7BgqdTcECiRc18OdFnob9l5sdz6rFt)
-
 Bose's portable water-resistant Bluetooth speaker, the SoundLink Flex 2. At ₩179,000 it sits inside the ₩300,000 budget if you want a brand-name portable speaker. It suits balconies, bathrooms, and kitchens where splashes happen, and camping or video listening where bass and volume matter. If you compare wattage figures alone, another model may look better; pick this for brand tuning and portability.
-
-<p><a href="https://link.coupang.com/a/jDreJQyXUy" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Bose SoundLink Flex 2 on Coupang →</strong></a></p>
 
 ### 5. Samsung BlueSky 3100 air purifier 33.1 m² — ₩199,000
 
@@ -102,43 +90,23 @@ The BlueSky 3100 with a 33.1 m² coverage rating. At ₩199,000 it puts a domest
 
 ### 1. 27-inch 4K IPS monitor (144Hz/165Hz claim) — $163.11
 
-![27-inch 4K IPS gaming monitor (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6a87fd279113467ea6b7da2adbacd0fea.jpg)
-
 A monitor whose title mixes 27-inch, 4K IPS, and 144Hz/165Hz claims. The price was $163.11 with a 15% discount tag. **Caution:** at the time of checking it had no rating and 0 orders — a brand-new listing. The refresh-rate and resolution claims sit in one title, so the specs are hard to pin down, and Korean plug, adapter, and warranty terms need checking. Until reviews accumulate, a domestic monitor on Coupang is safer.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4WpUahB" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the 27-inch 4K monitor on AliExpress →</strong></a></p>
 
 ### 2. TOPK 4-inch USB mini portable fan — $9.77
 
-![TOPK 4-inch USB mini portable fan (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6d35988cb2af4cc090d51ee76d237d74X.jpg)
-
 A mini fan rated 97.0% with 13,111 orders. Its title lists three speeds, quiet desk use, and 360-degree adjustment. At under ₩15,000 it is an easy personal airflow helper for a desk, bedside, or campsite, though it cannot replace a stand fan for room circulation.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3NKA2Vn" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the TOPK mini fan on AliExpress →</strong></a></p>
 
 ### 3. Baseus 100W 20000mAh PD power bank — $64.86
 
-![Baseus 100W 20000mAh PD power bank (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S92f818da7218483b83ffc321cc59232dP.jpg)
-
 A high-capacity power bank rated 97.6% with 6,116 orders. Its title lists 100W PD fast charging and 20000mAh, enough for laptops and phones. At $64.86 its output is lower than the UGREEN option on Coupang, but the dollar unit price is lower. Imported units are harder to service in Korea — check certification marks as well.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4mj2smv" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Baseus 100W power bank on AliExpress →</strong></a></p>
 
 ### 4. Ortizan 40W water-resistant Bluetooth speaker — $32.53
 
-![Ortizan 40W water-resistant Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
-
 A portable speaker rated 96.8% with 4,647 orders. Its title lists 40W output, 30 hours of playback, IP7 water resistance, and Bluetooth 5.3. In the ₩40,000 range it is attractive for outdoor or shower use where output and water resistance claims matter. Output and runtime are seller figures — read reviews for actual sound, and choose the Bose if brand tuning matters.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3u8XAX7" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Ortizan 40W speaker on AliExpress →</strong></a></p>
 
 ### 5. TINSOL HEPA mini air purifier — $19.39
 
-![TINSOL HEPA filter negative-ion mini air purifier (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S8a4907d9de814442b91d93cb433872a4h.jpg)
-
 A mini purifier rated 89.5% with 463 orders. Its title promises a HEPA filter and negative ions to reduce odors and dust. Under ₩30,000 it works as a desk or small-room helper, but it cannot replace a 33 m² living-room purifier and its rating is below 90%.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3OxSA7L" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the TINSOL mini air purifier on AliExpress →</strong></a></p>
 
 ## Where to spend first: allocation by situation
 
@@ -173,14 +141,7 @@ W is the output a power bank can deliver at once. A 165W unit charges laptops th
 
 On paper a 40W claim looks stronger, but output is a seller figure and tuning, build, and water resistance vary by product. For loud outdoor listening, the Ortizan 40W; for brand tuning and finish, the Bose SoundLink Flex 2.
 
-## Related guides
-
-- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide) — priorities when the budget grows with a family.
-- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — how to allocate the same budget across a one-person studio.
-- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide) — deeper criteria for choosing a 27-inch QHD monitor.
-- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide) — stand fans, circulators, and desk fans compared.
-- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide) — how to choose 20000mAh and PD output.
-## Final Verdict
+## ₩300,000 budget verdict: one category or a split
 
 | Model | Who should buy | Who should skip |
 | --- | --- | --- |
@@ -191,3 +152,11 @@ On paper a 40W claim looks stronger, but output is a seller figure and tuning, b
 | Samsung Blue Sky 3100 (₩199,000) | Buyers wanting a 33.1 m² purifier under ₩300,000 | Anyone planning to cover a large open living room with one unit, or not checking filter cost |
 
 ₩300,000 is a budget for either maxing one category or splitting across two for daily convenience. Pick the categories with the clearest payoff first (monitor, air purifier), then fill remaining budget with fans, mini gadgets, and AliExpress alternatives. Prices were checked on 20 December 2026 — confirm the final amount on the listing before checkout.
+
+**Further reading**
+
+- [Family Home Essentials for 3–5 Person Households: Five Scenarios](/en/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)
+- [Budget Monitors: Panel Type and Ergonomics Matter More Than the Logo](/en/blog/2026-budget-monitors-buying-guide)
+- [Electric Fans Before the AC: Airflow, Noise, and Wattage on Five Models](/en/blog/2026-electric-fans-buying-guide)
+- [Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks](/en/blog/2026-budget-power-banks-guide)

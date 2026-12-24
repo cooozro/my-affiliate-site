@@ -53,7 +53,9 @@ automationBuffer: true
 | 저열 조리 | 쿠쿠 미식컬렉션 에어프라이어 5L (73,250원) | 5L·투명창·고속 열풍 | 주방을 덜 덥히고 싶다 |
 | 보냉 | 모즈 스웨덴 포스코 316 보온보냉병 1.7L (38,900원) | 316 스텐·1.7L·원터치 | 물·얼음 음료를 오래 차갑게 |
 
-## 1단계: 공기부터 돌려야 체감 온도가 내려간다
+## 다섯 단계로 보는 더위 생존 스택: 순환·냉방·제습·저열 조리·보냉
+
+### 1단계: 공기부터 돌려야 체감 온도가 내려간다
 
 닫힌 방에서 에어컨만 켜면 차가운 공기가 한쪽에 머뭅니다. 선풍기나 써큘레이터로 공기를 돌려 주면 같은 설정 온도에서도 방 구석구석이 고르게 시원해집니다.
 
@@ -61,7 +63,7 @@ automationBuffer: true
 
 예산을 낮추고 싶다면 알리익스프레스의 TOPK 4인치 USB 미니 선풍기가 선택지가 됩니다. 판매 제목에 **3단계 풍속, 저소음, 360도 조절, 캠핑·책상용**을 표기한 제품으로, 책상이나 침대 옆 좁은 자리에서 얼굴·상체에 직접 바람을 보내는 용도에 맞습니다. 13,111건의 최근 주문 수와 $33.66(정가 $67.32에서 50% 할인) 가격이 조회됐지만, 방 전체를 순환시키는 써큘레이터와는 크기가 다르다는 점을 감안해야 합니다.
 
-## 2단계: 창문형 에어컨, 창틀과 전원 조건이 반이다
+### 2단계: 창문형 에어컨, 창틀과 전원 조건이 반이다
 
 냉방의 본체는 에어컨입니다. 창문형은 실외기를 따로 달지 않고 창틀에 끼우는 방식이라 원룸·오피스텔에서 설치 문턱이 낮습니다. 대신 **창틀 폭·창문 개폐 방식(미닫이/여닫이)·콘센트 용량**이 맞아야 하고, 임대 가구는 원상복구 조건을 확인해야 합니다.
 
@@ -69,13 +71,13 @@ automationBuffer: true
 
 알리익스프레스에서는 같은 역할의 완제품 에어컨보다 **창문 키트·배기 연결 부품**이 많이 검색됩니다. 쿠팡의 창문형 에어컨과 함께 쓸 보조 부품이 필요할 때만 검토하고, 본체는 국내 220V·국내 서비스가 되는 제품을 고르는 편이 안전합니다.
 
-## 3단계: 제습기는 습도만 낮춰도 체감 온도를 내린다
+### 3단계: 제습기는 습도만 낮춰도 체감 온도를 내린다
 
 상대습도가 60%를 넘으면 같은 온도도 훨씬 덥게 느껴집니다. 땀의 증발이 느려지기 때문입니다. 제습기는 습도를 낮춰 체감 온도를 내리고, 결로와 곰팡이를 막습니다.
 
 위닉스 뽀송 인버터 제습기 20L는 판매 제목에 **뽀송, 인버터, 20L**을 표기한 모델로, 371,400원(로켓배송)에 조회됐습니다. 20L급은 넓은 거실이나 장마철 빨래 건조까지 염두에 둔 용량입니다. 반대로 옷장·신발장처럼 좁은 곳은 1–3L 미니 제습기로 충분한 경우가 많으니, 방 크기와 하루 제습량 표기를 함께 보고 고르세요.
 
-## 4단계: 에어프라이어는 주방 열을 줄이는 쪽으로 쓴다
+### 4단계: 에어프라이어는 주방 열을 줄이는 쪽으로 쓴다
 
 에어프라이어도 열을 내지만, 오븐처럼 넓은 공간을 예열하지 않고 좁은 조리실에 뜨거운 공기를 순환시키는 구조라 여름 주방 부담이 상대적으로 적습니다.
 
@@ -83,7 +85,7 @@ automationBuffer: true
 
 알리익스프레스의 12L 대용량 에어프라이어 토스터 오븐은 $136.00(최근 주문 85건)에 조회됐습니다. 12L는 5L보다 두 배 이상 큰 용량으로, 오븐형 토스트·베이킹까지 노리는 경우에 맞습니다. 대신 부피가 크고 해외 전원 플러그·인증 여부를 주문 전에 확인해야 합니다.
 
-## 5단계: 보냉은 큰 병 하나로 리필 횟수를 줄인다
+### 5단계: 보냉은 큰 병 하나로 리필 횟수를 줄인다
 
 닫힌 방에서 가장 먼저 부족해지는 것은 차가운 물입니다. 진공 단열 병은 얼음을 넣고 오래 차갑게 유지하는 데 쓰입니다.
 
@@ -95,8 +97,6 @@ automationBuffer: true
 
 ### 1. 쿠진 에어포레스트 BLDC 저소음 날개없는 헤파필터 선풍기 써큘레이터, 퓨어화이트 — 299,000원
 
-![쿠진 에어포레스트 BLDC 무날개 헤파필터 선풍기 써큘레이터 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/5LVZSh3I8d-PvLpr5PSD4zn_vSkBrys6DLIM-tKs3VS5AcwQ0mlx9hFXKKUWw8EbIYjBjInX2IfaRmgMPMZZ_jXmhdXzTzYbYQ1ipxWMpHIWlfVlPO-yaqgrKrWHqhcyJqdSVtNPEioA5SO1N6kgaUHrtrSS5M20PR2tBwLv_8mlMVuKFgfVlD3-03VZ4NhAEfg7Br3s_DsApe_1JAoq5vAGAoSwtfRaBXsL-H-UxXaw-6SqMc-xqhlzxZsb50OMUF8J7AgbqIgG_N5XCZFmcpYkqWxy0up1mNw5QlwyghNEAv8Fz82YJeFpnM2YMqWXz_lRYc6kOpLTl7NdyRW9N3c9SASpzfdMggrwkhwysbL0KXHKdPvvR571VEzUfFjkjC6UkNLcoAEIsAIaLP-3H33-o6y5DhS9r7oHuE0Z9rB3KrONnX-iFBZTjApbb01-Aw5mW0jkJHP2e7sxRAR-gMpf3LlInU740Krg5_ERTg0iTNFONEun_UcamEKEJReJu0uxkUMYGJRcppAJbZxu5O4XpVaKV1Y=)
-
 판매 제목에 **쿠진 에어포레스트, BLDC, 저소음, 날개없는, 헤파필터, 선풍기, 써큘레이터, 퓨어화이트**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 299,000원입니다. 무날개 구조에 헤파필터를 결합해 공기 순환과 먼지 여과를 함께 노리는 제품입니다.
 
 **장점:** 헤파필터를 품은 무날개 써큘레이터로, 바람을 돌리면서 먼지 여과를 겸하는 구성을 표기합니다.
@@ -104,8 +104,6 @@ automationBuffer: true
 **한계:** 필터가 들어간 만큼 풍량이 일반 써큘레이터보다 약할 수 있고, 헤파필터 교체 주기·비용은 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 에어컨 바람을 방 전체로 돌리면서 공기 청정까지 한 대로 해결하고 싶은 거실·침실.
-
-<p><a href="https://link.coupang.com/a/jDzafiaegC" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠진 에어포레스트 현재 가격 보기 →</strong></a></p>
 
 ### 2. 26년 신형 캐리어 창문형 에어컨 1등급 인버터 6평(18.7㎡) 자가설치 JAWB-006 — 535,790원
 
@@ -137,8 +135,6 @@ automationBuffer: true
 
 ### 4. 쿠쿠 미식컬렉션 투명창 고속 열풍 순환 에어프라이어 5L — 73,250원
 
-![쿠쿠 미식컬렉션 투명창 에어프라이어 5L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/LUZTgB5lVVXGCh7CLZjuukTMNm71cZt5fm8f_BsGy_ry0CBIvvN3FGP_-YkDzG4NZv0pDDJkYBBQUEDjMyIToulVWlXajaGhntyESk6aJJmgllNYP1Y1wexc7Qr8-8b_jRgZEo1i5Kxyp6Pjpu1jOUT4tyjJnGVosPcz_8saWlIrZqQRCd1Ksua2k0cusuEhaOsuU8LtOirt3K0NFEPlXsjsWJf1tRnG81lqzS7M5RlsN9YGplnGzFP_rld3TgYXHE36Z6AL_GXxTdXtGxPoEOt_b71RTV3hJYrFiHmlh4GXEfWT4YGTPaE_zAY-_r7LFmp8v2-Tn6QZ8AN8p5iKOy1Tr9luMagf59vs0zV1lfDwteMoY_OLpnhLnTBcyJAaLgT2xlvP2tqUE35Yb3EKDpOWaKDFUMzxpvDeF7fg3e-iFdgT6TY8PAZ-sHqO3ccqX6sbrFuoNpqraldArjlv__wPfeHhpEYUuZ9uNZSaoRP9eJxLsv4to_qDXQ0TgqSyTcXATRZUOxgvSie6NDQsdmaa)
-
 판매 제목에 **쿠쿠 미식컬렉션, 투명창, 고속 열풍 순환, 에어프라이어, 5L**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 73,250원이고 로켓배송 표시가 있습니다. 투명창으로 조리 상태를 보면서 고속 열풍으로 조리합니다.
 
 **장점:** 5L 용량에 투명창을 넣어 조리 중 문을 열지 않고 상태를 확인할 수 있습니다.
@@ -147,11 +143,7 @@ automationBuffer: true
 
 **추천 시나리오:** 여름에 오븐 예열 없이 1–2인분 튀김·구이를 빠르게 조리하려는 주방.
 
-<p><a href="https://link.coupang.com/a/jDzafxMaqa" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 쿠쿠 에어프라이어 현재 가격 보기 →</strong></a></p>
-
 ### 5. 모즈 스웨덴 포스코 316 스텐 원터치 보온보냉병, 노르딕블랙, 1.7L — 38,900원
-
-![모즈 포스코 316 스텐 보온보냉병 1.7L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/PopAc6semVIaD4_TPikFJAJZE77KT-m_Ik56OoxVs2YyF0TFBG9Ektpl6yglpswfklFmfSZ2kc7Bas95cwZkcqNRcl8eOI1rQkePHC_u4swbVpx4IkzJaqBZ4DDEika7ij7tTGiKJVF2tEQIq6CbERZD-beXG44QByKSbPKOT5Ul9Qo-l6dmeC6Hztb1e3Q1cryn_4Kt2l6718a-TdeO6-y_H9AYLpOSqCVcdWJVAgKkTqlcbR27Z1iJn7TjW8FPTAGkSEaM-mpgOUSboz89fYwBc5tfQsoRJxkPymmpmLKiEq-QmhTOKHeU-eIspFQTHo_vVfKcohHpTQoCVsv0dylw4nMXeX61qqB74n5bIOSIHUcrBY7xiTXs8YAsLZ_LY7TVmHK5XcWiYH5KFD1bOHucRWqnfG9SPmFfW-X5-248L4mMkr85P-JCViXge1eqoslnLICk9anvvhQEr1nisTPr1RCtbVyIUQkmJXP5iriyw5Xr5rMpQomEpulVPNBAJ8nbzN15TT75p3kNC-KCGEmHUJJpq98=)
 
 판매 제목에 **모즈, 스웨덴 포스코 316 스텐, 원터치, 보온보냉병, 1.7L, 노르딕블랙**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 38,900원이고 로켓배송 표시가 있습니다. 316 스테인리스 진공 구조에 원터치 뚜껑을 단 대용량 보냉병입니다.
 
@@ -161,15 +153,11 @@ automationBuffer: true
 
 **추천 시나리오:** 집이나 사무실 책상에 두고 하루 종일 차가운 물·얼음 음료를 마시려는 경우.
 
-<p><a href="https://link.coupang.com/a/jDzafDvWvI" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 모즈 보냉병 1.7L 현재 가격 보기 →</strong></a></p>
-
 ## 알리익스프레스에서 고르는 여름 보조 아이템 4종 (2026년 12월 20일 조회)
 
 알리익스프레스를 조회하면 국내 창문형 에어컨·제습기 본체보다 **작은 선풍기, 보온병, 3 in 1 냉풍기, 오븐형 에어프라이어**처럼 가격이 낮은 보조 아이템이 많이 나옵니다. 아래 4종은 달러 표시 가격이며, 전원 플러그·인증·해외 AS는 주문 전에 판매 페이지에서 확인하세요.
 
 ### 1. 12L 대용량 에어프라이어 토스터 오븐 (360도 베이킹, 오일프리) — $136.00
-
-![12L 대용량 에어프라이어 토스터 오븐 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S849fb1e05d344ba484e81032b9483331i.jpg)
 
 판매 제목에 **12L Large Capacity Electric Air Fryer Toaster Oven, 360° Baking Convection Oven, Oil-Free Deep Fryer**라고 적힌 리스팅입니다. 표시 가격 $136.00(정가 $136.01, 할인 0%, 최근 주문 수 85건)로 조회됐습니다. 12L 대용량 조리실에 360도 열풍 순환을 표기한 오븐형 에어프라이어입니다.
 
@@ -179,11 +167,7 @@ automationBuffer: true
 
 **추천 시나리오:** 에어프라이어와 작은 오븐을 하나로 합쳐 대용량 조리를 하려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3fyK8uH" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 12L 에어프라이어 오븐 현재 가격 보기 →</strong></a></p>
-
 ### 2. TYESO 진공 보온병 (자동차 컵홀더형, 스테인리스) — $50.49
-
-![TYESO 진공 보온병 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6ef223045d354ece9b5753b197848d969.png)
 
 판매 제목에 **TYESO Thermos Bottle, Car Insulated Flask, Water Tumbler, Outdoor Sports Travel, Vacuum Flask, Stainless Steel Thermal Cup**라고 적힌 리스팅입니다. 표시 정가 $103.04에서 51% 할인된 $50.49로 조회됐고, 최근 주문 수 1,888건, 평점 97.0%입니다. 스테인리스 진공 단열을 표기한 차량용 보온·보냉병입니다.
 
@@ -193,11 +177,7 @@ automationBuffer: true
 
 **추천 시나리오:** 출퇴근 차량이나 야외 활동에서 차가운 음료를 들고 다니려는 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3HnyHQz" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TYESO 보온병 현재 가격 보기 →</strong></a></p>
-
 ### 3. TOPK 4인치 USB 미니 선풍기 (3단계 풍속, 360도 조절) — $33.66
-
-![TOPK 4인치 USB 미니 선풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6d35988cb2af4cc090d51ee76d237d74X.jpg)
 
 판매 제목에 **TOPK 4Inch USB Mini Portable Fan for Camping, 3 Speeds Quiet Desk Table Personal Fan, 360° Adjustment Standing Fans**라고 적힌 리스팅입니다. 표시 정가 $67.32에서 50% 할인된 $33.66로 조회됐고, 최근 주문 수 13,111건입니다. 책상·캠핑용으로 쓰는 소형 USB 선풍기입니다.
 
@@ -207,11 +187,7 @@ automationBuffer: true
 
 **추천 시나리오:** 책상·침대 옆·캠핑처럼 좁은 자리에 작은 바람을 보내고 싶은 경우.
 
-<p><a href="https://s.click.aliexpress.com/e/_c3ntb3v3" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 TOPK 미니 선풍기 현재 가격 보기 →</strong></a></p>
-
 ### 4. 3 in 1 미니 냉풍기 (LED 야간등, 가습 겸용) — $35.47
-
-![3 in 1 미니 냉풍기 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sa080b53e942a4091ba77f9f22209be83K.jpg)
 
 판매 제목에 **New 3 In 1 Fan Air Conditioner, Household Small Air Cooler, LED Night Light, Portable Humidifier, Air Adjustment Fan**이라고 적힌 리스팅입니다. 표시 정가 $107.47에서 67% 할인된 $35.47로 조회됐고, 최근 주문 수 7,696건, 평점 82.9%입니다. 물을 넣어 냉기를 더하는 3 in 1 소형 냉풍기입니다.
 
@@ -220,8 +196,6 @@ automationBuffer: true
 **한계:** 압축기식 에어컨이 아니라 물의 증발로 시원한 바람을 만드는 기화식 소형 냉풍기이므로, 닫힌 방 전체 온도는 내리지 못합니다. 습도를 높일 수 있어 제습기와 함께 쓰면 서로 상쇄됩니다.
 
 **추천 시나리오:** 에어컨 없이 책상·침대 주변에서만 잠깐 개인적으로 시원한 바람을 원하는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4eJE43x" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 3 in 1 미니 냉풍기 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
@@ -245,14 +219,7 @@ automationBuffer: true
 
 아닙니다. $35.47짜리 3 in 1 미니 냉풍기는 압축기 없이 물의 증발로 시원한 바람을 만드는 기화식 보조 기기입니다. 방 전체 온도를 낮추는 에어컨을 대신하지 못하고, 물을 넣으면 습도가 올라가므로 제습기와 동시에 쓰는 것은 권하지 않습니다.
 
-## 관련 가이드
-
-- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기 용량을 고르는 기준을 더 자세히 다룹니다.
-- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist) — 창문형 에어컨 설치 전에 확인할 7단계입니다.
-- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 더운 계절 주방에서 물을 준비하는 방법입니다.
-- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide) — 창문 닫고 실내에서 보낼 시간에 쓸 태블릿입니다.
-- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention) — 닫힌 방의 습도를 내리는 제습기와 반대 역할인 가습기를 비교합니다.
-## 최종 평가
+## 여름 더위 스택 최종 결정표: 역할별로 나눠 고르기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -263,3 +230,11 @@ automationBuffer: true
 | 모즈 포스코 316 보냉병 1.7L (38,900원) | 책상에 두고 하루 종일 차가운 물을 마시고 싶다 | 가벼운 휴대용 소형 병을 원한다 |
 
 여름 더위 스택은 **공기 순환 → 냉방 → 제습 → 저열 조리 → 보냉** 순서로 역할을 나눠 고르면 실패가 적습니다. 핵심 냉방은 캐리어 창문형 에어컨(535,790원)이나 위닉스 뽀송 제습기 20L(371,400원)이 맡고, 순환·조리·보냉은 쿠진 에어포레스트(299,000원), 쿠쿠 에어프라이어(73,250원), 모즈 보냉병(38,900원)으로 채우는 구성이 기준점이 됩니다. 예산을 더 줄이려면 알리의 TOPK 미니 선풍기($33.66)나 TYESO 보온병($50.49)을 보조로 두는 정도가 현실적입니다.
+
+**함께 읽으면 좋은 글**
+
+- [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide)
+- [창문형 vs 벽걸이 에어컨, 구매 전 7단계 체크리스트: 면적·창틀·전기·설치비](/ko/blog/2026-window-wall-ac-checklist)
+- [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide)
+- [보급형 태블릿, 독서·영상·필기 시나리오별로 고르는 법: 레노버·삼성·아이뮤즈 5종](/ko/blog/2026-budget-tablets-reading-video-scenario-guide)
+- [초음파·증발식·복합식 가습기, 겨울 방 곰팡이 없이 고르는 기준](/ko/blog/humidifier-types-explained-ultrasonic-evaporative-mold-prevention)

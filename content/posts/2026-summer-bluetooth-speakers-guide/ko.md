@@ -64,15 +64,11 @@ automationBuffer: true
 
 ### 2. 제이비엘(JBL) GO5 — 55,900원
 
-![제이비엘 JBL GO5 휴대용 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/L4MIw70uJj1JsHDnL-dDP_WMjPkXNKbJr3HPi5C2CRqQFdNuzS_Q2jYgUpcQbxqHlJhQmyyaP_hSxRk1yM-57IEcxIv0evzJr6cmuMqYzl3QQy1eEQnS_mDZvlNml3-SSBDQLDHzWcrD3t0Whqe18oUZVz-Es2uTsQvOm9QjYXqFILJM-7Cd5onJ9VcynTSL8hRiI_hqmPnraTEjbfud-svNsdavEsnDyt0NjMJ-Eboy0rroe52D9B4udOp5MV6fzl9nthW479qi-rCkU06Fy3chshVfFeZ8xw_wnZHtdLWkg7qJRljEkHPYusSzpL6EeuiqLbZm4xpnjGK4FyEM0EQCS3zO2uLu7FBwZaVmMoyovSxSYNvhrYFiBcui0imVuTUt81CqhFG7gf-6LSwazCqr3GjHXgMyDd6FkqaMGFfhkV9t5zcnCTp7h7uAVpUNN_HSmHk8lxpUTKtpO9AIQNAzjR4PwUB-7ekht9G7JD-5Nn1sX4dGLAqmoCvL0WljWRni24lpDHy9wrxIJj7xYBkDsEinGcPAIDg1asOt2UO5h0U=)
-
 JBL의 초소형 휴대 스피커 GO5입니다. 55,900원으로 5만 원대에 브랜드 스피커를 들일 수 있는 선택지입니다. 손바닥 크기로 가방·자전거·등산 배낭에 넣기 좋고, 욕실이나 베란다에 작게 두기에도 부담이 없습니다. 다만 초소형 특성상 큰 방 전체를 채우는 음량은 기대하기 어렵습니다.
 
 **강점:** 5만 원대의 브랜드 진입 모델, 작은 크기와 휴대성.
 
 **한계:** 작은 본체로 저음과 최대 음량은 제한적입니다. 야외에서 여러 명이 듣는 용도라면 40W급 제품이 유리합니다.
-
-<p><a href="https://link.coupang.com/a/jDrfSBQVNY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 JBL GO5 현재 가격 보기 →</strong></a></p>
 
 ### 3. Tronsmart T8 40W IPX7 캠핑 스피커 — 119,000원
 
@@ -88,15 +84,11 @@ JBL의 초소형 휴대 스피커 GO5입니다. 55,900원으로 5만 원대에 �
 
 ### 4. 트리빗 스톰박스 마이크로 2 (BTS12S) — 75,800원
 
-![트리빗 스톰박스 마이크로 2 BTS12S 휴대용 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/n8ceGD5huIg60MRKn2riZiN1U-KTK1wGYdB-2XfDvL9bz7O2GGYjmpqYitSSZpMK4y_enTdL79Hcg8QN2N36Kjq6-FtirZw3-G7MxOxovAGmhQVf7pWQWx8vVmuu9ADeJtsNqc7aZ0DDIkOpTDH6ZGo75lqf8BP0-3o-1jaRT-1V5KavaDLCtaJchnEqHeu7tPDBCT_PI51R7S4axKy6JPEIMOffwMnFRklUGsPGAZqpfcFfBLvti45xreprqmKuEVN-GNk2kU9L6azXP9qoWKEP7I80uDD3MuidSyUcpoiWWst5DijLPHqJB3u3QRw8m8rQO5fcZehIPsbFINT3PHSoLWX8nJHWxN0dLznSPkdSc43dqGZifRd15RpPlLysMS62z2PqpnMWOMv9mlP2kliFocm1HCGccrSNCexiwzgispfUv47YvOyyP0tvAg0gd-mTBSaQeX8CyaeXsys1qvjCQWZy64_hauaMosEITFgOHfuTozG0oILhmz5293G4qEAeVM5xvTRsy7ELmShnBlMtt44yX2c=)
-
 트리빗의 초소형 스피커 스톰박스 마이크로 2, 모델명 BTS12S입니다. 75,800원으로 JBL GO5보다 조금 비싸지만 브랜드 모델과 마운트 형태를 원하는 사람에게 적합합니다. 가방이나 자전거에 걸어 두고 쓰기 좋은 크기입니다. 다만 초소형 모델이라 큰 야외 파티 음량은 Tronsmart T8 같은 40W급에 미치기 어렵습니다.
 
 **강점:** 가방·자전거에 거는 휴대용 브랜드 모델, 7만 원대 가격.
 
 **한계:** 소형 본체의 음량 한계, 대형 야외 행사에는 부족합니다.
-
-<p><a href="https://link.coupang.com/a/jDrfVfDtRc" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 트리빗 스톰박스 마이크로 2 현재 가격 보기 →</strong></a></p>
 
 ## 알리익스프레스에서 평점이 쌓인 방수 스피커 4종 (2026년 12월 20일 조회)
 
@@ -104,35 +96,19 @@ JBL의 초소형 휴대 스피커 GO5입니다. 55,900원으로 5만 원대에 �
 
 ### 1. Tribit PocketGo IP68 방수 스피커 — $27.41
 
-![Tribit PocketGo IP68 방수 포터블 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/Sbca0ebabf0014487bd6ae9da289772ef8.jpg)
-
 평점 98.0%, 주문 수 2,422건의 Tribit PocketGo입니다. 판매 제목에 IP68 방수방진, 블루투스 6.0, 내장 마이크, TWS, 앱 EQ가 적혀 있습니다. 가격은 $27.41로 할인 전 표시가 $57.09입니다. IP68 표기와 브랜드 이름을 3만 원 안쪽에 원하는 야외·풀·캠핑용으로 매력적입니다. 다만 국내 A/S는 어렵고, 충전 단자 마개 상태를 받은 뒤 확인하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3Pc45oZ" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Tribit PocketGo 현재 가격 보기 →</strong></a></p>
 
 ### 2. Ortizan 40W IP7 방수 스피커 — $32.53
 
-![Ortizan 40W IP7 방수 포터블 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
-
 평점 96.8%, 주문 수 4,647건의 Ortizan 스피커입니다. 판매 제목에 40W 출력, 30시간 재생, IP7 방수, 블루투스 5.3이 적혀 있습니다. 가격은 $32.53로 할인 전 표시가 $81.34입니다. 국내 40W급 제품(Tronsmart T8 등)보다 달러 기준 가격이 낮아, 예산을 아끼며 야외 음량을 원할 때 비교할 만합니다. 출력·재생 시간은 판매자 표기이므로 후기를 함께 보세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4VqHI8d" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Ortizan 40W 스피커 현재 가격 보기 →</strong></a></p>
 
 ### 3. ZEALOT S32 Pro LED 무선 스피커 — $26.26
 
-![ZEALOT S32 Pro LED 무선 방수 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S92b35c79db374bd8af678f246bea797en.jpg)
-
 평점 98.0%, 주문 수 3,827건의 ZEALOT S32 Pro입니다. 판매 제목에 강력한 베이스, LED 라이트, 야외용 서브우퍼, 방수 사운드박스라고 적혀 있습니다. 가격은 $26.26로 할인 전 표시가 $54.71입니다. LED 조명과 저음 표방을 원하는 캠핑·파티용으로 가격 부담이 적습니다. 다만 방수 등급 표기가 제목에 뚜렷하지 않아 물에 잠기는 사용은 피하세요.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3AumWx7" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 ZEALOT S32 Pro 현재 가격 보기 →</strong></a></p>
 
 ### 4. Monster M3 자석 클립온 미니 스피커 — $25.61
 
-![Monster M3 자석 클립온 미니 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S4ba30d94b84f4cb39cadf440557f94b2e.jpg)
-
 평점 95.3%, 주문 수 2,584건의 Monster M3입니다. 판매 제목에 자석 클립온, 미니, 블루투스 5.4, 야외·작업현장용 웨어러블, 베이스, 마이크가 적혀 있습니다. 가격은 $25.61로 할인 전 표시가 $51.23입니다. 옷깃이나 가방에 자석으로 붙여 개인용으로 쓰기 좋은 형태입니다. 다만 작은 본체라 여러 명이 듣는 음량은 부족합니다.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4Sf9LGp" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Monster M3 현재 가격 보기 →</strong></a></p>
 
 ## 용도별 시나리오: 어떤 스피커를 골라야 하나
 
@@ -169,14 +145,7 @@ IPX7은 먼지 등급 표기 없이 물 1m에서 30분 정도 견디는 등급�
 
 18시간은 판매자 표기 기준이며, 최대 음량에서는 훨씬 짧아집니다. 캠핑에서 하루 종일 쓰려면 보조배터리로 USB 충전이 가능한지 확인하고, 중간 음량으로 쓰는 편이 좋습니다.
 
-## 관련 가이드
-
-- [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review) — 대형 야외 스피커의 음량과 배터리를 자세히 살펴봅니다.
-- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나](/ko/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300) — 중형 휴대 스피커 3종을 맞대결합니다.
-- [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
-- [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide) — 스피커를 다른 카테고리와 같은 예산으로 비교했습니다.
-- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 오디오 선택을 다른 가전과 함께 정리했습니다.
-## 최종 평가
+## 방수 스피커 최종 선택표: 장소와 인원으로 고르기
 
 | 제품 | 이런 분께 추천 | 이런 분은 패스 |
 | --- | --- | --- |
@@ -186,3 +155,11 @@ IPX7은 먼지 등급 표기 없이 물 1m에서 30분 정도 견디는 등급�
 | 트리빗 스톰박스 마이크로 2 (75,800원) | 가방·자전거에 거는 브랜드 초소형을 원한다 | 넓은 야외 공간을 채우는 음량이 필요하다 |
 
 블루투스 스피커는 **쓰는 장소의 물·먼지 조건과 듣는 인원**으로 고르는 것이 가장 빠릅니다. 캠핑·피크닉의 여러 명은 Tronsmart T8이나 Ortizan 40W, 욕실·주방의 매일 사용은 보스 사운드링크 플렉스 2나 Tribit PocketGo, 가방에 붙이는 초소형은 트리빗 스톰박스 마이크로 2나 Monster M3가 맞습니다. 가격은 2026년 12월 20일 조회 기준이므로 결제 전 판매 페이지에서 최종 가격과 옵션을 확인하세요.
+
+**함께 읽으면 좋은 글**
+
+- [소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까](/ko/blog/2026-bluetooth-speakers-sony-xg500-review)
+- [JBL Flip 7 vs UE Boom 4 vs Sony SRS-XE300, 실내·야외에서 무엇이 이기나](/ko/blog/jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300)
+- [[AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석: 스마트 디스플레이와 LDAC의 타협 없는 만남](/ko/blog/aipick-editorial-review-tozo-nc9-pro-ldac) — [AIPICK Editorial Review] TOZO NC9 Pro 실사용 분석
+- [30만 원 한도 교차 비교: 모니터·선풍기·보조배터리·스피커·공기청정기, 같은 돈의 값](/ko/blog/2026-under-300-cross-category-buying-guide)
+- [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
