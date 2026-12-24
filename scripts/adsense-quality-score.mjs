@@ -16,7 +16,7 @@ const PRODUCT_H2 = /^##\s*\d+\.\s+(?!숏리스트\s*판단\s*앵커|Shortlist\s+
 const EXPERIENCE =
   /(편집부\s*(현장\s*검증|분석|교차\s*검증)|공개\s*스펙\s*(교차\s*검증|재검토)|교차\s*검증한\s*결과|field\s*check|cross-check|cross-checked|Editorial\s*finding|editorial\s*field|After\s+cross-checking|this\s+report)/i;
 const WHY =
-  /(왜\s*(사|고르|추천)|가성비|패스|비추|Who should skip|Analysis takeaway|분석 요약|실제\s*구매\s*기준|cost-effectiveness|편집부\s*한줄평|Editorial note|편집부\s*해석|Editorial read|총비용|총\s*소유|3년\s*운영|ownership)/i;
+  /(왜\s*(사|고르|추천)|가성비|패스|비추|Who should skip|Analysis takeaway|분석 요약|실제\s*구매\s*기준|cost-effectiveness|편집부\s*한줄평|Editorial note|총비용|총\s*소유|3년\s*운영|ownership)/i;
 const CONCERN =
   /(검토\s*시\s*우려|Review concern|다만[,，]|우려되는\s*점)/i;
 
@@ -90,16 +90,15 @@ export function scorePost(postsRoot, slug, options = {}) {
   let judge = 0;
   if (hasWhy) judge += 8;
   if (hasExp) judge += 8;
-  // Retained for owner review (Phase 1.5, 2026-12-24): fixed label "편집부 해석 / Editorial read" +5.
-  // Only 6 of the 94 AdSense-visible posts match it (all model-deep-dive); removing it moves
-  // avg 67.404 → 67.085 (rounds to 67 either way) and bands A 5→4 / C 2→4. Kept until decided.
-  if (/편집부\s*해석|Editorial read/.test(koBody + enBody)) judge += 5;
   if (CONCERN.test(koBody + enBody)) judge += 4;
   if (/총비용|총\s*소유|3년\s*운영|total cost of ownership|three-year/i.test(koBody + enBody)) judge += 3;
-  // Fixed-H2 bonuses removed (2026-12-24): "Final Verdict / 최종 평가" (was +5) and
+  // Fixed-label bonuses removed (2026-12-24): "Final Verdict / 최종 평가" (was +5) and
   // "Editorial Overview / 편집부 개요" (was +4) rewarded the repeated template labels
   // the writer prompt forbids; "Related guides / 관련 가이드" (+2, was in struct) was removed
-  // in the Phase 1.5 follow-up (2026-12-24). Score judge/structure on substance, not label stamps.
+  // in the Phase 1.5 follow-up; the fixed "Editorial read / 편집부 해석" label (+5, judge)
+  // and its WHY-regex token were also removed there (measured: avg 67.404 → 67.085,
+  // bands A 5→4 / B 87→86 / C 2→4; the WHY signals still score editorial substance +8).
+  // Score judge/structure on substance, not label stamps.
 
   let struct = 0;
   if (/직접 실물 기기를 테스트한 리뷰가 아닙니다|not a hands-on review|투명성 고지|Transparency/.test(koBody + enBody)) struct += 4;
