@@ -4,6 +4,24 @@ All changes under `scripts/lib/guardian/` require owner approval before commit.
 
 Record **impact on other modules** when proposing a change.
 
+## 2026-12-25 — D1 B' + D2 approval contract gate for aipick (#780 P0-1c)
+
+**Approved:** 형님(구주형 님) 이슈 #780 1단계 P0-1c (2026-12-24 23:42 KST 지시) · 감사 문서 `selahim_v2_issue780_stage1_audit_2026-12-25.md` §2 A-P0-2 / §5 P0-1c. 2026-12-25 검수 승인 조건: 게이트 완화 0줄 — `APPROVAL_BPRIME_PROMO_RE` 오탐 정교화는 별도 P1-1 PR.
+
+**Changed:** `scripts/lib/guardian/publish-integrity.mjs`
+
+- D2 H2 band `5–9` (`AIPICK_D2_H2_MIN/MAX`, `evaluateAipickH2Band`) — blocking for new/publish-target drafts (`isAipickApprovalContractTarget`), non-blocking `advisories` for already-published legacy posts; `--strict-v2` forces blocking on every slug.
+- `verifyPostIntegrity` / `runPublishIntegrityGate` accept `strictV2`, return and print `advisories` (never counted in `ok` / `integrityIssuesFlat`).
+
+**Changed:** `scripts/lib/affiliate-products.mjs`
+
+- `auditAffiliateMonetization()` now enforces D1 B' for contract targets: ≤2 affiliate links per article, promo wording block (`AIPICK_D1_BPRIME_PROMO_RE`, identical to selahim `APPROVAL_BPRIME_PROMO_RE`), disclosure above the first affiliate link. Legacy published posts get `advisories` only. Returns `{ errors, warnings, advisories }`.
+- Enrichment cap for non-model profiles lowered 3 → 2 (`AIPICK_D1_BPRIME_MAX_AFFILIATE_LINKS`) so injected listings match the D1 B' link cap.
+
+**Changed:** `scripts/check-integrity.mjs` (`--strict-v2`), `scripts/automation/posts-fs.mjs` (`validatePostFiles` passes `strictV2`), `scripts/automation/writer-system-prompt.mjs` (hard-limit numbers 5–9 H2, ≤2 links, blocked promo tokens), `scripts/lib/guardian/index.mjs` (new exports).
+
+**Impact:** publish-slot (`validatePostFiles` → `runPublishIntegrityGate`) and draft/replenish gates now block new drafts that violate D2/B'. No gate is relaxed; legacy published corpus findings are advisory only. The 4 queued 2026-12-24 drafts (H2 12–14, `Buy now`/`지금 구매`) fail the new contract until content is fixed.
+
 ## 2026-12-23 — Affiliate monetization gate (owner directive: 에픽 제휴 링크·공식 이미지 누락 원인 조치)
 
 **Approved:** 형님(구주형 님) 이메일 지시 2026-12-23 12:03 KST — 에픽(aipick.shop) 발행글에 쿠팡·알리 제휴 링크/이미지가 붙지 않는 원인 파악·조치 및 글 구조 개선.

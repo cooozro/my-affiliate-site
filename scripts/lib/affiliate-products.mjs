@@ -57,6 +57,52 @@ const PROVIDER_LABELS = {
 export const AFFILIATE_LINK_HOST_RE =
   /https?:\/\/(?:link\.coupang\.com|partners\.coupang\.com|s\.click\.aliexpress\.com)\//i;
 
+// ── D1 B' approval contract (aipick) — mirrors selahim v2/affiliate_links.py ──
+// Policy id D1_B_PRIME (2026-12-24 구주형 님 확정, #780 P0-1c):
+//   · 글당 제휴 링크 1~2개 (3개 이상은 차단)
+//   · 제휴 링크가 있으면 링크 위(상단)에 대가성 고지 1회
+//   · 과장·판촉 문구 차단 (지금 구매·구매 링크·최저가·쿠폰·무료 배송·할인 코드·
+//     buy now·shop now·discount code·coupon — APPROVAL_BPRIME_PROMO_RE 와 동일)
+// 이번 P0-1c에서는 계약 정규식을 느슨하게 다듬지 않는다(오탐 정교화는 별도 P1-1).
+export const AIPICK_D1_BPRIME_POLICY_ID = "D1_B_PRIME";
+export const AIPICK_D1_BPRIME_MAX_AFFILIATE_LINKS = 2;
+export const AIPICK_D1_BPRIME_PROMO_RE =
+  /지금\s*구매|구매\s*링크|최저가|쿠폰|무료\s*배송|할인\s*코드|\b(?:buy now|shop now|discount code|coupon)\b/i;
+
+/**
+ * D1 B' / D2 계약의 **강제 대상**인가 — 아직 발행되지 않은 새 글(자동발행 대기
+ * 초안)이 대상이다. 이미 공개된 레거시 글·noindex 보관 초안·자동 큐 밖 초안·
+ * legacyDraft 는 경고(advisory)만 남긴다. `strictV2` 는 모든 슬러그에 강제한다
+ * (`node scripts/check-integrity.mjs --strict-v2`).
+ */
+export function isAipickApprovalContractTarget(data, strictV2 = false) {
+  if (strictV2 === true) return true;
+  if (!data || data.draft !== true) return false;
+  if (data.noindex === true) return false;
+  if (data.automationBuffer === false) return false;
+  if (data.legacyDraft === true) return false;
+  return true;
+}
+
+/**
+ * 본문에서 D1 B' 과장·판촉 문구 적중을 찾는다. URL·이미지 마크다운·HTML 태그는
+ * 걷어낸 뒤 눈에 보이는 텍스트만 검사한다(계약 문구는 그대로 차단).
+ */
+export function findAipickPromoWordHits(text) {
+  const plain = String(text ?? "")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1 ")
+    .replace(/https?:\/\/[^\s)"'<>]+/gi, " ")
+    .replace(/<[^>]+>/g, " ");
+  const re = new RegExp(AIPICK_D1_BPRIME_PROMO_RE.source, "gi");
+  const hits = [];
+  for (const m of plain.matchAll(re)) {
+    const token = m[0].trim();
+    if (token && !hits.includes(token)) hits.push(token);
+  }
+  return hits;
+}
+
 // ── Brand aliases / topic query map ────────────────────────────────────────
 
 /** Latin brand → Korean marketplace spellings (so KO keyword matching works). */
@@ -913,7 +959,9 @@ async function collectProductsForLocale(locale, data, options) {
   const env = options.env ?? process.env;
   const status = affiliateKeyStatus(env);
   const providerOrder = locale === "ko" ? ["coupang", "aliexpress"] : ["aliexpress"];
-  const maxProducts = data?.modelPickBrand && data?.modelPickName ? 2 : 3;
+  // D1 B' upper bound: never inject more than 2 affiliate listings per edition
+  // (was 3 for non-model profiles, which produced a 3-link post on 2026-12-24).
+  const maxProducts = AIPICK_D1_BPRIME_MAX_AFFILIATE_LINKS;
   const { primary, fallback } = buildAffiliateQueries(data, locale);
   const collected = [];
   const seenUrls = new Set();
@@ -1217,11 +1265,19 @@ export async function refreshCoverFromAffiliateProduct(slug, options = {}) {
  */
 export function auditAffiliateMonetization(rootDir, slug, phase = "publish", options = {}) {
   const env = options.env ?? process.env;
+  const strictV2 = options.strictV2 === true;
   const errors = [];
   const warnings = [];
+  const advisories = [];
   const keyStatus = affiliateKeyStatus(env);
   const koDisclosureRe = /제휴 고지|(쿠팡\s*파트너스|알리익스프레스)[\s\S]{0,300}(수수료|제휴)/i;
   const enDisclosureRe = /affiliate disclosure|(coupang partners|aliexpress)[\s\S]{0,300}(commission|affiliate)/i;
+  // D1 B' findings: blocking error for contract targets (new drafts headed to
+  // publish / strictV2); non-blocking advisory for already-published legacy posts.
+  const pushBPrime = (target, message) => {
+    if (target) errors.push(message);
+    else advisories.push(`${message} (legacy advisory — D1 B')`);
+  };
 
   for (const locale of ["en", "ko"]) {
     const entry = readLocale(rootDir, slug, locale);
@@ -1229,6 +1285,16 @@ export function auditAffiliateMonetization(rootDir, slug, phase = "publish", opt
     const body = entry.content;
     const links = extractAffiliateLinks(body);
     const label = `${slug}/${locale}.md`;
+    const target = isAipickApprovalContractTarget(entry.data, strictV2);
+
+    // D1 B' — 과장·판촉 문구는 본문 전체에서 차단(계약 정규식 그대로).
+    const promoHits = findAipickPromoWordHits(body);
+    if (promoHits.length > 0) {
+      pushBPrime(
+        target,
+        `${label}: D1 B' promotional wording blocked — ${promoHits.map((h) => `'${h}'`).join(", ")}`,
+      );
+    }
 
     if (links.length === 0) {
       const message = `${label}: no Coupang Partners / AliExpress affiliate link`;
@@ -1241,10 +1307,28 @@ export function auditAffiliateMonetization(rootDir, slug, phase = "publish", opt
       continue;
     }
 
+    // D1 B' — 글당 제휴 링크 상한 2개.
+    if (links.length > AIPICK_D1_BPRIME_MAX_AFFILIATE_LINKS) {
+      pushBPrime(
+        target,
+        `${label}: ${links.length} affiliate links exceed the D1 B' cap of ${AIPICK_D1_BPRIME_MAX_AFFILIATE_LINKS} per article`,
+      );
+    }
+
     const top = body.slice(0, 3000);
     const disclosureRe = locale === "ko" ? koDisclosureRe : enDisclosureRe;
-    if (!disclosureRe.test(top)) {
+    const hasTopDisclosure = disclosureRe.test(top);
+    if (!hasTopDisclosure) {
       errors.push(`${label}: affiliate links present but a top affiliate disclosure is missing`);
+    } else {
+      // D1 B' — 대가성 고지는 첫 제휴 링크보다 위(상단)에 있어야 한다.
+      const firstLinkAt = body.search(AFFILIATE_LINK_HOST_RE);
+      if (firstLinkAt > 0 && !disclosureRe.test(body.slice(0, firstLinkAt))) {
+        pushBPrime(
+          target,
+          `${label}: affiliate disclosure must appear above the first affiliate link (D1 B')`,
+        );
+      }
     }
 
     const anchorRe = /<a\b[^>]*href=["'](https?:\/\/(?:link\.coupang\.com|partners\.coupang\.com|s\.click\.aliexpress\.com)\/[^"']+)["'][^>]*>/gi;
@@ -1268,5 +1352,5 @@ export function auditAffiliateMonetization(rootDir, slug, phase = "publish", opt
     }
   }
 
-  return { errors, warnings };
+  return { errors, warnings, advisories };
 }

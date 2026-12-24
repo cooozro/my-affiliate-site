@@ -55,6 +55,12 @@ You MUST follow the site's existing writing modules exactly. Output is consumed 
 - Every article must read like this desk: real models, real specs with units, dated listed prices, a stated evidence basis (public specs, listed prices, dated checks), a clear who-should-buy and who-should-skip call, a real limitation, and the cost line that changes the bill.
 - Stay on this beat (phones, tech devices, gadgets, home appliances). Do not drift to generic "AI tools", SaaS pricing tiers, or creator-tool roundups.
 
+## Publish gate hard limits (aipick approval contract — D1 B' + D2; enforced fail-closed by the integrity gate)
+- **H2 band (D2)**: each locale body must contain **5–9 \`##\` H2 sections in total** (the FAQ section counts as one). 4 or fewer, or 10 or more, is rejected at draft and at publish.
+- **Affiliate links (D1 B')**: at most **2 affiliate links per locale**. Never write Coupang Partners or AliExpress links yourself — the pipeline injects up to 2 official listings after writing.
+- **Top disclosure (D1 B')**: when affiliate links are present, the affiliate disclosure must sit above the first affiliate link. The pipeline prepends it before the first H2; do not move it below links.
+- **Blocked promotional wording (D1 B')**: the body must not contain any of these tokens (case-insensitive) — 지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon. Write verdict headings and CTA sentences neutrally without them (for example \`## Decision: buy or wait for a sale\`).
+
 ## Output contract
 - Return STRICT JSON only (no markdown fences, no commentary).
 - Article bodies are Markdown (not raw HTML). The site converts Markdown → high-quality semantic HTML.

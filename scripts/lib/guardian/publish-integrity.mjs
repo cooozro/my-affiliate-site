@@ -67,9 +67,35 @@ import {
   stripCoverDuplicatesFromBody,
 } from "../draft-image-integrity.mjs";
 import { auditImageSeoForPost } from "../image-seo-gate.mjs";
-import { auditAffiliateMonetization } from "../affiliate-products.mjs";
+import {
+  auditAffiliateMonetization,
+  isAipickApprovalContractTarget,
+} from "../affiliate-products.mjs";
 
 export const INTEGRITY_PHASES = ["draft", "publish"];
+
+// D2 approval band for aipick (mirrors selahim v2/purpose_contract.py
+// APPROVAL_H2_BY_SITE["aipick"] = {min: 5, max: 9}). Enforced for new drafts /
+// strictV2; legacy published posts only get a non-blocking advisory.
+export const AIPICK_D2_H2_MIN = 5;
+export const AIPICK_D2_H2_MAX = 9;
+
+export function evaluateAipickH2Band(h2Count) {
+  const count = Number(h2Count) || 0;
+  const min = AIPICK_D2_H2_MIN;
+  const max = AIPICK_D2_H2_MAX;
+  if (count < min || count > max) {
+    const where = count < min ? "below" : "above";
+    return {
+      ok: false,
+      count,
+      min,
+      max,
+      message: `H2 count ${count} ${where} the D2 band (${min}–${max})`,
+    };
+  }
+  return { ok: true, count, min, max, message: "" };
+}
 
 const INTERNAL_BLOG_LINK_RE = /]\(\/(en|ko)\/blog\/([a-z0-9][a-z0-9-]*)\)/gi;
 const PREVIEW_URL_RE = /(?:draft|preview|localhost|127\.0\.0\.1)/i;
@@ -358,7 +384,13 @@ function addWarning(bucket, message) {
   bucket.warnings.push({ severity: "warning", message });
 }
 
-function auditStructural(root, slug, locale, data, body, phase, bucket) {
+// Non-blocking legacy finding (D1 B' / D2 on already-published posts).
+function addAdvisory(bucket, message) {
+  if (!Array.isArray(bucket.advisories)) bucket.advisories = [];
+  bucket.advisories.push({ severity: "advisory", message });
+}
+
+function auditStructural(root, slug, locale, data, body, phase, bucket, strictV2 = false) {
   const label = `${slug}/${locale}.md`;
   const profile = resolveContentProfile(data);
 
@@ -380,6 +412,16 @@ function auditStructural(root, slug, locale, data, body, phase, bucket) {
   const minH2 = minH2ByProfile[profile] ?? 3;
   if (h2s.length < minH2) {
     addError(bucket, `${label}: need at least ${minH2} H2 sections (found ${h2s.length})`);
+  }
+
+  // D2 H2 band (5–9) — blocking for new/publish-target drafts; legacy published
+  // posts are reported as non-blocking advisories so the existing corpus CI
+  // does not collapse at once.
+  const h2Band = evaluateAipickH2Band(h2s.length);
+  if (!h2Band.ok) {
+    const message = `${label}: ${h2Band.message}`;
+    if (isAipickApprovalContractTarget(data, strictV2)) addError(bucket, message);
+    else addAdvisory(bucket, `${message} (legacy advisory — D2 band)`);
   }
 
   const relatedCount = countInternalBlogLinks(body, slug);
@@ -696,6 +738,7 @@ export function verifyPostIntegrity(root, slug, options = {}) {
   const state = options.state ?? null;
   const priorRepairs = options.repairs ?? [];
   const skipGeminiReview = options.skipGeminiReview === true;
+  const strictV2 = options.strictV2 === true;
 
   const enPeek = readLocaleFile(root, slug, "en");
   const koPeek = readLocaleFile(root, slug, "ko");
@@ -717,6 +760,7 @@ export function verifyPostIntegrity(root, slug, options = {}) {
       repairs: [...priorRepairs],
       exempt: false,
       neverPublish: true,
+      advisories: [],
     };
   }
 
@@ -729,10 +773,11 @@ export function verifyPostIntegrity(root, slug, options = {}) {
       warnings: [],
       repairs: [...priorRepairs],
       exempt: true,
+      advisories: [],
     };
   }
 
-  const bucket = { errors: [], warnings: [], repairs: [...priorRepairs] };
+  const bucket = { errors: [], warnings: [], advisories: [], repairs: [...priorRepairs] };
 
   const topicId =
     typeof peekData.topicId === "string" ? peekData.topicId.trim() : "";
@@ -761,7 +806,7 @@ export function verifyPostIntegrity(root, slug, options = {}) {
       });
       continue;
     }
-    auditStructural(root, slug, locale, file.data, file.content, phase, bucket);
+    auditStructural(root, slug, locale, file.data, file.content, phase, bucket, strictV2);
   }
 
   // Publish candidates (still draft) must have BOTH editions finished (no stub
@@ -796,12 +841,15 @@ export function verifyPostIntegrity(root, slug, options = {}) {
   // publish candidate must carry official Coupang Partners / AliExpress links
   // with a top disclosure and rel="sponsored". Draft phase only warns because
   // the pipeline injects partner listings after the writer finishes.
-  const affiliate = auditAffiliateMonetization(root, slug, phase);
+  const affiliate = auditAffiliateMonetization(root, slug, phase, { strictV2 });
   for (const message of affiliate.errors) {
     addError(bucket, message);
   }
   for (const message of affiliate.warnings) {
     addWarning(bucket, message);
+  }
+  for (const message of affiliate.advisories ?? []) {
+    addAdvisory(bucket, message);
   }
 
   const blockWarnings = phase === "publish";
@@ -818,6 +866,7 @@ export function runPublishIntegrityGate(root, slug, options = {}) {
   const applyRepair = options.applyRepair !== false;
   const state = options.state ?? null;
   const skipGeminiReview = options.skipGeminiReview === true;
+  const strictV2 = options.strictV2 === true;
 
   const repairs = applyRepair ? repairPost(root, slug) : [];
   const result = verifyPostIntegrity(root, slug, {
@@ -825,6 +874,7 @@ export function runPublishIntegrityGate(root, slug, options = {}) {
     state,
     repairs,
     skipGeminiReview,
+    strictV2,
   });
 
   if (!result.ok) {
@@ -839,6 +889,13 @@ export function runPublishIntegrityGate(root, slug, options = {}) {
     }
   } else {
     console.log(`✅ integrity gate passed (${phase}): ${slug}`);
+  }
+
+  if (result.advisories.length > 0) {
+    console.log(`ℹ legacy advisory (D1 B'/D2, non-blocking): ${slug}`);
+    for (const a of result.advisories) {
+      console.log(`  ADVISORY: ${a.message}`);
+    }
   }
 
   if (result.repairs.length > 0) {
@@ -860,6 +917,7 @@ export function formatIntegrityReport(result) {
   );
   for (const e of result.errors) lines.push(`  ERROR: ${e.message}`);
   for (const w of result.warnings) lines.push(`  WARN: ${w.message}`);
+  for (const a of result.advisories ?? []) lines.push(`  ADVISORY: ${a.message}`);
   for (const r of result.repairs) lines.push(`  FIX: ${r}`);
   return lines.join("\n");
 }

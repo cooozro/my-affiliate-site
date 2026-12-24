@@ -45,6 +45,9 @@ export {
 
 export {
   INTEGRITY_PHASES,
+  AIPICK_D2_H2_MIN,
+  AIPICK_D2_H2_MAX,
+  evaluateAipickH2Band,
   repairPostLocale,
   repairPost,
   verifyPostIntegrity,

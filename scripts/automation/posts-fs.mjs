@@ -280,7 +280,7 @@ export function allDraftsPublishBlocked(drafts = listDrafts(), state = loadState
 /**
  * Run publish integrity gate. Returns blocking issue messages (empty = pass).
  * @param {string} slug
- * @param {{ phase?: 'draft'|'publish', state?: object, applyRepair?: boolean }} [options]
+ * @param {{ phase?: 'draft'|'publish', state?: object, applyRepair?: boolean, strictV2?: boolean }} [options]
  */
 export function validatePostFiles(slug, options = {}) {
   const root = process.cwd();
@@ -294,6 +294,7 @@ export function validatePostFiles(slug, options = {}) {
     state,
     applyRepair,
     skipGeminiReview: options.skipGeminiReview === true,
+    strictV2: options.strictV2 === true,
   });
 
   return integrityIssuesFlat(result);
