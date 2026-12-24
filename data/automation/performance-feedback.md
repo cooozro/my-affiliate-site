@@ -5,4 +5,5 @@ PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026.
 - Weak coverage (zero 28d views — do not clone the same thin angle; only revisit with a clearly better comparison, fresher prices, deeper FAQ): space-heaters (1 post), refrigerators (1 post), power-banks (1 post), portable-projectors (1 post).
 - Low-performing posts (avoid repeating their angle/outline): "Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp" 28d 0 | "Budget Fitness Trackers: 7 Checks Before You Buy One" 28d 0 | "Travel-Ready Power Banks: Wh, PD Wattage, and Five Real Picks" 28d 0 | "Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide" 28d 0 | "Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?" 28d 0.
 - Priority language: English (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.
+- Search performance (GSC): not connected (GSC_SITE_URL 미설정) — GA4 only.
 - Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body.

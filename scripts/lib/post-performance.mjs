@@ -10,9 +10,26 @@
 import fs from "fs";
 import path from "path";
 import { inferPostTopic } from "./infer-post-topic.mjs";
+import { THRESHOLDS } from "./performance-learning.mjs";
 
 export const PERFORMANCE_SNAPSHOT_PATH = "data/automation/post-performance.json";
 export const PERFORMANCE_FEEDBACK_PATH = "data/automation/performance-feedback.md";
+export const PERFORMANCE_SCHEMA = "aipick.post-performance/2";
+
+export { buildPerformanceLearning } from "./performance-learning.mjs";
+
+const COHORT_ORDER = ["v1_legacy", "v2_phase2", "v2_new", "noindex_hold"];
+
+function numOrZero(value) {
+  const n = Number(value);
+  return Number.isFinite(n) ? n : 0;
+}
+
+function roundTo(value, digits) {
+  if (value == null || !Number.isFinite(Number(value))) return null;
+  const factor = 10 ** digits;
+  return Math.round(Number(value) * factor) / factor;
+}
 
 const NEVER_PUBLISH_SLUGS = new Set([
   "welcome",
@@ -65,7 +82,66 @@ function toPostDescriptor(post) {
     contentProfile: post.contentProfile ?? "unknown",
     manualOrigin: Boolean(post.manualOrigin),
     legacyDraft: Boolean(post.legacyDraft),
+    noindex: post.noindex === true,
   };
+}
+
+function summarizeCohortEntries(entries) {
+  let posts = 0;
+  let indexable = 0;
+  let views28d = 0;
+  let impressions28d = 0;
+  let clicks28d = 0;
+  let positionWeight = 0;
+  let positionSum = 0;
+  for (const entry of entries) {
+    posts += 1;
+    if (entry.indexable !== false) indexable += 1;
+    views28d += numOrZero(entry.views28d);
+    const imp = numOrZero(entry.impressions28d);
+    impressions28d += imp;
+    clicks28d += numOrZero(entry.clicks28d);
+    if (imp > 0 && entry.position28d != null && Number.isFinite(Number(entry.position28d))) {
+      positionWeight += imp;
+      positionSum += Number(entry.position28d) * imp;
+    }
+  }
+  return {
+    posts,
+    indexable,
+    views28d,
+    impressions28d,
+    clicks28d,
+    avgCtr: impressions28d > 0 ? roundTo(clicks28d / impressions28d, 4) : null,
+    avgPosition: positionWeight > 0 ? roundTo(positionSum / positionWeight, 1) : null,
+  };
+}
+
+function buildCohortSummary(postMetrics) {
+  const entries = Object.values(postMetrics);
+  const summary = {};
+  for (const cohort of COHORT_ORDER) {
+    const members = entries.filter((p) => p.cohort === cohort);
+    const base = summarizeCohortEntries(members);
+    if (cohort === "v2_phase2") {
+      const byBatch = {};
+      for (const member of members) {
+        const batch = member.batch ?? "unassigned";
+        (byBatch[batch] ??= []).push(member);
+      }
+      summary[cohort] = {
+        ...base,
+        byBatch: Object.fromEntries(
+          Object.keys(byBatch)
+            .sort()
+            .map((batch) => [batch, summarizeCohortEntries(byBatch[batch])]),
+        ),
+      };
+    } else {
+      summary[cohort] = base;
+    }
+  }
+  return summary;
 }
 
 /**
@@ -83,6 +159,53 @@ export function buildPostPerformanceSnapshot(input) {
   const now = input.now ?? new Date();
   const generatedAt = ga?.fetchedAt ?? now.toISOString();
   const connected = Boolean(ga?.connected);
+
+  const gscRaw = input.gsc ?? { connected: false, error: "GSC_SITE_URL 미설정" };
+  const gscConnected = Boolean(gscRaw?.connected);
+  const previous = input.previous && typeof input.previous === "object" ? input.previous : null;
+  const preserveGsc = !gscConnected && Boolean(previous?.gsc?.connected);
+  const cohortsBySlug = input.cohorts?.posts ?? {};
+  const gscBySlug = gscConnected ? gscRaw.bySlug ?? {} : {};
+  const gscPages = gscConnected ? gscRaw.pages ?? {} : {};
+  const previousPosts = previous?.posts ?? {};
+  const previousPages = Array.isArray(previous?.pages) ? previous.pages : [];
+
+  const gscForSlug = (slug) => {
+    if (gscConnected) return gscBySlug[slug] ?? null;
+    if (!preserveGsc) return null;
+    const p = previousPosts[slug];
+    if (!p) return null;
+    return {
+      impressions7d: p.impressions7d ?? 0,
+      clicks7d: p.clicks7d ?? 0,
+      ctr7d: p.ctr7d ?? null,
+      position7d: p.position7d ?? null,
+      impressions28d: p.impressions28d ?? 0,
+      clicks28d: p.clicks28d ?? 0,
+      ctr28d: p.ctr28d ?? null,
+      position28d: p.position28d ?? null,
+      topQueries: Array.isArray(p.topQueries) ? p.topQueries : [],
+    };
+  };
+
+  const cohortFor = (post) => {
+    const entry = cohortsBySlug[post.slug];
+    if (entry) {
+      return {
+        cohort: entry.cohort ?? "v1_legacy",
+        phase2Bucket: entry.phase2Bucket ?? null,
+        batch: entry.batch ?? null,
+        indexable: entry.indexable !== false,
+      };
+    }
+    const cohort = post.noindex ? "noindex_hold" : "v1_legacy";
+    return {
+      cohort,
+      phase2Bucket: null,
+      batch: null,
+      indexable: !post.draft && !post.noindex && cohort !== "noindex_hold",
+    };
+  };
 
   const bySlug = new Map();
   const ensure = (slug) => {
@@ -179,7 +302,33 @@ export function buildPostPerformanceSnapshot(input) {
 
   const postMetrics = {};
   for (const post of descriptors) {
-    postMetrics[post.slug] = metricFor(post.slug);
+    const baseMetric = metricFor(post.slug);
+    const cohortInfo = cohortFor(post);
+    const gsc = gscForSlug(post.slug);
+    const impressions7d = numOrZero(gsc?.impressions7d);
+    const clicks7d = numOrZero(gsc?.clicks7d);
+    const impressions28d = numOrZero(gsc?.impressions28d);
+    const clicks28d = numOrZero(gsc?.clicks28d);
+    postMetrics[post.slug] = {
+      ...baseMetric,
+      impressions7d,
+      clicks7d,
+      ctr7d: gsc?.ctr7d ?? (impressions7d > 0 ? roundTo(clicks7d / impressions7d, 4) : null),
+      position7d: gsc?.position7d ?? null,
+      impressions28d,
+      clicks28d,
+      ctr28d: gsc?.ctr28d ?? (impressions28d > 0 ? roundTo(clicks28d / impressions28d, 4) : null),
+      position28d: gsc?.position28d ?? null,
+      topQueries: Array.isArray(gsc?.topQueries) ? gsc.topQueries : [],
+      cohort: cohortInfo.cohort,
+      phase2Bucket: cohortInfo.phase2Bucket,
+      batch: cohortInfo.batch,
+      contentProfile: post.contentProfile,
+      topicId: post.topicId,
+      indexable: cohortInfo.indexable,
+      publishedAt: post.publishedAt ?? post.date ?? null,
+      ageDays: dayAge(post.publishedAt ?? post.date ?? null, now),
+    };
   }
 
   const publishedWithMetrics = published.map((post) => {
@@ -231,11 +380,16 @@ export function buildPostPerformanceSnapshot(input) {
       views7d: 0,
       views28d: 0,
       affiliateClicks28d: 0,
+      impressions28d: 0,
+      clicks28d: 0,
     };
     entry.posts += 1;
     entry.views7d += post.views7d;
     entry.views28d += post.views28d;
     entry.affiliateClicks28d += post.affiliateClicks28d;
+    const gm = postMetrics[post.slug] ?? {};
+    entry.impressions28d += numOrZero(gm.impressions28d);
+    entry.clicks28d += numOrZero(gm.clicks28d);
     topicMap.set(post.topicId, entry);
   }
   const topicPerformance = [...topicMap.values()]
@@ -243,6 +397,7 @@ export function buildPostPerformanceSnapshot(input) {
       ...t,
       avgViews7d: Math.round((t.views7d / Math.max(1, t.posts)) * 10) / 10,
       avgViews28d: Math.round((t.views28d / Math.max(1, t.posts)) * 10) / 10,
+      avgCtr: t.impressions28d > 0 ? roundTo(t.clicks28d / t.impressions28d, 4) : null,
     }))
     .sort(
       (a, b) =>
@@ -260,7 +415,80 @@ export function buildPostPerformanceSnapshot(input) {
     0,
   );
 
+  const gscTotals = gscConnected
+    ? gscRaw.totals ?? {}
+    : preserveGsc
+      ? {
+          impressions7d: previous.totals?.impressions7d,
+          impressions28d: previous.totals?.impressions28d,
+          clicks7d: previous.totals?.clicks7d,
+          clicks28d: previous.totals?.clicks28d,
+        }
+      : {};
+  const gscLocale = gscConnected
+    ? gscRaw.localeSplit ?? {}
+    : preserveGsc
+      ? {
+          enImpressions7d: previous.localeSplit?.enImpressions7d,
+          koImpressions7d: previous.localeSplit?.koImpressions7d,
+          enImpressions28d: previous.localeSplit?.enImpressions28d,
+          koImpressions28d: previous.localeSplit?.koImpressions28d,
+        }
+      : {};
+
+  const pages = [...pageMap.values()]
+    .map((page) => {
+      const g =
+        (gscConnected ? gscPages[page.path] : null) ??
+        (preserveGsc ? previousPages.find((p) => p.path === page.path) : null);
+      const impressions7d = numOrZero(g?.impressions7d);
+      const clicks7d = numOrZero(g?.clicks7d);
+      const impressions28d = numOrZero(g?.impressions28d);
+      const clicks28d = numOrZero(g?.clicks28d);
+      return {
+        ...page,
+        impressions7d,
+        clicks7d,
+        ctr7d: g?.ctr7d ?? (impressions7d > 0 ? roundTo(clicks7d / impressions7d, 4) : null),
+        position7d: g?.position7d ?? null,
+        impressions28d,
+        clicks28d,
+        ctr28d: g?.ctr28d ?? (impressions28d > 0 ? roundTo(clicks28d / impressions28d, 4) : null),
+        position28d: g?.position28d ?? null,
+      };
+    })
+    .sort((a, b) => b.views7d - a.views7d);
+
+  const gscBlock = {
+    connected: gscConnected,
+    propertyUri: gscRaw?.propertyUri ?? null,
+    fetchedAt: gscRaw?.fetchedAt ?? null,
+    lagDays: gscRaw?.lagDays ?? THRESHOLDS.GSC_LAG_DAYS,
+    windows: gscRaw?.windows ?? { week: "7d", month: "28d" },
+    error: gscRaw?.error ?? null,
+    ...(preserveGsc
+      ? { preservedFrom: previous.gsc?.fetchedAt ?? previous.generatedAt ?? null }
+      : {}),
+    ...(gscConnected ? { byQuery: Array.isArray(gscRaw.byQuery) ? gscRaw.byQuery : [] } : {}),
+  };
+
+  const indexing = input.indexing ?? {
+    connected: false,
+    inspectedAt: null,
+    error: gscConnected ? "URL Inspection 관찰자 미가동(PR-A2)" : "GSC_SITE_URL 미설정",
+    bySlug: {},
+  };
+
+  const baseTotals = ga?.totals ?? {
+    views7d: 0,
+    views28d: 0,
+    activeUsers7d: 0,
+    sessions7d: 0,
+    affiliateClicks7d: 0,
+    affiliateClicks28d: 0,
+  };
   const snapshot = {
+    schema: PERFORMANCE_SCHEMA,
     generatedAt,
     generatedAtKst: kstLabel(generatedAt),
     source: input.source ?? "ga4-live",
@@ -268,24 +496,35 @@ export function buildPostPerformanceSnapshot(input) {
     error: ga?.error ?? null,
     affiliateEventError: ga?.affiliateEventError ?? null,
     propertyIdMasked: ga?.propertyIdMasked ?? null,
+    gsc: gscBlock,
+    indexing,
     dateRanges: {
       week: "7daysAgo ~ today",
       month: "28daysAgo ~ today",
     },
-    totals: ga?.totals ?? {
-      views7d: 0,
-      views28d: 0,
-      activeUsers7d: 0,
-      sessions7d: 0,
-      affiliateClicks7d: 0,
-      affiliateClicks28d: 0,
+    totals: {
+      ...baseTotals,
+      impressions7d: numOrZero(gscTotals.impressions7d),
+      impressions28d: numOrZero(gscTotals.impressions28d),
+      clicks7d: numOrZero(gscTotals.clicks7d),
+      clicks28d: numOrZero(gscTotals.clicks28d),
+      engagementRate7d: baseTotals.engagementRate7d ?? null,
+      avgSessionSec7d: baseTotals.avgSessionSec7d ?? null,
     },
-    localeSplit: { enViews7d: enViews, koViews7d: koViews },
+    localeSplit: {
+      enViews7d: enViews,
+      koViews7d: koViews,
+      enImpressions7d: numOrZero(gscLocale.enImpressions7d),
+      koImpressions7d: numOrZero(gscLocale.koImpressions7d),
+      enImpressions28d: numOrZero(gscLocale.enImpressions28d),
+      koImpressions28d: numOrZero(gscLocale.koImpressions28d),
+    },
     posts: postMetrics,
-    pages: [...pageMap.values()].sort((a, b) => b.views7d - a.views7d),
+    pages,
     topPosts,
     lowPosts,
     topicPerformance,
+    cohorts: buildCohortSummary(postMetrics),
     feedback: null,
   };
   snapshot.feedback = buildPerformanceFeedbackObject(snapshot);
@@ -336,6 +575,77 @@ export function buildPerformanceFeedbackObject(snapshot) {
         ? "en"
         : "ko";
 
+  const gscPosts = Object.values(snapshot?.posts ?? {}).filter(
+    (p) => p && p.slug && p.indexable !== false && p.cohort !== "noindex_hold",
+  );
+  const gscConnected = Boolean(snapshot?.gsc?.connected);
+  const lowCtrHighImpression = gscConnected
+    ? gscPosts
+        .filter(
+          (p) =>
+            numOrZero(p.impressions28d) >= THRESHOLDS.MIN_IMPRESSIONS_IMPROVE &&
+            p.ctr28d != null &&
+            Number(p.ctr28d) < THRESHOLDS.LOW_CTR,
+        )
+        .sort(
+          (a, b) =>
+            numOrZero(b.impressions28d) - numOrZero(a.impressions28d) ||
+            a.slug.localeCompare(b.slug),
+        )
+        .slice(0, 8)
+        .map((p) => ({
+          slug: p.slug,
+          title: snapshot?.topPosts?.find((t) => t.slug === p.slug)?.title ?? p.slug,
+          impressions28d: numOrZero(p.impressions28d),
+          ctr28d: p.ctr28d,
+          position28d: p.position28d ?? null,
+        }))
+    : [];
+  const strikingDistance = gscConnected
+    ? gscPosts
+        .filter((p) => {
+          const pos = p.position28d == null ? null : Number(p.position28d);
+          return (
+            numOrZero(p.impressions28d) >= THRESHOLDS.MIN_IMPRESSIONS_IMPROVE &&
+            pos != null &&
+            pos >= THRESHOLDS.STRIKING_POSITION_MIN &&
+            pos <= THRESHOLDS.STRIKING_POSITION_MAX
+          );
+        })
+        .sort(
+          (a, b) =>
+            numOrZero(b.impressions28d) - numOrZero(a.impressions28d) ||
+            a.slug.localeCompare(b.slug),
+        )
+        .slice(0, 8)
+        .map((p) => ({
+          slug: p.slug,
+          title: snapshot?.topPosts?.find((t) => t.slug === p.slug)?.title ?? p.slug,
+          impressions28d: numOrZero(p.impressions28d),
+          position28d: p.position28d ?? null,
+        }))
+    : [];
+  const notIndexed = snapshot?.indexing?.connected
+    ? Object.entries(snapshot.indexing.bySlug ?? {})
+        .filter(([, v]) => v?.verdict === "NOT_INDEXED")
+        .map(([slug, v]) => ({ slug, coverageState: v.coverageState ?? null }))
+    : [];
+  const topQueries = [];
+  const seenQueries = new Set();
+  for (const q of snapshot?.gsc?.byQuery ?? []) {
+    if (!q?.query || seenQueries.has(q.query)) continue;
+    seenQueries.add(q.query);
+    topQueries.push(q.query);
+    if (topQueries.length >= 8) break;
+  }
+  const gscFeedback = {
+    connected: gscConnected,
+    topQueries,
+    lowCtrHighImpression,
+    strikingDistance,
+    notIndexed,
+  };
+
   const feedback = {
     hasTraffic,
     generatedAt: snapshot?.generatedAt ?? null,
@@ -369,6 +679,7 @@ export function buildPerformanceFeedbackObject(snapshot) {
     clickLeaders,
     bestLocale,
     localeSplit,
+    gsc: gscFeedback,
   };
   feedback.text = buildWriterPerformanceFeedback(snapshot, feedback);
   return feedback;
@@ -438,6 +749,62 @@ export function buildWriterPerformanceFeedback(snapshot, feedbackInput) {
       `- Priority language: ${feedback.bestLocale === "en" ? "English" : "Korean"} (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.`,
     );
   }
+
+  const gsc = feedback.gsc ?? { connected: false };
+  if (gsc.connected) {
+    const imp = numOrZero(snapshot.totals?.impressions28d);
+    const clicks = numOrZero(snapshot.totals?.clicks28d);
+    if (imp > 0) {
+      let posWeight = 0;
+      let posSum = 0;
+      for (const p of Object.values(snapshot.posts ?? {})) {
+        const pImp = numOrZero(p?.impressions28d);
+        if (pImp > 0 && p?.position28d != null && Number.isFinite(Number(p.position28d))) {
+          posWeight += pImp;
+          posSum += Number(p.position28d) * pImp;
+        }
+      }
+      const avgPos = posWeight > 0 ? roundTo(posSum / posWeight, 1) : null;
+      const ctrPct = ((clicks / imp) * 100).toFixed(1);
+      const queryPart = (gsc.topQueries ?? []).length
+        ? ` — top queries: ${gsc.topQueries.slice(0, 3).map((q) => `"${q}"`).join(", ")}`
+        : "";
+      lines.push(
+        `- Search performance (GSC 28d, final): impressions ${imp} / clicks ${clicks} / CTR ${ctrPct}% / avg position ${avgPos ?? "n/a"}${queryPart}.`,
+      );
+      if ((gsc.lowCtrHighImpression ?? []).length > 0) {
+        lines.push(
+          `- High impressions but low CTR (title/meta/lead candidates): ${gsc.lowCtrHighImpression
+            .map(
+              (p) =>
+                `"${p.title}" [${p.slug}] imp ${p.impressions28d} ctr ${(Number(p.ctr28d) * 100).toFixed(1)}% pos ${p.position28d ?? "n/a"}`,
+            )
+            .join(" | ")}.`,
+        );
+      }
+      if ((gsc.strikingDistance ?? []).length > 0) {
+        lines.push(
+          `- Striking distance (4–20, add H2 answer): ${gsc.strikingDistance
+            .map((p) => `"${p.title}" [${p.slug}] imp ${p.impressions28d} pos ${p.position28d ?? "n/a"}`)
+            .join(" | ")}.`,
+        );
+      }
+      if ((gsc.notIndexed ?? []).length > 0) {
+        lines.push(
+          `- Not indexed: ${gsc.notIndexed.map((p) => p.slug).join(", ")}.`,
+        );
+      }
+    } else {
+      lines.push(
+        "- Brand-new visibility: GSC connected, no impressions yet — keep building coverage, no topic bias applied.",
+      );
+    }
+  } else {
+    lines.push(
+      `- Search performance (GSC): not connected (${snapshot.gsc?.error ?? "GSC_SITE_URL 미설정"}) — GA4 only.`,
+    );
+  }
+
   lines.push(
     "- Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body.",
   );

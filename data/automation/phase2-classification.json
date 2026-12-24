@@ -1,0 +1,465 @@
+{
+  "schema": "aipick.phase2-classification/1",
+  "generatedAt": "2026-12-24T03:00:00.000Z",
+  "source": "aipick_phase2_batch_manifest_2026-12-24.json",
+  "summary": {
+    "total": 113,
+    "A": 7,
+    "B": 89,
+    "C": 17
+  },
+  "slugs": {
+    "2026-action-cameras-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-air-fryers-checklist": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-air-purifiers-guide": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-apartment-robot-vacuum-comparison": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-bedding-uv-mite-vacuum-cleaners-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-bidets-bio-bidet-bb-2000-review": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-bidets-checklist": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-bluetooth-speakers-sony-xg500-review": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-budget-fitness-trackers-checklist": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-budget-fitness-trackers-head-to-head": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-budget-laptops-students-cpu-ram-display-battery": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-budget-mechanical-keyboards-guide": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-budget-monitors-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-budget-monitors-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-budget-noise-cancelling-headphones-anc-codecs-explainer": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-budget-power-banks-guide": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-budget-smartphones-model-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-budget-smartphones-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-budget-smartphones-under-300": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-budget-tablets-reading-video-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-budget-wireless-earbuds-spec-comparison": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-budget-wireless-earbuds-top5": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-clothes-dryers-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-coffee-machine-types-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-coffee-machines-head-to-head": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-coffee-machines-model-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-compact-dishwasher-vs-portable-washer": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-compact-footprint-cross-category-head-to-head-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-compact-footprint-cross-category-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-cooling-mattress-pads-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-cordless-vacuums-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-countertop-ice-makers-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-dehumidifiers-guide": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-dehumidifiers-midea-mad50c1-review": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-dishwashers-explainer": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-electric-blankets-model-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-electric-fans-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-electric-toothbrush-water-flosser-gift-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-evaporative-coolers-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-family-3-5-home-essentials-buying-guide": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-family-3-5-home-essentials-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-family-3-5-summer-load-scenario-guide": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-fitness-trackers-model-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-flagship-smartphone-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-flagship-smartphones-galaxy-s26-ultra-iphone-17-pro-pixel-10-pro-head-to-head": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-flagship-smartphones-galaxy-z-fold-6-review": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-gaming-consoles-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-gaming-consoles-model-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-gaming-consoles-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-01"
+    },
+    "2026-gan-charger-65w-100w-guide": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-garment-steamers-handheld-irons-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-heatwave-blackout-home-readiness-checklist": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-humidifiers-model-deep-dive": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-induction-cooktops-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-laptops-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-massage-guns-year-end-gift-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-mechanical-keyboards-keychron-q1-pro-review": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-meta-solo-apartment-essentials-head-to-head": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-meta-under-300-cross-category-head-to-head": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-mini-projectors-home-cinema-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-monitor-light-bars-desk-lighting-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-noise-cancelling-headphones-head-to-head": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-portable-power-stations-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-portable-ssd-explainer": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-portable-ssd-samsung-t9-review": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-portable-vs-window-ac-head-to-head": {
+      "bucket": "A",
+      "batch": null
+    },
+    "2026-power-banks-anker-737-review": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "2026-refrigerators-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-rice-cookers-explainer": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-robot-vacuums-ecovacs-deebot-x8-review": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-robot-vacuums-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-small-room-air-purifiers-head-to-head": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-smart-home-cameras-explainer": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-solo-apartment-home-essentials-checklist-guide": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-solo-apartment-home-essentials-checklist-guide-20260723": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-solo-apartment-home-essentials-head-to-head-guide": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-solo-apartment-home-essentials-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "2026-space-heaters-ceramic-oil-ptc-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "2026-summer-ac-buying-checklist": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-summer-bluetooth-speakers-guide": {
+      "bucket": "A",
+      "batch": null
+    },
+    "2026-summer-budget-tablets-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-summer-heat-bundle-buying-guide": {
+      "bucket": "A",
+      "batch": null
+    },
+    "2026-summer-solo-heat-essentials-checklist": {
+      "bucket": "C",
+      "batch": null
+    },
+    "2026-television-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "2026-under-300-cross-category-buying-guide": {
+      "bucket": "A",
+      "batch": null
+    },
+    "2026-usb-c-hubs-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-usb-c-hubs-caldigit-ts4-review": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-washing-machines-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-washing-machines-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-water-purifiers-buying-guide": {
+      "bucket": "B",
+      "batch": "batch-05"
+    },
+    "2026-webcams-checklist": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-webcams-elgato-facecam-pro-review": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-webcams-remote-work-head-to-head": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "2026-window-ac-lg-lw1217ersm-review": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-window-ac-room-scenario-guide": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "2026-window-wall-ac-checklist": {
+      "bucket": "A",
+      "batch": null
+    },
+    "2026-winter-heating-mats-guide": {
+      "bucket": "A",
+      "batch": null
+    },
+    "2026-wireless-earbuds-head-to-head": {
+      "bucket": "B",
+      "batch": "batch-03"
+    },
+    "adsense-seo-checklist": {
+      "bucket": "C",
+      "batch": null
+    },
+    "aipick-editorial-review-tozo-nc9-pro-ldac": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "aipick-seo-precision-report": {
+      "bucket": "C",
+      "batch": null
+    },
+    "dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026": {
+      "bucket": "C",
+      "batch": null
+    },
+    "electric-blanket-safety-timers-wash-care-2026": {
+      "bucket": "B",
+      "batch": "batch-07"
+    },
+    "humidifier-types-explained-ultrasonic-evaporative-mold-prevention": {
+      "bucket": "B",
+      "batch": "batch-06"
+    },
+    "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300": {
+      "bucket": "B",
+      "batch": "batch-04"
+    },
+    "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026": {
+      "bucket": "B",
+      "batch": "batch-02"
+    },
+    "portable-ac-apartment-myth-bust-2026": {
+      "bucket": "C",
+      "batch": null
+    },
+    "power-bank-buying-checklist-capacity-speed-ports-safety-2026": {
+      "bucket": "C",
+      "batch": null
+    },
+    "power-bank-pre-purchase-checklist-capacity-wattage-ports-safety": {
+      "bucket": "C",
+      "batch": null
+    },
+    "tozo-s8-aura": {
+      "bucket": "B",
+      "batch": "batch-08"
+    },
+    "under-300-cross-category-best-value-2026": {
+      "bucket": "C",
+      "batch": null
+    },
+    "welcome": {
+      "bucket": "A",
+      "batch": null
+    }
+  }
+}
