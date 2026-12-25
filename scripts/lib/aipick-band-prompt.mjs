@@ -15,6 +15,9 @@ export const AIPICK_D2_H2_MAX = 9;
 export const AIPICK_D2_H2_TARGET = "7–8";
 export const AIPICK_D2_KO_CHARS = { min: 4500, max: 14000 };
 export const AIPICK_D2_EN_WORDS = { min: 1800, max: 4500 };
+/** Internal links to OTHER posts — unique target slugs per locale (gate: MAX_RELATED_GUIDE_LINKS). */
+export const AIPICK_D2_INTERNAL_LINKS_MIN = 3;
+export const AIPICK_D2_INTERNAL_LINKS_MAX = 5;
 
 export const AIPICK_D1_PROMO_WORDS =
   "지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon";
@@ -25,7 +28,9 @@ export const AIPICK_D2_BAND_LINE =
   `10 or more is REJECTED ("H2 count N above the D2 band (5–9)"), 4 or fewer is REJECTED too. ` +
   `Length: KO ${AIPICK_D2_KO_CHARS.min.toLocaleString("en-US")}–${AIPICK_D2_KO_CHARS.max.toLocaleString("en-US")} characters, EN ${AIPICK_D2_EN_WORDS.min.toLocaleString("en-US")}–${AIPICK_D2_EN_WORDS.max.toLocaleString("en-US")} words. ` +
   `No promotional wording (${AIPICK_D1_PROMO_WORDS}). ` +
-  `At most 2 affiliate links per locale — the pipeline injects them, never write them yourself.`;
+  `At most 2 affiliate links per locale — the pipeline injects them, never write them yourself. ` +
+  `Internal links to other posts: ${AIPICK_D2_INTERNAL_LINKS_MIN}–${AIPICK_D2_INTERNAL_LINKS_MAX} different published slugs per locale (unique slugs — the same link twice counts once); ` +
+  `${AIPICK_D2_INTERNAL_LINKS_MAX + 1} or more blocks publish ("internal links to other posts: ${AIPICK_D2_INTERNAL_LINKS_MAX + 1} (max ${AIPICK_D2_INTERNAL_LINKS_MAX})").`;
 
 /** Full H2 budget instruction with before/after counting steps. */
 export const AIPICK_D2_H2_BUDGET =
@@ -37,7 +42,8 @@ export const AIPICK_D2_H2_BUDGET =
   `- AFTER writing: count the lines starting with \`## \` in en.md and ko.md (frontmatter excluded): \`awk 'BEGIN{f=0} /^---$/{f++; next} f>=2 && /^## /{n++} END{print n}' content/posts/{slug}/en.md\`. If either is above ${AIPICK_D2_H2_MAX}, merge the weakest H2 sections into a sibling (demote the extra heading to \`###\`) and recount. If below ${AIPICK_D2_H2_MIN}, split the longest section with one new \`##\`. Recount both locales before running the integrity check.\n` +
   `- Length band: KO ${AIPICK_D2_KO_CHARS.min.toLocaleString("en-US")}–${AIPICK_D2_KO_CHARS.max.toLocaleString("en-US")} characters; EN ${AIPICK_D2_EN_WORDS.min.toLocaleString("en-US")}–${AIPICK_D2_EN_WORDS.max.toLocaleString("en-US")} words.\n` +
   `- Blocked promotional wording (case-insensitive): ${AIPICK_D1_PROMO_WORDS}. Write verdict headings and CTA sentences neutrally.\n` +
-  `- At most 2 affiliate links per locale. Never type Coupang Partners / AliExpress URLs yourself — the pipeline injects up to 2 official listings after writing.`;
+  `- At most 2 affiliate links per locale. Never type Coupang Partners / AliExpress URLs yourself — the pipeline injects up to 2 official listings after writing.\n` +
+  `- Internal links to OTHER posts: at least ${AIPICK_D2_INTERNAL_LINKS_MIN} and at most ${AIPICK_D2_INTERNAL_LINKS_MAX} different post slugs per locale (\`/en/blog/<slug>\` in en.md, \`/ko/blog/<slug>\` in ko.md). The gate counts unique target slugs, so repeating one guide does not add a new link. ${AIPICK_D2_INTERNAL_LINKS_MAX + 1} or more distinct slugs blocks publish with "internal links to other posts: N (max ${AIPICK_D2_INTERNAL_LINKS_MAX})" — keep the ${AIPICK_D2_INTERNAL_LINKS_MAX} most relevant guides linked and turn any extra one into plain text.`;
 
 /** Pre/post self-check checklist. */
 export const AIPICK_D2_CHECKLIST =
@@ -47,6 +53,7 @@ export const AIPICK_D2_CHECKLIST =
   `[ ] POST — KO length: ___ chars (${AIPICK_D2_KO_CHARS.min.toLocaleString("en-US")}–${AIPICK_D2_KO_CHARS.max.toLocaleString("en-US")})  EN length: ___ words (${AIPICK_D2_EN_WORDS.min.toLocaleString("en-US")}–${AIPICK_D2_EN_WORDS.max.toLocaleString("en-US")})\n` +
   `[ ] POST — No blocked promo wording (${AIPICK_D1_PROMO_WORDS})\n` +
   `[ ] POST — Affiliate links ≤ 2 per locale (pipeline-injected only)\n` +
+  `[ ] POST — Internal links to other posts: ___ different post slugs per locale (${AIPICK_D2_INTERNAL_LINKS_MIN}–${AIPICK_D2_INTERNAL_LINKS_MAX}; more than ${AIPICK_D2_INTERNAL_LINKS_MAX} blocks publish — count unique slugs, not link occurrences)\n` +
   `[ ] POST — \`node scripts/check-integrity.mjs {slug} --draft --repair\` passes with zero errors`;
 
 const D2_ISSUE_RE = /H2 count (\d+) (above|below) the D2 band \(5–9\)/;
