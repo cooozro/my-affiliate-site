@@ -300,10 +300,6 @@ publishedAt: '2026-12-24T00:56:15.312Z'
 
 ### 1. 유파 좌석식 선풍기 35cm(14인치) — 25,980원
 
-![유파 좌석식 선풍기 35cm(14인치) (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/3xtyxCUhsp3zlKOz35Ixq0FlSXaOXQwjnFIttH-4gQZ87Mf0qqgqKEecagJEzpFLtj12JIKqBvHsbG6ORxl9fsfa1Jekv25gqHc9dlyanv_26PIIXsRj42x6VfU42IcBdpmYjHAArQ1Gyg19UPNUcDU0xX6LrNRmKDamzELFgFGQ58yFZISoBBf73EOf1sCyLoHyO9wImQd9L3Lh1Kte6o43Cult2cyXuQz1qgLFKfNBNdhFbb89s9qfCz9eHA0mL5ywcEI82FiIzcmZ6-dH3Xa47sTcqlsd51RjY05v7wkt9LY7u_CVbbCmBXhsg7po5qdZGIUgpRrQvrgvKzLu8h0DSgaor7pbEz3dniTM4_twguo4ZfnsDDPkiw6l5c4S_aOkmM3PW-64kWGTBmXkxwtlMkoYONydoBaLJqSXBkgoRPeBstchiz3wPd7ruRQjBfuentGp6-8ZCfVBSUiX8UuXP8JR8Iiw_jvab3M38wDdNYAKauDXR-ogh5Ttr6Y0p0Bqk42114f4M9KnwJnVqAw=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8057359659&itemId=2740681609&vendorItemId=70730741202&traceid=V0-153-20455254bd4e3f1c&requestid=20261223234807692158352184&token=31850C%7CMIXED&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
 ### 2. 슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 — 126,800원
 
 ![슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/TNWCzTmQ1VxNqV3OTEe-cdpZYw5SnecZV9c1SSb86G1_82FweJCNbkuTwHDvIf9vwSDUUeFqWwdGhGSDSN2YtlGw9C2J4K5prFc9VHS3-Bt-d8gJ_14Zb7CmPV71O8Ups2qb98ewUbLKZoCXh6VhBK8ZZT4ltwSb5fymt1SBp0-wfN46kbIdn5qgqYCb_UVh3PuCYjjiAHJD0WGcwKMV0sSyTNjUQg0rZfzOp9VNz-UcwrlJTECtkxsHqlF-3hJ9drwEtoHj5cDyOvWAvdhvAo0G8a9r0Wzm0KPU6E6ZGk5zq06ArHeHpF8tsFWpMeAAiuhZfVh_qqrb765B6osLNFxtezemk8jmxTMdPxITgfMrNEy1RdOMAgr1yXLnRAhXDrJPYPnCDcEdAnZzBdB5Cm4aKldWAxrBzz92xQ2AWGaB3CC6HRs1qRM1Ukq8kLNacIkrEMjNXfNi9WllwAttkbQkAdihVuc1wv2EjjEm0M4dwVptqEOSOkMKgzQHCA4La5XBvHwuGSdkE_MIJ_vUQxZouADmAvw=)

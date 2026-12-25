@@ -281,10 +281,6 @@ These listings were returned by the AliExpress affiliate APIs on 24 December 202
 
 ### 2. For For Hisense Air Purifier Filter Compatible KJ400F FAD NAJ NAE KJ410F NA Replacement HEPA Core Dust Removal Clean Air Supply — $33.12
 
-![For For Hisense Air Purifier Filter Compatible KJ400F FAD NAJ NAE KJ410F NA Replacement HEPA Core Dust Removal Clean Air Supply — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sc830d7288f7647eb8442ac57ca5c3da6X.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FkAFs34UgY2yaahyGG7HCNkxB3XxbDjgv4qw7udLylpPMB1XOBZrGrUrVWnKuBngnV0nPWI6GQbDW8ODhDICxSxxGPf7g62Pbp0m3kFaLvvfZCGXTO5Wd1Uv67Qr9aXvjgcrZV9PviL62BC51bKrvZKHBbfuTF68fjypJJOy6t1OwxsM4rUPeFW5dmkuYB1CAQYuIHBgoAEXWlarsTCE33uwnTGDaJm5CbTSEAjsn7UrWbKrwsDugIhOZTLjNsFGvEtOYAGx8yB4R7WpRD0ku6aE1IDwbbPx98kxU3HUgWyxtfgVxqoOxzfvDrmEzOmZDvoiy8vKAd4dH6U6cWQbFf8X8ZvjV4jKu6r2axorjafcT06aquXBQe3s8zu2o3oMOYiE1PchwXUl9Ltcd2p3ndKpLlTWPHbwP5I4UJX4xp47YiIZthcFJ5AXrZMUi0tApanqEJrwHDi6BsD3y0cnbHYRNHbyVGBeS5tKVvvgqIcRy16RjhF2eIWWGgYFfr6ZVoe6xqUpmMwvPUvqk1dWJde50W3efKnbeD3JSspwRCyFbzwBWOp07uNRij0i1PhiBtriViXr3v6ihOIC8bddHWAMSs6qEQQakusi4mQuYiTZn89vpbGGX1D5el4KQYlBq6klFUqbWeG9Bbl9qi0ainlN6duT3xfsI3zpxARsKftx6SNmKPi1n4Pyd5RoilWaNBZuZjS2v1tuc" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
-
 ### 3. HTC Gaming Bluetooth Headphones With Microphone Real-Time Translation Earphones Low Latency HiFi Sound Wireless Earbuds NE94 — $26.10
 
 ![HTC Gaming Bluetooth Headphones With Microphone Real-Time Translation Earphones Low Latency HiFi Sound Wireless Earbuds NE94 — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sf1839ca4f3864f56a3278d62293c67a1I.jpg)
