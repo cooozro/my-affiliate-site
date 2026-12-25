@@ -42,7 +42,7 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 updatedAt: '2026-12-25T00:36:54.740Z'
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 20 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 If your winter laundry pile is **duvets, gym layers, and school uniforms** that will not dry on the balcony, the **Samsung Bespoke AI Grande WF80H21BDW** is the 2026 Korean-market **21 kg front-load (drum)** answer Samsung positions against LG’s Tromm tier: **Grade 1 efficiency**, **steam sanitising**, **auto detergent dispensing**, and **AI Custom Wash+** that learns cycle tweaks from your habits. It is **not** a top-loader—you trade mid-cycle door access for tumbling wash action, higher hot-water efficiency on paper, and a cabinet you can stack a dryer on.
 
@@ -163,6 +163,18 @@ Assume **4 washes/week**, **52 weeks**, using **filed annual cost** as a sanity 
 | **Illustrative total** | Filed energy + detergent only | **about 50,400 KRW** |
 
 Add the **about 1,020,400 KRW** hardware street price for a true first-year cheque. Prices from Korean listings checked **24 December 2026**.
+
+## Where to buy: Samsung Bespoke AI Grande WF80H21BDW
+
+The listing below was returned by the Coupang Partners affiliate API on 20 December 2026 — the Korean-market Coupang listing for the WF80H21BDW. Prices, stock and options change often — confirm the model code WF80H21BDW and colour at checkout.
+
+**Note for readers outside Korea:** This card is a Korean-market Coupang listing priced in Korean won (₩), a different market from US or EU retail pricing, and it may not ship internationally. Before buying, check the unit's voltage (220 V), plug type, and whether international shipping is available.
+
+### 1. Samsung Bespoke AI washer 21 kg, 71.1 mm dial, white, WF80H21BDW (삼성전자 다이얼 71.1mm Bespoke AI 세탁기 21kg 방문설치) — ₩1,020,400
+
+![Samsung Bespoke AI washer 21 kg with 71.1 mm dial, white, WF80H21BDW — official Coupang Partners listing image](https://ads-partners.coupang.com/image1/zgUB3w2FCKB2RFT3zkjdJn1Tdy0Y_YE0N6p6BvTFKu7N5F0Z47DIEnuH_1_ryYH98dZBuUBS_YgBlL-lBsLP_3a58y5iu9ktyH8ESa_eWqWTXXqMQqvlARYrKzqkuHHuilsTDXlXvMwcmsfObr0ed0xiVk4Aq41HjFHWIBdtfRaZq7Bzqvl5h9MTrzBWmplLHe6W2w-rK_rgZ4VAXn---Nty7Q0xg6R8wPirfXG4yzd_vatAWXcNFQDkQPqfmwKIkSZhYuvkJUOIosRR8PF4CV96xDPi_-Tb-s5xPD6k2aWJG51Giy-9GOFVVFcoV1roa4VI-hBjt0FyrUGSmIskdT1-XXwIL9Dr8wokDYlss6PS-JPKXbjtubjde_cX5aheVgoYLXbann2OjVO7W7jzXeLtiiS69eS4-CEUObdTy7uyLhye9_ed7VuSKU8GbX1CB4TtmANRuj6LG1V4Iv951t-B06qCq2-HLIsXp7rHkLOOYSdTWHaEgBxHcrIRHJVVj5M9tQGRJ73FXEFR9pEbBjCX)
+
+<p><a href="https://link.coupang.com/a/jCVQF8b62S" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on Coupang →</strong></a></p>
 
 ## FAQ
 
