@@ -214,6 +214,26 @@ const TOPIC_BLOCKED_TERMS_KO = {
     // closed, so that draft simply gets no listing this run instead of a wrong
     // accessory card.
   ],
+  // Live evidence (2026-12-24 KO draft of 2026-dishwashers-model-deep-dive, the
+  // Bosch 800 Series SHPM88Z75N — 24-inch built-in, 16 place settings): the two
+  // Coupang cards were "마이디어 자동문열림 … 식기세척기 6인용, 화이트,
+  // MDWMT0601W-AE-KR / -WINE-KR, 방문설치" — different brand, capacity and
+  // class. [몰리 판정] (issue #780, 2026-12-25 09:50:51 KST) removed them: the
+  // category fallback is only for same-size, same-class main units.
+  //
+  // Full-size words that must NEVER be blocked here: 빌트인, 12인용, 14인용,
+  // 16인용, 24인치. Digit-leading place settings ("6인용", "4인용", "2인용")
+  // are matched with a digit boundary in containsBlockedTerm so "16인용" /
+  // "14인용" / "12인용" never trip the small-size guard.
+  dishwashers: [
+    // small / compact place-setting classes
+    "1인용", "2인용", "3인용", "4인용", "5인용", "6인용",
+    "1 인용", "2 인용", "3 인용", "4 인용", "5 인용", "6 인용",
+    // countertop, no-install and mini classes (not a 24-inch built-in unit)
+    "미니", "카운터탑", "카운터 탑", "무설치", "소형", "탁상",
+    // other machine classes (commercial units)
+    "업소용", "영업용", "산업용",
+  ],
 };
 
 /**
@@ -557,6 +577,26 @@ function containsPhrase(haystackLower, phrase) {
     .map(escapeRegExp)
     .join("[^a-z0-9]+");
   return new RegExp(`(^|[^a-z0-9])${pattern}([^a-z0-9]|$)`).test(haystackLower);
+}
+
+/**
+ * Off-intent guard match. Korean terms that start with a digit ("6인용",
+ * "2인용") keep substring matching but must not match inside a larger number:
+ * "16인용" contains "6인용", "14인용" contains "4인용", "12인용" contains
+ * "2인용". A match preceded by another digit is skipped so full-size
+ * designations stay allowed.
+ */
+function containsBlockedTerm(haystackLower, phrase) {
+  const needle = String(phrase ?? "").trim().toLowerCase();
+  if (!/^\d/.test(needle) || !/[\uac00-\ud7a3]/.test(needle)) {
+    return containsPhrase(haystackLower, needle);
+  }
+  let idx = haystackLower.indexOf(needle);
+  while (idx >= 0) {
+    if (!/[0-9]/.test(haystackLower[idx - 1] ?? "")) return true;
+    idx = haystackLower.indexOf(needle, idx + 1);
+  }
+  return false;
 }
 
 export function tokenize(text) {
@@ -991,7 +1031,7 @@ export function selectRelevantProducts(products, query, options = {}) {
     const guardNorm = nameNorm.replace(/매트\s*(?=블랙|화이트|그레이|실버|핑크|베이지|그린|네이비|브라운|골드)/g, "");
     // Off-intent guard: accessories, spare parts and look-alike products are
     // dropped before any token matching, however strong the token overlap is.
-    if (blockedTerms.some((term) => containsPhrase(guardNorm, term))) return;
+    if (blockedTerms.some((term) => containsBlockedTerm(guardNorm, term))) return;
     // Appliance-identity guard: when the topic requires appliance words in the
     // title (refrigerators → refrigerator/fridge, washing-machines → a home
     // laundry word), listings that do not name the appliance are dropped even

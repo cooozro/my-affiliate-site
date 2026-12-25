@@ -1070,6 +1070,178 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   );
 }
 
+// ── 13c. KO dishwashers small-size guard (live 2026-12-24 KO draft, issue #780) ──
+{
+  // 2026-dishwashers-model-deep-dive/ko.md is the Bosch 800 Series SHPM88Z75N
+  // (24-inch built-in, 16 place settings). Its two Coupang cards were both
+  // "마이디어 자동문열림 … 식기세척기 6인용" — brand, capacity and class differ
+  // from the article subject, so [몰리 판정] (issue #780, 2026-12-25 09:50:51
+  // KST) removed them: the category fallback is for same-size, same-class main
+  // units only. The KO guard blocks small/6-place units and keeps full-size
+  // 12/14/16인용 built-in titles (digit boundary: 16인용 contains "6인용").
+  const KO_DISH_SMALL = [
+    { name: "마이디어 자동문열림 식기세척기 6인용, 화이트, MDWMT0601W-AE-KR, 방문설치" },
+    { name: "마이디어 자동문열림 UV 램프 식기세척기 6인용, 화이트, MDWMT0601W-WINE-KR, 방문설치" },
+    { name: "쿠쿠 미니 식기세척기 3인용 CDW-C3050W" },
+    { name: "카운터탑 식기세척기 5인용 무설치" },
+    { name: "소형 탁상 식기세척기 4인용" },
+  ];
+  const KO_DISH_FULL = [
+    { name: "보쉬 800 시리즈 빌트인 식기세척기 16인용 SHPM88Z75N" },
+    { name: "보쉬 빌트인 식기세척기 12인용" },
+    { name: "LG 디오스 빌트인 식기세척기 14인용" },
+    { name: "보쉬 24인치 빌트인 식기세척기 16 인용" },
+  ];
+  const koDishPicked = selectRelevantProducts([...KO_DISH_SMALL, ...KO_DISH_FULL], "식기세척기", {
+    blockedTerms: topicBlockedTerms("dishwashers"),
+  });
+  assert.deepEqual(
+    koDishPicked.map((p) => p.name),
+    KO_DISH_FULL.map((p) => p.name),
+    "KO dishwashers: 6/3/5/4인용 미니·카운터탑·무설치·소형·탁상 units are blocked; 12/14/16인용 24인치 built-in units stay",
+  );
+  // Precondition: without the guard every KO small listing would match 식기세척기.
+  assert.equal(
+    selectRelevantProducts(KO_DISH_SMALL, "식기세척기", { blockedTerms: [] }).length,
+    KO_DISH_SMALL.length,
+    "precondition: without the guard every KO small dishwasher listing would match",
+  );
+  for (const keep of ["빌트인", "12인용", "14인용", "16인용", "24인치"]) {
+    assert.ok(!topicBlockedTerms("dishwashers").includes(keep), `full-size word "${keep}" must never be blocked`);
+  }
+  // The EN guard rows are not affected by the KO additions (en.md keeps its two
+  // 24-inch built-in main units).
+  const dishEnNames = [
+    { name: "24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, Smart Touch, Energy Efficient, Ultra Quiet 42dB" },
+    { name: "24 Inch Built-in Dishwasher,Stainless Steel Tall Tub Dishwasher,Energy Efficient Quiet Household Dishwasher for Kitchen" },
+  ];
+  assert.equal(
+    selectRelevantProducts(dishEnNames, "built-in dishwasher", {
+      blockedTerms: topicBlockedTerms("dishwashers"),
+    }).length,
+    2,
+    "dishwashers EN main units stay allowed after the KO guard additions",
+  );
+}
+
+// ── 13d. KO dishwashers: small-unit-only Coupang results → untouched KO + safe defer ──
+{
+  // Replays the 2026-12-25 state after removing the two Midea 6인용 cards from
+  // 2026-dishwashers-model-deep-dive/ko.md: EN already carries its two links,
+  // KO is link-free, and Coupang answers only with the 6인용 listings while
+  // AliExpress returns nothing for KO. KO must stay untouched and the publish
+  // gate must refuse the KO edition (fail-closed defer).
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-dishwasher-ko-"));
+  const slug = "2026-dishwashers-model-deep-dive";
+  const dir = path.join(root, "content", "posts", slug);
+  fs.mkdirSync(dir, { recursive: true });
+  const en = [
+    "---",
+    "title: 'Bosch 800 Series SHPM88Z75N: 16 Place Settings, 42 dB(A), Water Use Per Cycle and Winter Night Dishes'",
+    "description: 'Bosch SHPM88Z75N built-in specs, 16 place settings, 42 dB, CrystalDry and water use — checked 24 December 2026.'",
+    "contentProfile: model-deep-dive",
+    "topicId: dishwashers",
+    "modelPickBrand: Bosch",
+    "modelPickName: 800 Series SHPM88Z75N",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often.",
+    "",
+    "## Where to buy: Bosch 800 Series SHPM88Z75N",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_en-dishwashers" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+    "",
+    "## FAQ",
+    "",
+    "### Is a disposer connection required?",
+    "",
+    "No.",
+    "",
+  ].join("\n");
+  const ko = [
+    "---",
+    "title: '보쉬 800 시리즈 SHPM88Z75N: 인원수, 42 dB(A), 사이클당 물 사용량과 겨울 밤 설거지'",
+    "description: '보쉬 SHPM88Z75N 빌트인 스펙·16인분·42 dB·크리스탈드라이·사이클당 물 사용·18인치와 비교—2026년 12월 24일 확인.'",
+    "contentProfile: model-deep-dive",
+    "topicId: dishwashers",
+    "modelPickBrand: Bosch",
+    "modelPickName: 800 Series SHPM88Z75N",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.",
+    "",
+    "## 2026년 말에도 SHPM88Z75N이 빌트인 업그레이드 축인 이유",
+    "",
+    "본문.",
+    "",
+    "## 자주 묻는 질문",
+    "",
+    "### SHPM88Z75N은 디스포저 연결이 필수인가요?",
+    "",
+    "아니요.",
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+  fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+  const coupangRow = (id, name, price) => ({
+    productId: id,
+    productName: name,
+    productPrice: price,
+    productUrl: `https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=${id}`,
+    productImage: `https://ads-partners.coupang.com/image1/junk-${id}.jpg`,
+    categoryName: "식기세척기",
+  });
+  const JUNK = [
+    coupangRow("1", "마이디어 자동문열림 식기세척기 6인용, 화이트, MDWMT0601W-AE-KR, 방문설치", 429000),
+    coupangRow("2", "마이디어 자동문열림 UV 램프 식기세척기 6인용, 화이트, MDWMT0601W-WINE-KR, 방문설치", 479000),
+  ];
+  const seenCoupangKeywords = [];
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    if (u.includes("api-gateway.coupang.com")) {
+      seenCoupangKeywords.push(new URL(u).searchParams.get("keyword"));
+      return jsonResponse({ rCode: "0", data: { productData: JUNK } });
+    }
+    if (u.includes("api-sg.aliexpress.com")) {
+      return jsonResponse({ resp_result: { resp_code: 405, resp_msg: "The result is empty" } });
+    }
+    return new Response("not found", { status: 404 });
+  };
+
+  const out = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl,
+    now: new Date("2026-12-25T01:30:10Z"),
+  });
+  assert.equal(out.locales.en.status, "already_present");
+  assert.equal(out.locales.ko.status, "no_relevant_products");
+  assert.equal(out.status, "already_present");
+  assert.ok(seenCoupangKeywords.includes("식기세척기"), "KO category fallback query must still be 식기세척기");
+  assert.ok(seenCoupangKeywords.includes("Bosch 800 Series SHPM88Z75N"), "KO model query must be tried first");
+
+  const koAfter = fs.readFileSync(path.join(dir, "ko.md"), "utf8");
+  assert.equal(countAffiliateLinks(koAfter), 0, "KO draft must stay link-free when only small units are returned");
+  assert.ok(!koAfter.includes("구매 정보"), "no 구매 정보 block may be written for small-unit listings");
+  assert.ok(!koAfter.includes("link.coupang.com"), "no Coupang 6인용 link may be re-injected");
+  assert.ok(koAfter.includes("해당 목록이 있는 경우"), "top disclosure keeps the when-present wording");
+  assert.ok(koAfter.includes("draft: true"));
+
+  const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+  assert.deepEqual(draftGate.errors, []);
+  assert.ok(draftGate.warnings.some((w) => /ko\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+
+  const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+  assert.equal(publishGate.errors.length, 1, "only the KO edition blocks at publish");
+  assert.match(publishGate.errors[0], /ko\.md: no Coupang Partners \/ AliExpress affiliate link/);
+  assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
+}
+
 // ── 14. air-fryers EN: no main unit returned → untouched EN + publish gate blocks ──
 {
   // Replays the 2026-12-25 state after removing the two accessory cards from
