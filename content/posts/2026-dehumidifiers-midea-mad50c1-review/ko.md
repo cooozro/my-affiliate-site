@@ -33,7 +33,7 @@ publishedAt: '2026-08-20T07:48:44.525Z'
 liveData: false
 automationBuffer: true
 ---
-> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제습 용량, 적용 면적, 물통, 전원 조건, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 제습 용량, 적용 면적, 물통, 전원 조건, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## Midea MAD50C1ZWS 제습기 점검: 미국 50파인트 모델을 한국 20L 제습기와 견줘보면
 
@@ -108,8 +108,6 @@ Midea MAD50C1ZWS는 미국 시장에서 팔리는 **50파인트(약 23.7L) 제�
 
 ### 3. 롯데알미늄 제습기 20L — 183,200원
 
-![롯데알미늄 제습기 20L (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/uTCqvwu0vrZJQqgouQ6FkF26eTdGSt-HvX6TXL_0Hu_vKet1cbyZXUsunW7qUN40RujTtyHRTPNqdqsH6UUiFdMSguCji5OgxJM25XQaS9fosM3icZNaTG2_DB20N28YRZz4QdJaI8AYkVoRXtk-R2imvlcGLWzvl94j48NQ7NV596cJJsbYILC90jcdjDUV8ZLJ5bu5-c8s33M3gT3DOwqnHzYLs4pXmLvhUYUGmpf1L7qaQFBQZIHizB27DkgCWQqGat_m1yRQZhxycOOdA-_0vmBHpaJKoGbmtKcFpCwUWy5BxlktBR9C_xlpdwSv4qlcYnQQb2HyYyGtEalZ8QD5PMa6s4ZFFK_N9Ip5Ik6FT86GieHpAjcoDBKSr2LTJ1wKFGr76F4sDPgbMTh9Xc9DoOEpoo9ZCerAqwKQTmQQ5QolAtUkDsoQCZNIbcRkrDpfq8khPhpqOBzz3WO4aX8Xn5tW_3tVop-k__PTlSr-XUIaL8zuYpB3NUXxMHRW_N4Y-3wvtqLd-JtioJMSzsVA)
-
 판매 제목에 **롯데알미늄, 제습기, 20L**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 183,200원이고 로켓배송 표시가 있습니다.
 
 **장점:** 20L 제습기 중 가장 낮은 가격(183,200원)으로, 대용량 제습을 최소 비용으로 시작할 수 있습니다.
@@ -117,8 +115,6 @@ Midea MAD50C1ZWS는 미국 시장에서 팔리는 **50파인트(약 23.7L) 제�
 **한계:** 저가 모델이라 소음·소비전력·인버터 여부·물통 용량을 판매 페이지에서 꼼꼼히 확인해야 합니다.
 
 **추천 시나리오:** 예산을 20만 원 아래로 묶으면서 20L 대용량 제습을 원하는 경우.
-
-<p><a href="https://link.coupang.com/a/jDzaoIF6zJ" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 롯데알미늄 20L 제습기 현재 가격 보기 →</strong></a></p>
 
 ### 4. 캐리어 가정용 제습기 20L 1등급 CDHC-200AOLLOXH — 326,320원
 
@@ -132,8 +128,6 @@ Midea MAD50C1ZWS는 미국 시장에서 팔리는 **50파인트(약 23.7L) 제�
 
 ### 5. 한경희 20L 제습기 대용량 HE-D720W — 220,700원
 
-![한경희 20L 제습기 대용량 HE-D720W (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/52XzVkCwzQUZbxfO5_QPoHXiQHeijCKapcjdVloNxlxda71x7ymdw3gL8j5Dph8a9jiCcK93WwB1DBuAmDppbLc-weF-MdX9hb_WOrt5gmlVvyG0r5V7CtgeJVC8Pcu0eDoNoPJu8xWWR_OYYhCNgqklTRSWYJ1gd3UJXQryHlBZrNnYV8jro0S2OfRoxNUC-Ne_k3b8QLUx0x_Kcau_0H5vQ5wCas7LwcKruXoJX8dLgppZJpLGRIxJjmbAhKjW0NWeUeunzzDrlLhfm2WCDinctCe14BqJEEqnnXOokNfRwJ2g1s0IA9XR8KeZ7yTAaw25aoBuG1SlPLV_lcS_hOjZJd704lyHRgHEab4UVuDo0zypr-U5iqxc6QLcOJV6yihCX-cr1wQpkTQ2DZdHMCoaVm9YtJ7HyO2_gsjT0Pvx94rVKQq3uIxoIiH-4pdQAlhZV-4jAZvMWiEtC5Ayylasi78_cv-ZE2JG6JEmQfDBwr2X3lWMhv2eAU0tXDwPiaSGDTJsPHxnkYIEYfnyiHkGgsTO5t70oD4Dh9U0BSID3rwmUw==)
-
 판매 제목에 **한경희, 20L 제습기, 대용량, HE-D720W**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 220,700원이고 로켓배송 표시가 있습니다.
 
 **장점:** 220,700원에 20L 대용량 제습기를 로켓배송으로 구매할 수 있어 가격과 용량의 균형이 좋습니다.
@@ -141,8 +135,6 @@ Midea MAD50C1ZWS는 미국 시장에서 팔리는 **50파인트(약 23.7L) 제�
 **한계:** 소음·소비전력·물통 용량·자동습도조절 기능은 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 20만 원대에서 20L 대용량 제습기를 국내 브랜드로 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDzaoSNOX6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 한경희 20L 제습기 HE-D720W 현재 가격 보기 →</strong></a></p>
 
 ## 알리익스프레스에서 고르는 휴대용·미니 제습기 4종 (2026년 12월 20일 조회)
 

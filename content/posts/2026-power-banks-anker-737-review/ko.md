@@ -111,11 +111,7 @@ Anker 737 파워뱅크(PowerCore 24K, 모델 A1289)는 2022년 말에 나온 140
 
 #### Anker 랩탑 파워뱅크 25,000mAh 165W (A1695) — 99,900원
 
-![앤커 랩탑 파워뱅크 25000mAh 165W 보조배터리 A1695 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/PmXSnAs3ZlIBVERLPu6jR4dTD0I0JfToo0kFyS5hALb9zprM414DmjSnjVOnF1HuRidYBks7mJ883KZNnFnyYk_A-e9Ot6_WIRFqaF8cWKeeoWpnk24G-lVm2Ai7bSszJrN5MSHb3Koc__7vZ0pCbJnqcd-hZCOHKjByLqQuSfbPD9XzRbYB2B7IxmGwCQNf5xpncGkgQAHK5pc5HUCpxv0qezO07PvLoDrQsF5uLjb_ipa9ZvyBg7ehzd1KkN6FcGemEOayhXrKWu2Xvguz1EdZm-CK6C30JttW5TZWTLjCIyovzN2JKEJj-R9d07UhZs8IFyqZ05pJNvfSoMUZBxebTWTtLDjP0blOwUEjwnTi3BOl9WHarQZVh_A3PLAyle4V_qfClEl-9TViG6jwWJjE4bjqPD79FopT0sJHmISMCHoY_p7YnTR2QBgpQvE1Ny-7Jn47Y9plEpFUIraZusHpq7z1GOAsKcrGyBbyHl6y9BKKB7LC9RiMocEDAakRWVrFfm3JtO9zAJAvfw9xv793agswhBA=)
-
 25,000mAh(90Wh), 최대 100W USB-C 출력(두 USB-C 합산 165W), USB-A 33W, USB-C 3개와 USB-A 1개, 595g, 156.97 × 53.85 × 49.02mm. 케이블 일체형(수납식)이라 케이블을 따로 챙길 필요가 없고, 스마트 디스플레이와 24개월 보증이 붙습니다. 2026년 12월 20일 쿠팡에서 99,900원(로켓배송)으로, 737의 절반도 안 되는 가격에 용량은 더 큽니다. 다만 USB-C 포트당 최대 출력은 100W라서 16인치 맥북 프로의 140W 고속 충전에는 못 미칩니다.
-
-<p><a href="https://link.coupang.com/a/jCSy0iSxae" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 Anker 랩탑 파워뱅크 25K 165W 현재 가격 보기 →</strong></a></p>
 
 #### Anker Prime Power Bank 26,250mAh 300W (A110A) — 219,900원
 

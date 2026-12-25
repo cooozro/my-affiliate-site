@@ -43,7 +43,7 @@ imageSearchKeywords:
   - waterproof portable speaker close-up
 automationBuffer: true
 ---
-> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 출력·배터리·방수·무게·가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 출력·배터리·방수·무게·가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까
 
@@ -100,8 +100,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 ### 1. JBL CHARGE6 블루투스 스피커 (AI 사운드부스트, 24시간 재생, 보조배터리, IP68) — 199,000원
 
-![JBL CHARGE6 블루투스 스피커 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/9g2E9RNUc24Xlp5J9rCqN-af07wHFNb4k5ykCT41HaKn057waRBcl2iKOcDdBsR4FbCdlGfHPvYzYtPbznI6F88TT-mPA2Ru7LvAPNsyc6mki1ocLGBwYkb2TNxKS3YILQZYmRfxOQV17_IKXAteHVmvWeVhVdiU5ptN6f5t9tc3Jz2D8qt4-sjrcbqMTAoVh9MVi6aBw5xViEhxpR3WnSGdZtFvCIGUoDEfzYNBlLV7LaDBlIKQgCnqnqHSFlbG1Xls-VY-M9CFFv5bkuLWwaPxkTsRk37Xu989RnnyXXJqMW4NjZEGuy7wNv5IVknQkqOpBfS69YVhZWQFM51ZMgHjGnRWvVKAyPeqh6etxnhVP6Y2e35YBzoiUxN2uCIGa1Co2YyZ6kD_jtm5918SRr5SdOuL0XI_kB-I98sSJi9n61Ieo4S8qzcx_KP-aq0x_PQZtw5oWeBID04Qt7MWoBr2CYU46s51lr0uelf2Asplta_zpQeLmBcVZ3IjrEw5p8KD59H2OZQ9Dx_kb_xCBMbStadGQwtTmmqnC5-_9G2vBg==)
-
 판매 제목에 **JBL CHARGE6, 블루투스 스피커, AI 사운드부스트, 24시간 재생, 보조배터리 기능, Auracast, IP68 방수방진, 핸드스트랩, 야외·캠핑**이라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 199,000원입니다.
 
 **장점:** 24시간 재생·보조배터리·IP68 방수방진·Auracast를 표기한 JBL 최신 라인업으로, 쿠팡에서 바로 구매할 수 있습니다.
@@ -109,8 +107,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 **한계:** 3.5mm·마이크·기타 입력 같은 XG500의 확장성은 없고, 실제 출력·무게는 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 국내 정식으로 바로 살 수 있는 야외용 스피커를 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDzarAJKNw" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 JBL CHARGE6 현재 가격 보기 →</strong></a></p>
 
 ### 2. 소니 무선 스피커 SRS-XE300 (IP67, 24시간) — 175,890원
 
@@ -168,8 +164,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 
 ### 2. Ortizan 블루투스 스피커 40W (30시간, IP7, Bluetooth 5.3) — $140.56
 
-![Ortizan 40W 블루투스 스피커 (알리익스프레스 공식 이미지)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
-
 판매 제목에 **Ortizan Bluetooth Speakers, 40W Enhanced Bass, Portable Outdoor Wireless Speaker, 30Hrs, IP7 Waterproof, Shower Speaker, Bluetooth 5.3**이라고 적힌 리스팅입니다. 표시 정가 $162.85에서 13% 할인된 $140.56으로 조회됐고, 최근 주문 수 4,647건, 평점 96.8%입니다.
 
 **장점:** 40W·30시간·IP7 방수·Bluetooth 5.3을 표기한 4,647건 주문 모델로, XG500과 비슷한 30시간 배터리 표기를 더 낮은 가격에 제공합니다.
@@ -177,8 +171,6 @@ Sony SRS-XG500은 소니가 2021년에 내놓은 대형 포터블 파티 스피�
 **한계:** 마이크·기타 입력·LDAC·2-way 4유닛 구성은 확인되지 않으며, 해외 AS·인증을 확인해야 합니다.
 
 **추천 시나리오:** 30시간 배터리와 40W 출력을 14만 원대(달러 기준)로 찾는 경우.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3TU3pK9" target="_blank" rel="sponsored nofollow noopener"><strong>알리익스프레스에서 Ortizan 40W 스피커 현재 가격 보기 →</strong></a></p>
 
 ### 3. Tribit PocketGo 포터블 스피커 (IP68, Bluetooth 6.0, 앱 EQ) — $121.45
 

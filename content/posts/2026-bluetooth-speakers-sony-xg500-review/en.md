@@ -47,7 +47,7 @@ imageSearchKeywords:
   - waterproof portable speaker close-up
 automationBuffer: true
 ---
-> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on output, battery, water resistance, weight and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases where an affiliate link is present. Products were chosen on output, battery, water resistance, weight and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?
 
@@ -104,8 +104,6 @@ This article sets out the XG500's **Sony published specs** and current availabil
 
 ### 1. JBL CHARGE6 Bluetooth speaker (AI Sound Boost, 24-hour play, power bank, IP68) — ₩199,000
 
-![JBL CHARGE6 Bluetooth speaker (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/9g2E9RNUc24Xlp5J9rCqN-af07wHFNb4k5ykCT41HaKn057waRBcl2iKOcDdBsR4FbCdlGfHPvYzYtPbznI6F88TT-mPA2Ru7LvAPNsyc6mki1ocLGBwYkb2TNxKS3YILQZYmRfxOQV17_IKXAteHVmvWeVhVdiU5ptN6f5t9tc3Jz2D8qt4-sjrcbqMTAoVh9MVi6aBw5xViEhxpR3WnSGdZtFvCIGUoDEfzYNBlLV7LaDBlIKQgCnqnqHSFlbG1Xls-VY-M9CFFv5bkuLWwaPxkTsRk37Xu989RnnyXXJqMW4NjZEGuy7wNv5IVknQkqOpBfS69YVhZWQFM51ZMgHjGnRWvVKAyPeqh6etxnhVP6Y2e35YBzoiUxN2uCIGa1Co2YyZ6kD_jtm5918SRr5SdOuL0XI_kB-I98sSJi9n61Ieo4S8qzcx_KP-aq0x_PQZtw5oWeBID04Qt7MWoBr2CYU46s51lr0uelf2Asplta_zpQeLmBcVZ3IjrEw5p8KD59H2OZQ9Dx_kb_xCBMbStadGQwtTmmqnC5-_9G2vBg==)
-
 The listing reads **JBL CHARGE6, Bluetooth speaker, AI Sound Boost, 24-hour play, power-bank function, Auracast, IP68 water and dust resistance, hand strap, outdoor and camping**. The price checked on 20 December 2026 is ₩199,000.
 
 **Strengths:** JBL's current line with 24-hour play, power-bank function, IP68 and Auracast, available on Coupang now.
@@ -113,8 +111,6 @@ The listing reads **JBL CHARGE6, Bluetooth speaker, AI Sound Boost, 24-hour play
 **Limits:** it lacks the XG500's 3.5mm, microphone and guitar inputs; check output and weight on the listing.
 
 **Best scenario:** an outdoor speaker you can buy in Korea immediately.
-
-<p><a href="https://link.coupang.com/a/jDzarAJKNw" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the JBL CHARGE6 on Coupang →</strong></a></p>
 
 ### 2. Sony wireless speaker SRS-XE300 (IP67, 24 hours) — ₩175,890
 
@@ -172,8 +168,6 @@ The listing reads **Ortizan X8 Pro Waterproof Bluetooth Speaker, Portable Powerf
 
 ### 2. Ortizan Bluetooth speaker 40W (30 hours, IP7, Bluetooth 5.3) — $140.56
 
-![Ortizan 40W Bluetooth speaker (AliExpress official image)](https://ae-pic-a1.aliexpress-media.com/kf/S6632c3536c984a60b28fe11cd349b438E.jpg)
-
 The listing reads **Ortizan Bluetooth Speakers, 40W Enhanced Bass, Portable Outdoor Wireless Speaker, 30Hrs, IP7 Waterproof, Shower Speaker, Bluetooth 5.3**. It was 13% off the $162.85 list at $140.56, with 4,647 recent orders and a 96.8% rating.
 
 **Strengths:** 40W, 30 hours, IP7 and Bluetooth 5.3 with 4,647 orders — a 30-hour claim at a lower price than the XG500.
@@ -181,8 +175,6 @@ The listing reads **Ortizan Bluetooth Speakers, 40W Enhanced Bass, Portable Outd
 **Limits:** mic/guitar inputs, LDAC and a 2-way four-driver layout are not listed; check overseas support and certification.
 
 **Best scenario:** looking for 30-hour battery and 40W output in the $140 range.
-
-<p><a href="https://s.click.aliexpress.com/e/_c3TU3pK9" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Ortizan 40W speaker on AliExpress →</strong></a></p>
 
 ### 3. Tribit PocketGo portable speaker (IP68, Bluetooth 6.0, app EQ) — $121.45
 

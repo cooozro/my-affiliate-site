@@ -100,8 +100,6 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 
 ### 2. 삼성전자 공식인증 포터블 외장 SSD T7 Shield — 415,000원
 
-![삼성전자 T7 Shield 포터블 외장 SSD (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/mMfA1lZI10yvbXTkmBOSKUpgU4auvfYO2vIYpK0FIZG6zGA-rl4X0ES17EvmCq-jq3VOiRExgU8dO9veJvW2FA81mu2BVl7-HdGqbv_6-_pnOo_8yzHwO1fzvBzf6Hm6RBf_zgci7Rqby0txt-QZ1dAQIR5NvA3zWySGOR763_BOVOwJ1gGViFb4jHA8EfoEMYBpt16IX5KB95AsAGhLtV8a2aSQH696aPYGR_KSp16YsiewbVdnaXTM8jV7XGx4BFkKzddWrRAgyLfU0NFzqBK8FJl3HxzYgzHiIIiyn9YANcgbF4wY6ALIGrrKk8k-rIqh2rsrF1d6tYzkDMpd0Bvtfz_v8elb_9dwIBK924Lp__eCeqUDHSYjJKPkJ3wp9onlmeD-5jYEV2Xjd062rgpIzp0qgPmDdCz_VhaVETyxNbaPlj8OhqHyrQ6Pxsez2D5KsHKmPxhfY5XrrzUPYKSiKipY2O311LorM9KnPfDXN2-bNapRwJwVY4Xek2ZcB4832JUxlUYdSrSzsf0Ln3wK1UMFFPO7xfWbsSkjRutYdw==)
-
 판매 제목에 **삼성전자, 공식인증, 포터블 외장 SSD, T7 Shield**라고 적힌 모델입니다. 2026년 12월 20일 조회 가격은 415,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** IP65 방수·방진과 낙하 보호를 표기한 삼성 T7 Shield로, 야외·이동이 많은 환경에 맞습니다.
@@ -109,8 +107,6 @@ coverImageAltKo: 삼성 T9 포터블 SSD 공식 프레스킷 제품컷
 **한계:** 최대 속도는 T7 Shield 체급(약 1,050MB/s, USB 3.2 Gen 2 10Gbps)이라 T9의 2,000MB/s보다 낮고, 415,000원으로 1TB 기준 T9보다 비쌉니다.
 
 **추천 시나리오:** 속도보다 방수·방진·내구성을 우선하는 야외 촬영·출장용.
-
-<p><a href="https://link.coupang.com/a/jDzatc2KS4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 삼성 T7 Shield 현재 가격 보기 →</strong></a></p>
 
 ### 3. 샌디스크 익스트림 포터블 외장 SSD E61 — 302,480원
 

@@ -143,8 +143,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 
 ### 5. 아트뮤 USB4 썬더볼트4 독 C타입 멀티허브, U4D110 — 257,000원
 
-![아트뮤 U4D110 썬더볼트4 독 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/_DegcjExgzbCmjLl_BR0ni02-s004l0vrZDNePTrLx_5xkuM-DwztXLLvr9sYFpQji00vKJQmNgPqeU-4tK_UfazczEmmHM1C0_c8e_z6_zGTzXSrjxYy_mOUmnDSa_nYxWjTaU0GOkzmjNvoCpuiw1zc9_aqddILpZzywy-5iAgT19sDk4i8BEdf1m2C4B7NEGep7bk11p1eTfxdHUntptUyPC0s6bMud9vqqs-KRUR0sci7wyTapYL0pjiqYg2wYfJ-kyq0wvHxVmpfj5BzGukq9XjAaDOSPT4hgruZc4WR_W6spuGdHRy6zQc4VdzX8Bl5LNnKhiqfAuEaHzjysY-WQmrUTTIeTOUQMZxI4HQm9NBuPwMTEEwHqD-C_mzNRbaPRjzY21gG5AXb_xwR8rkqkutA-nShlwSjsOLggls1Dv-oZI_phGkd-SD5jKE-hJU7JLP9Y_70C1kdX7dG-jE0KpO_k4uP-SdH5D286eEHyit8EOh2_x7Kt55ogojeIiG36mAaEQ1l8Lu7jH7_JgD-CGH)
-
 판매 제목에 **아트뮤 USB4 썬더볼트4 독 C타입 멀티허브 도킹스테이션, U4D110**이라고 적힌 모델입니다. 조회 가격은 257,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** USB4와 썬더볼트4 호환 멀티허브를 25만 원대에 살 수 있습니다. TS4 대비 가격 장벽이 낮습니다.
@@ -152,8 +150,6 @@ TS4의 핵심은 **호스트와 연결되는 썬더볼트 케이블 하나로 4K
 **한계:** 포트 수·충전 전력·이더넷 속도 등 상세 스펙은 판매 페이지에서 TS4와 비교해야 합니다.
 
 **추천 시나리오:** TS4의 18개 포트가 과하다고 느끼고 가격을 낮추려는 경우.
-
-<p><a href="https://link.coupang.com/a/jDBbS8gNJA" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 아트뮤 U4D110 현재 가격 보기 →</strong></a></p>
 
 ## 알리익스프레스에서 조회한 도킹스테이션·허브 4종 (2026년 12월 20일 조회)
 

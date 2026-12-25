@@ -115,11 +115,7 @@ Prices below were read through the AliExpress Affiliate API on 20 December 2026.
 
 #### Baseus 100W Power Bank 20,000mAh with built-in cables — $89.99
 
-![Baseus 100W Power Bank 20000mAh with dual built-in USB-C cables — official AliExpress listing image from BASEUS Official Store](https://ae-pic-a1.aliexpress-media.com/kf/S8e5f5e52a94d485c9493593dd10f1d95j.jpg)
-
 **Baseus 100W Power Bank 20000mAh Fast Charging Built-In Type-C Cable Portable Battery Charger for iPhone Samsung Xiaomi MacBook** — BASEUS Official Store · $89.99 (list $149.98, −40%) · 97.2% buyer rating · 1,426 orders · checked 20 December 2026. The listing images show dual built-in USB-C cables, USB-C and USB-A ports, a 100W/20,000mAh marking and a display. It is the stronger buyer track record in this group, sold directly by Baseus's official store, but its built-in-cable body is a different shape from the 737 and we did not verify its weight or watt-hour rating from the listing.
-
-<p><a href="https://s.click.aliexpress.com/e/_c4VcqNov" target="_blank" rel="sponsored nofollow noopener"><strong>Check the Baseus 100W 20,000mAh Power Bank on AliExpress →</strong></a></p>
 
 #### UGREEN 145W Power Bank 20,000mAh with built-in cable — $67.19
 

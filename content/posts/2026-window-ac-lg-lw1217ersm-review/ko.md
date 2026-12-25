@@ -33,7 +33,7 @@ coverImageAltKo: LG전자 휘센 오브제컬렉션 엣지 창호형 에어컨 �
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA=
 ---
-> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 적용 면적, 설치 조건, 소음, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·평점·주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 적용 면적, 설치 조건, 소음, 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·평점·주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## LG LW1217ERSM, 12,000 BTU의 실체부터
 
@@ -118,27 +118,19 @@ LG전자 16.5㎡(4.9평형) 휘센 오브제컬렉션 엣지 창호형 에어컨
 
 ### 3. 위닉스 19.1㎡ 인버터 창문형 에어컨 2세대 — 679,000원
 
-![위닉스 19.1㎡ 인버터 창문형 에어컨 2세대 사선형 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/mdJIRV5B1pqIuZwJmW1Dsh7zNx0u7zVTYDk0AypwdE5NChGGDCXZMIYGMcZSBZiuosjIKaYgNEg90TCMkBXTFzqbfgQO34W5lWlJqsArz_6xNF2GH2glre340lMn3XmktSoIO3yje5p8mU-5u6Ui1bbaLSH6LIsT-yB977IPyG-87LJ9RQXniz6HUHdLVCNirqBJ9GcvemBAu-tr-TMuIAmDB4y_Fl5xwEhCgOBvl2LC9J6X5xGkB1HOJiv9tbYU2yavBJZl2UwALjuDTDnGS3FTLK2VBDK4f3OcK9gW17nspOoFk87tfvwcH2F6xX-MpY3VA7HLHJpbkBkfKv7bAsAJQjR8mjHCwbq0DDV-S1WDfKsulrbRo88YXOLqFJhWe1-RLyQBaJ1FmLBeUOascq6SXRBFmjQdII3g1xjMuVrTPxGk8WQJI-oSczO9DtyPObjDiUlNua0tC3WLJP-onisqJ4oMSvc6oRc_TF8pYEOm1CQQl4sPpGO_5csTfpwiAYzmWAPPXxOY4p1nJrVPNDXPXGw=)
-
 위닉스 19.1㎡(5.8평형) 인버터 창문형 에어컨 2세대 사선형 바닐라화이트입니다. 가격은 679,000원이고 방문설치가 표기되어 있습니다. 인버터 방식과 5.8평형 면적을 갖춘 국내 브랜드 창문형으로, LW1217ERSM과 가장 비슷한 '창문에 끼우는 일체형 창문형' 포지션입니다.
 
 **강점:** 19.1㎡·인버터 창문형, 국내 브랜드 방문설치.
 
 **한계:** 67만 원대 가격, 사선형 디자인과 창틀 호환을 확인해야 합니다.
 
-<p><a href="https://link.coupang.com/a/jDrhcOvPVI" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 위닉스 창문형 에어컨 2세대 현재 가격 보기 →</strong></a></p>
-
 ### 4. 캐리어 JAWB-006 창문형 에어컨 6평 (1등급 인버터, 자가설치) — 535,790원
-
-![캐리어 JAWB-006 창문형 에어컨 6평 1등급 인버터 자가설치 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/ilP1NuaRTvN8cROSirb5ZXRWKtpyw8kjME4sio1dV2V71D9xVLl1XVzypSxAxTuTXRJfKA1pvu8HoA0zcCTj_fFEwD4VZeqqJxFYscpvREN3jnWpuQ9dm5gyYgwqzlvNKp9bGXh5wPKepuYRz2bJAhpS0VtJiMA7CqO_iPXDFXvFdZSluHprQi-Wt41NAT6rkkuAV-mWQh9QU8QtB7bBY2KJtnlgl65kO1hM4m2Pfd66O8AJaSJzOzArIDOO6aJ_K6Qrvi8oxGyHw3HCGBJHoljNvhNDn8od9D6kFNJU6rSyoXYB9w8g1eJEX8NSPDiZIHbOb2g2ksye4Us-vnYBkwsvnlcw79qvvcnY7GE8u-U9liUy6LY-xjlXlHCNCH4vlSjKE4MWrV2-6WUzWFT3o5Oi2_CpqNSQtZVDETngb2HHgTlE2IedqkbX-g5YT6TPFnt1726squc2z08O8QGHwyUmCFGEnx03RtCmb0_qSS24WiRW3ItV_oLqdtsijdb_q0uhTVg5tf2zs_TU1QGwZLhghYMgtPeHuIsiyvJ2ULUaHcOQnXfsB9RFbqxra3-E6OLcveYT8pUL_l0=)
 
 캐리어 26년 신형 창문형 에어컨 1등급 인버터 6평(18.7㎡) JAWB-006입니다. 가격은 535,790원으로 국내 네 제품 중 가장 저렴하며, 자가설치 모델입니다. 판매 제목에 85–140 창틀 폭 표기가 있으니 내 창문과 비교해야 합니다.
 
 **강점:** 53만 원대 가격, 1등급 인버터, 6평(18.7㎡) 면적.
 
 **한계:** 자가설치 난이도와 창틀 폭 확인이 필요합니다.
-
-<p><a href="https://link.coupang.com/a/jDrhedLh2i" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 캐리어 JAWB-006 현재 가격 보기 →</strong></a></p>
 
 ## 알리익스프레스에서 고르는 창문 틈새 밀폐 스트립 4종 (2026년 12월 20일 조회)
 

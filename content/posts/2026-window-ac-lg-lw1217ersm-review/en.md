@@ -35,7 +35,7 @@ automationBuffer: true
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/mXRD3tBBhMDbhSBemX_tVlCxur1maXYgbdUhHL1_NBikiySzYGnEhvQXoCyB9j0vyiwlQAcvyuMsZpibnJOtEkXvTutn7ttvHy1UHvlAHfAXTQp02L_s14mRrXkORF5a57VPQaMlvZEhUlLLDmgJcgBQJQWQaPLeR3Ctp7X1oUtaIFLvT6zmuSzSI3E7woTIQH42uhOpy599xBf9c5Lg3QCjpL7RRGvDqNBl1QfLQb9XqCzMj2YZ0JLYSqFAF0xVdbBDMK7pFi8HBfxp37xCPlCpFX677NR85TrjpldNagtUTcJTrY5thlXkDV6JAWKYoCQwhKwWauEIOWa2bhDkveRo2Cv-nFiWk915ZiURBydoBLugwYfoZoQfP3aFk9wFE0p-PUiiykkTlrFqH6GX1IStuxy5tGq1Hmd6KSj15vNOxta90lohpxe76EPDUxQpW08NWxC0gJEWEgNK4C5jGkJVJbhQNGcOj7XiaGO8Azh23IppyhLv6SHVF3kBVyvoSqe9D4aRRG9V65wAqGooQ5ExlYA=
 ---
-> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products and comparison criteria are based on coverage, installation conditions, noise, and price — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases where an affiliate link is present. Products and comparison criteria are based on coverage, installation conditions, noise, and price — not on commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts, ratings, and order counts were checked the same day through the affiliate API in US dollars. Prices change often.
 
 ## LG LW1217ERSM: what 12,000 BTU really means
 
@@ -120,27 +120,19 @@ A Samsung 19.2 m² (5.8 pyeong) BESPOKE WindFree WindowFit air conditioner, mode
 
 ### 3. Winix 19.1 m² inverter window AC 2nd generation — ₩679,000
 
-![Winix 19.1 m² inverter window air conditioner 2nd generation slanted body (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/mdJIRV5B1pqIuZwJmW1Dsh7zNx0u7zVTYDk0AypwdE5NChGGDCXZMIYGMcZSBZiuosjIKaYgNEg90TCMkBXTFzqbfgQO34W5lWlJqsArz_6xNF2GH2glre340lMn3XmktSoIO3yje5p8mU-5u6Ui1bbaLSH6LIsT-yB977IPyG-87LJ9RQXniz6HUHdLVCNirqBJ9GcvemBAu-tr-TMuIAmDB4y_Fl5xwEhCgOBvl2LC9J6X5xGkB1HOJiv9tbYU2yavBJZl2UwALjuDTDnGS3FTLK2VBDK4f3OcK9gW17nspOoFk87tfvwcH2F6xX-MpY3VA7HLHJpbkBkfKv7bAsAJQjR8mjHCwbq0DDV-S1WDfKsulrbRo88YXOLqFJhWe1-RLyQBaJ1FmLBeUOascq6SXRBFmjQdII3g1xjMuVrTPxGk8WQJI-oSczO9DtyPObjDiUlNua0tC3WLJP-onisqJ4oMSvc6oRc_TF8pYEOm1CQQl4sPpGO_5csTfpwiAYzmWAPPXxOY4p1nJrVPNDXPXGw=)
-
 A Winix 19.1 m² (5.8 pyeong) inverter window air conditioner, 2nd generation slanted body in vanilla white. At ₩679,000 with delivery installation listed. With inverter operation and 5.8-pyeong coverage from a Korean brand, it is the closest domestic counterpart to the LW1217ERSM's "unit fitted into the window" position.
 
 **Strengths:** 19.1 m² inverter window unit, Korean brand delivery installation.
 
 **Limits:** In the ₩670,000s; check the slanted design and window-frame compatibility.
 
-<p><a href="https://link.coupang.com/a/jDrhcOvPVI" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Winix window AC 2nd generation on Coupang →</strong></a></p>
-
 ### 4. Carrier JAWB-006 window AC, 6 pyeong (inverter grade 1, self-install) — ₩535,790
-
-![Carrier JAWB-006 6-pyeong inverter grade 1 self-install window air conditioner (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/ilP1NuaRTvN8cROSirb5ZXRWKtpyw8kjME4sio1dV2V71D9xVLl1XVzypSxAxTuTXRJfKA1pvu8HoA0zcCTj_fFEwD4VZeqqJxFYscpvREN3jnWpuQ9dm5gyYgwqzlvNKp9bGXh5wPKepuYRz2bJAhpS0VtJiMA7CqO_iPXDFXvFdZSluHprQi-Wt41NAT6rkkuAV-mWQh9QU8QtB7bBY2KJtnlgl65kO1hM4m2Pfd66O8AJaSJzOzArIDOO6aJ_K6Qrvi8oxGyHw3HCGBJHoljNvhNDn8od9D6kFNJU6rSyoXYB9w8g1eJEX8NSPDiZIHbOb2g2ksye4Us-vnYBkwsvnlcw79qvvcnY7GE8u-U9liUy6LY-xjlXlHCNCH4vlSjKE4MWrV2-6WUzWFT3o5Oi2_CpqNSQtZVDETngb2HHgTlE2IedqkbX-g5YT6TPFnt1726squc2z08O8QGHwyUmCFGEnx03RtCmb0_qSS24WiRW3ItV_oLqdtsijdb_q0uhTVg5tf2zs_TU1QGwZLhghYMgtPeHuIsiyvJ2ULUaHcOQnXfsB9RFbqxra3-E6OLcveYT8pUL_l0=)
 
 The Carrier 2026 new window air conditioner, inverter grade 1, 6 pyeong (18.7 m²), model JAWB-006. At ₩535,790 it is the cheapest of the four domestic picks and is self-install. Its title mentions an 85–140 window-frame width range, so compare that with your window.
 
 **Strengths:** Mid-₩500,000 price, grade 1 inverter, 6-pyeong coverage.
 
 **Limits:** Self-install difficulty and frame-width checks are required.
-
-<p><a href="https://link.coupang.com/a/jDrhedLh2i" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price for the Carrier JAWB-006 on Coupang →</strong></a></p>
 
 ## Four window-gap sealing strips on AliExpress (20 December 2026)
 

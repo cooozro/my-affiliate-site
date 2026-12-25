@@ -32,7 +32,7 @@ coverImageAltKo: 아메리칸스탠다드 아쿠아 IPX7 방수 비데 공식 �
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/MCN7YVyRUANZ8gZzMOlVGR7ds1VbLydqQ9DEyNNgTfM5pAY3xgEHlT10kUJXsaVF-W4hNG4CPkaylozKHr263GwvtwAJh5iZ5zfFYUszTaZ_SdJXfzmTaygvWozHH75xh7nu25gJdAFLme58zy6HK7FZ6-1VbnnAZynfW_bpiaLF0obbX-BoEuMUMGmHXjRdlfkTR9MdoedHxeikQ0mR5mqZCuLOiEBZRKLZ3kloCVnWWdlTcdY3RBg_VnYOHSPYfcnDyiPc2Io7e-x2YhGhyJsCGEsYb8LHvXktALtusgAc5Bpkc5iEfddeFXdtTQB5N0MGd5sdI5U_E2ELy49g37c9a4uvmw9xhCeHk3H1y9BULxBAnTfiCVbLaskmKGRvdA5N8uWqKbcaaEIIM-K4RQ-nb2IR4Wa_M3EtogB5sgRlDSNuY9eGjdRLbrmG7LVsNC3jrkHn_mN8-rJEcghNRPMjrABnpcI7XhuNG8HTXnTXrleIbCFN-SL6sc6SLlxcpuBTiSGhLcDby267PSeRZr_RD434yL05
 ---
-> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 방수 등급, 온열 변좌, 건조, 설치 조건과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 방수 등급, 온열 변좌, 건조, 설치 조건과 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·할인율·최근 주문 수는 같은 날 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
 
 ## 바이오 비데 BB-2000 블리스 리뷰: 수압, 건조, 그리고 설치 적합성
 
@@ -84,8 +84,6 @@ BB-2000 블리스의 핵심은 **진동 노즐, 조절 가능한 수압, 온풍 
 
 ### 1. 아메리칸스탠다드 아쿠아 비데 IPX7, 아쿠아2(C8336) — 309,000원
 
-![아메리칸스탠다드 아쿠아 비데 IPX7 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/MCN7YVyRUANZ8gZzMOlVGR7ds1VbLydqQ9DEyNNgTfM5pAY3xgEHlT10kUJXsaVF-W4hNG4CPkaylozKHr263GwvtwAJh5iZ5zfFYUszTaZ_SdJXfzmTaygvWozHH75xh7nu25gJdAFLme58zy6HK7FZ6-1VbnnAZynfW_bpiaLF0obbX-BoEuMUMGmHXjRdlfkTR9MdoedHxeikQ0mR5mqZCuLOiEBZRKLZ3kloCVnWWdlTcdY3RBg_VnYOHSPYfcnDyiPc2Io7e-x2YhGhyJsCGEsYb8LHvXktALtusgAc5Bpkc5iEfddeFXdtTQB5N0MGd5sdI5U_E2ELy49g37c9a4uvmw9xhCeHk3H1y9BULxBAnTfiCVbLaskmKGRvdA5N8uWqKbcaaEIIM-K4RQ-nb2IR4Wa_M3EtogB5sgRlDSNuY9eGjdRLbrmG7LVsNC3jrkHn_mN8-rJEcghNRPMjrABnpcI7XhuNG8HTXnTXrleIbCFN-SL6sc6SLlxcpuBTiSGhLcDby267PSeRZr_RD434yL05)
-
 판매 제목에 **아메리칸스탠다드 아쿠아 비데, IPX7 완전 방수, 필터없는 직수형, 아쿠아2(C8336), 고객직접설치**라고 적힌 모델입니다. 조회 가격은 309,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** IPX7 완전 방수와 필터 없는 직수형을 표기한 국내 브랜드 비데입니다. 고객 직접설치 제품으로 안내돼 있습니다.
@@ -93,8 +91,6 @@ BB-2000 블리스의 핵심은 **진동 노즐, 조절 가능한 수압, 온풍 
 **한계:** 판매 제목에 온풍 건조·리모컨 등 세부 기능이 모두 적혀 있지는 않아 판매 페이지 확인이 필요합니다. 이 글의 쿠팡 후보 중 가격이 가장 높습니다.
 
 **추천 시나리오:** 국내 브랜드의 방수·직수형 비데를 선호하고, 설치를 직접 할 수 있는 경우.
-
-<p><a href="https://link.coupang.com/a/jDA9NqdlZY" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 아메리칸스탠다드 아쿠아2 현재 가격 보기 →</strong></a></p>
 
 ### 2. 블루밍 올터치 리모컨 방수비데, IPX-RX700A — 229,000원
 
@@ -108,8 +104,6 @@ BB-2000 블리스의 핵심은 **진동 노즐, 조절 가능한 수압, 온풍 
 
 ### 3. 대림바스 신형 IPX7 방수 비데, DDS-S160A — 189,000원
 
-![대림바스 DDS-S160A IPX7 방수 비데 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/Na9dhhEnccQgaex_NcCqiW_Y5Y2kyVAWHwbEffONTcrxoGKQrwP5fLid2yexmAGPwp9JRXa_-i48QGbB6QNJ5Fs4AhUtIdstP3hD_Wlblg9CfXun6GQraDBlycWNl7saFiWcq1hoYNSHR2JFrR5_hg7vPUbu4JikWFFK8jL_DoaPT_CojdHfU_4P-GLUJxinz76HFDBzK5dHCL0R_rSzF6pY4Fzn9TZOM4OvWdihRPv1DYV9FpoV86oDrkWKmed_3e4C-d3OocqxZwms9pmwqsJ6z1QOxku3WPs8AjnojtLbhBAp7rVJpT2nYzMZdHrPvRWJnSoKVkSVTWG3PEE0ofFtIUCZm9AH2kjHDS3dTR9i8U03YP9CoveFEQ5pJvkiS_FydA978PRjQ54J733pbupjskk_imZbTa1Ln7wRhw0NYZj1sM0XghfCLuEszuqhspbHdRzhzzkIegcKcGcJ_VHhX-uf6mmG-LYNytoBagvqgOS-qCTxu_mhBXWI_m9j2dPmALLIs8YYrPGTT-ggGyf30czLPlVo)
-
 판매 제목에 **대림바스 신형 IPX7 방수 비데, 풀터치, LED조명, 올인원, 쾌변유도, 집중버블세정, 마사지, DDS-S160A, 고객직접설치**라고 적힌 모델입니다. 조회 가격은 189,000원이고 로켓배송 표시가 있습니다.
 
 **장점:** IPX7 방수, 풀터치, LED 조명, 집중버블세정과 마사지 기능을 표기한 모델입니다. 19만 원 이하로 살 수 있습니다.
@@ -117,8 +111,6 @@ BB-2000 블리스의 핵심은 **진동 노즐, 조절 가능한 수압, 온풍 
 **한계:** 리모컨 포함 여부와 온풍 건조 표기는 판매 페이지에서 확인해야 합니다.
 
 **추천 시나리오:** 20만 원 이하에서 방수·세정 기능이 풍부한 국내 비데를 찾는 경우.
-
-<p><a href="https://link.coupang.com/a/jDA9NACFwq" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 대림바스 DDS-S160A 현재 가격 보기 →</strong></a></p>
 
 ### 4. 타다시 프리미엄 스마트 방수비데, MARIVO-1 프리미엄형 — 280,000원
 

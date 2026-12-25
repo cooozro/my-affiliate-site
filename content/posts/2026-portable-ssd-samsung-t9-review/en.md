@@ -102,8 +102,6 @@ The listing reads **Samsung, Portable SSD T9, genuine, black, MU-PG1T0B/WW, offi
 
 ### 2. Samsung official-certified Portable SSD T7 Shield — ₩415,000
 
-![Samsung T7 Shield Portable SSD (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/mMfA1lZI10yvbXTkmBOSKUpgU4auvfYO2vIYpK0FIZG6zGA-rl4X0ES17EvmCq-jq3VOiRExgU8dO9veJvW2FA81mu2BVl7-HdGqbv_6-_pnOo_8yzHwO1fzvBzf6Hm6RBf_zgci7Rqby0txt-QZ1dAQIR5NvA3zWySGOR763_BOVOwJ1gGViFb4jHA8EfoEMYBpt16IX5KB95AsAGhLtV8a2aSQH696aPYGR_KSp16YsiewbVdnaXTM8jV7XGx4BFkKzddWrRAgyLfU0NFzqBK8FJl3HxzYgzHiIIiyn9YANcgbF4wY6ALIGrrKk8k-rIqh2rsrF1d6tYzkDMpd0Bvtfz_v8elb_9dwIBK924Lp__eCeqUDHSYjJKPkJ3wp9onlmeD-5jYEV2Xjd062rgpIzp0qgPmDdCz_VhaVETyxNbaPlj8OhqHyrQ6Pxsez2D5KsHKmPxhfY5XrrzUPYKSiKipY2O311LorM9KnPfDXN2-bNapRwJwVY4Xek2ZcB4832JUxlUYdSrSzsf0Ln3wK1UMFFPO7xfWbsSkjRutYdw==)
-
 The listing reads **Samsung, official certified, Portable SSD, T7 Shield**. The price checked on 20 December 2026 is ₩415,000 with Rocket Delivery.
 
 **Strengths:** a Samsung T7 Shield listing IP65 water and dust resistance plus drop protection for outdoor and travel use.
@@ -111,8 +109,6 @@ The listing reads **Samsung, official certified, Portable SSD, T7 Shield**. The 
 **Limits:** its class tops out around 1,050 MB/s (USB 3.2 Gen 2 10Gbps), below the T9's 2,000 MB/s, and at ₩415,000 it is pricier than the T9 1TB.
 
 **Best scenario:** outdoor shoots or business trips where waterproofing and durability beat speed.
-
-<p><a href="https://link.coupang.com/a/jDzatc2KS4" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Samsung T7 Shield on Coupang →</strong></a></p>
 
 ### 3. SanDisk Extreme Portable SSD E61 — ₩302,480
 
