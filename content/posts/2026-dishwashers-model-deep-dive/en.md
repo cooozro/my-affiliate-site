@@ -5,15 +5,14 @@ title: >-
 description: >-
   LG Dios DUE1BGLE 12-place built-in: KEMCO Grade 1, 607.2 Wh/cycle, 221.6 kWh
   and ₩35,000/yr, 598×815×567 mm, 39 kg, auto door-open dry, ₩738,820 Coupang.
-date: '2026-12-24'
-createdAt: '2026-12-24T08:25:00.000Z'
+date: '2026-12-26'
 tags:
   - LG Dios
   - DUE1BGLE
   - built-in dishwasher
   - 12-place dishwasher
   - kitchen appliances
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: dishwashers
@@ -42,7 +41,8 @@ coverImageProvider: pexels
 coverImageAssetId: 1447956
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1447956/pexels-photo-1447956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T14:50:22.848Z'
+updatedAt: '2026-12-25T23:14:44.530Z'
+publishedAt: '2026-12-25T23:14:44.530Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below were retrieved from the Coupang Partners affiliate API on 20 and 25 December 2026 (the same listing); prices are updated to public tracking on 25 December 2026 and change often. Product selection follows published specs and listed prices — not commission rates.
 

@@ -3,15 +3,14 @@ title: 'LG 디오스 오브제컬렉션 DUE1BGLE: 12인용 빌트인, 1회 607.2
 description: >-
   LG 디오스 오브제컬렉션 DUE1BGLE 12인용 빌트인—한국에너지공단 1등급, 1회 607.2Wh·연 221.6kWh·35,000원,
   598×815×567mm·39kg, 자동 문열림 건조, 12월 25일 쿠팡 738,820원.
-date: '2026-12-24'
-createdAt: '2026-12-24T08:25:00.000Z'
+date: '2026-12-26'
 tags:
   - LG 디오스
   - DUE1BGLE
   - 빌트인 식기세척기
   - 12인용 식기세척기
   - 주방 가전
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: dishwashers
@@ -38,7 +37,8 @@ coverImageProvider: pexels
 coverImageAssetId: 1447956
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1447956/pexels-photo-1447956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T14:50:22.896Z'
+updatedAt: '2026-12-25T23:14:44.530Z'
+publishedAt: '2026-12-25T23:14:44.530Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 20일·25일 쿠팡 파트너스 제휴 API에서 조회한 같은 판매 목록이고, 가격은 2026년 12월 25일 공개 가격 기준으로 갱신해 적었으며 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
