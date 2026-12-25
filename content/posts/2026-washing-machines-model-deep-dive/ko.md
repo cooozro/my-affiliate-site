@@ -38,7 +38,7 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 updatedAt: '2026-12-24T10:18:57.391Z'
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 20일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 베란다 건조가 어려운 겨울에는 **이불·운동복·교복**이 한꺼번에 쌓입니다. 이때 **삼성 비스포크 AI 그랑데 WF80H21BDW**는 LG 트롬급과 맞붙는 **21kg 전면(드럼) 세탁기**로, **1등급 효율**, **스팀 살균**, **자동 세제 투입**, **AI 맞춤 세탁+** 학습 기능을 한 몸에 넣었습니다. **통돌이가 아니라** 문을 앞에서 여는 드럼이라 세탁 중 양말을 넣기는 어렵지만, **고온수 기준 에너지 등록**과 **건조기 적층**에는 유리한 편입니다.
 
@@ -160,21 +160,15 @@ AI 진동·소음 저감은 **고속 탈수** 구간을 겨냥한다고 자료�
 
 여기에 본체 **약 1,020,400원**(2026년 12월 24일 확인)을 더한 것이 1년 지출에 가깝습니다.
 
-## 구매 정보: 삼성 그랑데 통돌이 대안 매물(참고)
+## 구매 정보: Samsung Bespoke AI Grande WF80H21BDW
 
-아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 이 글의 주제인 **WF80H21BDW(21kg 전면 드럼)**가 아니라 같은 삼성 그랑데 라인의 **통돌이 16kg·10kg 모델** 매물이므로, 통돌이를 고려하는 경우의 가격 참고로만 보시고 WF80H21BDW 구매 시에는 판매 페이지에서 모델 코드를 직접 확인하세요. 가격·재고·할인율은 수시로 바뀝니다.
+아래 목록은 2026년 12월 20일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 이 글의 주제인 **WF80H21BDW(21kg 전면 드럼)**의 쿠팡 판매 목록이며, 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 모델 코드 **WF80H21BDW**와 색상을 확인하세요.
 
-### 1. 삼성전자 그랑데 통버블 세탁기 16kg 방문설치 — 450,560원
+### 1. 삼성전자 다이얼 71.1mm Bespoke AI 세탁기 21kg 방문설치, 화이트, WF80H21BDW — 1,020,400원
 
-![삼성전자 그랑데 통버블 세탁기 16kg 방문설치 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/qiDV6clYDKD0AttHquxC2WXtwXMDlbyZS33bDKJ5eZeEIrW5nRqZPCqwXwB8p7ftJlujPwVxAyWt3NjX7sy7Ko2ztqrpeUJF2_txjZQJ4LBv07ZnPccw4IABNNat-lqU2yEy7xG5cEsxX7_nGD2Nm7yjPY-APJOHqT76RAcVvUWYlc_QRLbnr2KYe8aApEllsFqqvRs7qG1NMg8gT1DhmHsUAtOdn9WiV_EXGEz1EI6jUfZjSWxqkYRUzt6DeBeG95V0VnistW-LKd6HUNER60zSeykQXGDk7oJP-o1IrPeg8JkvcvPhNRXuuSZe5TZyTxQDLz-AmjLiZDrXIkTd9v2JbKWDDo261ivJehz-kIq4L5DkBL5njUIYlIHL-Ix5G9giO_gru85q0gpATVeS-o8iFPZ6QUoCj_mbumb52yeb613zkni5t1RKCTK43LeCqpIEkKJbjRDV2V5dgVLRzazTUe2zrA9p3ZWD6Y0LRFGGvEhMD3ZRSVFgeU-KB5jJR1TB1VYkPNXJ5k6yJxGAKGV2cg==)
+![삼성전자 다이얼 71.1mm Bespoke AI 세탁기 21kg 방문설치, 화이트, WF80H21BDW (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/zgUB3w2FCKB2RFT3zkjdJn1Tdy0Y_YE0N6p6BvTFKu7N5F0Z47DIEnuH_1_ryYH98dZBuUBS_YgBlL-lBsLP_3a58y5iu9ktyH8ESa_eWqWTXXqMQqvlARYrKzqkuHHuilsTDXlXvMwcmsfObr0ed0xiVk4Aq41HjFHWIBdtfRaZq7Bzqvl5h9MTrzBWmplLHe6W2w-rK_rgZ4VAXn---Nty7Q0xg6R8wPirfXG4yzd_vatAWXcNFQDkQPqfmwKIkSZhYuvkJUOIosRR8PF4CV96xDPi_-Tb-s5xPD6k2aWJG51Giy-9GOFVVFcoV1roa4VI-hBjt0FyrUGSmIskdT1-XXwIL9Dr8wokDYlss6PS-JPKXbjtubjde_cX5aheVgoYLXbann2OjVO7W7jzXeLtiiS69eS4-CEUObdTy7uyLhye9_ed7VuSKU8GbX1CB4TtmANRuj6LG1V4Iv951t-B06qCq2-HLIsXp7rHkLOOYSdTWHaEgBxHcrIRHJVVj5M9tQGRJ73FXEFR9pEbBjCX)
 
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=7487768410&itemId=19573765260&vendorItemId=86681495122&traceid=V0-153-7139e716b11cf1f5&requestid=20261224191857233082844415&token=31850C%7CMIXED&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 2. 삼성전자 그랑데 통버블 세탁기 10kg 방문설치 — 380,000원
-
-![삼성전자 그랑데 통버블 세탁기 10kg 방문설치 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/TnrjjV2n-IawwmmATkqqlGZ2fupL-7FHSKaR1zmHFdo8v65BFAuFHp2JcE5GTRce4fxdAOYuocHfDKm7TaC9TLVicCFYkvYNYzN-M0OuTKHeALM6RZUrbRnys_KT-ZIpWrFJjdmx3wIC2GU8_pCJuH5Q6uZxSE99T1EB_2glC2jEEM8eFo4mJ8e_w8p127l4ZZ7ycVttkV3gOVQf5n-RijddHzyRWDwlAL2e9_OCxOTk-BEmfsd1MG6vFBzDPzKtHNmYhRde5hHqYAepjZiVzvy8SS1gVp-Ta7118BqHKTgWOVCG7ghQWEzNXJeXWsjy_Ekuwo82_RyMa3QeW_Www7yegCSjFfRUZT7X6dodDZWT_3dnlITHpohSVvBOAnCZvNklJco39OYzmdIqT8CgBm9OU3bxzlZ7cWNpQbj_rWSc2a52wldMMnCp7z5GsVHEQFDe-9DdG3mTAlQmUFb9bwQynFAE3ilu66LCUwEGYuDtJ6HJyk-w8-1nWwrONMG4XSRnTVEJCWWdeqCAmtBF3sDAya4=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=7487768421&itemId=19573765359&vendorItemId=86681495158&traceid=V0-153-41c0f2479d341fc9&requestid=20261224191857233082844415&token=31850C%7CMIXED&pt=0&slot=9" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+<p><a href="https://link.coupang.com/a/jCVQF8b62S" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
