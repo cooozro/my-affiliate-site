@@ -24,6 +24,7 @@ const {
   buildModelDeepDiveIdentity,
   productMatchesModelIdentity,
   isExplicitAlternativesHeading,
+  brandAliases,
 } = await import("../lib/affiliate-products.mjs");
 
 const ENV = {
@@ -2511,6 +2512,245 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
       badGate.errors.some((e) => /en\.md: model-deep-dive brand\/model mismatch \(target Fitbit Charge 6\) — "Fitbit Charge 5 Fitness Tracker"/.test(e)),
       `a linked Charge 5 card must fail: ${badGate.errors.join(" | ")}`,
     );
+  }
+}
+
+// ── 23. BRAND_KO_ALIASES emeet·aoc: webcams alternatives false positive (#780) ──
+// The five webcams model-deep-dive advisories (EMEET S600 · EMEET C950 · AOC AC410)
+// were false positives: the card brand is named in an explicit alternatives
+// section, but BRAND_KO_ALIASES had no emeet / aoc entry, so the alternatives
+// exception could not recognise the brand. These tests prove the aliases lift
+// ONLY that false positive: a normal section and an alternatives section that
+// does not actually name the brand stay blocked.
+{
+  assert.deepEqual(brandAliases("EMEET"), ["이밋"], "emeet alias added for the webcams alternatives exception");
+  assert.deepEqual(brandAliases("AOC"), ["에이오씨"], "aoc alias added for the webcams alternatives exception");
+  assert.deepEqual(brandAliases("emeet"), ["이밋"]);
+  assert.deepEqual(brandAliases("aoc"), ["에이오씨"]);
+
+  const EN_DISCLOSURE =
+    "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.";
+  const KO_DISCLOSURE =
+    "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 수수료를 받을 수 있습니다.";
+
+  const makeWebcamRoot = ({ draft = false, en, ko }) => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-webcam-alias-"));
+    const slug = "2026-webcams-elgato-facecam-pro-review";
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const meta = [
+      "contentProfile: model-deep-dive",
+      "topicId: webcams",
+      "modelPickBrand: Elgato",
+      "modelPickName: Facecam Pro",
+      "automationBuffer: true",
+      `draft: ${draft ? "true" : "false"}`,
+    ];
+    const wrap = (title, disclosure, card) =>
+      ["---", `title: '${title}'`, ...meta, "---", "", disclosure, "", card, ""].join("\n");
+    if (en !== undefined) {
+      fs.writeFileSync(path.join(dir, "en.md"), wrap("Elgato Facecam Pro Review", EN_DISCLOSURE, en), "utf8");
+    }
+    if (ko !== undefined) {
+      fs.writeFileSync(path.join(dir, "ko.md"), wrap("엘가토 페이스캠 프로 리뷰", KO_DISCLOSURE, ko), "utf8");
+    }
+    return { root, slug };
+  };
+  const auditWebcam = ({ root, slug }, env = {}) =>
+    auditAffiliateMonetization(root, slug, "publish", { env });
+
+  // (a) 허용 — explicit alternatives section that actually names EMEET → no advisory/error.
+  const enAltEmeetCards = [
+    "## Verified webcam alternatives on AliExpress (December 2026)",
+    "",
+    "The EMEET S600 and EMEET C950 are verified alternatives that were actually listed.",
+    "",
+    "### EMEET S600 4K webcam — $62.30",
+    "",
+    "![EMEET S600 4K webcam with autofocus and privacy cover — official AliExpress listing image from EMEET Official Store](https://ae-pic-a1.aliexpress-media.com/kf/s600.jpg)",
+    "",
+    "**Webcam 4K EMEET S600 Webcam for PC USB Camera with Mic** — EMEET Official Store · $62.30. A 4K webcam alternative.",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_web1" target="_blank" rel="sponsored nofollow noopener"><strong>Check the EMEET S600 on AliExpress →</strong></a></p>',
+    "",
+    "### EMEET C950 1080p webcam — $18.49",
+    "",
+    "![EMEET C950 1080p webcam with microphone and privacy cover — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/c950.jpg)",
+    "",
+    "**Webcam 1080P Full HD Web Camera With Microphone & Privacy Cover EMEET C950** — EMEET Tech Store · $18.49. A 1080p webcam alternative.",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_web2" target="_blank" rel="sponsored nofollow noopener"><strong>Check the EMEET C950 on AliExpress →</strong></a></p>',
+  ].join("\n");
+  {
+    // Legacy published shape (draft:false): the 2 EMEET advisories disappear.
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, en: enAltEmeetCards }));
+    assert.deepEqual(gate.errors, []);
+    assert.deepEqual(gate.advisories, [], "EMEET named in the alternatives section → no legacy advisory");
+  }
+  {
+    // Contract target shape (draft:true): no error either.
+    const gate = auditWebcam(makeWebcamRoot({ draft: true, en: enAltEmeetCards }));
+    assert.deepEqual(gate.errors, [], "EMEET named in the alternatives section → no blocking error");
+    assert.deepEqual(gate.advisories, []);
+  }
+
+  // (b) 허용 — KO alternatives section that names AOC (Latin brand) → no advisory/error.
+  const koAltAocCard = [
+    "## 2026년 12월 쿠팡에서 본 엘가토 4K 웹캠과 대안들",
+    "",
+    "쿠팡에는 AOC AC410 같은 예산 대안이 올라와 있었습니다.",
+    "",
+    "### AOC AC410 4K 60FPS 웹캠 — 101,380원",
+    "",
+    "![AOC AC410 4K 60FPS 웹캠 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/aoc.jpg)",
+    "",
+    "**AOC AC410 4K 60FPS 웹캠** — 101,380원, 로켓배송. 1200만 화소, 4K60, PDAF 오토포커스.",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=aoc1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 AOC AC410 현재 가격 보기 →</strong></a></p>',
+  ].join("\n");
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, ko: koAltAocCard }));
+    assert.deepEqual(gate.errors, []);
+    assert.deepEqual(gate.advisories, [], "AOC named in the alternatives section → no legacy advisory");
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: true, ko: koAltAocCard }));
+    assert.deepEqual(gate.errors, [], "AOC named in the alternatives section → no blocking error");
+  }
+
+  // (c) 허용 — KO prose names the brand only by its Korean alias (에이오씨).
+  // The card heading / alt carry "AOC" but those lines are excluded from the
+  // prose check, so this passes only because of the new aoc KO alias.
+  const koAltAliasOnly = [
+    "## 대안: 예산형 4K 웹캠",
+    "",
+    "에이오씨 AC410은 10만 원대 4K60 대안입니다.",
+    "",
+    "### AOC AC410 4K 60FPS 웹캠 — 101,380원",
+    "",
+    "![AOC AC410 4K 60FPS 웹캠 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/aoc.jpg)",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=aoc2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+  ].join("\n");
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, ko: koAltAliasOnly }));
+    assert.deepEqual(gate.advisories, [], "KO alias 에이오씨 in the alternatives prose satisfies the brand check");
+    assert.deepEqual(gate.errors, []);
+  }
+
+  // (d) 차단 유지 — a normal (non-alternatives) section card of EMEET / AOC is
+  // still a brand mismatch, even though the section text names the brand.
+  const enWhereToBuyEmeet = [
+    "## Where to buy: Elgato Facecam Pro",
+    "",
+    "The EMEET S600 is listed as a cheaper webcam.",
+    "",
+    "### EMEET S600 4K webcam — $62.30",
+    "",
+    "![EMEET S600 4K webcam with autofocus and privacy cover — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/s600.jpg)",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_web3" target="_blank" rel="sponsored nofollow noopener"><strong>Check the EMEET S600 on AliExpress →</strong></a></p>',
+  ].join("\n");
+  const koBuyInfoAoc = [
+    "## 구매 정보: 엘가토 페이스캠 프로",
+    "",
+    "AOC AC410은 예산 대안입니다.",
+    "",
+    "### AOC AC410 4K 60FPS 웹캠 — 101,380원",
+    "",
+    "![AOC AC410 4K 60FPS 웹캠 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/aoc.jpg)",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=aoc3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+  ].join("\n");
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: true, en: enWhereToBuyEmeet }));
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /en\.md: model-deep-dive brand\/model mismatch \(target Elgato Facecam Pro\) — "EMEET S600/);
+    assert.doesNotMatch(gate.errors[0], /alternatives section/);
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, en: enWhereToBuyEmeet }));
+    assert.deepEqual(gate.errors, []);
+    assert.equal(gate.advisories.length, 1);
+    assert.match(gate.advisories[0], /EMEET S600.*legacy advisory — model brand\/model guard/);
+    assert.doesNotMatch(gate.advisories[0], /alternatives section/);
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: true, ko: koBuyInfoAoc }));
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /ko\.md: model-deep-dive brand\/model mismatch \(target Elgato Facecam Pro\) — "AOC AC410/);
+    assert.doesNotMatch(gate.errors[0], /alternatives section/);
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, ko: koBuyInfoAoc }));
+    assert.deepEqual(gate.errors, []);
+    assert.equal(gate.advisories.length, 1);
+    assert.match(gate.advisories[0], /AOC AC410.*legacy advisory — model brand\/model guard/);
+  }
+
+  // (e) 차단 유지 — explicit alternatives section, but the card's brand is NOT
+  // written in the section prose (only in the excluded heading/alt) → blocked.
+  const enAltUnnamed = [
+    "## Verified webcam alternatives on AliExpress",
+    "",
+    "A compact 4K webcam and a 1080p webcam that were actually listed.",
+    "",
+    "### EMEET S600 4K webcam — $62.30",
+    "",
+    "![EMEET S600 4K webcam with autofocus and privacy cover — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/s600.jpg)",
+    "",
+    "**4K USB webcam with autofocus and privacy cover** — $62.30. A compact alternative.",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_web4" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+  ].join("\n");
+  const koAltUnnamed = [
+    "## 대안들",
+    "",
+    "예산형 4K 웹캠이 하나 올라와 있었습니다.",
+    "",
+    "### AOC AC410 4K 60FPS 웹캠 — 101,380원",
+    "",
+    "![AOC AC410 4K 60FPS 웹캠 (쿠팡 파트너스 API 공식 이미지)](https://ads-partners.coupang.com/image1/aoc.jpg)",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=aoc4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+  ].join("\n");
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: true, en: enAltUnnamed }));
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /alternatives section does not name this product's brand/);
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, en: enAltUnnamed }));
+    assert.deepEqual(gate.errors, []);
+    assert.equal(gate.advisories.length, 1);
+    assert.match(gate.advisories[0], /EMEET S600.*alternatives section does not name this product's brand.*legacy advisory/);
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: true, ko: koAltUnnamed }));
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /AOC AC410.*alternatives section does not name this product's brand/);
+  }
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, ko: koAltUnnamed }));
+    assert.deepEqual(gate.errors, []);
+    assert.equal(gate.advisories.length, 1);
+    assert.match(gate.advisories[0], /AOC AC410.*alternatives section does not name this product's brand.*legacy advisory/);
+  }
+
+  // (f) 대상 모델(Elgato Facecam Pro) 일치 카드는 종전대로 통과 (별칭 추가 회귀 없음).
+  const enTargetCard = [
+    "## Where to buy: Elgato Facecam Pro",
+    "",
+    "### Elgato Facecam Pro 4K webcam — $299.99",
+    "",
+    "![Elgato Facecam Pro 4K webcam — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/facecam.jpg)",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_web5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+  ].join("\n");
+  {
+    const gate = auditWebcam(makeWebcamRoot({ draft: false, en: enTargetCard }));
+    assert.deepEqual(gate.errors, []);
+    assert.deepEqual(gate.advisories, [], "the target model card still passes");
   }
 }
 

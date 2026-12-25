@@ -144,6 +144,11 @@ const BRAND_KO_ALIASES = {
   caldigit: ["칼디짓"],
   elgato: ["엘가토"],
   "bio bidet": ["바이오비데", "비오비데"],
+  // Added 2026-12-25 (#780 webcams alternatives): brands of the verified
+  // webcam alternative cards (EMEET S600 · EMEET C950 · AOC AC410). Without
+  // these entries the alternatives exception cannot recognise the card's brand.
+  emeet: ["이밋"],
+  aoc: ["에이오씨"],
 };
 
 /** Category terms per topic (used for relevance context; KO + EN). */
