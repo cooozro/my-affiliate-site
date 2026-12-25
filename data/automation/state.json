@@ -1265,6 +1265,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 rice cooker guide buying guide 구매가이드",
       "at": "2026-12-25T02:13:32.927Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "action-cameras",
+      "toneVariant": "scenario-first",
+      "slug": "2026-action-cameras-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 action cams for travel buying guide 사용법",
+      "at": "2026-12-25T05:03:26.068Z"
     }
   ],
   "modelPickHistory": [

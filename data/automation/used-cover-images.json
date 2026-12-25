@@ -3510,6 +3510,23 @@
       "contentHash": "975924e95835bc22ee33da9c5a539e81376c796a8f775107cf59dd9a8dfeb317",
       "provider": "pexels",
       "registeredAt": "2026-12-25T02:12:57.874Z"
+    },
+    {
+      "slug": "2026-action-cameras-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-25T05:02:32.229Z"
+    },
+    {
+      "slug": "2026-action-cameras-model-deep-dive",
+      "url": "https://images.pexels.com/photos/38459943/pexels-photo-38459943.jpeg",
+      "assetKey": "pexels:38459943",
+      "hash": "21fb2be45bded9e4fc5ca086aaccea46755bd9d87a5918a9a9d26fd0375a5794",
+      "contentHash": "21fb2be45bded9e4fc5ca086aaccea46755bd9d87a5918a9a9d26fd0375a5794",
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T05:02:45.397Z"
     }
   ]
 }
