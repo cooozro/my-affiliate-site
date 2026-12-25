@@ -476,6 +476,32 @@ const TOPIC_BLOCKED_TERMS = {
 };
 
 /**
+ * Universal off-intent guard — parts, compatible/replacement filters and
+ * collectible goods that are never a main appliance in ANY topic (#780,
+ * 2026-12-25 meta-solo-apartment-essentials-scenario-guide draft):
+ * - "Alien Stage Campus AU Acrylic Stand Set Fan Gift Collection" ($3.68) was
+ *   attached to the cross-category guide because the collectible title carries
+ *   the lane word "fan";
+ * - "For For Hisense Air Purifier Filter Compatible KJ400F" ($33.26) was a
+ *   compatible filter, not the air purifier body.
+ * Applied on top of (never instead of) each topic's own list via
+ * topicBlockedTerms(), so genuine main units of every topic stay eligible.
+ * Phrase-level only: "filter" alone is a main-unit HEPA feature word ("Air
+ * Purifier with HEPA Filter") and "compatible" alone appears in smart features
+ * ("compatible with Alexa"), so only part/goods phrases are listed.
+ */
+const UNIVERSAL_OFF_INTENT_TERMS = [
+  // collectible goods and gifts (not appliances)
+  "acrylic stand", "acrylic figure", "gift collection", "fan gift",
+  "keychain", "blind box", "photocard", "trading card",
+  // compatible / replacement filters and consumable parts
+  "compatible filter", "filter compatible", "replacement filter", "filter replacement",
+  "compatible replacement", "replacement part", "spare part", "repair part", "repair kit",
+  // AliExpress duplicated compatible prefix ("For For <brand> …")
+  "for for ",
+];
+
+/**
  * Compatible-accessory prefix guard: AliExpress accessory and spare-part
  * listings for a device almost always open with "For <brand model> …" ("For
  * DJI Osmo Action 5 Pro Main LCD Screen Bezel Frame", "For Samsung Galaxy S25
@@ -553,6 +579,7 @@ const TOPIC_CATEGORY_TERMS = {
 export function topicBlockedTerms(topicId) {
   const id = String(topicId ?? "");
   return [
+    ...UNIVERSAL_OFF_INTENT_TERMS,
     ...(TOPIC_EXCLUDE_TERMS[id] ?? []),
     ...(TOPIC_BLOCKED_TERMS[id] ?? []),
     ...(TOPIC_BLOCKED_TERMS_KO[id] ?? []),
@@ -638,6 +665,48 @@ const META_CATEGORY_LANES = [
   { keys: ["humidifier", "humidifiers", "가습기"], ko: "가습기", en: "humidifier" },
   { keys: ["heater", "heaters", "히터", "heating"], ko: "스페이스 히터", en: "space heater" },
 ];
+
+/**
+ * Meta / cross-category topics never get lane-keyword affiliate enrichment
+ * (#780, 2026-12-25 몰리 지시 — `meta-solo-apartment-essentials-scenario-
+ * benchmark` 원천 차단).
+ *
+ * A meta topic (`topicId: meta-…`) is a multi-category guide: there is no
+ * single main unit or model to match, and META_CATEGORY_LANES builds its
+ * queries from generic keywords in the title/description/tags ("fans",
+ * "purifiers", "earbuds", "air fryers", "robot vacs", "heating"). Those lane
+ * queries attached mismatched appliances and parts to the 2026-12-25 draft:
+ *   - EN: "Alien Stage … Acrylic Stand Set Fan Gift Collection", "For For
+ *     Hisense Air Purifier Filter Compatible KJ400F"
+ *   - KO: "BOSMOO 가정용 리모컨 스탠드 선풍기", "라빌리 MLA023C 펫 공기청정기"
+ *
+ * Blocked/required terms cannot fix this at the root: a required-term list
+ * across six lanes is OR-ed, so a collectible with "fan" in its title would
+ * still pass, and a wrong brand / wrong form factor (BOSMOO stand fan vs the
+ * article's Vornado 660; 라빌리 pet purifier vs Levoit Core 300) is made of
+ * ordinary main-unit words that no blocked list may contain. So the topic is
+ * skipped before any partner API call: the draft stays link-free, and
+ * `auditAffiliateMonetization` (publish phase, partner keys configured) turns
+ * the 0-link editions into errors — `publish-draft.mjs` then treats the draft
+ * as integrity-blocked and defers it to the next draft. Draft phase keeps the
+ * 0-link warning, so replenish keeps the draft queued. Fail-closed, no gate
+ * relaxation.
+ *
+ * A scenario-guide post with no registered single-category topic (no
+ * TOPIC_SEARCH_QUERIES / TOPIC_CATEGORY_TERMS entry) has no main-unit anchor
+ * either — e.g. archived cross-category angles — and is skipped the same way.
+ * Single-category scenario guides (topicId `air-purifiers`, `electric-fans`, …)
+ * are NOT skipped: they keep their topic query and guards.
+ */
+export function isMetaTopicAffiliateSkip(data) {
+  const topicId = String(data?.topicId ?? "").trim().toLowerCase();
+  if (topicId.startsWith("meta-")) return true;
+  const profile = String(data?.contentProfile ?? "").trim().toLowerCase();
+  if (profile === "scenario-guide" && !TOPIC_SEARCH_QUERIES[topicId] && !TOPIC_CATEGORY_TERMS[topicId]) {
+    return true;
+  }
+  return false;
+}
 
 // ── Small utilities ─────────────────────────────────────────────────────────
 
@@ -1570,6 +1639,12 @@ async function collectProductsForLocale(locale, data, options) {
   let usedFallback = false;
   let anyCallSucceeded = false;
 
+  // Meta / cross-category topics: no lane-keyword enrichment at all (#780).
+  // Runs before any partner API call so no META_CATEGORY_LANES query is sent.
+  if (isMetaTopicAffiliateSkip(data)) {
+    return { products: [], reason: "skipped_meta_topic", errors, usedFallback };
+  }
+
   // Model deep-dive brand/model match guard (#780): fail closed when the
   // target identity is missing, and enforce identity on EVERY tier below
   // (including the category-query fallback — no cross-brand fallback).
@@ -1712,6 +1787,17 @@ export async function enrichPostWithAffiliateProducts(slug, options = {}) {
   const koLinks = countAffiliateLinks(ko.content);
   if (enLinks > 0 && koLinks > 0 && !options.force) {
     return { status: "already_present", slug, links: enLinks + koLinks };
+  }
+
+  // Meta / cross-category topics: skip lane-keyword enrichment at the source
+  // (#780). Checked after already_present so a linked meta post is untouched,
+  // and regardless of `force` — the guard is a policy, not a retry flag.
+  if (isMetaTopicAffiliateSkip(en.data ?? {})) {
+    return {
+      status: "skipped_meta_topic",
+      slug,
+      message: "meta/cross-category topic — affiliate lane enrichment skipped (#780)",
+    };
   }
 
   const status = affiliateKeyStatus(options.env ?? process.env);
