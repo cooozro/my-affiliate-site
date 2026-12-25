@@ -170,6 +170,53 @@ const TOPIC_EXCLUDE_TERMS = {
 };
 
 /**
+ * Korean-language off-intent phrases per topic (matched as substrings against
+ * the lowercased product name). Coupang Partners — the first KO provider —
+ * returns Korean product names, so English-only blocked terms never catch a
+ * Korean accessory listing. Kept in its own table so the EN air-fryers block
+ * (PR #31) and this KO block can land as independent changes.
+ *
+ * air-fryers (live 2026-12-24 KO draft of the Ninja Foodi Dual Zone DZ401
+ * deep-dive): the two Coupang listings attached to the article were an
+ * "에어프라이어 종이 호일 듀얼존 8.1x5.5인치 Ninja Foodi DZ201 DZ401" paper
+ * liner and a "Foodi DZ401 10QT 듀얼존 에어프라이어용 고무 범퍼가 있는 교체용
+ * 그릴 팬" — both name Ninja + DZ401, so model mode accepted them.
+ *
+ * Main-unit words that must NEVER be blocked here: 에어프라이어, 듀얼존, 바스켓,
+ * 오븐, 스텐, 대용량, 올스텐, 스테인리스, 로티세리, 전기, 무선. "매트블랙"
+ * (matte black colour name) is stripped before the guard in
+ * selectRelevantProducts so the bare "매트" accessory term stays usable.
+ */
+const TOPIC_BLOCKED_TERMS_KO = {
+  "air-fryers": [
+    // replacement parts and repair components
+    "교체", "교체용", "교체품", "교체 부품", "부품", "예비품", "수리",
+    "바스켓 교체", "그릴팬", "그릴 팬", "구이망", "석쇠", "스텐망", "거품망",
+    "전원코드", "전원 코드", "어댑터", "스위치", "온도조절기", "퓨즈",
+    // liners, paper, silicone and mats
+    "종이호일", "종이 호일", "호일", "종이", "유산지", "베이킹페이퍼", "베이킹 페이퍼",
+    "라이너", "실리콘", "매트",
+    // add-on accessories and single-purpose tools
+    "액세서리", "악세서리", "악세사리", "트레이", "거치대", "받침대", "범퍼",
+    "바스켓 커버", "덮개", "먼지 커버", "케이스", "보관함", "보관 가방",
+    "오일스프레이", "오일 스프레이", "분무기", "스프레이",
+    "세척솔", "세척 솔", "브러시", "스펀지", "수세미", "세척제", "클리너", "탈취제",
+    "자석", "스티커", "냄비받침", "장갑", "집게", "온도계", "탐침",
+    "꼬치", "찜기", "스티머", "에그랙", "머핀", "케이크팬", "피자팬",
+    "베이킹팬", "베이킹 팬", "건조대", "로티세리 포크",
+    // KO accessory titles address the appliance ("에어프라이어용 고무 범퍼 …")
+    "에어프라이어용",
+    // other machine classes (commercial / vehicle units, not a home fryer)
+    "업소용", "영업용", "산업용", "차량용",
+    // NOTE: "트레이" and "액세서리" also appear in a few genuine main-unit
+    // bundle titles ("에어프라이어 오븐 12L + 4종 악세사리 … 베이킹트레이",
+    // 홈플래닛 FM1002). Those are over-blocked on purpose: the guard fails
+    // closed, so that draft simply gets no listing this run instead of a wrong
+    // accessory card.
+  ],
+};
+
+/**
  * Off-intent phrases per topic (lowercase; matched on word boundaries against
  * the product name). These share a category word with the topic but are not
  * the main appliance: accessories, spare parts, other machine classes, or
@@ -256,6 +303,16 @@ const TOPIC_BLOCKED_TERMS = {
     "ultrasonic", "usb", "manual", "hand crank", "pedal", "spin dryer", "spin-dryer",
     "shoe", "sneaker", "sock", "underwear", "dishwasher", "sterilizer", "ultraviolet",
     "commercial", "industrial", "laundromat",
+    // Live evidence (2026-12-25 publish-slot commit ddbdd64e): PR #29 changed
+    // the category query, but the model/category tiers still re-injected
+    // fruit/vegetable WASHING MACHINES — "Fully Automatic Citrus Fruit Mango &
+    // Vegetable Grading Washing Sorting Machine" and "Fully Automatic
+    // Integrated Fruit and Vegetable Washing, Peeling, Drying Production Line
+    // Machine". Food-processing "washing machines" are never a home laundry
+    // appliance; the required-term guard below rejects them too (no laundry /
+    // clothes / drum / washer wording).
+    "fruit", "vegetable", "vegetables", "citrus", "mango", "peeling", "sorting",
+    "grading", "production line", "meat", "dish", "food processing",
   ],
   // Live evidence (2026-12-25 publish-slot run 51684491605, 2773910f): the bare
   // EN query "refrigerator" re-injected a peptide/insulin vial box and a
@@ -268,6 +325,12 @@ const TOPIC_BLOCKED_TERMS = {
     // magnets, toys, cards and stickers
     "magnet", "magnets", "pokemon", "ptcg", "card", "cards", "card props", "props",
     "blind box", "figure", "doll", "toy", "toys", "sticker", "keychain", "ornament", "gift",
+    // Live evidence (2026-12-25 publish-slot commit ddbdd64e): a wall decal
+    // ("Good Appetite Wall Decal … Kitchen Restaurant French Quotes … Vinyl
+    // Wall Stickers Flower Art Mural") was injected into the RF29BB8600
+    // deep-dive because it carried the word "french". Wall/decal listings and
+    // fruit/vegetable look-alikes are never a refrigerator.
+    "decal", "mural", "wall", "poster", "wall art", "wallpaper", "fruit", "vegetable",
     // organizers, containers, racks and covers
     "organizer", "storage", "container", "box", "basket", "bin", "bins", "rack", "shelf",
     "holder", "tray", "divider", "dispenser", "egg", "jar", "liner", "mat",
@@ -322,6 +385,31 @@ const TOPIC_BLOCKED_TERMS = {
   ],
 };
 
+/**
+ * Appliance-identity terms: when a topic lists terms for a locale, an EN/ KO
+ * listing must contain at least one of them in its title, on top of the
+ * blocked-term guard. EN-only evidence (2026-12-25 publish-slot ddbdd64e):
+ * - refrigerators: the query word "french" let a "French Quotes" wall decal
+ *   through, so the title must say refrigerator / fridge itself.
+ * - washing-machines: the fruit/vegetable "Washing Sorting Machine" shared
+ *   "washing", so a household washer word must be present (laundry, clothes,
+ *   drum, front load, top load, washer, washing machine).
+ * KO (Coupang) is left without required terms — its live feed already returns
+ * Korean appliance names and the brief only asks for the EN root defence.
+ */
+const TOPIC_REQUIRED_TERMS = {
+  refrigerators: { en: ["refrigerator", "fridge"] },
+  "washing-machines": {
+    en: ["laundry", "clothes", "drum", "front load", "top load", "washer", "washing machine"],
+  },
+};
+
+/** Appliances a topic's listings must name, for a locale (empty = no requirement). */
+export function topicRequiredTerms(topicId, locale) {
+  const id = String(topicId ?? "");
+  return TOPIC_REQUIRED_TERMS[id]?.[String(locale ?? "")] ?? [];
+}
+
 const TOPIC_CATEGORY_TERMS = {
   television: { ko: ["TV", "텔레비전", "스마트TV"], en: ["tv", "television", "oled", "qled"] },
   refrigerators: { ko: ["냉장고"], en: ["refrigerator", "fridge"] },
@@ -348,10 +436,14 @@ const TOPIC_CATEGORY_TERMS = {
   "wireless-earbuds": { ko: ["이어폰", "이어버드"], en: ["earbuds", "earphones"] },
 };
 
-/** Exclude + off-intent phrases for a topic (used by the relevance guard). */
+/** Exclude + off-intent phrases (EN + KO) for a topic, used by the relevance guard. */
 export function topicBlockedTerms(topicId) {
   const id = String(topicId ?? "");
-  return [...(TOPIC_EXCLUDE_TERMS[id] ?? []), ...(TOPIC_BLOCKED_TERMS[id] ?? [])];
+  return [
+    ...(TOPIC_EXCLUDE_TERMS[id] ?? []),
+    ...(TOPIC_BLOCKED_TERMS[id] ?? []),
+    ...(TOPIC_BLOCKED_TERMS_KO[id] ?? []),
+  ];
 }
 
 const TOPIC_SEARCH_QUERIES = {
@@ -876,6 +968,7 @@ export function selectRelevantProducts(products, query, options = {}) {
     [...new Set((arr ?? []).map((s) => String(s ?? "").trim().toLowerCase()).filter(Boolean))];
   const modelMode = Boolean(options.modelMode);
   const blockedTerms = normList(options.blockedTerms ?? []);
+  const requiredTerms = normList(options.requiredTerms ?? []);
   const brandTokens = modelMode
     ? normList([...(options.brandTokens ?? []), ...aliasTokens])
     : [];
@@ -891,9 +984,19 @@ export function selectRelevantProducts(products, query, options = {}) {
   const scored = [];
   products.forEach((product, index) => {
     const nameNorm = String(product.name ?? "").toLowerCase();
+    // Korean colour names such as "매트블랙 / 매트 블랙" (matte black — e.g.
+    // "필립스 3000 시리즈 에어프라이어 7.2L 매트블랙 NA342/00") describe a
+    // main unit, not an air-fryer mat: drop that colour's "매트" before the
+    // Korean off-intent guard so the bare "매트" accessory term stays safe.
+    const guardNorm = nameNorm.replace(/매트\s*(?=블랙|화이트|그레이|실버|핑크|베이지|그린|네이비|브라운|골드)/g, "");
     // Off-intent guard: accessories, spare parts and look-alike products are
     // dropped before any token matching, however strong the token overlap is.
-    if (blockedTerms.some((term) => containsPhrase(nameNorm, term))) return;
+    if (blockedTerms.some((term) => containsPhrase(guardNorm, term))) return;
+    // Appliance-identity guard: when the topic requires appliance words in the
+    // title (refrigerators → refrigerator/fridge, washing-machines → a home
+    // laundry word), listings that do not name the appliance are dropped even
+    // if they share a query token ("french", "washing").
+    if (requiredTerms.length > 0 && !requiredTerms.some((term) => containsPhrase(guardNorm, term))) return;
     const qHits = queryTokens.filter((tok) => containsPhrase(nameNorm, tok) && !countedTokens.has(tok));
 
     if (modelMode) {
@@ -1114,6 +1217,7 @@ async function collectProductsForLocale(locale, data, options) {
           : [];
         const topicTerms = TOPIC_CATEGORY_TERMS[String(data?.topicId ?? "")]?.[locale] ?? [];
         const blockedTerms = topicBlockedTerms(data?.topicId);
+        const requiredTerms = topicRequiredTerms(data?.topicId, locale);
         const categoryTerms = modelMode
           ? [...topicTerms, ...(TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")]?.[locale] ? [TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")][locale]] : [])]
           : [];
@@ -1143,6 +1247,7 @@ async function collectProductsForLocale(locale, data, options) {
           codeTokens,
           categoryTerms,
           blockedTerms,
+          requiredTerms,
         });
         const perQueryCap =
           (locale === "en" && modelMode) || (!hasModel && primary.length > 1) ? 1 : maxProducts;

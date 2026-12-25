@@ -38,7 +38,7 @@ pressKitGallery: >-
   https://www.google.com/search?q=Ninja%20Foodi%20Dual%20Zone%20DZ401%20press%20kit
 updatedAt: '2026-12-24T09:15:44.403Z'
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 연말 간식 주간에 **콘센트 하나로 두 가지 완료 시간**이 필요하다면 **닌자 푸디 듀얼존 DZ401**이 듀얼 바스켓 차트에서 계속 언급되는 이유입니다. **독립 4쿼트(약 3.8리터) 존 두 개**, 표기 **1690W**, **스마트 피니시·매치 쿡**으로 날개와 감자를 오븐 전체 예열 없이 맞출 수 있습니다. 15리터 오븐도어형이 아니고 단일 4쿼트도 아닙니다—난방이 이미 더운 작은 주방에서 **동시에 두 판**을 노리는 대신 **발자국**을 바칩니다.
 
@@ -183,22 +183,6 @@ DZ401은 **두 개의 짧은 실린더가 한 베이스에 붙은 형태**—단
 라이너·스프레이 오일 등 **연 15–40달러**는 별도. **겨울 반복 전채 예열**만 격리한 모델이며 주방 전체 TCO는 아닙니다.
 
 **미국 에너지부**는 소형 조리기구가 **작은 식사**에서 풀 오븐보다 에너지를 덜 쓸 수 있다고 방향성 안내합니다—실제로 **가동 시간 단축**이 전제입니다. 소비자 시험 매체의 **닌자 듀얼존**급 테스트는 **한 겹 감자** 기준이 많아 과적재 리뷰와 숫자가 달라집니다.
-
-## 구매 정보: Ninja Foodi Dual Zone DZ401
-
-아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
-
-### 1. 에어프라이어 종이 호일 듀얼존 8.1x5.5인치 Ninja Foodi DZ201 DZ401 — 33,000원
-
-![에어프라이어 종이 호일 듀얼존 8.1x5.5인치 Ninja Foodi DZ201 DZ401 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/_C0UCzcwyHHJGJ0E_DpVYXdRwbV6hzcu7pGIzkLJmNbtvEox_Q1Th6lzdCRXyGVSYHC1eJkLyxoq26s9Dbt4_3Tx27Zg0hUejHEXGfLtOR7aZ2DaYCp9vnPJXJ_XCtXOaV6CnxcuAeqalXh8X-3_9IEJA6jJ0PVA-oxoIigYZEgaUKv8VPeqU8vU4rtWJ4FJdojQTNHLkKJdRRXkfNc2Yz-VvvDt17p7KKFp5Fv7DoRehVMA406X3POx9twhnwoou4IEwW9aOC8R471HNCzvH6v-qgLNhZYWS4ClPI724A2AuJh7ab7A3SJd8YlJerihLUERIXrpzjfIxFNHSAxDb2h83YzTZT_QWuNQwIM-kI-FVcmS2_o-yntbwCKxcxdIpJTIUbSuKeZGGopmnI-WThnCASqI3_M7FIV91k9I5czlCjqA_fdhKG16WtLZYq_k_VSdKEsKs5J3kmo4WB4Qxo44Qhy7XkEcJfGTnxV_cfChWB3S9t--FnRE4TK-XNVPDFliUVVEkN0jd8qaOw53Q6NaN0gVeja80eTkdeUTYA==)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9880618877&itemId=29603186718&vendorItemId=96506334956&traceid=V0-153-7f29e243dc8b0bc5&requestid=20261224181543562231133925&token=31850C%7CGM&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 2. Foodi DZ401 10QT 듀얼존 에어프라이어용 고무 범퍼가 있는 교체용 그릴 팬 식기세척기 사용 가능 — 34,700원
-
-![Foodi DZ401 10QT 듀얼존 에어프라이어용 고무 범퍼가 있는 교체용 그릴 팬 식기세척기 사용 가능 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/BYbT3BTS7PzADBPrBXY-IGZNVweH-ThnjQ0XYE384m08_ZcmWEmmrgsLd3TENwNjsEiG--dVYKMmlRU053JO45eXvLLZjxV7Yp26QljBRnM9xWUWW_qWCw7gJdZBLBRgfekb1QQKabcVIFgf5TWW46-VhsRl2vEdiHecpc6ddD58zSpv9qZU8Hsi7M-5K1AgCUjSEzwrvAmsc2agjnz-ZXhHEfWKqcdQ4H3Lj0GcmrBEkrWNfdDMan_myJjES0OLcckHbsM9gTpAcDypvd-fsyu6xwAmknhbuGvgyqlalweTLPH0K-BeFRppCv6z5SG9i6rhq3CaL_G36XcSEatuRKO4Zp4Qia2HoVaadabOnahykK4YtOEQX4OVussSUoMUu33i1cwSg7vBFDGkclsJh7gp7kv8_zz63QNziwC2cSI1w-4-qPhdjm_GeUtxFuTR2A9MeyQznQJGfXoHE510Fjcx22E41Qg3u5hYhfQ2OrBx3XKvI8RdYG_Oc9r-F8iKfSSslT79uBdVseq8_-7zWno4jTSTGTqoK53iXykf5QI=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9879563223&itemId=29599839216&vendorItemId=96503159493&traceid=V0-153-15af2eb5cfe49408&requestid=20261224181544099129922184&token=31850C%7CGM&pt=0&slot=2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
