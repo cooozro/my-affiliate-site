@@ -736,4 +736,246 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
 }
 
+// ── 13. EN air-fryers off-intent guard (live 2026-12-24/25 DZ401 draft) ─────
+{
+  // The two listings attached to the 2026-air-fryers-model-deep-dive EN draft
+  // (Ninja Foodi Dual Zone DZ401) were accessories/replacement parts: a grille
+  // pan with rubber bumpers and a glass liner with tray bowl. Both matched
+  // "Ninja" + "DZ401", so the model-mode guard is what keeps them out.
+  const AIR_FRYER_PRODUCTS = [
+    { name: "AC39-Dishwasher Safe Replacement Grille Pan With Rubber Bumpers For Ninja Foodi DZ401 DZ550 10QT Dualzone Dual Zone Air Fryer" },
+    { name: "Glass Air Fryer Liner With Lid, Tray Bowl For Ninja Dual Basket Air Fryers DZ401 DZ550 SL401- Borosilicate Material" },
+    { name: "Air Fryer Paper Liners, 100 Pcs Disposable Parchment Paper for Ninja Dual Air Fryer DZ401" },
+    { name: "Silicone Air Fryer Pot Reusable Basket Liner for Ninja Foodi DZ401" },
+    { name: "Air Fryer Replacement Basket for Ninja DZ401 Dual Zone Air Fryer" },
+    { name: "Air Fryer Rack Stainless Steel Dehydrator Rack Skewers for Ninja Foodi DZ401" },
+    { name: "Air Fryer Magnetic Cheat Sheet Cooking Times Reference Magnet" },
+    { name: "Digital Meat Thermometer Probe for Air Fryer Kitchen Cooking" },
+    { name: "Air Fryer Dust Cover Waterproof Protective Cover for Ninja DZ401" },
+    { name: "Air Fryer Cleaning Brush Sponge" },
+    { name: "For Ninja Foodi DZ401 Air Fryer Accessories Kit" },
+    { name: "Ninja Foodi Dual Zone DZ401 Air Fryer, 8 Quart, 2 Independent Baskets" },
+    { name: "Ninja Foodi 6-in-1 8 qt 2 Basket Air Fryer (DZ401) with DualZone Technology" },
+    { name: "Ninja AF101 Air Fryer, 4-Quart, Black" },
+    { name: "COSORI Air Fryer Oven 12-in-1, 12L" },
+    { name: "Instant Vortex Plus 6QT Air Fryer Oven with EvenCrisp" },
+    { name: "Tefal Easy Fry 2-in-1 Air Fryer 4.2L" },
+    { name: "Air Fryer 8 Qt with Visible Window, Digital Touchscreen, 8 Presets, Dishwasher-Safe Basket" },
+  ];
+  const airPicked = selectRelevantProducts(AIR_FRYER_PRODUCTS, "air fryer oven", {
+    blockedTerms: topicBlockedTerms("air-fryers"),
+  });
+  assert.deepEqual(
+    airPicked.map((p) => p.name),
+    [
+      AIR_FRYER_PRODUCTS[14].name,
+      AIR_FRYER_PRODUCTS[15].name,
+      AIR_FRYER_PRODUCTS[11].name,
+      AIR_FRYER_PRODUCTS[12].name,
+      AIR_FRYER_PRODUCTS[13].name,
+      AIR_FRYER_PRODUCTS[16].name,
+      AIR_FRYER_PRODUCTS[17].name,
+    ],
+    "air-fryers: only air fryer main units survive; liners, grille pan, racks, covers and accessory kits are blocked",
+  );
+  // "dishwasher safe" stays allowed (main-unit feature line); the two live
+  // mismatches are caught by replacement / grille pan / bumper / liner instead.
+  assert.equal(airPicked.some((p) => /Dishwasher-Safe Basket/.test(p.name)), true);
+  assert.equal(airPicked.some((p) => /AC39|Glass Air Fryer Liner/.test(p.name)), false);
+
+  // Model mode (Ninja Foodi Dual Zone DZ401): without the guard both live
+  // accessory listings would pass (Ninja + DZ401 code); with the guard only
+  // the real fryer main units stay.
+  const airModelOpts = {
+    modelMode: true,
+    brandTokens: ["ninja"],
+    modelTokens: ["foodi", "dual", "zone", "dz401"],
+    codeTokens: ["dz401"],
+    categoryTerms: ["air fryer", "air fryer oven", "dual basket air fryer"],
+  };
+  const airModelAll = selectRelevantProducts(
+    AIR_FRYER_PRODUCTS,
+    "Ninja Foodi Dual Zone DZ401",
+    airModelOpts,
+  ).map((p) => p.name);
+  assert.ok(airModelAll.includes(AIR_FRYER_PRODUCTS[0].name), "precondition: the grille pan matches Ninja + DZ401 without the guard");
+  assert.ok(airModelAll.includes(AIR_FRYER_PRODUCTS[1].name), "precondition: the glass liner matches Ninja + DZ401 without the guard");
+  const airModelPicked = selectRelevantProducts(AIR_FRYER_PRODUCTS, "Ninja Foodi Dual Zone DZ401", {
+    ...airModelOpts,
+    blockedTerms: topicBlockedTerms("air-fryers"),
+  });
+  assert.deepEqual(
+    airModelPicked.map((p) => p.name),
+    [AIR_FRYER_PRODUCTS[11].name, AIR_FRYER_PRODUCTS[12].name],
+    "air-fryers model mode: Ninja+DZ401 accessories and replacement parts are blocked; the two real DZ401 units stay",
+  );
+
+  // EN category query + category terms (2026-12-25 rework).
+  const airQ = buildAffiliateQueries({ title: "x", topicId: "air-fryers", tags: [] }, "en");
+  assert.deepEqual(airQ.primary, ["air fryer oven"]);
+  const airKoQ = buildAffiliateQueries({ title: "x", topicId: "air-fryers", tags: [] }, "ko");
+  assert.deepEqual(airKoQ.primary, ["에어프라이어"], "KO query stays unchanged");
+  const modelAirQ = buildAffiliateQueries(
+    { modelPickBrand: "Ninja", modelPickName: "Foodi Dual Zone DZ401", topicId: "air-fryers", title: "x", tags: [] },
+    "en",
+  );
+  assert.deepEqual(modelAirQ.primary, ["Ninja Foodi Dual Zone DZ401", "Ninja air fryer oven", "Foodi Dual Zone DZ401"]);
+  assert.deepEqual(modelAirQ.fallback, ["air fryer oven"]);
+}
+
+// ── 13b. dishwashers EN listings kept (main units, reviewed 2026-12-25) ────
+{
+  // 2026-dishwashers-model-deep-dive/en.md keeps its two AliExpress listings:
+  // both are 24-inch built-in dishwasher MAIN UNITS (16 place settings, 42dB),
+  // not accessories/parts. Brand is not Bosch, but the model-mode query finds
+  // no Bosch main unit on AliExpress, and the category fallback ("built-in
+  // dishwasher") is the same main-unit standard PR #19 / PR #29 apply.
+  const DISH_EN_LIVE = [
+    { name: "24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, Smart Touch, Energy Efficient, Ultra Quiet 42dB" },
+    { name: "24 Inch Built-in Dishwasher,Stainless Steel Tall Tub Dishwasher,Energy Efficient Quiet Household Dishwasher for Kitchen" },
+  ];
+  const dishLivePicked = selectRelevantProducts(DISH_EN_LIVE, "built-in dishwasher", {
+    blockedTerms: topicBlockedTerms("dishwashers"),
+  });
+  assert.deepEqual(
+    dishLivePicked.map((p) => p.name),
+    DISH_EN_LIVE.map((p) => p.name),
+    "dishwashers EN: both 24-inch built-in main units stay under the guard",
+  );
+  // Model mode (Bosch 800 Series SHPM88Z75N) still rejects them: no Bosch
+  // brand/model match, so the exact-model tier never injects a look-alike.
+  const dishModelOpts = {
+    modelMode: true,
+    brandTokens: ["bosch"],
+    modelTokens: ["800", "shpm88z75n"],
+    codeTokens: ["800", "shpm88z75n"],
+    categoryTerms: ["dishwasher", "built-in dishwasher"],
+  };
+  assert.equal(
+    selectRelevantProducts(DISH_EN_LIVE, "Bosch built-in dishwasher", {
+      ...dishModelOpts,
+      blockedTerms: topicBlockedTerms("dishwashers"),
+    }).length,
+    0,
+    "dishwashers model mode: a non-Bosch 24-inch unit is not an exact-model match",
+  );
+}
+
+// ── 14. air-fryers EN: no main unit returned → untouched EN + publish gate blocks ──
+{
+  // Replays the 2026-12-25 state after removing the two accessory cards from
+  // 2026-air-fryers-model-deep-dive/en.md: KO already carries Coupang links, EN
+  // is link-free, and AliExpress answers only with the accessory listings.
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-airfryer-"));
+  const slug = "2026-air-fryers-model-deep-dive";
+  const dir = path.join(root, "content", "posts", slug);
+  fs.mkdirSync(dir, { recursive: true });
+  const disclosureEn =
+    "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often.";
+  const en = [
+    "---",
+    "title: 'Ninja Foodi Dual Zone DZ401: Two 4-Qt Baskets, 1690 W'",
+    "description: 'Ninja DZ401 dual-zone specs checked 24 December 2026.'",
+    "contentProfile: model-deep-dive",
+    "topicId: air-fryers",
+    "modelPickBrand: Ninja",
+    "modelPickName: Foodi Dual Zone DZ401",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    disclosureEn,
+    "",
+    "## Why the DZ401 wins dual-basket searches",
+    "",
+    "Body text.",
+    "",
+    "## FAQ",
+    "",
+    "### Can it cook a whole chicken?",
+    "",
+    "No.",
+    "",
+  ].join("\n");
+  const ko = [
+    "---",
+    "title: '닌자 푸디 듀얼존 DZ401: 4쿼트 바스켓 두 개, 1690W'",
+    "description: '닌자 DZ401 듀얼존 스펙 정리.'",
+    "contentProfile: model-deep-dive",
+    "topicId: air-fryers",
+    "modelPickBrand: Ninja",
+    "modelPickName: Foodi Dual Zone DZ401",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴 링크가 포함되어 있으며 수수료를 받을 수 있습니다.",
+    "",
+    "## 구매 정보: Ninja Foodi Dual Zone DZ401",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+    "",
+    "## 자주 묻는 질문",
+    "",
+    "### 통닭이 되나요?",
+    "",
+    "아니요.",
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+  fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+  const aliRow = (id, title) => ({
+    product_id: id,
+    product_title: title,
+    promotion_link: `https://s.click.aliexpress.com/e/_junk-${id}`,
+    product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/junk-${id}.jpg`,
+    target_sale_price: "22.32",
+    target_sale_price_currency: "USD",
+  });
+  const JUNK = [
+    aliRow("1", "AC39-Dishwasher Safe Replacement Grille Pan With Rubber Bumpers For Ninja Foodi DZ401 DZ550 10QT Dualzone Dual Zone Air Fryer"),
+    aliRow("2", "Glass Air Fryer Liner With Lid, Tray Bowl For Ninja Dual Basket Air Fryers DZ401 DZ550 SL401- Borosilicate Material"),
+  ];
+  const seenQueries = [];
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    if (u.includes("api-gateway.coupang.com")) {
+      return jsonResponse({ rCode: "0", data: { productData: [] } });
+    }
+    if (u.includes("api-sg.aliexpress.com")) {
+      seenQueries.push(new URL(u).searchParams.get("keywords"));
+      return jsonResponse({ resp_result: { resp_code: 200, result: { products: JUNK } } });
+    }
+    return new Response("not found", { status: 404 });
+  };
+
+  const out = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl,
+    now: new Date("2026-12-25T01:30:10Z"),
+  });
+  assert.equal(out.locales.ko.status, "already_present");
+  assert.equal(out.locales.en.status, "no_relevant_products");
+  assert.equal(out.status, "no_relevant_products");
+  assert.ok(seenQueries.includes("air fryer oven"), "EN fallback must use the main-unit query");
+  assert.ok(!seenQueries.includes("air fryer"), "bare \"air fryer\" must not be queried any more");
+
+  const enAfter = fs.readFileSync(path.join(dir, "en.md"), "utf8");
+  assert.equal(countAffiliateLinks(enAfter), 0, "EN draft must stay link-free when only accessories are returned");
+  assert.ok(!enAfter.includes("Where to buy"), "no Where to buy block may be written for accessory listings");
+  assert.ok(enAfter.includes("> **Affiliate disclosure:**"), "top disclosure stays in place");
+  assert.ok(enAfter.includes("draft: true"));
+
+  const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+  assert.deepEqual(draftGate.errors, []);
+  assert.ok(draftGate.warnings.some((w) => /en\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+
+  const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+  assert.equal(publishGate.errors.length, 1, "only the EN edition blocks at publish");
+  assert.match(publishGate.errors[0], /en\.md: no Coupang Partners \/ AliExpress affiliate link/);
+  assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
+}
+
 console.log("affiliate-products.test.mjs: all tests passed");

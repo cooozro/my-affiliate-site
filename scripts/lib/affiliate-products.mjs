@@ -286,6 +286,40 @@ const TOPIC_BLOCKED_TERMS = {
     "travel", "commercial", "industrial", "display cabinet", "showcase", "ice cream",
     "chest freezer",
   ],
+  // Live evidence (2026-12-24/25 drafts for the Ninja Foodi Dual Zone DZ401
+  // deep-dive): the two EN listings attached to the post were accessories, not
+  // the fryer — a "Replacement Grille Pan With Rubber Bumpers" and a "Glass
+  // Air Fryer Liner With Tray Bowl". Both matched Ninja + DZ401, so model mode
+  // needs the same off-intent guard as washing-machines / refrigerators.
+  // "basket" / "air fryer" / "dual zone" / "crisper" stay allowed: they are
+  // main-unit feature words ("Dual Basket Air Fryer", "Dual Zone").
+  "air-fryers": [
+    // spare parts and repair components
+    "replacement", "spare part", "repair part", "repair", "parts", "used",
+    "accessory", "accessories", "accessories kit", "accessory kit",
+    "heating element", "fan motor", "motor replacement", "replacement motor",
+    "pcb", "board", "thermostat", "thermistor", "fuse", "power cord", "adapter",
+    "switch", "replacement knob", "replacement handle",
+    // liners, paper, silicone and baking accessories
+    "liner", "liners", "parchment", "baking paper", "paper", "foil",
+    "silicone", "borosilicate", "tray bowl", "grille pan", "grill pan",
+    "replacement pan", "crisper plate", "crisper tray", "drip pan", "drip tray",
+    "baking pan", "cake pan", "pizza pan", "muffin cup", "steamer",
+    "egg rack", "taco rack", "skewer", "skewers", "dehydrator rack",
+    "air fryer rack", "rack for", "toast rack", "basket divider", "divider",
+    // bumpers, covers, cleaning, oil sprayers and other small accessories
+    "bumper", "bumpers", "rubber feet", "cover", "dust cover", "protective",
+    "cleaner", "cleaning brush", "brush", "sponge", "descaler", "degreaser",
+    "magnet", "cheat sheet", "sticker", "decal", "oil sprayer", "oil bottle",
+    "sprayer", "dispenser", "tongs", "glove", "mitt", "apron",
+    "thermometer", "probe", "filter", "charcoal filter", "organizer", "holder",
+    "container", "storage", "box", "bag", "shelf", "stand",
+    // other machine classes and gadgets (not a household air fryer)
+    "commercial", "industrial", "usb",
+    // NOTE: "dishwasher safe" is NOT blocked here — it is a common main-unit
+    // feature line ("dishwasher-safe basket") and the 2026-12-25 mismatches are
+    // already caught by "replacement" / "grille pan" / "bumper" / "liner".
+  ],
 };
 
 const TOPIC_CATEGORY_TERMS = {
@@ -307,7 +341,9 @@ const TOPIC_CATEGORY_TERMS = {
   "power-banks": { ko: ["보조배터리", "배터리"], en: ["power bank", "battery"] },
   "bluetooth-speakers": { ko: ["블루투스 스피커", "스피커"], en: ["bluetooth speaker", "speaker"] },
   "budget-monitors": { ko: ["모니터"], en: ["monitor"] },
-  "air-fryers": { ko: ["에어프라이어"], en: ["air fryer"] },
+  // air-fryers: add the main-unit phrases (basket + oven styles) so model mode
+  // accepts real fryers and not only titles that happen to say "air fryer".
+  "air-fryers": { ko: ["에어프라이어"], en: ["air fryer", "air fryer oven", "dual basket air fryer"] },
   "robot-vacuums": { ko: ["로봇청소기", "청소기"], en: ["robot vacuum", "vacuum"] },
   "wireless-earbuds": { ko: ["이어폰", "이어버드"], en: ["earbuds", "earphones"] },
 };
@@ -330,7 +366,13 @@ const TOPIC_SEARCH_QUERIES = {
   "power-banks": { ko: "보조배터리", en: "power bank" },
   "bluetooth-speakers": { ko: "블루투스 스피커", en: "portable bluetooth speaker" },
   "budget-monitors": { ko: "컴퓨터 모니터", en: "computer monitor" },
-  "air-fryers": { ko: "에어프라이어", en: "air fryer" },
+  // EN category query reworked after the 2026-12-25 draft review: the bare
+  // "air fryer" query is dominated by liners and replacement parts (the two
+  // accessories injected into the DZ401 deep-dive said "Air Fryer" too).
+  // "air fryer oven" describes full main appliances only; not live-probed in
+  // this change — if AliExpress returns no main unit, EN stays link-free and
+  // the publish gate defers the draft. TOPIC_BLOCKED_TERMS is the second guard.
+  "air-fryers": { ko: "에어프라이어", en: "air fryer oven" },
   "robot-vacuums": { ko: "로봇청소기", en: "robot vacuum" },
   "wireless-earbuds": { ko: "무선 이어폰", en: "wireless earbuds" },
   "noise-cancelling-headphones": { ko: "노이즈캔슬링 헤드폰", en: "noise cancelling headphones" },
