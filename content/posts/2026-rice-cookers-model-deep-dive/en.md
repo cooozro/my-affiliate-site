@@ -1,17 +1,17 @@
 ---
 title: >-
-  Zojirushi NP-HCC10 Deep-Dive: Neuro Fuzzy IH, Keep-Warm Through Heating
-  Season, and When Presets Beat a Hot Plate
+  Cuchen Brain IH 6-Person CRH-TWK0670W: 1,200 W, Grade 1, ₩13,000 a Year,
+  and a 258 × 355 × 271 mm Footprint
 description: >-
-  Zojirushi NP-HCC10 IH rice cooker specs, fuzzy logic menus, keep-warm cost,
-  and Tiger JKT-S10U rival math—checked 25 December 2026.
+  Cuchen Brain IH electric pressure rice cooker CRH-TWK0670W (6-person): KEMCO Grade 1,
+  ₩13,000/yr, 258×355×271 mm, 5.35 kg, ₩162,820 on Coupang (25 Dec 2026).
 date: '2026-12-25'
 createdAt: '2026-12-25T02:15:00.000Z'
 tags:
-  - Zojirushi NP-HCC10
-  - rice cooker
-  - induction heating rice cooker
-  - fuzzy logic
+  - Cuchen
+  - CRH-TWK0670W
+  - electric pressure rice cooker
+  - 6-person rice cooker
   - winter kitchen
 draft: true
 contentProfile: model-deep-dive
@@ -19,230 +19,211 @@ writingMode: stable
 topicId: rice-cookers
 topicCluster: kitchen
 liveData: false
-modelPickId: zojirushi-np-hcc10
-modelPickBrand: Zojirushi
-modelPickName: NP-HCC10
-pressKitGallery: 'https://www.zojirushi.com/app/product/np-hcc10'
+modelPickId: cuchen-crh-twk0670w
+modelPickBrand: Cuchen
+modelPickName: Brain IH Electric Pressure Rice Cooker 6-Person CRH-TWK0670W
+pressKitGallery: 'https://www.cuchenmall.co.kr/shop/detail.php?pno=F8F5161CF94DF05793592F5FAB95138B'
 imageSearchKeywords:
   - electric rice cooker kitchen
-  - Zojirushi NP-HCC10 product photo
-  - Zojirushi rice cooker kitchen product photo
-  - electric rice cooker kitchen product photo
+  - Cuchen rice cooker photo
+  - 쿠첸 IH 전기압력밥솥 6인용
+  - 주방 밥솥 조리대
   - product photography kitchen lifestyle
 automationBuffer: true
+updatedAt: '2026-12-25T10:45:00.000Z'
 coverImage: >-
   /images/posts/2026-rice-cookers-model-deep-dive/electric-rice-cooker-kitchen-zojirushi-np-hcc10-product-cover.jpg
-coverImageAlt: electric rice cooker kitchen on a kitchen counter
-coverImageAltKo: 주방 조리대의 전기밥솥
+coverImageAlt: >-
+  Electric rice cooker on a kitchen counter (staged stock photo, not the
+  Cuchen CRH-TWK0670W)
+coverImageAltKo: 주방 조리대의 전기밥솥 연출 이미지(쿠첸 브레인 CRH-TWK0670W 실물 사진 아님)
 coverImageCredit: Photo by Sarah  Chai / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 7262361
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7262361/pexels-photo-7262361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T02:13:31.935Z'
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below were retrieved from the Coupang Partners affiliate API on 20 and 25 December 2026 (the same listing); prices are updated to public tracking on 25 December 2026 and change often. Product selection follows published specs and listed prices — not commission rates.
 
-## Zojirushi NP-HCC10: neuro fuzzy IH when winter meals start with rice
+A **6-person IH electric pressure rice cooker** is the workhorse class in Korea: it holds one dinner's worth of rice for four to six people and adds the sticky texture of pressure cooking. The **Cuchen Brain IH electric pressure rice cooker 6-person CRH-TWK0670W** brings that class to the mid-₩160,000s on Coupang. Per Cuchen's official product page it measures **258×355×271 mm (W×D×H)**, weighs **5.35 kg**, and is rated **AC 220 V / 60 Hz, 1,200 W**. The Korea Energy Agency (KEMCO) efficiency register (application no. 295250150) lists it at **Grade 1** — rated 1,200 W, standby power 1 W, and an annual energy cost of **₩13,000**. The inner pot uses a **premium Diamond King coating**; the lid is a **full-stainless clean cover (detachable inner-pot cover, one-touch release)** with a **triple power packing**. There is no voice guide. Cuchen's brand archive lists the launch year as **2023** and the colour as **White**. On 25 December 2026 the Cuchen Mall price was **₩199,000** (list price ₩259,000) and the public Coupang price was **₩162,820** (the 20 December affiliate API listing was **₩165,600**).
 
-The **Zojirushi NP-HCC10** is the North American 5.5-cup **induction heating (IH)** rice cooker that pairs **Neuro Fuzzy microcomputer control** with a deep menu stack—brown rice, GABA brown, porridge, steam, and cake—without stepping up to a pressurized pot. This deep-dive treats that single SKU as the anchor: published wattage, cup capacity, keep-warm behavior, and the circuit-sharing questions that matter when radiators run and the kitchen counter is already crowded.
-
-Verified against manufacturer and major retailer spec blocks checked **25 December 2026**—not a hands-on lab test of a physical unit.
-
-| Quick read | NP-HCC10 takeaway |
+| Decision checkpoint | CRH-TWK0670W takeaway |
 | --- | --- |
-| Heating | IH coil heats the magnetic inner pot directly (not a bottom hot plate) |
-| Control | Neuro Fuzzy = temperature feedback loops, not a dumb timer |
-| Capacity | 5.5 cups uncooked rice (about 1.0 L inner pot class) |
-| Best winter fit | Daily white rice + porridge/steam sides; long keep-warm for batch cooking |
-| Skip signal | Need pressure sticky rice, tiny 2-person footprint, or zero IH wattage on one breaker |
+| Form | **IH electric pressure rice cooker, 6-person**, triple power packing |
+| Capacity | **6-person** (KEMCO maximum cooking capacity 6 person); one measuring cup = one serving |
+| Size and weight | **258×355×271 mm**, **5.35 kg**, 220 V / 60 Hz, 1,200 W |
+| Energy | KEMCO **Grade 1**, standby **1 W**, **₩13,000** a year |
+| Inner pot and lid | **Premium Diamond King coating**, full-stainless pot compatible when bought separately, one-touch clean cover |
+| Menus | Soft white, fluffy white, mixed grain, 100% brown, nutritious pot rice, all-purpose steam, frozen-rice reheat modes + auto clean, inner-pot soaking |
+| Price | Coupang **₩162,820** on 25 Dec 2026 (20 Dec affiliate API **₩165,600**); Cuchen Mall **₩199,000** |
+| Winter fit | Pressure IH in a 258 mm-wide body; keep-warm adjustable from 69 to 80 °C |
 
-**Decision order:** (1) confirm **cup rating matches your household**—5.5 cups uncooked feeds roughly four to six eaters per batch; (2) check **120 V / about 1,230 W cooking draw** against the same outlet as a portable induction burner or microwave; (3) decide whether **non-pressurized IH** is enough or you need a pressure IH model for glutinous rice shortcuts.
+Compiled on **25 December 2026** against the Cuchen Mall product page (cuchenmall.co.kr, CRH-TWK0670W), the Cuchen brand archive (launch year 2023), Cuchen's official user manual (CRH-TWK0670W·TWK1070W series), the KEMCO efficiency register (application no. 295250150) and public price trackers — not a hands-on lab test of a physical unit in our office.
 
-| Your situation | Lean toward NP-HCC10 if… | Reconsider if… |
+## Why the Cuchen Brain 6-person CRH-TWK0670W anchors Korea's pressure-cooker class
+
+Cuchen's Brain line splits by pressure system and capacity under one name. This article's **CRH-TWK0670W** is the **IH electric pressure 6-person** base model; above it sit the **10-person CRH-TWK1070W** and the **Brain Dual Pressure CRH-TWK0640W**, which adds pressure selection on the same 6-person body. All three share the premium Diamond King coating, triple power packing and full-stainless clean cover, but the 0670W draws **1,200 W and ₩13,000 a year** — lower than the 10-person's 1,500 W and ₩19,000 — and costs ₩10,000 less at Cuchen Mall than the Dual Pressure (₩209,000).
+
+What blocks a 6-person IH pressure cooker at the shop is rarely the performance sheet — it is the **width and depth of the kitchen counter**. At 258 mm wide, this body is 41 mm narrower than the 10-person sibling (299 mm), and its 355 mm depth has to clear the backsplash plus the cord swing. It fits the narrow-counter class described in our [compact footprint scenario guide](/en/blog/2026-compact-footprint-cross-category-scenario-guide). Since its 2023 launch the price has drifted down, and on 25 December 2026 the public Coupang price sat in the low ₩160,000s.
+
+For how heating types and person-count labels differ across brands, see our [rice cooker explainer](/en/blog/2026-rice-cookers-explainer) — this article stays on the official sheet of the CRH-TWK0670W only.
+
+## CRH-TWK0670W specification snapshot
+
+| Item | Cuchen Brain CRH-TWK0670W (official) | Notes for buyers |
 | --- | --- | --- |
-| Heated apartment, rice most nights | You want fuzzy-adjusted texture and extended keep-warm | The counter only fits a 3-cup hot-plate cooker |
-| Mixed grain and brown rice weekly | Presets include brown, GABA brown, and harder/softer white curves | You already own a pressure IH cooker for 새알심 sticky rice |
-| Winter soup + rice routine | Porridge and steam presets share one sealed lid path | You refuse to wipe the steam vent cap after porridge boils over |
-| Solo but meal-preps 4 portions | One batch covers lunches; keep-warm holds until evening | You cook 1 cup uncooked daily—a smaller pot wastes less space |
+| Product and model | Brain IH electric pressure rice cooker 6-person (White), CRH-TWK0670W | Same on Cuchen Mall and the Cuchen archive |
+| Heating and pressure | IH electric pressure rice cooker, triple power packing | Pressure in atm is not published on the official page |
+| Capacity | 6-person | KEMCO maximum cooking capacity: 6-person |
+| Size and weight | 258 (W) × 355 (D) × 271 (H) mm, 5.35 kg | 355 mm depth plus cord and steam clearance |
+| Power | AC 220 V / 60 Hz, 1,200 W | Korean mains only |
+| Energy | Grade 1, standby 1 W, annual energy cost ₩13,000 | KEMCO application 295250150 |
+| Inner pot | Premium Diamond King coating / full-stainless pot compatible when bought separately / inner-pot soak | Diamond King coating as standard |
+| Lid and packing | Full-stainless clean cover (detachable inner-pot cover, one-touch release), triple power packing | Pressure packing is removable for washing |
+| Rice menus | Soft white, fluffy white, mixed grain, 100% brown, nutritious pot rice, all-purpose steam, frozen white rice, frozen mixed grain | Cuchen Mall's spec table summarises "white / mixed grain / quick white" |
+| Extra modes | Auto clean, inner-pot soak, quick cook (white, mixed grain) | Ten menu steps in the manual |
+| Reservation and keep-warm | Reservation 1–13 h (1 h steps), keep-warm 69–80 °C (1 °C steps, default 74 °C), reheat while keeping warm, auto keep-warm on/off | Keep-warm range from the manual |
+| Convenience | Fine taste adjustment, power-saving mode (after 1 min idle), easy-open handle | No voice guide |
+| Certification and maker | KC JK07004-25004, Cuchen Co., Ltd., made in Korea | Support 1577-2797 |
+| Release and price | 2023 launch, list price ₩259,000 | 25 Dec Cuchen Mall ₩199,000; Coupang ₩162,820 |
 
-For how fuzzy logic, IH, and multi-cook labels differ across brands, the category map lives in our [rice cooker explainer](/en/blog/2026-rice-cookers-explainer)—this article stays on the NP-HCC10 only.
+*Sources: Cuchen Mall product page (cuchenmall.co.kr/shop/detail.php?pno=F8F5161CF94DF05793592F5FAB95138B, read 25 December 2026), Cuchen brand archive (cuchen.com/archive-info-view.html?idx=691), Cuchen official user manual (CRH-TWK0670W·TWK1070W series, downloaded from Cuchen Mall), Korea Energy Agency efficiency register (certi_view_295.aspx?no=295250150), public price tracking (25 December 2026).*
 
-## NP-HCC10 specs, price band and menu list (checked 25 December 2026)
+## Capacity, 258×355×271 mm, 1,200 W and the energy label: reading the official sheet
 
-| Item | Zojirushi NP-HCC10 (published) | Practical note |
-| --- | --- | --- |
-| Type | IH rice cooker & warmer (non-pressurized) | Faster, more even wall heating than basic electric |
-| Capacity | 5.5 cups uncooked (manufacturer rating) | US cup measure; not Japanese rice-cup only |
-| Logic | Neuro Fuzzy (micom) | Adjusts heat after boil detection |
-| Cooking power | About 1,230 W @ 120 V, 60 Hz (US model) | Plan dedicated outlet during peak cook |
-| Keep-warm | Regular + extended keep-warm modes | Extended mode trades electricity for texture stability |
-| Inner pot | Nonstick-coated aluminum (magnetic) | No metal utensils; replace if coating flakes |
-| Lid | Detachable inner lid + steam vent cap | Porridge needs vent cleaning |
-| Menus (representative) | White (regular/softer/harder), mixed, sushi, sweet, brown, GABA brown, rinse-free, quick cooking, porridge, steam, cake | Cake/steam are bonus curves, not a full oven replacement |
-| Timers | Delay timer; melody/beep options | Delay requires safe room temperature water start |
-| Exterior | Stainless-steel tone body | Wider footprint than 3-cup travel cookers |
-| Dimensions (approx.) | About 10.1 × 14.9 × 8.1 in (W×D×H) | Depth matters against a backsplash |
-| Weight (approx.) | About 12 lb (5.4 kg) | Stable on counter; awkward to lift when full |
-| MSRP / street (US) | About $350 MSRP; about $280–$320 common street (Dec 2026 listings) | Bundles with replacement pots change effective price |
-| Certifications | UL-listed electrical path (US retail) | Treat as baseline safety, not taste guarantee |
+![Electric rice cooker on a kitchen counter (staged stock photo, not the CRH-TWK0670W unit)](/images/posts/2026-rice-cookers-model-deep-dive/body-zojirushi-np-hcc10-1.jpg)
 
-*Sources: Zojirushi US product page and major US electronics retailer spec tables, cross-checked 25 December 2026.*
+*Staged category example image (not a photo of the actual CRH-TWK0670W). Photo by Sarah Chai / Pexels*
 
-## Lid, inner pot and counter space next to a winter kettle
+### How many people does 6-person mean?
 
-The NP-HCC10 follows Zojirushi’s rounded “Micom” silhouette: a hinged outer lid, a **removable inner lid** for cleaning, and a **steam vent cap** that must be seated correctly or rim moisture sprays onto the cabinet. Winter porridge cycles push more foam than plain white rice—if you skip wiping the cap and inner lid gasket zone, the next week’s keep-warm period can smell stale. That is maintenance, not a defect, but it clashes with “set and forget” marketing.
+KEMCO's registered **maximum cooking capacity is 6-person**, and Cuchen's manual treats **one measuring cup as one serving**. That fits a household of four to six cooking once for a meal; for one or two people steaming one or two cups a day, the pot is larger than needed. The manual also adjusts the water line by grain and texture: older rice and soft rice go above the line, new-crop rice, soaked rice and firm rice below it. Even in a 6-person pot, cooking two or three servings means following the smaller water mark.
 
-**Inner pot handling:** IH demands a ferromagnetic pan. Zojirushi ships a dedicated pot; do not substitute a thin generic insert. The nonstick coating is what makes brown-rice presets practical; scratched metal exposes aluminum and ruins even heating.
+### Reading the energy label
 
-**Counter geometry:** At roughly 15 inches deep plus cord swing, the unit competes with a portable induction cooktop, electric kettle, and holiday travel gear charging brick in a [solo apartment layout](/en/blog/2026-solo-apartment-home-essentials-scenario-guide). Width is modest; depth is the surprise. Leave air gap behind the cooker for steam exhaust.
+KEMCO registers **Grade 1**, a rated input of **1,200 W**, standby power of **1 W** and an annual energy cost of **₩13,000**. That is **₩6,000 a year less** than the 10-person CRH-TWK1070W (₩19,000) and **₩2,000 less** than the 6-person Cuckoo CRP-LHTR0610FGWM (₩15,000). The figure is an annual label under standard use conditions that include both cooking and keep-warm, so an actual bill moves with daily cooking cycles, warm-holding hours and your electricity tariff tier.
 
-![Electric rice cooker on a kitchen counter (staged stock photo, not the NP-HCC10 unit)](/images/posts/2026-rice-cookers-model-deep-dive/body-zojirushi-np-hcc10-1.jpg)
+### What the official sources do not give
 
-*Staged category example image (not a photo of the actual product). Photo by Sarah Chai / Pexels*
+Neither the Cuchen Mall product page nor the KEMCO register lists **noise in dB**, **inner-pot volume in litres** or **maximum pressure in atm**. This article does not fill those gaps with guesses and quotes only what the official sheet publishes: **6-person, 1,200 W, 1 W standby, ₩13,000 a year, 258×355×271 mm and 5.35 kg**. Noise test conditions differ even between 6-person cookers of the same size, so with no catalogue figure we do not call it "quiet".
 
-**Cable and breaker math (illustrative):** Cooking at **about 1,230 W** on 120 V draws roughly **10.3 A**. A 15 A kitchen circuit shared with a **1,800 W induction plate** can exceed capacity if both run at peak. Either stagger meals or map circuits using the [induction cooktop buying guide](/en/blog/2026-induction-cooktops-buying-guide)—the same IH physics applies inside the rice cooker shell.
+### Ten menu programs and the triple power packing
 
-## Fuzzy logic curves, IH heat and multi-cook presets in practice
+The menu order in Cuchen's manual is **1 soft white, 2 fluffy white, 3 mixed grain, 4 100% brown, 5 nutritious pot rice, 6 all-purpose steam, 7 frozen white rice, 8 frozen mixed grain, 9 auto clean, 10 inner-pot soak**. Cuchen Mall's spec table summarises this as "white / mixed grain / quick white" and separately lists **quick cook (white, mixed grain)** and **frozen storage, keep-warm, reheat**. When you want curves with different textures — fluffy white, 100% brown, nutritious pot rice, all-purpose steam — follow the manual's menu order. The lid seals steam with a **triple power packing**, and the **full-stainless clean cover** releases with one touch for washing.
 
-### What Neuro Fuzzy actually changes
+### Reservation, keep-warm and power-saving settings
 
-Basic electric cookers often time out from “on” to “warm” with limited sensing. **Neuro Fuzzy** labeling on the NP-HCC10 means multiple temperature samples during soak, boil, and simmer phases adjust duration and power—not merely counting minutes. The visible outcome is fewer “dry top / wet bottom” complaints when water lines vary by a few millimeters or when you swap short-grain brands.
+Reservation runs from **1 to 13 hours** (1-hour steps, default 8 hours). Keep-warm temperature is adjustable from **69 °C to 80 °C** in 1 °C steps (default 74 °C), and pressing **[Keep warm] once** while warming starts a reheat cycle. After one minute without input in standby, the cooker enters **power-saving mode**. The manual warns that keep-warm after soup or steamed dishes without washing lets odours soak into the rice, so after steaming or pot rice, wash the clean cover and pressure packing before holding rice warm. The **rice scoop is sold separately**.
 
-That is different from Wi-Fi “smart” cookers: the NP-HCC10 has **no app requirement**. Fuzzy logic is also **not pressure**: you do not get elevated boiling points for speed; texture changes come from IH distribution plus curve shape.
-
-### IH versus hot plate on the same menu button
-
-On the NP-HCC10, **IH** excites eddy currents in the pot metal. Heat appears throughout the pot wall faster than a resistive disc under the center. Mixed-grain and brown presets benefit because the whole grain bed reaches soak temperature more evenly before the simmer hold.
-
-Trade-off: **power spikes** at startup. In winter, when space heaters already load wiring, a simultaneous microwave + rice cook start can trip a weak breaker. Check your panel before assuming “small appliance” means low draw.
-
-### Multi-cook presets: porridge, steam, cake, GABA brown
-
-Each menu stores a **heating curve**—pre-soak time, boil intensity, post-boil steam hold. Representative uses:
-
-- **Porridge:** longer boil monitoring; use vent cap cleaning afterward.
-- **Steam:** basket-style steaming above rice water line (accessory-dependent by bundle); useful for dumplings while rice finishes.
-- **GABA brown:** extended warm soak before cook to raise gamma-aminobutyric acid (manufacturer claim); adds time, not magic health outcomes.
-- **Cake:** gentle heating curve for spoon cakes; does not replace an [air fryer for crisp wings](/en/blog/2026-air-fryers-checklist).
-
-More presets do not fix wrong capacity: cooking **1 cup uncooked** in a 5.5-cup pot often yields a harder crust on keep-warm. Match batch size to household rhythm.
-
-### Keep-warm electricity (worked example)
-
-Assume **extended keep-warm** averages about **40–60 W** (manufacturer varies by ambient kitchen temperature; use this as planning math only).
-
-| Assumption | Value |
-| --- | --- |
-| Keep-warm power | 50 W (mid estimate) |
-| Hours per day on warm | 8 h (cook dinner, hold for lunch prep) |
-| Energy | 50 W × 8 h = 0.4 kWh/day |
-| US residential rate | $0.16/kWh (EIA US average band, late 2026 planning figure) |
-| Daily cost | 0.4 × $0.16 ≈ **$0.06/day** |
-| 90 winter days | ≈ **$5.40** season line item |
-
-If you never keep warm more than an hour, cost collapses—but many buyers choose Zojirushi specifically for **texture-safe holding**. Budget electricity separately from hardware price.
-
-### Third-party anchor
-
-The **US Department of Energy** publishes average residential electricity prices by sector; use those figures when translating wattage into seasonal cost—not influencer “pennies per bowl” claims. **UL** listing on the US SKU addresses electrical safety construction; it does not certify taste. Consumer agencies in several countries advise cleaning removable lids and vents on humid kitchen appliances—guidance that applies to porridge-heavy winter use.
-
-## What the NP-HCC10 does well, where it falls short, and four common mistakes
+## Strengths and weaknesses: who should buy CRH-TWK0670W and who should skip
 
 **Strengths**
 
-- **IH + fuzzy pairing** tightens white and brown rice consistency versus entry hot-plate cookers at similar cup ratings.
-- **Extended keep-warm** suits batch cooking during heating season when second meals happen hours later.
-- **Deep menu stack** (GABA brown, rinse-free, hardness tweaks) without pressurized valve maintenance.
-- **Detachable inner lid** simplifies mold-prone gasket areas compared with sealed one-piece lids on some budget units.
-- **Clear beep/melody control** helps shared walls in apartment buildings.
+- **6-person IH electric pressure** at a public Coupang price of **₩162,820** on 25 December 2026 (Cuchen Mall ₩199,000).
+- KEMCO **Grade 1**, rated **1,200 W**, standby **1 W**, **₩13,000** a year.
+- **Ten manual menus** (soft white, fluffy white, mixed grain, 100% brown, nutritious pot rice, all-purpose steam, two frozen-rice modes, auto clean, inner-pot soak) plus quick cook.
+- **Premium Diamond King coated** inner pot, one-touch **full-stainless clean cover**, **triple power packing**.
+- A narrow **258×355×271 mm, 5.35 kg** body; reservation 1–13 h, keep-warm 69–80 °C, reheat.
 
 **Weaknesses**
 
-- **Non-pressurized** design cooks sticky/glutinous specialties slower than Korean pressure IH lines.
-- **5.5-cup minimum practical batch** still skews large for true single-serving cooks.
-- **Premium street price** buys control tech, not a second appliance—steam/cake remain niche.
-- **Nonstick lifespan** caps long-term ownership; replacement inner pots add TCO.
-- **120 V US model** is not the 220 V SK market SKU—verify voltage before importing.
+- **No voice guide** — the Cuchen Mall spec table marks voice navigation as "none". The same-name Dual Pressure CRH-TWK0640W has voice guidance.
+- **No pressure selection (Dual Pressure)** — this is the pressure-only base model; households needing an unpressurised mode should look up the line.
+- **The full-stainless pot is not included** — it is bought separately and then compatible.
+- **Rice scoop sold separately**; no official **dB, litre or pressure-in-atm figures**.
+- As a 6-person pot, it is oversized for one or two people cooking small batches daily.
 
-**Common mistakes**
+**Who should buy** the CRH-TWK0670W: a household of four to six alternating white and mixed-grain rice daily and wanting IH pressure texture in the mid-₩160,000s, with a counter roughly 260 mm wide and no need for voice prompts. In a narrow studio counter — the setup covered in our [solo apartment scenario guide](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — the 258 mm width is a plus.
 
-1. **Sharing a weak power strip** with induction cooking and the rice cooker on full IH start.
-2. **Using metal utensils** in the inner pot—micro scratches accelerate coating failure.
-3. **Ignoring vent cap residue** after porridge, then blaming “keep-warm” for sour smell.
-4. **Buying 5.5 cups for one person** who eats 0.5 cup uncooked daily—leftover rice hardens on extended warm.
+**Who should skip** it: one- or two-person households cooking one or two bowls a day, anyone who needs **unpressurised / pressure selection (Dual Pressure)** or a **voice guide**, or a larger household that needs the **10-person** capacity.
 
-## Who should buy the NP-HCC10 and who should skip it
+## CRH-TWK0670W versus CRH-TWK1070W, CRH-TWK0640W and Cuckoo Master Chef: the fork and common mistakes
 
-**Who should buy**
+| Item | Cuchen Brain CRH-TWK0670W | Cuchen Brain CRH-TWK1070W | Cuchen Brain Dual Pressure CRH-TWK0640W | Cuckoo Master Chef Twin Pressure CRP-LHTR0610FGWM |
+| --- | --- | --- | --- | --- |
+| Line and capacity | IH electric pressure, 6-person | IH electric pressure, 10-person | Dual Pressure IH electric pressure, 6-person | IH electric pressure, 6-person |
+| Size and weight | 258×355×271 mm, 5.35 kg | 299×402×293 mm, 6.84 kg | 258×355×271 mm, 5.35 kg | 383×262×260 mm (W×L×H), 7 kg |
+| Rated power | 1,200 W | 1,500 W | 1,200 W | 1,090 W |
+| Energy | Grade 1 · ₩13,000 | Grade 1 · ₩19,000 | Grade 1 · ₩13,000 | Grade 1 · ₩15,000 |
+| Inner pot | Premium Diamond King coating | Premium Diamond King coating | Premium Diamond King coating | Eco stainless curved |
+| Voice guide | None | '-' on the Cuchen Mall spec table | Voice guide | Not stated on Cuckoo's page |
+| Price, 25 Dec 2026 | Coupang ₩162,820 · Cuchen Mall ₩199,000 | Cuchen Mall ₩219,000 | Cuchen Mall ₩209,000 | 20 Dec affiliate API ₩339,010 |
 
-- **Households of three to five** eating rice four or more nights per week who want **IH texture** without pressure-valve upkeep.
-- **Brown and mixed-grain cooks** who need more than a single white-rice timer curve.
-- **Winter batch cooks** making soup rice, porridge breakfasts, or lunch portions held on extended warm.
-- **Renters** upgrading from a $40 hot-plate cooker who already verified **counter depth and breaker headroom**.
+*Cuchen Mall product pages (CRH-TWK0670W, CRH-TWK1070W, CRH-TWK0640W, read 25 December 2026), Cuckoo's official page (cuckoo.co.kr, CRP-LHTR0610FGWM), KEMCO applications 295250150, 295230106, 295250146 and 295250418. The Cuckoo price is the 20 December 2026 Coupang Partners API figure; check current Coupang pricing separately.*
 
-**Who should skip**
+If you need more capacity, step up to the **10-person CRH-TWK1070W** (299×402×293 mm, 6.84 kg, 1,500 W, ₩19,000 a year). If you want pressure selection, take the **Brain Dual Pressure CRH-TWK0640W** (same 258×355×271 mm body, voice guide). If you want Cuckoo's eco stainless curved pot and direct-touch controls, the **Cuckoo CRP-LHTR0610FGWM** is the rival — note its 383 mm width before measuring the counter.
 
-- **Pressure-rice loyalists** cooking glutinous tong sweet rice weekly—pressure IH models shorten that job.
-- **Tiny-kitchen minimalists** who only need 3-cup capacity—footprint and warm cost overweight the benefit.
-- **Homes with hard, uncleanable water** if you will not descale or replace pots—nonstick + mineral film ages fast.
-- **International buyers** without matching **voltage/frequency** support—importing the US NP-HCC10 into 220 V regions needs a transformer strategy, not a plug adapter alone.
+1. **Reading "6-person" as six fixed servings** — one measuring cup is one serving, and two or three servings need a lower water mark.
+2. **Assuming the full-stainless pot is in the box** — Cuchen Mall states the full-stainless pot is compatible only when bought separately.
+3. **Expecting a voice guide** — the CRH-TWK0670W has none.
+4. **Confusing pressure selection with pressure cooking** — the Dual Pressure line is the sibling CRH-TWK0640W.
+5. **Holding steam or pot rice on keep-warm unwrapped** — the manual warns of odour transfer; wash the clean cover and packing first.
 
-## NP-HCC10 next to the Tiger JKT-S10U IH line
+## One-year electricity sketch and other winter kitchen loads
 
-The **Tiger JKT-S10U** (5.5-cup IH, tacook synchronized cooking) is the clean rival: similar US cup class, IH hardware, and fuzzy-class micom curves, but Tiger emphasizes **cooking rice and a synchronized protein tray** in one cycle.
+KEMCO registers an **annual energy cost of ₩13,000** (standard use conditions including cooking and keep-warm). That is ₩2,000 less than the 6-person Cuckoo CRP-LHTR0610FGWM (₩15,000) and ₩6,000 less than the 10-person CRH-TWK1070W (₩19,000).
 
-| Topic | Zojirushi NP-HCC10 | Tiger JKT-S10U |
+| Cost line | Formula | Approx. annual |
 | --- | --- | --- |
-| Heating | IH | IH |
-| Pressure | No | No |
-| Capacity class | 5.5 cups uncooked | 5.5 cups uncooked |
-| Signature trick | Extensive grain/hardness/GABA presets | Tacook tray sync with rice cycle |
-| Keep-warm focus | Extended warm tuned for texture | Warm + tacook programming |
-| Street price band (US, Dec 2026) | About $280–$320 | About $260–$300 (listing-dependent) |
-| Best if… | Grain texture tuning and porridge/steam variety matter most | You want one-pot rice + steamed protein without a second pan |
-| Skip if… | You need synchronized tray meals every night | You prefer Zojirushi’s brown/GABA curve depth |
+| KEMCO annual label | Standard-condition label value | ₩13,000 |
+| Standby 1 W always on | 1 W × 24 h × 365 = 8.76 kWh × ₩160 | about ₩1,400 |
+| 10-person sibling CRH-TWK1070W | KEMCO label value | ₩19,000 (+₩6,000) |
+| Cuckoo CRP-LHTR0610FGWM | KEMCO label value | ₩15,000 (+₩2,000) |
 
-This is not a full bench test; for hot-plate versus IH shopping at the category level, start with the [rice cooker heating-type explainer](/en/blog/2026-rice-cookers-explainer) before choosing between these two IH SKUs.
+The standby arithmetic assumes 1 W continuously, whereas the cooker enters power-saving mode after one minute idle. An actual bill moves with daily cooking cycles, warm-holding hours and your tariff tier. In a winter kitchen, a 1,200 W rating can stack with a portable induction hob or electric kettle on the same outlet — check circuit separation in our [induction cooktop buying guide](/en/blog/2026-induction-cooktops-buying-guide). For storing rice and side dishes through winter, plan the counter flow together with the [refrigerator buying guide](/en/blog/2026-refrigerators-buying-guide).
 
-## Where to buy: Zojirushi NP-HCC10
+## Where to buy: Cuchen Brain IH Electric Pressure Rice Cooker 6-Person CRH-TWK0670W
 
-These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+The listing below was returned by the Coupang Partners affiliate API on 20 December 2026 — the Korean-market Coupang listing for the **Cuchen Brain IH electric pressure rice cooker 6-person (CRH-TWK0670W)**. The same listing's public Coupang price was **₩162,820** on 25 December 2026 (the 20 December affiliate API listing was **₩165,600**). Prices and stock change often — confirm the model code **CRH-TWK0670W** and colour (**White**) at checkout.
 
-### 1. 4-in-1 Multifunctional Breakfast Machine Household Electric Oven Toaster Sandwich Maker Fried Hot Pot Rice Cooker — $38.47
+**Note for readers outside Korea:** This card is a Korean-market Coupang listing priced in Korean won (₩), a different market from US or EU retail pricing, and it may not ship internationally. Before buying, check the unit's voltage (220 V / 60 Hz), plug type, and whether international shipping is available. The CRH-TWK0670W is a Korean 6-person pressure cooker measuring 258 × 355 × 271 mm and weighing 5.35 kg — confirm your counter depth, outlet and voltage before ordering.
 
-![4-in-1 Multifunctional Breakfast Machine Household Electric Oven Toaster Sandwich Maker Fried Hot Pot Rice Cooker — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sb054facde9f848dda26214c34379fe01e.jpg)
+### 1. Cuchen Brain IH electric pressure rice cooker, 6-person, White, CRH-TWK0670W (쿠첸 브레인 IH 전기압력밥솥 6인용, CRH-TWK0670W, WHITE) — ₩162,820
 
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Ez8FZhwLQzD6cSR7Z4ZYHzYbjnNT7tXC97zF0OwYnPw9NgbHP8KYecO0L1LLLxL8jjFJooyLV5ebksy0HGh5zQjmMuCCX4RFZrCu2qfjWtEnhyYnienT2xGtDIa0rHvLrGYMBIB3fJyf134ExmtoYbkX93s9swlBQkIrQvkfBJHjlSDkhRFT53Y8qQypKlv1MiEzhRiay4qMqh0hPrLdRp50WRn5672bxHEkCM69wJckE9uJdZkw4b1r33xhP2tXBRO6VtAFehIcodyTuUZ9HM0R56QmVFKewd2IOSAbko64jCMCaYYQUyUyPrt1Vx1ZEDcbS4kjXywmYE0xZ96zY6fnpJEuY1MC9g5WZqRQtZKFV0VvlCbo3nmsrXDLkvxKr0Z1y1DYjxhytpuWzgWfJZaJvwftfDmDCzhe1JC6BTTwMlMUAp66omAhxX5OFDQqg4SewrTQZtsQzxNbdVMFS4RSwvIoZbl5NW2vtHLqRSc4CUS8a9cq2b9I8iUPYSVuF2hrpzq1jdHhkCShnJi2zRjKD0N8uBTJMp2mzngFnskn5XfkJG10Z3oqTALiJulktj16jhAVMjIoq91uQAgegCyhhP1hvJiYNWKC38ObqmSH58EvXZDBA3XwXlWi4W02vh8NgOqwihJRCVUnIS13mZlkRWihpxOKm8LZP0UFuz5jhizPKsGolniQiBUUdnTLjfEGHHGsnDFMU" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+![Cuchen Brain IH electric pressure rice cooker, 6-person, White, CRH-TWK0670W — official Coupang Partners listing image](https://ads-partners.coupang.com/image1/43HHDgsv3N5DSSnX4_1yPQT0KijZpe81RCRzPRfpRQRNuleIon2LCx-W3AQPFRpXcFcHqS8kN-zv1k1LE2rK8fnWorprFv7kKAWZxpYnjRmKYKpLBIYN-1-JPLlzyM7Lxun43-3asc-LXMIg-6NorXgvZinLJfh4D5Zq9zUesslc36GPMMv8qQGloHUMmwYs0IfWcvCR9GLADzOs4v8qMoc9Mmzl5WNRSpUfzwpSa2nFVYN_XSOZHVfMhj8N2ZfezKXu3LgFF1tEJw8e0c72OU2oeQ218PXmLSKyO-HzNMN7b0CSaNkTifydV6a8HY1l8WrCf7MnBheSzdF2RVoxZBaxN8BRjy-triMIpQ3tNvtmpXLLCTtrgZdPhcZDPDLcpHFYWW0UvjO_gfKW_uMefAlHr8HvBz96Z5DGq4Y8fYpAlQAgmIyeunSKRet98qJ4-rT5xQlqgL4h7FB_GneKPLUENfbFk_jXll9Kjgxg6LiF3oynlUUWZw5tDZTDKEeYmJFQjlspoxZBe8Gp8rGqpJWz3aw-JGZ1kJpETyWIThO0ivKj)
 
-### 2. Midea Healthy Rice Cooker 3L No Coating Stainless Steel Liner Pot Electric Cooker Rice Cooking Porridge Cooking Soup Stewing — $107.25
-
-![Midea Healthy Rice Cooker 3L No Coating Stainless Steel Liner Pot Electric Cooker Rice Cooking Porridge Cooking Soup Stewing — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S79fa51bc65204d1f97a548e203060774I.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mtBEbj2wWB0A307TKHd0ICXFjIRf721DTlH5Kx8tH3tzf8VOSMnopVzgkpiSQDLdNEER4D4kROMX8XwL7MkS0Iy31lKEpfPMTlQLqs45JXVx1CqVOphJK9GmJKltRx1lG2i15B7FUrjOB3oSR00PLTCexHo7QU4Q9EMiCHwa9gV9Rz7hEyOxz3b0GHbQJ5KjAsqWPKnUcDwrfFz619pTC6DbvG0aHEUo0Agb7MzzHDGLeD0MG4BR5O545akK2w8Xd9RH4AavnP0weqdt5NT01gmFwQQ1usaXHoVDHrupuiyaGuqf0DTFM4xmCH37aM967iwgJK8Cxosutj82ThGBk7qrPLjD2rZWcWZnOFeqsdqszEJaToYfLuUlFtmHZVsBILqbxpbVUyH7BSfbEMfvmIxIniDPIXudasfa7uAYWlU2GEKoNYw0sU9pnrqUC3YlOQDImiLYKVzJDojjGTkTazEEQbSyTaduThC9pN4y6FHLU13kkRx6qe0hWENeomp8TzFJw0eP7LKdKwhFBEoA3IQiRHjKG99Q4GUTp3xOB5tWgJGmbIdtdbQzlMWbN7JrvViNFcwRGf3hUNvkM7zQ8xTKsownrCil6FqX6zhfcsJjKshpyqAZ7buYPzeuVAvjeAN7Llt3TwKhNNNPkUplRtiUbKltV1TrivOV8NtZG6mt18TsurSPPKRgvl6JC0Ytf4DhBJ8qKfw6Q" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+<p><a href="https://link.coupang.com/a/jDvzwfvueq" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on Coupang →</strong></a></p>
 
 ## FAQ
 
-### Does the NP-HCC10 need pressure for good white rice?
+### Is the CRH-TWK0670W a pressure cooker?
 
-No. The NP-HCC10 is **non-pressurized IH**. It targets consistent white, brown, and mixed rice through fuzzy curves and even IH heating. Pressure models can shorten some glutinous styles, but they add valve and gasket maintenance the NP-HCC10 avoids.
+Yes. Cuchen Mall names it an **IH electric pressure rice cooker, 6-person**, and it uses **triple power packing**. Maximum pressure in atm is not published on the Cuchen Mall page or the KEMCO register, so this article does not quote it.
 
-### How is Neuro Fuzzy different from a “digital” rice cooker?
+### How many people does it serve?
 
-“Digital” sometimes means a timer with a LCD. **Neuro Fuzzy** specifically implies multi-stage temperature sensing that adjusts cook time and power. If a listing only says “digital” without inner-pot sensing language, assume timer-style control unless the spec page proves otherwise.
+**6-person.** KEMCO also registers the maximum cooking capacity as 6-person, and the manual treats one measuring cup as one serving. It suits a household of four to six for one meal; for two or three servings, use the lower water mark.
 
-### Can the NP-HCC10 run on the same outlet as a portable induction burner?
+### How much electricity does it use?
 
-Often **not at simultaneous peak**. The cooker draws about **1,230 W** while cooking; a **1,800 W** portable plate pegs both together over a 15 A, 120 V circuit. Stagger starts or use separate circuits—same guidance as mapping outlets in an [induction cooktop guide](/en/blog/2026-induction-cooktops-buying-guide).
+KEMCO registers **Grade 1**, rated **1,200 W**, standby **1 W**, and an annual energy cost of **₩13,000**. That is a standard-condition label, so the actual bill depends on cooking cycles, keep-warm hours and your tariff tier.
 
-### Is extended keep-warm safe overnight?
+### Does it have a voice guide?
 
-Manufacturers design keep-warm for same-day holding, not indefinite storage. Extended warm above roughly **12 hours** risks dryness and bacterial growth if the lid is opened repeatedly. Refrigerate leftovers instead of using the cooker as a refrigerator replacement—especially in warm kitchens during holiday cooking marathons.
+No. The Cuchen Mall spec table marks voice navigation as **"none"**. The same-name model with voice guidance is the **Brain Dual Pressure CRH-TWK0640W**.
 
-### NP-HCC10 or a basic 3-cup hot-plate cooker for one person?
+### Can I switch to a full-stainless inner pot?
 
-For **one person eating small daily batches**, a 3-cup hot-plate model costs less, draws less power, and occupies less depth. Choose the NP-HCC10 when you routinely cook **larger batches**, need brown/GABA curves, or value extended keep-warm for meal prep—not when counter space and wattage are already tight in a [compact kitchen setup](/en/blog/2026-solo-apartment-home-essentials-scenario-guide).
+Cuchen Mall states the **full-stainless pot is compatible when bought separately**. The pot in the box has a **premium Diamond King coating**.
 
-**Verdict:** The Zojirushi NP-HCC10 is worth the premium when **IH plus fuzzy grain control** and **extended keep-warm** match how your household actually eats rice through winter. Skip it if you need **pressure shortcuts**, **minimal wattage**, or **sub-3-cup batches**—a simpler cooker or a pressure IH line will fit better.
+### How do reservation and keep-warm work?
 
-**Further reading:** [Rice cooker fuzzy logic, IH, and multi-cook: what the spec sheet really changes](/en/blog/2026-rice-cookers-explainer) · [Portable vs built-in induction: circuit and pan-fit checklist](/en/blog/2026-induction-cooktops-buying-guide) · [Solo apartment essentials scenario guide](/en/blog/2026-solo-apartment-home-essentials-scenario-guide)
+Reservation runs from **1 to 13 hours** (1-hour steps, default 8 hours), and keep-warm is adjustable from **69 to 80 °C** (1 °C steps, default 74 °C). Pressing [Keep warm] once starts a reheat cycle.
+
+### What is the noise level in dB?
+
+Neither the Cuchen Mall product page nor the KEMCO register lists a **dB figure**, so this article does not state one.
+
+## Buy today, step up to the 10-person or Dual Pressure model, or walk away
+
+**Buy today** if a household of four to six cooks IH pressure rice daily and **6-person, 1,200 W, Grade 1, ₩13,000 a year** is enough. The Coupang price on 25 December 2026 was **₩162,820**; the 20 December affiliate API listing was **₩165,600**. Public tracking shows a three-week average of **₩167,548** (Lowchart) and a 30-day high of **₩189,000** (Shopping Jipsa) — if you are not in a hurry, watch the price for a few days.
+
+**10-person**: for hosting or batch cooking, the **CRH-TWK1070W** (299×402×293 mm, 6.84 kg, 1,500 W, ₩19,000 a year; Cuchen Mall ₩219,000). The controls are similar, but the counter needs 41 mm more width.
+
+**Dual Pressure**: the same 6-person body with pressure selection and a voice guide is the **CRH-TWK0640W** (258×355×271 mm, 5.35 kg, 1,200 W, ₩13,000 a year; Cuchen Mall ₩209,000).
+
+**Cuckoo side**: for an eco stainless curved pot and direct-touch controls, see the **CRP-LHTR0610FGWM** (1,090 W, ₩15,000 a year, 20 December affiliate API ₩339,010). At 383 mm wide, measure the counter first.
+
+**Walk away** if you are a one- or two-person household cooking one or two bowls daily, or if you need pressure selection, a voice guide or 10-person capacity. If a 6-person pot feels oversized for a narrow kitchen, compare smaller capacities in our [solo apartment scenario guide](/en/blog/2026-solo-apartment-home-essentials-scenario-guide).
+
+**Further reading:** [Rice cooker IH, pressure and fuzzy menus explained](/en/blog/2026-rice-cookers-explainer) · [Portable vs built-in induction: circuit and pan-fit checklist](/en/blog/2026-induction-cooktops-buying-guide) · [Compact footprint scenario guide](/en/blog/2026-compact-footprint-cross-category-scenario-guide) · [Solo apartment essentials scenario guide](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) · [Refrigerator buying guide](/en/blog/2026-refrigerators-buying-guide)
