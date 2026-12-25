@@ -38,7 +38,7 @@ coverImageSourceUrl: >-
 updatedAt: '2026-12-24T10:15:01.676Z'
 publishedAt: '2026-12-24T06:50:21.579Z'
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 ## 겨울에 집 비울 때, S340이 먼저 떠오르는 이유
 
@@ -176,22 +176,6 @@ publishedAt: '2026-12-24T06:50:21.579Z'
 | 맞는 경우 | 월정액 없이 실외 팬틸트 | 이미 링 알람·Alexa에 묶인 가구 |
 
 전면 대결 벤치가 아닙니다. 해상도·저장 유형은 [홈 IP 카메라 해설](/ko/blog/2026-smart-home-cameras-explainer)에서 이어서 보세요.
-
-## S340 액세서리, 가격 확인한 것만
-
-아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
-
-### 1. Eufy SoloCam S340 E30 E42 및 4G LTE Cam S330용 보안 카메라 태양 및 비 덮개 실외 카메라 설치를 위한 넓은 홈이 있는 챙 — 12,250원
-
-![Eufy SoloCam S340 E30 E42 및 4G LTE Cam S330용 보안 카메라 태양 및 비 덮개 실외 카메라 설치를 위한 넓은 홈이 있는 챙 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/HIuUk1t_inyJC9zRHGz0HwVD0D8Vclp_QcZ5SYJSjJZg0vTN9C4mk1JV3DidB7wyjB2zOSCZgiWymNqrwdiw7mqBYCpJ0gKiJYY2o59VIPCjQ8Ug6vYiftCJ04PIT20W08RTtE6bEOYt4KIjFcg7Mi8osgz6RHvkXvEm4maBSkc0K7uCXPrhfkFhKJR0XCRtPwUV1KQtqYU4t5vTDfaT1X0Xes_IZl6M_kN6aUs7Rwg_xvmlJkyegMIN730kejUYLT34N7Y6GAtavF_HvW7Lu_m1I6VoJiSiS6FkylAjYngFRNsLPEvIKzXSk70mVhHqrtvOsxxgWASim-Sug-p6eZG8eo0MC5bF3BaiJHJtEvpfwx8tmbyZ2AHzR-UfbPNC7oHuAbosbrIbd24EhDIB7NP9daXTNeB8avphCpq7sQh427zWpa-A2dzYKzve_Q6JQmSnhL4AGsK380364WsSVfIowaj-QpoZymkRjln5iAKYH5_1VEfhucFGxzmndkVPp87pKiW61aP7x7FxPSiVW71QIgBXrJab5Ev1Ici5e_ahP34=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9884330485&itemId=29614647765&vendorItemId=96516939690&traceid=V0-153-02d576c45b3b47f9&requestid=20261224130113385110763474&token=31850C%7CMIXED&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 2. Tonton 거터 마운트 브라켓 Eufy SoloCam S340 E30 S330 호환 — 45,400원
-
-![Tonton 거터 마운트 브라켓 Eufy SoloCam S340 E30 S330 호환 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/YTvIw692-k7yMP8wYS4cVCi1yDM8zbqrshiAvj3INqnxkKrk9mRy0VIzFggWk_4_4j84vjUaRe_1AQcz8NxeMF_6yddOEKB9U2NoBdULzSmNC8Po-wMXJXtVIOGLvQnvgkip0rY1DQagaCTweq4UxX9dmgZpdcuy9aTHoB2nfcWXSoLG2kpPVq0BKDP82ADFJrPIzS3M1scfq63T5DhVJQ6OO6FzbPrrlvZ1Suc8QiCzwJZASZLI59bVoM_xdHafYYL0R_bnErm_nIJl6wliBt_p1z1N5Pqoyele-8F6x7bgxe4T3udQSzYKfjx3_dfzkEeeXYtNRbLNYEkkBO6aHwQt8RWV2UrmncbnZGjuALH_bu2DZxayIg218x2eeTg_RS5YGWMFq3NCaBuAn-zE-LUaREZE7gdmQSb2h3jxrHpFyU1UUfxB0D2O_FeDzJ89ErMMTn9Z_00DaQXmaWvBJPBTtK5t37ZASYe8q834I9KM-4JW0AmVpkopcTY_oMNaB4nPJaJYHeyCwA2TmEOd2sYslTtXI2zP_AhqU3_Obe1_Vug=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9883916963&itemId=29613223213&vendorItemId=96515635459&traceid=V0-153-13442c4eea6a78ea&requestid=20261224130113385110763474&token=31850C%7CMIXED&pt=0&slot=6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
