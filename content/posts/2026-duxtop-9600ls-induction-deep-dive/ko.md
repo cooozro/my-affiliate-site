@@ -87,7 +87,7 @@ coverImageSourceUrl: >-
 
 코드가 짧으면 본체가 콘센트 옆에 고정되고, **전자레인지와 같은 GFCI**를 쓰면 레벨 10에서 차단기가 내려갈 수 있습니다. [이동식 vs 빌트인 인덕션 가이드](/ko/blog/2026-induction-cooktops-buying-guide)에서 **220V·120V 회로 계산**을 더 다룹니다.
 
-겨울 1–2인 가구 리듬은 국물 4–6단, 볶음 8–10단 후 유리면을 식혀 닦는 패턴이 많습니다. **1구**라 밥은 [전기밥솥 IH](/ko/blog/2026-rice-cookers-explainer)나 [에어프라이어](/ko/blog/2026-air-fryers-checklist)로 나눕니다. 반대편 [공간난방기](/ko/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide)와 함께 쓸 때 화염 없이 조절되는 점이 장점입니다.
+겨울 1–2인 가구 리듬은 국물 4–6단, 볶음 8–10단 후 유리면을 식혀 닦는 패턴이 많습니다. **1구**라 밥은 [전기밥솥 IH](/ko/blog/2026-rice-cookers-explainer)나 [에어프라이어](/ko/blog/2026-air-fryers-checklist)로 나눕니다. 반대편 **공간난방기**와 함께 쓸 때 화염 없이 조절되는 점이 장점입니다.
 
 ## 출력 단계, 냄비 호환, 안전 잠금이 막는 것
 

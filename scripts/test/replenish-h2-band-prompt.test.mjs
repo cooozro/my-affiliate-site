@@ -19,14 +19,18 @@ import { buildWriterSystemPrompt } from "../automation/writer-system-prompt.mjs"
 import { buildCursorPrompt } from "../automation/run-cursor-replenish.mjs";
 import {
   AIPICK_D2_BAND_LINE,
+  AIPICK_D2_CHECKLIST,
   AIPICK_D2_H2_BUDGET,
   AIPICK_D2_H2_MAX,
   AIPICK_D2_H2_MIN,
   AIPICK_D2_H2_TARGET,
+  AIPICK_D2_INTERNAL_LINKS_MAX,
+  AIPICK_D2_INTERNAL_LINKS_MIN,
   buildD2HintFromIssues,
   ensureBandInstructions,
   formatPreviousFailureBlock,
 } from "../lib/aipick-band-prompt.mjs";
+import { MAX_RELATED_GUIDE_LINKS, MIN_RELATED_GUIDE_LINKS } from "../lib/related-guides.mjs";
 import {
   AIPICK_D2_H2_MAX as GATE_H2_MAX,
   AIPICK_D2_H2_MIN as GATE_H2_MIN,
@@ -88,6 +92,9 @@ function assertBandBlock(text, label) {
   assert.match(text, /지금 구매/, `${label}: KO promo wording list missing`);
   assert.match(text, /buy now/i, `${label}: EN promo wording list missing`);
   assert.match(text, /At most 2 affiliate links/i, `${label}: affiliate cap missing`);
+  assert.match(text, /Internal links to other posts/i, `${label}: internal-link cap statement missing`);
+  assert.match(text, /3–5 different published slugs|at least 3 and at most 5/i, `${label}: internal-link 3–5 band missing`);
+  assert.match(text, /internal links to other posts: \d+ \(max 5\)|max 5/i, `${label}: internal-link max 5 cap missing`);
   assert.match(text, /BEFORE writing/i, `${label}: pre-write self-check missing`);
   assert.match(text, /AFTER writing/i, `${label}: post-write self-check missing`);
 }
@@ -104,6 +111,18 @@ function assertBandBlock(text, label) {
   assert.match(AIPICK_D2_BAND_LINE, /H2 count 5–9/);
   assert.match(AIPICK_D2_H2_BUDGET, /awk/);
   assert.equal(AIPICK_D2_H2_TARGET, "7–8");
+  // internal links to other posts: prompt cap mirrors the gate (unique slugs, max 5)
+  assert.equal(AIPICK_D2_INTERNAL_LINKS_MAX, 5);
+  assert.equal(AIPICK_D2_INTERNAL_LINKS_MIN, 3);
+  assert.equal(AIPICK_D2_INTERNAL_LINKS_MAX, MAX_RELATED_GUIDE_LINKS);
+  assert.equal(AIPICK_D2_INTERNAL_LINKS_MIN, MIN_RELATED_GUIDE_LINKS);
+  assert.match(AIPICK_D2_BAND_LINE, /Internal links to other posts: 3–5 different published slugs/);
+  assert.match(AIPICK_D2_BAND_LINE, /\(max 5\)/);
+  assert.match(AIPICK_D2_H2_BUDGET, /at least 3 and at most 5 different post slugs/);
+  assert.match(AIPICK_D2_H2_BUDGET, /6 or more distinct slugs blocks publish/);
+  assert.match(AIPICK_D2_H2_BUDGET, /internal links to other posts: N \(max 5\)/);
+  assert.match(AIPICK_D2_CHECKLIST, /Internal links to other posts: ___ different post slugs/);
+  assert.match(AIPICK_D2_CHECKLIST, /more than 5 blocks publish/);
 }
 
 // ── 2. Replenish request instructions (cursor-draft-request.mjs) ─────────
