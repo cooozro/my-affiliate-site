@@ -1289,6 +1289,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 action cams for travel buying guide 사용법",
       "at": "2026-12-25T05:36:38.418Z"
+    },
+    {
+      "writingMode": "benchmark",
+      "contentProfile": "scenario-guide",
+      "topicId": "meta-solo-apartment-essentials",
+      "toneVariant": "checklist-hook",
+      "slug": "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+      "fallbackFrom": null,
+      "fallbackReason": null,
+      "keyword": "single person apartment essential appliances buying guide 2026",
+      "at": "2026-12-25T07:44:52.683Z"
     }
   ],
   "modelPickHistory": [

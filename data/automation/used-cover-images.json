@@ -3553,6 +3553,23 @@
       "contentHash": "45a10ea99de15ab79d361433d400cbb2044da5f395fe573f34d2aa45c56f319b",
       "provider": "pexels",
       "registeredAt": "2026-12-25T05:36:01.322Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-25T07:43:22.001Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+      "url": "https://images.pexels.com/photos/41380025/pexels-photo-41380025.jpeg",
+      "assetKey": "pexels:41380025",
+      "hash": "dae7846cecf8b703b7dca4ec5da67c7e053fc6490e870335bf42f85fe54b68d5",
+      "contentHash": "dae7846cecf8b703b7dca4ec5da67c7e053fc6490e870335bf42f85fe54b68d5",
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T07:43:42.351Z"
     }
   ]
 }
