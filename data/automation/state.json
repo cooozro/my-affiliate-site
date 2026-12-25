@@ -1281,12 +1281,12 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-25T02:09:47.674Z",
+    "at": "2026-12-25T04:59:44.421Z",
     "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (39min past slot, KST 2026-12-25)",
+        "message": "Publish ready but no post went live (24min past slot, KST 2026-12-25)",
         "severity": "error"
       },
       {
@@ -1306,7 +1306,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 3118min",
+        "message": "Cursor replenish pending 3288min",
         "severity": "warning"
       }
     ],
@@ -1315,18 +1315,21 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-24T09:11:28.301Z",
-    "reason": "integrity-gate",
+    "at": "2026-12-25T05:00:06.890Z",
+    "reason": "no-publish-eligible-drafts",
     "triedSlugs": [
-      "2026-television-model-deep-dive",
-      "2026-dishwashers-model-deep-dive"
+      "2026-dishwashers-model-deep-dive",
+      "2026-washing-machines-model-deep-dive",
+      "2026-refrigerators-model-deep-dive",
+      "2026-duxtop-9600ls-induction-deep-dive",
+      "2026-rice-cookers-model-deep-dive"
     ],
     "deferredSkipped": 0,
-    "integritySkipped": 2,
+    "integritySkipped": 5,
     "geminiSkipped": 0,
     "diversitySkipped": 0,
-    "quotaSkipped": 1,
-    "publishableCount": 3,
-    "publishEligibleCount": 1
+    "quotaSkipped": 0,
+    "publishableCount": 5,
+    "publishEligibleCount": 0
   }
 }

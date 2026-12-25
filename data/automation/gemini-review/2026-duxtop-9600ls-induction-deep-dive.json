@@ -1,38 +1,38 @@
 {
   "slug": "2026-duxtop-9600ls-induction-deep-dive",
-  "hash": "d447e2d2ef8eac53e1a8bd22eda12541843ffb4c0997fc3daec4044aa84f8be9",
+  "hash": "0877f341ef9b7c02deb73e84d1cd44f3d422edf56691dbc086a91f5f81312baf",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The Duxtop 9600LS review pair is thorough, well-structured, features proper locale-specific affiliate disclosures (AliExpress for EN, Coupang for KO), and demonstrates strong factual parity and E-E-A-T.",
+  "summary": "The article provides a thorough, technical, and helpful deep-dive into the Duxtop 9600LS. It maintains high E-E-A-T standards, includes necessary disclosures, and ensures locale parity between English and Korean versions.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
-      "score": 100,
-      "note": "No prohibited content, deceptive tactics, or low-value boilerplate. Clean review format with specific practical parameters."
+      "score": 95,
+      "note": "Content is original, informative, and avoids prohibited tactics. The affiliate links are clearly disclosed."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides concrete specs, power levels, circuit math, scenario guidance, and structured comparisons against built-in units."
+      "note": "Provides specific, actionable advice on circuit math, pan compatibility, and real-world usage scenarios."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear, upfront affiliate disclosures present in both English (AliExpress) and Korean (Coupang Partners) editions."
+      "note": "Clear disclosure present at the top of both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Accurately frames specs as published manufacturer data without hyperbolic or unverified medical/performance guarantees."
+      "note": "Claims are grounded in technical specs and realistic usage expectations."
     },
     "localeParity": {
       "ok": true,
-      "score": 95,
-      "note": "Complete translations and adaptations in both languages, matching product focus while tailoring affiliate links correctly (AliExpress vs Coupang)."
+      "score": 100,
+      "note": "Both editions are complete and mirror each other perfectly."
     }
   },
   "issues": [],
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.1-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T02:10:10.831Z"
+  "reviewedAt": "2026-12-25T05:00:02.203Z"
 }

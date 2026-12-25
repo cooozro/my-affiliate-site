@@ -1,0 +1,38 @@
+{
+  "slug": "2026-rice-cookers-model-deep-dive",
+  "hash": "1989cb1c9d9848ed0371e10950a336f732f083534ae6d6ae2d65be20125fcc0d",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions provide thorough, original specs and practical buying advice for the Zojirushi NP-HCC10 rice cooker, maintain high locale parity, and include clear affiliate disclosures.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is original, substantive, and free of prohibited, deceptive, or doorway-style tactics."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Includes concrete wattage, prices, dimensions, competitor comparisons (Tiger JKT-S10U), and practical scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosures are present right at the top in both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are appropriately qualified as published specs, manufacturer statements, or illustrative cost estimates."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 98,
+      "note": "Both editions match closely in structure, depth, and review date, with only natural localized affiliate block adaptations."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-25T05:00:03.934Z"
+}
