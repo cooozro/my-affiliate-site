@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-25T05:32:45.299Z",
-  "nextPublishAt": "2026-12-25T07:32:33.151Z",
-  "scheduledGapHours": 2,
-  "publishCountToday": 3,
+  "lastPublishAt": "2026-12-25T07:40:50.345Z",
+  "nextPublishAt": "2026-12-25T22:47:00.000Z",
+  "scheduledGapHours": 1.78,
+  "publishCountToday": 4,
   "publishDateKst": "2026-12-25",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-25",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-window-ac-lg-lw1217ersm-review",
-      "topic": {
-        "id": "window-ac",
-        "cluster": "air-conditioning"
-      },
-      "at": "2026-08-19T10:07:51.424Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-window-ac-lg-lw1217ersm-review",
-        "https://www.aipick.shop/ko/blog/2026-window-ac-lg-lw1217ersm-review"
-      ]
-    },
     {
       "action": "write",
       "slug": "2026-bluetooth-speakers-sony-xg500-review",
@@ -656,17 +643,24 @@
         "https://www.aipick.shop/en/blog/2026-duxtop-9600ls-induction-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-duxtop-9600ls-induction-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-washing-machines-model-deep-dive",
+      "topic": {
+        "id": "washing-machines",
+        "cluster": "large-appliances"
+      },
+      "at": "2026-12-25T07:40:50.345Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-washing-machines-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-washing-machines-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "fitness-trackers",
-      "category": "wearables",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-12-22T05:18:36.579Z"
-    },
     {
       "id": "humidifiers",
       "cluster": "home-appliances",
@@ -828,14 +822,19 @@
       "category": "home-appliances",
       "taxonomyGroup": "생활가전/위생",
       "at": "2026-12-25T07:09:26.345Z"
+    },
+    {
+      "id": "washing-machines",
+      "cluster": "large-appliances",
+      "at": "2026-12-25T07:40:50.353Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-12-24",
+  "lastDailyContentAuditKst": "2026-12-25",
   "lastDailyContentAudit": {
-    "at": "2026-12-24T10:15:08.469Z",
-    "postsScanned": 102,
-    "autoRepairCount": 70,
-    "manualReviewCount": 0
+    "at": "2026-12-25T07:41:05.850Z",
+    "postsScanned": 108,
+    "autoRepairCount": 21,
+    "manualReviewCount": 3
   },
   "formatDeck": [
     "scenario-guide",
@@ -1306,21 +1305,23 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-25T07:08:59.064Z",
+    "at": "2026-12-25T07:40:28.138Z",
     "issueCount": 2,
     "issues": [
       {
-        "code": "draft-integrity-issues",
-        "message": "6 draft(s) have publish gate issues",
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (7min past slot, KST 2026-12-25)",
         "severity": "warning"
       },
       {
-        "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 3417min",
+        "code": "draft-integrity-issues",
+        "message": "5 draft(s) have publish gate issues",
         "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-25T05:00:06.890Z",

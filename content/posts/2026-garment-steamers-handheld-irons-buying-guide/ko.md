@@ -28,7 +28,7 @@ coverImageProvider: pexels
 coverImageAssetId: '10558201'
 coverImageSourceUrl: >-
   https://www.pexels.com/photo/man-steam-ironing-shirt-hanging-from-clothing-rack-10558201/
-updatedAt: '2026-12-24T10:14:56.198Z'
+updatedAt: '2026-12-25T07:40:58.283Z'
 publishedAt: '2026-12-21T04:12:19.377Z'
 ---
 > 이 포스팅은 쿠팡 파트너스 및 알리익스프레스 제휴(어필리에이트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 제품 선정과 비교 기준은 수수료율이 아니라 공개된 제조사 스펙, 판매처 표기, 안전 인증 정보와 가격입니다. 쿠팡 가격은 2026년 12월 20일 쿠팡 파트너스 API 조회 기준(원화)이고, 알리익스프레스 가격·정가·할인율·구매자 평점·주문 수·스토어명은 같은 날 알리익스프레스 제휴 API 조회 기준(달러)이며 수시로 바뀝니다.
@@ -227,7 +227,7 @@ publishedAt: '2026-12-21T04:12:19.377Z'
 
 - [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide) — 연말 선물용 마사지건을 진폭, 스톨포스, 무게, 소음, 배터리, KC 인증과 2026년 12월 쿠팡·알리익스프레스 판매가로 비교했습니다. 사용해도 되는 부위와…
 - [건조기, 4kg 미니부터 10kg 히트펌프까지 — 용량과 설치 방식으로 고르는 다섯 모델](/ko/blog/2026-clothes-dryers-buying-guide) — 건조기 두 방식을 실내 빨래와 비교했습니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족 가전을 시나리오별로 고르는 법입니다.
+- [3–5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 3–5인 가족 가전을 시나리오별로 고르는 법입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 1인 원룸 가전을 한 번에 고르는 시나리오 가이드입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 세탁기 사용 시나리오별 선택 기준을 정리했습니다.
 ## 스팀 다리미 최종 추천: 핸디형과 스탠드형 중 무엇을 고를까

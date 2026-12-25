@@ -3,15 +3,14 @@ title: '삼성 비스포크 AI 그랑데 WF80H21BDW: 21kg 드럼 세탁기 소�
 description: >-
   삼성 WF80H21BDW 21kg 드럼 세탁기 에너지 표시, 스마트 코스, 소음 맥락, LG 트롬 F21VDSKR 비교—2026년 12월
   24일 스펙 확인.
-date: '2026-12-24'
-createdAt: '2026-12-24T10:20:00.000Z'
+date: '2026-12-25'
 tags:
   - 삼성 비스포크 AI 그랑데
   - WF80H21BDW
   - 드럼 세탁기
   - 세탁기
   - 겨울 빨래
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: washing-machines
@@ -36,7 +35,8 @@ coverImageProvider: pexels
 coverImageAssetId: 11276653
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T10:18:57.391Z'
+updatedAt: '2026-12-25T07:40:48.798Z'
+publishedAt: '2026-12-25T07:40:48.798Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 20일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

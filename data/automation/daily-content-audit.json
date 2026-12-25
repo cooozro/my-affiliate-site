@@ -1,121 +1,55 @@
 {
-  "dateKst": "2026-12-24",
-  "scannedAt": "2026-12-24T10:15:08.469Z",
-  "postsScanned": 102,
-  "autoRepairCount": 70,
+  "dateKst": "2026-12-25",
+  "scannedAt": "2026-12-25T07:41:05.850Z",
+  "postsScanned": 108,
+  "autoRepairCount": 21,
   "autoRepairs": [
     {
-      "slug": "2026-action-cameras-buying-guide",
+      "slug": "2026-action-cameras-model-deep-dive",
       "repairs": [
-        "2026-action-cameras-buying-guide/en.md: removed in-body duplicate of cover /images/posts/2026-action-cameras-buying-guide/action-camera-outdoor-summer-action-cam-travel-m-cover.jpg",
-        "2026-action-cameras-buying-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-action-cameras-buying-guide/action-camera-outdoor-summer-action-cam-travel-m-cover.jpg"
+        "2026-action-cameras-model-deep-dive/en.md: removed draft/preview URL links"
       ]
     },
     {
       "slug": "2026-air-fryers-checklist",
       "repairs": [
-        "2026-air-fryers-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-air-fryers-checklist/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-air-fryers-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-apartment-robot-vacuum-comparison",
       "repairs": [
-        "2026-apartment-robot-vacuum-comparison/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-apartment-robot-vacuum-comparison/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
-      ]
-    },
-    {
-      "slug": "2026-budget-smartphones-scenario-guide",
-      "repairs": [
-        "2026-budget-smartphones-scenario-guide/en.md: removed in-body duplicate of cover /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg",
-        "2026-budget-smartphones-scenario-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-budget-smartphones-scenario-guide/budget-smartphone-in-hand-cover.jpg"
-      ]
-    },
-    {
-      "slug": "2026-budget-smartphones-under-300",
-      "repairs": [
-        "2026-budget-smartphones-under-300/en.md: removed in-body duplicate of cover /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg",
-        "2026-budget-smartphones-under-300/ko.md: removed in-body duplicate of cover /images/posts/2026-budget-smartphones-under-300/budget-smartphone-android-phone-handset-cover.jpg"
+        "2026-apartment-robot-vacuum-comparison/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-coffee-machine-types-buying-guide",
       "repairs": [
-        "2026-coffee-machine-types-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-coffee-machine-types-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
-      ]
-    },
-    {
-      "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
-      "repairs": [
-        "2026-compact-footprint-cross-category-head-to-head-guide/en.md: removed in-body duplicate of cover /images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg",
-        "2026-compact-footprint-cross-category-head-to-head-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-compact-footprint-cross-category-head-to-head-guide/oreum-mini-portable-air-conditioner-cover.jpg"
-      ]
-    },
-    {
-      "slug": "2026-compact-footprint-cross-category-scenario-guide",
-      "repairs": [
-        "2026-compact-footprint-cross-category-scenario-guide/en.md: removed in-body duplicate of cover /images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg",
-        "2026-compact-footprint-cross-category-scenario-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-compact-footprint-cross-category-scenario-guide/hankyunghee-evaporative-cooler-cover.jpg"
-      ]
-    },
-    {
-      "slug": "2026-cordless-vacuums-scenario-guide",
-      "repairs": [
-        "2026-cordless-vacuums-scenario-guide/en.md: removed in-body duplicate of cover /images/posts/2026-cordless-vacuums-scenario-guide/cordless-stick-vacuum-cleaner-cover.jpg",
-        "2026-cordless-vacuums-scenario-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-cordless-vacuums-scenario-guide/cordless-stick-vacuum-cleaner-cover.jpg",
-        "2026-cordless-vacuums-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-coffee-machine-types-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-countertop-ice-makers-buying-guide",
       "repairs": [
-        "2026-countertop-ice-makers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-countertop-ice-makers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-countertop-ice-makers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-dishwashers-explainer",
       "repairs": [
-        "2026-dishwashers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-dishwashers-explainer/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-dishwashers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
-      "slug": "2026-family-3-5-home-essentials-scenario-guide",
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
       "repairs": [
-        "2026-family-3-5-home-essentials-scenario-guide/en.md: removed in-body duplicate of cover /images/posts/2026-family-3-5-home-essentials-scenario-guide/carrier-clwind-427l-refrigerator-cover.jpg",
-        "2026-family-3-5-home-essentials-scenario-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-family-3-5-home-essentials-scenario-guide/carrier-clwind-427l-refrigerator-cover.jpg",
-        "2026-family-3-5-home-essentials-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-flagship-smartphone-deep-dive",
-      "repairs": [
-        "2026-flagship-smartphone-deep-dive/en.md: removed in-body duplicate of cover /images/posts/2026-flagship-smartphone-deep-dive/flagship-smartphone-upgrade-comparison-cover.jpg",
-        "2026-flagship-smartphone-deep-dive/ko.md: removed in-body duplicate of cover /images/posts/2026-flagship-smartphone-deep-dive/flagship-smartphone-upgrade-comparison-cover.jpg"
-      ]
-    },
-    {
-      "slug": "2026-flagship-smartphones-galaxy-z-fold-6-review",
-      "repairs": [
-        "2026-flagship-smartphones-galaxy-z-fold-6-review/en.md: removed in-body duplicate of cover /images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-foldable-smartphone-cover.jpg",
-        "2026-flagship-smartphones-galaxy-z-fold-6-review/ko.md: removed in-body duplicate of cover /images/posts/2026-flagship-smartphones-galaxy-z-fold-6-review/galaxy-z-fold-6-foldable-smartphone-cover.jpg"
-      ]
-    },
-    {
-      "slug": "2026-gaming-consoles-buying-guide",
-      "repairs": [
-        "2026-gaming-consoles-buying-guide/en.md: removed in-body duplicate of cover /images/posts/2026-gaming-consoles-buying-guide/gaming-console-controller-setup-cover.jpg",
-        "2026-gaming-consoles-buying-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-gaming-consoles-buying-guide/gaming-console-controller-setup-cover.jpg"
+        "2026-duxtop-9600ls-induction-deep-dive/en.md: removed draft/preview URL links"
       ]
     },
     {
       "slug": "2026-garment-steamers-handheld-irons-buying-guide",
       "repairs": [
-        "2026-garment-steamers-handheld-irons-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-garment-steamers-handheld-irons-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-garment-steamers-handheld-irons-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -125,103 +59,51 @@
       ]
     },
     {
-      "slug": "2026-mini-projectors-home-cinema-buying-guide",
-      "repairs": [
-        "2026-mini-projectors-home-cinema-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump",
-        "2026-mini-projectors-home-cinema-buying-guide/ko.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-monitor-light-bars-desk-lighting-buying-guide",
-      "repairs": [
-        "2026-monitor-light-bars-desk-lighting-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
       "slug": "2026-refrigerators-buying-guide",
       "repairs": [
-        "2026-refrigerators-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-refrigerators-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-refrigerators-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-rice-cookers-explainer",
       "repairs": [
-        "2026-rice-cookers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-rice-cookers-explainer/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-rice-cookers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-robot-vacuums-scenario-guide",
       "repairs": [
-        "2026-robot-vacuums-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-robot-vacuums-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
-      ]
-    },
-    {
-      "slug": "2026-smart-home-cameras-explainer",
-      "repairs": [
-        "2026-smart-home-cameras-explainer/en.md: removed in-body duplicate of cover /images/posts/2026-smart-home-cameras-explainer/home-security-camera-cover.jpg",
-        "2026-smart-home-cameras-explainer/ko.md: removed in-body duplicate of cover /images/posts/2026-smart-home-cameras-explainer/home-security-camera-cover.jpg",
-        "2026-smart-home-cameras-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-robot-vacuums-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-smart-home-cameras-model-deep-dive",
       "repairs": [
-        "2026-smart-home-cameras-model-deep-dive/en.md: removed draft/preview URL links",
-        "2026-smart-home-cameras-model-deep-dive/en.md: added Who should buy/skip section",
-        "2026-smart-home-cameras-model-deep-dive/en.md: removed in-body duplicate of cover /images/posts/2026-smart-home-cameras-model-deep-dive/home-security-camera-indoor-eufy-solocam-s340-product-cover.jpg",
-        "2026-smart-home-cameras-model-deep-dive/ko.md: added Who should buy/skip section",
-        "2026-smart-home-cameras-model-deep-dive/ko.md: removed in-body duplicate of cover /images/posts/2026-smart-home-cameras-model-deep-dive/home-security-camera-indoor-eufy-solocam-s340-product-cover.jpg"
-      ]
-    },
-    {
-      "slug": "2026-solo-apartment-home-essentials-scenario-guide",
-      "repairs": [
-        "2026-solo-apartment-home-essentials-scenario-guide/en.md: removed in-body duplicate of cover /images/posts/2026-solo-apartment-home-essentials-scenario-guide/small-apartment-living-room-essentials-cover.jpg",
-        "2026-solo-apartment-home-essentials-scenario-guide/ko.md: removed in-body duplicate of cover /images/posts/2026-solo-apartment-home-essentials-scenario-guide/small-apartment-living-room-essentials-cover.jpg",
-        "2026-solo-apartment-home-essentials-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-summer-budget-tablets-buying-guide",
-      "repairs": [
-        "2026-summer-budget-tablets-buying-guide/en.md: repaired shortlist table / pipeline comments / numbered stump"
-      ]
-    },
-    {
-      "slug": "2026-television-buying-guide",
-      "repairs": [
-        "2026-television-buying-guide/ko.md: replaced 2 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "2026-smart-home-cameras-model-deep-dive/en.md: removed draft/preview URL links"
       ]
     },
     {
       "slug": "2026-under-300-cross-category-buying-guide",
       "repairs": [
-        "2026-under-300-cross-category-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-under-300-cross-category-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-under-300-cross-category-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-washing-machines-buying-guide",
       "repairs": [
-        "2026-washing-machines-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-washing-machines-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-washing-machines-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-washing-machines-scenario-guide",
       "repairs": [
-        "2026-washing-machines-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-washing-machines-scenario-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-washing-machines-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
       "slug": "2026-water-purifiers-buying-guide",
       "repairs": [
-        "2026-water-purifiers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "2026-water-purifiers-buying-guide/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-water-purifiers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -237,19 +119,67 @@
       ]
     },
     {
-      "slug": "electric-blanket-safety-timers-wash-care-2026",
+      "slug": "2026-window-wall-ac-checklist",
       "repairs": [
-        "electric-blanket-safety-timers-wash-care-2026/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)",
-        "electric-blanket-safety-timers-wash-care-2026/ko.md: Related guides 5 → 5 links (indexable only, max 5)"
+        "2026-window-wall-ac-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
-      "slug": "tozo-s8-aura",
+      "slug": "electric-blanket-safety-timers-wash-care-2026",
       "repairs": [
-        "tozo-s8-aura/ko.md: replaced 3 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
+        "electric-blanket-safety-timers-wash-care-2026/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     }
   ],
-  "manualReviewCount": 0,
-  "manualReview": []
+  "manualReviewCount": 3,
+  "manualReview": [
+    {
+      "order": 1,
+      "slug": "2026-dishwashers-model-deep-dive",
+      "phase": "draft",
+      "issues": [
+        "2026-dishwashers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Bosch 800 Series SHPM88Z75N) — \"24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, Smart Touch...\"",
+        "2026-dishwashers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Bosch 800 Series SHPM88Z75N) — \"24 Inch Built-in Dishwasher,Stainless Steel Tall Tub Dishwasher,Energy Efficient Quiet ...\""
+      ],
+      "urls": {
+        "en": "https://www.aipick.shop/en/blog/2026-dishwashers-model-deep-dive",
+        "ko": "https://www.aipick.shop/ko/blog/2026-dishwashers-model-deep-dive",
+        "admin": "https://www.aipick.shop/admin",
+        "previewEn": "https://www.aipick.shop/admin/preview/2026-dishwashers-model-deep-dive?locale=en",
+        "previewKo": "https://www.aipick.shop/admin/preview/2026-dishwashers-model-deep-dive?locale=ko"
+      }
+    },
+    {
+      "order": 2,
+      "slug": "2026-refrigerators-model-deep-dive",
+      "phase": "draft",
+      "issues": [
+        "2026-refrigerators-model-deep-dive/ko.md: model-deep-dive brand/model mismatch (target Samsung Bespoke 4-Door RF29BB8600) — \"삼성전자 Bespoke AI 905L 4도어 냉장고 방문설치\"",
+        "2026-refrigerators-model-deep-dive/ko.md: model-deep-dive brand/model mismatch (target Samsung Bespoke 4-Door RF29BB8600) — \"삼성전자 Bespoke AI 프리스탠딩 905L 4도어 냉장고 방문설치\""
+      ],
+      "urls": {
+        "en": "https://www.aipick.shop/en/blog/2026-refrigerators-model-deep-dive",
+        "ko": "https://www.aipick.shop/ko/blog/2026-refrigerators-model-deep-dive",
+        "admin": "https://www.aipick.shop/admin",
+        "previewEn": "https://www.aipick.shop/admin/preview/2026-refrigerators-model-deep-dive?locale=en",
+        "previewKo": "https://www.aipick.shop/admin/preview/2026-refrigerators-model-deep-dive?locale=ko"
+      }
+    },
+    {
+      "order": 3,
+      "slug": "2026-rice-cookers-model-deep-dive",
+      "phase": "draft",
+      "issues": [
+        "2026-rice-cookers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Zojirushi NP-HCC10) — \"4-in-1 Multifunctional Breakfast Machine Household Electric Oven Toaster Sandwich Maker...\"",
+        "2026-rice-cookers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Zojirushi NP-HCC10) — \"Midea Healthy Rice Cooker 3L No Coating Stainless Steel Liner Pot Electric Cooker Rice ...\""
+      ],
+      "urls": {
+        "en": "https://www.aipick.shop/en/blog/2026-rice-cookers-model-deep-dive",
+        "ko": "https://www.aipick.shop/ko/blog/2026-rice-cookers-model-deep-dive",
+        "admin": "https://www.aipick.shop/admin",
+        "previewEn": "https://www.aipick.shop/admin/preview/2026-rice-cookers-model-deep-dive?locale=en",
+        "previewKo": "https://www.aipick.shop/admin/preview/2026-rice-cookers-model-deep-dive?locale=ko"
+      }
+    }
+  ]
 }

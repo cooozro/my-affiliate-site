@@ -18,7 +18,7 @@ noindex: false
 liveData: false
 imageSearchKeywords:
   - modern refrigerator kitchen
-updatedAt: '2026-12-24T10:15:00.243Z'
+updatedAt: '2026-12-25T07:41:00.639Z'
 coverImage: >-
   /images/posts/2026-refrigerators-buying-guide/modern-refrigerator-kitchen-cover.jpg
 coverImageAlt: 주방의 열린 냉장고 안을 들여다보는 사람
@@ -203,7 +203,7 @@ publishedAt: '2026-07-09T03:51:46.000Z'
 
 - [카운터톱 제빙기, 너겟과 총알 얼음·하루 생산량·3년 비용으로 고르기](/ko/blog/2026-countertop-ice-makers-buying-guide) — 얼음·냉동 보관과 함께 볼 글입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 냉장고와 함께 쓰는 세탁기 시나리오입니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 대가구 가전을 함께 맞추는 글입니다.
+- [3–5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 대가구 가전을 함께 맞추는 글입니다.
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 원룸 소형 냉장고를 고르는 기준입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙 읽기입니다.
 ## 냉장고 최종 추천: 가구 수와 용량으로 고르기

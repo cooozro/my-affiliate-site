@@ -5,15 +5,14 @@ title: >-
 description: >-
   Samsung WF80H21BDW 21 kg drum washer: KEMCO energy data, smart cycles, noise
   context, vs LG Tromm F21VDSKR—specs checked 24 December 2026.
-date: '2026-12-24'
-createdAt: '2026-12-24T10:20:00.000Z'
+date: '2026-12-25'
 tags:
   - Samsung Bespoke AI Grande
   - WF80H21BDW
   - front-load washer
   - washing machine
   - winter laundry
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: washing-machines
@@ -40,7 +39,8 @@ coverImageProvider: pexels
 coverImageAssetId: 11276653
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T00:36:54.740Z'
+updatedAt: '2026-12-25T07:40:48.798Z'
+publishedAt: '2026-12-25T07:40:48.798Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 20 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 

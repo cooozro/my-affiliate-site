@@ -29,7 +29,7 @@ modelPickId: lg-lw1217ersm
 modelPickBrand: LG
 modelPickName: LW1217ERSM
 pressKitGallery: 'https://www.lgnewsroom.com/'
-updatedAt: '2026-12-24T10:15:06.182Z'
+updatedAt: '2026-12-25T07:41:04.506Z'
 publishedAt: '2026-08-19T10:07:51.424Z'
 automationBuffer: true
 coverImageSourceUrl: >-

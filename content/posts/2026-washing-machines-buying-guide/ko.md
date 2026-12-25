@@ -23,7 +23,7 @@ coverImage: >-
 coverImageAlt: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Tima Miroshnichenko / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-24T10:15:04.790Z'
+updatedAt: '2026-12-25T07:41:03.539Z'
 automationBuffer: true
 coverImageAltKo: 세탁실에 놓인 세탁기와 빨래 바구니 연출 이미지(실제 제품 사진 아님)
 publishedAt: '2026-12-21T23:05:55.092Z'
@@ -168,7 +168,7 @@ LG·삼성 21kg 드럼보다 30만 원 이상 싸면서 1등급 효율을 받을
 ### 함께 보면 좋은 세탁·건조 가전 글
 
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 여름 세탁기 시나리오 — 습한 실내 건조, 방학 운동복·흙얼룩, 휴가 전 일괄 세탁, 에어컨 실내 소음을 공개 스펙 기준으로 비교합니다.
-- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — LG·삼성·GE·Frigidaire·Haier 프렌치 도어 5종 — 가구당 용량, kWh, 오픈 주방 소음을 비교한 2026 여름 구매 가이드.
+- [냉장고, 1–4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — LG·삼성·GE·Frigidaire·Haier 프렌치 도어 5종 — 가구당 용량, kWh, 오픈 주방 소음을 비교한 2026 여름 구매 가이드.
 - [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide) — 연말 선물용 마사지건을 진폭, 스톨포스, 무게, 소음, 배터리, KC 인증과 2026년 12월 쿠팡·알리익스프레스 판매가로 비교했습니다. 사용해도 되는 부위와…
 - [미니 식기세척기 vs 미니 세탁기: 좁은 원룸에서 무엇을 먼저 들일까](/ko/blog/2026-compact-dishwasher-vs-portable-washer) — 깊이·폭·실사용 용량 대결: 좁은 원룸 옷장을 위한 COMFEE 카운터탑 식기세척기 vs. BLACK+DECKER 휴대용 세탁기.
 - [건조기, 4kg 미니부터 10kg 히트펌프까지 — 용량과 설치 방식으로 고르는 다섯 모델](/ko/blog/2026-clothes-dryers-buying-guide) — 습한 여름 실내 건조에 맞춘 히트펌프·배기형 의류건조기 비교 — 전력, 용량, 센서 건조, 설치 제약을 공개 스펙으로 정리합니다.

@@ -20,7 +20,7 @@ imageSearchKeywords:
   - dishwasher kitchen
   - compact dishwasher
   - built-in dishwasher
-updatedAt: '2026-12-24T10:14:52.852Z'
+updatedAt: '2026-12-25T07:40:56.181Z'
 coverImage: >-
   /images/posts/2026-dishwashers-explainer/dishwasher-kitchen-compact-dishwasher-cover.jpg
 coverImageAlt: 주방에 설치된 식기세척기
@@ -213,7 +213,7 @@ automationBuffer: true
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙 표기를 읽는 방법입니다.
 - [겨울 세탁기: 실내 건조·운동복·연말 세탁 몰아치기 시나리오](/ko/blog/2026-washing-machines-scenario-guide) — 집 안 가전의 설치·용량을 비교하는 글입니다.
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 주방 급수·정수기를 함께 보는 글입니다.
-- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전을 용량과 전기료 기준으로 고르는 글입니다.
+- [냉장고, 1–4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전을 용량과 전기료 기준으로 고르는 글입니다.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 주방 가전의 체크리스트입니다.
 ## 숫자를 읽고 나서 남는 다섯 가지 판단
 

@@ -28,7 +28,7 @@ coverImageAltKo: 큐빅스 이트로이 27인치 QHD 165Hz 게이밍 모니터 �
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/4352LP9GjKsJwiKT46t_SghT4QNEbI-tg7i2mjwJk9lhk7eQjVNL8FWoOnhNY7EjdeDwvUeRh4F9YqleZbBsz4UnoG6Pe5Ifr5Oj7FeebxqNMF-5Q2npQISEE5jZ7q13VJyBpvA0HsxxR7t2ZwOIOdlrExCEsGzK5ZYYxDfHBe0pJCDIVqWu9AEq3rK5mVr6l8r5ua8vld43wPSkt2l1VTNQ8gSsmxBs3rR4Kf1mS32uRwgyIlFT_4HLHP9qDPRPph83n7F1Kd2uZEofIZ82MbgbrGexb5jW4WYnvZiNldXmeIA59pHqBI6r2d4tNFUOvV9-oLUJvRvZMs_6P-4LjDEj9kvVspzQM9XEy05sApllQKind_pACsY0qmY-AKi9I3XxfCxF1lRxoDhv0FYQyTxHT6qbIc4TqZxzHJ296yAw3eZ3kRCl46Jp0saaZ7zJDeeLiNs6ejTdnZbl5sallir52IaQ0xNblyvukdx9ZrnmlvyylbV5WBSBfwhUdd6UAbuBHQ9dNrZ3sFwbPkrRWrqsR3MMMyPw
-updatedAt: '2026-12-24T10:15:04.075Z'
+updatedAt: '2026-12-25T07:41:03.128Z'
 publishedAt: '2026-07-11T13:27:19.499Z'
 automationBuffer: true
 coverImageProvider: coupang-partners
@@ -157,7 +157,7 @@ W는 보조배터리가 한 번에 내보낼 수 있는 출력입니다. 165W �
 
 **함께 읽으면 좋은 글**
 
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [3–5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
 - [가성비 모니터, 해상도·주사율보다 패널과 거치가 먼저다](/ko/blog/2026-budget-monitors-buying-guide)
 - [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide)

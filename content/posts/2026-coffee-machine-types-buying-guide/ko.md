@@ -17,7 +17,7 @@ topicId: coffee-machines
 topicCluster: kitchen
 writingProvider: deepseek
 liveData: false
-updatedAt: '2026-12-24T10:14:50.224Z'
+updatedAt: '2026-12-25T07:40:54.642Z'
 coverImage: >-
   /images/posts/2026-coffee-machine-types-buying-guide/coffee-machine-kitchen-espresso-cover.jpg
 coverImageAlt: 하얀 머그컵에 에스프레소가 내려지는 커피 머신 클로즈업
@@ -193,7 +193,7 @@ coverImageAltKo: 하얀 머그컵에 에스프레소가 내려지는 커피 머�
 - [캡슐·반자동·전자동 커피머신, 아침 시간과 관리로 고르는 법](/ko/blog/2026-coffee-machines-head-to-head) — 커피 머신 유형을 맞대결로 비교한 글입니다.
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 주방 가전 전력 기준입니다.
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 커피용 물 관리 기준입니다.
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 단위 주방 가전 조합입니다.
+- [3–5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide) — 가족 단위 주방 가전 조합입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 원리 비교입니다.
 ## 커피 머신 총평: 아침 시간과 관리로 타입 정하기
 

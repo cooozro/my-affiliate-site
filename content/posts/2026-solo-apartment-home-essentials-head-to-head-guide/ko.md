@@ -34,7 +34,7 @@ coverImageProvider: pexels
 coverImageAssetId: 7019013
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7019013/pexels-photo-7019013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T10:14:44.313Z'
+updatedAt: '2026-12-25T07:40:50.884Z'
 publishedAt: '2026-12-24T00:56:15.312Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
@@ -337,8 +337,8 @@ publishedAt: '2026-12-24T00:56:15.312Z'
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide) — 같은 다섯 레인의 방별 추천.
 - [작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면](/ko/blog/2026-small-room-air-purifiers-head-to-head) — 밀폐 겨울 침실용 수치.
 - [선풍기 고르기: 풍량·소음·소비전력으로 따지는 다섯 모델](/ko/blog/2026-electric-fans-buying-guide) — 순환기가 타워 허풍을 이기는 때.
-- [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 통근 가격대 코덱·ANC.
 - [에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지](/ko/blog/2026-air-fryers-checklist) — 깊이·와트 확인.
+- [5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델](/ko/blog/2026-budget-wireless-earbuds-top5) — 통근 가격대 코덱·ANC.
 ## 최종 평가
 
 원룸은 **얇고 키 크고 일정이 있는** 도구—순환, 청정, 자동 부스러기—에 보상합니다. 조리대 기념비 다섯 개에는 보상하지 않습니다.

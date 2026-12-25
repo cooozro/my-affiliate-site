@@ -25,7 +25,7 @@ coverImage: >-
 coverImageAlt: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
 coverImageAltKo: 퓨어발란스 무전원 직수 카운터탑 정수기 공식 상품 이미지 — 정수기 구매 가이드 대표 사진
 coverImageCredit: 쿠팡 파트너스 공식 상품 이미지
-updatedAt: '2026-12-24T10:15:05.269Z'
+updatedAt: '2026-12-25T07:41:03.955Z'
 publishedAt: '2026-07-10T05:30:48.298Z'
 automationBuffer: true
 coverImageProvider: coupang-partners
@@ -194,7 +194,7 @@ coverImageSourceUrl: >-
 
 ### 함께 보면 좋은 주방 물·공기 가전 글
 
-- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 정수한 물을 채워 둘 주방 가전을 함께 고르는 기준입니다.
+- [냉장고, 1–4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 정수한 물을 채워 둘 주방 가전을 함께 고르는 기준입니다.
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide) — 필터 교체비를 비교하는 방법을 다룹니다.
 - [제습기, 겨울 결로·빨래 건조에는 1L 미니와 12L 압축식 중 무엇을 고르나](/ko/blog/2026-dehumidifiers-guide) — 제습기와 함께 실내 습기를 관리하는 기준입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 주방·실내 전력과 물을 함께 준비하는 글입니다.

@@ -16,7 +16,7 @@ contentProfile: explainer
 topicId: electric-blankets
 topicCluster: home-appliances
 writingProvider: deepseek
-updatedAt: '2026-12-24T10:15:07.519Z'
+updatedAt: '2026-12-25T07:41:05.294Z'
 coverImage: >-
   /images/posts/electric-blanket-safety-timers-wash-care-2026/electric-blanket-hanil-official-cover.jpg
 coverImageProvider: coupang-partners
@@ -218,5 +218,5 @@ KC 인증은 국내 전기용품 안전 기준을 거쳤는지 확인하는 기�
 - [온수매트·카본매트·전기요, 겨울 난방매트는 전기요금·안전인증·세탁으로 고른다](/ko/blog/2026-winter-heating-mats-guide)
 - [냉감패드·쿨매트, 1.8만 원대부터 4.9만 원까지 — 소재·인증·세탁으로 고르기](/ko/blog/2026-cooling-mattress-pads-buying-guide)
 - [연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다](/ko/blog/2026-massage-guns-year-end-gift-buying-guide)
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [3–5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
 - [소형 공기청정기, 겨울 건조·난방철 먼지에 맞추는 CADR과 필터비](/ko/blog/2026-air-purifiers-guide)

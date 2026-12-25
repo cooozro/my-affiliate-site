@@ -26,7 +26,7 @@ imageSearchKeywords:
 coverImageProvider: coupang-partners
 coverImageSourceUrl: >-
   https://ads-partners.coupang.com/image1/ygcJGOCP1CxPEAd0ykUwWgrtxo2rheeE2bGAozaI7Nyh8WkxXbt0oA-pfbPMJYQPB0foA3Bfl0Nd6X6HWgYAOiXIyl4RvWUvNlq3dsK7nAr_lf4acjqQN317di3pk1Ri8RqFWgChSL__-9BvrPpHxvpXWrknznCrf08y8BRIQ3GpZKVxD-S3GGgKT8Oglu054h3c_teK_JYw8q0G1glOJKXBUO4tpbKttvg01ySX2WQaViWGtE4AZg-rJ-pjjRKMuxN6gY9k6QB_SiSriPOqjFv3tefidSBJDFE7hBkmYY_fDt6d7ykDXdjhcYxi679VDIuj7UDH5PQwiJQVmIELgbRkRAIhXV0BiBgimXZuOGK4yKnyD9DDc8Zt6inADWamv8kPpF2BCknanI_lQh8yg5HSgy9VShj1ErAzuuHrwDyN8CUBSJ15nWC0qxrSa6xlidTvn-1_ey9ulxtOEDgwORS4GJe2Jejxfr3eiKnO_Su-D16jKzg0b9bpfsOxcj-0wL3I1U0ik1mBiVz8tXmJn9SerQ==
-updatedAt: '2026-12-24T10:14:44.737Z'
+updatedAt: '2026-12-25T07:40:51.254Z'
 automationBuffer: true
 publishedAt: '2026-07-04T06:43:31.577Z'
 ---
@@ -208,7 +208,7 @@ publishedAt: '2026-07-04T06:43:31.577Z'
 ### 함께 보면 좋은 주방 가전 글
 
 - [비데 7가지 체크: 수압·건조·변기 규격·방수 등급까지](/ko/blog/2026-bidets-checklist) — 2026년 12월 20일 쿠팡·알리익스프레스 조회 기준. 홈플래닛·쿠쿠·블루밍·대림바스·아메리칸스탠다드 비데 5종과 알리 4종을 체크리스트로 정리합니다.
-- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전 용량 계산 참고입니다.
+- [냉장고, 1–4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 주방 가전 용량 계산 참고입니다.
 - [이동식 vs 빌트인 인덕션, 화력·회로·냄비 호환으로 고르는 법](/ko/blog/2026-induction-cooktops-buying-guide) — 에어프라이어와 함께 주방 회로·전력 조건을 볼 때 참고하세요.
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 주방 가전을 함께 고를 때의 기준입니다.
 - [밥솥 퍼지 로직·IH·멀티쿡, 스펙표에서 실제 밥맛까지](/ko/blog/2026-rice-cookers-explainer) — 주방 가전 스펙을 읽는 방법입니다.

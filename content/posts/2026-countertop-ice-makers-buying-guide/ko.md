@@ -29,7 +29,7 @@ coverImageProvider: pexels
 coverImageAssetId: '11931271'
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11931271/pexels-photo-11931271.jpeg?auto=compress&cs=tinysrgb&w=1280
-updatedAt: '2026-12-24T10:14:52.137Z'
+updatedAt: '2026-12-25T07:40:55.767Z'
 automationBuffer: true
 publishedAt: '2026-07-20T08:28:51.349Z'
 ---
@@ -174,7 +174,7 @@ publishedAt: '2026-07-20T08:28:51.349Z'
 ### 함께 보면 좋은 주방·홈카페 글
 
 - [정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?](/ko/blog/2026-water-purifiers-buying-guide) — 제빙기와 함께 쓸 물·필터 기준을 다룹니다.
-- [냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 2026년 12월 20일 쿠팡 조회 기준. 마이디어·쿠잉·캐리어·삼성 비스포크·LG 디오스 냉장고 5종을 용량과 가구 수에 맞춰 비교하고 알리 보조용품을 더했습…
+- [냉장고, 1–4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델](/ko/blog/2026-refrigerators-buying-guide) — 2026년 12월 20일 쿠팡 조회 기준. 마이디어·쿠잉·캐리어·삼성 비스포크·LG 디오스 냉장고 5종을 용량과 가구 수에 맞춰 비교하고 알리 보조용품을 더했습…
 - [캡슐, 반자동, 완전자동? 커피 머신 오해와 진실 가이드](/ko/blog/2026-coffee-machine-types-buying-guide) — 커피 머신 유형별 특징과 오해를 정리했습니다.
 - [캡슐·반자동·전자동 커피머신, 아침 시간과 관리로 고르는 법](/ko/blog/2026-coffee-machines-head-to-head) — 홈카페에 함께 두는 커피머신 비교입니다.
 - [창문을 몇 주 동안 닫아 둬야 할 때: 냉방·제습·저열 조리·보냉을 한 번에 맞추는 더위 생존 스택](/ko/blog/2026-summer-heat-bundle-buying-guide) — 여름철 집에서 얼음 수요를 늘리는 상황을 정리했습니다.

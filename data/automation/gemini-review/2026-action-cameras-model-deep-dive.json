@@ -1,38 +1,38 @@
 {
   "slug": "2026-action-cameras-model-deep-dive",
-  "hash": "8de0b518d554206b5cd42245d92bf64676c721fd990a42e51a79b2de385cb5b8",
+  "hash": "1c1d4c54f5ea63f78cae246d4ca8f1e4df8bcf4575f01cff6c3a73abd92646fa",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article is a well-structured, helpful, and policy-compliant review of the DJI Osmo Action 5 Pro. It provides clear buying advice, technical context, and maintains parity between English and Korean editions. Affiliate disclosures are present and clear in both languages.",
+  "summary": "The DJI Osmo Action 5 Pro article pair is substantive, original, fully compliant with affiliate guidelines in both locales, and maintains high locale parity with accurate specs and realistic travel advice.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is original, informative, and avoids spammy tactics or prohibited topics."
+      "note": "Clean, highly informative, policy-safe hardware review without sensationalism or deceptive practices."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides specific, actionable advice for winter travel scenarios and realistic expectations for battery/sensor performance."
+      "note": "Includes detailed technical breakdowns, structured comparison tables, pricing snapshots, and actionable winter-travel guidance."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear disclosure present at the top of both editions."
+      "note": "Prominent, honest affiliate disclosures are present at the very beginning of both the English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are grounded in manufacturer specs and realistic usage scenarios; no absolute guarantees made."
+      "note": "Specs and metrics closely reflect official manufacturer ratings and stated retail listing snapshots without exaggerated guarantees."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete, consistent, and accurately localized."
+      "note": "Both editions are complete, perfectly matched in structure, pricing context, and editorial depth."
     }
   },
   "issues": [],
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T07:09:22.742Z"
+  "reviewedAt": "2026-12-25T07:40:48.046Z"
 }

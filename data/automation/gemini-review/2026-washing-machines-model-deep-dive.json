@@ -1,38 +1,38 @@
 {
   "slug": "2026-washing-machines-model-deep-dive",
-  "hash": "53061a0bd1f469557cdc2ccea229e0d90e66e70aed37943d14ea171bc1dafbf5",
+  "hash": "6615b1b98e355981b2da2c18d6e0278d16e5db561e69b9017869efff2785413b",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article provides a detailed, helpful, and balanced comparison of the Samsung WF80H21BDW washing machine, including technical specs, energy efficiency context, and practical buying advice for winter. Both English and Korean editions are well-structured and compliant.",
+  "summary": "Both EN and KO editions are comprehensive, highly specific, well-researched, and include identical affiliate disclosures and structured price/spec data matching the 2026 Korean laundry market context. No policy risks or factual discrepancies found.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is substantive, original, and avoids prohibited topics or spammy tactics."
+      "note": "Fully compliant with AdSense policies; original, substantive content without prohibited topics, doorway tactics, or spammy keyword stuffing."
     },
     "originality": {
       "ok": true,
-      "score": 95,
-      "note": "Provides specific model comparisons, KEMCO data, and practical scenarios for Korean households."
+      "score": 98,
+      "note": "Extremely detailed specs, KEMCO energy figures, street prices, model comparisons (vs. LG F21VDSKR), running cost calculations, and winter scenarios."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear disclosure present in both locales."
+      "note": "Clear and prominent affiliate disclosure present at the very top of both EN and KO editions, explaining Coupang Partners participation accurately."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are appropriately qualified (e.g., noting that energy figures are based on specific test standards)."
+      "note": "Claims are carefully framed around official KEMCO registrations, published product dimensions, and stated prices with clear dates (24 December 2026)."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete and mirror each other perfectly."
+      "note": "Complete parity between EN and KO editions; both contain full sections, tables, disclosures, images, and FAQs with no editor stubs or draft markers."
     }
   },
   "issues": [],
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T02:10:07.892Z"
+  "reviewedAt": "2026-12-25T07:40:45.159Z"
 }

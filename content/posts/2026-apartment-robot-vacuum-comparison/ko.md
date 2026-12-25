@@ -21,7 +21,7 @@ coverImage: >-
 coverImageAlt: 마루 바닥의 로봇 청소기
 coverImageCredit: 연출된 카테고리 예시 이미지 (실제 제품 실물 사진이 아님) Photo by Andrey Matveev / Pexels
 coverImageProvider: pexels
-updatedAt: '2026-12-24T10:14:45.476Z'
+updatedAt: '2026-12-25T07:40:51.672Z'
 automationBuffer: true
 publishedAt: '2026-09-08T01:45:57.258Z'
 noindex: false
@@ -186,4 +186,4 @@ JONR P20 Pro와 T5 Pro 로봇청소기용 사이드 브러시·HEPA 필터·물�
 - [침구 청소기, UV 살균보다 먼저 볼 것은 흡입력·타격 방식·필터와 유무선이다](/ko/blog/2026-bedding-uv-mite-vacuum-cleaners-buying-guide)
 - [1인 원룸 가전 5시나리오: 냉방·공기·오디오·식사·바닥을 한 번에 고르는 법](/ko/blog/2026-solo-apartment-home-essentials-scenario-guide)
 - [겨울 무선 스틱 청소기: 난방 먼지·반려 털·연말 손님맞이 시나리오](/ko/blog/2026-cordless-vacuums-scenario-guide)
-- [3~5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
+- [3–5인 가족 가전 5시나리오: 냉장·세탁·TV·공기·바닥을 다시 맞춘다](/ko/blog/2026-family-3-5-home-essentials-scenario-guide)
