@@ -201,6 +201,8 @@ The **Bosch 800 Series NIT8069UC** (30 in, four-element built-in, US listing cla
 
 These listings were returned by the Coupang Partners affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
 
+**Note for readers outside Korea:** These cards are Korean-market Coupang listings priced in Korean won (₩), so they are a different market from the US street price range ($70–$95) discussed in this guide. Before buying, check the unit's voltage (120 V vs. 220 V), plug type, and whether international shipping is available.
+
 ### 1. Duxtop Portable Induction Cooktop LCD Sensor Touch Countertop Burner Hot Plate 1800W Silver 9600LS BT 200DZ — ₩251,800
 
 ![Duxtop Portable Induction Cooktop LCD Sensor Touch Countertop Burner Hot Plate 1800W Silver 9600LS BT 200DZ — official Coupang Partners listing image](https://ads-partners.coupang.com/image1/zqO5McW00f8wgDYrzmFqG-_2vGgv9Cm7kgAtks-MqjFMPAxNNP02_Trghrk4a3C6ShyyifJqtMN8xP35_7P7Q0uKpBmD1rGXcPmi3akSA4T9z6WwVwb31_YD6gOBAhZfoLcR2WM1dLFMUYEQMXzMnpbHrHTTLpgzcEEMeC22vy8mjujYv0-422URzXZacHwDrMzORpcX3PAAJ-k_OvefAQBqJVKGpNGXCghO6b7qUdPboB-HxM4fbDGeOVGkDvj4lzsw9Ttsyu24zRda4i9ezgcCx3NiINN7VO_kDSENWu3qW4z0FdtRO0-3CvziCVub93DXY_OCKQGq4d4R18IOXjg2mO0FwukChv3YVRcH5PraGwKDEuOpQJ9HkT7IrGFJBdeQ2LbyYsAn6ApHjVGQ-IikBDcvXjpHcFYGZ_PQ6CaSutVGg4hV-RcZerPhOQOhs2g5b-zfRCeO-LSLnJ4PMKc37i0wDHLtG7d6EqBFpSaDHCSIdB5svEMeG2GOvDivh5P5ejfwW4X6bWY-PPW4yvq2Fk85pdGWAGkKhJ5REEr2feI=)
