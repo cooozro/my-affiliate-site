@@ -255,10 +255,6 @@ Coway AP-1512HH 클래스 헤파+탄소 세트 표시 **$29.99 / {{krw:29.99}}**
 
 ### 3. 브리츠 오픈형 이어링 귀찌형 무선 블루투스 6.0 이어폰, 아이보리, Radius7 — 29,700원
 
-![브리츠 오픈형 이어링 귀찌형 무선 블루투스 6.0 이어폰, 아이보리, Radius7 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/da7Om_P-UBK8iDccdbmCtvLum4VcXIc5-wq8N-urpeqxZwPU3CqPXHzweJ-cliQS_SeWLAWBnxZQEId6RSfSZn6TrJs1vV7iE_n6zIDg2VVJTSFKn_GQ3_QuLDQcjGWhYLslJhl856rSkll_uWnPuwvKkJLlMwZXljk4qZwPA--dTFA7A_8CzDtNX0O0Hm6i5ycg6g-Nr9TmHZWaCqTRAjdmkZ-uun7cKvWf4mDKaX_7ANtUQVrok8Uoe9z4eBIIdCS-NuHsxaASyCgWBJPkt3Z8I4079C-fNOquR8a4NvBXRx9jmlpZAnut-set-8u6jsdvvULFSyo3LHKE4wNyveD2xTJ-MdW1HVJGbY33V2hcvJWIK2HGkX2waC-CG1V3fb3DBxec0Cm0BFHaHGKVfHM5erVkRpA0ojr1ob5SBoKDx2YeOc3b3CMkx_3J2MIaqjc6AxZKK4u5VoOBPgNezhdWuHJkhxJTGPk1cuygKsuIO8wEI8XeoEM7cPw-EZxDoCmRqKuTdTo=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9735011359&itemId=29133373109&vendorItemId=96057267177&traceid=V0-153-39d434714ed1d749&clickBeacon=e13095c0-ff45-11f1-ab23-8eddc9306731%7E3&requestid=20261224115822078051087622&token=31850C%7CMIXED&pt=1&slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
 ## 자주 묻는 질문
 
 ### 원룸에서 선풍기 하나로 에어컨을 대체할 수 있나요?

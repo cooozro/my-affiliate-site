@@ -215,7 +215,7 @@ Snow covering the panel stops charging until cleared. Low sun paths also reduce 
 - [Heatwave blackout readiness checklist: signals, cooling, power, light, water and charging order](/en/blog/2026-heatwave-blackout-home-readiness-checklist) — Power, Wi-Fi, and monitoring contingencies before long absences.
 - [Solo Studio Essentials: Five Scenarios From Cooling to Floor Care](/en/blog/2026-solo-apartment-home-essentials-scenario-guide) — Where a porch camera fits next to purifiers and vacuums.
 - [Portable power stations from 256 Wh to 1,000 Wh: capacity and output for camping and outages](/en/blog/2026-portable-power-stations-buying-guide) — Keep router and hub alive during winter outages so cameras stay online.
-## Buy now or wait, in one line
+## Buy or wait, in one line
 
 **Verdict: buy for solar outdoor dual-view with local clips; skip if you need indoor 24/7 NVR or hate managing storage limits.**
 

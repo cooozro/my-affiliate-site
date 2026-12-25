@@ -58,7 +58,7 @@ publishedAt: '2026-12-24T02:54:58.142Z'
 
 ### 2026년 겨울과 작년 겨울, 같은 30만 원이 사는 것
 
-모니터 달러는 늘었습니다. **27인치 FHD IPS**가 12개월 전 **$240** 근처였다면 지금은 **$169–219**에 자주 보입니다. **65–145W** USB-C 피크의 **2만–2.5만 mAh** 뱅크는 **$99** 아래 리스트가 흔합니다. 소형 트루 HEPA는 **$149–169** 전 쿠폰이 많습니다. 선풍기·클립 스피커는 천천히 진화하며 **IP67** 밀폐가 실질 이득입니다.
+모니터 달러는 늘었습니다. **27인치 FHD IPS**가 12개월 전 **$240** 근처였다면 지금은 **$169–219**에 자주 보입니다. **65–145W** USB-C 피크의 **2만–2.5만 mAh** 뱅크는 **$99** 아래 리스트가 흔합니다. 소형 트루 HEPA는 **$149–169** 전 할인 행사가 많습니다. 선풍기·클립 스피커는 천천히 진화하며 **IP67** 밀폐가 실질 이득입니다.
 
 ### 채점 규칙: 공개 스펙만
 
@@ -238,10 +238,6 @@ publishedAt: '2026-12-24T02:54:58.142Z'
 
 ### 1. 34인치 울트라와이드 커브드 게이밍 모니터 165Hz UWQHD 4k, 27인치 모니터 200Hz FHD, 커브드 컴퓨터 화면, 특가 할인중, 70cm, 27inch 1k 200Hz — 232,000원
 
-![34인치 울트라와이드 커브드 게이밍 모니터 165Hz UWQHD 4k, 27인치 모니터 200Hz FHD, 커브드 컴퓨터 화면, 특가 할인중, 70cm, 27inch 1k 200Hz (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/3WqhuQdX7mY8woSG3aCxERxhDEFd-lo7F6hSR77ZzR0zoMaoZVkQNXtV0STyOwSJGJceALg_wbK75kmGCZNILBO7Iffx7LM_ET7rF2lKYmAvwDD1wGIR9CmMNwzGl53ujWf4zclfgHQNPyBr2Ep8JgER2MVbErPZyn302aZVKSl2dI2VklAYvpNwNq3v99--tbR70cA2CDZ2BjF1BUvGXrJBVuXEnPL7-RLEr2-uJd8flBal6IBQz46JSm124w3hjTUfv3h52eqY-YMwNgf8fZJU1u3klhAydMdnrJj_lGOpJN6rF7M6sp3EfVF119fRtdXkLTEJS-llNREIjDNqTjNEIh5dEdFgPf837Yhmom4J8P3XpKaksNWYglOpOoeON4P4QShlHahy9y81tnhXrvyt01Y_eNfgb6mbnZWIG7C-THrAUnJiGcfSgsbJ17nWb4ernCnyoA4hieMPzCkk6zJplxOqbdnGs1VHMTpGGhHlb7P-XDiB6hNiH2ssJn0BRR6KzeCOuG9TwpBLC5sqZ3z3zqTWWSzIt7rbSPdwTlajpdd30orFZpH_B24ZrN1jViwHUjVtnFNB76vxiOwkb-TEAAKPy_rMIPF0fA==)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9417130617&itemId=27984814335&vendorItemId=92129210848&traceid=V0-153-4eed74e9618f83a7&clickBeacon=dbe4a5d0-ff44-11f1-8db0-9f8946473c63%7E3&requestid=20261224115103698172430297&token=31850C%7CMIXED&pt=1&slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
 ### 2. BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 — 29,800원
 
 ![BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/k2n4Bh1RSFu9-yTEk3KJB1ywVE3r6qKOnCyMQBAlhnDX0J3PLmE-SfUIwqt0QvgEWsZhTQ_3uJ089oW28-8EHhmDbtX4vuLyBS1aS0kGxQiFkKEyM0GYgZyCJpLLuv1U3lhV-NNsRN88oCnIymCMbpwEe5jZpJ3G3Kvo5ZlfSNtCB1yxR8toVg73ZLL5YSZGFwoomht6Z4089b_I8XIaPz-VLvgfawlIem-ybUflBo3KEs5OYCoV5YV7Rm5W7aTcTm42Z1H9323wtdRQIoy1kGB6lwzicGNPkX2ntsRkwIlDtFYAikTx0cUke00ktGrJ06Xy7Zi01TEdlw7nuWGRTpHARyVX97Vr-ZE5CFZFB82K1UUOvRlC8qWhlQi72t0L9HmLRaQXr4QEft5TXQzhaSdSTy_pQOyR72wtou8TH-x72ViogPir_VN2OuEpA1mNJ2ErEdLZqpZYD9o4IvoHwGiV1Jcbg8q4NyAaOR03Pj1cEMTGDCZtVzUGUKSQ17cAzLbA5kuqqoK6YSf-zDB7p49yoDC9d2_MbJq8Zqi4NoS56Q==)
@@ -266,7 +262,7 @@ publishedAt: '2026-12-24T02:54:58.142Z'
 
 ### 플래그십 세일을 기다릴까, 저가 두 개를 살까?
 
-모니터·청정기처럼 성숙 구역은 **15–25%** 세일 기다릴 가치가 있습니다. **매일** 불편하면 저가 두 개를 먼저—지연 비용이 쿠폰보다 큽니다.
+모니터·청정기처럼 성숙 구역은 **15–25%** 세일 기다릴 가치가 있습니다. **매일** 불편하면 저가 두 개를 먼저—지연 비용이 할인폭보다 큽니다.
 
 ### 순환팬이 라디에이터 건조를 해결하나요?
 

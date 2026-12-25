@@ -268,10 +268,6 @@ AHAM 권장은 연기 기준 **㎡당 약 4.8 CADR**. **18㎡**면 **시간당 �
 
 ### 1. BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 — 29,800원
 
-![BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/XHnEPqxgXRxT_sJRXBde0KhtFatI93HcCbQWGI8RHr9zm-TzCr5NEv8INpNNHP6BSxCIZlpMEOiuHOSW2wbDhlaPaEy--0b-YmAJs_TY3zm34eWdItP9ftDhB1ubEvXK7h2N0u0fkdS0cCpZ20lGTY9aFEdizrvG4DnzfyuEevoDFb6ww1tf8d1xTzZPCL9anCtpVf6CkktrwBkbMojEFiYigFaqTx5BYOefelPfx4HtNyLERIJMAgd24ZAkxrnRotCHpzp-31uFTm1yrTQ-bTimmBykTlf8N2Hp0cJPhitaXh_l9u05NiYA2v-9UPopyF0u3s946PN4G_RrIddcowNG584Nc2fia5wADhAeSAyZm1FwD8Jk_GQwlPQR8bFMmYRzoP5ItlCACNUh76HfCCgspg_vECCgLoPYST8nGJLmwavOH18pOvBBIvYtX_KTo2PR_2Trx5a36pTG78ov-oLqo4zR8IjdIUPAa1fuOyjNB_DB2X0j9lUE0oEd8w5Oxn6m26BE5bwj01_5rQk0PLJ53TvLXL-w5MrQLWqNutWFuGaW)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9512425202&itemId=28347839370&vendorItemId=95339179886&traceid=V0-153-c008d9f96c5bbf36&requestid=20261224094834950058065433&token=31850C%7CMIXED&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
 ### 2. 슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 — 126,800원
 
 ![슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/ZO-viAap8FFwQv6SZHIF089xZ2c4E9FG8mvKSen5qWvYERvlKcz8t2karzOcfGtMd5xb-w7qM0dLxI6BEiyQtJpC91Wj3oJDQpNH5FS4WEwQ_rlOQC1HM3hrNy_CB_Wg8RRtohvCjACeCtXP_Yi0ZcrdmSeF_C1r1R9az5pSXD-fJEZTdFKjMqpFfxWlQfA7CA7rJksCTJPY_yFLt5AoEvWbTgGQWjGvja2EOXPaz5MUhdXMVJIJrqe_pU1OubN-URmSP_SPsNwAmo_ArGsjHeecD56AyXf3xQD220hsG6DGX61hGjN3APM__ET0r-6MClaxF09NoHzhmSM-6dCfFTkn-5FBgNtIJjgJ-WMZPdGmgYJN6rtv_UZuS0Xdkz9HeKtBiBrSj4UgdFePbNVjcjFfShu8Z4_JNQi5eX0_VyLu48UMSBcCOHp3Fi1TSTxgcWkdekx6FpieQCWpj9Efs4TzteajFQe6ewO0zvdnmkn6SWDMNb1IN-yxtTNeqyq5PGFelGK6IoEjtLSp0kPy7p-1nNqlTvY=)

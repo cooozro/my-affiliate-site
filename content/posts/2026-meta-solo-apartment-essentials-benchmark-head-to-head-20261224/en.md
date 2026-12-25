@@ -249,10 +249,6 @@ These listings were returned by the AliExpress affiliate APIs on 24 December 202
 
 ### 1. HTC Gaming Bluetooth Headphones With Microphone Real-Time Translation Earphones Low Latency HiFi Sound Wireless Earbuds NE94 — $26.10
 
-![HTC Gaming Bluetooth Headphones With Microphone Real-Time Translation Earphones Low Latency HiFi Sound Wireless Earbuds NE94 — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sf1839ca4f3864f56a3278d62293c67a1I.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mk0WVy2A4C3bkJHac6qVLywJD7zawryY0k3Nn491F7x0YcNaRFUBvD30S6K4OtqvxsggLUCmYq5vgwFyyCx2ygI1DFpX37MRuM0gsTqci7Y7y42vQPIq9lnR9GXtzMNLCAWtpb90Dmt8NUKm5CqtxIKmaQeKOBLhFADmS5h3zvQkNLOV8SZNtajCA6f2hvMqRhDae8fkbeZ1oX681HiOg9XaJ3Vzsl55Ulg9dZOqxezK24sP1d5ZfdldH4o3b8eHUKi6XhzSo668Kr2fjbbxtFOD7KQA45NuJX6nWSG4UlpF7k0OcVEZpP0IRG7W831nMKmTMKsMhla6mBCReHFOKcTI1d1m5EwlI1HbzQWQLf11FU9eAf91CSkOREtcdRNR8zuKBGo6o7D1HTyGBFDkmZSwMOmkRAHEyKJamjlFAJlmT1Yg4Rpzt8rlEE8A254eY3qXuJuFMFPwJHHG7jjY7UyKCBxompfJMkSQA0klpdvZkZ6UlNBrSreE38xugSaVIoHhBs2AVdqEAe9rY0ZTCbTmPc4MRCcK9flUSk1Tx0IYTEimZBoCogt8TZgDuxO6vdIiSlDfQpWboBXxQ9v8qmh4wPxC0Od7ik36loZvdlJdZUOBk3X4SFQKzeINKgxQyShNs7Jfod9q86se67NOXbGNzpB7cqtxlqoSjnLKzPVsV5VHmuw9f4QqlXHUtuvKbZw156vN83FRE" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
-
 ### 2. 2026 Latest ZNP Wireless AI Translator Earbuds Emotional Companion Meeting Assistant Travel Translation Bluetooth Earphones N03 — $30.01
 
 ![2026 Latest ZNP Wireless AI Translator Earbuds Emotional Companion Meeting Assistant Travel Translation Bluetooth Earphones N03 — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S6a6dbd87f0d142ff98ee40542ba93b82k.jpg)
