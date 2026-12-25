@@ -34,7 +34,7 @@ coverImageAssetId: 11296142
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11296142/pexels-photo-11296142.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 ## 편집부 개요
 
@@ -259,26 +259,6 @@ AHAM 권장은 연기 기준 **㎡당 약 4.8 CADR**. **18㎡**면 **시간당 �
 | 선풍기 | 고속 연 200kWh | kWh×요금 | 약 $32 |
 
 *전기요금은 예시이며 실제 단가로 바꿉니다.*
-
----
-
-## 추천 제품 구매 정보
-
-아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
-
-### 1. BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 — 29,800원
-
-### 2. 슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 — 126,800원
-
-![슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/ZO-viAap8FFwQv6SZHIF089xZ2c4E9FG8mvKSen5qWvYERvlKcz8t2karzOcfGtMd5xb-w7qM0dLxI6BEiyQtJpC91Wj3oJDQpNH5FS4WEwQ_rlOQC1HM3hrNy_CB_Wg8RRtohvCjACeCtXP_Yi0ZcrdmSeF_C1r1R9az5pSXD-fJEZTdFKjMqpFfxWlQfA7CA7rJksCTJPY_yFLt5AoEvWbTgGQWjGvja2EOXPaz5MUhdXMVJIJrqe_pU1OubN-URmSP_SPsNwAmo_ArGsjHeecD56AyXf3xQD220hsG6DGX61hGjN3APM__ET0r-6MClaxF09NoHzhmSM-6dCfFTkn-5FBgNtIJjgJ-WMZPdGmgYJN6rtv_UZuS0Xdkz9HeKtBiBrSj4UgdFePbNVjcjFfShu8Z4_JNQi5eX0_VyLu48UMSBcCOHp3Fi1TSTxgcWkdekx6FpieQCWpj9Efs4TzteajFQe6ewO0zvdnmkn6SWDMNb1IN-yxtTNeqyq5PGFelGK6IoEjtLSp0kPy7p-1nNqlTvY=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9422538717&itemId=28006362164&vendorItemId=94096733501&traceid=V0-153-5e2fe819d276453e&clickBeacon=bfe9c6a0-ff33-11f1-8d0e-46fdc47a8278%7E3&requestid=20261224094835311024449505&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 3. 재피렉스 오픈형 블루투스 무선 이어폰 초경량 러닝 운동 대쉬브리즈, 블랙, ZR-R2 — 79,900원
-
-![재피렉스 오픈형 블루투스 무선 이어폰 초경량 러닝 운동 대쉬브리즈, 블랙, ZR-R2 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/mStVoeEFkXppAF9cmRlYvSP2IE-ObGz3_MoD9pq6G68xrLvufl6A_UeMCd-9wss7TerRCl1TA58aQ7dTSFCRGdnQtQl1kwTmgE_Hz-IqbTqjaS2MkthPWFpbBfgHc5_B5aiBnRDyxBDjUPftu-Xlx6LWFu24QRpP7vCvoEW4MviPiK_XsdkHwHHZCr6gmCLBPAnJx5M4PxVuPoNI8K_8T72cIDFBbP_jinnR0ZjlR1VfyaMdoy_RWw0r_W8CRQ9ALcGgzQEgBDFhtvrHhZmzg38RXZKElmrENwZ2LZs9C7_I0ZzwxuYSAmIOd2VzJnxQs34aJ2i0KSx2ct8fu-3uWJrC7Ay12SzIr0FaAH9NIZjUNuBYLZQrfepvdlCLPKFnLF_QODW0Hxueyi1hWXmq6goBTsWGh-P6cWoD8ZMe6u8IDu4u1p9eIPuXjCbFcG7gEhEVMObbr4JeARWBu5TZ4oxlVlcjQcWpOOECBqj7XEEdQfmfVWPtEZtHwssw2_1EQuBFSi04-soA9mEn_itERT11IoQSEapt)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9611303997&itemId=28695198647&vendorItemId=95655290774&traceid=V0-153-469ecfa0067ac911&clickBeacon=c01850b0-ff33-11f1-b658-68bff47f2244%7E3&requestid=20261224094835614098029633&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
