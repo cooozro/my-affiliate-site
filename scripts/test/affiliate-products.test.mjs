@@ -18,6 +18,7 @@ const {
   selectRelevantProducts,
   buildAffiliateQueries,
   topicBlockedTerms,
+  topicRequiredTerms,
 } = await import("../lib/affiliate-products.mjs");
 
 const ENV = {
@@ -617,6 +618,214 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.deepEqual(modelFridgeQ.fallback, ["french door refrigerator"]);
 }
 
+// ── 11c. KO air-fryers off-intent guard (live 2026-12-24 DZ401 KO draft) ────
+{
+  // The two Coupang Partners listings attached to the 2026-air-fryers-model-
+  // deep-dive KO draft (Ninja Foodi Dual Zone DZ401) were accessories: a
+  // "에어프라이어 종이 호일" paper liner and a "교체용 그릴 팬" with rubber
+  // bumpers. Both names carry Ninja + DZ401, so only the KO off-intent guard
+  // keeps them out (the EN TOPIC_BLOCKED_TERMS never match Korean names).
+  const KO_AIR_FRYER_ACCESSORIES = [
+    { name: "에어프라이어 종이 호일 듀얼존 8.1x5.5인치 Ninja Foodi DZ201 DZ401" },
+    { name: "Foodi DZ401 10QT 듀얼존 에어프라이어용 고무 범퍼가 있는 교체용 그릴 팬 식기세척기 사용 가능" },
+    { name: "에어프라이어 종이호일 대형 100매" },
+    { name: "실리콘 에어프라이어용기 종이호일대신 사용하는 파티팟(중/대)" },
+    { name: "에어프라이어 실리콘 라이너 2개 세트" },
+    { name: "에어프라이어 스텐망 거품망 2종" },
+    { name: "에어프라이어 꼬치 6개 + 오일스프레이 세트" },
+    { name: "에어프라이어 트레이 3단" },
+    { name: "에어프라이어 거치대" },
+    { name: "에어프라이어 세척솔 브러시" },
+    { name: "에어프라이어 보관함 케이스" },
+    { name: "에어프라이어 매트" },
+  ];
+  const KO_AIR_FRYER_MAIN_UNITS = [
+    { name: "닌자 푸디 듀얼존 DZ401 에어프라이어 8쿼트" },
+    { name: "필립스 3000 시리즈 에어프라이어 7.2L 매트블랙 NA342/00" },
+    { name: "쿠쿠 오븐형 에어프라이어 18L 스테인리스 CAFO-C1810EDG" },
+    { name: "아이닉 대용량 에어프라이어 16L 오븐형 AO-16LS" },
+    { name: "에어프라이어 6L 바스켓형 올스텐" },
+    { name: "닌자 푸디 듀얼존 DZ401KR 에어프라이어 8.5L" },
+  ];
+  const KO_AIR_FRYER_PRODUCTS = [...KO_AIR_FRYER_ACCESSORIES, ...KO_AIR_FRYER_MAIN_UNITS];
+  const koAirPicked = selectRelevantProducts(KO_AIR_FRYER_PRODUCTS, "에어프라이어", {
+    blockedTerms: topicBlockedTerms("air-fryers"),
+  });
+  assert.deepEqual(
+    koAirPicked.map((p) => p.name),
+    KO_AIR_FRYER_MAIN_UNITS.map((p) => p.name),
+    "KO air-fryers: only air fryer main units survive; 종이호일/라이너/실리콘/교체용 그릴 팬/범퍼/트레이/매트 accessories are blocked",
+  );
+  // "매트블랙" (matte black colour) stays a main-unit descriptor while a bare
+  // "매트" accessory is blocked; the main-unit feature words are never blocked.
+  assert.equal(koAirPicked.some((p) => /매트블랙/.test(p.name)), true);
+  assert.equal(koAirPicked.some((p) => /에어프라이어 매트$/.test(p.name)), false);
+  for (const keep of ["에어프라이어", "듀얼존", "바스켓", "오븐", "스텐", "대용량", "올스텐"]) {
+    assert.ok(!topicBlockedTerms("air-fryers").includes(keep), `main-unit word "${keep}" must never be blocked`);
+  }
+
+  // Model mode (Ninja Foodi Dual Zone DZ401): without the guard both live KO
+  // accessory listings would pass (Ninja / Foodi + DZ401, 에어프라이어); with
+  // the guard only the real DZ401 main unit stays.
+  const koAirModelOpts = {
+    modelMode: true,
+    brandTokens: ["ninja", "닌자"],
+    modelTokens: ["foodi", "dual", "zone", "dz401"],
+    codeTokens: ["dz401"],
+    categoryTerms: ["에어프라이어"],
+  };
+  const koAirModelProducts = [
+    KO_AIR_FRYER_ACCESSORIES[0],
+    KO_AIR_FRYER_ACCESSORIES[1],
+    KO_AIR_FRYER_MAIN_UNITS[0],
+  ];
+  assert.equal(
+    selectRelevantProducts(koAirModelProducts, "Ninja Foodi Dual Zone DZ401", koAirModelOpts).length,
+    3,
+    "precondition: without the guard both live KO accessory listings would match Ninja + DZ401",
+  );
+  const koAirModelPicked = selectRelevantProducts(koAirModelProducts, "Ninja Foodi Dual Zone DZ401", {
+    ...koAirModelOpts,
+    blockedTerms: topicBlockedTerms("air-fryers"),
+  });
+  assert.deepEqual(
+    koAirModelPicked.map((p) => p.name),
+    [KO_AIR_FRYER_MAIN_UNITS[0].name],
+    "KO air-fryers model mode: 종이 호일 and 교체용 그릴 팬 listings are blocked; the real DZ401 stays",
+  );
+
+  // KO category query stays 에어프라이어 (PR #31 pins the same): the KO guard
+  // does the filtering, and a miss fails closed to no_relevant_products.
+  const koQ = buildAffiliateQueries({ title: "x", topicId: "air-fryers", tags: [] }, "ko");
+  assert.deepEqual(koQ.primary, ["에어프라이어"]);
+  const koModelQ = buildAffiliateQueries(
+    { modelPickBrand: "Ninja", modelPickName: "Foodi Dual Zone DZ401", topicId: "air-fryers", title: "x", tags: [] },
+    "ko",
+  );
+  assert.deepEqual(koModelQ.primary, ["Ninja Foodi Dual Zone DZ401", "닌자 Foodi Dual Zone DZ401", "Foodi Dual Zone DZ401"]);
+  assert.deepEqual(koModelQ.fallback, ["에어프라이어"]);
+}
+
+// ── 11d. KO air-fryers: accessory-only Coupang results → untouched KO + safe defer ──
+{
+  // Replays the 2026-12-25 state after removing the two accessory cards from
+  // 2026-air-fryers-model-deep-dive/ko.md: EN already carries a link, KO is
+  // link-free, and Coupang answers only with the two accessory listings while
+  // AliExpress returns nothing for KO. KO must stay untouched and the publish
+  // gate must refuse the KO edition (fail-closed defer).
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-airfryer-ko-"));
+  const slug = "2026-air-fryers-model-deep-dive";
+  const dir = path.join(root, "content", "posts", slug);
+  fs.mkdirSync(dir, { recursive: true });
+  const en = [
+    "---",
+    "title: 'Ninja Foodi Dual Zone DZ401: Two 4-Qt Baskets, 1690 W'",
+    "description: 'Ninja DZ401 dual-zone specs checked 24 December 2026.'",
+    "contentProfile: model-deep-dive",
+    "topicId: air-fryers",
+    "modelPickBrand: Ninja",
+    "modelPickName: Foodi Dual Zone DZ401",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often.",
+    "",
+    "## Where to buy: Ninja Foodi Dual Zone DZ401",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_en-airfryers" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+    "",
+    "## FAQ",
+    "",
+    "### Can it cook a whole chicken?",
+    "",
+    "No.",
+    "",
+  ].join("\n");
+  const ko = [
+    "---",
+    "title: '닌자 푸디 듀얼존 DZ401: 4쿼트 바스켓 두 개, 1690W, 겨울 주방에서 오븐보다 나은 순간'",
+    "description: '닌자 DZ401 듀얼존 스펙: 8쿼트 분리 용량, 1690W, 스마트 피니시 프리셋, 세척·오븐 예열 비교.'",
+    "contentProfile: model-deep-dive",
+    "topicId: air-fryers",
+    "modelPickBrand: Ninja",
+    "modelPickName: Foodi Dual Zone DZ401",
+    "draft: true",
+    "automationBuffer: true",
+    "---",
+    "",
+    "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.",
+    "",
+    "## DZ401이 2026년 말에도 듀얼 바스켓 검색을 잡는 이유",
+    "",
+    "본문.",
+    "",
+    "## 자주 묻는 질문",
+    "",
+    "### DZ401로 통닭이 되나요?",
+    "",
+    "아니요.",
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+  fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+  const coupangRow = (id, name, price) => ({
+    productId: id,
+    productName: name,
+    productPrice: price,
+    productUrl: `https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=${id}`,
+    productImage: `https://ads-partners.coupang.com/image1/junk-${id}.jpg`,
+    categoryName: "에어프라이어",
+  });
+  const JUNK = [
+    coupangRow("1", "에어프라이어 종이 호일 듀얼존 8.1x5.5인치 Ninja Foodi DZ201 DZ401", 33000),
+    coupangRow("2", "Foodi DZ401 10QT 듀얼존 에어프라이어용 고무 범퍼가 있는 교체용 그릴 팬 식기세척기 사용 가능", 34700),
+  ];
+  const seenCoupangKeywords = [];
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    if (u.includes("api-gateway.coupang.com")) {
+      seenCoupangKeywords.push(new URL(u).searchParams.get("keyword"));
+      return jsonResponse({ rCode: "0", data: { productData: JUNK } });
+    }
+    if (u.includes("api-sg.aliexpress.com")) {
+      return jsonResponse({ resp_result: { resp_code: 405, resp_msg: "The result is empty" } });
+    }
+    return new Response("not found", { status: 404 });
+  };
+
+  const out = await enrichPostWithAffiliateProducts(slug, {
+    rootDir: root,
+    env: ENV,
+    fetchImpl,
+    now: new Date("2026-12-25T01:30:10Z"),
+  });
+  assert.equal(out.locales.en.status, "already_present");
+  assert.equal(out.locales.ko.status, "no_relevant_products");
+  // Top-level status mirrors the first locale (en), so the KO outcome is read
+  // from out.locales.ko — it must not be "enriched" or "api_error".
+  assert.equal(out.status, "already_present");
+  assert.ok(seenCoupangKeywords.includes("에어프라이어"), "KO category fallback query must still be 에어프라이어");
+  assert.ok(seenCoupangKeywords.includes("Ninja Foodi Dual Zone DZ401"), "KO model query must be tried first");
+
+  const koAfter = fs.readFileSync(path.join(dir, "ko.md"), "utf8");
+  assert.equal(countAffiliateLinks(koAfter), 0, "KO draft must stay link-free when only accessories are returned");
+  assert.ok(!koAfter.includes("구매 정보"), "no 구매 정보 block may be written for accessory listings");
+  assert.ok(!koAfter.includes("link.coupang.com"), "no Coupang accessory link may be re-injected");
+  assert.ok(koAfter.includes("> **제휴 고지:**"), "top disclosure stays in place");
+  assert.ok(koAfter.includes("draft: true"));
+
+  const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+  assert.deepEqual(draftGate.errors, []);
+  assert.ok(draftGate.warnings.some((w) => /ko\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+
+  const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+  assert.equal(publishGate.errors.length, 1, "only the KO edition blocks at publish");
+  assert.match(publishGate.errors[0], /ko\.md: no Coupang Partners \/ AliExpress affiliate link/);
+  assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
+}
+
 // ── 12. No relevant EN main unit → untouched EN + publish gate blocks (safe defer) ──
 {
   // Replays the 2026-12-25 state after removing the mismatched Where to buy
@@ -976,6 +1185,250 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.equal(publishGate.errors.length, 1, "only the EN edition blocks at publish");
   assert.match(publishGate.errors[0], /en\.md: no Coupang Partners \/ AliExpress affiliate link/);
   assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
+}
+
+// ── 15. EN washing-machines root defence (live 2026-12-25 publish-slot ddbdd64e) ──
+{
+  // After PR #29 the category query was already "fully automatic washing
+  // machine", yet the 2026-12-25 publish-slot run re-injected two fruit and
+  // vegetable WASHING MACHINES into the WF80H21BDW deep-dive. The topic now
+  // requires a home-laundry word in the title and blocks food-processing terms.
+  const WASH_REINJECTED = [
+    { name: "Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine with 304 Stainless Steel High Capacity" },
+    { name: "Fully Automatic Integrated Fruit and Vegetable Washing, Peeling, Drying Production Line Machine" },
+    { name: "Industrial Fruit Vegetable Washing Machine Sorting Grading Production Line" },
+    { name: "Commercial Meat Washing Machine" },
+    { name: "Food Processing Vegetable Washing Machine with Peeling" },
+  ];
+  const WASH_HOME_UNITS = [
+    { name: "Fully Automatic Washing Machine 10kg Front Load Drum Washer for Home" },
+    { name: "Fully Automatic Washing Machine Household Large Capacity 12KG" },
+    { name: "Samsung 21kg Bespoke AI Grande WF80H21BDW Front Load Washing Machine" },
+    { name: "Sharp 10kg Top Load Washing Machine ES-T10DF" },
+    { name: "LG Tromm 21kg Front Load Drum Washer F21VDSKR" },
+  ];
+  const WASH_ALL = [...WASH_REINJECTED, ...WASH_HOME_UNITS];
+  const washQuery = "fully automatic washing machine";
+  const washBlocked = topicBlockedTerms("washing-machines");
+  const washRequired = topicRequiredTerms("washing-machines", "en");
+  assert.ok(washRequired.includes("laundry") && washRequired.includes("washer") && washRequired.includes("washing machine"));
+  assert.deepEqual(topicRequiredTerms("washing-machines", "ko"), [], "KO washing-machines has no required terms (Coupang KO names unchanged)");
+
+  // Precondition: without the guard the food-processing machines share "fully
+  // automatic" + "washing" and would pass.
+  const washUnguarded = selectRelevantProducts(WASH_ALL, washQuery).map((p) => p.name);
+  assert.ok(washUnguarded.includes(WASH_REINJECTED[0].name));
+  assert.ok(washUnguarded.includes(WASH_REINJECTED[1].name));
+  // Required terms alone reject both fruit machines (no laundry/drum/washer word).
+  const washRequiredOnly = selectRelevantProducts(WASH_ALL, washQuery, { requiredTerms: washRequired }).map((p) => p.name);
+  assert.equal(washRequiredOnly.includes(WASH_REINJECTED[0].name), false, "fruit sorting machine has no household washer word");
+  assert.equal(washRequiredOnly.includes(WASH_REINJECTED[1].name), false, "vegetable production line has no household washer word");
+  // Blocked terms catch a "washing machine" combined with food-processing words.
+  for (const bad of ["fruit", "vegetable", "citrus", "mango", "peeling", "sorting", "grading", "production line", "meat", "dish", "industrial", "commercial"]) {
+    assert.ok(washBlocked.includes(bad), `washing-machines must block "${bad}"`);
+  }
+  const washPicked = selectRelevantProducts(WASH_ALL, washQuery, { blockedTerms: washBlocked, requiredTerms: washRequired });
+  assert.deepEqual(
+    washPicked.map((p) => p.name),
+    [WASH_HOME_UNITS[0].name, WASH_HOME_UNITS[1].name, WASH_HOME_UNITS[2].name, WASH_HOME_UNITS[3].name],
+    "washing-machines EN: fruit/vegetable washing machines are blocked; household washers survive (LG Tromm has no 'washing machine' query token in the category query)",
+  );
+}
+
+// ── 16. EN refrigerators root defence (live 2026-12-25 publish-slot ddbdd64e) ──
+{
+  // The RF29BB8600 deep-dive got a "French Quotes" wall decal because it
+  // carried the query word "french". A refrigerator listing must now name
+  // refrigerator/fridge itself, and wall/decal terms are blocked.
+  const FRIDGE_JUNK = [
+    { name: "Good Appetite Wall Decal Dining Room Kitchen Restaurant French Quotes Home Decoration Vinyl Wall Stickers Flower Art Mural 1548" },
+    { name: "French Country Vintage Wall Art Poster Kitchen Dining Room Decor" },
+    { name: "French Bread Baking Pan Non-Stick" },
+    { name: "Refrigerator Peptide Box with 12/15 Compartments for Insulin Glp1 Vial Storage" },
+    { name: "Pokemon Card Refrigerator Magnet" },
+  ];
+  const FRIDGE_HOME_UNITS = [
+    { name: "French Door Refrigerator 500L Four Door Inverter Compressor Stainless Steel" },
+    { name: "Samsung 4-Door French Door Refrigerator 900L Family Hub Energy Grade 1" },
+    { name: "Samsung 29 cu ft Smart Bespoke 4-Door French Door Refrigerator RF29BB8600" },
+  ];
+  const FRIDGE_ALL = [...FRIDGE_JUNK, ...FRIDGE_HOME_UNITS];
+  const fridgeQuery = "french door refrigerator";
+  const fridgeBlocked = topicBlockedTerms("refrigerators");
+  const fridgeRequired = topicRequiredTerms("refrigerators", "en");
+  assert.deepEqual(fridgeRequired, ["refrigerator", "fridge"], "refrigerators must require refrigerator/fridge — 'french' alone is not enough");
+  assert.equal(fridgeRequired.includes("french"), false);
+  assert.deepEqual(topicRequiredTerms("refrigerators", "ko"), []);
+  for (const bad of ["decal", "sticker", "mural", "wall", "poster", "fruit", "vegetable"]) {
+    assert.ok(fridgeBlocked.includes(bad), `refrigerators must block "${bad}"`);
+  }
+  // Precondition: without the guard the decal matches "french".
+  const fridgeUnguarded = selectRelevantProducts(FRIDGE_ALL, fridgeQuery).map((p) => p.name);
+  assert.ok(fridgeUnguarded.includes(FRIDGE_JUNK[0].name), "precondition: the decal rides the word 'french' without the guard");
+  // Required terms alone reject every title that does not say refrigerator/fridge
+  // (the decal, poster and baking pan) — the peptide box and Pokemon magnet say
+  // "refrigerator" and are caught by the blocked terms instead.
+  const fridgeRequiredOnly = selectRelevantProducts(FRIDGE_ALL, fridgeQuery, { requiredTerms: fridgeRequired }).map((p) => p.name);
+  for (const junk of [FRIDGE_JUNK[0], FRIDGE_JUNK[1], FRIDGE_JUNK[2]]) {
+    assert.equal(fridgeRequiredOnly.includes(junk.name), false, `identity guard must reject ${junk.name}`);
+  }
+  assert.equal(fridgeRequiredOnly.includes(FRIDGE_JUNK[3].name), true, "precondition: 'refrigerator' word alone is not enough — blocked terms catch the peptide box");
+  const fridgePicked = selectRelevantProducts(FRIDGE_ALL, fridgeQuery, { blockedTerms: fridgeBlocked, requiredTerms: fridgeRequired });
+  assert.deepEqual(fridgePicked.map((p) => p.name), FRIDGE_HOME_UNITS.map((p) => p.name));
+  // Model mode (RF29BB8600): the decal has no brand/model/category hit either.
+  const fridgeModelOpts = {
+    modelMode: true,
+    brandTokens: ["samsung", "삼성"],
+    modelTokens: ["bespoke", "rf29bb8600"],
+    codeTokens: ["rf29bb8600"],
+    categoryTerms: ["refrigerator", "fridge", "french door refrigerator"],
+  };
+  assert.equal(
+    selectRelevantProducts(FRIDGE_ALL, "Samsung french door refrigerator", {
+      ...fridgeModelOpts,
+      blockedTerms: fridgeBlocked,
+      requiredTerms: fridgeRequired,
+    }).length,
+    1,
+    "model mode keeps only the RF29BB8600 main unit",
+  );
+}
+
+// ── 17. EN washing-machines / refrigerators: junk-only AliExpress → EN untouched, publish gate blocks ──
+{
+  // Replays the 2026-12-25 state after removing the re-injected sections:
+  // KO already carries Coupang links, EN is link-free, and AliExpress answers
+  // only with the junk listings for every EN query. EN must stay untouched and
+  // the publish gate must refuse the EN edition (fail-closed defer).
+  const replay = async (slug, enTitle, enDesc, topicId, brand, modelName, aliTitles, expectQuery) => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-enroot-"));
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const disclosureEn =
+      "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.";
+    const en = [
+      "---",
+      `title: '${enTitle}'`,
+      `description: '${enDesc}'`,
+      "contentProfile: model-deep-dive",
+      `topicId: ${topicId}`,
+      `modelPickBrand: ${brand}`,
+      `modelPickName: ${modelName}`,
+      "draft: true",
+      "automationBuffer: true",
+      "---",
+      "",
+      disclosureEn,
+      "",
+      "## Why this model matters",
+      "",
+      "Body text.",
+      "",
+      "## FAQ",
+      "",
+      "### Is it a home appliance?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const ko = [
+      "---",
+      `title: '${enTitle} KO'`,
+      `description: '${enDesc} KO'`,
+      "contentProfile: model-deep-dive",
+      `topicId: ${topicId}`,
+      `modelPickBrand: ${brand}`,
+      `modelPickName: ${modelName}`,
+      "draft: true",
+      "automationBuffer: true",
+      "---",
+      "",
+      "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다.",
+      "",
+      "## 구매 정보",
+      "",
+      '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 가정용인가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+    const aliRow = (id, title) => ({
+      product_id: id,
+      product_title: title,
+      promotion_link: `https://s.click.aliexpress.com/e/_junk-${id}`,
+      product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/junk-${id}.jpg`,
+      target_sale_price: "12.99",
+      target_sale_price_currency: "USD",
+    });
+    const JUNK = aliTitles.map((t, i) => aliRow(String(i + 1), t));
+    const seenQueries = [];
+    const fetchImpl = async (url) => {
+      const u = String(url);
+      if (u.includes("api-gateway.coupang.com")) {
+        return jsonResponse({ rCode: "0", data: { productData: [] } });
+      }
+      if (u.includes("api-sg.aliexpress.com")) {
+        seenQueries.push(new URL(u).searchParams.get("keywords"));
+        return jsonResponse({ resp_result: { resp_code: 200, result: { products: JUNK } } });
+      }
+      return new Response("not found", { status: 404 });
+    };
+
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T01:30:10Z"),
+    });
+    assert.equal(out.locales.ko.status, "already_present");
+    assert.equal(out.locales.en.status, "no_relevant_products");
+    assert.ok(seenQueries.includes(expectQuery), `EN queries must include ${expectQuery}`);
+    const enAfter = fs.readFileSync(path.join(dir, "en.md"), "utf8");
+    assert.equal(countAffiliateLinks(enAfter), 0, "EN draft must stay link-free when only junk is returned");
+    assert.ok(!enAfter.includes("Where to buy"), "no Where to buy block may be written for junk listings");
+    assert.ok(enAfter.includes("> **Affiliate disclosure:**"));
+    assert.ok(enAfter.includes("when present"));
+    assert.ok(enAfter.includes("draft: true"));
+
+    const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+    assert.deepEqual(draftGate.errors, []);
+    assert.ok(draftGate.warnings.some((w) => /en\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+    const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.equal(publishGate.errors.length, 1, "only the EN edition blocks at publish");
+    assert.match(publishGate.errors[0], /en\.md: no Coupang Partners \/ AliExpress affiliate link/);
+    assert.match(publishGate.errors[0], /enrichment keys are configured but no partner listing was injected/);
+  };
+
+  await replay(
+    "2026-washing-machines-model-deep-dive",
+    "Samsung Bespoke AI Grande WF80H21BDW: 21 kg Front-Load Noise and Winter Laundry Math",
+    "Samsung WF80H21BDW 21 kg drum washer specs checked 24 December 2026.",
+    "washing-machines",
+    "Samsung",
+    "Bespoke AI Grande WF80H21BDW",
+    [
+      "Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine with 304 Stainless Steel High Capacity",
+      "Fully Automatic Integrated Fruit and Vegetable Washing, Peeling, Drying Production Line Machine",
+    ],
+    "fully automatic washing machine",
+  );
+  await replay(
+    "2026-refrigerators-model-deep-dive",
+    "Samsung Bespoke 4-Door RF29BB8600: 900 L Class, French-Door Layout and Winter Math",
+    "Samsung RF29BB8600 Bespoke 4-door refrigerator specs checked 24 December 2026.",
+    "refrigerators",
+    "Samsung",
+    "Bespoke 4-Door RF29BB8600",
+    ["Good Appetite Wall Decal Dining Room Kitchen Restaurant French Quotes Home Decoration Vinyl Wall Stickers Flower Art Mural 1548"],
+    "french door refrigerator",
+  );
 }
 
 console.log("affiliate-products.test.mjs: all tests passed");
