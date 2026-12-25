@@ -2,14 +2,13 @@
 title: '덕스탑 9600LS 딥다이브: 1800W 이동식 인덕션, 냄비 감지·차일드락, 빌트인 존과 비교'
 description: '덕스탑 9600LS 스펙, 20단 출력, ETL 안전 잠금, 냄비 호환 한계, 빌트인 3구 대비 회로·존—2026년 12월 25일 확인.'
 date: '2026-12-25'
-createdAt: '2026-12-25T00:45:00.000Z'
 tags:
   - 덕스탑 9600LS
   - Secura 인덕션
   - 이동식 인덕션
   - 겨울 요리
   - 주방가전
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: induction-cooktops
@@ -26,7 +25,7 @@ imageSearchKeywords:
   - induction cooktop kitchen product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-25T00:41:08.967Z'
+updatedAt: '2026-12-25T05:32:44.052Z'
 coverImage: >-
   /images/posts/2026-duxtop-9600ls-induction-deep-dive/duxtop-9600ls-product-photo-duxtop-9600ls-induction-cover.jpg
 coverImageAlt: 덕스탑 9600LS 이동식 인덕션 편집부 딥다이브용 주방 스톡 예시(실제 제품 실물 아님)
@@ -36,6 +35,7 @@ coverImageProvider: pexels
 coverImageAssetId: 4253311
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4253311/pexels-photo-4253311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-25T05:32:44.052Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

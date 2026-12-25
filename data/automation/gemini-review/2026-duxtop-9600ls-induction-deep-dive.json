@@ -1,38 +1,38 @@
 {
   "slug": "2026-duxtop-9600ls-induction-deep-dive",
-  "hash": "0877f341ef9b7c02deb73e84d1cd44f3d422edf56691dbc086a91f5f81312baf",
+  "hash": "06cfbea601302c6696dc16064482ba9a0e0be17feaacbc380cec3658a823600f",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article provides a thorough, technical, and helpful deep-dive into the Duxtop 9600LS. It maintains high E-E-A-T standards, includes necessary disclosures, and ensures locale parity between English and Korean versions.",
+  "summary": "Both EN and KO editions are comprehensive, substantive, and maintain high editorial and technical quality with accurate cross-locale parity, proper affiliate disclosures, and zero AdSense policy risks.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
-      "score": 95,
-      "note": "Content is original, informative, and avoids prohibited tactics. The affiliate links are clearly disclosed."
+      "score": 100,
+      "note": "Content is substantive, highly informative, avoids deceptive promises or clickbait, and follows safety and transparency standards."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides specific, actionable advice on circuit math, pan compatibility, and real-world usage scenarios."
+      "note": "Rich in specific specs (1800W, 20 power levels, 8-inch coil, circuit math, pricing bands, realistic usage scenarios) providing genuine reader value."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear disclosure present at the top of both English and Korean editions."
+      "note": "Clear, upfront affiliate disclosures are present in both English and Korean editions near the top of the body."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are grounded in technical specs and realistic usage expectations."
+      "note": "Claims are carefully qualified as specification cross-checks rather than hands-on lab tests, with clear notes on electrical and regional limitations."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete and mirror each other perfectly."
+      "note": "Complete parity between EN and KO editions in structure, tables, FAQs, product listings, and editorial tone."
     }
   },
   "issues": [],
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T05:00:02.203Z"
+  "reviewedAt": "2026-12-25T05:32:40.864Z"
 }

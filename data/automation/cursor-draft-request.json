@@ -41,5 +41,7 @@
   "lastFailure": {
     "at": "2026-12-25T05:03:26.428Z",
     "message": "Draft \"2026-action-cameras-model-deep-dive\" would fail publish slot:\n  • 2026-action-cameras-model-deep-dive: Gemini review missing — run \"node scripts/automation/gemini-review.mjs 2026-action-cameras-model-deep-dive\" (publish-slot runs it automatically)"
-  }
+  },
+  "refreshedAt": "2026-12-25T05:32:45.791Z",
+  "note": "Pending replenish still needed (buffer empty)."
 }

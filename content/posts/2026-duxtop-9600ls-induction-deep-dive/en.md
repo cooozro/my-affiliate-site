@@ -6,14 +6,13 @@ description: >-
   Duxtop 9600LS specs, 20 power levels, ETL safety lock, pan fit limits, and
   circuit math vs built-in three-zone cooktops—checked 25 December 2026.
 date: '2026-12-25'
-createdAt: '2026-12-25T00:45:00.000Z'
 tags:
   - Duxtop 9600LS
   - Secura induction
   - portable induction cooktop
   - winter cooking
   - kitchen appliances
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: induction-cooktops
@@ -30,7 +29,7 @@ imageSearchKeywords:
   - induction cooktop kitchen product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-25T05:00:05.314Z'
+updatedAt: '2026-12-25T05:32:44.052Z'
 coverImage: >-
   /images/posts/2026-duxtop-9600ls-induction-deep-dive/duxtop-9600ls-product-photo-duxtop-9600ls-induction-cover.jpg
 coverImageAlt: >-
@@ -42,6 +41,7 @@ coverImageProvider: pexels
 coverImageAssetId: 4253311
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4253311/pexels-photo-4253311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-25T05:32:44.052Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 

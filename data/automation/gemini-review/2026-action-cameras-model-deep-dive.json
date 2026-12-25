@@ -1,0 +1,38 @@
+{
+  "slug": "2026-action-cameras-model-deep-dive",
+  "hash": "ffd542e22d2aef9c01db0130edbf34aef658edd51b1a4a529990e7be7b23605f",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article pair demonstrates excellent parity, substantive technical details, correct affiliate disclosures in both languages, and no AdSense policy risks.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Safe, original consumer electronics review with clear pricing context and no prohibited content."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Contains rich, concrete model specifications, comparison tables, scenario-based buying advice, and pricing snapshots."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, prominent affiliate disclosure included at the very top in both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims align with manufacturer specs and clearly note assumptions, regional pricing variations, and practical limitations."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Complete translation parity between en.md and ko.md with matching structure, tables, and affiliate links."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-25T05:32:42.693Z"
+}
