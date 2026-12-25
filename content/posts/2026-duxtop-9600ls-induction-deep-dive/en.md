@@ -43,7 +43,7 @@ coverImageAssetId: 4253311
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/4253311/pexels-photo-4253311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 ## Duxtop 9600LS: a locked portable burner for sealed winter kitchens
 
@@ -199,19 +199,21 @@ The **Bosch 800 Series NIT8069UC** (30 in, four-element built-in, US listing cla
 
 ## Where to buy: Duxtop 9600LS
 
-These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+These listings were returned by the Coupang Partners affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
 
-### 1. Factory Direct Commercial Induction Cooktop High Power FlatConcave Magnetic Eco — $261.47
+**Note for readers outside Korea:** These cards are Korean-market Coupang listings priced in Korean won (₩), so they are a different market from the US street price range ($70–$95) discussed in this guide. Before buying, check the unit's voltage (120 V vs. 220 V), plug type, and whether international shipping is available.
 
-![Factory Direct Commercial Induction Cooktop High Power FlatConcave Magnetic Eco — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Scfbb15deddfe4d6d9fa4e295098e42dch.jpg)
+### 1. Duxtop Portable Induction Cooktop LCD Sensor Touch Countertop Burner Hot Plate 1800W Silver 9600LS BT 200DZ — ₩251,800
 
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Ez8IAtOkWBGKT2t5RtBND0yBKj9QohrZiNK2ZMqgTi6TzINqLjduiv8JxN7XQSmO6oPsK4jJe5548sofFZrIbyg18O335rgPVJismRX3TIKqT40W4DpcvtAG5FswgmkodkYKIcPsWdUNNEZyUrhdHlcF1cIV24bzU9CmJtC5PCpD2ekT3mU27VBhCVfQSUJ2vUHo1kbbDKNYlDB8ob6xKPhTLQcFrjPJqExdMkufvLdWK5ldzaABmp4HtjPHSOqz6Ha5gkHA3at2Es2FXz96mJ3rYjuZaGh0iEGKtriKrZmAA4n0Ma8npORInX5UXoZgIwSvEWAVMTeJyQVxHWqbgs8Ggekf5TZG7SbmzFzMOhQUWJDD72n3sG7koyifm2gky0NEN8WoSUlfH5K7clGMZWXIqnpxFeQ1DbLC0FfawxEDIAi0gpCf0S3sKnL2kuSk50tp0FzIC4F8haF0FjwZffHclC8NAuBUo7GUwZ9Mbh0ypomE4sIYKfKeQ3x0dBQ4dKSRjE96ei6tBqrW8hvAErzaec7Tul78fysLK3PiUCJohYQWnWFOfi45gd8YyA5ZBVhXVcDTV7tMGP6zP6gma7S8NbGpgiWo7YT9zd8bTQgbp6sXI1sQD404AkawHCAkh01uFOyE6VklW3EtrefE9spEG4iAWa0HsqAhQ1clf4JCuPpW20I6k80HbqdwbLT05hscDamNpypbp" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+![Duxtop Portable Induction Cooktop LCD Sensor Touch Countertop Burner Hot Plate 1800W Silver 9600LS BT 200DZ — official Coupang Partners listing image](https://ads-partners.coupang.com/image1/zqO5McW00f8wgDYrzmFqG-_2vGgv9Cm7kgAtks-MqjFMPAxNNP02_Trghrk4a3C6ShyyifJqtMN8xP35_7P7Q0uKpBmD1rGXcPmi3akSA4T9z6WwVwb31_YD6gOBAhZfoLcR2WM1dLFMUYEQMXzMnpbHrHTTLpgzcEEMeC22vy8mjujYv0-422URzXZacHwDrMzORpcX3PAAJ-k_OvefAQBqJVKGpNGXCghO6b7qUdPboB-HxM4fbDGeOVGkDvj4lzsw9Ttsyu24zRda4i9ezgcCx3NiINN7VO_kDSENWu3qW4z0FdtRO0-3CvziCVub93DXY_OCKQGq4d4R18IOXjg2mO0FwukChv3YVRcH5PraGwKDEuOpQJ9HkT7IrGFJBdeQ2LbyYsAn6ApHjVGQ-IikBDcvXjpHcFYGZ_PQ6CaSutVGg4hV-RcZerPhOQOhs2g5b-zfRCeO-LSLnJ4PMKc37i0wDHLtG7d6EqBFpSaDHCSIdB5svEMeG2GOvDivh5P5ejfwW4X6bWY-PPW4yvq2Fk85pdGWAGkKhJ5REEr2feI=)
 
-### 2. Invisacook Invisible Induction Cooktop  Built in Stoves Hobs  Marble Quartz  Granite 2 Burners  Invisa Hidden  Induction Cooker — $296.39
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=6774994373&itemId=15917174010&vendorItemId=95261868969&traceid=V0-153-f28ce621c78ff318&requestid=20261225094108527145435133&token=31850C%7CMIXED&pt=0&slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on Coupang →</strong></a></p>
 
-![Invisacook Invisible Induction Cooktop Built in Stoves Hobs Marble Quartz Granite 2 Burners Invisa Hidden Induction Cooker — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sd4b8b54742c3469c83ae3b8f84d7739eR.jpg)
+### 2. Duxtop Portable Induction Cooktop LCD Sensor Touch Countertop Burner Hot Plate 1800W Silver 9600LS BT 200DZ — ₩251,800
 
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mraoSdsiSxXkjHxiMs7eYqYPaVcbEK54ibsMBkfiZuOLd86fnixh8ObF84K9yXNVPoKh1lHurQ0g9VTzscyrJs5d2n0VIdBfryvOWF38UtG3RdeEvwtsD3XzyIZkglTg04g4uJHixABkYA5HMh74iY17RGCN4DeSRJjSb6oEhFQw5sOh7fzQ08eAy4UnCWNo87cWPB0UcMhilDQ5s8ZCmqMEK3r6u5uW0D4qoMMuWbRhpYvbQVYvwQVpc4lTPb4AZby8vTCRDnWS8M6qswrW4Y0OZsXH71OtFzp9nQsK6gfPUsGxxpeq48y1qi8TSDPwDiycMGx5whGhPGYOj8H9751jW8vEtWAzAUoE8ClX23wINEOq5l0nSkj5lf0RwFXk44ZW0da353Y2wfGu4u3cJUA10waDqN4soOE5bG4DO1sgUmlMTHDHCQeCH7MatBaKYX2fCSpLTkS5Iv4mBG2HS2FUPa5MQD37mxJG76n13SHZF1L2Q9qvRg9jnSTmXGKx8basrXdov4ah2HtcY6xBQRoFQheS4xnx97fik2TGfvTt9xUutEFpsP3LKHl67763SgtpCrNFNmCagxUN8btrht9g4BGbsTcBJSSjsUMCeFCebKPW0AAND67fFOlKEXfeY9yANnt3ug8MnpzAnzZ35WWqpwOB4WWipkOtZxeRGaXWG0v4cO3p2vkybipAiucY2nz0LBnB9X0r5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+![Duxtop Portable Induction Cooktop LCD Sensor Touch Countertop Burner Hot Plate 1800W Silver 9600LS BT 200DZ — official Coupang Partners listing image](https://ads-partners.coupang.com/image1/JfFuuuI5xipwIAX9JfVmsc2jMEt2CGmrrGLkldqm2BNFAjQ0mGYZV8PDi6bkV_GV9FZ1EFbtqdlKBdiNDotImLKhVceNEaZbAhGLDBB0CPbAyvuIm6oTYit-gvfhd3zC3sJFUn2pbfQgSZ2NLGwCo3RSllV6bvmqUxmQmyurAHSW4W3D-T_WKvi5Xmi0MBHCcFS_pICEm-Y-w6ezAeZsiqQkSo9J1EiJMhuEIIQwgvjTaKV1PMCV6M0c66FoouNf6bjZSzKygDYl1gbi6QTpM1h9Z2itpFXbnVcLfZhqqXFqOCMY9X_07qe8uB4LrmFGL3TWnYPv_l4hXI5w87_ucqay26SbahiPBxeJHb9VzeqOlQY9_xz9mdtyTQu4HEzwh7tf--HpVlsC8t53t3o9gbdQexHKLE4c3PH_fsCfRlTh1fo3xnWSHcma6twzGKBpzQHjb6EKZRlhzqGiw_HXHXkgf4sP_Q17YPumHvkAO8VblofQ4n09NBs5RrSYNai6M5D2h1lAZ0oiDLYD4UsvK0ehKXrNMju_wdyv5FGLfTqTDw==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9403818335&itemId=27935215110&vendorItemId=95261868968&traceid=V0-153-76b74dc0ccf83f01&requestid=20261225094108527145435133&token=31850C%7CMIXED&pt=0&slot=4" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on Coupang →</strong></a></p>
 
 ## FAQ
 
