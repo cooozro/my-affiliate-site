@@ -1,5 +1,5 @@
 {
-  "topicIndex": 17,
+  "topicIndex": 15,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -25,7 +25,8 @@
     "air-fryers",
     "washing-machines",
     "refrigerators",
-    "induction-cooktops"
+    "induction-cooktops",
+    "rice-cookers"
   ],
   "lastPublishAt": "2026-12-24T23:15:40.664Z",
   "nextPublishAt": "2026-12-25T01:30:10.725Z",
@@ -651,12 +652,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "noise-cancelling-headphones",
-      "category": "audio",
-      "taxonomyGroup": "IT/모바일",
-      "at": "2026-12-21T17:46:56.111Z"
-    },
-    {
       "id": "washing-machines",
       "cluster": "large-appliances",
       "at": "2026-12-21T23:05:55.102Z"
@@ -816,6 +811,12 @@
       "id": "webcams",
       "cluster": "peripherals",
       "at": "2026-12-24T23:15:40.675Z"
+    },
+    {
+      "id": "rice-cookers",
+      "category": "kitchen",
+      "taxonomyGroup": "주방가전/조리",
+      "at": "2026-12-25T00:41:09.267Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-24",
@@ -1234,6 +1235,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 refrigerator types buying guide 장단점",
       "at": "2026-12-24T14:47:58.459Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "induction-cooktops",
+      "toneVariant": "myth-bust",
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 portable vs built-in induction buying guide 비교",
+      "at": "2026-12-25T00:41:09.199Z"
     }
   ],
   "modelPickHistory": [

@@ -1,12 +1,12 @@
 {
   "status": "pending",
-  "needed": 2,
+  "needed": 1,
   "publishedSlug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
   "requestedAt": "2026-12-22T22:11:37.551Z",
   "writingMode": "stable",
   "contentProfile": "model-deep-dive",
-  "toneVariant": "myth-bust",
-  "serpKeyword": "2026 portable vs built-in induction buying guide 비교",
+  "toneVariant": "checklist-hook",
+  "serpKeyword": "2026 rice cooker guide buying guide 구매가이드",
   "serpCachePath": null,
   "benchmarkOutline": null,
   "fallbackFrom": "benchmark",
@@ -20,10 +20,10 @@
   "contentAngle": null,
   "slugHint": null,
   "topic": {
-    "id": "induction-cooktops",
+    "id": "rice-cookers",
     "category": "kitchen",
-    "angle": "portable vs built-in induction: watt zones, pan compatibility, and safety locks",
-    "imageQuery": "induction cooktop kitchen",
+    "angle": "rice cooker guide: fuzzy logic, induction heating, and multi-cook presets",
+    "imageQuery": "electric rice cooker kitchen",
     "liveData": false,
     "seasons": [
       "fall"
@@ -32,22 +32,7 @@
     "isMetaAngle": false
   },
   "templatePath": "docs/templates/model-deep-dive.md",
-  "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:model-deep-dive. Writing mode: stable. Tone: myth-bust. Follow docs/templates/model-deep-dive.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. Publish-ready before complete: description 50–160 chars (en+ko), \"## FAQ\" / \"## 자주 묻는 질문\" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. Cover: never copy another post cover. If no local PEXELS/PIXABAY keys, omit coverImage, push, let GHA \"Fetch missing draft covers\" run (repo Secrets), then git pull. Draft frontmatter: set createdAt to now; date = today KST (publish overwrites at go-live) — never future date on buffer drafts. Run `npm run content:integrity:repair` (or `node scripts/check-integrity.mjs {slug} --draft --repair`) — must pass with zero errors. Do NOT use `npm run content:validate` alone (published posts only). Then set status to complete.",
-  "lastError": "Integrity gate failed for 2026-induction-cooktops-model-deep-dive: 2026-induction-cooktops-model-deep-dive/en.md: H2 count 10 above the D2 band (5–9) | 2026-induction-cooktops-model-deep-dive/ko.md: H2 count 10 above the D2 band (5–9)",
-  "requeuedAt": "2026-12-24T14:47:58.625Z",
-  "lastAttemptAt": "2026-12-24T23:20:04.554Z",
-  "writtenSlug": "2026-induction-cooktops-model-deep-dive",
-  "completedAt": "2026-12-24T23:20:00.000Z",
-  "lastFailure": {
-    "at": "2026-12-24T23:20:04.554Z",
-    "message": "Integrity gate failed for 2026-induction-cooktops-model-deep-dive: 2026-induction-cooktops-model-deep-dive/en.md: H2 count 10 above the D2 band (5–9) | 2026-induction-cooktops-model-deep-dive/ko.md: H2 count 10 above the D2 band (5–9)",
-    "reason": "integrity-gate",
-    "slug": "2026-induction-cooktops-model-deep-dive",
-    "issues": [
-      "2026-induction-cooktops-model-deep-dive/en.md: H2 count 10 above the D2 band (5–9)",
-      "2026-induction-cooktops-model-deep-dive/ko.md: H2 count 10 above the D2 band (5–9)"
-    ]
-  },
-  "refreshedAt": "2026-12-24T23:15:41.176Z",
-  "note": "Cursor draft buffer replenish complete."
+  "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:model-deep-dive. Writing mode: stable. Tone: checklist-hook. Follow docs/templates/model-deep-dive.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. D2 APPROVAL BAND (hard gate, fail-closed — aipick): H2 count 5–9 `##` headings per locale body, FAQ counted as one (target 7–8); 10 or more is REJECTED (\"H2 count N above the D2 band (5–9)\"), 4 or fewer is REJECTED too. Length: KO 4,500–14,000 characters, EN 1,800–4,500 words. No promotional wording (지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon). At most 2 affiliate links per locale — the pipeline injects them, never write them yourself. D2 H2 BUDGET — HARD GATE, CHECK BEFORE AND AFTER WRITING:\n- H2 count 5–9 per locale: exactly 5–9 `##` (H2) headings per locale body. The FAQ heading (`## FAQ` / `## 자주 묻는 질문`) counts as one of them. Target 7–8.\n- 10 or more H2 fails the integrity gate (\"H2 count 10 above the D2 band (5–9)\") and the whole draft is discarded; 4 or fewer fails too. Use `###` for sub-topics — never promote a sub-topic to `##`.\n- Templates list required CONTENT blocks, not one H2 per block: group related blocks under one `##` heading and use `###` inside it.\n- BEFORE writing: write down the planned EN `##` heading list and count it — it must be 5–9. KO must mirror the same H2 count and structure.\n- AFTER writing: count the lines starting with `## ` in en.md and ko.md (frontmatter excluded): `awk 'BEGIN{f=0} /^---$/{f++; next} f>=2 && /^## /{n++} END{print n}' content/posts/{slug}/en.md`. If either is above 9, merge the weakest H2 sections into a sibling (demote the extra heading to `###`) and recount. If below 5, split the longest section with one new `##`. Recount both locales before running the integrity check.\n- Length band: KO 4,500–14,000 characters; EN 1,800–4,500 words.\n- Blocked promotional wording (case-insensitive): 지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon. Write verdict headings and CTA sentences neutrally.\n- At most 2 affiliate links per locale. Never type Coupang Partners / AliExpress URLs yourself — the pipeline injects up to 2 official listings after writing. Publish-ready before complete: description 50–160 chars (en+ko), \"## FAQ\" / \"## 자주 묻는 질문\" with ≥3 ### Q&A pairs (profile minimum), coverImage on disk, profile template sections. Cover: never copy another post cover. If no local PEXELS/PIXABAY keys, omit coverImage, push, let GHA \"Fetch missing draft covers\" run (repo Secrets), then git pull. Draft frontmatter: set createdAt to now; date = today KST (publish overwrites at go-live) — never future date on buffer drafts. Run `npm run content:integrity:repair` (or `node scripts/check-integrity.mjs {slug} --draft --repair`) — must pass with zero errors. Do NOT use `npm run content:validate` alone (published posts only). Then set status to complete.",
+  "lastError": null,
+  "requeuedAt": "2026-12-25T00:41:09.391Z"
 }

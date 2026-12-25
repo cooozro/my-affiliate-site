@@ -3457,6 +3457,42 @@
       "contentHash": "01e0867e87d5fb94b44871ab662ce4b6085380f2d17b6736a1849d47b511c163",
       "provider": "pexels",
       "registeredAt": "2026-12-24T23:19:38.793Z"
+    },
+    {
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "url": "https://images.pexels.com/photos/8629103/pexels-photo-8629103.jpeg",
+      "assetKey": "pexels:8629103",
+      "hash": null,
+      "contentHash": null,
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T00:39:41.643Z"
+    },
+    {
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "url": "https://images.pexels.com/photos/4253311/pexels-photo-4253311.jpeg",
+      "assetKey": "pexels:4253311",
+      "hash": "c1f3e3d9a655fa7471f99e6162e97a75056cab39713af378bed4967b5bd1307e",
+      "contentHash": "c1f3e3d9a655fa7471f99e6162e97a75056cab39713af378bed4967b5bd1307e",
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T00:40:22.300Z"
+    },
+    {
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "url": "https://images.pexels.com/photos/31918400/pexels-photo-31918400.jpeg",
+      "assetKey": "pexels:31918400",
+      "hash": "c20d2d53253a8eda7573577bd5fecff83a5461a4c19716a1eb544f43d3d1dbd3",
+      "contentHash": "c20d2d53253a8eda7573577bd5fecff83a5461a4c19716a1eb544f43d3d1dbd3",
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T00:40:40.677Z"
+    },
+    {
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "url": "https://images.pexels.com/photos/37108938/pexels-photo-37108938.jpeg",
+      "assetKey": "pexels:37108938",
+      "hash": "fb157f54f680446e1e1fc095ef070d198bdac2b9687d2b9331a2d7f3f90b6803",
+      "contentHash": "fb157f54f680446e1e1fc095ef070d198bdac2b9687d2b9331a2d7f3f90b6803",
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T00:40:41.236Z"
     }
   ]
 }
