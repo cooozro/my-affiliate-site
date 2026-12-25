@@ -1,5 +1,5 @@
 {
-  "topicIndex": 15,
+  "topicIndex": 37,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -26,7 +26,8 @@
     "washing-machines",
     "refrigerators",
     "induction-cooktops",
-    "rice-cookers"
+    "rice-cookers",
+    "action-cameras"
   ],
   "lastPublishAt": "2026-12-25T02:10:13.554Z",
   "nextPublishAt": "2026-12-25T04:34:55.515Z",
@@ -659,12 +660,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "humidifiers",
-      "category": "home-appliances",
-      "taxonomyGroup": "계절가전/난방·가습",
-      "at": "2026-12-21T23:05:55.668Z"
-    },
-    {
       "id": "gaming-consoles",
       "cluster": "gaming",
       "at": "2026-12-22T00:14:53.034Z"
@@ -824,6 +819,12 @@
       "id": "air-fryers",
       "cluster": "kitchen",
       "at": "2026-12-25T02:10:13.565Z"
+    },
+    {
+      "id": "action-cameras",
+      "category": "cameras",
+      "taxonomyGroup": "IT/게이밍",
+      "at": "2026-12-25T02:13:32.982Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-24",
@@ -1253,6 +1254,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 portable vs built-in induction buying guide 비교",
       "at": "2026-12-25T00:41:09.199Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "rice-cookers",
+      "toneVariant": "checklist-hook",
+      "slug": "2026-rice-cookers-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 rice cooker guide buying guide 구매가이드",
+      "at": "2026-12-25T02:13:32.927Z"
     }
   ],
   "modelPickHistory": [

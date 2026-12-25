@@ -3493,6 +3493,23 @@
       "contentHash": "fb157f54f680446e1e1fc095ef070d198bdac2b9687d2b9331a2d7f3f90b6803",
       "provider": "pexels",
       "registeredAt": "2026-12-25T00:40:41.236Z"
+    },
+    {
+      "slug": "2026-rice-cookers-model-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-25T02:12:41.357Z"
+    },
+    {
+      "slug": "2026-rice-cookers-model-deep-dive",
+      "url": "https://images.pexels.com/photos/7262361/pexels-photo-7262361.jpeg",
+      "assetKey": "pexels:7262361",
+      "hash": "975924e95835bc22ee33da9c5a539e81376c796a8f775107cf59dd9a8dfeb317",
+      "contentHash": "975924e95835bc22ee33da9c5a539e81376c796a8f775107cf59dd9a8dfeb317",
+      "provider": "pexels",
+      "registeredAt": "2026-12-25T02:12:57.874Z"
     }
   ]
 }
