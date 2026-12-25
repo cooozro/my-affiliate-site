@@ -26,6 +26,8 @@ const {
   isCompatibleAccessoryTitle,
   isExplicitAlternativesHeading,
   brandAliases,
+  // #780 meta topic reinjection guard (2026-12-25)
+  isMetaTopicAffiliateSkip,
 } = await import("../lib/affiliate-products.mjs");
 
 const ENV = {
@@ -3072,6 +3074,384 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.deepEqual(osmoModelQ.fallback, ["4K action camera"]);
   const osmoKoQ = buildAffiliateQueries({ topicId: "action-cameras", title: "x", tags: [] }, "ko");
   assert.deepEqual(osmoKoQ.primary, ["액션캠"], "KO action-cameras query unchanged");
+}
+
+// ── 25. Meta topic reinjection guard + universal parts/goods guard (#780, 2026-12-25) ──
+{
+  // Live evidence: 2026-12-25 meta-solo-apartment-essentials-scenario-guide
+  // draft was re-enriched through META_CATEGORY_LANES (fans · purifiers ·
+  // earbuds · air fryers · robot vacs · heating) and pulled
+  // "Alien Stage Campus AU Acrylic Stand Set Fan Gift Collection" ($3.68),
+  // "For For Hisense Air Purifier Filter Compatible KJ400F" ($33.26),
+  // "BOSMOO 가정용 리모컨 스탠드 선풍기 14인치" (29,800원) and
+  // "라빌리 MLA023C 펫 공기청정기" (329,000원).
+
+  // 25a. Meta / cross-category topics are skipped at the source.
+  assert.equal(
+    isMetaTopicAffiliateSkip({
+      topicId: "meta-solo-apartment-essentials-scenario-benchmark",
+      contentProfile: "scenario-guide",
+    }),
+    true,
+    "the 2026-12-25 scenario-guide meta topic must be skipped",
+  );
+  assert.equal(isMetaTopicAffiliateSkip({ topicId: "meta-under-300", contentProfile: "head-to-head" }), true);
+  assert.equal(
+    isMetaTopicAffiliateSkip({ topicId: "archived-family-3-5-load", contentProfile: "scenario-guide" }),
+    true,
+    "a scenario-guide without a registered single-category topic query is skipped too",
+  );
+  assert.equal(
+    isMetaTopicAffiliateSkip({ topicId: "electric-fans", contentProfile: "scenario-guide" }),
+    false,
+    "a single-category scenario guide keeps its topic query and guards",
+  );
+  assert.equal(isMetaTopicAffiliateSkip({ topicId: "air-purifiers", contentProfile: "buying-guide" }), false);
+  assert.equal(isMetaTopicAffiliateSkip({ topicId: "air-fryers", contentProfile: "model-deep-dive" }), false);
+
+  // 25b. Universal off-intent terms are on every topic's blocked list and
+  // reject the observed goods / compatible-filter phrases.
+  const ALIEN_STAGE = "Alien Stage Campus AU Acrylic Stand Set Fan Gift Collection";
+  const HISENSE_FILTER = "For For Hisense Air Purifier Filter Compatible KJ400F";
+  for (const topicId of ["electric-fans", "air-purifiers", "rice-cookers", "clothes-dryers", "air-fryers", "washing-machines", "refrigerators", "dishwashers"]) {
+    const blocked = topicBlockedTerms(topicId);
+    for (const term of ["acrylic stand", "gift collection", "compatible filter", "filter compatible", "replacement filter", "for for "]) {
+      assert.ok(blocked.includes(term), `${topicId} blocked list must include universal term "${term}"`);
+    }
+  }
+  assert.equal(
+    selectRelevantProducts([{ name: ALIEN_STAGE }], "tower fan", {
+      blockedTerms: topicBlockedTerms("electric-fans"),
+    }).length,
+    0,
+    "a collectible whose title carries the lane word \"fan\" must be blocked even in electric-fans",
+  );
+  assert.equal(
+    selectRelevantProducts([{ name: HISENSE_FILTER }], "HEPA air purifier", {
+      blockedTerms: topicBlockedTerms("air-purifiers"),
+    }).length,
+    0,
+    "a compatible filter must be blocked even in air-purifiers",
+  );
+  for (const name of [
+    "HEPA Replacement Filter for Levoit Core 300",
+    "Air Purifier Filter Compatible with Winix 5500-2",
+    "Acrylic Stand Figure for Desk",
+    "Anime Fan Gift Collection Keychain",
+  ]) {
+    assert.equal(
+      selectRelevantProducts([{ name }], "HEPA air purifier", {
+        blockedTerms: topicBlockedTerms("air-purifiers"),
+      }).length,
+      0,
+      `universal parts/goods guard must block: ${name}`,
+    );
+  }
+
+  // 25c. Genuine main units of the normal topics stay eligible (no over-blocking).
+  const keptMainUnits = [
+    ["electric-fans", "tower fan", ["Vornado 660 Large Air Circulator Fan", "Dreo Pilot Max 42 inch Tower Fan"]],
+    ["air-purifiers", "HEPA air purifier", ["LEVOIT Core 300 Air Purifier with HEPA Filter", "Winix 5500-2 Air Purifier with HEPA Filter"]],
+    ["rice-cookers", "electric rice cooker", ["Cuchen Brain IH Electric Pressure Rice Cooker 6-Person CRH-TWK0670W"]],
+    ["clothes-dryers", "clothes dryer", ["LG Tromm RH10WTA 10kg Heat Pump Clothes Dryer"]],
+    ["washing-machines", "fully automatic washing machine", ["Samsung WF80H21BDW 21kg Front Load Washing Machine"]],
+    ["air-fryers", "air fryer oven", ["Ninja Foodi Dual Zone DZ401 Air Fryer"]],
+    ["dishwashers", "built-in dishwasher", ["24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel"]],
+    ["refrigerators", "french door refrigerator", ["Samsung RF29BB8600 French Door Refrigerator"]],
+  ];
+  for (const [topicId, query, names] of keptMainUnits) {
+    const picked = selectRelevantProducts(
+      names.map((name) => ({ name })),
+      query,
+      {
+        blockedTerms: topicBlockedTerms(topicId),
+        requiredTerms: topicRequiredTerms(topicId, "en"),
+      },
+    ).map((p) => p.name);
+    assert.deepEqual([...picked].sort(), [...names].sort(), `genuine main units must stay eligible for ${topicId}`);
+  }
+  // Category queries for the normal topics are unchanged.
+  assert.deepEqual(buildAffiliateQueries({ topicId: "electric-fans", title: "x", tags: [] }, "en").primary, ["tower fan"]);
+  assert.deepEqual(buildAffiliateQueries({ topicId: "air-purifiers", title: "x", tags: [] }, "en").primary, ["HEPA air purifier"]);
+
+  // 25d. E2E — the meta scenario-guide draft never reaches the partner APIs,
+  // stays link-free, and the publish gate defers it while keys are configured.
+  {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-meta-guard-"));
+    const slug = "2026-meta-solo-apartment-essentials-scenario-guide-20261225";
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const en = [
+      "---",
+      "title: 'One-person apartment essentials: five scenarios from winter sealed air to summer outlet math'",
+      "description: 'Scenario checklist for solo studios—fans, purifiers, earbuds, air fryers, robot vacs—with specs, yearly filter math, and who should buy or skip.'",
+      "tags:",
+      "  - solo apartment",
+      "  - cross-category",
+      "  - scenario guide",
+      "  - winter heating",
+      "  - home essentials",
+      "contentProfile: scenario-guide",
+      "topicId: meta-solo-apartment-essentials-scenario-benchmark",
+      "draft: true",
+      "noindex: true",
+      "automationBuffer: true",
+      "---",
+      "",
+      "> **Affiliate disclosure:** This article participates in the AliExpress affiliate program; where affiliate links are included, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 25 December 2026; prices and availability change often.",
+      "",
+      "## Checklist: map the flat before any cross-category cart",
+      "",
+      "Body text.",
+      "",
+      "## FAQ",
+      "",
+      "### Is it for a studio?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const ko = [
+      "---",
+      "title: '1인 원룸 필수 가전: 겨울 밀폐 공기부터 여름 콘센트 분배까지 다섯 시나리오'",
+      "description: '선풍기·공기청정기·이어폰·에어프라이어·로봇청소기 교차 시나리오—스펙·연 필터비·추천·패스 기준, 검증일 2026년 12월 25일.'",
+      "tags:",
+      "  - 1인 가구",
+      "  - 교차 카테고리",
+      "  - 시나리오 가이드",
+      "  - 겨울 난방",
+      "  - 홈 필수품",
+      "contentProfile: scenario-guide",
+      "topicId: meta-solo-apartment-essentials-scenario-benchmark",
+      "draft: true",
+      "noindex: true",
+      "automationBuffer: true",
+      "---",
+      "",
+      "> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다.",
+      "",
+      "## 체크리스트: 교차 카테고리 장바구니 전에 평면부터",
+      "",
+      "본문.",
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 원룸용인가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+    const aliRow = (id, title, price) => ({
+      product_id: id,
+      product_title: title,
+      promotion_link: `https://s.click.aliexpress.com/e/_meta-${id}`,
+      product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/meta-${id}.jpg`,
+      target_sale_price: price,
+      target_sale_price_currency: "USD",
+    });
+    const coupangRow = (id, name, price) => ({
+      productId: id,
+      productName: name,
+      productPrice: price,
+      productUrl: `https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=${id}`,
+      productImage: `https://ads-partners.coupang.com/image1/meta-${id}.jpg`,
+    });
+    const calls = [];
+    const fetchImpl = async (url) => {
+      const u = String(url);
+      calls.push(u);
+      if (u.includes("api-gateway.coupang.com")) {
+        return jsonResponse({
+          rCode: "0",
+          data: {
+            productData: [
+              coupangRow("7001", "BOSMOO 가정용 리모컨 스탠드 선풍기 14인치", 29800),
+              coupangRow("7002", "라빌리 MLA023C 펫 공기청정기", 329000),
+            ],
+          },
+        });
+      }
+      if (u.includes("api-sg.aliexpress.com")) {
+        return jsonResponse({
+          resp_result: {
+            resp_code: 200,
+            result: {
+              products: [
+                aliRow("8001", ALIEN_STAGE, "3.68"),
+                aliRow("8002", HISENSE_FILTER, "33.26"),
+              ],
+            },
+          },
+        });
+      }
+      return new Response("not found", { status: 404 });
+    };
+
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T13:00:00Z"),
+    });
+    assert.equal(out.status, "skipped_meta_topic");
+    assert.equal(calls.length, 0, "no META_CATEGORY_LANES / partner API query may be sent for a meta topic");
+
+    const enAfter = fs.readFileSync(path.join(dir, "en.md"), "utf8");
+    const koAfter = fs.readFileSync(path.join(dir, "ko.md"), "utf8");
+    assert.equal(countAffiliateLinks(enAfter), 0);
+    assert.equal(countAffiliateLinks(koAfter), 0);
+    assert.ok(!enAfter.includes("Where to buy"));
+    assert.ok(!koAfter.includes("구매 정보"));
+    for (const bad of ["Alien Stage", "Acrylic", "KJ400F", "Hisense", "BOSMOO", "라빌리", "MLA023C"]) {
+      assert.ok(!enAfter.includes(bad) && !koAfter.includes(bad), `mismatched listing must not be re-injected: ${bad}`);
+    }
+
+    // Draft phase: the 0-link warning stays non-blocking, so replenish keeps
+    // the draft queued.
+    const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+    assert.deepEqual(draftGate.errors, []);
+    assert.ok(draftGate.warnings.some((w) => /en\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+    assert.ok(draftGate.warnings.some((w) => /ko\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+
+    // Publish phase with keys: 0 links = error on both editions → publish-draft.mjs
+    // counts the draft as integrity-blocked and tries the next draft (defer).
+    const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.equal(publishGate.errors.length, 2, "both 0-link editions block at publish when keys are configured");
+    assert.ok(publishGate.errors.some((e) => /en\.md: no Coupang Partners \/ AliExpress affiliate link/.test(e)));
+    assert.ok(publishGate.errors.some((e) => /ko\.md: no Coupang Partners \/ AliExpress affiliate link/.test(e)));
+    assert.ok(
+      publishGate.errors.every((e) => /enrichment keys are configured but no partner listing was injected/.test(e)),
+    );
+
+    // Publish phase without keys: the 0-link gate is unchanged (not an error).
+    const noKeyGate = auditAffiliateMonetization(root, slug, "publish", { env: {} });
+    assert.ok(!noKeyGate.errors.some((e) => /no Coupang Partners/.test(e)));
+
+    // A meta draft that already carries links in both editions is left alone
+    // (already_present runs before the meta skip).
+    const linkedEn = `${en.replace("## FAQ", "## Where to buy: products in this guide\n\n### 1. Existing card — $1\n\n<p><a href=\"https://s.click.aliexpress.com/e/_existing\" target=\"_blank\" rel=\"sponsored nofollow noopener\"><strong>Check</strong></a></p>\n\n## FAQ")}`;
+    const linkedKo = `${ko.replace("## 자주 묻는 질문", "## 추천 제품 구매 정보\n\n### 1. 기존 카드 — 1,000원\n\n<p><a href=\"https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=9\" target=\"_blank\" rel=\"sponsored nofollow noopener\"><strong>보기</strong></a></p>\n\n## 자주 묻는 질문")}`;
+    const linkedRoot = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-meta-linked-"));
+    const linkedDir = path.join(linkedRoot, "content", "posts", slug);
+    fs.mkdirSync(linkedDir, { recursive: true });
+    fs.writeFileSync(path.join(linkedDir, "en.md"), linkedEn, "utf8");
+    fs.writeFileSync(path.join(linkedDir, "ko.md"), linkedKo, "utf8");
+    const linkedOut = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: linkedRoot,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T13:00:00Z"),
+    });
+    assert.equal(linkedOut.status, "already_present");
+    assert.equal(calls.length, 0, "an already-linked meta draft must not reach the partner APIs either");
+  }
+
+  // 25e. Normal topic E2E — the universal guard drops the goods listing and
+  // the genuine main unit is still injected.
+  {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-fan-guard-"));
+    const slug = "2026-electric-fans-buying-guide";
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const en = [
+      "---",
+      "title: 'Tower fan buying guide for a small flat'",
+      "description: 'Tower fan airflow and noise for a one-room flat.'",
+      "tags:",
+      "  - electric fans",
+      "contentProfile: buying-guide",
+      "topicId: electric-fans",
+      "draft: true",
+      "automationBuffer: true",
+      "---",
+      "",
+      "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.",
+      "",
+      "## Airflow",
+      "",
+      "Body text.",
+      "",
+      "## FAQ",
+      "",
+      "### Is a tower fan quiet?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const ko = [
+      "---",
+      "title: '좁은 집 타워 선풍기 구매 가이드'",
+      "description: '원룸 선풍기 풍량과 소음 정리.'",
+      "tags:",
+      "  - 선풍기",
+      "contentProfile: buying-guide",
+      "topicId: electric-fans",
+      "draft: true",
+      "automationBuffer: true",
+      "---",
+      "",
+      "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴 링크가 포함되어 있으며 수수료를 받을 수 있습니다.",
+      "",
+      "## 풍량",
+      "",
+      "본문.",
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 조용한가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+
+    const aliRow = (id, title, price) => ({
+      product_id: id,
+      product_title: title,
+      promotion_link: `https://s.click.aliexpress.com/e/_fan-${id}`,
+      product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/fan-${id}.jpg`,
+      target_sale_price: price,
+      target_sale_price_currency: "USD",
+    });
+    const fetchImpl = async (url) => {
+      const u = String(url);
+      if (u.includes("api-gateway.coupang.com")) {
+        return jsonResponse({ rCode: "0", data: { productData: [] } });
+      }
+      if (u.includes("api-sg.aliexpress.com")) {
+        return jsonResponse({
+          resp_result: {
+            resp_code: 200,
+            result: {
+              products: [
+                aliRow("9001", ALIEN_STAGE, "3.68"),
+                aliRow("9002", "Vornado 660 Large Air Circulator Fan", "99.99"),
+              ],
+            },
+          },
+        });
+      }
+      return new Response("not found", { status: 404 });
+    };
+
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T13:00:00Z"),
+    });
+    assert.equal(out.locales.en.status, "enriched");
+    assert.equal(out.locales.en.count, 1);
+    assert.equal(out.locales.ko.status, "no_relevant_products");
+    const enAfter = fs.readFileSync(path.join(dir, "en.md"), "utf8");
+    assert.equal(countAffiliateLinks(enAfter), 1);
+    assert.ok(enAfter.includes("Vornado 660 Large Air Circulator Fan"), "genuine fan must still be injected");
+    assert.ok(!enAfter.includes("Alien Stage"), "goods listing must be blocked by the universal guard");
+  }
 }
 
 console.log("affiliate-products.test.mjs: all tests passed");
