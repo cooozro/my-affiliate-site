@@ -32,13 +32,13 @@ updatedAt: '2026-12-23T03:21:50.591Z'
 coverImage: >-
   /images/posts/2026-electric-blankets-model-deep-dive/sunbeam-microplush-heated-blanket-product-photo-sunbeam-cover.jpg
 coverImageAlt: >-
-  Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric Blanket, 50" x 60", 4
-  Heat Settings, 4-Hour Auto Shut-Off, Warming Throw — official AliExpress
-  listing image
+  Cream Sunbeam electric blanket folded on white with its detachable Sunbeam controller
+  and Auto-Off/Auto-Start button — official AliExpress listing image of a Sunbeam heated
+  throw, not the Microplush model reviewed in this article
 coverImageAltKo: >-
-  전기담요 알리익스프레스 공식 상품 이미지: Sunbeam Royal Sherpa Foot Pocket Heated Throw Electric
-  Blanket, 50" x 60", 4 Heat Settings, 4-Hour Auto Shut-Off, Warming Throw
-  (Sunbeam Microplush Heated Blanket)
+  크림색 선빔 전기담요를 접어 놓은 모습과 자동 차단(Auto-Off) 표시가 있는 분리형 선빔 조절기
+  — 알리익스프레스 공식 상품 이미지(이 글에서 다루는 마이크로플러시 모델이 아닌 다른
+  선빔 전기담요 제품)
 coverImageCredit: 알리익스프레스 공식 상품 이미지
 coverImageProvider: aliexpress-affiliate
 coverImageAssetId: 5d07d7723418
