@@ -1,5 +1,5 @@
 {
-  "topicIndex": 37,
+  "topicIndex": 4,
   "usedTopicIds": [
     "space-heaters",
     "space-heaters",
@@ -27,7 +27,8 @@
     "refrigerators",
     "induction-cooktops",
     "rice-cookers",
-    "action-cameras"
+    "action-cameras",
+    "clothes-dryers"
   ],
   "lastPublishAt": "2026-12-25T05:32:45.299Z",
   "nextPublishAt": "2026-12-25T07:32:33.151Z",
@@ -660,11 +661,6 @@
   "scheduledSlots": [],
   "topicHistory": [
     {
-      "id": "space-heaters",
-      "cluster": "home-heating",
-      "at": "2026-12-22T02:52:53.568Z"
-    },
-    {
       "id": "budget-smartphones",
       "category": "smartphones",
       "taxonomyGroup": "IT/모바일",
@@ -825,6 +821,12 @@
       "id": "induction-cooktops",
       "cluster": "kitchen",
       "at": "2026-12-25T05:32:45.308Z"
+    },
+    {
+      "id": "clothes-dryers",
+      "category": "large-appliances",
+      "taxonomyGroup": "대형가전/세탁·건조",
+      "at": "2026-12-25T05:32:48.211Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-24",
@@ -1276,6 +1278,17 @@
       "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
       "keyword": "2026 action cams for travel buying guide 사용법",
       "at": "2026-12-25T05:03:26.068Z"
+    },
+    {
+      "writingMode": "stable",
+      "contentProfile": "model-deep-dive",
+      "topicId": "clothes-dryers",
+      "toneVariant": "scenario-first",
+      "slug": "2026-clothes-dryers-model-deep-dive",
+      "fallbackFrom": "benchmark",
+      "fallbackReason": "Serper API 400: {\"message\":\"Not enough credits\",\"statusCode\":400}",
+      "keyword": "2026 action cams for travel buying guide 사용법",
+      "at": "2026-12-25T05:36:38.418Z"
     }
   ],
   "modelPickHistory": [

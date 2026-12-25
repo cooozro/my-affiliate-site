@@ -1,0 +1,38 @@
+{
+  "slug": "2026-clothes-dryers-model-deep-dive",
+  "hash": "294cb0f9dfbb7af02d399df145dcf852325b6dac39c978fe21d551b4010394bf",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides a detailed, data-backed comparison of the LG RH10VN2WN dryer, including energy efficiency, installation requirements, and TCO analysis. It is well-structured, original, and maintains parity across both languages.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "Content is substantive, technical, and avoids spammy or deceptive tactics."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides specific model-based analysis, KEMCO data, and practical buying advice rather than generic filler."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure present in both English and Korean versions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are grounded in specific efficiency filings and realistic usage scenarios."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both editions are complete and mirror each other perfectly."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.1-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-25T05:36:20.380Z"
+}
