@@ -1,6 +1,6 @@
 ---
 title: >-
-  One-person apartment essentials in 2026: five scenarios from winter sealed air
+  One-person apartment essentials: five scenarios from winter sealed air
   to summer outlet math
 description: >-
   Scenario checklist for solo studios—fans, purifiers, earbuds, air fryers,
@@ -40,7 +40,7 @@ coverImageAssetId: 41380025
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41380025/pexels-photo-41380025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article participates in the AliExpress affiliate program; where affiliate links are included, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 **Three-line checklist:** (1) Map **outlets and aisle width** before comparing product dimensions. (2) In winter, **filtration and commute audio** usually beat another oversized cooling fantasy when windows stay shut. (3) Budget **filter packs, dock depth, and shared 15 A branches**—solo flats store accessories nowhere.
 
@@ -76,7 +76,7 @@ Lease rules often forbid drilling for window AC, and winter means **long stretch
 
 **Recommended lane: electric fan — Vornado 660 whole-room air circulator**
 
-Manufacturer data (checked December 25, 2026) lists **up to 334 CFM** airflow, **high speed near 56 dB**, **footprint about 11.75 in (29.8 cm) wide**, and **rated power up to 60 W** on high. List price commonly sits near **USD 99.99** at major US electronics retailers the same week—about **{{krw:99.99}}** at **{{usd_krw_rate}}** KRW per USD when this page renders with live FX. Place it **blowing toward an open window or door** so stale warm air exits; oscillation is less important than a steady jet in a single-room layout. Pair the deep-dive fan metrics in our [electric fans buying guide](/en/blog/2026-electric-fans-buying-guide) if you need tower versus circulator wattage tables.
+Manufacturer data (checked December 25, 2026) lists **up to 334 CFM** airflow, **high speed near 56 dB**, **footprint about 11.75 in (29.8 cm) wide**, and **rated power up to 60 W** on high. List price commonly sits near **$99.99** at major US electronics retailers the same week—about **{{krw:99.99}}** at **{{usd_krw_rate}}** KRW per USD when this page renders with live FX. Place it **blowing toward an open window or door** so stale warm air exits; oscillation is less important than a steady jet in a single-room layout. Pair the deep-dive fan metrics in our [electric fans buying guide](/en/blog/2026-electric-fans-buying-guide) if you need tower versus circulator wattage tables.
 
 ### Runner-up when hardware installs are blocked
 
@@ -94,7 +94,7 @@ Look for **smoke CADR** (or PM2.5 equivalent) that reaches **at least 150 CFM (a
 
 ### Filter cost per year (worked example)
 
-Take **Levoit Core 300** class specs: **smoke CADR about 145 CFM**, **filter life often quoted 6–8 months** in normal use. If a genuine **replacement filter lists near USD 29.99** and you replace twice yearly, **year-one filter spend ≈ USD 59.98** before electricity—about **{{krw:59.98}}** at live rates. Add **about 38 W** on medium speed; at **USD 0.15/kWh** and **12 h/day**, annual energy is roughly **USD 25** (formula: 0.038 kW × 12 h × 365 × 0.15). Adjust for your tariff; the point is **filters often beat electricity** in year one.
+Take **Levoit Core 300** class specs: **smoke CADR about 145 CFM**, **filter life often quoted 6–8 months** in normal use. If a genuine **replacement filter lists near $29.99** and you replace twice yearly, **year-one filter spend ≈ $59.98** before electricity—about **{{krw:59.98}}** at live rates. Add **about 38 W** on medium speed; at **USD 0.15/kWh** and **12 h/day**, annual energy is roughly **USD 25** (formula: 0.038 kW × 12 h × 365 × 0.15). Adjust for your tariff; the point is **filters often beat electricity** in year one.
 
 ### Sleep-speed noise
 
@@ -161,22 +161,6 @@ Roborock publishes **5,500 Pa suction class** figures on Q5 Pro materials, **520
 | Robot vacuum | Roborock Q5 Pro — LiDAR map, 5,500 Pa class | Floor is cable jungle; dock depth blocked by bed |
 
 *Table checked December 25, 2026; USD list prices rounded from manufacturer and major-retailer pages the same week.*
-
-## Where to buy: products in this guide
-
-These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
-
-### 1. Alien Stage Campus AU Acrylic Stand Set, Cute Anime Character Desk Decor Stand Figure, Fan Gift Collection — $3.68
-
-![Alien Stage Campus AU Acrylic Stand Set, Cute Anime Character Desk Decor Stand Figure, Fan Gift Collection — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S8a5907a73a174306ac8ecec3643f9cfag.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m5h8Ls6cR7HuCO2sHGyqoijJohyifBJGJErgpKWJJLQsN6oaHKBeoEDcvpVnW0ypZZYfiFqIuZ9LpGiTb0kWmzMt3J7FIz72TjDpclw30oqLxSRkS4qGDvT26vrq7sE5kYp3JpbSzUtvMguOYRG3Xx4r21f7y7DU7CyNH4h18bAMW3Q0iq1er4NdufK9twskAhaL2IJwaM4jhlCK4fMmCVH9l5iKIQtHKO8wqXvLarXKOvp39N6V0mlW31LrJbnAUxrypO4U9ILSipqvgULGxDftE5oYkVde9WQaJ7s4WTP0pEQvoNDTMSvfVfQUpTuGLluLBz6XO94nqvBDy19csd9cicnuEbraj864ikg0koOigaT0rkquyPgqvDJoqE46kP0Uh7nXz7Syn9SktSgWZRYHFf6uDpz0BosLGh2FiJ5ePmApOkqi0fbqMbCTlnhEQQVB5vEVzddiPAVcwi2q0egILOGcgwIQmxUIuSNFfq1o9ymvo8iMQJcMwPrdopWLFZFXDgK3fouaIPYwuXnpXZbW2bsG5xTIwdWgq53nFZpnKnhWWdjSw1krgfSVJwTEs6W55RBb48Xw55Ua1QShNFcr17x0rdr8JMoiHDQtTHmKoTsPkIOEJjSSTn42kTczqoHZDhumu3MI1HBk4RrytbBDAdEsfIa3ruocYIC2tLb0LlqmEQCa8HhijaSozejyXTRiAOdIHgeyg" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
-
-### 2. For For Hisense Air Purifier Filter Compatible KJ400F FAD NAJ NAE KJ410F NA Replacement HEPA Core Dust Removal Clean Air Supply — $33.26
-
-![For For Hisense Air Purifier Filter Compatible KJ400F FAD NAJ NAE KJ410F NA Replacement HEPA Core Dust Removal Clean Air Supply — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sc830d7288f7647eb8442ac57ca5c3da6X.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FkAFs34UgY2yaahyGG7HCNkxB3XxbDjgv4qw7udLylpPMB1XOBZrGrUrVWnKuBngnV0nPWI6GQbDW8ODhDICxSxxGPf7g62Pbp0m3kFaLvvfZCGXTO5Wd1Uv67Qr9aXvjgcrZV9PviL62BC51bKrvZKHBbfuTF68fjypJJOy6t1OwxsM4rUPeFW5dmkuYB1CAQYuIHBgoAEXWlarsTCE33uwnTGDaJm5CbTSEAa9z248R2FL9RX9SylF0Xcq5BJe1HEivPqXer8RF0bA64oEUKE0L68y5RG1QCJowV9rxHQ4yu0fOc58Wynz84pnelZOLPW9OgDbIaLuNRfmJRYcpHD3AKjbH60AqXqln3iWF00YOF2jGg5ZdDhLHPTflp5Z1kNHm0mTf4nexvp9BBlHiejRaXHafsEJo6Q8yd9XSGJYN1GFQbvBKVTLvBp5cP7tIkJ8a2e66mFFrWCfrK9FZpymNbMMuItYYy6tuFJ31R2Jyf1Vw3weFnTG9sCdUxrJpHhDHSHZhn36VTjtHbgXzY9d5ogXubfd9c3XeK4Lust56Kse3NI6SMWdegiKfjjkf0T5eVhYWRKbruvwi59a2ybOmjiuLCYjNMZunjTlDWMYJqLvLNoGorlFLVSc52KqbdF10E9ODAkslQcXsE1O3FvHUkjXUI8tzgS5yyjLOl4VUXpWfSDL6wI2Vg4xaEMugQVWxO21R1Xja" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

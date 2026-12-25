@@ -1,5 +1,5 @@
 ---
-title: '2026 1인 원룸 필수 가전: 겨울 밀폐 공기부터 여름 콘센트 분배까지 다섯 시나리오'
+title: '1인 원룸 필수 가전: 겨울 밀폐 공기부터 여름 콘센트 분배까지 다섯 시나리오'
 description: '선풍기·공기청정기·이어폰·에어프라이어·로봇청소기 교차 시나리오—스펙·연 필터비·추천·패스 기준, 검증일 2026년 12월 25일.'
 date: '2026-12-25'
 tags:
@@ -34,7 +34,7 @@ coverImageAssetId: 41380025
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41380025/pexels-photo-41380025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 **세 줄 체크리스트:** (1) 제품 치수보다 **콘센트·통로 폭**을 먼저 적으세요. (2) 겨울엔 창을 잘 닫으므로 **환기+정화**가 여름 냉방 욕심보다 앞섭니다. (3) **필터·도킹 깊이·15 A 회로**를 예산에 넣으세요—원룸은 부속품 자리가 없습니다.
 
@@ -155,22 +155,6 @@ Q5 Pro 자료에 **5,500 Pa급 흡입**, **5,200 mAh 배터리**, **LiDAR 매핑
 | 로봇청소기 | Roborock Q5 Pro — LiDAR, 5,500 Pa급 | 바닥 케이블 정글·도킹 깊이 불가 |
 
 *표 검증: 2026년 12월 25일 제조사·대형 리테일 기준.*
-
-## 추천 제품 구매 정보
-
-아래 목록은 2026년 12월 25일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
-
-### 1. BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 — 29,800원
-
-![BOSMOO 가정용 리모컨 스탠드 선풍기 14인치 무소음 발터치 선풍기 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/fjcF8qzq47S2LmIRfrJSC9Lzt5DbSLjz0WgsxDA83IYm4JvlTgNGHY8X9dS6EmaWIFuj5OqO_-A84xuHBAizffMrKbggtTDogfPnA0EQglODHH6Ap_uoR372L4sD2ICrlF7dO-Jju9iIs6YK9SlYiayrAiGJ8qLZ0CHr-vPJjIzLQIjt_GoCbfkUq7WrxPBmuvWoY3O-Zy_OGlw5uQvdzc8weAWzufOoIruDtCDHCh9Qrm4osnGA3UgrMFTVh7kYUYsnVZEqhvSgilVxcKZ3pGzIPowUMhW7lqDow_p_sXCfeSVCphYzEo1eoN86eXnRMddTmAeeSd33SbhOVVaYchLSOC8kyKBqbi7pi0zoAq6ckRzFnsYquzAxO6LVWLBf8MH-PlFLufcbuAttDAlm5iWkNwFMiPGlOJJbbwU8qsmSXgihHmwtLgm130ReBeY_K1Elf9iRmFcmo6rA1dwH0XiLdZM96-mSX5K8ATOrnofR5EFlgP8y1GeSQaNO7rd3c4lJwsmibwHha1t_O_v2GdKa5aq6Hus7pVfhiVSH8MOVUDw=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9512425202&itemId=28347839370&vendorItemId=95339179886&traceid=V0-153-c008d9f96c5bbf36&requestid=20261225164452017112242396&token=31850C%7CMIXED&pt=0&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 2. 라빌리 MLA023C 펫 공기청정기 고양이 강아지 털 냄새 제거 3단계 헤파필터 UV 음이온 — 329,000원
-
-![라빌리 MLA023C 펫 공기청정기 고양이 강아지 털 냄새 제거 3단계 헤파필터 UV 음이온 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/x-DQwY1W2mR7ACJZx9itO4MTfHP7H0rPx7JnldhfQ2DX8Jm_j8jUnR2-B1BhfAVzfuuqnkQ8_rOQ56VdBAvgFRSdhDb4rerCaNrmf5V4GGPEq5XN8j9SAzVTHDszDb7ZEQZKUbme4cm0AdF8ClipFpqDDQalj1mR2geLh34IUEYMW4mekFw-FeWI12cEWEOiF-mec1JSHDYVOSugjM0kWhCVbzxgq2H7uuDGEimJYShm84zVnoWcaP-yYSb0rerkgmNvIHGa6GLGHd2gthZ61dlO2CcU04CN3ywM_O-NaYk9PavI4VV1Mcpf3dx2AnLzgooh1MKq_DGfX7r7wnowHaIXT1TT6ZFm6RQJC5doomEpyvaAXITjsDHOAGMuG8i9ydnUJ7oHtRRRRRlmXZMhDvmNWgi14LY1Tdhjq4OKBpFKU9L2yDtIMIl9GdTKGvOw4aaagkGz2QYXJ3bSM-Ko3YVA943gR3bBzfbKFyg4ZYbI8sJhsF6JGcSslI0RQyW6IX8FKkW3cK16ZExoKAbllqczb-yc8SE=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8803599901&itemId=25637204921&vendorItemId=92641027411&traceid=V0-153-344e66bd0f3c5e78&clickBeacon=11c940f0-0037-11f2-a740-3c8d51ebf8a5%7E3&requestid=20261225164452316169762975&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
