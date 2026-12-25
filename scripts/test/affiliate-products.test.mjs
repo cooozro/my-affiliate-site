@@ -19,6 +19,11 @@ const {
   buildAffiliateQueries,
   topicBlockedTerms,
   topicRequiredTerms,
+  // #780 model deep-dive brand/model match guard
+  isModelDeepDivePost,
+  buildModelDeepDiveIdentity,
+  productMatchesModelIdentity,
+  isExplicitAlternativesHeading,
 } = await import("../lib/affiliate-products.mjs");
 
 const ENV = {
@@ -733,6 +738,8 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "",
     "## Where to buy: Ninja Foodi Dual Zone DZ401",
     "",
+    "### 1. Ninja Foodi Dual Zone DZ401 Air Fryer, 8 Quart — $199.99",
+    "",
     '<p><a href="https://s.click.aliexpress.com/e/_en-airfryers" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
     "",
     "## FAQ",
@@ -879,6 +886,8 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴 링크가 포함되어 있으며 수수료를 받을 수 있습니다.",
     "",
     "## 구매 정보: Samsung Bespoke AI Grande WF80H21BDW",
+    "",
+    "### 1. 삼성 Bespoke AI Grande WF80H21BDW 21kg 드럼세탁기 — 1,090,000원",
     "",
     '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
     "",
@@ -1032,13 +1041,13 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.deepEqual(modelAirQ.fallback, ["air fryer oven"]);
 }
 
-// ── 13b. dishwashers EN listings kept (main units, reviewed 2026-12-25) ────
+// ── 13b. dishwashers EN: main-unit guard vs model-identity guard ────────────
 {
-  // 2026-dishwashers-model-deep-dive/en.md keeps its two AliExpress listings:
-  // both are 24-inch built-in dishwasher MAIN UNITS (16 place settings, 42dB),
-  // not accessories/parts. Brand is not Bosch, but the model-mode query finds
-  // no Bosch main unit on AliExpress, and the category fallback ("built-in
-  // dishwasher") is the same main-unit standard PR #19 / PR #29 apply.
+  // The category (non-model) guard keeps both 24-inch built-in main units.
+  // Under the #780 model deep-dive brand/model guard they do NOT pass as the
+  // Bosch 800 Series SHPM88Z75N: the category fallback is filtered by brand /
+  // model identity too, so the EN edition stays link-free (fail-closed) until
+  // a Bosch SHPM88Z75N listing is found.
   const DISH_EN_LIVE = [
     { name: "24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, Smart Touch, Energy Efficient, Ultra Quiet 42dB" },
     { name: "24 Inch Built-in Dishwasher,Stainless Steel Tall Tub Dishwasher,Energy Efficient Quiet Household Dishwasher for Kitchen" },
@@ -1150,6 +1159,8 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often.",
     "",
     "## Where to buy: Bosch 800 Series SHPM88Z75N",
+    "",
+    "### 1. Bosch 800 Series SHPM88Z75N 24-inch Built-In Dishwasher — $1,099",
     "",
     '<p><a href="https://s.click.aliexpress.com/e/_en-dishwashers" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
     "",
@@ -1293,6 +1304,8 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴 링크가 포함되어 있으며 수수료를 받을 수 있습니다.",
     "",
     "## 구매 정보: Ninja Foodi Dual Zone DZ401",
+    "",
+    "### 1. 닌자 푸디 듀얼존 DZ401 에어프라이어 8쿼트 — 329,000원",
     "",
     '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
     "",
@@ -1519,6 +1532,8 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
       "",
       "## 구매 정보",
       "",
+      `### 1. ${brand} ${modelName} — 999,000원`,
+      "",
       '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
       "",
       "## 자주 묻는 질문",
@@ -1601,6 +1616,543 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     ["Good Appetite Wall Decal Dining Room Kitchen Restaurant French Quotes Home Decoration Vinyl Wall Stickers Flower Art Mural 1548"],
     "french door refrigerator",
   );
+}
+
+// ── 18. Model deep-dive brand/model match guard (fail-closed, issue #780) ────
+{
+  // [몰리 판정] 2026-12-25: a model deep-dive is about ONE product. Its affiliate
+  // cards must confirm the target brand AND model; another brand or a different
+  // model of the same brand must never pass as the main unit.
+  const ninjaMeta = {
+    contentProfile: "model-deep-dive",
+    modelPickBrand: "Ninja",
+    modelPickName: "Foodi Dual Zone DZ401",
+    topicId: "air-fryers",
+  };
+  const boschMeta = {
+    contentProfile: "model-deep-dive",
+    modelPickBrand: "Bosch",
+    modelPickName: "800 Series SHPM88Z75N",
+    topicId: "dishwashers",
+  };
+  assert.equal(isModelDeepDivePost(ninjaMeta), true);
+  assert.equal(isModelDeepDivePost({ contentProfile: "buying-guide" }), false);
+  assert.equal(isModelDeepDivePost({}), false);
+  // Fail-closed: a model deep-dive with no brand/name metadata is incomplete.
+  assert.equal(
+    buildModelDeepDiveIdentity({ contentProfile: "model-deep-dive" }, "en").complete,
+    false,
+  );
+  const ninjaEn = buildModelDeepDiveIdentity(ninjaMeta, "en");
+  const boschKo = buildModelDeepDiveIdentity(boschMeta, "ko");
+  assert.equal(ninjaEn.complete, true);
+  assert.equal(boschKo.complete, true);
+  assert.ok(ninjaEn.codeTokens.includes("dz401"));
+  assert.ok(boschKo.brandTokens.includes("보쉬"), "KO Bosch alias is part of brand matching");
+  const strictOpts = (identity, topicId, locale) => ({
+    modelMode: true,
+    requireBrandMatch: true,
+    brandTokens: identity.brandTokens,
+    modelTokens: identity.modelTokens,
+    codeTokens: identity.codeTokens,
+    categoryTerms: identity.categoryTerms,
+    blockedTerms: topicBlockedTerms(topicId),
+    requiredTerms: topicRequiredTerms(topicId, locale),
+  });
+
+  // Ninja Foodi Dual Zone DZ401: matching DZ401 main units pass; other brands,
+  // a single-basket Ninja (AF101) and another brand that mentions Ninja in its
+  // title all fail.
+  const NINJA_PRODUCTS = [
+    { name: "Ninja Foodi Dual Zone DZ401 Air Fryer, 8 Quart, 2 Independent Baskets" },
+    { name: "Ninja Foodi 6-in-1 8 qt 2 Basket Air Fryer (DZ401) with DualZone Technology" },
+    { name: "Ninja AF101 Air Fryer, 4-Quart, Black" },
+    { name: "Ninja Foodi Dual Zone DZ401KR 에어프라이어 8.5L" },
+    { name: "COSORI Air Fryer Oven 12-in-1, 12L" },
+    { name: "Philips 3000 Series Air Fryer 7.2L NA342/00" },
+    { name: "Instant Vortex Plus 6QT Air Fryer Oven with EvenCrisp" },
+    { name: "Tefal Easy Fry 2-in-1 Air Fryer 4.2L" },
+    { name: "Air Fryer Oven 12L Halogen Convection Countertop" },
+    { name: "COSORI Dual Zone Air Fryer for Ninja Foodi DZ401" },
+  ];
+  const ninjaPicked = selectRelevantProducts(
+    NINJA_PRODUCTS,
+    "Ninja Foodi Dual Zone DZ401",
+    strictOpts(ninjaEn, "air-fryers", "en"),
+  );
+  assert.deepEqual(
+    ninjaPicked.map((p) => p.name),
+    [NINJA_PRODUCTS[0].name, NINJA_PRODUCTS[1].name, NINJA_PRODUCTS[3].name],
+    "Ninja DZ401: only the matching DZ401 main units pass (DZ401KR regional suffix allowed); AF101 single-basket Ninja and other brands fail",
+  );
+  // Precondition: without the strict brand/model guard the other brands could
+  // still ride a category hit in modelMode.
+  assert.ok(
+    selectRelevantProducts(NINJA_PRODUCTS, "Ninja Foodi Dual Zone DZ401", {
+      modelMode: true,
+      brandTokens: ["ninja"],
+      modelTokens: ["foodi", "dual", "zone", "dz401"],
+      codeTokens: ["dz401"],
+      categoryTerms: ["air fryer"],
+      blockedTerms: topicBlockedTerms("air-fryers"),
+    }).some((p) => p.name === NINJA_PRODUCTS[9].name),
+    "precondition: without requireBrandMatch the COSORI DZ401-compatible title slips through",
+  );
+  assert.equal(productMatchesModelIdentity(NINJA_PRODUCTS[0].name, ninjaEn), true);
+  assert.equal(productMatchesModelIdentity(NINJA_PRODUCTS[2].name, ninjaEn), false, "single-basket Ninja AF101 is a different model");
+  assert.equal(productMatchesModelIdentity(NINJA_PRODUCTS[5].name, ninjaEn), false, "Philips is a different brand");
+
+  // Bosch 800 Series SHPM88Z75N: LG DIOS and Midea (even with "800") fail.
+  const BOSCH_PRODUCTS = [
+    { name: "보쉬 800 시리즈 빌트인 식기세척기 16인용 SHPM88Z75N" },
+    { name: "보쉬 SHPM88Z75N 빌트인 식기세척기 16인용" },
+    { name: "LG 디오스 빌트인 식기세척기 14인용" },
+    { name: "LG전자 디오스 오브제컬렉션 식기세척기 16인용" },
+    { name: "마이디어 자동문열림 식기세척기 16인용" },
+    { name: "Midea 800 Series Built-In Dishwasher 16 Place Settings" },
+    { name: "Bosch 500 Series SHPM65Z55N Built-In Dishwasher" },
+    { name: "Bosch 800 Series Built-In Dishwasher 16 Place Settings" },
+  ];
+  const boschPicked = selectRelevantProducts(
+    BOSCH_PRODUCTS,
+    "보쉬 식기세척기",
+    strictOpts(boschKo, "dishwashers", "ko"),
+  );
+  assert.deepEqual(
+    boschPicked.map((p) => p.name),
+    [BOSCH_PRODUCTS[0].name, BOSCH_PRODUCTS[1].name],
+    "Bosch SHPM88Z75N: only Bosch 800 Series SHPM88Z75N passes; LG DIOS, Midea, a different Bosch series and a code-less 800 Series title fail",
+  );
+  for (const bad of [2, 3, 4, 5, 6, 7]) {
+    assert.equal(productMatchesModelIdentity(BOSCH_PRODUCTS[bad].name, boschKo), false, BOSCH_PRODUCTS[bad].name);
+  }
+
+  // EN washing-machines fallback query (category search) is still filtered by
+  // the same brand/model identity — no rival brand may ride the fallback.
+  const washEn = buildModelDeepDiveIdentity(
+    {
+      contentProfile: "model-deep-dive",
+      modelPickBrand: "Samsung",
+      modelPickName: "Bespoke AI Grande WF80H21BDW",
+      topicId: "washing-machines",
+    },
+    "en",
+  );
+  const WASH_GUARD = [
+    { name: "Samsung 21kg Bespoke AI Grande WF80H21BDW Front Load Washing Machine" },
+    { name: "LG Tromm 21kg Front Load Drum Washer F21VDSKR" },
+    { name: "Samsung 16kg Grande Top Load Washing Machine" },
+    { name: "Samsung Bespoke AI Grande WF80H21BDW Dust Cover" },
+  ];
+  const washGuardPicked = selectRelevantProducts(
+    WASH_GUARD,
+    "fully automatic washing machine",
+    strictOpts(washEn, "washing-machines", "en"),
+  );
+  assert.deepEqual(
+    washGuardPicked.map((p) => p.name),
+    [WASH_GUARD[0].name],
+    "washing-machines strict model guard: only the WF80H21BDW main unit passes the category fallback query",
+  );
+
+  // ── E2E: Ninja draft with only mismatched candidates → fail-closed ───────
+  const writeDeepDive = (root, slug, opts) => {
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const fm = [
+      "---",
+      `title: '${opts.enTitle}'`,
+      `description: '${opts.enTitle} specs'`,
+      `contentProfile: ${opts.profile ?? "model-deep-dive"}`,
+      `topicId: ${opts.topicId}`,
+      ...(opts.brand ? [`modelPickBrand: ${opts.brand}`] : []),
+      ...(opts.modelName ? [`modelPickName: ${opts.modelName}`] : []),
+      `draft: ${opts.draft === false ? "false" : "true"}`,
+      "automationBuffer: true",
+      "---",
+      "",
+    ].join("\n");
+    const enBody = [
+      "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.",
+      "",
+      "## Why this model matters",
+      "",
+      "Body text.",
+      "",
+      "## FAQ",
+      "",
+      "### Is it worth it?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const koBody = [
+      "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 수수료를 받을 수 있습니다.",
+      "",
+      "## 이 모델이 중요한 이유",
+      "",
+      "본문.",
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 살 만한가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), fm + enBody, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), fm + koBody, "utf8");
+    return dir;
+  };
+  const coupangRow = (id, name, price) => ({
+    productId: id,
+    productName: name,
+    productPrice: price,
+    productUrl: `https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=${id}`,
+    productImage: `https://ads-partners.coupang.com/image1/p-${id}.jpg`,
+    categoryName: "appliance",
+  });
+  const aliRow = (id, title) => ({
+    product_id: id,
+    product_title: title,
+    promotion_link: `https://s.click.aliexpress.com/e/_p-${id}`,
+    product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/p-${id}.jpg`,
+    target_sale_price: "199.99",
+    target_sale_price_currency: "USD",
+  });
+
+  {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-modelguard-ninja-"));
+    const slug = "2026-ninja-guard-check";
+    writeDeepDive(root, slug, {
+      enTitle: "Ninja Foodi Dual Zone DZ401: Two 4-Qt Baskets",
+      brand: "Ninja",
+      modelName: "Foodi Dual Zone DZ401",
+      topicId: "air-fryers",
+    });
+    const KO_PRODUCTS = [
+      coupangRow("1", "OYEAH 저소음 에어프라이어 5.0L", 89900),
+      coupangRow("2", "히라 대용량 보이는 9.2L 에어프라이어", 119000),
+      coupangRow("3", "닌자 AF101 에어프라이어 4쿼트", 149000),
+      coupangRow("4", "닌자 푸디 듀얼존 DZ401 에어프라이어 8쿼트", 329000),
+    ];
+    const EN_PRODUCTS = [
+      aliRow("1", "12L Halogen Convection Oven Air Fryer"),
+      aliRow("2", "COSORI Air Fryer Oven 12-in-1, 12L"),
+      aliRow("3", "Philips 3000 Series Air Fryer 7.2L"),
+      aliRow("4", "Ninja AF101 Air Fryer, 4-Quart, Black"),
+    ];
+    const fetchImpl = async (url) => {
+      const u = String(url);
+      if (u.includes("api-gateway.coupang.com")) {
+        return jsonResponse({ rCode: "0", data: { productData: KO_PRODUCTS } });
+      }
+      if (u.includes("api-sg.aliexpress.com")) {
+        return jsonResponse({ resp_result: { resp_code: 200, result: { products: EN_PRODUCTS } } });
+      }
+      return new Response("not found", { status: 404 });
+    };
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T03:00:00Z"),
+    });
+    assert.equal(out.locales.ko.status, "enriched");
+    assert.equal(out.locales.en.status, "no_relevant_products");
+    const ko = fs.readFileSync(path.join(root, "content/posts", slug, "ko.md"), "utf8");
+    const en = fs.readFileSync(path.join(root, "content/posts", slug, "en.md"), "utf8");
+    assert.deepEqual(out.locales.ko.productIds, ["coupang:4"], "only the matching DZ401 listing is injected");
+    assert.ok(ko.includes("닌자 푸디 듀얼존 DZ401 에어프라이어 8쿼트"));
+    assert.ok(!ko.includes("OYEAH") && !ko.includes("히라"), "other-brand KO listings must not be injected");
+    assert.ok(!ko.includes("AF101"), "single-basket Ninja AF101 must not be injected as the DZ401");
+    assert.equal(countAffiliateLinks(ko), 1);
+    assert.equal(countAffiliateLinks(en), 0, "EN stays link-free: every candidate was a mismatched brand/model");
+    assert.ok(!en.includes("Where to buy"), "no Where to buy block for mismatched EN candidates");
+    assert.ok(en.includes("draft: true"));
+    const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
+    assert.deepEqual(draftGate.errors, []);
+    const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.equal(publishGate.errors.length, 1, "only EN blocks on the missing link — the KO DZ401 card is accepted");
+    assert.match(publishGate.errors[0], /en\.md: no Coupang Partners \/ AliExpress affiliate link/);
+  }
+
+  // ── E2E: Bosch draft with LG DIOS / Midea only → nothing injected ────────
+  {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-modelguard-bosch-"));
+    const slug = "2026-bosch-guard-check";
+    writeDeepDive(root, slug, {
+      enTitle: "Bosch 800 Series SHPM88Z75N Dishwasher",
+      brand: "Bosch",
+      modelName: "800 Series SHPM88Z75N",
+      topicId: "dishwashers",
+    });
+    const KO_PRODUCTS = [
+      coupangRow("1", "LG 디오스 빌트인 식기세척기 14인용", 899000),
+      coupangRow("2", "엘지전자 디오스 오브제컬렉션 식기세척기 16인용", 1290000),
+      coupangRow("3", "마이디어 자동문열림 식기세척기 16인용", 499000),
+      coupangRow("4", "마이디어 자동문열림 식기세척기 6인용", 429000),
+      coupangRow("5", "Midea 800 Series Built-In Dishwasher 16 Place", 799000),
+    ];
+    const EN_PRODUCTS = [
+      aliRow("1", "24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, 42dB"),
+      aliRow("2", "24 Inch Built-in Dishwasher, Stainless Steel Tall Tub Dishwasher"),
+    ];
+    const fetched = [];
+    const fetchImpl = async (url) => {
+      const u = String(url);
+      if (u.includes("api-gateway.coupang.com")) {
+        fetched.push(new URL(u).searchParams.get("keyword"));
+        return jsonResponse({ rCode: "0", data: { productData: KO_PRODUCTS } });
+      }
+      if (u.includes("api-sg.aliexpress.com")) {
+        fetched.push(new URL(u).searchParams.get("keywords"));
+        return jsonResponse({ resp_result: { resp_code: 200, result: { products: EN_PRODUCTS } } });
+      }
+      return new Response("not found", { status: 404 });
+    };
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T03:00:00Z"),
+    });
+    assert.equal(out.locales.ko.status, "no_relevant_products");
+    assert.equal(out.locales.en.status, "no_relevant_products");
+    assert.equal(out.status, "no_relevant_products");
+    assert.ok(fetched.includes("Bosch 800 Series SHPM88Z75N"), "KO model query must still run first");
+    assert.ok(fetched.includes("식기세척기"), "KO category fallback query still runs (filtered by the guard)");
+    const ko = fs.readFileSync(path.join(root, "content/posts", slug, "ko.md"), "utf8");
+    const en = fs.readFileSync(path.join(root, "content/posts", slug, "en.md"), "utf8");
+    assert.equal(countAffiliateLinks(ko), 0, "LG DIOS / Midea must not be injected into the Bosch deep-dive");
+    assert.equal(countAffiliateLinks(en), 0, "a non-Bosch 24-inch dishwasher must not pass as SHPM88Z75N");
+    assert.ok(!ko.includes("구매 정보") && !en.includes("Where to buy"));
+    const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.equal(publishGate.errors.length, 2);
+    assert.ok(publishGate.errors.every((e) => /no Coupang Partners \/ AliExpress affiliate link/.test(e)));
+    assert.ok(!publishGate.errors.some((e) => /brand\/model mismatch/.test(e)));
+  }
+
+  // ── E2E: model-deep-dive without brand/name metadata → fail-closed, no API ──
+  {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-modelguard-meta-"));
+    const slug = "2026-missing-identity-check";
+    writeDeepDive(root, slug, {
+      enTitle: "A deep dive without model metadata",
+      topicId: "air-fryers",
+    });
+    let calls = 0;
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl: async () => {
+        calls += 1;
+        return jsonResponse({});
+      },
+      now: new Date("2026-12-25T03:00:00Z"),
+    });
+    assert.equal(calls, 0, "no partner API call when the target identity is missing");
+    assert.equal(out.locales.en.status, "model_identity_missing");
+    assert.equal(out.locales.ko.status, "model_identity_missing");
+    const ko = fs.readFileSync(path.join(root, "content/posts", slug, "ko.md"), "utf8");
+    assert.equal(countAffiliateLinks(ko), 0);
+  }
+}
+
+// ── 19. Alternatives section exception + gate audit (issue #780) ────────────
+{
+  assert.equal(isExplicitAlternativesHeading("대안: 다른 브랜드 제품"), true);
+  assert.equal(isExplicitAlternativesHeading("Alternatives"), true);
+  assert.equal(isExplicitAlternativesHeading("Alternatives to the DZ401"), true);
+  assert.equal(isExplicitAlternativesHeading("구매 정보: 삼성 그랑데 통돌이 대안 매물(참고)"), true);
+  assert.equal(isExplicitAlternativesHeading("구매 정보: Ninja Foodi Dual Zone DZ401"), false);
+  assert.equal(isExplicitAlternativesHeading("Where to buy: Ninja Foodi Dual Zone DZ401"), false);
+  assert.equal(isExplicitAlternativesHeading("FAQ"), false);
+
+  const makeGuardRoot = ({ draft = true, profile = "model-deep-dive", enCard, koCard }) => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-altguard-"));
+    const slug = "2026-air-fryers-model-deep-dive";
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const meta = [
+      `contentProfile: ${profile}`,
+      "topicId: air-fryers",
+      ...(profile === "model-deep-dive"
+        ? ["modelPickBrand: Ninja", "modelPickName: Foodi Dual Zone DZ401", "automationBuffer: true"]
+        : []),
+      `draft: ${draft ? "true" : "false"}`,
+    ];
+    const en = [
+      "---",
+      "title: 'Ninja Foodi Dual Zone DZ401: Two 4-Qt Baskets'",
+      ...meta,
+      "---",
+      "",
+      "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.",
+      "",
+      enCard,
+      "",
+      "## FAQ",
+      "",
+      "### Is it worth it?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const ko = [
+      "---",
+      "title: '닌자 푸디 듀얼존 DZ401: 4쿼트 바스켓 두 개'",
+      ...meta,
+      "---",
+      "",
+      "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 수수료를 받을 수 있습니다.",
+      "",
+      koCard,
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 살 만한가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+    return { root, slug };
+  };
+  const altCardEn = [
+    "## Alternatives: Philips air fryers",
+    "",
+    "The Philips 3000 Series is listed as an alternative in this guide.",
+    "",
+    "### 1. Philips 3000 Series Air Fryer 7.2L NA342/00 — $99.99",
+    "",
+    "![Philips 3000 Series Air Fryer — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p.jpg)",
+    "",
+    '<p><a href="https://s.click.aliexpress.com/e/_alt1" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+  ].join("\n");
+  const altCardKo = [
+    "## 대안: 필립스 에어프라이어",
+    "",
+    "본문에서 필립스 3000 시리즈를 대안으로 소개합니다.",
+    "",
+    "### 1. 필립스 3000 시리즈 에어프라이어 7.2L NA342/00 — 129,000원",
+    "",
+    "![필립스 3000 시리즈 에어프라이어 7.2L NA342/00 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/p.jpg)",
+    "",
+    '<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=alt1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>',
+  ].join("\n");
+
+  // (a) Explicit alternatives heading that names the card's brand → allowed.
+  {
+    const { root, slug } = makeGuardRoot({ enCard: altCardEn, koCard: altCardKo });
+    const gate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.deepEqual(gate.errors, [], "an explicitly labelled alternatives section naming the brand passes");
+  }
+  // (b) Alternatives heading without the card's brand in the section text → blocked.
+  {
+    const enCard = [
+      "## Alternatives",
+      "",
+      "Other air fryers are mentioned here.",
+      "",
+      "### 1. COSORI Air Fryer Oven 12-in-1, 12L — $119.99",
+      "",
+      "![COSORI Air Fryer Oven — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p.jpg)",
+      "",
+      '<p><a href="https://s.click.aliexpress.com/e/_alt2" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+    ].join("\n");
+    const { root, slug } = makeGuardRoot({ enCard, koCard: altCardKo });
+    const gate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /en\.md: model-deep-dive brand\/model mismatch/);
+    assert.match(gate.errors[0], /alternatives section does not name this product's brand/);
+  }
+  // (c) Mismatched brand in a normal Where-to-buy section → blocked (no exception).
+  {
+    const enCard = [
+      "## Where to buy: Ninja Foodi Dual Zone DZ401",
+      "",
+      "### 1. COSORI Air Fryer Oven 12-in-1, 12L — $119.99",
+      "",
+      "![COSORI Air Fryer Oven — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p.jpg)",
+      "",
+      '<p><a href="https://s.click.aliexpress.com/e/_alt3" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+    ].join("\n");
+    const { root, slug } = makeGuardRoot({ enCard, koCard: altCardKo });
+    const gate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /en\.md: model-deep-dive brand\/model mismatch \(target Ninja Foodi Dual Zone DZ401\) — "COSORI/);
+  }
+  // (d) Legacy published post (draft:false) gets a non-blocking advisory only.
+  {
+    const enCard = [
+      "## Where to buy: Ninja Foodi Dual Zone DZ401",
+      "",
+      "### 1. COSORI Air Fryer Oven 12-in-1, 12L — $119.99",
+      "",
+      "![COSORI Air Fryer Oven — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p.jpg)",
+      "",
+      '<p><a href="https://s.click.aliexpress.com/e/_alt4" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+    ].join("\n");
+    const { root, slug } = makeGuardRoot({ draft: false, enCard, koCard: altCardKo });
+    const gate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.deepEqual(gate.errors, []);
+    assert.ok(gate.advisories.some((a) => /en\.md: model-deep-dive brand\/model mismatch.*legacy advisory — model brand\/model guard/.test(a)));
+  }
+  // (e) Non-deep-dive (buying-guide) post: existing behaviour unchanged.
+  {
+    const enCard = [
+      "## Where to buy: best air fryers",
+      "",
+      "### 1. COSORI Air Fryer Oven 12-in-1, 12L — $119.99",
+      "",
+      "![COSORI Air Fryer Oven — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p.jpg)",
+      "",
+      '<p><a href="https://s.click.aliexpress.com/e/_alt5" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+    ].join("\n");
+    const { root, slug } = makeGuardRoot({
+      profile: "buying-guide",
+      enCard,
+      koCard: altCardKo.replace(/## 대안: 필립스 에어프라이어/, "## 추천 제품 구매 정보"),
+    });
+    const gate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.deepEqual(gate.errors, [], "buying-guide is not subject to the model brand/model guard");
+  }
+}
+
+// ── 20. EN washing-machines / refrigerators model-code query expansion ──────
+{
+  const modelWashQ = buildAffiliateQueries(
+    { modelPickBrand: "Samsung", modelPickName: "Bespoke AI Grande WF80H21BDW", topicId: "washing-machines", title: "x", tags: [] },
+    "en",
+  );
+  assert.ok(modelWashQ.primary.includes("Samsung WF80H21BDW"), "washing-machines EN gains the brand+model-code query");
+  assert.ok(modelWashQ.primary.includes("Samsung fully automatic washing machine"), "existing brand+category query stays");
+  assert.deepEqual(modelWashQ.fallback, ["fully automatic washing machine"]);
+  const modelFridgeQ = buildAffiliateQueries(
+    { modelPickBrand: "Samsung", modelPickName: "Bespoke 4-Door RF29BB8600", topicId: "refrigerators", title: "x", tags: [] },
+    "en",
+  );
+  assert.ok(modelFridgeQ.primary.includes("Samsung RF29BB8600"));
+  assert.ok(modelFridgeQ.primary.includes("Samsung french door refrigerator"));
+  assert.deepEqual(modelFridgeQ.fallback, ["french door refrigerator"]);
+  // No change for other model topics or KO queries.
+  const modelDishQ = buildAffiliateQueries(
+    { modelPickBrand: "Bosch", modelPickName: "800 Series SHPM88Z75N", topicId: "dishwashers", title: "x", tags: [] },
+    "en",
+  );
+  assert.ok(!modelDishQ.primary.includes("Bosch 800"));
+  const modelWashKoQ = buildAffiliateQueries(
+    { modelPickBrand: "Samsung", modelPickName: "Bespoke AI Grande WF80H21BDW", topicId: "washing-machines", title: "x", tags: [] },
+    "ko",
+  );
+  assert.ok(!modelWashKoQ.primary.includes("Samsung WF80H21BDW"));
+  assert.deepEqual(buildAffiliateQueries({ title: "x", topicId: "washing-machines", tags: [] }, "en").primary, ["fully automatic washing machine"]);
+  assert.deepEqual(buildAffiliateQueries({ title: "x", topicId: "refrigerators", tags: [] }, "en").primary, ["french door refrigerator"]);
+  // Required/blocked terms and the D1 B' cap are unchanged.
+  assert.deepEqual(topicRequiredTerms("washing-machines", "en"), ["laundry", "clothes", "drum", "front load", "top load", "washer", "washing machine"]);
+  assert.deepEqual(topicRequiredTerms("refrigerators", "en"), ["refrigerator", "fridge"]);
 }
 
 console.log("affiliate-products.test.mjs: all tests passed");
