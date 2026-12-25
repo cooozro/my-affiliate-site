@@ -36,9 +36,9 @@ coverImageProvider: pexels
 coverImageAssetId: 1447956
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1447956/pexels-photo-1447956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T09:11:27.723Z'
+updatedAt: '2026-12-25T02:09:50.343Z'
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 **빌트인 식기세척기**가 연말 집들이 뒤에도 거실을 잡아먹지 않아야 한다면 **보쉬 800 시리즈 SHPM88Z75N**은 조용한 설거지 검색에서 반복 등장하는 기준 모델입니다. **16인분**, 공개 스펙상 **42 dB(A)** 에코 프로그램, **크리스탈드라이** 제올라이트 건조가 핵심입니다. 카운터탑이나 18인치 컴팩트가 아니라 **24인치 빌트인** 전제입니다.
 
@@ -172,6 +172,22 @@ updatedAt: '2026-12-24T09:11:27.723Z'
 겨울 주방은 **조리 습기**와 **건조 난방**이 겹칩니다. 세탁기 구매 가이드에서 **세탁·설거지가 온수를 두고 쓰는 날**을 함께 짜 볼 만합니다.
 
 원룸에서 밥솥 설명 글과 맞춰 늦은 식사 뒤 **언제 한 번에 돌릴지** 정하면 용량 판단이 쉬워집니다.
+
+## 구매 정보: Bosch 800 Series SHPM88Z75N
+
+아래 목록은 2026년 12월 25일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. LG전자 디오스 오브제컬렉션 빌트인 식기세척기 12인용 — 738,820원
+
+![LG전자 디오스 오브제컬렉션 빌트인 식기세척기 12인용 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/KL2fMnv-ebG4-zU4KOJH2lUWzef_O5Zic6sGCjRUgUkF4yo25tGlB5Z1QlB-tK43g6OHeYfDMGC8A4KSBsZ9DnXRAF8_mxDInSmpbHYBDIaQQL6EQZGDeMiWSqdpY7pGPVnNhsw_HZ5SvcX6WtgSewMdDcIlVycea3CAEeqW21uon_AlexUKbVvfIEtJhJgG9KAdb0GKPcGLsci7NVyrFwcWrwq8kQLeIDmVlNyqsAS2J69nZwvaf9wE2v4RJh7cGeh6qpAJDhbdy44bgL7-zzxGgVPWUs-iR29g5qyD5Sf5dHEQcq04QXl8ZSi3FXhs7bDamkl76IRDc-FBqZqLYc-nzQLdeBObjXoB3qnYARx9Doe5QoUGoPg8orgVzdh7zh8KufKzYXTLQ2ufX5SaTJjhoRsxMtwPx1QWVuxWKZ0hQlq4BUj97NNoMX0QlYBy6EvpN8wKjS7QfQFtYTbo8id85dD3r-NayrrzdeXZRyhWKfrFWhreTcw61o_Zxawo-5vhJT8RBBCbgPE=)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8031933556&itemId=24723108528&vendorItemId=91732306783&traceid=V0-153-678eb5bca8af96ac&requestid=20261225110950208147293598&token=31850C%7CMIXED&pt=0&slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. LG전자 디오스 오브제컬렉션 빌트인 식기세척기 14인용 — 1,216,140원
+
+![LG전자 디오스 오브제컬렉션 빌트인 식기세척기 14인용 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/s_hEVtgz5n9TaK0YsxPrXjNuq9qAT5og49DC1oseJeYNwvbeEoz_PaZ3RVygz-7oVuIvtbLmj9KV4y9NfIF9Fjj-xyCD1awTYSw4m1-vaHYZUpgakGBvg3ti_GMBNpk6bH3Z5v8wXLC-Pc6nGXPLOqFw7olkPV7TH3m5GXO7FHo4o2XDIh7ru599qwS2Ildoff8oBgEv08ZMcJ5bWb2sV9Z-5MoAfAOnB2qK1abZWMLTqJE8Z04tHVqrPkmprCbo-QqDcEeFMZhRPQY_tNzOXnfytY710UsISM7OA8GkDEMtJmwkK_jGprp_Nud2UFulsxVIKJX0zSfMzrTXOG663NJgw3xA94yiAJL88WzlXBC6PXUImxbvLhdUGIm8SASe9AGnbElJlzSfSTtIuZoVugo3hRSW420yWUYriIRr2wDPSNovzkhQxpHf3C_wRhX-LmnjBrh3gMJkpiD57W7tcaoJ1nXRLQ4fmdeX0I_sxZHKFb46YwGpXaLIRHJa6Ssc2OSTLbaPmA7NrVRvmu7PO0PI)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8565504224&itemId=24809751551&vendorItemId=91817321168&traceid=V0-153-594f5860609eadc9&requestid=20261225110950208147293598&token=31850C%7CMIXED&pt=0&slot=8" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

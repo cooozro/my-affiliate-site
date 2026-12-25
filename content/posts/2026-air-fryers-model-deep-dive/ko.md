@@ -1,15 +1,14 @@
 ---
 title: '닌자 푸디 듀얼존 DZ401: 4쿼트 바스켓 두 개, 1690W, 겨울 주방에서 오븐보다 나은 순간'
 description: '닌자 DZ401 듀얼존 스펙: 8쿼트 분리 용량, 1690W, 스마트 피니시 프리셋, 세척·오븐 예열 비교—2026년 12월 24일 확인.'
-date: '2026-12-24'
-createdAt: '2026-12-24T09:12:00.000Z'
+date: '2026-12-25'
 tags:
   - 닌자 푸디 듀얼존
   - 에어프라이어
   - DZ401
   - 주방 가전
   - 겨울 요리
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: air-fryers
@@ -36,9 +35,10 @@ coverImageSourceUrl: >-
   https://images.pexels.com/photos/39556649/pexels-photo-39556649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 pressKitGallery: >-
   https://www.google.com/search?q=Ninja%20Foodi%20Dual%20Zone%20DZ401%20press%20kit
-updatedAt: '2026-12-24T09:15:44.403Z'
+updatedAt: '2026-12-25T02:10:11.875Z'
+publishedAt: '2026-12-25T02:10:11.875Z'
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 연말 간식 주간에 **콘센트 하나로 두 가지 완료 시간**이 필요하다면 **닌자 푸디 듀얼존 DZ401**이 듀얼 바스켓 차트에서 계속 언급되는 이유입니다. **독립 4쿼트(약 3.8리터) 존 두 개**, 표기 **1690W**, **스마트 피니시·매치 쿡**으로 날개와 감자를 오븐 전체 예열 없이 맞출 수 있습니다. 15리터 오븐도어형이 아니고 단일 4쿼트도 아닙니다—난방이 이미 더운 작은 주방에서 **동시에 두 판**을 노리는 대신 **발자국**을 바칩니다.
 
@@ -183,6 +183,22 @@ DZ401은 **두 개의 짧은 실린더가 한 베이스에 붙은 형태**—단
 라이너·스프레이 오일 등 **연 15–40달러**는 별도. **겨울 반복 전채 예열**만 격리한 모델이며 주방 전체 TCO는 아닙니다.
 
 **미국 에너지부**는 소형 조리기구가 **작은 식사**에서 풀 오븐보다 에너지를 덜 쓸 수 있다고 방향성 안내합니다—실제로 **가동 시간 단축**이 전제입니다. 소비자 시험 매체의 **닌자 듀얼존**급 테스트는 **한 겹 감자** 기준이 많아 과적재 리뷰와 숫자가 달라집니다.
+
+## 구매 정보: Ninja Foodi Dual Zone DZ401
+
+아래 목록은 2026년 12월 25일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. OYEAH 저소음 에어프라이어 5.0L 시각화 대용량, 블랙 — 49,800원
+
+![OYEAH 저소음 에어프라이어 5.0L 시각화 대용량, 블랙 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/zf4lMXkHfb6HOTwTzVk8F35yO21EPMQXXMXgGVk80JFFVTOlOL8RKtJ1yFAhRJIAAt7B4mt7zf_Wf98xa0J-h-v2AlmSZqnA7VgpnI62K2NMwd8ZeqxJqqqy9rSPVtr9ciY-JYwdhKoP4J8Qd7vsUwT-2zTDER2_FjxD6kczOF_3V49eyA-HEM8luYKJHaVKB2gWAdvpU91chbImPoByZUFbdXjg982_Ir80CPHTmdARD0T82PZFSzLEycCXVAMddTBlsWgtHgQAfnzNm4tDavkkca3JqElpswgEGjxXLSyHWWNFYjqf-DmHctKu0wpTFttV80BjRj8OsZvdhIjWbqYRZZJeHJ7cN4zY6Kwj7dMgpoC4yGpVOekL9c4Qf2lkXxZ_Bri3kVrFqxqqKEiZhouyp3EJy0hXciZ8nAQPQPriSmAbmTW7ULhNZLqni5zxDNiFiHgVmGUkD2s8D5e1kOxxG8xBK-ks2AlIvwMcMIM1uXNh1x8O-xK_zDw74j6FzJL2pzWIsmwAeBqvdSbbzOLAN1iUrmo=)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8653399396&itemId=25121650346&vendorItemId=96273066795&traceid=V0-153-a0403b4b1a28219f&clickBeacon=4678d8d0-0008-11f2-a0ea-aaa5c56b8fb4%7E3&requestid=20261225110954367095042567&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. 히라 대용량 보이는 9.2L 에어프라이어, HR-WF-2300, 혼합색상 — 64,900원
+
+![히라 대용량 보이는 9.2L 에어프라이어, HR-WF-2300, 혼합색상 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/sg45Yf2KYCLy25AAsvvZiR9WIRjzJ7c9T0cX8xDTNvQDGeyUT5EM7I4kAiNMIlanzqd5a9xR6gXaL3n_zx7SDSYVsUOZkO4N7RjRxDD63sQQ3pFoQ6FEur9AR6Y5uQu2ZEeSmVuwgWG6cQnLEXtXd87F9RRyHpbJHEurLpIjdddzqfSpw1NpIQhqALRolXJXYZODNuKcf5q5lerOGqdwbhcln-321YwOtj4vhWbrQJ6T3BCHZRe9PHQLi6lZru-7QH1aitzdOqWM1gPzBMb55X4hjqn-igOyD7Te0Oz4RhxjJz5EWfcNAcr2ra4PnBwpxrIlcqB507IIaAIgfsEQB1OLf35_iSvqQXBZi6LyWTITXJboRs5YGWQNK6OdeeyYLqjZzz6YYpZfBD8Kd-r38ANWfurYQQFKk1djBsJhZxX4RdVa12-ll6pxSwAX5yyAX1wi02_rh2xr2d6Vmyhl63lrE1DHFQ96NiSHzBn20CDysjYpzbGMkzoX61AwzturJcZlwFpU2lKNsPCYqimNdyWCWmbgwyIq)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8485670045&itemId=26914654260&vendorItemId=93884017386&traceid=V0-153-b00dcb3c5b4fde31&clickBeacon=4678ffe0-0008-11f2-bf1d-f22902ea8adc%7E3&requestid=20261225110954367095042567&token=31850C%7CMIXED&pt=1&slot=2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

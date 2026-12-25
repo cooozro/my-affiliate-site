@@ -1,0 +1,38 @@
+{
+  "slug": "2026-duxtop-9600ls-induction-deep-dive",
+  "hash": "d447e2d2ef8eac53e1a8bd22eda12541843ffb4c0997fc3daec4044aa84f8be9",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The Duxtop 9600LS review pair is thorough, well-structured, features proper locale-specific affiliate disclosures (AliExpress for EN, Coupang for KO), and demonstrates strong factual parity and E-E-A-T.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or low-value boilerplate. Clean review format with specific practical parameters."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Provides concrete specs, power levels, circuit math, scenario guidance, and structured comparisons against built-in units."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, upfront affiliate disclosures present in both English (AliExpress) and Korean (Coupang Partners) editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Accurately frames specs as published manufacturer data without hyperbolic or unverified medical/performance guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 95,
+      "note": "Complete translations and adaptations in both languages, matching product focus while tailoring affiliate links correctly (AliExpress vs Coupang)."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-25T02:10:10.831Z"
+}

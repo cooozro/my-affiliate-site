@@ -1,38 +1,38 @@
 {
   "slug": "2026-air-fryers-model-deep-dive",
-  "hash": "1e38128adddb1b2a1f18dd39dd1a6f1ad6e333e9387f4a1c01139c31946d7dc2",
+  "hash": "1667ba1f1795fbf29072cc40ad29deb1f9a4f2c6578e039cf8b7f0cae8a0346a",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article is comprehensive, highly original, well-structured, and includes required affiliate disclosures in both English and Korean editions. Parity, specs, and safety risks are well-managed.",
+  "summary": "The article provides substantive, highly specific evaluation of the Ninja DZ401 dual-zone air fryer, featuring clear wattage math, capacity comparisons, and practical scenarios. Both EN and KO editions include proper affiliate disclosures, maintain full parity, and avoid exaggerated or prohibited cl",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited content, deceptive tactics, or doorway-style spam. Content is substantive and objective."
+      "note": "Clean, editorial tech review style without policy risks, prohibited medical claims, or deceptive clickbait."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides concrete specs, capacity mathematics, circuit/wattage planning scenarios, and clear buying criteria."
+      "note": "Provides concrete specs, power draw calculations, cleaning comparisons, and distinct buyer personas rather than generic filler."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosures are present near the top in both English and Korean editions."
+      "note": "Clear affiliate disclosures are placed prominently near the top of both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are qualified with published spec references and realistic disclaimers (e.g., not an in-house lab test)."
+      "note": "Claims are carefully framed around manufacturer specifications and realistic owner feedback, avoiding absolute or guaranteed results."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both English and Korean editions are fully complete and match in structure, tables, and intent."
+      "note": "Both editions are complete, fully localized equivalents with matching structures, tables, and affiliate blocks (Aliexpress for EN, Coupang for KO)."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T23:15:34.449Z"
+  "reviewedAt": "2026-12-25T02:10:02.137Z"
 }

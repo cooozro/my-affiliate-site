@@ -1,53 +1,38 @@
 {
   "slug": "2026-washing-machines-model-deep-dive",
-  "hash": "91f95c341b8c9877517ec729184b707536a315b1227bc9d8eefbd3541a0a03fb",
+  "hash": "53061a0bd1f469557cdc2ccea229e0d90e66e70aed37943d14ea171bc1dafbf5",
   "promptVersion": "2026-12-20.1",
-  "verdict": "fail",
-  "summary": "Both locales feature severe product mismatch in their affiliate/recommended sections. The English edition links the Samsung washing machine to completely unrelated industrial fruit and vegetable sorting machines on AliExpress, while the Korean edition links to different 10kg/16kg Samsung top-load wa",
+  "verdict": "pass",
+  "summary": "The article provides a detailed, helpful, and balanced comparison of the Samsung WF80H21BDW washing machine, including technical specs, energy efficiency context, and practical buying advice for winter. Both English and Korean editions are well-structured and compliant.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
-      "score": 90,
-      "note": "Content is substantive, well-structured, and helpful, avoiding deceptive doorway tactics."
+      "score": 100,
+      "note": "Content is substantive, original, and avoids prohibited topics or spammy tactics."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides concrete specs, KEMCO efficiency numbers, street pricing, scenarios, and comparative analysis."
+      "note": "Provides specific model comparisons, KEMCO data, and practical scenarios for Korean households."
     },
     "affiliateDisclosure": {
       "ok": true,
-      "score": 95,
-      "note": "Clear affiliate disclosures are present near the top in both locales."
+      "score": 100,
+      "note": "Clear disclosure present in both locales."
     },
     "claimAccuracy": {
-      "ok": false,
-      "score": 30,
-      "note": "Major product/shopping mismatch error: EN links a 21kg front-load washer to industrial fruit washing/sorting machines; KO links to entirely different 10kg/16kg top-load models instead of the reviewed 21kg drum model."
+      "ok": true,
+      "score": 95,
+      "note": "Claims are appropriately qualified (e.g., noting that energy figures are based on specific test standards)."
     },
     "localeParity": {
       "ok": true,
-      "score": 90,
-      "note": "Both locales mirror each other structurally and content-wise, though both share the same underlying product-link mismatch issue."
+      "score": 100,
+      "note": "Both editions are complete and mirror each other perfectly."
     }
   },
-  "issues": [
-    {
-      "severity": "error",
-      "category": "claimAccuracy",
-      "locale": "en",
-      "detail": "The English edition provides affiliate links for 'Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine' instead of the Samsung WF80H21BDW washing machine.",
-      "quote": "Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine with 304 Stainless Steel High Capacity"
-    },
-    {
-      "severity": "error",
-      "category": "claimAccuracy",
-      "locale": "ko",
-      "detail": "The Korean edition explicitly notes that the linked 쿠팡 items are 10kg/16kg top-load washers rather than the 21kg front-load model (WF80H21BDW) being reviewed, causing a severe product mismatch for buyers.",
-      "quote": "이 글의 주제인 WF80H21BDW(21kg 전면 드럼)가 아니라 같은 삼성 그랑데 라인의 통돌이 16kg·10kg 모델 매물이므로"
-    }
-  ],
-  "model": "gemini-3.5-flash-lite",
+  "issues": [],
+  "model": "gemini-3.1-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T00:36:59.819Z"
+  "reviewedAt": "2026-12-25T02:10:07.892Z"
 }

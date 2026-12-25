@@ -1,38 +1,53 @@
 {
   "slug": "2026-dishwashers-model-deep-dive",
-  "hash": "13d35eda553daf8d6597959e3f6c2503888e1533238058ea945ebf8b439d9b56",
+  "hash": "ab7bb4b631a666c441f762d3d0d058054f251f5065d120799934bbb1d0c12633",
   "promptVersion": "2026-12-20.1",
-  "verdict": "pass",
-  "summary": "The article pair is substantive, original, and adheres to safety and AdSense guidelines. Both English and Korean editions include proper affiliate disclosures, clear specs, realistic scenarios, and maintain strong locale parity.",
+  "verdict": "fail",
+  "summary": "The English and Korean editions differ significantly in their affiliate disclosure (AliExpress vs Coupang) and product listings (Bosch vs LG), failing locale parity and affiliate disclosure requirements.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
-      "score": 100,
-      "note": "No prohibited content, spam, or misleading claims; standard product review and buying guide style."
+      "score": 90,
+      "note": "Content is original, substantive, and helpful for appliance buyers with specific dimensions, noise specs, and calculations."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides concrete specifications, utility cost math, scenario comparisons, and clear buyer decision criteria."
+      "note": "Deep dive provides concrete details, utility cost estimates, specs, comparisons, and scenarios."
     },
     "affiliateDisclosure": {
-      "ok": true,
-      "score": 100,
-      "note": "Clear and prominent affiliate disclosures are present at the top of both the English and Korean editions."
+      "ok": false,
+      "score": 40,
+      "note": "Disclosures mention completely different affiliate networks (AliExpress in EN vs Coupang in KO), and the featured products do not match the article topic in the KO edition."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Claims are carefully qualified as manufacturer specifications and typical label bands rather than absolute guarantees."
+      "score": 90,
+      "note": "Specs and metrics are consistent with published manufacturer and energy label data."
     },
     "localeParity": {
-      "ok": true,
-      "score": 100,
-      "note": "Both English and Korean editions are complete, structurally aligned, and contain no draft notes or placeholders."
+      "ok": false,
+      "score": 50,
+      "note": "The English edition correctly reviews the Bosch SHPM88Z75N with AliExpress links, whereas the Korean edition reviews the same Bosch model in the text but lists LG DIOS dishwashers with Coupang links at the bottom."
     }
   },
-  "issues": [],
+  "issues": [
+    {
+      "severity": "error",
+      "category": "localeParity",
+      "locale": "both",
+      "detail": "The English and Korean editions feature entirely different products in their shopping/affiliate sections (Bosch dishwasher listings on AliExpress for EN, but LG DIOS dishwashers on Coupang for KO), breaking core article parity.",
+      "quote": "EN: AliExpress Bosch listings vs KO: Coupang LG DIOS listings"
+    },
+    {
+      "severity": "error",
+      "category": "affiliateDisclosure",
+      "locale": "both",
+      "detail": "Conflicting affiliate programs are disclosed (AliExpress in English, Coupang Partners in Korean), and the Korean shopping block promotes LG products instead of the Bosch model discussed in the article body.",
+      "quote": "EN: AliExpress affiliate links / KO: 쿠팡 파트너스 제휴"
+    }
+  ],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T23:15:33.128Z"
+  "reviewedAt": "2026-12-25T02:10:00.614Z"
 }
