@@ -132,6 +132,18 @@ const BRAND_KO_ALIASES = {
   cosori: ["코소리"],
   ninja: ["닌자"],
   shark: ["샤크"],
+  // Added 2026-12-25 (#780 model-deep-dive brand/model match guard): Korean
+  // marketplace spellings for the brands of the active model-deep-dive posts.
+  // Used both for KO model queries and for brand-identity matching.
+  bosch: ["보쉬"],
+  midea: ["마이디어"],
+  duxtop: ["덕스탑"],
+  keychron: ["키크론"],
+  zojirushi: ["조지루시"],
+  eufy: ["유피"],
+  caldigit: ["칼디짓"],
+  elgato: ["엘가토"],
+  "bio bidet": ["바이오비데", "비오비데"],
 };
 
 /** Category terms per topic (used for relevance context; KO + EN). */
@@ -922,6 +934,175 @@ export function brandAliases(brand) {
   return hit ? BRAND_KO_ALIASES[hit] : [];
 }
 
+// ── Model deep-dive brand/model match guard (fail-closed, #780) ──────────────
+//
+// [몰리 판정] (issue #780, 2026-12-25 11:47 KST): a model deep-dive article is
+// about ONE product. An affiliate card for another brand — or for a different
+// model of the same brand (e.g. a single-basket Ninja next to the Dual Zone
+// DZ401) — must never be presented as that product. The guard is fail-closed:
+// when the target brand/model cannot be confirmed from the post metadata
+// (contentProfile, modelPickBrand, modelPickName) no listing is injected.
+//
+// The existing required-term / blocked-term guards and the D1 B' cap are not
+// relaxed in any way; this layer runs in addition to them.
+
+export const MODEL_DEEP_DIVE_PROFILE = "model-deep-dive";
+
+/** True when the post is a single-product model deep-dive (metadata based). */
+export function isModelDeepDivePost(data) {
+  if (!data || typeof data !== "object") return false;
+  if (String(data.contentProfile ?? "").trim().toLowerCase() === MODEL_DEEP_DIVE_PROFILE) return true;
+  return Boolean(String(data.modelPickBrand ?? "").trim() && String(data.modelPickName ?? "").trim());
+}
+
+/** Brand tokens allowed to identify the target brand (brand + KO aliases + tokens). */
+export function brandMatchTokens(brand, excludedTokens = []) {
+  const raw = String(brand ?? "").trim();
+  if (!raw) return [];
+  const excluded = new Set(excludedTokens.map((t) => String(t).toLowerCase()));
+  const out = [raw.toLowerCase(), ...brandAliases(raw).map((a) => String(a).toLowerCase())];
+  for (const tok of tokenize(raw)) {
+    // Generic 3-letter words and category words ("bidet" in Bio Bidet) never
+    // count as a standalone brand identity.
+    if (tok.length >= 4 && !excluded.has(tok)) out.push(tok);
+  }
+  return [...new Set(out.filter(Boolean))];
+}
+
+/**
+ * Model code tokens: digit-bearing tokens of the model name. A distinctive
+ * code of 4+ chars ("SHPM88Z75N", "WF80H21BDW") is preferred; otherwise
+ * 2+ char codes ("737", "T9"); a single digit ("5 Pro", "Charge 6") is used
+ * only when nothing longer exists.
+ */
+export function extractModelCodeTokens(modelName) {
+  const tokens = tokenize(modelName).filter(
+    (t) => /\d/.test(t) && !/^(5g|4g|lte|wifi|wi-fi)$/i.test(t),
+  );
+  // Prefer distinctive alphanumeric codes (SHPM88Z75N, WF80H21BDW): when one
+  // exists, a weak series number ("800") is not enough on its own.
+  const distinctive = tokens.filter((t) => String(t).length >= 4);
+  if (distinctive.length > 0) return [...new Set(distinctive)];
+  const multiChar = tokens.filter((t) => String(t).length >= 2);
+  return [...new Set(multiChar.length > 0 ? multiChar : tokens)];
+}
+
+/**
+ * Target brand/model identity for a model-deep-dive post, per locale.
+ * Returns null for non-deep-dive posts. `complete` is false when the post is a
+ * model deep-dive but lacks modelPickBrand / modelPickName (callers must fail
+ * closed).
+ */
+export function buildModelDeepDiveIdentity(data, locale) {
+  if (!isModelDeepDivePost(data)) return null;
+  const brand = String(data?.modelPickBrand ?? "").trim();
+  const modelName = String(data?.modelPickName ?? "").trim();
+  const modelPickId = String(data?.modelPickId ?? "").trim();
+  const topicId = String(data?.topicId ?? "").trim();
+  if (!brand || !modelName) {
+    return {
+      complete: false,
+      brand,
+      modelName,
+      modelPickId,
+      brandTokens: [],
+      modelTokens: [],
+      codeTokens: [],
+      categoryTerms: [],
+    };
+  }
+  const topicTerms = TOPIC_CATEGORY_TERMS[topicId]?.[locale] ?? [];
+  const topicQuery = TOPIC_SEARCH_QUERIES[topicId]?.[locale] ?? "";
+  const categoryTerms = [...new Set([...topicTerms, ...(topicQuery ? [topicQuery] : [])])];
+  const categoryTokens = categoryTerms.flatMap((term) => String(term).toLowerCase().split(/\s+/));
+  const brandTokens = brandMatchTokens(brand, categoryTokens);
+  const brandLower = brandTokens.map((t) => String(t).toLowerCase());
+  const modelTokens = [...new Set(
+    tokenize(modelName)
+      .filter((t) => !brandLower.some((b) => b.includes(t)) && !categoryTokens.includes(t))
+      .flatMap((t) => [t, ...(WORD_KO_ALIASES[t] ? [WORD_KO_ALIASES[t]] : [])])
+      .filter((t) => {
+        const low = String(t).toLowerCase();
+        return !brandLower.includes(low) && !categoryTokens.includes(low);
+      }),
+  )];
+  const codeTokens = extractModelCodeTokens(modelName);
+  return {
+    complete: true,
+    brand,
+    modelName,
+    modelPickId,
+    brandTokens,
+    modelTokens,
+    codeTokens,
+    categoryTerms,
+  };
+}
+
+/** Other known brand tokens that must never appear on a target-model card. */
+function competingBrandTokens(targetBrandTokens) {
+  const target = targetBrandTokens.map((t) => String(t).toLowerCase());
+  const out = [];
+  for (const [key, aliases] of Object.entries(BRAND_KO_ALIASES)) {
+    for (const tok of [key, ...aliases]) {
+      const low = String(tok).toLowerCase();
+      if (!low) continue;
+      if (target.includes(low)) continue;
+      if (target.some((b) => b.includes(low) || low.includes(b))) continue;
+      out.push(low);
+    }
+  }
+  return [...new Set(out)];
+}
+
+/** Korean colour names (매트블랙) are not the accessory term 매트. */
+function normalizeModelGuardName(name) {
+  return String(name ?? "")
+    .toLowerCase()
+    .replace(/매트\s*(?=블랙|화이트|그레이|실버|핑크|베이지|그린|네이비|브라운|골드)/g, "");
+}
+
+/**
+ * Model-code match with an optional regional suffix (DZ401KR = DZ401). Only
+ * codes of 4+ chars may take a 2-letter region suffix, so "800" can never
+ * swallow another digit run ("5800PSI" stays rejected).
+ */
+function containsModelCode(haystackLower, code) {
+  const needle = String(code ?? "").trim().toLowerCase();
+  if (!needle) return false;
+  if (containsPhrase(haystackLower, needle)) return true;
+  if (needle.length < 4) return false;
+  const pattern = `${escapeRegExp(needle)}(?:kr|us|uk|eu|jp|au|ca)`;
+  return new RegExp(`(^|[^a-z0-9])${pattern}([^a-z0-9]|$)`).test(haystackLower);
+}
+
+/**
+ * True when a product listing name confirms the target brand AND model of a
+ * model deep-dive. A competing known brand in the title always fails.
+ */
+export function productMatchesModelIdentity(productName, identity) {
+  if (!identity || identity.complete !== true) return false;
+  const brandTokens = identity.brandTokens ?? [];
+  if (brandTokens.length === 0) return false;
+  const nameNorm = normalizeModelGuardName(productName);
+  if (competingBrandTokens(brandTokens).some((t) => containsPhrase(nameNorm, t))) return false;
+  if (!brandTokens.some((t) => containsPhrase(nameNorm, t))) return false;
+  const codeTokens = identity.codeTokens ?? [];
+  if (codeTokens.length > 0) {
+    return codeTokens.some((t) => containsModelCode(nameNorm, t));
+  }
+  const modelTokens = identity.modelTokens ?? [];
+  if (modelTokens.length === 0) return false;
+  return modelTokens.some((t) => containsPhrase(nameNorm, t));
+}
+
+// Topics where the EN model query gains a brand+model-code phrase (#780
+// ruling: washing-machines / refrigerators EN had zero brand/model-matching
+// listings). This only adds a narrower query; required terms, blocked terms
+// and the brand/model match guard stay in force. Not live-probed — if the
+// partner API returns nothing the edition stays link-free (fail-closed).
+const MODEL_CODE_QUERY_TOPICS = new Set(["washing-machines", "refrigerators"]);
+
 export function buildAffiliateQueries(data, locale) {
   const model =
     data?.modelPickBrand && data?.modelPickName
@@ -961,6 +1142,13 @@ export function buildAffiliateQueries(data, locale) {
       if (topicQuery) {
         // EN: brand + category phrase finds the manufacturer's own listings.
         primary.push(`${model.brand} ${topicQuery}`.trim());
+      }
+      if (MODEL_CODE_QUERY_TOPICS.has(topicId)) {
+        // Brand + distinctive model code ("Samsung WF80H21BDW",
+        // "Samsung RF29BB8600"): a brand/model-matching listing title pattern.
+        for (const code of extractModelCodeTokens(model.name)) {
+          if (String(code).length >= 2) primary.push(`${model.brand} ${String(code).toUpperCase()}`.trim());
+        }
       }
     }
     if (model.name && model.name.toLowerCase() !== modelQuery.toLowerCase()) {
@@ -1007,6 +1195,9 @@ export function selectRelevantProducts(products, query, options = {}) {
   const normList = (arr) =>
     [...new Set((arr ?? []).map((s) => String(s ?? "").trim().toLowerCase()).filter(Boolean))];
   const modelMode = Boolean(options.modelMode);
+  // Strict model deep-dive guard (#780): brand + model identity must be
+  // confirmed. Enabled by collectProductsForLocale for model-deep-dive posts.
+  const requireBrandMatch = Boolean(options.requireBrandMatch) && modelMode;
   const blockedTerms = normList(options.blockedTerms ?? []);
   const requiredTerms = normList(options.requiredTerms ?? []);
   const brandTokens = modelMode
@@ -1044,7 +1235,19 @@ export function selectRelevantProducts(products, query, options = {}) {
       const modelHits = modelTokens.filter((t) => containsPhrase(nameNorm, t));
       const categoryHits = categoryTerms.filter((t) => containsPhrase(nameNorm, t));
       let accept;
-      if (codeTokens.length > 0) {
+      if (requireBrandMatch) {
+        // Model deep-dive fail-closed identity guard: the target brand must be
+        // on the listing, no competing brand may be there, and the target
+        // model code (or a model-line token when the name has no code) must
+        // match too. A single-basket sibling or another brand never passes.
+        if (!brandHit) return;
+        if (competingBrandTokens(brandTokens).some((t) => containsPhrase(nameNorm, t))) return;
+        if (codeTokens.length > 0) {
+          accept = codeTokens.some((t) => containsModelCode(nameNorm, t));
+        } else {
+          accept = modelTokens.length > 0 && modelHits.length > 0;
+        }
+      } else if (codeTokens.length > 0) {
         // Model has a distinctive code (A17, Charge 6, 300S, PS5): it must appear
         // together with brand or category context (blocks random "...6..." items).
         const codeHit = codeTokens.some((t) => containsPhrase(nameNorm, t));
@@ -1225,6 +1428,16 @@ async function collectProductsForLocale(locale, data, options) {
   let usedFallback = false;
   let anyCallSucceeded = false;
 
+  // Model deep-dive brand/model match guard (#780): fail closed when the
+  // target identity is missing, and enforce identity on EVERY tier below
+  // (including the category-query fallback — no cross-brand fallback).
+  const modelDeepDive = isModelDeepDivePost(data);
+  const modelIdentity = modelDeepDive ? buildModelDeepDiveIdentity(data, locale) : null;
+  if (modelDeepDive && (!modelIdentity || modelIdentity.complete !== true)) {
+    return { products: [], reason: "model_identity_missing", errors, usedFallback };
+  }
+  const strictModel = Boolean(modelDeepDive && modelIdentity?.complete === true);
+
   // Try one provider at a time (KO: Coupang then AliExpress; EN: AliExpress).
   // Within a provider: model/brand queries first, then category fallback only
   // when the primary tier found nothing relevant — prevents category noise
@@ -1251,33 +1464,43 @@ async function collectProductsForLocale(locale, data, options) {
         }
         anyCallSucceeded = true;
         const hasModel = Boolean(data?.modelPickBrand && data?.modelPickName);
-        const modelMode = hasModel && ti === 0;
-        const brandTokens = hasModel
-          ? [data.modelPickBrand, ...brandAliases(data.modelPickBrand)].flatMap((b) => [b, ...tokenize(b)])
-          : [];
+        // A model deep-dive is strict on every tier: the category fallback only
+        // widens the search query, never the brand/model identity.
+        const modelMode = strictModel || (hasModel && ti === 0);
+        const brandTokens = strictModel
+          ? modelIdentity.brandTokens
+          : hasModel
+            ? [data.modelPickBrand, ...brandAliases(data.modelPickBrand)].flatMap((b) => [b, ...tokenize(b)])
+            : [];
         const topicTerms = TOPIC_CATEGORY_TERMS[String(data?.topicId ?? "")]?.[locale] ?? [];
         const blockedTerms = topicBlockedTerms(data?.topicId);
         const requiredTerms = topicRequiredTerms(data?.topicId, locale);
-        const categoryTerms = modelMode
-          ? [...topicTerms, ...(TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")]?.[locale] ? [TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")][locale]] : [])]
-          : [];
+        const categoryTerms = strictModel
+          ? modelIdentity.categoryTerms
+          : modelMode
+            ? [...topicTerms, ...(TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")]?.[locale] ? [TOPIC_SEARCH_QUERIES[String(data?.topicId ?? "")][locale]] : [])]
+            : [];
         const categoryTokens = categoryTerms.flatMap((term) => term.toLowerCase().split(/\s+/));
-        const modelTokens = modelMode
-          ? [
-              ...new Set(
-                tokenize(data.modelPickName)
-                  .filter(
-                    (t) =>
-                      !brandTokens.some((b) => b.toLowerCase().includes(t)) &&
-                      !categoryTokens.includes(t),
-                  )
-                  .flatMap((t) => [t, ...(WORD_KO_ALIASES[t] ? [WORD_KO_ALIASES[t]] : [])]),
-              ),
-            ]
-          : [];
-        const codeTokens = modelMode
-          ? modelTokens.filter((t) => /\d/.test(t) && !/^(5g|4g|lte|wifi|wi-fi)$/.test(t))
-          : [];
+        const modelTokens = strictModel
+          ? modelIdentity.modelTokens
+          : modelMode
+            ? [
+                ...new Set(
+                  tokenize(data.modelPickName)
+                    .filter(
+                      (t) =>
+                        !brandTokens.some((b) => b.toLowerCase().includes(t)) &&
+                        !categoryTokens.includes(t),
+                    )
+                    .flatMap((t) => [t, ...(WORD_KO_ALIASES[t] ? [WORD_KO_ALIASES[t]] : [])]),
+                ),
+              ]
+            : [];
+        const codeTokens = strictModel
+          ? modelIdentity.codeTokens
+          : modelMode
+            ? modelTokens.filter((t) => /\d/.test(t) && !/^(5g|4g|lte|wifi|wi-fi)$/.test(t))
+            : [];
         const aliasTokens = provider === "coupang" ? brandAliases(data?.modelPickBrand ?? "") : [];
         const ranked = selectRelevantProducts(res.products, query, {
           aliasTokens,
@@ -1288,6 +1511,7 @@ async function collectProductsForLocale(locale, data, options) {
           categoryTerms,
           blockedTerms,
           requiredTerms,
+          requireBrandMatch: strictModel,
         });
         const perQueryCap =
           (locale === "en" && modelMode) || (!hasModel && primary.length > 1) ? 1 : maxProducts;
@@ -1510,6 +1734,123 @@ export async function refreshCoverFromAffiliateProduct(slug, options = {}) {
   };
 }
 
+// ── Model deep-dive affiliate card audit (fail-closed) ──────────────────────
+
+/** Split a markdown body into H2 sections (the intro becomes heading ""). */
+function splitH2Sections(body) {
+  const sections = [];
+  let current = { heading: "", lines: [] };
+  for (const line of String(body ?? "").split("\n")) {
+    if (/^##\s+/.test(line)) {
+      sections.push(current);
+      current = { heading: line.replace(/^##\s+/, "").trim(), lines: [line] };
+    } else {
+      current.lines.push(line);
+    }
+  }
+  sections.push(current);
+  return sections.map((s) => ({ heading: s.heading, text: s.lines.join("\n") }));
+}
+
+/**
+ * True only for an H2 heading that marks the section as an alternatives block
+ * ("대안", "대체 제품", "다른 선택", "Alternatives"). A generic "구매 정보" /
+ * "Where to buy" heading is never an alternatives section.
+ */
+export function isExplicitAlternativesHeading(heading) {
+  const h = String(heading ?? "").trim();
+  if (!h) return false;
+  return (
+    /(?:^|[^a-z])alternatives?(?:[^a-z]|$)/i.test(h) ||
+    /대안|대체\s*(?:제품|모델|기기|선택|매물)|다른\s*(?:선택|제품|모델)/.test(h)
+  );
+}
+
+/** Product card names inside one section (### N. Name — price, or image alt). */
+function extractSectionCardNames(sectionText) {
+  const names = [];
+  for (const m of String(sectionText ?? "").matchAll(/^###\s+(?:\d+\.\s+)?(.+)$/gm)) {
+    const name = m[1].trim().replace(/\s+—\s+[^—]*$/, "").trim();
+    if (name) names.push(name);
+  }
+  if (names.length > 0) return names;
+  for (const m of String(sectionText ?? "").matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)) {
+    if (!/coupang|aliexpress/i.test(m[2])) continue;
+    const alt = m[1]
+      .trim()
+      .replace(/\s*—\s*official\s+.*?(?:listing image|product image)\s*$/i, "")
+      .replace(/\s*\([^)]*공식 상품 이미지\)\s*$/, "")
+      .replace(/\s*—\s*[^—]*(?:공식 상품 이미지|listing image)\s*$/, "")
+      .trim();
+    if (alt) names.push(alt);
+  }
+  return names;
+}
+
+/** Known brands detected in a product name ({ key, tokens }). */
+function knownBrandsInName(name) {
+  const norm = normalizeModelGuardName(name);
+  const found = [];
+  for (const [key, aliases] of Object.entries(BRAND_KO_ALIASES)) {
+    const tokens = [key, ...aliases];
+    if (tokens.some((t) => containsPhrase(norm, t))) found.push({ key, tokens });
+  }
+  return found;
+}
+
+/**
+ * The alternatives exception requires the visible section text to name the
+ * card's brand; when the brand cannot be determined or is not named there it
+ * fails closed (false).
+ */
+function alternativesSectionNamesCardBrand(sectionText, cardName) {
+  // Prose only: the card's own heading/image/alt text (which contains the
+  // product name being checked) must not count as the article naming the brand.
+  const prose = String(sectionText ?? "")
+    .split("\n")
+    .filter((line) => !/^###\s/.test(line.trim()))
+    .join("\n")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1 ");
+  const sectionNorm = normalizeModelGuardName(prose);
+  const brands = knownBrandsInName(cardName);
+  if (brands.length === 0) return false;
+  return brands.every(({ tokens }) => tokens.some((t) => containsPhrase(sectionNorm, t)));
+}
+
+/**
+ * Check every affiliate card of a model deep-dive against the target
+ * brand/model identity. Cards in an explicit alternatives section pass only
+ * when that section's visible text names the card's brand.
+ */
+export function auditModelDeepDiveAffiliateCards(body, identity) {
+  const issues = [];
+  for (const section of splitH2Sections(body)) {
+    if (!AFFILIATE_LINK_HOST_RE.test(section.text)) continue;
+    const isAlt = isExplicitAlternativesHeading(section.heading);
+    const cardNames = extractSectionCardNames(section.text);
+    if (cardNames.length === 0) {
+      issues.push(
+        `model-deep-dive affiliate link in "${section.heading || "(intro)"}" could not be matched to a product card — fail-closed`,
+      );
+      continue;
+    }
+    for (const cardName of cardNames) {
+      if (productMatchesModelIdentity(cardName, identity)) continue;
+      if (isAlt && alternativesSectionNamesCardBrand(section.text, cardName)) continue;
+      const short = cardName.length > 90 ? `${cardName.slice(0, 87)}...` : cardName;
+      const altNote = isAlt
+        ? " — alternatives section does not name this product's brand"
+        : "";
+      issues.push(
+        `model-deep-dive brand/model mismatch (target ${identity.brand} ${identity.modelName}) — "${short}"${altNote}`,
+      );
+    }
+  }
+  return issues;
+}
+
 /**
  * Gate: a monetizable post must carry at least one official affiliate link per
  * locale when partner keys are configured, plus a top disclosure and
@@ -1534,6 +1875,12 @@ export function auditAffiliateMonetization(rootDir, slug, phase = "publish", opt
   const pushBPrime = (target, message) => {
     if (target) errors.push(message);
     else advisories.push(`${message} (legacy advisory — D1 B')`);
+  };
+  // Model deep-dive brand/model match guard: blocking for contract targets
+  // (new/publish-target drafts, strictV2); legacy published posts stay advisory.
+  const pushModelGuard = (target, message) => {
+    if (target) errors.push(message);
+    else advisories.push(`${message} (legacy advisory — model brand/model guard)`);
   };
 
   for (const locale of ["en", "ko"]) {
@@ -1605,6 +1952,23 @@ export function auditAffiliateMonetization(rootDir, slug, phase = "publish", opt
         !isOfficialImageUrlAllowed(url)
       ) {
         errors.push(`${label}: non-official affiliate image host (${host})`);
+      }
+    }
+
+    // Model deep-dive brand/model match guard (#780): existing affiliate cards
+    // must belong to the target brand/model, or sit in an explicit alternatives
+    // section that names that brand. Ambiguous context fails closed.
+    if (isModelDeepDivePost(entry.data)) {
+      const identity = buildModelDeepDiveIdentity(entry.data, locale);
+      if (!identity || identity.complete !== true) {
+        pushModelGuard(
+          target,
+          `${label}: model-deep-dive brand/model metadata missing — affiliate listings cannot be verified (fail-closed)`,
+        );
+      } else {
+        for (const issue of auditModelDeepDiveAffiliateCards(body, identity)) {
+          pushModelGuard(target, `${label}: ${issue}`);
+        }
       }
     }
   }
