@@ -2754,4 +2754,172 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   }
 }
 
+// ── 24. EN action-cameras accessory guard (live 2026-12-25 Osmo Action 5 Pro draft) ──
+{
+  // The two AliExpress cards attached to 2026-action-cameras-model-deep-dive
+  // (en.md, 14:03 replenish draft) were not the camera: a replacement back
+  // lens ($42.30) and a spare battery ($44.55). Both named DJI + Osmo + 5 Pro,
+  // so the model guard accepted them; action-cameras had no blocked terms.
+  const osmoMeta = {
+    contentProfile: "model-deep-dive",
+    modelPickBrand: "DJI",
+    modelPickName: "Osmo Action 5 Pro",
+    topicId: "action-cameras",
+  };
+  const osmoEn = buildModelDeepDiveIdentity(osmoMeta, "en");
+  const osmoKo = buildModelDeepDiveIdentity(osmoMeta, "ko");
+  assert.equal(osmoEn.complete, true);
+  assert.deepEqual(osmoEn.codeTokens, ["5"]);
+  assert.equal(osmoEn.requireFullModelTokens, true);
+  assert.ok(osmoEn.modelTokenGroups.some((g) => g.includes("osmo")), "model groups keep osmo");
+  assert.ok(!osmoEn.modelTokenGroups.some((g) => g.includes("action")), "action is a category word, not a model token");
+  assert.ok(osmoEn.categoryTerms.includes("action camera") && osmoEn.categoryTerms.includes("action cam"));
+  assert.ok(osmoKo.categoryTerms.includes("액션캠"), "KO action-cameras category terms are registered");
+  assert.equal(
+    productMatchesModelIdentity("DJI Osmo Action 5 pro 스탠더드 콤보 액션캠", osmoKo),
+    true,
+    "existing KO Standard Combo body card still matches the model identity",
+  );
+  assert.equal(
+    productMatchesModelIdentity("DJI Osmo Action 5 pro 어드밴처 콤보 액션캠", osmoKo),
+    true,
+    "existing KO Adventure Combo body card still matches the model identity",
+  );
+
+  // Blocked-term table after the 2026-12-25 independent review (over-blocking
+  // fix): the leak cards stay blocked by specific accessory phrases, while the
+  // standalone words that killed genuine DJI bundles ("3 Batteries", "Battery
+  // Case", "Adapter Mount", "DJI Mic 2") are gone.
+  const osmoBlocked = topicBlockedTerms("action-cameras");
+  for (const term of [
+    "replacement", "replacement lens", "back lens", "front lens", "camera lens", "lens module",
+    "backup battery", "spare battery", "replacement battery", "battery charger", "charging case", "charging dock",
+    "docking station", "bracket", "clamp", "chest mount", "helmet mount", "waterproof case",
+    "dive case", "dive housing", "housing", "cage", "screen protector", "tempered glass",
+    "protective film", "silicone cover", "nd filter", "cpl filter", "uv filter", "strap",
+    "straps", "lanyard", "harness", "tripod", "monopod", "selfie stick", "gimbal",
+    "floating grip", "remote control", "microphone", "spare part", "spare parts", "repair",
+    "repair part", "repair parts", "lens protector", "lens cover", "lens cap", "lens guard",
+    "lens filter", "lens ring", "protector", "filter",
+  ]) {
+    assert.ok(osmoBlocked.includes(term), `action-cameras blocked terms must include "${term}"`);
+  }
+  for (const overBlocker of [
+    "battery", "batteries", "mount", "mounts", "case", "handle", "grip", "remote", "mic",
+    "charging", "charger", "adapter", "screw", "used", "parts", "accessory", "accessories",
+  ]) {
+    assert.ok(!osmoBlocked.includes(overBlocker), `over-blocking standalone term "${overBlocker}" must be removed`);
+  }
+  for (const keep of ["action camera", "action cam", "combo", "standard combo", "adventure combo", "4k", "waterproof"]) {
+    assert.ok(!osmoBlocked.includes(keep), `main-unit word "${keep}" must never be blocked`);
+  }
+
+  const OSMO_BODIES = [
+    "DJI Osmo Action 5 Pro Standard Combo",
+    "DJI Osmo Action 5 Pro Adventure Combo",
+    "DJI Osmo Action 5 Pro Action Camera",
+    "DJI Osmo Action 5 Pro 4K Action Camera 20m Waterproof Dual OLED Touchscreen",
+  ];
+  // Genuine DJI bundles that the first revision over-blocked (independent
+  // review 2026-12-25): "3 Batteries", "Battery Case", "Adapter Mount" and
+  // "DJI Mic 2" are part of official combo titles and must stay selectable.
+  const OSMO_BUNDLES = [
+    "ALL New DJI Osmo Action 5 Pro Adventure Combo 4K Action Camera 12h Extended Battery Life With 3 Batteries, 1.5m Extension Rod, Battery Case",
+    "DJI Osmo Action 5 Pro Adventure Combo 4K/120fps Camera Bundle with 3 Batteries",
+    "DJI Osmo Action 5 Pro Standard Combo with Quick Release Adapter Mount",
+    "DJI Osmo Action 5 Pro Vlogging Combo with DJI Mic 2",
+  ];
+  const OSMO_KEPT = [...OSMO_BODIES, ...OSMO_BUNDLES];
+  const OSMO_ACCESSORIES = [
+    "Replacement Camera Back Lens For DJI Osmo Action 5 Pro Action Camera Lens Module Repair Parts",
+    "DJI Osmo Action Extreme Cold Battery 1950mAh for DJI Osmo Action 3/4/6/5 Pro & Osmo 360/360 II Enhanced Endurance Replacement Battery for Winter Sports Backup Battery Spare Parts Accessories",
+    "DJI Osmo Action 5 Pro Screen Protector Tempered Glass 2 Pack",
+    "DJI Osmo Action 5 Pro Magnetic Quick Release Mount Adapter Bracket",
+    "DJI Osmo Action 5 Pro Waterproof Case Dive Housing Underwater 60m",
+    "DJI Osmo Action 5 Pro ND Filter Set CPL UV",
+    "DJI Osmo Action 5 Pro Battery Charger Charging Dock",
+    "DJI Osmo Action 5 Pro Chest Strap Harness Selfie Stick Tripod",
+    "DJI Osmo Action 5 Pro Camera Cage Vlog Frame",
+    "DJI Osmo Action 5 Pro Replacement Lens Protector Cover Cap Ring Kit",
+    "DJI Osmo Action 5 Pro Wireless Microphone Remote Control Charging Case Silicone Cover",
+  ];
+  const OSMO_PRODUCTS = [
+    ...OSMO_ACCESSORIES.map((name) => ({ name })),
+    ...OSMO_KEPT.map((name) => ({ name })),
+  ];
+  const osmoModelOpts = {
+    modelMode: true,
+    requireBrandMatch: true,
+    brandTokens: osmoEn.brandTokens,
+    modelTokens: osmoEn.modelTokens,
+    modelTokenGroups: osmoEn.modelTokenGroups,
+    requireFullModelTokens: osmoEn.requireFullModelTokens,
+    codeTokens: osmoEn.codeTokens,
+    categoryTerms: osmoEn.categoryTerms,
+  };
+  // Precondition: without the blocked-term guard both leak cards (and every
+  // other accessory) would pass the brand/model identity guard.
+  const osmoUnguarded = selectRelevantProducts(OSMO_PRODUCTS, "DJI 4K action camera", osmoModelOpts).map((p) => p.name);
+  assert.ok(osmoUnguarded.includes(OSMO_ACCESSORIES[0]), "precondition: replacement back lens passes model guard without blocked terms");
+  assert.ok(osmoUnguarded.includes(OSMO_ACCESSORIES[1]), "precondition: spare battery passes model guard without blocked terms");
+  for (const name of OSMO_ACCESSORIES) {
+    assert.ok(osmoUnguarded.includes(name), `precondition: accessory passes model guard without blocked terms: ${name}`);
+  }
+  // Every retained phrase actually drops an otherwise-valid model title.
+  for (const term of [
+    "replacement lens", "back lens", "front lens", "camera lens", "lens module",
+    "backup battery", "spare battery", "replacement battery", "battery charger", "charging case", "charging dock",
+    "docking station", "bracket", "clamp", "chest mount", "helmet mount", "waterproof case",
+    "dive case", "dive housing", "housing", "cage", "screen protector", "tempered glass",
+    "protective film", "silicone cover", "nd filter", "cpl filter", "uv filter", "strap",
+    "straps", "lanyard", "harness", "tripod", "monopod", "selfie stick", "gimbal",
+    "floating grip", "remote control", "microphone", "spare part", "spare parts", "repair",
+    "repair part", "repair parts", "lens protector", "lens cover", "lens cap", "lens guard",
+    "lens filter", "lens ring",
+  ]) {
+    const probe = `DJI Osmo Action 5 Pro ${term}`;
+    assert.equal(
+      selectRelevantProducts([{ name: probe }], "DJI 4K action camera", { ...osmoModelOpts, blockedTerms: osmoBlocked }).length,
+      0,
+      `retained blocked term "${term}" must drop an otherwise-valid model title`,
+    );
+  }
+  const osmoPicked = selectRelevantProducts(OSMO_PRODUCTS, "DJI 4K action camera", {
+    ...osmoModelOpts,
+    blockedTerms: osmoBlocked,
+  }).map((p) => p.name).sort();
+  assert.deepEqual(
+    osmoPicked,
+    [...OSMO_KEPT].sort(),
+    "action-cameras model mode: the 2 leak cards and 9 accessories are blocked; every real body and genuine DJI bundle stays",
+  );
+  // Category mode (no model pick): the same accessories are blocked, bodies + bundles survive.
+  const osmoCategoryPicked = selectRelevantProducts(OSMO_PRODUCTS, "4K action camera", {
+    blockedTerms: osmoBlocked,
+  }).map((p) => p.name).sort();
+  assert.deepEqual(osmoCategoryPicked, [...OSMO_KEPT].sort(), "action-cameras category mode: accessories blocked, bodies + bundles survive");
+
+  // Over-blocking fix regression: the four genuine bundle titles from the
+  // independent review stay KEPT in both modes.
+  for (const title of OSMO_BUNDLES) {
+    assert.ok(osmoPicked.includes(title), `genuine DJI bundle must be KEPT in model mode: ${title}`);
+    assert.ok(osmoCategoryPicked.includes(title), `genuine DJI bundle must be KEPT in category mode: ${title}`);
+  }
+  // And the 2 leak cards + 9 additional accessories stay BLOCKED.
+  assert.equal(OSMO_ACCESSORIES.length, 11, "2 leak cards + 9 additional accessories");
+  for (const name of OSMO_ACCESSORIES) {
+    assert.ok(!osmoPicked.includes(name), `accessory must stay BLOCKED in model mode: ${name}`);
+    assert.ok(!osmoCategoryPicked.includes(name), `accessory must stay BLOCKED in category mode: ${name}`);
+  }
+
+  // EN category query moved off the bare "action camera" phrase.
+  const osmoCatQ = buildAffiliateQueries({ topicId: "action-cameras", title: "x", tags: [] }, "en");
+  assert.deepEqual(osmoCatQ.primary, ["4K action camera"]);
+  const osmoModelQ = buildAffiliateQueries({ ...osmoMeta, title: "x", tags: [] }, "en");
+  assert.ok(osmoModelQ.primary.includes("DJI Osmo Action 5 Pro"));
+  assert.deepEqual(osmoModelQ.fallback, ["4K action camera"]);
+  const osmoKoQ = buildAffiliateQueries({ topicId: "action-cameras", title: "x", tags: [] }, "ko");
+  assert.deepEqual(osmoKoQ.primary, ["액션캠"], "KO action-cameras query unchanged");
+}
+
 console.log("affiliate-products.test.mjs: all tests passed");

@@ -420,6 +420,51 @@ const TOPIC_BLOCKED_TERMS = {
     // feature line ("dishwasher-safe basket") and the 2026-12-25 mismatches are
     // already caught by "replacement" / "grille pan" / "bumper" / "liner".
   ],
+  // Live evidence (2026-12-25 14:03 replenish draft for the DJI Osmo Action 5
+  // Pro deep-dive, 2026-action-cameras-model-deep-dive/en.md): the two EN
+  // AliExpress cards attached to the model deep-dive were not the camera — a
+  // "Replacement Camera Back Lens For DJI Osmo Action 5 Pro Action Camera Lens
+  // Module Repair Parts" ($42.30) and a "DJI Osmo Action Extreme Cold Battery
+  // 1950mAh for DJI Osmo Action 3/4/6/5 Pro … Replacement Battery … Spare Parts
+  // Accessories" ($44.55). Both named DJI + Osmo + 5 Pro, so the model guard
+  // accepted them; action-cameras had no TOPIC_BLOCKED_TERMS entry at all.
+  //
+  // Review fix (2026-12-25 independent review of PR #44): the first revision
+  // also blocked standalone words (battery, batteries, mount, mounts, case,
+  // handle, grip, remote, mic, charging, charger, adapter, screw, used, parts,
+  // accessory, accessories) and over-blocked genuine DJI combo/bundle titles:
+  //   - "… Adventure Combo 4K Action Camera 12h Extended Battery Life With 3
+  //     Batteries, 1.5m Extension Rod, Battery Case"
+  //   - "… Adventure Combo 4K/120fps Camera Bundle with 3 Batteries"
+  //   - "… Standard Combo with Quick Release Adapter Mount"
+  //   - "… Vlogging Combo with DJI Mic 2"
+  // Only specific accessory/part phrases remain below. The two leaked cards
+  // still block via "replacement" + "back lens"/"camera lens"/"lens module"/
+  // "repair parts" and "replacement" + "backup battery"/"spare parts".
+  //
+  // Main-unit words that must NEVER be blocked here: action camera, action cam,
+  // osmo, action, combo, standard combo, adventure combo, 4k, waterproof,
+  // oled, dual screen, battery, batteries, mount, case, mic, adapter.
+  "action-cameras": [
+    // spare parts and repair components
+    "replacement", "replacement lens", "spare part", "spare parts", "repair part",
+    "repair parts", "repair", "lens module", "back lens", "front lens", "camera lens",
+    "lens protector", "lens cover", "lens cap", "lens guard", "lens filter", "lens ring",
+    // batteries, chargers and power accessories (multi-word phrases only so a
+    // genuine "3 Batteries" / "Battery Case" combo title stays selectable)
+    "backup battery", "spare battery", "replacement battery", "battery charger", "charging case",
+    "charging dock", "docking station",
+    // mounts, straps, grips, tripods and selfie sticks ("Adapter Mount" passes)
+    "bracket", "clamp", "chest mount", "helmet mount", "strap", "straps",
+    "lanyard", "harness", "tripod", "monopod", "selfie stick", "gimbal",
+    "floating grip",
+    // cases, housings, cages, filters and screen protection
+    "housing", "cage", "protector", "screen protector", "tempered glass",
+    "protective film", "silicone cover", "dive case", "dive housing",
+    "waterproof case", "filter", "nd filter", "cpl filter", "uv filter",
+    // remotes, mics and small add-ons
+    "remote control", "microphone",
+  ],
 };
 
 /**
@@ -471,6 +516,9 @@ const TOPIC_CATEGORY_TERMS = {
   "air-fryers": { ko: ["에어프라이어"], en: ["air fryer", "air fryer oven", "dual basket air fryer"] },
   "robot-vacuums": { ko: ["로봇청소기", "청소기"], en: ["robot vacuum", "vacuum"] },
   "wireless-earbuds": { ko: ["이어폰", "이어버드"], en: ["earbuds", "earphones"] },
+  // action-cameras: category phrases only — never add model words (osmo,
+  // action, 5) here, they are model-identity tokens for buildModelDeepDiveIdentity.
+  "action-cameras": { ko: ["액션캠", "액션 카메라"], en: ["action camera", "action cam"] },
 };
 
 /** Exclude + off-intent phrases (EN + KO) for a topic, used by the relevance guard. */
@@ -526,7 +574,14 @@ const TOPIC_SEARCH_QUERIES = {
   "usb-c-hubs": { ko: "USB-C 허브", en: "USB-C hub" },
   "tablet-budget": { ko: "태블릿", en: "budget tablet" },
   "smart-home-cameras": { ko: "홈캠", en: "indoor security camera" },
-  "action-cameras": { ko: "액션캠", en: "action camera" },
+  // EN category query reworked after the 2026-12-25 14:03 replenish draft of
+  // 2026-action-cameras-model-deep-dive: the bare "action camera" query (and
+  // the exact-model query) returned a replacement back lens and a spare battery
+  // for the DJI Osmo Action 5 Pro. "4K action camera" describes full camera
+  // bodies better; not live-probed in this change — if AliExpress returns no
+  // main unit, EN stays link-free and the publish gate defers the draft.
+  // TOPIC_BLOCKED_TERMS is the first line of defence.
+  "action-cameras": { ko: "액션캠", en: "4K action camera" },
   "clothes-dryers": { ko: "의류건조기", en: "clothes dryer" },
   "portable-ac": { ko: "이동식 에어컨", en: "portable air conditioner" },
   "window-ac": { ko: "창문형 에어컨", en: "window air conditioner" },
