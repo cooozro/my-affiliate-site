@@ -1,6 +1,6 @@
 ---
 title: >-
-  One-person apartment essentials in 2026: five scenarios from winter sealed air
+  One-person apartment essentials: five scenarios from winter sealed air
   to summer outlet math
 description: >-
   Scenario checklist for solo studios—fans, purifiers, earbuds, air fryers,
@@ -76,7 +76,7 @@ Lease rules often forbid drilling for window AC, and winter means **long stretch
 
 **Recommended lane: electric fan — Vornado 660 whole-room air circulator**
 
-Manufacturer data (checked December 25, 2026) lists **up to 334 CFM** airflow, **high speed near 56 dB**, **footprint about 11.75 in (29.8 cm) wide**, and **rated power up to 60 W** on high. List price commonly sits near **USD 99.99** at major US electronics retailers the same week—about **{{krw:99.99}}** at **{{usd_krw_rate}}** KRW per USD when this page renders with live FX. Place it **blowing toward an open window or door** so stale warm air exits; oscillation is less important than a steady jet in a single-room layout. Pair the deep-dive fan metrics in our [electric fans buying guide](/en/blog/2026-electric-fans-buying-guide) if you need tower versus circulator wattage tables.
+Manufacturer data (checked December 25, 2026) lists **up to 334 CFM** airflow, **high speed near 56 dB**, **footprint about 11.75 in (29.8 cm) wide**, and **rated power up to 60 W** on high. List price commonly sits near **$99.99** at major US electronics retailers the same week—about **{{krw:99.99}}** at **{{usd_krw_rate}}** KRW per USD when this page renders with live FX. Place it **blowing toward an open window or door** so stale warm air exits; oscillation is less important than a steady jet in a single-room layout. Pair the deep-dive fan metrics in our [electric fans buying guide](/en/blog/2026-electric-fans-buying-guide) if you need tower versus circulator wattage tables.
 
 ### Runner-up when hardware installs are blocked
 
@@ -94,7 +94,7 @@ Look for **smoke CADR** (or PM2.5 equivalent) that reaches **at least 150 CFM (a
 
 ### Filter cost per year (worked example)
 
-Take **Levoit Core 300** class specs: **smoke CADR about 145 CFM**, **filter life often quoted 6–8 months** in normal use. If a genuine **replacement filter lists near USD 29.99** and you replace twice yearly, **year-one filter spend ≈ USD 59.98** before electricity—about **{{krw:59.98}}** at live rates. Add **about 38 W** on medium speed; at **USD 0.15/kWh** and **12 h/day**, annual energy is roughly **USD 25** (formula: 0.038 kW × 12 h × 365 × 0.15). Adjust for your tariff; the point is **filters often beat electricity** in year one.
+Take **Levoit Core 300** class specs: **smoke CADR about 145 CFM**, **filter life often quoted 6–8 months** in normal use. If a genuine **replacement filter lists near $29.99** and you replace twice yearly, **year-one filter spend ≈ $59.98** before electricity—about **{{krw:59.98}}** at live rates. Add **about 38 W** on medium speed; at **USD 0.15/kWh** and **12 h/day**, annual energy is roughly **USD 25** (formula: 0.038 kW × 12 h × 365 × 0.15). Adjust for your tariff; the point is **filters often beat electricity** in year one.
 
 ### Sleep-speed noise
 
