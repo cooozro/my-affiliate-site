@@ -42,7 +42,7 @@ coverImageAssetId: 38459943
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/38459943/pexels-photo-38459943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 ## DJI Osmo Action 5 Pro: the travel pick when depth and horizon-lock beat a 4K sticker
 
@@ -175,22 +175,6 @@ Both cameras headline **4K high-frame-rate** marketing, but winter travelers usu
 This is a **single-rival checkpoint**, not a lab shootout. Roundups disagree because testers weight **codec choice, audio, and underwater white balance** differently; our read prioritizes **depth without housing + horizon lock on ski POV** because those drive return rates on winter trips. If Hero12 is already in your kit, spending for Action 5 Pro only makes sense when **20 m native** or DJI’s stabilization UI clearly solves a problem your current body cannot.
 
 For wrist-mounted trip logging (lift tickets, daily steps), a [fitness tracker depth-dive](/en/blog/2026-fitness-trackers-model-deep-dive) complements—but does not replace—helmet POV planning.
-
-## Where to buy: DJI Osmo Action 5 Pro
-
-These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
-
-### 1. For DJI Osmo Action 5 Pro Main LCD Screen Bezel Frame — $19.39
-
-![For DJI Osmo Action 5 Pro Main LCD Screen Bezel Frame — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S691639f41b6e4e879835e2115dc33917Y.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FB6RpIzLqPJ8mFt4hMcKOwPeLE9qhl4aG5tKR1xUeAqEPC6eANYrtmWlg7Ed7d2wE8kUJN1dtyMdlnzGOYMjWjP1ktIRWS1gpg3F6UkL3eudqDnT4EtkPDdVe52mKsHe9vGc7gWclDxmmDjO0LMq3PKCO7AWQCI4nqnjHPcmeEZmeTrsccRU5RojBxRVs6vrxrDORpjmGgFFbg3rM1jvdnW8jqwBeKNifRtBo919clsJhjSQxzldrdbopHb1uZsjxLBmPdcxJBHYFTh1lBUlyiCkGXrtbWDtcOsEHqG8AtepYUSDRUHIk0kBPBMPQWzzOW2yhqak2hE1grR5uhlC5uKbhM1H1Wo8AlPJBRcVGnrBqR6nIvyUAcpi2tON1G69vsYKsFff660SJEDQPSdJgTfKQlGJ0KBUf6EGNDaYlXykfxuVmHK6IyXOkFbyOHpIOZ6Up0V6llyFQb9nkPvckMfrN1YUlL8UjEXTzpdA0andwaHKUYkpOaUjdBBZZeX5cFhjBHCnmucXBIZhDwLWYWCqJl77oRpxFXyoII8DNXiDNGCNAuq5D3r5wuNLFb2MfCChvaftysliOOWGmJWuQ56Okzd90jQwphbiUVbJC3BVbSr3b5xKCyqHjEB9zxk6415YoHvakBoWyZUVbSrY8ujkrotqad5O9QPmjuM3AHAk6NUm5m9ExJXlgduVU5vZ5H5ZwNDZ6KSxe" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
-
-### 2. For DJI Osmo Action 3/4/5 pro Storage Bag Sports Camera Shoulder Protection Bag Portable Travel Prevention Handbag Box — $20.30
-
-![For DJI Osmo Action 3/4/5 pro Storage Bag Sports Camera Shoulder Protection Bag Portable Travel Prevention Handbag Box — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S8a6ba44711ec46f7ba04cc05a58117379.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oBLvH4yiux5XRONHZLYZ2jHU1YDZjumKGztFUg9DFRpkp50cb20iAuTORbNK1XmKlBrjDs9LzM8x4MxhDr15wUOOh8Yj5khgzPzGF1B7TCuQChkfRV2KqRImQtay65J8ssCS4MeeeJRcUpYutsNRND77UAKJ7gmLkiv3TejtO3crysg4J7UTtSwyRFEp92L6bspEQECzyYikz9SmvyXYIvLJZKXK3OFZ7DF32syBdBbwhMzbxjGIGLkPO7TKOujYBWYuov837yKRxM1IsT2xr4YaXlZTO09LGUSVWPvZUpqpGycMdyeEsEFJC2qmH5u1t8Ri6X8xudOEEPN30R4KEEkOONf7XrsHrHvZeQZRQ5DN0e4cMJPkytjIrVd3wwtESdT4UooIPWPRQfZhdmH7lB4W2y9FfP7vZlEQr6tHy8Di8Yqh10co0oJkPV6rtOSbOUV1XWcar10UaoVzcnZjQIJXo16alKexeu6lZIlXi6QFejWtDd0IQmTt5CxT1mK88vHCZg7KfxqVVDbFMamXCUVOQ4NTFdDEEdGuUwYmzimxpeSbYAOrw1B8EZdN3HG5eIrJrsVquwv6OC4tp82hZSEgDornzujYG13NrTg5GhxdsMVk2JSIbEfWwRJq6VX0aof3tXy9Ik5OxOa6Z61flrbUBG12W2PdmVsc7DlgyFOdYqxdrmamMklmQEzAFoknP4sB3adE9FPlW" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 
