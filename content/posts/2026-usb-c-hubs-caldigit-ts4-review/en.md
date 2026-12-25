@@ -145,8 +145,6 @@ The listing reads **CalDigit port-expansion C-type Thunderbolt 5 MacBook docking
 
 ### 5. Artmu USB4 Thunderbolt 4 dock C-type multi-hub, U4D110 — ₩257,000
 
-![Artmu U4D110 Thunderbolt 4 dock (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/_DegcjExgzbCmjLl_BR0ni02-s004l0vrZDNePTrLx_5xkuM-DwztXLLvr9sYFpQji00vKJQmNgPqeU-4tK_UfazczEmmHM1C0_c8e_z6_zGTzXSrjxYy_mOUmnDSa_nYxWjTaU0GOkzmjNvoCpuiw1zc9_aqddILpZzywy-5iAgT19sDk4i8BEdf1m2C4B7NEGep7bk11p1eTfxdHUntptUyPC0s6bMud9vqqs-KRUR0sci7wyTapYL0pjiqYg2wYfJ-kyq0wvHxVmpfj5BzGukq9XjAaDOSPT4hgruZc4WR_W6spuGdHRy6zQc4VdzX8Bl5LNnKhiqfAuEaHzjysY-WQmrUTTIeTOUQMZxI4HQm9NBuPwMTEEwHqD-C_mzNRbaPRjzY21gG5AXb_xwR8rkqkutA-nShlwSjsOLggls1Dv-oZI_phGkd-SD5jKE-hJU7JLP9Y_70C1kdX7dG-jE0KpO_k4uP-SdH5D286eEHyit8EOh2_x7Kt55ogojeIiG36mAaEQ1l8Lu7jH7_JgD-CGH)
-
 The listing reads **Artmu USB4 Thunderbolt 4 dock C-type multi-hub docking station, U4D110**. The checked price is ₩257,000 with Rocket Delivery.
 
 **Strengths:** A USB4 and Thunderbolt 4 compatible hub in the mid-₩250,000 range, with a much lower barrier than the TS4.
@@ -154,8 +152,6 @@ The listing reads **Artmu USB4 Thunderbolt 4 dock C-type multi-hub docking stati
 **Limits:** Compare port count, charging power and Ethernet speed against the TS4 on the product page.
 
 **Best for:** lowering the price when the TS4's 18 ports feel like more than you need.
-
-<p><a href="https://link.coupang.com/a/jDBbS8gNJA" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Artmu U4D110 on Coupang →</strong></a></p>
 
 ## Four docking stations and hubs found on AliExpress (checked 20 December 2026)
 

@@ -38,7 +38,7 @@ publishedAt: '2026-08-20T07:48:44.525Z'
 liveData: false
 automationBuffer: true
 ---
-> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases. Products were chosen on extraction capacity, coverage area, tank, power requirements and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
+> **Affiliate disclosure:** This post is part of the Coupang Partners and AliExpress affiliate programs, and we earn a small commission on qualifying purchases where an affiliate link is present. Products were chosen on extraction capacity, coverage area, tank, power requirements and price — not commission rates. Coupang prices were checked on 20 December 2026 through the Coupang Partners API in Korean won; AliExpress prices, discounts and recent order counts were checked the same day through the affiliate API in US dollars and change often.
 
 ## Midea MAD50C1ZWS review: what a US 50-pint dehumidifier means next to Korea's 20L models
 
@@ -113,8 +113,6 @@ The listing reads **LG, Whisen Objet Collection, dehumidifier, 20L**. The price 
 
 ### 3. Lotte Aluminium dehumidifier 20L — ₩183,200
 
-![Lotte Aluminium dehumidifier 20L (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/uTCqvwu0vrZJQqgouQ6FkF26eTdGSt-HvX6TXL_0Hu_vKet1cbyZXUsunW7qUN40RujTtyHRTPNqdqsH6UUiFdMSguCji5OgxJM25XQaS9fosM3icZNaTG2_DB20N28YRZz4QdJaI8AYkVoRXtk-R2imvlcGLWzvl94j48NQ7NV596cJJsbYILC90jcdjDUV8ZLJ5bu5-c8s33M3gT3DOwqnHzYLs4pXmLvhUYUGmpf1L7qaQFBQZIHizB27DkgCWQqGat_m1yRQZhxycOOdA-_0vmBHpaJKoGbmtKcFpCwUWy5BxlktBR9C_xlpdwSv4qlcYnQQb2HyYyGtEalZ8QD5PMa6s4ZFFK_N9Ip5Ik6FT86GieHpAjcoDBKSr2LTJ1wKFGr76F4sDPgbMTh9Xc9DoOEpoo9ZCerAqwKQTmQQ5QolAtUkDsoQCZNIbcRkrDpfq8khPhpqOBzz3WO4aX8Xn5tW_3tVop-k__PTlSr-XUIaL8zuYpB3NUXxMHRW_N4Y-3wvtqLd-JtioJMSzsVA)
-
 The listing reads **Lotte Aluminium, dehumidifier, 20L**. The price checked on 20 December 2026 is ₩183,200 with Rocket Delivery.
 
 **Strengths:** the cheapest among 20L units (₩183,200) for starting large-capacity dehumidifying.
@@ -122,8 +120,6 @@ The listing reads **Lotte Aluminium, dehumidifier, 20L**. The price checked on 2
 **Limits:** check noise, power draw, inverter or not and tank size on the listing.
 
 **Best scenario:** a budget under ₩200,000 with 20L capacity.
-
-<p><a href="https://link.coupang.com/a/jDzaoIF6zJ" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Lotte Aluminium 20L on Coupang →</strong></a></p>
 
 ### 4. Carries home dehumidifier 20L Grade 1 CDHC-200AOLLOXH — ₩326,320
 
@@ -137,8 +133,6 @@ The listing reads **Carries, home dehumidifier, 20L, Grade 1, CDHC-200AOLLOXH**.
 
 ### 5. Han Kyung Hee 20L dehumidifier HE-D720W — ₩220,700
 
-![Han Kyung Hee 20L dehumidifier HE-D720W (Coupang Partners API official image)](https://ads-partners.coupang.com/image1/52XzVkCwzQUZbxfO5_QPoHXiQHeijCKapcjdVloNxlxda71x7ymdw3gL8j5Dph8a9jiCcK93WwB1DBuAmDppbLc-weF-MdX9hb_WOrt5gmlVvyG0r5V7CtgeJVC8Pcu0eDoNoPJu8xWWR_OYYhCNgqklTRSWYJ1gd3UJXQryHlBZrNnYV8jro0S2OfRoxNUC-Ne_k3b8QLUx0x_Kcau_0H5vQ5wCas7LwcKruXoJX8dLgppZJpLGRIxJjmbAhKjW0NWeUeunzzDrlLhfm2WCDinctCe14BqJEEqnnXOokNfRwJ2g1s0IA9XR8KeZ7yTAaw25aoBuG1SlPLV_lcS_hOjZJd704lyHRgHEab4UVuDo0zypr-U5iqxc6QLcOJV6yihCX-cr1wQpkTQ2DZdHMCoaVm9YtJ7HyO2_gsjT0Pvx94rVKQq3uIxoIiH-4pdQAlhZV-4jAZvMWiEtC5Ayylasi78_cv-ZE2JG6JEmQfDBwr2X3lWMhv2eAU0tXDwPiaSGDTJsPHxnkYIEYfnyiHkGgsTO5t70oD4Dh9U0BSID3rwmUw==)
-
 The listing reads **Han Kyung Hee, 20L dehumidifier, large capacity, HE-D720W**. The price checked on 20 December 2026 is ₩220,700 with Rocket Delivery.
 
 **Strengths:** a 20L unit with Rocket Delivery in the low ₩200,000s, a good balance of price and capacity.
@@ -146,8 +140,6 @@ The listing reads **Han Kyung Hee, 20L dehumidifier, large capacity, HE-D720W**.
 **Limits:** check noise, power draw, tank size and automatic humidity control on the listing.
 
 **Best scenario:** searching for a Korean-brand 20L unit in the ₩200,000s.
-
-<p><a href="https://link.coupang.com/a/jDzaoSNOX6" target="_blank" rel="sponsored nofollow noopener"><strong>See the current price of the Han Kyung Hee 20L on Coupang →</strong></a></p>
 
 ## Four portable and mini dehumidifiers on AliExpress (checked 20 December 2026)
 
