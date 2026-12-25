@@ -1,21 +1,21 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-24T13:31:00.436Z",
+  "generatedAt": "2026-12-25T02:15:51.002Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "3e539e57"
+    "gitHead": "d4fd94f6"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
     "v2NewSince": "2026-12-24T12:00:00Z"
   },
   "summary": {
-    "total": 119,
-    "v1_legacy": 34,
-    "v2_phase2": 67,
-    "v2_new": 0,
+    "total": 122,
+    "v1_legacy": 12,
+    "v2_phase2": 89,
+    "v2_new": 3,
     "noindex_hold": 18,
-    "indexable": 97
+    "indexable": 99
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -47,7 +47,7 @@
       "firstPublishedAt": "2026-07-04T06:43:31.577Z"
     },
     "2026-air-fryers-model-deep-dive": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_new",
       "phase2Bucket": null,
       "batch": null,
       "rewrittenAt": null,
@@ -55,17 +55,17 @@
       "contentProfile": "model-deep-dive",
       "topicId": "air-fryers",
       "topicCluster": "kitchen",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-25T02:10:11.875Z"
     },
     "2026-air-purifiers-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "buying-guide",
       "topicId": null,
       "topicCluster": null,
@@ -75,11 +75,11 @@
       "firstPublishedAt": "2026-06-30T13:06:30.000Z"
     },
     "2026-apartment-robot-vacuum-comparison": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "buying-guide",
       "topicId": "robot-vacuums",
       "topicCluster": "floor-care",
@@ -89,11 +89,11 @@
       "firstPublishedAt": "2026-09-08T01:45:57.258Z"
     },
     "2026-bedding-uv-mite-vacuum-cleaners-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "buying-guide",
       "topicId": "bedding-vacuums",
       "topicCluster": "home-cleaning",
@@ -103,11 +103,11 @@
       "firstPublishedAt": "2026-12-20T12:22:39.827Z"
     },
     "2026-bidets-bio-bidet-bb-2000-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "model-deep-dive",
       "topicId": "bidets",
       "topicCluster": "home-appliances",
@@ -117,11 +117,11 @@
       "firstPublishedAt": "2026-09-03T05:55:59.447Z"
     },
     "2026-bidets-checklist": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "checklist",
       "topicId": "bidets",
       "topicCluster": null,
@@ -439,11 +439,11 @@
       "firstPublishedAt": "2026-07-21T10:10:16.000Z"
     },
     "2026-cooling-mattress-pads-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "buying-guide",
       "topicId": "cooling-mattress-pads",
       "topicCluster": "home-comfort",
@@ -481,11 +481,11 @@
       "firstPublishedAt": "2026-07-20T08:28:51.349Z"
     },
     "2026-dehumidifiers-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "buying-guide",
       "topicId": "meta-dehumidifiers",
       "topicCluster": "air-quality",
@@ -495,11 +495,11 @@
       "firstPublishedAt": "2026-07-01T01:41:46.782Z"
     },
     "2026-dehumidifiers-midea-mad50c1-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "model-deep-dive",
       "topicId": "meta-dehumidifiers",
       "topicCluster": "home-appliances",
@@ -536,12 +536,26 @@
       "draft": true,
       "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
-    "2026-electric-blankets-model-deep-dive": {
-      "cohort": "v1_legacy",
-      "phase2Bucket": "B",
-      "batch": "batch-07",
+    "2026-duxtop-9600ls-induction-deep-dive": {
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
       "rewrittenAt": null,
       "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "induction-cooktops",
+      "topicCluster": "kitchen",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+    },
+    "2026-electric-blankets-model-deep-dive": {
+      "cohort": "v2_phase2",
+      "phase2Bucket": "B",
+      "batch": "batch-07",
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "model-deep-dive",
       "topicId": "electric-blankets",
       "topicCluster": "home-appliances",
@@ -551,11 +565,11 @@
       "firstPublishedAt": "2026-12-23T02:35:22.054Z"
     },
     "2026-electric-fans-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "buying-guide",
       "topicId": "meta-electric-fans",
       "topicCluster": "air-conditioning",
@@ -579,11 +593,11 @@
       "firstPublishedAt": "2026-12-21T01:51:11.423Z"
     },
     "2026-evaporative-coolers-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "buying-guide",
       "topicId": "evaporative-coolers",
       "topicCluster": "cooling",
@@ -761,11 +775,11 @@
       "firstPublishedAt": "2026-12-21T04:12:19.377Z"
     },
     "2026-heatwave-blackout-home-readiness-checklist": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "checklist",
       "topicId": "heatwave-blackout-readiness",
       "topicCluster": "emergency-power",
@@ -775,11 +789,11 @@
       "firstPublishedAt": "2026-07-22T04:40:08.419Z"
     },
     "2026-humidifiers-model-deep-dive": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "model-deep-dive",
       "topicId": "humidifiers",
       "topicCluster": "home-appliances",
@@ -1012,6 +1026,20 @@
       "draft": false,
       "firstPublishedAt": "2026-07-09T03:51:46.000Z"
     },
+    "2026-refrigerators-model-deep-dive": {
+      "cohort": "v1_legacy",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "refrigerators",
+      "topicCluster": "large-appliances",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
+    },
     "2026-rice-cookers-explainer": {
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -1026,12 +1054,26 @@
       "draft": false,
       "firstPublishedAt": "2026-07-05T02:44:08.822Z"
     },
-    "2026-robot-vacuums-ecovacs-deebot-x8-review": {
-      "cohort": "v1_legacy",
-      "phase2Bucket": "B",
-      "batch": "batch-07",
+    "2026-rice-cookers-model-deep-dive": {
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
       "rewrittenAt": null,
       "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "rice-cookers",
+      "topicCluster": "kitchen",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+    },
+    "2026-robot-vacuums-ecovacs-deebot-x8-review": {
+      "cohort": "v2_phase2",
+      "phase2Bucket": "B",
+      "batch": "batch-07",
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "model-deep-dive",
       "topicId": "robot-vacuums",
       "topicCluster": "floor-care",
@@ -1041,11 +1083,11 @@
       "firstPublishedAt": "2026-12-22T22:11:35.478Z"
     },
     "2026-robot-vacuums-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "scenario-guide",
       "topicId": "robot-vacuums",
       "topicCluster": null,
@@ -1055,11 +1097,11 @@
       "firstPublishedAt": "2026-07-02T01:23:30.000Z"
     },
     "2026-small-room-air-purifiers-head-to-head": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "head-to-head",
       "topicId": "air-purifiers",
       "topicCluster": "home-appliances",
@@ -1148,7 +1190,7 @@
       "topicId": "meta-solo-apartment-essentials-head-to-head-guide",
       "topicCluster": "household-solo",
       "indexable": false,
-      "noindex": false,
+      "noindex": true,
       "draft": false,
       "firstPublishedAt": "2026-12-24T00:56:15.312Z"
     },
@@ -1167,11 +1209,11 @@
       "firstPublishedAt": "2026-07-11T08:43:16.000Z"
     },
     "2026-space-heaters-ceramic-oil-ptc-buying-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "buying-guide",
       "topicId": "space-heaters",
       "topicCluster": "home-heating",
@@ -1181,11 +1223,11 @@
       "firstPublishedAt": "2026-12-22T02:52:51.869Z"
     },
     "2026-summer-ac-buying-checklist": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "checklist",
       "topicId": "meta-portable-ac",
       "topicCluster": "air-conditioning",
@@ -1399,10 +1441,10 @@
       "contentProfile": "model-deep-dive",
       "topicId": "webcams",
       "topicCluster": "peripherals",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-20T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-24T23:15:38.643Z"
     },
     "2026-webcams-remote-work-head-to-head": {
       "cohort": "v2_phase2",
@@ -1419,11 +1461,11 @@
       "firstPublishedAt": "2026-09-05T01:20:47.504Z"
     },
     "2026-window-ac-lg-lw1217ersm-review": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "model-deep-dive",
       "topicId": "meta-window-ac",
       "topicCluster": "air-conditioning",
@@ -1433,11 +1475,11 @@
       "firstPublishedAt": "2026-08-19T10:07:51.424Z"
     },
     "2026-window-ac-room-scenario-guide": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "scenario-guide",
       "topicId": "meta-window-ac",
       "topicCluster": "air-conditioning",
@@ -1545,11 +1587,11 @@
       "firstPublishedAt": "2026-08-26T00:00:00.000Z"
     },
     "electric-blanket-safety-timers-wash-care-2026": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-07",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:49:30.000Z",
+      "rewriteCommit": "f872589",
       "contentProfile": "explainer",
       "topicId": "electric-blankets",
       "topicCluster": "home-appliances",
@@ -1559,11 +1601,11 @@
       "firstPublishedAt": "2026-08-08T04:24:35.467Z"
     },
     "humidifier-types-explained-ultrasonic-evaporative-mold-prevention": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-06",
-      "rewrittenAt": null,
-      "rewriteCommit": null,
+      "rewrittenAt": "2026-12-24T13:37:32.000Z",
+      "rewriteCommit": "24f6586",
       "contentProfile": "explainer",
       "topicId": "humidifiers",
       "topicCluster": "home-appliances",
