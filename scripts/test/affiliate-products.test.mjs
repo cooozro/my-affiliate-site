@@ -2155,4 +2155,363 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.deepEqual(topicRequiredTerms("refrigerators", "en"), ["refrigerator", "fridge"]);
 }
 
+// ── 21. Per-link card audit: bare affiliate link fails closed (#780 gap ①) ──
+{
+  // A link that is not attached to a product card (no heading / affiliate
+  // image alt / bold product name above it) must be audited and blocked —
+  // even when the same H2 section already has a valid card heading.
+  const makeBareLinkRoot = ({ draft, sections }) => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-barelink-"));
+    const slug = "2026-air-fryers-model-deep-dive";
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const meta = [
+      "contentProfile: model-deep-dive",
+      "topicId: air-fryers",
+      "modelPickBrand: Ninja",
+      "modelPickName: Foodi Dual Zone DZ401",
+      "automationBuffer: true",
+      `draft: ${draft ? "true" : "false"}`,
+    ];
+    const en = [
+      "---",
+      "title: 'Ninja Foodi Dual Zone DZ401 deep dive'",
+      ...meta,
+      "---",
+      "",
+      "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.",
+      "",
+      sections,
+      "",
+      "## FAQ",
+      "",
+      "### Is it worth it?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const ko = [
+      "---",
+      "title: '닌자 푸디 듀얼존 DZ401 deep dive'",
+      ...meta,
+      "---",
+      "",
+      "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 수수료를 받을 수 있습니다.",
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 살 만한가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+    return { root, slug };
+  };
+  // EN only: pass env: {} so the link-free KO edition does not add a
+  // missing-link error; the model guard is what these cases exercise.
+  const gateOpts = (extra = {}) => ({ env: {}, ...extra });
+
+  const CARD_HEADING = "### 1. Ninja Foodi Dual Zone DZ401 Air Fryer — $199.99";
+  const CARD_IMAGE =
+    "![Ninja Foodi Dual Zone DZ401 Air Fryer — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p1.jpg)";
+  const CARD_LINK =
+    '<p><a href="https://s.click.aliexpress.com/e/_ok1" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>';
+  const BARE_LINK =
+    '<p>Bundle deal: <a href="https://s.click.aliexpress.com/e/_bare1" target="_blank" rel="sponsored nofollow noopener"><strong>See the bundle</strong></a></p>';
+  const WHERE = "## Where to buy: Ninja Foodi Dual Zone DZ401";
+
+  // (a) Valid card heading + link, plus a bare link mixed into the same H2 →
+  // the bare link fails closed (contract target = error).
+  {
+    const sections = [WHERE, "", CARD_HEADING, "", CARD_IMAGE, "", CARD_LINK, "", BARE_LINK].join("\n");
+    const { root, slug } = makeBareLinkRoot({ draft: true, sections });
+    const gate = auditAffiliateMonetization(root, slug, "publish", gateOpts());
+    assert.equal(gate.errors.length, 1, `exactly the bare link blocks: ${gate.errors.join(" | ")}`);
+    assert.match(
+      gate.errors[0],
+      /en\.md: model-deep-dive affiliate link in "Where to buy: Ninja Foodi Dual Zone DZ401" has no product card heading — fail-closed/,
+    );
+    assert.ok(!gate.errors.some((e) => /brand\/model mismatch/.test(e)), "the valid card itself still passes");
+
+    // (c) strictV2 forces the same fail-closed on a legacy (draft:false) file.
+    const { root: legacyRoot, slug: legacySlug } = makeBareLinkRoot({ draft: false, sections });
+    const legacyGate = auditAffiliateMonetization(legacyRoot, legacySlug, "publish", gateOpts({ strictV2: true }));
+    assert.equal(legacyGate.errors.length, 1);
+    assert.match(legacyGate.errors[0], /has no product card heading — fail-closed/);
+  }
+
+  // (b) Legacy published post (draft:false): advisory only, never an error.
+  {
+    const sections = [WHERE, "", CARD_HEADING, "", CARD_IMAGE, "", CARD_LINK, "", BARE_LINK].join("\n");
+    const { root, slug } = makeBareLinkRoot({ draft: false, sections });
+    const gate = auditAffiliateMonetization(root, slug, "publish", gateOpts());
+    assert.deepEqual(gate.errors, []);
+    assert.ok(
+      gate.advisories.some((a) =>
+        /en\.md: model-deep-dive affiliate link in "Where to buy: Ninja Foodi Dual Zone DZ401" has no product card heading — fail-closed \(legacy advisory — model brand\/model guard\)/.test(a),
+      ),
+      "legacy bare link stays advisory",
+    );
+  }
+
+  // (d) A section whose only affiliate link has no card at all → fail-closed.
+  {
+    const sections = [WHERE, "", BARE_LINK].join("\n");
+    const { root, slug } = makeBareLinkRoot({ draft: true, sections });
+    const gate = auditAffiliateMonetization(root, slug, "publish", gateOpts());
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /has no product card heading — fail-closed/);
+  }
+
+  // (e) A bare link placed directly after the card's own link (same card
+  // block, no new evidence) does not inherit the previous card name.
+  {
+    const sections = [WHERE, "", CARD_HEADING, "", CARD_IMAGE, "", CARD_LINK, BARE_LINK].join("\n");
+    const { root, slug } = makeBareLinkRoot({ draft: true, sections });
+    const gate = auditAffiliateMonetization(root, slug, "publish", gateOpts());
+    assert.equal(gate.errors.length, 1);
+    assert.match(gate.errors[0], /has no product card heading — fail-closed/);
+  }
+
+  // (f) Legacy `####` / bold card format: a prose `###` subheading above the
+  // card is not mistaken for the card name (advisory false positive removed).
+  {
+    const sections = [
+      "## What changed by December 2026",
+      "",
+      "### What the December 2026 prices look like on AliExpress",
+      "",
+      "Prices were read through the AliExpress Affiliate API in December 2026.",
+      "",
+      "#### Ninja Foodi Dual Zone DZ401 Air Fryer — $199.99",
+      "",
+      CARD_IMAGE,
+      "",
+      "**Ninja Foodi Dual Zone DZ401 Air Fryer, 8 Quart** — $199.99",
+      "",
+      CARD_LINK,
+    ].join("\n");
+    const { root, slug } = makeBareLinkRoot({ draft: true, sections });
+    const gate = auditAffiliateMonetization(root, slug, "publish", gateOpts());
+    assert.deepEqual(gate.errors, [], "the prose ### subheading is not treated as a mismatched card name");
+    assert.deepEqual(gate.advisories, []);
+  }
+
+  // (g) Legacy bold-only card format (image alt + bold product name, no
+  // heading) is still a card and passes when it names the target model.
+  {
+    const sections = [
+      "## December prices on AliExpress",
+      "",
+      CARD_IMAGE,
+      "",
+      "**Ninja Foodi Dual Zone DZ401 Air Fryer, 8 Quart** — $199.99",
+      "",
+      CARD_LINK,
+    ].join("\n");
+    const { root, slug } = makeBareLinkRoot({ draft: true, sections });
+    const gate = auditAffiliateMonetization(root, slug, "publish", gateOpts());
+    assert.deepEqual(gate.errors, []);
+    assert.deepEqual(gate.advisories, []);
+  }
+}
+
+// ── 22. Single-number model token: brand + full model tokens (#780 gap ②) ──
+{
+  const fitbitMeta = {
+    contentProfile: "model-deep-dive",
+    modelPickBrand: "Fitbit",
+    modelPickName: "Charge 6",
+    topicId: "fitness-trackers",
+  };
+  const fitbitEn = buildModelDeepDiveIdentity(fitbitMeta, "en");
+  const fitbitKo = buildModelDeepDiveIdentity(fitbitMeta, "ko");
+  assert.equal(fitbitEn.requireFullModelTokens, true, "single-digit model must require every model word");
+  assert.deepEqual(fitbitEn.modelTokenGroups, [["charge", "차지"], ["6"]]);
+  assert.deepEqual(fitbitEn.codeTokens, ["6"]);
+  assert.equal(productMatchesModelIdentity("Fitbit Charge 6 Fitness Tracker", fitbitEn), true);
+  assert.equal(productMatchesModelIdentity("Fitbit Charge 6", fitbitEn), true);
+  assert.equal(productMatchesModelIdentity("Fitbit Charge 5 Fitness Tracker", fitbitEn), false, "same brand, other model (Charge 5) must be blocked");
+  assert.equal(productMatchesModelIdentity("Fitbit Inspire 3 Fitness Tracker", fitbitEn), false, "same brand, other model (Inspire 3) must be blocked");
+  assert.equal(
+    productMatchesModelIdentity("Fitbit Versa 4 with 6-month Premium", fitbitEn),
+    false,
+    "a stray digit 6 must not pass without the Charge model word",
+  );
+  assert.equal(productMatchesModelIdentity("핏빗 차지6 피트니스 트래커 스마트워치", fitbitKo), true, "KO alias 차지 + 6 passes");
+  assert.equal(productMatchesModelIdentity("핏빗 차지 5 스마트워치", fitbitKo), false);
+  assert.equal(productMatchesModelIdentity("핏빗 인스파이어 3", fitbitKo), false);
+
+  const strictFitbitOpts = (identity) => ({
+    modelMode: true,
+    requireBrandMatch: true,
+    brandTokens: identity.brandTokens,
+    modelTokens: identity.modelTokens,
+    modelTokenGroups: identity.modelTokenGroups,
+    requireFullModelTokens: identity.requireFullModelTokens,
+    codeTokens: identity.codeTokens,
+    categoryTerms: identity.categoryTerms,
+    blockedTerms: topicBlockedTerms("fitness-trackers"),
+    requiredTerms: topicRequiredTerms("fitness-trackers", "en"),
+  });
+  const FITBIT_PRODUCTS = [
+    { name: "Fitbit Charge 6 Fitness Tracker with Heart Rate" },
+    { name: "Fitbit Charge 5 Fitness Tracker" },
+    { name: "Fitbit Inspire 3 Fitness Tracker" },
+    { name: "Fitbit Versa 4 Smartwatch with 6-month Premium" },
+    { name: "Apple Watch Series 10" },
+  ];
+  const fitbitPicked = selectRelevantProducts(
+    FITBIT_PRODUCTS,
+    "Fitbit Charge 6",
+    strictFitbitOpts(fitbitEn),
+  );
+  assert.deepEqual(
+    fitbitPicked.map((p) => p.name),
+    [FITBIT_PRODUCTS[0].name],
+    "only Fitbit Charge 6 passes; Charge 5 / Inspire 3 / Versa 4 are blocked",
+  );
+
+  // Regression: a single-number model whose model words are all category words
+  // (PlayStation 5 Pro → modelTokenGroups []) keeps its brand + digit guard.
+  const ps5En = buildModelDeepDiveIdentity(
+    { contentProfile: "model-deep-dive", modelPickBrand: "Sony", modelPickName: "PlayStation 5 Pro", topicId: "gaming-consoles" },
+    "en",
+  );
+  assert.equal(ps5En.requireFullModelTokens, false);
+  assert.equal(productMatchesModelIdentity("Sony PlayStation 5 Pro Console", ps5En), true);
+  assert.equal(productMatchesModelIdentity("Sony PlayStation 4 Console", ps5En), false);
+
+  // E2E: Fitbit Charge 6 draft — Charge 5 / Inspire 3 candidates are rejected
+  // before injection; a linked Charge 5 card in the body fails the audit.
+  {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-fitbit-digit-"));
+    const slug = "2026-fitness-trackers-model-deep-dive";
+    const dir = path.join(root, "content", "posts", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    const fm = [
+      "---",
+      "title: 'Fitbit Charge 6: Heart-Rate Zones and Sleep Stages'",
+      "description: 'Fitbit Charge 6 specs checked December 2026.'",
+      "contentProfile: model-deep-dive",
+      "topicId: fitness-trackers",
+      "modelPickBrand: Fitbit",
+      "modelPickName: Charge 6",
+      "modelPickId: fitbit-charge-6",
+      "draft: true",
+      "automationBuffer: true",
+      "---",
+      "",
+    ].join("\n");
+    const enBody = [
+      "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.",
+      "",
+      "## Why the Charge 6 matters",
+      "",
+      "Body text.",
+      "",
+      "## FAQ",
+      "",
+      "### Is it worth it?",
+      "",
+      "Yes.",
+      "",
+    ].join("\n");
+    const koBody = [
+      "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 수수료를 받을 수 있습니다.",
+      "",
+      "## 차지 6이 중요한 이유",
+      "",
+      "본문.",
+      "",
+      "## 자주 묻는 질문",
+      "",
+      "### 살 만한가요?",
+      "",
+      "네.",
+      "",
+    ].join("\n");
+    fs.writeFileSync(path.join(dir, "en.md"), fm + enBody, "utf8");
+    fs.writeFileSync(path.join(dir, "ko.md"), fm + koBody, "utf8");
+    const coupangRow = (id, name, price) => ({
+      productId: id,
+      productName: name,
+      productPrice: price,
+      productUrl: `https://link.coupang.com/re/AFFSDP?lptag=AF0000000&pageKey=${id}`,
+      productImage: `https://ads-partners.coupang.com/image1/p-${id}.jpg`,
+    });
+    const aliRow = (id, title) => ({
+      product_id: id,
+      product_title: title,
+      promotion_link: `https://s.click.aliexpress.com/e/_p-${id}`,
+      product_main_image_url: `https://ae-pic-a1.aliexpress-media.com/kf/p-${id}.jpg`,
+      target_sale_price: "159.99",
+      target_sale_price_currency: "USD",
+    });
+    const KO_PRODUCTS = [
+      coupangRow("1", "핏빗 차지5 피트니스 트래커 스마트워치", 189000),
+      coupangRow("2", "핏빗 인스파이어 3 피트니스 트래커", 149000),
+      coupangRow("3", "핏빗 차지6 피트니스 트래커 스마트워치", 208300),
+    ];
+    const EN_PRODUCTS = [
+      aliRow("1", "Fitbit Charge 5 Fitness Tracker"),
+      aliRow("2", "Fitbit Inspire 3 Fitness Tracker"),
+      aliRow("3", "Fitbit Charge 6 Fitness Tracker"),
+    ];
+    const fetchImpl = async (url) => {
+      const u = String(url);
+      if (u.includes("api-gateway.coupang.com")) {
+        return jsonResponse({ rCode: "0", data: { productData: KO_PRODUCTS } });
+      }
+      if (u.includes("api-sg.aliexpress.com")) {
+        return jsonResponse({ resp_result: { resp_code: 200, result: { products: EN_PRODUCTS } } });
+      }
+      return new Response("not found", { status: 404 });
+    };
+    const out = await enrichPostWithAffiliateProducts(slug, {
+      rootDir: root,
+      env: ENV,
+      fetchImpl,
+      now: new Date("2026-12-25T04:00:00Z"),
+    });
+    assert.equal(out.locales.ko.status, "enriched");
+    assert.equal(out.locales.en.status, "enriched");
+    assert.deepEqual(out.locales.ko.productIds, ["coupang:3"], "Charge 5 / Inspire 3 KO listings are blocked");
+    assert.deepEqual(out.locales.en.productIds, ["aliexpress:3"], "Charge 5 / Inspire 3 EN listings are blocked");
+    const ko = fs.readFileSync(path.join(dir, "ko.md"), "utf8");
+    const en = fs.readFileSync(path.join(dir, "en.md"), "utf8");
+    assert.equal(countAffiliateLinks(ko), 1);
+    assert.equal(countAffiliateLinks(en), 1);
+    assert.ok(ko.includes("핏빗 차지6") && !ko.includes("차지5") && !ko.includes("인스파이어"));
+    assert.ok(en.includes("Fitbit Charge 6") && !en.includes("Charge 5") && !en.includes("Inspire 3"));
+    const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.deepEqual(publishGate.errors, [], `injected Charge 6 cards pass the brand/model guard: ${publishGate.errors.join(" | ")}`);
+
+    // Precondition: a linked card for another Fitbit model in the same body is
+    // caught by the audit (the old single-digit code match let "6" pass alone).
+    const badEn = en.replace(
+      "## FAQ",
+      [
+        "## Where to buy: Fitbit Charge 6",
+        "",
+        "### 1. Fitbit Charge 5 Fitness Tracker — $149.99",
+        "",
+        "![Fitbit Charge 5 Fitness Tracker — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/p-bad.jpg)",
+        "",
+        '<p><a href="https://s.click.aliexpress.com/e/_bad" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+        "",
+        "## FAQ",
+      ].join("\n"),
+    );
+    fs.writeFileSync(path.join(dir, "en.md"), badEn, "utf8");
+    const badGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
+    assert.ok(
+      badGate.errors.some((e) => /en\.md: model-deep-dive brand\/model mismatch \(target Fitbit Charge 6\) — "Fitbit Charge 5 Fitness Tracker"/.test(e)),
+      `a linked Charge 5 card must fail: ${badGate.errors.join(" | ")}`,
+    );
+  }
+}
+
 console.log("affiliate-products.test.mjs: all tests passed");
