@@ -219,12 +219,6 @@ QD-OLED는 OLED 발광층에 양자점 색층을 둡니다. HDR에서 폭죽·�
 
 <p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9376633485&itemId=27834199654&vendorItemId=94793733054&traceid=V0-153-ced0ca3308b75d1d&requestid=20261224181120201147296532&token=31850C%7CMIXED&pt=0&slot=6" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
-### 2. QN55S95FAFXZA OLED S95F 77인치 QD-OLED 4K 스마트 TV, 퀀텀닷 HDR 프로, 눈부심 없는 화면, 165Hz 주사율, 돌비 애트모스, 알렉사 내장 UA — 6,416,800원
-
-![QN55S95FAFXZA OLED S95F 77인치 QD-OLED 4K 스마트 TV, 퀀텀닷 HDR 프로, 눈부심 없는 화면, 165Hz 주사율, 돌비 애트모스, 알렉사 내장 UA (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/J2QOwcNMy2EDO1GdJ9BVenEtO2lDn_c__dCqUTlwF5LujC0Q-KjpFH-5pQFO2X3OOblZTcHN43eQXXUGUMaAKq39PJE0YLLsVNEE6hqaI5YE6DjARvk5pFuZheiBFo-NQi9VSzohjTIZuyMKXeGxkvymR_2VtkoMbWy74WdVXjAzKNFzGHIK3olCOPTEwFeOjHNby9A8draX_BOPFOgG1WU3WMfrqXjPBvet6ums8o4EQft3k6Jtl0f5V98S8C9LaGDXdG2V4ZfA5yvOakxvMINTEOnzcArIuCpqRUuQ8KViZeDrgKJ72Z9lkhZ2-c--P694HflJtirtgfPtLYvCkqI6VN4FD4xMQ3PgRyh_ASjrPlKLew1rJqJDVwpUsb1jZ_ZrcEHYS7qwO7N_jvDzUL1SWmYt-UKhO1iHnfaHYIS2vmG_mfNdsCY6STvqSPZbojIiauYVusUZVWiUvSd1QooW9cAyfh5HqcQnjxk0YA45rrnEtfIDWnezdJiwoTNERG-_tqDLdnlWpK4qcJR3CgE5u6PLQHNsAuDdUONdDF8Lag==)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=8864171869&itemId=25851766515&vendorItemId=93480766715&traceid=V0-153-ee5fb9bab434adf0&requestid=20261224181120201147296532&token=31850C%7CMIXED&pt=0&slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
 ## 자주 묻는 질문
 
 ### 삼성 S95F QD-OLED는 진짜 OLED인가요?

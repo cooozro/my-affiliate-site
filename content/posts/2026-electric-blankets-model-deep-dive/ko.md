@@ -44,7 +44,7 @@ pressKitGallery: >-
   https://www.google.com/search?q=Sunbeam%20Microplush%20Heated%20Blanket%20press%20kit
 publishedAt: '2026-12-23T02:35:22.054Z'
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 23일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 ## 선빔 마이크로플러시 전기담요: 담요형 잠자리 난방의 기준 모델
 
@@ -186,22 +186,6 @@ publishedAt: '2026-12-23T02:35:22.054Z'
 | 적합 | 선물형 담요 레이어 | 고정된 균일 난방 |
 
 전체 벤치마크는 아닙니다. 인증·타이머 용어는 [전기장판 안전·타이머·세탁 설명 가이드](/ko/blog/electric-blanket-safety-timers-wash-care-2026), 비전기 겨울 매트는 [겨울 난방 매트 구매 가이드](/ko/blog/2026-winter-heating-mats-guide)를 참고하세요.
-
-## 쿠팡에서 조회한 전기담요 2종 (2026년 12월 23일)
-
-아래 목록은 2026년 12월 23일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
-
-### 1. EXTEDRG 전기담요 플란넬 온열 담요 워셔블 대형 소파 무릎담요 덮는 전기이불, 152×127cm, 아이보리 — 155,800원
-
-![EXTEDRG 전기담요 플란넬 온열 담요 워셔블 대형 소파 무릎담요 덮는 전기이불, 152×127cm, 아이보리 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/mrFK78AT2MU-b2ctmqPShOyKImCAMDi7Yg6kyPvjahDwSSc7HFiqa39AM2k_-snPQtkMJVIXHcPndCrMablH7ApIO3Ua0fsslDiTNyfyzvXlGjb6DR0QtJ51XjNGr3gDsDmuOtcZkqkhZ8FJV1OLM23qXgyegVJ1ox-OUKjO-1YFC7tgI1t61KBDYpV9vqtbbWTUhhi7y-Bhc1dlCaEPZbMPefLP-j5riTh8e_jAwRJdVrFp0YvIzu4kH74EV7wpVwZ42Mc35H4A-jRGSNKquSMJ3V8dE-25vmDKbSHml_33fR9kFntt1reHV8PnnbkKNDolqSfV8h63P7dCw3MTM8srv6yiNuKzDd56KbUDyFZbkHiROVbBPY3Y3GQ5NQxnwbtcQ6PQmDLag08NXBcVnGHXit9D4HNZUn3jP-3Dg27cE8cc8v2ofQpMVjU_nEyQURqB9yYVLDxseRbg4GPAG0mOa0BoTYJMMVMX-YR-16byiajsy0ZbmLuDRzr3c7wdUZ7iNqKPZKfMGGFPiM6wMOulcGnz61U=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9794330179&itemId=29325635158&vendorItemId=96239989789&traceid=V0-153-736be9dc3ddb586a&clickBeacon=fdfbb7f0-fe7f-11f1-a44d-231059b725d4%7E3&requestid=20261223122150022132344815&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 2. Voltmate 전기요 와이드 립 플란넬 물세탁 전기매트 워셔블 전기담요 극세사 원단, 베이지, 130*180cm — 69,800원
-
-![Voltmate 전기요 와이드 립 플란넬 물세탁 전기매트 워셔블 전기담요 극세사 원단, 베이지, 130*180cm (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/Bkc3J2wuTGY6XZ3YBvVP27O1KnM4ePd5rSbTN07SEXFedUvz6h9tubFZHXopY0wq_Vcw4J-mYzhx2UPqswBEeNud-357ZEKhSvewlra5mh2kWXyD2nv36Dl138Wk-3K6XCtF7IpPulAflO3tRCkgKMIdDOzUpyCGSFGvCCa0vQHIcBkNjpC010HQsa2Df6N8bCjbWocRNy9c_bs7_va7qA6V6WjRWrSUN4gS091K9sW2kyPELlIiGIhAREyGOdOlbRCBHiFW2cy0xdU5YGTm1ts8EdldQ21KYx20HUcZR3_G7m35ZVoj4uyFHK7041lO4ZnVYL4cCfkz5rcxfGCHz9NtXHDRuRQZETL6sZG6xtxe7FZfWm5hYosW_NW_R-L9Hpt_ELsTlPDNNKDEV93q_wbq2q8DoZaYD3ArfTTI5Jh-TJqpT1MWwifHe44GIXGWbMAFLrS5aFE1Ft7n3pqv8WEo4QYrhdzJebTOEhJg4pioyy_mm_bS8UUfh_tk_IQGhW9wgnDDQ4UsWixFxgXB6il9YzZoTmQ=)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9012021202&itemId=27079142766&vendorItemId=96185619196&traceid=V0-153-c9e7a62e92e117a3&clickBeacon=fdfbb7f0-fe7f-11f1-b1de-fd9e21081c27%7E3&requestid=20261223122150022132344815&token=31850C%7CMIXED&pt=1&slot=3" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
