@@ -1,38 +1,38 @@
 {
   "slug": "2026-clothes-dryers-model-deep-dive",
-  "hash": "294cb0f9dfbb7af02d399df145dcf852325b6dac39c978fe21d551b4010394bf",
+  "hash": "43f6b8674418dd2febab650b15436c20dca27f2b457b6e2809458d243e5ab04c",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article provides a detailed, data-backed comparison of the LG RH10VN2WN dryer, including energy efficiency, installation requirements, and TCO analysis. It is well-structured, original, and maintains parity across both languages.",
+  "summary": "The article pair is substantive, technically consistent across both English and Korean editions, properly cites KEMCO efficiency figures, price tracking, and includes explicit affiliate disclosures at the top of both pages. No AdSense or quality policy issues found.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is substantive, technical, and avoids spammy or deceptive tactics."
+      "note": "Original product deep-dive with clear specification tables, realistic scenario analysis, and price tracking without deceptive or spammy practices."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides specific model-based analysis, KEMCO data, and practical buying advice rather than generic filler."
+      "note": "Provides concrete model numbers (RH10WTA), KEMCO energy filings (1,170.7 Wh/cycle), exact price comparisons, and practical stacking/maintenance advice."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosure present in both English and Korean versions."
+      "note": "Clear and prominent affiliate disclosure present at the very beginning of both the English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are grounded in specific efficiency filings and realistic usage scenarios."
+      "note": "Specs, KEMCO registrations, and pricing dates match consistently across the text and comparison tables in both locales."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete and mirror each other perfectly."
+      "note": "Both English and Korean editions are complete, structurally identical, and free of leftover placeholders or draft notes."
     }
   },
   "issues": [],
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T05:36:20.380Z"
+  "reviewedAt": "2026-12-25T14:50:36.370Z"
 }

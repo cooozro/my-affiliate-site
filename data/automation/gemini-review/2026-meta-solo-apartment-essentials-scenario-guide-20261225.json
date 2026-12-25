@@ -1,0 +1,38 @@
+{
+  "slug": "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+  "hash": "5b67cbe10941196cb7ccec05acd32b4957745f95afac636c264a2b92a3e178e3",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and KO editions provide substantive, well-structured scenario buying advice for solo apartments with complete locale parity, clear top disclosures, verified technical specs, and no AdSense policy risks.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 98,
+      "note": "Original, helpful scenario guide with realistic technical caveats and zero policy risk."
+    },
+    "originality": {
+      "ok": true,
+      "score": 96,
+      "note": "Includes concrete specs, dimensional footprint checks, circuit load calculations, and year-one filter math."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 98,
+      "note": "Clear affiliate disclosures present at the top of both EN and KO versions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 97,
+      "note": "Accurate physical limits (e.g. sensible heat removal vs evaporation), verified product specs, and sound electrical math."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 98,
+      "note": "Both locales feature full content symmetry across all sections, tables, and internal links."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.6-flash",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-25T14:51:07.338Z"
+}

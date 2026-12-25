@@ -1,8 +1,10 @@
 ---
-title: '삼성 비스포크 AI 905L 4도어 RM70F90R2ZD: 539+366L, 월 52.67kWh·연 101,000원과 912×1,830×922mm 조건'
+title: >-
+  삼성 비스포크 AI 905L 4도어 RM70F90R2ZD: 539+366L, 월 52.67kWh·연 101,000원과
+  912×1,830×922mm 조건
 description: >-
-  삼성 비스포크 AI 905L 4도어 RM70F90R2ZD—한국에너지공단 2등급, 월 52.67kWh·연 101,000원, 912×1,830×922mm·130kg,
-  12월 25일 쿠팡 1,799,000원.
+  삼성 비스포크 AI 905L 4도어 RM70F90R2ZD—한국에너지공단 2등급, 월 52.67kWh·연 101,000원,
+  912×1,830×922mm·130kg, 12월 25일 쿠팡 1,799,000원.
 date: '2026-12-24'
 createdAt: '2026-12-24T15:00:00.000Z'
 tags:
@@ -20,13 +22,14 @@ liveData: false
 modelPickId: samsung-rm70f90r2zd
 modelPickBrand: Samsung
 modelPickName: Bespoke AI 냉장고 4도어 905L RM70F90R2ZD
-pressKitGallery: 'https://www.samsung.com/sec/refrigerators/french-door-rm70f90r2zd-d2c/RM70F90R2ZD/'
+pressKitGallery: >-
+  https://www.samsung.com/sec/refrigerators/french-door-rm70f90r2zd-d2c/RM70F90R2ZD/
 imageSearchKeywords:
   - modern refrigerator kitchen
   - Samsung Bespoke 4-Door refrigerator
   - French door refrigerator kitchen
 automationBuffer: true
-updatedAt: '2026-12-25T10:30:00.000Z'
+updatedAt: '2026-12-25T14:50:23.148Z'
 coverImage: >-
   /images/posts/2026-refrigerators-model-deep-dive/modern-refrigerator-kitchen-samsung-bespoke-4-door-cover.jpg
 coverImageAlt: 모던 주방 4도어 냉장고 연출 이미지(삼성 RM70F90R2ZD 실물 아님)
@@ -87,7 +90,7 @@ coverImageSourceUrl: >-
 
 삼성 스펙표는 소비 전력을 57.9kWh/월로 적고, 한국에너지공단 등록은 52.67kWh/월이다. 삼성은 제품 페이지에서 "제품에 부착된 에너지 소비효율 등급 라벨 표기치 기준으로 한국에너지공단 규격 인증 시 실측된 소비 전력량과 다를 수 있다"고 안내합니다. 두 수치 모두 2등급이라는 점은 같습니다. 전기요금을 다른 모델과 같은 잣대로 비교하려면 공단 등록의 연간에너지비용 **101,000원**(월 52.67kWh×12=632kWh, kWh당 160원 환산)을 기준으로 잡는 편이 낫습니다.
 
-삼성 페이지 특장점에 따르면 **AI 절약 모드**는 1단계 최대 12~15%, 2단계 최대 20~25% 절약을 안내합니다(사용 환경·모델별 차이, SmartThings Energy의 '월간 목표 사용량 설정'에서 선택, 누진 단계 모드는 스마트 미터기 별도 구매가 필요할 수 있음). AI 인버터 컴프레서는 **10년 무상수리 보증** 대상이지만 제품 교환·구입가 환급에는 적용되지 않습니다.
+삼성 페이지 특장점에 따르면 **AI 절약 모드**는 1단계 최대 12–15%, 2단계 최대 20–25% 절약을 안내합니다(사용 환경·모델별 차이, SmartThings Energy의 '월간 목표 사용량 설정'에서 선택, 누진 단계 모드는 스마트 미터기 별도 구매가 필요할 수 있음). AI 인버터 컴프레서는 **10년 무상수리 보증** 대상이지만 제품 교환·구입가 환급에는 적용되지 않습니다.
 
 ## 도어 스윙·설치 치수·용량·에너지 라벨: 한국 주방에서 읽는 법
 
@@ -179,7 +182,7 @@ coverImageSourceUrl: >-
 | 삼성 스펙표 57.9kWh/월 기준 | 57.9kWh × 12 = 695kWh × 160원 | 약 **111,200원** |
 | 3년 누적(공단 라벨 기준) | 101,000원 × 3 | 약 **303,000원** |
 
-라벨 값은 표준 시험 조건이라 실제 청구액은 문 여는 횟수, 실내 온도, 적재 상태, 누진 구간에 따라 달라집니다. 겨울 명절에 문을 길게 열거나 반찬을 자주 꺼내면 위 값에 10–20%를 더해 잡으세요. **AI 절약 모드**는 1단계 최대 12~15%, 2단계 최대 20~25% 절약을 삼성이 안내하지만(조건부), [인덕션 조리대](/ko/blog/2026-induction-cooktops-buying-guide)를 쓰며 문을 길게 열면 효과가 줄어듭니다.
+라벨 값은 표준 시험 조건이라 실제 청구액은 문 여는 횟수, 실내 온도, 적재 상태, 누진 구간에 따라 달라집니다. 겨울 명절에 문을 길게 열거나 반찬을 자주 꺼내면 위 값에 10–20%를 더해 잡으세요. **AI 절약 모드**는 1단계 최대 12–15%, 2단계 최대 20–25% 절약을 삼성이 안내하지만(조건부), [인덕션 조리대](/ko/blog/2026-induction-cooktops-buying-guide)를 쓰며 문을 길게 열면 효과가 줄어듭니다.
 
 ## 구매 정보: 삼성 Bespoke AI 905L 4도어 RM70F90R2ZD
 

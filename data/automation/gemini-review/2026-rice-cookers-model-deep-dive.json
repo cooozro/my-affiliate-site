@@ -1,38 +1,38 @@
 {
   "slug": "2026-rice-cookers-model-deep-dive",
-  "hash": "1989cb1c9d9848ed0371e10950a336f732f083534ae6d6ae2d65be20125fcc0d",
+  "hash": "e5fa84bce6b9ff11228169f29929ff52a95a5b3e79e54f3b1052e6f7cb5fac0c",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "Both EN and KO editions provide thorough, original specs and practical buying advice for the Zojirushi NP-HCC10 rice cooker, maintain high locale parity, and include clear affiliate disclosures.",
+  "summary": "Both EN and KO editions are comprehensive, highly detailed, well-researched model deep-dives with correct affiliate disclosures, identical structure, concrete data, and full locale parity.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is original, substantive, and free of prohibited, deceptive, or doorway-style tactics."
+      "note": "Informative, substantive hardware review with clear specifications and no prohibited content or misleading claims."
     },
     "originality": {
       "ok": true,
-      "score": 95,
-      "note": "Includes concrete wattage, prices, dimensions, competitor comparisons (Tiger JKT-S10U), and practical scenarios."
+      "score": 100,
+      "note": "Extremely detailed breakdown with specific dimensions, energy ratings, menu lists, comparisons, and scenario guides."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosures are present right at the top in both English and Korean editions."
+      "note": "Prominent, honest affiliate disclosure is correctly placed at the top of both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Claims are appropriately qualified as published specs, manufacturer statements, or illustrative cost estimates."
+      "score": 100,
+      "note": "Claims are strictly cited from official maker pages, KEMCO registration, and public trackers without unverified exaggeration."
     },
     "localeParity": {
       "ok": true,
-      "score": 98,
-      "note": "Both editions match closely in structure, depth, and review date, with only natural localized affiliate block adaptations."
+      "score": 100,
+      "note": "Complete parity in structure, data, tables, and disclosures between EN and KO editions."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T05:00:03.934Z"
+  "reviewedAt": "2026-12-25T14:50:32.339Z"
 }

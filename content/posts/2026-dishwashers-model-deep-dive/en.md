@@ -1,7 +1,7 @@
 ---
 title: >-
-  LG Dios Objet Collection DUE1BGLE: 12-Place Built-In, 607.2 Wh per Cycle,
-  and the 150 mm Plinth Condition
+  LG Dios Objet Collection DUE1BGLE: 12-Place Built-In, 607.2 Wh per Cycle, and
+  the 150 mm Plinth Condition
 description: >-
   LG Dios DUE1BGLE 12-place built-in: KEMCO Grade 1, 607.2 Wh/cycle, 221.6 kWh
   and ₩35,000/yr, 598×815×567 mm, 39 kg, auto door-open dry, ₩738,820 Coupang.
@@ -34,14 +34,15 @@ automationBuffer: true
 coverImage: >-
   /images/posts/2026-dishwashers-model-deep-dive/compact-built-in-dishwasher-kitchen-bosch-dishwasher-built-cover.jpg
 coverImageAlt: >-
-  Built-in dishwasher kitchen counter staged photo (not the actual LG Dios Objet Collection DUE1BGLE)
+  Built-in dishwasher kitchen counter staged photo (not the actual LG Dios Objet
+  Collection DUE1BGLE)
 coverImageAltKo: 주방 조리대의 빌트인 식기세척기 연출 이미지(LG 디오스 오브제컬렉션 DUE1BGLE 실물 사진 아님)
 coverImageCredit: Photo by Wendelin Jacober / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 1447956
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1447956/pexels-photo-1447956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T09:50:00.000Z'
+updatedAt: '2026-12-25T14:50:22.848Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below were retrieved from the Coupang Partners affiliate API on 20 and 25 December 2026 (the same listing); prices are updated to public tracking on 25 December 2026 and change often. Product selection follows published specs and listed prices — not commission rates.
 
@@ -171,7 +172,7 @@ A winter kitchen is dry from heating and humid from cooking at the same time. Be
 
 *KEMCO register entries: DUE1BGLE application 292250025, DUE4BGL1E 292260015, CDW-BS1410UWE 292250075. Prices from public price tracking (25 December 2026). The Cuckoo steam and rack entries come from its sales listing title; confirm the detail page before buying.*
 
-If the opening has a **150 mm plinth and ~598 mm width**, the DUE1BGLE is the baseline; for **100°C TrueSteam** in the same 12-place built-in class, step up to the DUE4BGL1E. If you want **14-place capacity without built-in work**, look at the Cuckoo Steam Shot freestanding 14-place class.
+If the opening has a **150 mm plinth and about 598 mm width**, the DUE1BGLE is the baseline; for **100°C TrueSteam** in the same 12-place built-in class, step up to the DUE4BGL1E. If you want **14-place capacity without built-in work**, look at the Cuckoo Steam Shot freestanding 14-place class.
 
 1. **Ordering without checking the plinth** — LG Dios splits into 150 mm (DU\*), 100 mm (DE\*) and freestanding-capable (DF\*).
 2. **Reading “12-place” as 12 plates** — check the 300 mm lower and 270 mm upper height limits first.
@@ -232,7 +233,7 @@ LG Korea advises that a balcony is not a standard install, citing **freeze damag
 
 ## Buy today, look at the steam model, or walk away
 
-**Buy today** if your base cabinet has a confirmed **150 mm plinth and ~598 mm width** and Grade 1 efficiency, auto door-open drying, a water softener and ThinQ are enough. The Coupang price on 25 December 2026 was **₩738,820**; the 20 December affiliate API listing was **₩722,200**. Public tracking shows the lowest recorded price in the last 50 days at **₩681,940** (12 November) and an average of **₩751,259** — if you are not in a hurry, watch the price for a few days.
+**Buy today** if your base cabinet has a confirmed **150 mm plinth and about 598 mm width** and Grade 1 efficiency, auto door-open drying, a water softener and ThinQ are enough. The Coupang price on 25 December 2026 was **₩738,820**; the 20 December affiliate API listing was **₩722,200**. Public tracking shows the lowest recorded price in the last 50 days at **₩681,940** (12 November) and an average of **₩751,259** — if you are not in a hurry, watch the price for a few days.
 
 **Look at the model above** for 100°C TrueSteam, a 3-level adjustable rack and 549.3 Wh: the **DUE4BGL1E** (March 2026). It has the same 598×815×567 mm body, so the opening condition is identical.
 

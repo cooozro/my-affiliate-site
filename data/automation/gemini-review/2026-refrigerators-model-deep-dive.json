@@ -1,38 +1,38 @@
 {
   "slug": "2026-refrigerators-model-deep-dive",
-  "hash": "5649eb11efd6ff72d296fe1c4c72cd4e2edf04b14dee45f131e9bf3b5cc87c47",
+  "hash": "44e31ca69539cda2e3014e49e825d2b760bba2905a4c15c550fbcf876821fd51",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The English and Korean editions provide substantive, well-structured deep dives into the Samsung RF29BB8600 / RF90F29 refrigerator, complete with specific specs, energy calculations, scenarios, and clear affiliate disclosures in both languages.",
+  "summary": "Both EN and KO editions are fully fleshed out, substantive, accurate, and include clear affiliate disclosures. Model specs, energy ratings, prices, and dimensions match across languages without low-value filler.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited content, deceptive tactics, or low-value boilerplate. Clear, original product analysis."
+      "note": "No prohibited content, deceptive practices, or low-quality templated boilerplate. Substantive appliance model review."
     },
     "originality": {
       "ok": true,
-      "score": 95,
-      "note": "Includes concrete dimensions, litre conversions, capacity guidance by household size, energy math formulas, and model comparisons."
+      "score": 100,
+      "note": "High E-E-A-T value with precise dimensions, weight, KEMCO energy figures, pricing data, and comparative model analysis."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Both EN and KO editions feature prominent, transparent affiliate disclosures right at the top."
+      "note": "Clear and prominent affiliate disclosure included at the very beginning of both the English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Transparently notes that capacities vary by national standards and that figures are based on published specs, not hands-on lab tests."
+      "score": 100,
+      "note": "Claims match official manufacturer specifications, KEMCO efficiency registers, and public price tracker data cited."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Full parity between English and Korean editions; both contain complete content, comparative tables, FAQs, and buying advice without draft artifacts."
+      "note": "Full parity between English and Korean editions with corresponding formatting, tables, and thorough content."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T02:10:09.285Z"
+  "reviewedAt": "2026-12-25T14:50:30.412Z"
 }

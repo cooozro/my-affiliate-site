@@ -1,38 +1,38 @@
 {
   "slug": "2026-action-cameras-model-deep-dive",
-  "hash": "1c1d4c54f5ea63f78cae246d4ca8f1e4df8bcf4575f01cff6c3a73abd92646fa",
+  "hash": "69ab3e0f53f212397684a88776d5f1adb6bc28e69313d0aa91cb580196c3f1ea",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The DJI Osmo Action 5 Pro article pair is substantive, original, fully compliant with affiliate guidelines in both locales, and maintains high locale parity with accurate specs and realistic travel advice.",
+  "summary": "The article is substantive, well-structured, features concrete specifications, accurate cross-locale pricing/links, clear affiliate disclosures in both languages, and robust E-E-A-T depth.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Clean, highly informative, policy-safe hardware review without sensationalism or deceptive practices."
+      "note": "No prohibited content, doorway tactics, or policy risks detected."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Includes detailed technical breakdowns, structured comparison tables, pricing snapshots, and actionable winter-travel guidance."
+      "note": "Highly original deep-dive with specific technical use-cases, pricing snapshots, and buying advice."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Prominent, honest affiliate disclosures are present at the very beginning of both the English and Korean editions."
+      "note": "Clear and prominent affiliate disclosure present in both English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "Specs and metrics closely reflect official manufacturer ratings and stated retail listing snapshots without exaggerated guarantees."
+      "score": 100,
+      "note": "Claims are properly qualified against manufacturer specs and stated listing snapshots."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both editions are complete, perfectly matched in structure, pricing context, and editorial depth."
+      "note": "Complete parity between en.md and ko.md, adapted appropriately with regional pricing and store links."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T07:40:48.046Z"
+  "reviewedAt": "2026-12-25T14:50:34.838Z"
 }

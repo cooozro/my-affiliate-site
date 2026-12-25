@@ -1,38 +1,38 @@
 {
   "slug": "2026-dishwashers-model-deep-dive",
-  "hash": "55f554b30aa7095b21a7b7b8275923389671a6f06910e5f736299f033f8cb338",
+  "hash": "ed88e756495de91c033324855dd9d24a0b24f3e783eb445dd0be8192f22daa30",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article pair meets all AdSense and E-E-A-T criteria with complete English and Korean editions, clear affiliate disclosures, and accurate spec references for the Bosch SHPM88Z75N dishwasher.",
+  "summary": "Both EN and KO editions are comprehensive, substantive, and fully localized. They include concrete specs, official KEMCO data, model comparisons, clear affiliate disclosures, and accurate warnings regarding installation constraints.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "Content is original, substantive, and free of prohibited topics, spam tactics, or misleading promises."
+      "note": "No prohibited topics, deceptive practices, or doorway-style spam. Content is informative, objective, and policy-safe."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides concrete specs, capacity breakdowns, noise comparisons, water usage math, and distinct buying scenarios."
+      "note": "High E-E-A-T value with exact model numbers, KEMCO registration data, dimensions, price trackers, and practical buying guidance."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosures are present at the top of both the English and Korean editions."
+      "note": "Clear Coupang Partners affiliate disclosures are correctly placed at the very top of both EN and KO editions."
     },
     "claimAccuracy": {
       "ok": true,
-      "score": 95,
-      "note": "All figures align with published manufacturer specifications and labeled energy/water bands."
+      "score": 100,
+      "note": "Claims are carefully attributed to official LG specifications and KEMCO registers without unsupported exaggerations."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both English and Korean editions are fully translated, complete, and maintain parallel structure without leftover editor notes."
+      "note": "Complete parity between English and Korean editions; both contain full article bodies, tables, and FAQ sections without placeholders."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-25T04:59:58.910Z"
+  "reviewedAt": "2026-12-25T14:50:28.940Z"
 }
