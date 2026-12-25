@@ -429,32 +429,41 @@ const TOPIC_BLOCKED_TERMS = {
   // Accessories" ($44.55). Both named DJI + Osmo + 5 Pro, so the model guard
   // accepted them; action-cameras had no TOPIC_BLOCKED_TERMS entry at all.
   //
+  // Review fix (2026-12-25 independent review of PR #44): the first revision
+  // also blocked standalone words (battery, batteries, mount, mounts, case,
+  // handle, grip, remote, mic, charging, charger, adapter, screw, used, parts,
+  // accessory, accessories) and over-blocked genuine DJI combo/bundle titles:
+  //   - "… Adventure Combo 4K Action Camera 12h Extended Battery Life With 3
+  //     Batteries, 1.5m Extension Rod, Battery Case"
+  //   - "… Adventure Combo 4K/120fps Camera Bundle with 3 Batteries"
+  //   - "… Standard Combo with Quick Release Adapter Mount"
+  //   - "… Vlogging Combo with DJI Mic 2"
+  // Only specific accessory/part phrases remain below. The two leaked cards
+  // still block via "replacement" + "back lens"/"camera lens"/"lens module"/
+  // "repair parts" and "replacement" + "backup battery"/"spare parts".
+  //
   // Main-unit words that must NEVER be blocked here: action camera, action cam,
   // osmo, action, combo, standard combo, adventure combo, 4k, waterproof,
-  // oled, dual screen. "battery" is blocked on its own: the genuine body titles
-  // ("DJI Osmo Action 5 Pro Standard Combo / Adventure Combo / Action Camera")
-  // do not carry the word, while spare-cell listings name it directly. A bundle
-  // title that adds "extra battery" is over-blocked on purpose (fail-closed),
-  // the same policy as air-fryers / washing-machines.
+  // oled, dual screen, battery, batteries, mount, case, mic, adapter.
   "action-cameras": [
     // spare parts and repair components
     "replacement", "replacement lens", "spare part", "spare parts", "repair part",
-    "repair parts", "repair", "parts", "used", "accessory", "accessories",
-    "lens module", "back lens", "front lens", "camera lens", "lens protector",
-    "lens cover", "lens cap", "lens guard", "lens filter", "lens ring",
-    // batteries, chargers and power accessories
-    "battery", "batteries", "backup battery", "spare battery", "battery charger",
-    "charger", "charging", "charging case", "charging dock", "docking station",
-    // mounts, straps, grips, tripods and selfie sticks
-    "mount", "mounts", "bracket", "clamp", "chest mount", "helmet mount",
-    "strap", "straps", "lanyard", "harness", "tripod", "monopod", "selfie stick",
-    "gimbal", "handle", "grip", "floating grip",
+    "repair parts", "repair", "lens module", "back lens", "front lens", "camera lens",
+    "lens protector", "lens cover", "lens cap", "lens guard", "lens filter", "lens ring",
+    // batteries, chargers and power accessories (multi-word phrases only so a
+    // genuine "3 Batteries" / "Battery Case" combo title stays selectable)
+    "backup battery", "spare battery", "replacement battery", "battery charger", "charging case",
+    "charging dock", "docking station",
+    // mounts, straps, grips, tripods and selfie sticks ("Adapter Mount" passes)
+    "bracket", "clamp", "chest mount", "helmet mount", "strap", "straps",
+    "lanyard", "harness", "tripod", "monopod", "selfie stick", "gimbal",
+    "floating grip",
     // cases, housings, cages, filters and screen protection
-    "case", "housing", "cage", "protector", "screen protector", "tempered glass",
+    "housing", "cage", "protector", "screen protector", "tempered glass",
     "protective film", "silicone cover", "dive case", "dive housing",
     "waterproof case", "filter", "nd filter", "cpl filter", "uv filter",
-    // remotes, mics, adapters and small add-ons
-    "remote", "remote control", "microphone", "mic", "adapter", "screw",
+    // remotes, mics and small add-ons
+    "remote control", "microphone",
   ],
 };
 
