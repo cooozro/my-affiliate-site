@@ -34,7 +34,7 @@ coverImageAssetId: 41380024
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41380024/pexels-photo-41380024.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 포스팅은 쿠팡 파트너스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 24일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 **구매 전 체크:** (1) **콘센트 위치와 통로 폭**을 먼저 그립니다—원룸은 인기 순위가 아니라 동선에서 망합니다. (2) 겨울에 창을 잘 안 열면 **청정 + 순환**이 거대 냉방기 한 대보다 먼저인 경우가 많습니다. (3) **필터·걸레·도크 깊이**까지 예산에 넣으세요—여분 보관 선반이 없습니다.
 
@@ -234,26 +234,6 @@ Coway AP-1512HH 클래스 헤파+탄소 세트 표시 **$29.99 / {{krw:29.99}}**
 2. **필터 캘린더 무시**—막힌 헤파는 먼지만 재순환, 구매일에 알람 설정.
 3. **고와트 조리와 난방 동시 사용**—히터가 멈춘 뒤 에어프라이어.
 4. **케이블 정리 없이 로봇**—선 고정 후 구매하거나 스틱 유지.
-
----
-
-## 추천 제품 구매 정보
-
-아래 목록은 2026년 12월 24일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
-
-### 1. 재피렉스 오픈형 블루투스 무선 이어폰 초경량 러닝 운동 대쉬브리즈, 블랙, ZR-R2 — 79,900원
-
-![재피렉스 오픈형 블루투스 무선 이어폰 초경량 러닝 운동 대쉬브리즈, 블랙, ZR-R2 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/ZQCuk3XozmGUncKuZdDh0zWbDgKhUs7L5UCDGm6-FU4K7aelDw8emDf0QhRkUszDJ35YOUaxUcr5FG0WOysNOK7pUOknhlRIMSAXg4yHbEl8MHuzV8AyD0vOjtyKqdMHXL9cIzFF-sh422bybxb3kWmZsmEo39Mtn72D0PVbGdU_3FI5mSzlgq-pM1DfmXO7II9v__7nzHBP29HIkscZaLLe2pTXUOOyzZuknunQK7I7M6YzQKKgLM9QtgILcmx4lx5POBebrrjuSCmLmjeNZGXncJ2Tc5rcLOQxz1drv8XKncikQzIWlrhsRafw9f6VVPqmotHN2Miq0fBrIfb5p9RPPwKUxj3ZtHY3Aga6SC0x0uxM9OmvU-ea8n9d7S5KaJ_2uIr0AOVwtkNSdTI98URT9zB4jUyEP_60AI4A9JYldUDmEb6P28y09b49BKVWBswiFsE3q3xHYSUsIBz22jBlldPaVoXOsIQwxVx5_IVn4w_7Pg2fFV034eW9017DsZOkiG_3HplFJ_Dhd-BRd2vjRnxgu6_KQQ==)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9611303997&itemId=28695198647&vendorItemId=95655290774&traceid=V0-153-469ecfa0067ac911&clickBeacon=e13095c0-ff45-11f1-8303-f59f70ff5000%7E3&requestid=20261224115822078051087622&token=31850C%7CMIXED&pt=1&slot=1" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 2. [평생 A/S] 볼티움 블루투스 무선 오픈형 공기전도 이어폰 에어코어 VTU-A600, 그래파이트 그레이, 에어코어 — 89,000원
-
-![평생 A/S 볼티움 블루투스 무선 오픈형 공기전도 이어폰 에어코어 VTU-A600, 그래파이트 그레이, 에어코어 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/yzL38rsBQv0ppEbmyyQmHgwZnNUjWlC7bEpei0-k5xYErlXQInq64tb4WTeiOKs4oaU6d6f2NC29hpAsWA4LC9hetj-ZUkev_uU0tJcGfVWoSnfJUjordSK0Vph8uGEyxyNNKbmNkXm0Q3qqQRlvjCbyjOno04nAttE4jgKjWOD6sJOM0XRQuJb3_XVuO5abXrDqsBrEZ30-TNhba4KlHY8wA-zRHskrkQtpqFo0h-4k6S0XSHE8z0kih4OFNFvCryhzybc4ckU6oQmE-mYwt1dGZnezuwRAZYVhH9g9XDU058iRh-ZAalxwBRImrVxaLQFjjG1WqKRMc-zPrZ9btzAJbOufisRcv-uifNeLTUEabcI9ZQKjHBOivxHgl-zwpnzBL61l4Lcqi65horxoeQhJdn61mvU0kYElCflQwCHCNFhOBA8D6g88wBUEE0tx5b43ifwO123G_3HdEkqp9gt5GytemrEzHC_2WvrNjps79RRDB3frURHYejnmJvBf-8MHnljhkNdfJsUuSg2n4Kv6s3BHsTAH)
-
-<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9610120987&itemId=28691166464&vendorItemId=95632475587&traceid=V0-153-38e2dab9193d7650&clickBeacon=e13095c0-ff45-11f1-927f-d8d43ed17db5%7E3&requestid=20261224115822078051087622&token=31850C%7CMIXED&pt=1&slot=2" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
-
-### 3. 브리츠 오픈형 이어링 귀찌형 무선 블루투스 6.0 이어폰, 아이보리, Radius7 — 29,700원
 
 ## 자주 묻는 질문
 
