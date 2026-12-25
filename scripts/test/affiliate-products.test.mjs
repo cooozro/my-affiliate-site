@@ -2754,4 +2754,116 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   }
 }
 
+// ── 24. EN action-cameras accessory guard (live 2026-12-25 Osmo Action 5 Pro draft) ──
+{
+  // The two AliExpress cards attached to 2026-action-cameras-model-deep-dive
+  // (en.md, 14:03 replenish draft) were not the camera: a replacement back
+  // lens ($42.30) and a spare battery ($44.55). Both named DJI + Osmo + 5 Pro,
+  // so the model guard accepted them; action-cameras had no blocked terms.
+  const osmoMeta = {
+    contentProfile: "model-deep-dive",
+    modelPickBrand: "DJI",
+    modelPickName: "Osmo Action 5 Pro",
+    topicId: "action-cameras",
+  };
+  const osmoEn = buildModelDeepDiveIdentity(osmoMeta, "en");
+  const osmoKo = buildModelDeepDiveIdentity(osmoMeta, "ko");
+  assert.equal(osmoEn.complete, true);
+  assert.deepEqual(osmoEn.codeTokens, ["5"]);
+  assert.equal(osmoEn.requireFullModelTokens, true);
+  assert.ok(osmoEn.modelTokenGroups.some((g) => g.includes("osmo")), "model groups keep osmo");
+  assert.ok(!osmoEn.modelTokenGroups.some((g) => g.includes("action")), "action is a category word, not a model token");
+  assert.ok(osmoEn.categoryTerms.includes("action camera") && osmoEn.categoryTerms.includes("action cam"));
+  assert.ok(osmoKo.categoryTerms.includes("액션캠"), "KO action-cameras category terms are registered");
+  assert.equal(
+    productMatchesModelIdentity("DJI Osmo Action 5 pro 스탠더드 콤보 액션캠", osmoKo),
+    true,
+    "existing KO Standard Combo body card still matches the model identity",
+  );
+  assert.equal(
+    productMatchesModelIdentity("DJI Osmo Action 5 pro 어드밴처 콤보 액션캠", osmoKo),
+    true,
+    "existing KO Adventure Combo body card still matches the model identity",
+  );
+
+  // Blocked-term table: the accessory/part words the brief calls out are present,
+  // and main-unit words are not.
+  const osmoBlocked = topicBlockedTerms("action-cameras");
+  for (const term of [
+    "replacement lens", "back lens", "camera lens", "battery", "charger", "mount",
+    "case", "housing", "cage", "filter", "nd filter", "protector", "screen protector",
+    "strap", "tripod", "selfie stick",
+  ]) {
+    assert.ok(osmoBlocked.includes(term), `action-cameras blocked terms must include "${term}"`);
+  }
+  for (const keep of ["action camera", "action cam", "combo", "standard combo", "adventure combo", "4k", "waterproof"]) {
+    assert.ok(!osmoBlocked.includes(keep), `main-unit word "${keep}" must never be blocked`);
+  }
+
+  const OSMO_BODIES = [
+    "DJI Osmo Action 5 Pro Standard Combo",
+    "DJI Osmo Action 5 Pro Adventure Combo",
+    "DJI Osmo Action 5 Pro Action Camera",
+    "DJI Osmo Action 5 Pro 4K Action Camera 20m Waterproof Dual OLED Touchscreen",
+  ];
+  const OSMO_ACCESSORIES = [
+    "Replacement Camera Back Lens For DJI Osmo Action 5 Pro Action Camera Lens Module Repair Parts",
+    "DJI Osmo Action Extreme Cold Battery 1950mAh for DJI Osmo Action 3/4/6/5 Pro & Osmo 360/360 II Enhanced Endurance Replacement Battery for Winter Sports Backup Battery Spare Parts Accessories",
+    "DJI Osmo Action 5 Pro Screen Protector Tempered Glass 2 Pack",
+    "DJI Osmo Action 5 Pro Magnetic Quick Release Mount Adapter Bracket",
+    "DJI Osmo Action 5 Pro Waterproof Case Dive Housing Underwater 60m",
+    "DJI Osmo Action 5 Pro ND Filter Set CPL UV",
+    "DJI Osmo Action 5 Pro Battery Charger Charging Dock",
+    "DJI Osmo Action 5 Pro Chest Strap Harness Selfie Stick Tripod",
+    "DJI Osmo Action 5 Pro Camera Cage Vlog Frame",
+  ];
+  const OSMO_PRODUCTS = [
+    { name: OSMO_ACCESSORIES[0] },
+    { name: OSMO_ACCESSORIES[1] },
+    { name: OSMO_BODIES[0] },
+    { name: OSMO_BODIES[1] },
+    { name: OSMO_BODIES[2] },
+    ...OSMO_ACCESSORIES.slice(2).map((name) => ({ name })),
+    { name: OSMO_BODIES[3] },
+  ];
+  const osmoModelOpts = {
+    modelMode: true,
+    requireBrandMatch: true,
+    brandTokens: osmoEn.brandTokens,
+    modelTokens: osmoEn.modelTokens,
+    modelTokenGroups: osmoEn.modelTokenGroups,
+    requireFullModelTokens: osmoEn.requireFullModelTokens,
+    codeTokens: osmoEn.codeTokens,
+    categoryTerms: osmoEn.categoryTerms,
+  };
+  // Precondition: without the blocked-term guard both accessory cards (and the
+  // other accessories) would pass the brand/model identity guard.
+  const osmoUnguarded = selectRelevantProducts(OSMO_PRODUCTS, "DJI 4K action camera", osmoModelOpts).map((p) => p.name);
+  assert.ok(osmoUnguarded.includes(OSMO_ACCESSORIES[0]), "precondition: replacement back lens passes model guard without blocked terms");
+  assert.ok(osmoUnguarded.includes(OSMO_ACCESSORIES[1]), "precondition: spare battery passes model guard without blocked terms");
+  const osmoPicked = selectRelevantProducts(OSMO_PRODUCTS, "DJI 4K action camera", {
+    ...osmoModelOpts,
+    blockedTerms: osmoBlocked,
+  }).map((p) => p.name).sort();
+  assert.deepEqual(
+    osmoPicked,
+    [...OSMO_BODIES].sort(),
+    "action-cameras model mode: the replacement back lens and spare battery (plus other accessories) are blocked; every real Osmo Action 5 Pro body stays",
+  );
+  // Category mode (no model pick): the same accessories are blocked, the bodies survive.
+  const osmoCategoryPicked = selectRelevantProducts(OSMO_PRODUCTS, "4K action camera", {
+    blockedTerms: osmoBlocked,
+  }).map((p) => p.name).sort();
+  assert.deepEqual(osmoCategoryPicked, [...OSMO_BODIES].sort(), "action-cameras category mode: accessories blocked, bodies survive");
+
+  // EN category query moved off the bare "action camera" phrase.
+  const osmoCatQ = buildAffiliateQueries({ topicId: "action-cameras", title: "x", tags: [] }, "en");
+  assert.deepEqual(osmoCatQ.primary, ["4K action camera"]);
+  const osmoModelQ = buildAffiliateQueries({ ...osmoMeta, title: "x", tags: [] }, "en");
+  assert.ok(osmoModelQ.primary.includes("DJI Osmo Action 5 Pro"));
+  assert.deepEqual(osmoModelQ.fallback, ["4K action camera"]);
+  const osmoKoQ = buildAffiliateQueries({ topicId: "action-cameras", title: "x", tags: [] }, "ko");
+  assert.deepEqual(osmoKoQ.primary, ["액션캠"], "KO action-cameras query unchanged");
+}
+
 console.log("affiliate-products.test.mjs: all tests passed");

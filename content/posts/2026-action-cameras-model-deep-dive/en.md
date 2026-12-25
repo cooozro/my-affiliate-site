@@ -42,7 +42,7 @@ coverImageAssetId: 38459943
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/38459943/pexels-photo-38459943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 ## DJI Osmo Action 5 Pro: the travel pick when depth and horizon-lock beat a 4K sticker
 
@@ -175,22 +175,6 @@ Both cameras headline **4K high-frame-rate** marketing, but winter travelers usu
 This is a **single-rival checkpoint**, not a lab shootout. Roundups disagree because testers weight **codec choice, audio, and underwater white balance** differently; our read prioritizes **depth without housing + horizon lock on ski POV** because those drive return rates on winter trips. If Hero12 is already in your kit, spending for Action 5 Pro only makes sense when **20 m native** or DJI’s stabilization UI clearly solves a problem your current body cannot.
 
 For wrist-mounted trip logging (lift tickets, daily steps), a [fitness tracker depth-dive](/en/blog/2026-fitness-trackers-model-deep-dive) complements—but does not replace—helmet POV planning.
-
-## Where to buy: DJI Osmo Action 5 Pro
-
-These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
-
-### 1. Replacement Camera Back Lens For DJI Osmo Action 5 Pro Action Camera Lens Module Repair Parts — $42.30
-
-![Replacement Camera Back Lens For DJI Osmo Action 5 Pro Action Camera Lens Module Repair Parts — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S38eed6a2ed814bb7bf5682c876acb88a2.jpg)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mMbs3L5AWoJV1VmwJhUPzwpyDQqEX5a93vKj14nnnBJH04NQMkCXIt7zUN2XtqJehodbhKfOvFNwbMf8KviEUc9Mb0BtKB6FohgZMIazvRD3lQ2ks83t2lGiROPa1HzdyLxyM8SGTlUQdLiM7AhGYfQlzEzOW9s4YGYKmpKICCMxdmN2b3XW4MBHOoiknCeM8bySKO19Q4AjdYK14kia2voFJHcipXvORGSBxin9tMgunCiDsEL0sPAuVccBywT63H6fwItI7CpcVFa3BFrIkwybTUxB9doHRF7N3zvY7V6gAQ7QSlrx28l43PGZHo40LIfanHPnTAkbYJ8SsUPsetD0V5cJQRqzrAKXCstpXmVUcCEKvvvyilD5CQ9BkupONiDUCiwILHBoinb6DUEjKqD7QL0CDNAP7Tt89Vbd34nhB4IpsVoaMDbxDRvkqUr4wgdoGnKgtJeM8oM4AKCJnF51KRoNYyyVAEGZ1dRvIUu8eprgH1rZ3Xxk3wyXnTcsxbsP36yFffBBifrnyDGgBcYLoACReWFVBW7nonadelAKkSpcmG4JIQu8nbae8UAcuLCS8ADKYUTEt2qpqtjZeGXZkvvmZni281iYncPXaDS9YTeJ5iNiAF3HFciNZ8qzelRXzlXf3HpoxYOWUy1bXLgaIjThbHZ9ftAJrwXNHlqAgL2CWt2E2wUUSKnOlzH1fc2Pe7gjwlR9m" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
-
-### 2. DJI Osmo Action Extreme Cold Battery 1950mAh for DJI Osmo Action 3/4/6/5 Pro & Osmo 360/360 II Enhanced Endurance Replacement Battery for Winter Sports Backup Battery Spare Parts Accessories — $44.55
-
-![DJI Osmo Action Extreme Cold Battery 1950mAh for DJI Osmo Action 3/4/6/5 Pro & Osmo 360/360 II Enhanced Endurance Replacement Battery for Winter Sports Backup Battery Spare Parts Accessories — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Sb5c66b54b81f477c888096c399bf3717X.png)
-
-<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FlDWypfpiaGqTk7TAFvGjVLFwVsMitsqmYiygwdlvCGwORdBtBJWt5N0St9S2JcYXJPRBfmFOGmlJmNYl9CkkRLd50nS0PsaSNQGekxGw33Ob9y9XI1jIbcoEwfFX2zecaK6WzPoSGCDcDTOucjvfHiuxWCvDUwyZS0w5RDBgoBQPtOpdpGG5elDv2oBrgr9u0MGmL38bSwGZW2zK1k6bvQwSAGbM8swYey6C8Gmy9uEOdVzhel7YteLMgutPwp3CcfZbHXpC0cAj7QyqHTKYAPVTq5UDwN3tyHDr1eAstz9cL8pGH3HBiVA7L5ME0YIWDi38AIyiFG2zsh8uLh5HUzuX8NvIFiQysHt9UPfkhhyIWjMMrFm09AOLLLUInWpE8NTKZ8t4s2HNNtdzywPPWLRUXxQsuBBw7gDgAjU1DwD0PA3fUhGV1at2KnmuuFT9mAv8DBKe7gObRdIGr4wbUB0pB7vfqTWv6L1pVMt4aIpAalUUMVj8rqOCjqGzrrQPeXF2TLsbSW4Zppg4oLKTdV4IRhTqdzDuatYUi5bzxD2dyGj1cRn9OBZHKm8r41SctTaYnavViAuJrfr65gMME7zKeWlVV1T49ypfTt6NaBCepEvaxtbBi4PFZ7KBYw8AqKKOLME2za2cvUiSRQD6iDbEAc8CtOht5w9ewmX79xln0ZqayCyjSlJ15kDpOVlcFGqfCii30pjv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 
