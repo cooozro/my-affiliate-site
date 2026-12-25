@@ -23,6 +23,7 @@ const {
   isModelDeepDivePost,
   buildModelDeepDiveIdentity,
   productMatchesModelIdentity,
+  isCompatibleAccessoryTitle,
   isExplicitAlternativesHeading,
   brandAliases,
 } = await import("../lib/affiliate-products.mjs");
@@ -2801,6 +2802,10 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "floating grip", "remote control", "microphone", "spare part", "spare parts", "repair",
     "repair part", "repair parts", "lens protector", "lens cover", "lens cap", "lens guard",
     "lens filter", "lens ring", "protector", "filter",
+    // 2026-12-25 16:09 KST publish-slot b10c0686 re-injection: bezel frame + bags
+    "bezel", "bezel frame", "screen bezel", "storage bag", "carrying bag", "travel bag",
+    "shoulder bag", "protection bag", "protective bag", "handbag", "camera bag",
+    "carrying case", "travel case",
   ]) {
     assert.ok(osmoBlocked.includes(term), `action-cameras blocked terms must include "${term}"`);
   }
@@ -2843,8 +2848,15 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "DJI Osmo Action 5 Pro Replacement Lens Protector Cover Cap Ring Kit",
     "DJI Osmo Action 5 Pro Wireless Microphone Remote Control Charging Case Silicone Cover",
   ];
+  // Re-injected at 2026-12-25 16:09 KST (publish-slot b10c0686) right after
+  // PR #44 merged: both open with the compatible-part prefix "For DJI Osmo …".
+  const OSMO_REINJECTED = [
+    "For DJI Osmo Action 5 Pro Main LCD Screen Bezel Frame",
+    "For DJI Osmo Action 3/4/5 pro Storage Bag Sports Camera Shoulder Protection Bag Portable Travel Prevention Handbag Box",
+  ];
   const OSMO_PRODUCTS = [
     ...OSMO_ACCESSORIES.map((name) => ({ name })),
+    ...OSMO_REINJECTED.map((name) => ({ name })),
     ...OSMO_KEPT.map((name) => ({ name })),
   ];
   const osmoModelOpts = {
@@ -2865,6 +2877,9 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   for (const name of OSMO_ACCESSORIES) {
     assert.ok(osmoUnguarded.includes(name), `precondition: accessory passes model guard without blocked terms: ${name}`);
   }
+  for (const name of OSMO_REINJECTED) {
+    assert.ok(osmoUnguarded.includes(name), `precondition: re-injected card passes model guard without blocked terms: ${name}`);
+  }
   // Every retained phrase actually drops an otherwise-valid model title.
   for (const term of [
     "replacement lens", "back lens", "front lens", "camera lens", "lens module",
@@ -2876,6 +2891,9 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
     "floating grip", "remote control", "microphone", "spare part", "spare parts", "repair",
     "repair part", "repair parts", "lens protector", "lens cover", "lens cap", "lens guard",
     "lens filter", "lens ring",
+    "bezel", "bezel frame", "screen bezel", "storage bag", "carrying bag", "travel bag",
+    "shoulder bag", "protection bag", "protective bag", "handbag", "camera bag",
+    "carrying case", "travel case",
   ]) {
     const probe = `DJI Osmo Action 5 Pro ${term}`;
     assert.equal(
@@ -2891,7 +2909,7 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   assert.deepEqual(
     osmoPicked,
     [...OSMO_KEPT].sort(),
-    "action-cameras model mode: the 2 leak cards and 9 accessories are blocked; every real body and genuine DJI bundle stays",
+    "action-cameras model mode: the leak cards, the re-injected bezel/bag cards and 9 accessories are blocked; every real body and genuine DJI bundle stays",
   );
   // Category mode (no model pick): the same accessories are blocked, bodies + bundles survive.
   const osmoCategoryPicked = selectRelevantProducts(OSMO_PRODUCTS, "4K action camera", {
@@ -2910,6 +2928,140 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
   for (const name of OSMO_ACCESSORIES) {
     assert.ok(!osmoPicked.includes(name), `accessory must stay BLOCKED in model mode: ${name}`);
     assert.ok(!osmoCategoryPicked.includes(name), `accessory must stay BLOCKED in category mode: ${name}`);
+  }
+
+  // Re-injected cards (2026-12-25 16:09 KST b10c0686): blocked by the new
+  // terms in both modes, and twice over by the compatible-part prefix guard.
+  for (const name of OSMO_REINJECTED) {
+    assert.ok(!osmoPicked.includes(name), `re-injected card must be BLOCKED in model mode: ${name}`);
+    assert.ok(!osmoCategoryPicked.includes(name), `re-injected card must be BLOCKED in category mode: ${name}`);
+    assert.equal(isCompatibleAccessoryTitle(name), true, `re-injected card opens with the "For " compatible-part prefix: ${name}`);
+    assert.equal(
+      productMatchesModelIdentity(name, osmoEn),
+      false,
+      `a "For " compatible-part title never matches the model identity, even with DJI + Osmo + 5 Pro in it: ${name}`,
+    );
+  }
+
+  // Root defence — "For <brand model> …" prefix guard. Genuine DJI bodies and
+  // official bundles name the brand first and must never start with "For ".
+  for (const name of OSMO_KEPT) {
+    assert.equal(
+      isCompatibleAccessoryTitle(name),
+      false,
+      `genuine DJI body/bundle title must not look like a compatible part: ${name}`,
+    );
+  }
+  assert.equal(isCompatibleAccessoryTitle("For Samsung Galaxy S25 Ultra Case"), true);
+  assert.equal(isCompatibleAccessoryTitle("for DJI Osmo Action 5 Pro ND Filter"), true, "prefix match is case-insensitive");
+  // Prefix guard alone (blocked terms off) drops the two For-prefixed cards in
+  // model mode and keeps every genuine body/bundle.
+  const osmoPrefixModel = selectRelevantProducts(OSMO_PRODUCTS, "DJI 4K action camera", {
+    ...osmoModelOpts,
+    rejectCompatiblePrefix: true,
+    blockedTerms: [],
+  }).map((p) => p.name);
+  for (const name of OSMO_REINJECTED) {
+    assert.ok(!osmoPrefixModel.includes(name), `For-prefix guard alone must drop the re-injected card in model mode: ${name}`);
+  }
+  for (const name of OSMO_KEPT) {
+    assert.ok(osmoPrefixModel.includes(name), `For-prefix guard must keep the genuine DJI body/bundle: ${name}`);
+  }
+  // Category mode (collectProductsForLocale passes the option for action-cameras).
+  const osmoPrefixCategory = selectRelevantProducts(OSMO_PRODUCTS, "4K action camera", {
+    rejectCompatiblePrefix: true,
+    blockedTerms: [],
+  }).map((p) => p.name);
+  for (const name of OSMO_REINJECTED) {
+    assert.ok(!osmoPrefixCategory.includes(name), `For-prefix guard alone must drop the re-injected card in category mode: ${name}`);
+  }
+  for (const name of OSMO_KEPT) {
+    assert.ok(osmoPrefixCategory.includes(name), `For-prefix guard must keep the genuine DJI body/bundle in category mode: ${name}`);
+  }
+  // The prefix guard is not a blanket rule for other topics' category mode:
+  // a main-unit TV listing that happens to open with "for " still passes
+  // television's own guard (no option passed there).
+  const tvForTitle = "for Master Tech Japan 43 50 55 65 Inch 4K Smart LED TV China Price in Pakistan New Products Television";
+  assert.equal(isCompatibleAccessoryTitle(tvForTitle), true);
+  assert.equal(
+    selectRelevantProducts([{ name: tvForTitle }], "Smart TV 55 inch 4K", { blockedTerms: topicBlockedTerms("television") }).length,
+    1,
+    "television category mode is unchanged by the action-cameras prefix guard",
+  );
+
+  // Audit gate: a re-injected "For …" card in a model deep-dive draft fails
+  // closed as a compatible-part listing; a genuine body card passes.
+  {
+    const makeActionCamRoot = (cardName) => {
+      const root = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-actioncams-"));
+      const slug = "2026-action-cameras-model-deep-dive";
+      const dir = path.join(root, "content", "posts", slug);
+      fs.mkdirSync(dir, { recursive: true });
+      const meta = [
+        "contentProfile: model-deep-dive",
+        "topicId: action-cameras",
+        "modelPickBrand: DJI",
+        "modelPickName: Osmo Action 5 Pro",
+        "automationBuffer: true",
+        "draft: true",
+      ];
+      const en = [
+        "---",
+        "title: 'DJI Osmo Action 5 Pro deep dive'",
+        ...meta,
+        "---",
+        "",
+        "> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you.",
+        "",
+        "## Where to buy: DJI Osmo Action 5 Pro",
+        "",
+        `### 1. ${cardName} — $19.39`,
+        "",
+        `![${cardName} — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/card.jpg)`,
+        "",
+        '<p><a href="https://s.click.aliexpress.com/e/_actioncam1" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>',
+        "",
+        "## FAQ",
+        "",
+        "### Is it worth it?",
+        "",
+        "Yes.",
+        "",
+      ].join("\n");
+      const ko = [
+        "---",
+        "title: 'DJI 오스모 액션 5 프로 심층 분석'",
+        ...meta,
+        "---",
+        "",
+        "> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며,",
+        "",
+        "## 자주 묻는 질문",
+        "",
+        "### 살 만한가요?",
+        "",
+        "네.",
+        "",
+      ].join("\n");
+      fs.writeFileSync(path.join(dir, "en.md"), en, "utf8");
+      fs.writeFileSync(path.join(dir, "ko.md"), ko, "utf8");
+      return { root, slug };
+    };
+
+    const { root: bezelRoot, slug: bezelSlug } = makeActionCamRoot(OSMO_REINJECTED[0]);
+    const bezelGate = auditAffiliateMonetization(bezelRoot, bezelSlug, "publish", { env: {} });
+    assert.equal(bezelGate.errors.length, 1, `the For-prefixed card is the only error: ${bezelGate.errors.join(" | ")}`);
+    assert.match(
+      bezelGate.errors[0],
+      /en\.md: model-deep-dive compatible-part listing \(title starts with "For "\) — "For DJI Osmo Action 5 Pro Main LCD Screen Bezel Frame"/,
+    );
+    const { root: bagRoot, slug: bagSlug } = makeActionCamRoot(OSMO_REINJECTED[1]);
+    const bagGate = auditAffiliateMonetization(bagRoot, bagSlug, "publish", { env: {} });
+    assert.equal(bagGate.errors.length, 1);
+    assert.match(bagGate.errors[0], /compatible-part listing \(title starts with "For "\)/);
+    const { root: bodyRoot, slug: bodySlug } = makeActionCamRoot("DJI Osmo Action 5 Pro Standard Combo");
+    const bodyGate = auditAffiliateMonetization(bodyRoot, bodySlug, "publish", { env: {} });
+    assert.deepEqual(bodyGate.errors, [], "a genuine DJI body card passes the audit gate");
   }
 
   // EN category query moved off the bare "action camera" phrase.

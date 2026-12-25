@@ -464,8 +464,36 @@ const TOPIC_BLOCKED_TERMS = {
     "waterproof case", "filter", "nd filter", "cpl filter", "uv filter",
     // remotes, mics and small add-ons
     "remote control", "microphone",
+    // bezel frames and carrying bags (live 2026-12-25 16:09 KST publish-slot
+    // b10c0686 re-injection after PR #44: "For DJI Osmo Action 5 Pro Main LCD
+    // Screen Bezel Frame" $19.39 and "For DJI Osmo Action 3/4/5 pro Storage Bag
+    // Sports Camera Shoulder Protection Bag Portable Travel Prevention Handbag
+    // Box" $20.30 — both slipped past the first table)
+    "bezel", "bezel frame", "screen bezel",
+    "storage bag", "carrying bag", "travel bag", "shoulder bag", "protection bag",
+    "protective bag", "handbag", "camera bag", "carrying case", "travel case",
   ],
 };
+
+/**
+ * Compatible-accessory prefix guard: AliExpress accessory and spare-part
+ * listings for a device almost always open with "For <brand model> …" ("For
+ * DJI Osmo Action 5 Pro Main LCD Screen Bezel Frame", "For Samsung Galaxy S25
+ * Ultra Case"). A main unit or an official bundle names the brand first ("DJI
+ * Osmo Action 5 Pro Standard Combo", "Ninja Foodi Dual Zone DZ401 Air Fryer"),
+ * so a title that starts with "For " is a compatible part, never the body.
+ *
+ * Live evidence (2026-12-25 16:09 KST publish-slot b10c0686): both cards that
+ * were re-injected into 2026-action-cameras-model-deep-dive/en.md opened with
+ * "For DJI Osmo Action …". Enforced on EVERY model deep-dive (strict identity
+ * mode) and, in category mode, on the topics listed here.
+ */
+const TOPIC_COMPATIBLE_PREFIX_GUARD = new Set(["action-cameras"]);
+
+/** True when a listing title opens with the compatible-part pattern "For <…>". */
+export function isCompatibleAccessoryTitle(productName) {
+  return /^\s*for\s+/i.test(String(productName ?? ""));
+}
 
 /**
  * Appliance-identity terms: when a topic lists terms for a locale, an EN/ KO
@@ -1173,6 +1201,10 @@ export function productMatchesModelIdentity(productName, identity) {
   if (!identity || identity.complete !== true) return false;
   const brandTokens = identity.brandTokens ?? [];
   if (brandTokens.length === 0) return false;
+  // Compatible-part titles ("For DJI Osmo Action 5 Pro …") are accessories for
+  // the target model, never the body itself — fail closed even when brand and
+  // model code both match.
+  if (isCompatibleAccessoryTitle(productName)) return false;
   const nameNorm = normalizeModelGuardName(productName);
   if (competingBrandTokens(brandTokens).some((t) => containsPhrase(nameNorm, t))) return false;
   if (!brandTokens.some((t) => containsPhrase(nameNorm, t))) return false;
@@ -1303,6 +1335,7 @@ export function selectRelevantProducts(products, query, options = {}) {
     ? (options.modelTokenGroups ?? []).map((group) => normList(group)).filter((group) => group.length > 0)
     : [];
   const requireFullModelTokens = Boolean(options.requireFullModelTokens) && modelMode;
+  const rejectCompatiblePrefix = Boolean(options.rejectCompatiblePrefix);
   const categoryTerms = modelMode ? normList(options.categoryTerms ?? []) : [];
   const codeTokens = modelMode ? normList(options.codeTokens ?? []) : [];
   const countedTokens = new Set([
@@ -1322,6 +1355,9 @@ export function selectRelevantProducts(products, query, options = {}) {
     // Off-intent guard: accessories, spare parts and look-alike products are
     // dropped before any token matching, however strong the token overlap is.
     if (blockedTerms.some((term) => containsBlockedTerm(guardNorm, term))) return;
+    // Compatible-part prefix guard: a title that opens with "For <brand model>"
+    // is an accessory for the device, not the device itself.
+    if (rejectCompatiblePrefix && isCompatibleAccessoryTitle(product.name)) return;
     // Appliance-identity guard: when the topic requires appliance words in the
     // title (refrigerators → refrigerator/fridge, washing-machines → a home
     // laundry word), listings that do not name the appliance are dropped even
@@ -1620,6 +1656,8 @@ async function collectProductsForLocale(locale, data, options) {
           blockedTerms,
           requiredTerms,
           requireBrandMatch: strictModel,
+          rejectCompatiblePrefix:
+            strictModel || TOPIC_COMPATIBLE_PREFIX_GUARD.has(String(data?.topicId ?? "").trim()),
         });
         const perQueryCap =
           (locale === "en" && modelMode) || (!hasModel && primary.length > 1) ? 1 : maxProducts;
@@ -2023,9 +2061,17 @@ export function auditModelDeepDiveAffiliateCards(body, identity) {
         continue;
       }
       const cardName = card.name;
+      const short = cardName.length > 90 ? `${cardName.slice(0, 87)}...` : cardName;
+      // Compatible-part cards ("For DJI Osmo Action 5 Pro …") are accessories,
+      // never the target body — fail closed in any section, alternatives too.
+      if (isCompatibleAccessoryTitle(cardName)) {
+        issues.push(
+          `model-deep-dive compatible-part listing (title starts with "For ") — "${short}"`,
+        );
+        continue;
+      }
       if (productMatchesModelIdentity(cardName, identity)) continue;
       if (isAlt && alternativesSectionNamesCardBrand(section.text, cardName)) continue;
-      const short = cardName.length > 90 ? `${cardName.slice(0, 87)}...` : cardName;
       const altNote = isAlt
         ? " — alternatives section does not name this product's brand"
         : "";
