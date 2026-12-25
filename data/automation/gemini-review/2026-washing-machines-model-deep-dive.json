@@ -1,38 +1,53 @@
 {
   "slug": "2026-washing-machines-model-deep-dive",
-  "hash": "3298ed2e141b92e6a4b44204fff82ba9c457890ac25440671e87acbb5d4e1815",
+  "hash": "91f95c341b8c9877517ec729184b707536a315b1227bc9d8eefbd3541a0a03fb",
   "promptVersion": "2026-12-20.1",
-  "verdict": "pass",
-  "summary": "The EN and KO editions match closely in substance, provide detailed specs, pricing, scenarios, and include clear affiliate disclosures. AdSense risk is low, and claims are properly contextualized.",
+  "verdict": "fail",
+  "summary": "Both locales feature severe product mismatch in their affiliate/recommended sections. The English edition links the Samsung washing machine to completely unrelated industrial fruit and vegetable sorting machines on AliExpress, while the Korean edition links to different 10kg/16kg Samsung top-load wa",
   "checks": {
     "adsenseRisk": {
       "ok": true,
-      "score": 100,
-      "note": "No prohibited content, deceptive practices, or thin keyword stuffing."
+      "score": 90,
+      "note": "Content is substantive, well-structured, and helpful, avoiding deceptive doorway tactics."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Contains concrete model numbers, KEMCO energy data, pricing, dimensions, and practical buying scenarios."
+      "note": "Provides concrete specs, KEMCO efficiency numbers, street pricing, scenarios, and comparative analysis."
     },
     "affiliateDisclosure": {
       "ok": true,
-      "score": 100,
-      "note": "Clear affiliate disclosures present near the top of both English and Korean editions."
+      "score": 95,
+      "note": "Clear affiliate disclosures are present near the top in both locales."
     },
     "claimAccuracy": {
-      "ok": true,
-      "score": 95,
-      "note": "Specs and energy figures are carefully qualified (e.g., hot-water standard vs. cold-water filings)."
+      "ok": false,
+      "score": 30,
+      "note": "Major product/shopping mismatch error: EN links a 21kg front-load washer to industrial fruit washing/sorting machines; KO links to entirely different 10kg/16kg top-load models instead of the reviewed 21kg drum model."
     },
     "localeParity": {
       "ok": true,
-      "score": 95,
-      "note": "Both editions cover the exact same product model, specifications, and structure, with appropriate localized partner links."
+      "score": 90,
+      "note": "Both locales mirror each other structurally and content-wise, though both share the same underlying product-link mismatch issue."
     }
   },
-  "issues": [],
+  "issues": [
+    {
+      "severity": "error",
+      "category": "claimAccuracy",
+      "locale": "en",
+      "detail": "The English edition provides affiliate links for 'Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine' instead of the Samsung WF80H21BDW washing machine.",
+      "quote": "Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine with 304 Stainless Steel High Capacity"
+    },
+    {
+      "severity": "error",
+      "category": "claimAccuracy",
+      "locale": "ko",
+      "detail": "The Korean edition explicitly notes that the linked 쿠팡 items are 10kg/16kg top-load washers rather than the 21kg front-load model (WF80H21BDW) being reviewed, causing a severe product mismatch for buyers.",
+      "quote": "이 글의 주제인 WF80H21BDW(21kg 전면 드럼)가 아니라 같은 삼성 그랑데 라인의 통돌이 16kg·10kg 모델 매물이므로"
+    }
+  ],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-24T23:15:35.728Z"
+  "reviewedAt": "2026-12-25T00:36:59.819Z"
 }

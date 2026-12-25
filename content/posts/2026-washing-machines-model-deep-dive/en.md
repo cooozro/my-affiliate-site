@@ -40,9 +40,9 @@ coverImageProvider: pexels
 coverImageAssetId: 11276653
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/11276653/pexels-photo-11276653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-24T23:15:29.055Z'
+updatedAt: '2026-12-25T00:36:54.740Z'
 ---
-> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 24 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 If your winter laundry pile is **duvets, gym layers, and school uniforms** that will not dry on the balcony, the **Samsung Bespoke AI Grande WF80H21BDW** is the 2026 Korean-market **21 kg front-load (drum)** answer Samsung positions against LG’s Tromm tier: **Grade 1 efficiency**, **steam sanitising**, **auto detergent dispensing**, and **AI Custom Wash+** that learns cycle tweaks from your habits. It is **not** a top-loader—you trade mid-cycle door access for tumbling wash action, higher hot-water efficiency on paper, and a cabinet you can stack a dryer on.
 
@@ -163,6 +163,22 @@ Assume **4 washes/week**, **52 weeks**, using **filed annual cost** as a sanity 
 | **Illustrative total** | Filed energy + detergent only | **about 50,400 KRW** |
 
 Add the **about 1,020,400 KRW** hardware street price for a true first-year cheque. Prices from Korean listings checked **24 December 2026**.
+
+## Where to buy: Samsung Bespoke AI Grande WF80H21BDW
+
+These listings were returned by the AliExpress affiliate APIs on 25 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine with 304 Stainless Steel High Capacity — $12990.52
+
+![Fully Automatic Citrus Fruit Mango & Vegetable Grading Washing Sorting Machine with 304 Stainless Steel High Capacity — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S12c7170e43c14b6ebc36487a344b9f5cz.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mZBORnGtQCh9d7jTtV64ay8ujaqh1aGyRyrCV60ntmDRO840EzyMQmOsiySmXqqB87TcKxVxICGzBDiJRM0xdnUESdOduiZLo4LVEdvvwxPDxqYAEm49enF1x0Ime9idhquUoobKOBRk7gUDmL1qD7xlPjGvLMufda8FpRrIpqjtpHmpXXqAaxyLYPBItMwwfhVvhltVL1iiDEHEGFGpm0ygKM7U8BAKfrJ2enuosrq3FkehhXUTOoEQ1Bl77eexb1XNM2n8gkSm8Xq1ZBL8wUe8158XwFFWdKDJyFpdkMtFe84xE6HQal80pcPaq7HhxJjpbMy7yLd6B3W3bHIu57rewmsCL6Z3PopcD9cxKLxoj6wBnw2cs2o3HdxWIhaUk3kL7gMbNIcjAJ66sRlIh7BSbs87ILoFs9qSmp3hMqREfgePuFcjLhE7bW1WV23W5iDuQtNtFiqZnIGy6cKgNUfkcDVEbAaWQTJ3E8OGHWvN4KYFnmh9DNMcqyiLJuabHqw1i2QHfK26EWbCUE8WgwlWXGFTrYZyIfqHOF1cmFEJOcWpeiUcc70WjkLkjVvmrx6UTzjYPn6hbNqfqnc9x9LsrAmlXMfTEMN7WkmWmCMA8mCOsPZqgfitHEXSG1O5507I2ziKDar46iRFgAe6aR9IaiRhBMtve2qT2xecGXYS3iLlIiF8rapiCEr92SFpj1MwSQZMXDVPi" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. Fully Automatic Integrated Fruit and Vegetable Washing, Peeling, Drying Production Line Machine — $1975.51
+
+![Fully Automatic Integrated Fruit and Vegetable Washing, Peeling, Drying Production Line Machine — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S95e9a61aca974722bdf3e4d96f1f6e55w.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oEtyiZ6r9enPMTnPqUAKDuAPIXPpxRkymTaniPcoXdBbVNBnXy43stRcQs5ZiqZigRlzQxr6vPfG56SYul3MWBgkuVzo999tBLJ9bMmHA4Sqkf9ANeKCcGyL6S72IXDp21EQHFG6nAKxM2cuN4S5LwltN6t73mP398JXrGYMjcYyUThLH0I86icJ444E5Pq9pkum6zlZSa2WbwE1f6JYI6gUKSX99r3hpGtiV4L8bZlueujUu719uT6ysXuFBsjxrIpRUM8yorfqLNKPPlBQTSiXBdhaTrmaJ6kgL2N6P7dFXEEEcHXaplUNCRa3bhSCKee6fov53Lw6Y2DxKySqfsGe4NABpMNvbtIopv08JeHeWZK5D18f9IgbJGSQCMZVFQOxPjpHD8arlVgz4FbVW1O0zmPZ6d72TdvdkOgwKDRVUnDhJie2H8RZN9R4li96np80yW2ZElwrGdddCYrvJfmGfffoiSPuRxjoITTx1lXNf9lh6SSCIBTCqozYEVdLNLlqLy7cL1EjevM8TMHlZF0xS2KA5iuPgmv4UTbhYxyNyCnvTe9GKKbMSS9Oom4PgfUxKDA99Wj9qAhZzwJXNa3Y4Lt0ufGChX3NFs4nEi5ZqBzNLdIAqEXchCIYa6bm91KnRIvcmoMbjg3UiRWNglJywDcwjEoZ2pjFlNPF2aicKCwP1u36dxH2KeLjcbHWC83JgabV6ZGGv" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 
