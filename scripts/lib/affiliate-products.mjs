@@ -1007,6 +1007,8 @@ export function buildModelDeepDiveIdentity(data, locale) {
       modelPickId,
       brandTokens: [],
       modelTokens: [],
+      modelTokenGroups: [],
+      requireFullModelTokens: false,
       codeTokens: [],
       categoryTerms: [],
     };
@@ -1017,16 +1019,31 @@ export function buildModelDeepDiveIdentity(data, locale) {
   const categoryTokens = categoryTerms.flatMap((term) => String(term).toLowerCase().split(/\s+/));
   const brandTokens = brandMatchTokens(brand, categoryTokens);
   const brandLower = brandTokens.map((t) => String(t).toLowerCase());
-  const modelTokens = [...new Set(
-    tokenize(modelName)
-      .filter((t) => !brandLower.some((b) => b.includes(t)) && !categoryTokens.includes(t))
-      .flatMap((t) => [t, ...(WORD_KO_ALIASES[t] ? [WORD_KO_ALIASES[t]] : [])])
-      .filter((t) => {
-        const low = String(t).toLowerCase();
-        return !brandLower.includes(low) && !categoryTokens.includes(low);
-      }),
-  )];
+  // Model words are kept per-word (word + Korean marketplace alias) so a
+  // single-number model can require EVERY model word, not just the digit.
+  // e.g. "Charge 6" → [["charge", "차지"], ["6"]].
+  const modelTokenGroups = tokenize(modelName)
+    .filter((t) => !brandLower.some((b) => b.includes(t)) && !categoryTokens.includes(t))
+    .map((t) => [t, ...(WORD_KO_ALIASES[t] ? [WORD_KO_ALIASES[t]] : [])])
+    .map((group) => [
+      ...new Set(
+        group
+          .map((t) => String(t).toLowerCase())
+          .filter((low) => !brandLower.includes(low) && !categoryTokens.includes(low)),
+      ),
+    ])
+    .filter((group) => group.length > 0);
+  const modelTokens = [...new Set(modelTokenGroups.flat())];
   const codeTokens = extractModelCodeTokens(modelName);
+  // Single-number models ("Charge 6", "PlayStation 5 Pro"): a lone digit is not
+  // an identity of its own. Brand + the digit alone used to pass, so a sibling
+  // from the same brand ("Fitbit Charge 5", "Fitbit Inspire 3", or any listing
+  // that merely mentions "6") could slip through. Require every model word
+  // group (EN word or its KO alias) in addition to the digit (#780 gap ②).
+  const requireFullModelTokens =
+    codeTokens.length > 0 &&
+    codeTokens.every((t) => /^\d$/.test(String(t))) &&
+    modelTokenGroups.length > 0;
   return {
     complete: true,
     brand,
@@ -1034,6 +1051,8 @@ export function buildModelDeepDiveIdentity(data, locale) {
     modelPickId,
     brandTokens,
     modelTokens,
+    modelTokenGroups,
+    requireFullModelTokens,
     codeTokens,
     categoryTerms,
   };
@@ -1077,6 +1096,16 @@ function containsModelCode(haystackLower, code) {
 }
 
 /**
+ * True when every model word group has at least one alias in the (already
+ * normalised) listing name. "Charge 6" needs both a charge/차지 word and the
+ * digit 6; "Fitbit Charge 5" and "Fitbit Inspire 3" fail.
+ */
+function allModelTokenGroupsPresent(nameNorm, groups) {
+  if (!Array.isArray(groups) || groups.length === 0) return false;
+  return groups.every((group) => group.some((t) => containsPhrase(nameNorm, t)));
+}
+
+/**
  * True when a product listing name confirms the target brand AND model of a
  * model deep-dive. A competing known brand in the title always fails.
  */
@@ -1089,7 +1118,13 @@ export function productMatchesModelIdentity(productName, identity) {
   if (!brandTokens.some((t) => containsPhrase(nameNorm, t))) return false;
   const codeTokens = identity.codeTokens ?? [];
   if (codeTokens.length > 0) {
-    return codeTokens.some((t) => containsModelCode(nameNorm, t));
+    if (!codeTokens.some((t) => containsModelCode(nameNorm, t))) return false;
+    // Single-number model (e.g. Fitbit Charge 6): the brand and the digit are
+    // not enough — every model word group must also be present (#780 gap ②).
+    if (identity.requireFullModelTokens === true) {
+      return allModelTokenGroupsPresent(nameNorm, identity.modelTokenGroups ?? []);
+    }
+    return true;
   }
   const modelTokens = identity.modelTokens ?? [];
   if (modelTokens.length === 0) return false;
@@ -1204,6 +1239,10 @@ export function selectRelevantProducts(products, query, options = {}) {
     ? normList([...(options.brandTokens ?? []), ...aliasTokens])
     : [];
   const modelTokens = modelMode ? normList(options.modelTokens ?? []) : [];
+  const modelTokenGroups = modelMode
+    ? (options.modelTokenGroups ?? []).map((group) => normList(group)).filter((group) => group.length > 0)
+    : [];
+  const requireFullModelTokens = Boolean(options.requireFullModelTokens) && modelMode;
   const categoryTerms = modelMode ? normList(options.categoryTerms ?? []) : [];
   const codeTokens = modelMode ? normList(options.codeTokens ?? []) : [];
   const countedTokens = new Set([
@@ -1243,7 +1282,14 @@ export function selectRelevantProducts(products, query, options = {}) {
         if (!brandHit) return;
         if (competingBrandTokens(brandTokens).some((t) => containsPhrase(nameNorm, t))) return;
         if (codeTokens.length > 0) {
-          accept = codeTokens.some((t) => containsModelCode(nameNorm, t));
+          const codeHit = codeTokens.some((t) => containsModelCode(nameNorm, t));
+          if (!codeHit) return;
+          // Single-number model (Fitbit Charge 6): the digit alone never
+          // passes — every model word group (charge/차지 + 6) must match too
+          // (#780 gap ②).
+          accept = requireFullModelTokens
+            ? allModelTokenGroupsPresent(nameNorm, modelTokenGroups)
+            : true;
         } else {
           accept = modelTokens.length > 0 && modelHits.length > 0;
         }
@@ -1507,6 +1553,8 @@ async function collectProductsForLocale(locale, data, options) {
           modelMode,
           brandTokens,
           modelTokens,
+          modelTokenGroups: strictModel ? modelIdentity.modelTokenGroups : [],
+          requireFullModelTokens: strictModel && modelIdentity.requireFullModelTokens === true,
           codeTokens,
           categoryTerms,
           blockedTerms,
@@ -1766,25 +1814,90 @@ export function isExplicitAlternativesHeading(heading) {
   );
 }
 
-/** Product card names inside one section (### N. Name — price, or image alt). */
-function extractSectionCardNames(sectionText) {
-  const names = [];
-  for (const m of String(sectionText ?? "").matchAll(/^###\s+(?:\d+\.\s+)?(.+)$/gm)) {
-    const name = m[1].trim().replace(/\s+—\s+[^—]*$/, "").trim();
-    if (name) names.push(name);
+/** Affiliate link occurrence (href, markdown or bare URL) inside a section. */
+const AFFILIATE_LINK_OCCURRENCE_RE =
+  /https?:\/\/(?:link\.coupang\.com|partners\.coupang\.com|s\.click\.aliexpress\.com)\/[^\s)"'<>]*/gi;
+
+/** Markdown image inside a card: ![alt](url). */
+const CARD_IMAGE_RE = /!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)/g;
+
+/** Card name from a markdown heading: "1. Name — price" → "Name". */
+function cleanCardHeadingName(raw) {
+  return String(raw ?? "")
+    .trim()
+    .replace(/^\d+\.\s+/, "")
+    .replace(/\s+—\s+[^—]*$/, "")
+    .trim();
+}
+
+/** Card name from an affiliate image alt: drops the provider suffix. */
+function cleanCardAltName(alt) {
+  return String(alt ?? "")
+    .trim()
+    .replace(/\s*—\s*official\s+.*$/i, "")
+    .replace(/\s*\([^)]*(?:공식\s*(?:상품\s*)?이미지|official\s+(?:product\s+)?image|official\s+image\s+via)[^)]*\)\s*$/i, "")
+    .replace(/\s+official\s+image\s+via\s+.*$/i, "")
+    .trim();
+}
+
+/** True for the generic fallback alt that carries no product identity. */
+function isGenericCardAlt(alt) {
+  const raw = String(alt ?? "").trim();
+  return /^official\s+product\s+listing\b/i.test(raw) || /^공식\s*(?:상품\s*)?이미지/.test(raw);
+}
+
+/**
+ * One entry per affiliate link occurrence in a section, carrying the product
+ * card name that owns that link.
+ *
+ * Card evidence is read from the lines between the previous affiliate link
+ * and this one: a card heading (#### / ###), the affiliate image alt, or the
+ * legacy bold product line ("**Name** — price"). A new heading starts a new
+ * card and drops the previous card's evidence; an affiliate image alt outranks
+ * the heading (the alt is the listing's own product name, so a prose ###
+ * subheading above a legacy card is no longer mistaken for the card name).
+ *
+ * A link with no card evidence of its own gets `name: null` — the caller fails
+ * closed (#780 gap ①: a bare affiliate link mixed into a section that already
+ * has a valid card heading used to escape inspection entirely).
+ */
+function extractAffiliateLinkCards(sectionText) {
+  const lines = String(sectionText ?? "").split("\n");
+  const cards = [];
+  let evidence = null;
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    const trimmed = line.trim();
+    // The H2 section heading itself is not card evidence.
+    if (i === 0 && /^##\s+/.test(trimmed)) continue;
+    if (/^####\s+/.test(trimmed)) {
+      const name = cleanCardHeadingName(trimmed.replace(/^####\s+/, ""));
+      evidence = name ? { name, source: "heading4", rank: 3 } : null;
+    } else if (/^###\s+/.test(trimmed)) {
+      const name = cleanCardHeadingName(trimmed.replace(/^###\s+/, ""));
+      evidence = name ? { name, source: "heading3", rank: 2 } : null;
+    }
+    for (const m of trimmed.matchAll(CARD_IMAGE_RE)) {
+      if (!/coupang|aliexpress/i.test(m[2])) continue;
+      const alt = cleanCardAltName(m[1]);
+      if (alt && !isGenericCardAlt(alt) && (!evidence || evidence.rank < 4)) {
+        evidence = { name: alt, source: "alt", rank: 4 };
+      }
+    }
+    // Legacy bold-card format: "**Product name** — 123,000원 …". Label-style
+    // bolds such as "**Strengths:** …" have no dash and never match.
+    const bold = trimmed.match(/^\*\*([^*\n]+)\*\*\s*[—–-]\s*/);
+    if (bold) {
+      const name = String(bold[1]).trim().replace(/[:：]$/, "");
+      if (name && !evidence) evidence = { name, source: "bold", rank: 1 };
+    }
+    const linkCount = [...line.matchAll(AFFILIATE_LINK_OCCURRENCE_RE)].length;
+    for (let k = 0; k < linkCount; k += 1) {
+      cards.push(evidence ?? { name: null, source: null, rank: 0 });
+      evidence = null;
+    }
   }
-  if (names.length > 0) return names;
-  for (const m of String(sectionText ?? "").matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)) {
-    if (!/coupang|aliexpress/i.test(m[2])) continue;
-    const alt = m[1]
-      .trim()
-      .replace(/\s*—\s*official\s+.*?(?:listing image|product image)\s*$/i, "")
-      .replace(/\s*\([^)]*공식 상품 이미지\)\s*$/, "")
-      .replace(/\s*—\s*[^—]*(?:공식 상품 이미지|listing image)\s*$/, "")
-      .trim();
-    if (alt) names.push(alt);
-  }
-  return names;
+  return cards;
 }
 
 /** Known brands detected in a product name ({ key, tokens }). */
@@ -1808,7 +1921,7 @@ function alternativesSectionNamesCardBrand(sectionText, cardName) {
   // product name being checked) must not count as the article naming the brand.
   const prose = String(sectionText ?? "")
     .split("\n")
-    .filter((line) => !/^###\s/.test(line.trim()))
+    .filter((line) => !/^#{3,6}\s/.test(line.trim()))
     .join("\n")
     .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
     .replace(/<[^>]+>/g, " ")
@@ -1823,20 +1936,33 @@ function alternativesSectionNamesCardBrand(sectionText, cardName) {
  * Check every affiliate card of a model deep-dive against the target
  * brand/model identity. Cards in an explicit alternatives section pass only
  * when that section's visible text names the card's brand.
+ *
+ * Every affiliate link is its own audit unit: a link with no card heading /
+ * alt / bold product name above it fails closed instead of being skipped.
+ * `###` subheadings that carry no affiliate link (prose subheadings, legacy
+ * `####`/bold cards) are not affiliate cards and are no longer treated as
+ * card names.
  */
 export function auditModelDeepDiveAffiliateCards(body, identity) {
   const issues = [];
   for (const section of splitH2Sections(body)) {
     if (!AFFILIATE_LINK_HOST_RE.test(section.text)) continue;
     const isAlt = isExplicitAlternativesHeading(section.heading);
-    const cardNames = extractSectionCardNames(section.text);
-    if (cardNames.length === 0) {
+    const cards = extractAffiliateLinkCards(section.text);
+    if (cards.length === 0) {
       issues.push(
         `model-deep-dive affiliate link in "${section.heading || "(intro)"}" could not be matched to a product card — fail-closed`,
       );
       continue;
     }
-    for (const cardName of cardNames) {
+    for (const card of cards) {
+      if (!card.name) {
+        issues.push(
+          `model-deep-dive affiliate link in "${section.heading || "(intro)"}" has no product card heading — fail-closed`,
+        );
+        continue;
+      }
+      const cardName = card.name;
       if (productMatchesModelIdentity(cardName, identity)) continue;
       if (isAlt && alternativesSectionNamesCardBrand(section.text, cardName)) continue;
       const short = cardName.length > 90 ? `${cardName.slice(0, 87)}...` : cardName;
