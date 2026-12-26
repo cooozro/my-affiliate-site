@@ -1,0 +1,38 @@
+{
+  "slug": "2026-under-300-cross-category-winter-scenario-guide",
+  "hash": "a1f8eb4dae22ff484636cbc5fac47450658cb13069db5cf23c44337937e0e3e3",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "Both EN and Korean editions are substantive, original cross-category budgeting scenario guides complete with transparent pricing anchors, realistic trade-offs, and clear affiliate disclosures in both locales.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or doorway-style spam. Content provides genuine consumer budgeting frameworks."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "High editorial value with concrete metrics (CADR, CFM/W, Wh/$), real-world scenario breakdowns, and TCO considerations."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Affiliate disclosure is present prominently near the top of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "All figures, MSRP anchors, and technical metrics are logically consistent and appropriately qualified with reference dates."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Full parity between English and Korean editions in structure, tone, scenario depth, and safety disclosures."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-26T03:27:11.138Z"
+}

@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-25T23:14:45.882Z",
-  "nextPublishAt": "2026-12-26T01:35:54.035Z",
-  "scheduledGapHours": 2.35,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-26T03:27:13.939Z",
+  "nextPublishAt": "2026-12-26T04:38:18.637Z",
+  "scheduledGapHours": 1.18,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-26",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-26",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-bluetooth-speakers-sony-xg500-review",
-      "topic": {
-        "id": "bluetooth-speakers",
-        "cluster": "audio"
-      },
-      "at": "2026-08-21T01:52:46.207Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-bluetooth-speakers-sony-xg500-review",
-        "https://www.aipick.shop/ko/blog/2026-bluetooth-speakers-sony-xg500-review"
-      ]
-    },
     {
       "action": "write",
       "slug": "2026-budget-tablets-reading-video-scenario-guide",
@@ -663,17 +650,24 @@
         "https://www.aipick.shop/en/blog/2026-dishwashers-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-dishwashers-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-refrigerators-model-deep-dive",
+      "topic": {
+        "id": "refrigerators",
+        "cluster": "large-appliances"
+      },
+      "at": "2026-12-26T03:27:13.939Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-refrigerators-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-refrigerators-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "coffee-machines",
-      "category": "kitchen",
-      "taxonomyGroup": "주방가전/소형주방",
-      "at": "2026-12-22T05:45:53.526Z"
-    },
     {
       "id": "budget-smartphones",
       "cluster": "smartphones",
@@ -834,6 +828,11 @@
       "id": "dishwashers",
       "cluster": "kitchen",
       "at": "2026-12-25T23:14:45.895Z"
+    },
+    {
+      "id": "refrigerators",
+      "cluster": "large-appliances",
+      "at": "2026-12-26T03:27:13.949Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-25",
@@ -1339,21 +1338,28 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-26T00:29:35.413Z",
-    "issueCount": 2,
+    "at": "2026-12-26T03:27:06.683Z",
+    "issueCount": 3,
     "issues": [
       {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (111min past slot, KST 2026-12-26)",
+        "severity": "error"
+      },
+      {
         "code": "draft-integrity-issues",
-        "message": "1 draft(s) have publish gate issues",
+        "message": "2 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
-        "code": "low-draft-buffer",
-        "message": "Draft buffer 5/6",
-        "severity": "info"
+        "code": "stale-cursor-replenish",
+        "message": "Cursor replenish pending 252min",
+        "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-25T05:00:06.890Z",

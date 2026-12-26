@@ -3,16 +3,16 @@ title: >-
   Samsung Bespoke AI 4-Door 905L RM70F90R2ZD: 539 + 366 L, 52.67 kWh a Month,
   ₩101,000 a Year, and a 912 × 1,830 × 922 mm Footprint
 description: >-
-  Samsung Bespoke AI 4-Door 905L RM70F90R2ZD: KEMCO Grade 2, 52.67 kWh/month, ₩101,000/year, 912×1,830×922 mm, 130 kg, ₩1,799,000 on Coupang (25 Dec 2026).
-date: '2026-12-24'
-createdAt: '2026-12-24T15:00:00.000Z'
+  Samsung Bespoke AI 4-Door 905L RM70F90R2ZD: KEMCO Grade 2, 52.67 kWh/month,
+  ₩101,000/year, 912×1,830×922 mm, 130 kg, ₩1,799,000 on Coupang (25 Dec 2026).
+date: '2026-12-26'
 tags:
   - Samsung Bespoke
   - RM70F90R2ZD
   - 4-door refrigerator
   - large refrigerator
   - winter kitchen
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: refrigerators
@@ -21,13 +21,14 @@ liveData: false
 modelPickId: samsung-rm70f90r2zd
 modelPickBrand: Samsung
 modelPickName: Bespoke AI 4-Door 905L RM70F90R2ZD
-pressKitGallery: 'https://www.samsung.com/sec/refrigerators/french-door-rm70f90r2zd-d2c/RM70F90R2ZD/'
+pressKitGallery: >-
+  https://www.samsung.com/sec/refrigerators/french-door-rm70f90r2zd-d2c/RM70F90R2ZD/
 imageSearchKeywords:
   - modern refrigerator kitchen
   - Samsung Bespoke 4-Door refrigerator
   - French door refrigerator kitchen
 automationBuffer: true
-updatedAt: '2026-12-25T10:30:00.000Z'
+updatedAt: '2026-12-26T03:27:12.103Z'
 coverImage: >-
   /images/posts/2026-refrigerators-model-deep-dive/modern-refrigerator-kitchen-samsung-bespoke-4-door-cover.jpg
 coverImageAlt: >-
@@ -39,6 +40,7 @@ coverImageProvider: pexels
 coverImageAssetId: 6987720
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/6987720/pexels-photo-6987720.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-26T03:27:12.103Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below were retrieved from the Coupang Partners affiliate API on 24 December 2026; prices are updated to public tracking on 25 December 2026 and change often. Product selection follows published specs and listed prices — not commission rates.
 

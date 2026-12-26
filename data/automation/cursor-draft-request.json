@@ -121,5 +121,7 @@
   "lastFailure": {
     "at": "2026-12-26T00:33:14.925Z",
     "message": "Draft \"2026-under-300-cross-category-winter-scenario-guide\" would fail publish slot:\n  • 2026-under-300-cross-category-winter-scenario-guide: Gemini review missing — run \"node scripts/automation/gemini-review.mjs 2026-under-300-cross-category-winter-scenario-guide\" (publish-slot runs it automatically)\n  • 2026-under-300-cross-category-winter-scenario-guide/en.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected\n  • 2026-under-300-cross-category-winter-scenario-guide/ko.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected"
-  }
+  },
+  "refreshedAt": "2026-12-26T03:27:14.483Z",
+  "note": "Pending replenish still needed (buffer empty)."
 }
