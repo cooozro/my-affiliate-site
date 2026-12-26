@@ -1,0 +1,38 @@
+{
+  "slug": "2026-meta-solo-apartment-essentials-checklist-20261226",
+  "hash": "24d3aae851d1cae56f9524a4ea7b846d1bb1b69eb78db5c397e437f33f39ee00",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The English and Korean editions present a comprehensive, well-structured 2026 solo apartment appliance checklist. Both feature clear affiliate disclosures, realistic price snapshots, balanced pros/cons, and high editorial utility without violating AdSense policies.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, doorway tactics, or misleading promises. Strictly policy-safe editorial guide."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "High utility with specific floor plan metrics (40 cm lanes), circuit load math (15 A), year-round TCO considerations, and distinct category scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear and prominent affiliate disclosure present at the very beginning of both the English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are appropriately grounded in specifications, retail snapshots, and practical electrical constraints without absolute medical or performance guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Complete parity between en.md and ko.md with accurate localized price references, matched tables, and consistent structure."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-26T13:46:19.841Z"
+}
