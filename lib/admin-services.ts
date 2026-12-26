@@ -45,26 +45,42 @@ function contentBranch(): string {
   );
 }
 
+export const PUBLIC_READ_TAG = "aipick-github-public";
+
 /**
  * Public markdown reads for the live site.
  * Prefer raw.githubusercontent.com (no Contents API rate-limit burn). Fall back
  * to the authenticated Contents API when the repo is private or raw misses.
+ *
+ * Callers that run inside an ISR route (so the response can be cached) pass
+ * `{ revalidate }` to keep the file in the Data Cache; admin/edit paths omit it
+ * and keep the original no-store read so saves show immediately.
  */
-export async function readGithubFilePublic(path: string): Promise<{
+export async function readGithubFilePublic(
+  path: string,
+  options?: { revalidate?: number },
+): Promise<{
   content: string;
   sha: string;
 }> {
   const rawUrl = `https://raw.githubusercontent.com/${getRepo()}/${contentBranch()}/${path}`;
   try {
     const res = await fetch(rawUrl, {
-      headers: {
-        Accept: "text/plain",
-        // Bust intermediary caches so admin publish/save shows immediately.
-        "Cache-Control": "no-cache",
-      },
-      // force-dynamic article pages must not serve a stale markdown snapshot
-      // (stale cover paths → broken hero / wrong body images).
-      cache: "no-store",
+      headers:
+        options?.revalidate !== undefined
+          ? { Accept: "text/plain" }
+          : {
+              Accept: "text/plain",
+              // Bust intermediary caches so admin publish/save shows immediately.
+              "Cache-Control": "no-cache",
+            },
+      ...(options?.revalidate !== undefined
+        ? { next: { revalidate: options.revalidate, tags: [PUBLIC_READ_TAG] } }
+        : {
+            // force-dynamic article pages must not serve a stale markdown snapshot
+            // (stale cover paths → broken hero / wrong body images).
+            cache: "no-store" as const,
+          }),
     });
     if (res.ok) {
       return { content: await res.text(), sha: "" };
@@ -76,7 +92,38 @@ export async function readGithubFilePublic(path: string): Promise<{
   if (!process.env.GITHUB_TOKEN?.trim()) {
     throw new Error(`GitHub public read failed (no token): ${path}`);
   }
+  if (options?.revalidate !== undefined) {
+    const data = (await githubRequestCached(path, options.revalidate)) as {
+      content: string;
+      sha: string;
+    };
+    return {
+      content: Buffer.from(data.content, "base64").toString("utf8"),
+      sha: data.sha,
+    };
+  }
   return readGithubFile(path);
+}
+
+/** Authenticated Contents API read cached in the Data Cache (ISR-safe). */
+async function githubRequestCached(path: string, revalidate: number) {
+  const response = await fetch(
+    `${GITHUB_API}/repos/${getRepo()}/contents/${path}`,
+    {
+      headers: {
+        Authorization: `Bearer ${getToken()}`,
+        Accept: "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+      },
+      next: { revalidate, tags: [PUBLIC_READ_TAG] },
+    },
+  );
+  if (!response.ok) {
+    const body = await response.text();
+    throw new Error(`GitHub API ${response.status}: ${body}`);
+  }
+  if (response.status === 204) return null;
+  return response.json();
 }
 
 export async function readGithubFile(path: string): Promise<{
@@ -148,6 +195,19 @@ export async function listGithubDirectory(
   const data = await githubRequest(dirPath);
   if (!Array.isArray(data)) return [];
   return data as GithubContentEntry[];
+}
+
+/**
+ * Directory listing cached in the Data Cache — for ISR routes that must stay
+ * statically renderable (the no-store listing above opts a route into dynamic
+ * rendering).
+ */
+export async function listGithubDirectoryCached(
+  dirPath: string,
+  options: { revalidate: number },
+): Promise<GithubContentEntry[]> {
+  const data = await githubRequestCached(dirPath, options.revalidate);
+  return Array.isArray(data) ? (data as GithubContentEntry[]) : [];
 }
 
 async function safeDeleteGithubFile(filePath: string, message: string) {

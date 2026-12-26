@@ -7,25 +7,38 @@ import {
   buildBlogPostPageJsonLd,
 } from "@/lib/guardian";
 import type { Locale } from "@/lib/i18n/config";
+import { isValidLocale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { localizedPath } from "@/lib/i18n/paths";
 import { enrichPost } from "@/lib/enrich-post";
+import { getAllStaticBlogParams } from "@/lib/posts";
 import { getPostBySlugLive } from "@/lib/posts-live";
 import { siteConfig } from "@/lib/site";
 
-export const dynamic = "force-dynamic";
+// ISR: every known post is prerendered at build (generateStaticParams) and
+// refreshed at most once an hour on revalidation — not once per request.
+// Keep in sync with LIVE_POST_REVALIDATE in lib/posts-live.ts (Next needs a literal).
+export const revalidate = 3600;
 
 type PageProps = {
   params: Promise<{ locale: string; slug: string }>;
 };
 
+// Slugs published after the build (or live GitHub-only commits) still render
+// on demand and are then cached like any other ISR page.
 export const dynamicParams = true;
+
+export function generateStaticParams() {
+  return getAllStaticBlogParams().map(({ locale, slug }) => ({ locale, slug }));
+}
 
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { locale: localeParam, slug } = await params;
-  const locale = localeParam as Locale;
+  // Unknown first segment (e.g. /wp-login.php/blog/x bot probes) → 404.
+  if (!isValidLocale(localeParam)) notFound();
+  const locale: Locale = localeParam;
   const dict = await getDictionary(locale);
 
   try {
@@ -38,7 +51,8 @@ export async function generateMetadata({
 
 export default async function BlogPostPage({ params }: PageProps) {
   const { locale: localeParam, slug } = await params;
-  const locale = localeParam as Locale;
+  if (!isValidLocale(localeParam)) notFound();
+  const locale: Locale = localeParam;
 
   let post;
   try {

@@ -28,6 +28,7 @@ const ko: Dictionary = {
     searchPlaceholder: "제목·주제로 글 검색…",
     searchLabel: "글 검색",
     searchNoResults: "검색 결과가 없습니다.",
+    searchLoading: "검색 색인을 불러오는 중…",
     moreArticles: "이전 글",
   },
   blog: {

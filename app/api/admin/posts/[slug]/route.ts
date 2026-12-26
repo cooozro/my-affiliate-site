@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { revalidatePath, revalidateTag } from "next/cache";
+import { PUBLIC_READ_TAG } from "@/lib/admin-services";
 import {
   canAccessAdmin,
   getAdminSessionFromCookies,
@@ -27,6 +28,8 @@ async function requireAdmin(request: Request) {
 
 function bustPublicPostCaches(slug: string) {
   revalidateTag(AIPICK_POSTS_CACHE_TAG, { expire: 0 });
+  // Also drop the cached GitHub markdown reads behind the ISR pages.
+  revalidateTag(PUBLIC_READ_TAG, { expire: 0 });
   revalidatePath("/en");
   revalidatePath("/ko");
   revalidatePath(`/en/blog/${slug}`);

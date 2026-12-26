@@ -52,5 +52,12 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"],
+  // Only paths that do NOT already carry a locale prefix need this proxy.
+  // /ko/..., /en/... pages and RSC payloads, /api, /admin, metadata files and
+  // static assets (any path with a file extension, incl. /images/...) skip it.
+  // Vercel bills Routing Middleware as Fluid Active CPU, so running it before
+  // every CDN-cached page/image request was pure overhead.
+  matcher: [
+    "/((?!ko(?:/|$)|en(?:/|$)|api(?:/|$)|admin(?:/|$)|_next/|images/|favicon\\.ico|robots\\.txt|sitemap\\.xml|.*\\..*).*)",
+  ],
 };

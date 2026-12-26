@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { HomeHero } from "@/components/home-hero";
 import { HomePostList } from "@/components/home-post-list";
 import { CONTENT_SHELL } from "@/lib/layout";
-import { locales, ogLocales, type Locale } from "@/lib/i18n/config";
+import {
+  isValidLocale,
+  locales,
+  ogLocales,
+  type Locale,
+} from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { localizedPath } from "@/lib/i18n/paths";
 import { getHomePostsLive } from "@/lib/posts-live";
@@ -12,13 +18,19 @@ type PageProps = {
   params: Promise<{ locale: string }>;
 };
 
-export const dynamic = "force-dynamic";
+// ISR: prerendered at build and refreshed at most every 30 minutes, so page
+// views and crawler hits are served from cache instead of running a Function
+// (Fluid Active CPU). New publishes still go live via the deploy they trigger.
+export const revalidate = 1800;
 
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { locale: localeParam } = await params;
-  const locale = localeParam as Locale;
+  // Any single-segment path (e.g. /wp-login.php bot probes) lands here as an
+  // "invalid locale". 404 it up front instead of crashing in getDictionary.
+  if (!isValidLocale(localeParam)) notFound();
+  const locale: Locale = localeParam;
   const dict = await getDictionary(locale);
 
   return {
@@ -41,7 +53,8 @@ export async function generateMetadata({
 
 export default async function HomePage({ params }: PageProps) {
   const { locale: localeParam } = await params;
-  const locale = localeParam as Locale;
+  if (!isValidLocale(localeParam)) notFound();
+  const locale: Locale = localeParam;
   const dict = await getDictionary(locale);
   const posts = await getHomePostsLive(locale);
 

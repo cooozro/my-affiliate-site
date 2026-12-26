@@ -8,84 +8,131 @@ import {
   useRef,
   useState,
 } from "react";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname } from "next/navigation";
 import type { Locale } from "@/lib/i18n/config";
-import type { HomePost } from "@/lib/posts";
+import type { PostMeta } from "@/lib/posts";
 import type { Dictionary } from "@/messages/en";
 import { PostCard } from "@/components/post-card";
 import { PostThumbnail } from "@/components/post-thumbnail";
 
 type HomePostListProps = {
-  posts: HomePost[];
+  posts: PostMeta[];
   locale: Locale;
   labels: Dictionary["home"];
 };
 
 const URL_SYNC_DELAY_MS = 350;
 
+type SearchIndexStatus = "idle" | "loading" | "ready" | "error";
+
 function normalizeQuery(value: string) {
   return value.trim().toLowerCase();
 }
 
-function matchesPost(post: HomePost, query: string) {
-  if (!query) return true;
-  return post.searchText.includes(query);
+function readQueryFromLocation() {
+  if (typeof window === "undefined") return "";
+  return new URLSearchParams(window.location.search).get("q") ?? "";
+}
+
+/** Title/description/tags fallback used until (or if) the full-text index loads. */
+function fallbackSearchText(post: PostMeta) {
+  return [post.title, post.description, ...(post.tags ?? []), post.slug.replace(/-/g, " ")]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function textForPost(post: PostMeta, searchIndex: Map<string, string> | null) {
+  if (searchIndex) return searchIndex.get(post.slug) ?? "";
+  return fallbackSearchText(post);
 }
 
 function HomePostListContent({ posts, locale, labels }: HomePostListProps) {
-  const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
-  const urlQuery = searchParams.get("q") ?? "";
-  const [query, setQuery] = useState(urlQuery);
+  const [query, setQuery] = useState("");
+  const [urlReady, setUrlReady] = useState(false);
+  const [searchIndex, setSearchIndex] = useState<Map<string, string> | null>(null);
+  const [indexStatus, setIndexStatus] = useState<SearchIndexStatus>("idle");
   const isComposingRef = useRef(false);
-  const skipUrlEchoRef = useRef(false);
+  const indexRequestedRef = useRef(false);
 
-  // Home / back-forward: apply URL to the input without fighting IME.
+  // The full-text index (both locales, all bodies) is served from its own ISR
+  // endpoint and fetched only when the visitor uses the search box, so the
+  // homepage HTML stays small.
+  const ensureSearchIndex = useCallback(() => {
+    if (indexRequestedRef.current) return;
+    indexRequestedRef.current = true;
+    setIndexStatus("loading");
+    fetch(`/api/search-index/${locale}`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json() as Promise<[string, string][]>;
+      })
+      .then((rows) => {
+        setSearchIndex(new Map(Array.isArray(rows) ? rows : []));
+        setIndexStatus("ready");
+      })
+      .catch(() => {
+        // Fallback: keep filtering on title/description/tags only.
+        setIndexStatus("error");
+      });
+  }, [locale]);
+
+  // Read ?q= on load and on back/forward. Done from window.location instead of
+  // next/navigation's useSearchParams: that hook opts the whole list out of
+  // static prerendering, which would leave the homepage HTML without articles.
   useEffect(() => {
-    if (skipUrlEchoRef.current) {
-      skipUrlEchoRef.current = false;
-      return;
+    // Syncing from the URL (external browser state) on mount / back-forward.
+    const initial = readQueryFromLocation();
+    if (initial) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setQuery(initial);
+      ensureSearchIndex();
     }
-    if (isComposingRef.current) return;
-    setQuery(urlQuery);
-  }, [urlQuery]);
+    setUrlReady(true);
+    const onPopState = () => setQuery(readQueryFromLocation());
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, [ensureSearchIndex]);
 
   const pushQueryToUrl = useCallback(
     (value: string) => {
       const trimmed = value.trim();
-      const current = searchParams.get("q") ?? "";
+      const params = new URLSearchParams(window.location.search);
+      const current = params.get("q") ?? "";
       if (trimmed === current) return;
 
-      const params = new URLSearchParams(searchParams.toString());
       if (trimmed) {
         params.set("q", trimmed);
       } else {
         params.delete("q");
       }
       const qs = params.toString();
-      skipUrlEchoRef.current = true;
-      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+      // history.replaceState keeps this a client-side update: no RSC round trip
+      // to the server for every keystroke.
+      window.history.replaceState(null, "", qs ? `${pathname}?${qs}` : pathname);
     },
-    [pathname, router, searchParams],
+    [pathname],
   );
 
   // Debounce URL updates so Korean IME composition is not interrupted.
   useEffect(() => {
-    if (isComposingRef.current) return;
+    if (!urlReady || isComposingRef.current) return;
 
     const timer = window.setTimeout(() => {
       pushQueryToUrl(query);
     }, URL_SYNC_DELAY_MS);
 
     return () => window.clearTimeout(timer);
-  }, [query, pushQueryToUrl]);
+  }, [query, urlReady, pushQueryToUrl]);
 
   const filtered = useMemo(() => {
     const q = normalizeQuery(query);
     if (!q) return posts;
-    return posts.filter((post) => matchesPost(post, q));
-  }, [posts, query]);
+    return posts.filter((post) => textForPost(post, searchIndex).includes(q));
+  }, [posts, query, searchIndex]);
+  const indexPending =
+    Boolean(normalizeQuery(query)) && indexStatus === "loading" && !searchIndex;
 
   const featured = filtered[0];
   const gridPosts = filtered.slice(1, 11);
@@ -101,7 +148,11 @@ function HomePostListContent({ posts, locale, labels }: HomePostListProps) {
           id="home-post-search"
           type="search"
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            if (e.target.value.trim()) ensureSearchIndex();
+          }}
+          onFocus={ensureSearchIndex}
           onCompositionStart={() => {
             isComposingRef.current = true;
           }}
@@ -127,7 +178,7 @@ function HomePostListContent({ posts, locale, labels }: HomePostListProps) {
 
       {filtered.length === 0 ? (
         <p className="rounded-xl border border-dashed border-border bg-muted/40 p-8 text-center font-sans text-sm text-muted-foreground">
-          {labels.searchNoResults}
+          {indexPending ? labels.searchLoading : labels.searchNoResults}
         </p>
       ) : (
         <div className="space-y-8">

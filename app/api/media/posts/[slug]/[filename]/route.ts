@@ -18,6 +18,9 @@ const MIME: Record<string, string> = {
   ".gif": "image/gif",
 };
 
+const MEDIA_CACHE_CONTROL =
+  "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400";
+
 function safeName(input: string): string | null {
   const base = path.basename(input);
   if (!base) return null;
@@ -73,7 +76,10 @@ export async function GET(_request: Request, context: RouteContext) {
       status: 200,
       headers: {
         "Content-Type": contentType,
-        "Cache-Control": "public, max-age=300, stale-while-revalidate=86400",
+        // Body images change rarely; cache at the CDN for an hour and serve
+        // stale for a day while revalidating instead of re-reading GitHub
+        // every 5 minutes per image.
+        "Cache-Control": MEDIA_CACHE_CONTROL,
       },
     });
   }
@@ -90,7 +96,7 @@ export async function GET(_request: Request, context: RouteContext) {
       status: 200,
       headers: {
         "Content-Type": contentType,
-        "Cache-Control": "public, max-age=60, stale-while-revalidate=86400",
+        "Cache-Control": MEDIA_CACHE_CONTROL,
       },
     });
   } catch {

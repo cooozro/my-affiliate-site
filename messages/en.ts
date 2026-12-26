@@ -26,6 +26,7 @@ const en = {
     searchPlaceholder: "Search articles by title or topic…",
     searchLabel: "Search articles",
     searchNoResults: "No articles match your search.",
+    searchLoading: "Loading search index…",
     moreArticles: "More articles",
   },
   blog: {
