@@ -1367,28 +1367,16 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-26T06:23:49.571Z",
-    "issueCount": 3,
+    "at": "2026-12-26T06:33:34.537Z",
+    "issueCount": 1,
     "issues": [
-      {
-        "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (105min past slot, KST 2026-12-26)",
-        "severity": "error"
-      },
       {
         "code": "draft-integrity-issues",
         "message": "3 draft(s) have publish gate issues",
         "severity": "warning"
-      },
-      {
-        "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 526029min",
-        "severity": "warning"
       }
     ],
-    "repairs": [
-      "marked-slot-catch-up"
-    ]
+    "repairs": []
   },
   "lastPublishSkipReason": {
     "at": "2026-12-25T05:00:06.890Z",
