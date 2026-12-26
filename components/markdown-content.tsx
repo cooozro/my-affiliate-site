@@ -160,11 +160,11 @@ const markdownComponents: Components = {
       return null;
     }
 
-    // Body uploads are on GitHub before Vercel finishes copying public/.
-    // Route through /api/media so preview works immediately after insert.
-    const resolvedSrc = src.startsWith("/images/posts/")
-      ? src.replace("/images/posts/", "/api/media/posts/")
-      : src;
+    // Keep the static `/images/posts/...` src so deployed files are served by
+    // the static host/CDN (Workers Static Assets = 0 ms CPU). Images uploaded
+    // since the last deploy miss the static file and are rewritten by
+    // next.config.js (afterFiles) to /api/media/posts/... → GitHub fallback.
+    const resolvedSrc = src;
 
     return (
       <span className="my-8 block overflow-hidden rounded-xl border border-border/60">

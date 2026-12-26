@@ -63,13 +63,6 @@ export function extractRenderableHtml(content: string): string {
   return trimmed;
 }
 
-export function rewritePostMediaSrc(html: string): string {
-  return html.replace(
-    /(\bsrc=(["']))\/images\/posts\//gi,
-    "$1/api/media/posts/",
-  );
-}
-
 /** Admin/manual HTML is trusted; still strip obvious script vectors. */
 export function stripDangerousHtml(html: string): string {
   return html
@@ -79,10 +72,16 @@ export function stripDangerousHtml(html: string): string {
     .replace(/\son[a-z]+\s*=\s*[^\s>]+/gi, "");
 }
 
+/**
+ * Body images keep their static `/images/posts/...` src: files shipped in
+ * `public/images` are served straight from the static host (Cloudflare Workers
+ * Static Assets = 0 ms CPU; Vercel CDN = no Function invocation). Images that
+ * are not in the current deploy (fresh admin uploads) miss the static file and
+ * are caught by the `afterFiles` rewrite in next.config.js to
+ * `/api/media/posts/...` (GitHub fallback).
+ */
 export function prepareHtmlDocument(content: string): string {
-  return rewritePostMediaSrc(
-    stripDangerousHtml(extractRenderableHtml(content)),
-  );
+  return stripDangerousHtml(extractRenderableHtml(content));
 }
 
 export function normalizePostImageSrc(src: string): string {

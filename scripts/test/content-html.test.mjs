@@ -19,7 +19,25 @@ test("extracts article from full HTML document", () => {
   assert.match(extracted, /^<article/);
   assert.doesNotMatch(extracted, /DOCTYPE|<\/html>/i);
   const prepared = prepareHtmlDocument(full);
-  assert.match(prepared, /\/api\/media\/posts\/a\/b\.jpg/);
+  // Body images keep their static path so deployed files are served by the
+  // static host (Workers Static Assets / Vercel CDN). The /api/media fallback
+  // for not-yet-deployed uploads is the afterFiles rewrite in next.config.js.
+  assert.match(prepared, /src="\/images\/posts\/a\/b\.jpg"/);
+  assert.doesNotMatch(prepared, /\/api\/media\/posts\//);
+});
+
+test("next.config rewrites /images/posts misses to /api/media/posts after files", async () => {
+  const { createRequire } = await import("node:module");
+  const require = createRequire(import.meta.url);
+  const nextConfig = require("../../next.config.js");
+  const rewrites = await nextConfig.rewrites();
+  assert.deepEqual(rewrites.beforeFiles, []);
+  assert.deepEqual(rewrites.afterFiles, [
+    {
+      source: "/images/posts/:path*",
+      destination: "/api/media/posts/:path*",
+    },
+  ]);
 });
 
 test("keeps later sections when translator inserts early </article></body></html>", () => {

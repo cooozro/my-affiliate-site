@@ -16,9 +16,11 @@ import { getPostBySlugLive } from "@/lib/posts-live";
 import { siteConfig } from "@/lib/site";
 
 // ISR: every known post is prerendered at build (generateStaticParams) and
-// refreshed at most once an hour on revalidation — not once per request.
+// refreshed at most once every 6 hours on revalidation (was 1h; Cloudflare
+// Workers free plan is 10 ms CPU per request) — not once per request. Post
+// bodies rarely change and every publish triggers a fresh Vercel deploy.
 // Keep in sync with LIVE_POST_REVALIDATE in lib/posts-live.ts (Next needs a literal).
-export const revalidate = 3600;
+export const revalidate = 21600;
 
 type PageProps = {
   params: Promise<{ locale: string; slug: string }>;

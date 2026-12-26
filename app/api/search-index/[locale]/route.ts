@@ -8,7 +8,9 @@ import { LIVE_HOME_REVALIDATE, getSearchIndexLive } from "@/lib/posts-live";
 // locales + the post's own body as a de-duplicated keyword bag, ~0.94 MB for
 // 102 posts (it was 3.53 MB with both full bodies, ~78% of Vercel's 4.5 MB
 // function response cap). Keep it well under that cap as posts accumulate.
-export const revalidate = 1800;
+// ISR window 2h (was 30 min; Cloudflare Workers free plan is 10 ms CPU per
+// request). Keep in sync with LIVE_HOME_REVALIDATE in lib/posts-live.ts.
+export const revalidate = 7200;
 export const dynamicParams = false;
 
 type RouteContext = {
@@ -33,7 +35,10 @@ export async function GET(_request: Request, context: RouteContext) {
 
   return NextResponse.json(rows, {
     headers: {
-      "Cache-Control": `public, max-age=${LIVE_HOME_REVALIDATE}, s-maxage=${LIVE_HOME_REVALIDATE}, stale-while-revalidate=86400`,
+      // Browser cache stays short (10 min, same as the RSS feed) so a
+      // returning visitor sees new posts quickly; the CDN/edge side follows
+      // the ISR window.
+      "Cache-Control": `public, max-age=600, s-maxage=${LIVE_HOME_REVALIDATE}, stale-while-revalidate=86400`,
     },
   });
 }
