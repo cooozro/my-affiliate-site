@@ -1,19 +1,19 @@
 ---
 title: >-
-  Cuchen Brain IH 6-Person CRH-TWK0670W: 1,200 W, Grade 1, ₩13,000 a Year,
-  and a 258 × 355 × 271 mm Footprint
+  Cuchen Brain IH 6-Person CRH-TWK0670W: 1,200 W, Grade 1, ₩13,000 a Year, and a
+  258 × 355 × 271 mm Footprint
 description: >-
-  Cuchen Brain IH electric pressure rice cooker CRH-TWK0670W (6-person): KEMCO Grade 1,
-  ₩13,000/yr, 258×355×271 mm, 5.35 kg, ₩162,820 on Coupang (25 Dec 2026).
-date: '2026-12-25'
-createdAt: '2026-12-25T02:15:00.000Z'
+  Cuchen Brain IH electric pressure rice cooker CRH-TWK0670W (6-person): KEMCO
+  Grade 1, ₩13,000/yr, 258×355×271 mm, 5.35 kg, ₩162,820 on Coupang (25 Dec
+  2026).
+date: '2026-12-26'
 tags:
   - Cuchen
   - CRH-TWK0670W
   - electric pressure rice cooker
   - 6-person rice cooker
   - winter kitchen
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: rice-cookers
@@ -22,7 +22,8 @@ liveData: false
 modelPickId: cuchen-crh-twk0670w
 modelPickBrand: Cuchen
 modelPickName: Brain IH Electric Pressure Rice Cooker 6-Person CRH-TWK0670W
-pressKitGallery: 'https://www.cuchenmall.co.kr/shop/detail.php?pno=F8F5161CF94DF05793592F5FAB95138B'
+pressKitGallery: >-
+  https://www.cuchenmall.co.kr/shop/detail.php?pno=F8F5161CF94DF05793592F5FAB95138B
 imageSearchKeywords:
   - electric rice cooker kitchen
   - Cuchen rice cooker photo
@@ -30,18 +31,19 @@ imageSearchKeywords:
   - 주방 밥솥 조리대
   - product photography kitchen lifestyle
 automationBuffer: true
-updatedAt: '2026-12-25T10:45:00.000Z'
+updatedAt: '2026-12-26T06:23:51.421Z'
 coverImage: >-
   /images/posts/2026-rice-cookers-model-deep-dive/electric-rice-cooker-kitchen-zojirushi-np-hcc10-product-cover.jpg
 coverImageAlt: >-
-  Electric rice cooker on a kitchen counter (staged stock photo, not the
-  Cuchen CRH-TWK0670W)
+  Electric rice cooker on a kitchen counter (staged stock photo, not the Cuchen
+  CRH-TWK0670W)
 coverImageAltKo: 주방 조리대의 전기밥솥 연출 이미지(쿠첸 브레인 CRH-TWK0670W 실물 사진 아님)
 coverImageCredit: Photo by Sarah  Chai / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 7262361
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7262361/pexels-photo-7262361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-26T06:23:51.421Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below were retrieved from the Coupang Partners affiliate API on 20 and 25 December 2026 (the same listing); prices are updated to public tracking on 25 December 2026 and change often. Product selection follows published specs and listed prices — not commission rates.
 

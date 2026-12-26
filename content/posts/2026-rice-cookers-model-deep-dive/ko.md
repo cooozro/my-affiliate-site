@@ -3,15 +3,14 @@ title: '쿠첸 브레인 IH 전기압력밥솥 6인용 CRH-TWK0670W: 1,200W·1�
 description: >-
   쿠첸 브레인 IH 전기압력밥솥 6인용 CRH-TWK0670W—한국에너지공단 1등급, 연 13,000원,
   258×355×271mm·5.35kg, 1,200W, 12월 25일 쿠팡 162,820원.
-date: '2026-12-25'
-createdAt: '2026-12-25T02:15:00.000Z'
+date: '2026-12-26'
 tags:
   - 쿠첸
   - CRH-TWK0670W
   - IH 전기압력밥솥
   - 6인용 밥솥
   - 겨울 주방
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: rice-cookers
@@ -29,7 +28,7 @@ imageSearchKeywords:
   - 주방 밥솥 조리대
   - product photography kitchen lifestyle
 automationBuffer: true
-updatedAt: '2026-12-25T14:50:23.367Z'
+updatedAt: '2026-12-26T06:23:51.421Z'
 coverImage: >-
   /images/posts/2026-rice-cookers-model-deep-dive/electric-rice-cooker-kitchen-zojirushi-np-hcc10-product-cover.jpg
 coverImageAlt: 주방 조리대의 전기밥솥 연출 이미지(쿠첸 브레인 CRH-TWK0670W 실물 사진 아님)
@@ -39,6 +38,7 @@ coverImageProvider: pexels
 coverImageAssetId: 7262361
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7262361/pexels-photo-7262361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-26T06:23:51.421Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 20일·25일 쿠팡 파트너스 제휴 API에서 조회한 같은 판매 목록이고, 가격은 2026년 12월 25일 공개 가격 추적 기준으로 갱신해 적었으며 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

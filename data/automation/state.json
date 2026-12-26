@@ -31,20 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-26T03:27:13.939Z",
-  "nextPublishAt": "2026-12-26T04:38:18.637Z",
-  "scheduledGapHours": 1.18,
-  "publishCountToday": 2,
+  "lastPublishAt": "2026-12-26T06:23:52.826Z",
+  "nextPublishAt": "2026-12-26T07:24:12.842Z",
+  "scheduledGapHours": 1.01,
+  "publishCountToday": 3,
   "publishDateKst": "2026-12-26",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-26",
   "history": [
-    {
-      "action": "write",
-      "slug": "2026-budget-tablets-reading-video-scenario-guide",
-      "at": "2026-08-21T01:59:02.976Z",
-      "topic": "tablet-budget"
-    },
     {
       "action": "publish",
       "slug": "2026-budget-tablets-reading-video-scenario-guide",
@@ -663,16 +657,24 @@
         "https://www.aipick.shop/en/blog/2026-refrigerators-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-refrigerators-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-rice-cookers-model-deep-dive",
+      "topic": {
+        "id": "rice-cookers",
+        "cluster": "kitchen"
+      },
+      "at": "2026-12-26T06:23:52.826Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-rice-cookers-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-rice-cookers-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "budget-smartphones",
-      "cluster": "smartphones",
-      "at": "2026-12-22T07:47:31.150Z"
-    },
     {
       "id": "electric-blankets",
       "category": "home-appliances",
@@ -833,6 +835,11 @@
       "id": "refrigerators",
       "cluster": "large-appliances",
       "at": "2026-12-26T03:27:13.949Z"
+    },
+    {
+      "id": "rice-cookers",
+      "cluster": "kitchen",
+      "at": "2026-12-26T06:23:52.835Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-25",
@@ -1349,22 +1356,22 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-26T03:27:06.683Z",
+    "at": "2026-12-26T06:23:49.571Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (111min past slot, KST 2026-12-26)",
+        "message": "Publish ready but no post went live (105min past slot, KST 2026-12-26)",
         "severity": "error"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "2 draft(s) have publish gate issues",
+        "message": "3 draft(s) have publish gate issues",
         "severity": "warning"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 252min",
+        "message": "Cursor replenish pending 526029min",
         "severity": "warning"
       }
     ],

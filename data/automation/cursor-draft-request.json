@@ -122,6 +122,6 @@
     "at": "2026-12-26T03:31:03.980Z",
     "message": "Draft \"2026-meta-under-300-cross-category-scenario-guide\" would fail publish slot:\n  • 2026-meta-under-300-cross-category-scenario-guide/en.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected\n  • 2026-meta-under-300-cross-category-scenario-guide/ko.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected"
   },
-  "refreshedAt": "2026-12-26T03:27:14.483Z",
+  "refreshedAt": "2026-12-26T06:23:53.285Z",
   "note": "Buffer replenished with 2026-meta-under-300-cross-category-scenario-guide (draft integrity + Gemini pass)."
 }
