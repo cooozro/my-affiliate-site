@@ -2,3 +2,11 @@
 # Vercel ignores this file and keeps serving public/ files as before).
 /_next/static/*
   Cache-Control: public,max-age=31536000,immutable
+
+# Post images (public/images/posts/<slug>/). Filenames are per-post and
+# keyword-derived, but an admin cover replacement (lib/cover-admin.ts
+# resolveUploadCoverPath) or a cover refresh (buildCoverFilename) rewrites the
+# same path, so no `immutable` / 1-year TTL: browsers reuse a file for a day
+# and revalidate stale copies in the background for up to 7 days.
+/images/posts/*
+  Cache-Control: public,max-age=86400,stale-while-revalidate=604800
