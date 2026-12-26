@@ -215,4 +215,89 @@ const ok = (cond, msg) => {
   }
 }
 
+
+// 4. Angle-bracket game titles are text, not HTML (Grok-1226-D, #780 review of
+//    PR #55): "<[^>]*>" swallowed "<헤일로: 캠페인 이볼브드>" and similar titles in
+//    content/posts/2026-gaming-consoles-buying-guide/ko.md. Only real HTML
+//    comments and tags may be stripped.
+{
+  const titles = [
+    "헤일로: 캠페인 이볼브드",
+    "젤다의 전설: 시간의 오카리나",
+    "울버린",
+    "포켓몬 포코피아",
+    "콜 오브 듀티: 모던 워페어 4",
+    "포르자 호라이즌 6",
+    "메트로이드 레이브너스",
+    "커비와 세계 너머",
+    "그랜드 테프트 오토 VI",
+  ];
+  const synthetic = titles.map((t) => "<" + t + ">").join(" 그리고 ") + " 추천.";
+  const tokens = bodySearchTokens(synthetic);
+  for (const title of titles) {
+    for (const word of title.toLowerCase().split(/[^a-z0-9가-힣]+/).filter(Boolean)) {
+      ok(
+        tokens.some((token) => token.includes(word)),
+        "angle-bracket title word \"" + word + "\" kept (from <" + title + ">)",
+      );
+    }
+  }
+
+  // A lone "<" with no closing ">" must not swallow the sentences after it.
+  const lone = bodySearchTokens("가격은 5 < 10 입니다. 이후문장키워드 가 이어집니다.");
+  ok(lone.includes("이후문장키워드"), "text after an unclosed '<' is kept");
+
+  // Real HTML tags and comments are still removed, including their attributes.
+  const html = bodySearchTokens(
+    [
+      "<!-- aipick-approval-modules:v1 -->",
+      "<!-- multi",
+      "line commentnoiseword -->",
+      '<p><a href="https://link.coupang.com/a/xyz" target="_blank" rel="sponsored">쿠팡에서 보기</a></p>',
+      '<figure><img src="/img/a.webp" alt="altnoiseword" /><figcaption>캡션문구</figcaption></figure>',
+      "<BR/>줄바꿈뒤<br />",
+      "<!-- /aipick-approval-modules -->",
+      "태그대괄호제목 <사로스> 끝.",
+    ].join("\n"),
+  );
+  const joined = html.join(" ");
+  ok(joined.includes("쿠팡에서"), "HTML anchor text kept");
+  ok(!joined.includes("coupang"), "HTML anchor href dropped");
+  ok(!joined.includes("sponsored") && !joined.includes("blank"), "HTML anchor attributes dropped");
+  ok(!joined.includes("altnoiseword"), "img attributes dropped");
+  ok(!joined.includes("commentnoiseword") && !joined.includes("aipick"), "HTML comments dropped");
+  ok(joined.includes("캡션문구") && joined.includes("줄바꿈뒤"), "text around tags kept");
+  ok(!/(^| )\/?(p|a|br|img|figure|figcaption)( |$)/.test(joined), "tag names dropped");
+  ok(joined.includes("사로스"), "angle-bracket title kept next to HTML");
+
+  // Real content: the gaming-console guide's ko index entry keeps its titles.
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+  const slug = "2026-gaming-consoles-buying-guide";
+  const file = path.join(root, "content", "posts", slug, "ko.md");
+  ok(fs.existsSync(file), slug + "/ko.md exists");
+  const { data, content } = matter(fs.readFileSync(file, "utf8"));
+  const post = {
+    slug,
+    title: String(data.title ?? slug),
+    description: String(data.description ?? ""),
+    tags: Array.isArray(data.tags) ? data.tags.map(String) : undefined,
+    content: content.trim(),
+  };
+  const text = buildSearchText(post);
+  const bracketTitles = [...content.matchAll(/<([^<>\n]+)>/g)]
+    .map((m) => m[1])
+    .filter((inner) => !/^[\/!a-zA-Z]/.test(inner));
+  ok(bracketTitles.length >= 10, "angle-bracket titles found in " + slug + "/ko: " + bracketTitles.length);
+  const missing = [];
+  for (const inner of new Set(bracketTitles)) {
+    for (const word of inner.toLowerCase().split(/[^a-z0-9가-힣]+/).filter(Boolean)) {
+      if (!text.includes(word)) missing.push(word);
+    }
+  }
+  ok(missing.length === 0, slug + "/ko: angle-bracket title words missing from index: " + missing.join(", "));
+  for (const word of ["헤일로", "젤다의", "오카리나", "울버린", "포코피아", "포르자", "메트로이드", "커비와"]) {
+    ok(text.includes(word), slug + "/ko: \"" + word + "\" searchable");
+  }
+}
+
 console.log(`search-text: ${checks} checks passed`);
