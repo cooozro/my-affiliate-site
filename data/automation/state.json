@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-26T06:23:52.826Z",
-  "nextPublishAt": "2026-12-26T07:24:12.842Z",
-  "scheduledGapHours": 1.01,
-  "publishCountToday": 3,
+  "lastPublishAt": "2026-12-26T09:13:51.609Z",
+  "nextPublishAt": "2026-12-26T23:55:00.000Z",
+  "scheduledGapHours": 2.92,
+  "publishCountToday": 4,
   "publishDateKst": "2026-12-26",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-26",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-budget-tablets-reading-video-scenario-guide",
-      "topic": {
-        "id": "tablet-budget",
-        "cluster": "tablets"
-      },
-      "at": "2026-08-22T02:33:09.027Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-budget-tablets-reading-video-scenario-guide",
-        "https://www.aipick.shop/ko/blog/2026-budget-tablets-reading-video-scenario-guide"
-      ]
-    },
     {
       "action": "write",
       "slug": "dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026",
@@ -670,17 +657,24 @@
         "https://www.aipick.shop/en/blog/2026-rice-cookers-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-rice-cookers-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-action-cameras-model-deep-dive",
+      "topic": {
+        "id": "action-cameras",
+        "cluster": "cameras"
+      },
+      "at": "2026-12-26T09:13:51.609Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-action-cameras-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-action-cameras-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "electric-blankets",
-      "category": "home-appliances",
-      "taxonomyGroup": "계절가전/난방·가습",
-      "at": "2026-12-22T07:47:47.965Z"
-    },
     {
       "id": "laptops",
       "category": "computing",
@@ -840,14 +834,19 @@
       "id": "rice-cookers",
       "cluster": "kitchen",
       "at": "2026-12-26T06:23:52.835Z"
+    },
+    {
+      "id": "action-cameras",
+      "cluster": "cameras",
+      "at": "2026-12-26T09:13:51.623Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-12-25",
+  "lastDailyContentAuditKst": "2026-12-26",
   "lastDailyContentAudit": {
-    "at": "2026-12-25T07:41:05.850Z",
-    "postsScanned": 108,
-    "autoRepairCount": 21,
-    "manualReviewCount": 3
+    "at": "2026-12-26T09:14:15.904Z",
+    "postsScanned": 112,
+    "autoRepairCount": 6,
+    "manualReviewCount": 0
   },
   "formatDeck": [
     "checklist",
@@ -1367,16 +1366,23 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-26T06:33:34.537Z",
-    "issueCount": 1,
+    "at": "2026-12-26T09:13:47.246Z",
+    "issueCount": 2,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (109min past slot, KST 2026-12-26)",
+        "severity": "error"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "3 draft(s) have publish gate issues",
         "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-25T05:00:06.890Z",

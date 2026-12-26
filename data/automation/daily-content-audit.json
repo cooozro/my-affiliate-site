@@ -1,43 +1,13 @@
 {
-  "dateKst": "2026-12-25",
-  "scannedAt": "2026-12-25T07:41:05.850Z",
-  "postsScanned": 108,
-  "autoRepairCount": 21,
+  "dateKst": "2026-12-26",
+  "scannedAt": "2026-12-26T09:14:15.904Z",
+  "postsScanned": 112,
+  "autoRepairCount": 6,
   "autoRepairs": [
     {
       "slug": "2026-action-cameras-model-deep-dive",
       "repairs": [
         "2026-action-cameras-model-deep-dive/en.md: removed draft/preview URL links"
-      ]
-    },
-    {
-      "slug": "2026-air-fryers-checklist",
-      "repairs": [
-        "2026-air-fryers-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-apartment-robot-vacuum-comparison",
-      "repairs": [
-        "2026-apartment-robot-vacuum-comparison/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-coffee-machine-types-buying-guide",
-      "repairs": [
-        "2026-coffee-machine-types-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-countertop-ice-makers-buying-guide",
-      "repairs": [
-        "2026-countertop-ice-makers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-dishwashers-explainer",
-      "repairs": [
-        "2026-dishwashers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -47,63 +17,15 @@
       ]
     },
     {
-      "slug": "2026-garment-steamers-handheld-irons-buying-guide",
-      "repairs": [
-        "2026-garment-steamers-handheld-irons-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
       "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
       "repairs": [
         "2026-meta-under-300-cross-category-scenario-matrix-head-to-head/en.md: removed draft/preview URL links"
       ]
     },
     {
-      "slug": "2026-refrigerators-buying-guide",
-      "repairs": [
-        "2026-refrigerators-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-rice-cookers-explainer",
-      "repairs": [
-        "2026-rice-cookers-explainer/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-robot-vacuums-scenario-guide",
-      "repairs": [
-        "2026-robot-vacuums-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
       "slug": "2026-smart-home-cameras-model-deep-dive",
       "repairs": [
         "2026-smart-home-cameras-model-deep-dive/en.md: removed draft/preview URL links"
-      ]
-    },
-    {
-      "slug": "2026-under-300-cross-category-buying-guide",
-      "repairs": [
-        "2026-under-300-cross-category-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-washing-machines-buying-guide",
-      "repairs": [
-        "2026-washing-machines-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-washing-machines-scenario-guide",
-      "repairs": [
-        "2026-washing-machines-scenario-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "2026-water-purifiers-buying-guide",
-      "repairs": [
-        "2026-water-purifiers-buying-guide/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
       ]
     },
     {
@@ -117,69 +39,8 @@
       "repairs": [
         "2026-window-ac-lg-lw1217ersm-review/en.md: removed draft/preview URL links"
       ]
-    },
-    {
-      "slug": "2026-window-wall-ac-checklist",
-      "repairs": [
-        "2026-window-wall-ac-checklist/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
-    },
-    {
-      "slug": "electric-blanket-safety-timers-wash-care-2026",
-      "repairs": [
-        "electric-blanket-safety-timers-wash-care-2026/ko.md: replaced 1 ASCII tilde range(s) with en-dash (GFM strikethrough fix)"
-      ]
     }
   ],
-  "manualReviewCount": 3,
-  "manualReview": [
-    {
-      "order": 1,
-      "slug": "2026-dishwashers-model-deep-dive",
-      "phase": "draft",
-      "issues": [
-        "2026-dishwashers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Bosch 800 Series SHPM88Z75N) — \"24 Inch Built-In Dishwasher, 16 Place Settings Stainless Steel Dish Washer, Smart Touch...\"",
-        "2026-dishwashers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Bosch 800 Series SHPM88Z75N) — \"24 Inch Built-in Dishwasher,Stainless Steel Tall Tub Dishwasher,Energy Efficient Quiet ...\""
-      ],
-      "urls": {
-        "en": "https://www.aipick.shop/en/blog/2026-dishwashers-model-deep-dive",
-        "ko": "https://www.aipick.shop/ko/blog/2026-dishwashers-model-deep-dive",
-        "admin": "https://www.aipick.shop/admin",
-        "previewEn": "https://www.aipick.shop/admin/preview/2026-dishwashers-model-deep-dive?locale=en",
-        "previewKo": "https://www.aipick.shop/admin/preview/2026-dishwashers-model-deep-dive?locale=ko"
-      }
-    },
-    {
-      "order": 2,
-      "slug": "2026-refrigerators-model-deep-dive",
-      "phase": "draft",
-      "issues": [
-        "2026-refrigerators-model-deep-dive/ko.md: model-deep-dive brand/model mismatch (target Samsung Bespoke 4-Door RF29BB8600) — \"삼성전자 Bespoke AI 905L 4도어 냉장고 방문설치\"",
-        "2026-refrigerators-model-deep-dive/ko.md: model-deep-dive brand/model mismatch (target Samsung Bespoke 4-Door RF29BB8600) — \"삼성전자 Bespoke AI 프리스탠딩 905L 4도어 냉장고 방문설치\""
-      ],
-      "urls": {
-        "en": "https://www.aipick.shop/en/blog/2026-refrigerators-model-deep-dive",
-        "ko": "https://www.aipick.shop/ko/blog/2026-refrigerators-model-deep-dive",
-        "admin": "https://www.aipick.shop/admin",
-        "previewEn": "https://www.aipick.shop/admin/preview/2026-refrigerators-model-deep-dive?locale=en",
-        "previewKo": "https://www.aipick.shop/admin/preview/2026-refrigerators-model-deep-dive?locale=ko"
-      }
-    },
-    {
-      "order": 3,
-      "slug": "2026-rice-cookers-model-deep-dive",
-      "phase": "draft",
-      "issues": [
-        "2026-rice-cookers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Zojirushi NP-HCC10) — \"4-in-1 Multifunctional Breakfast Machine Household Electric Oven Toaster Sandwich Maker...\"",
-        "2026-rice-cookers-model-deep-dive/en.md: model-deep-dive brand/model mismatch (target Zojirushi NP-HCC10) — \"Midea Healthy Rice Cooker 3L No Coating Stainless Steel Liner Pot Electric Cooker Rice ...\""
-      ],
-      "urls": {
-        "en": "https://www.aipick.shop/en/blog/2026-rice-cookers-model-deep-dive",
-        "ko": "https://www.aipick.shop/ko/blog/2026-rice-cookers-model-deep-dive",
-        "admin": "https://www.aipick.shop/admin",
-        "previewEn": "https://www.aipick.shop/admin/preview/2026-rice-cookers-model-deep-dive?locale=en",
-        "previewKo": "https://www.aipick.shop/admin/preview/2026-rice-cookers-model-deep-dive?locale=ko"
-      }
-    }
-  ]
+  "manualReviewCount": 0,
+  "manualReview": []
 }

@@ -3,15 +3,14 @@ title: 'DJI 오즈모 액션 5 Pro 리뷰: 겨울 여행용 20m 방수, RockStea
 description: >-
   DJI 오즈모 액션 5 Pro 공개 스펙, 20m 내수심, 손떨림 보정·마운트 호환과 GoPro Hero12 비교—2026년 12월 25일
   기준 가격·번들 확인.
-date: '2026-12-25'
-createdAt: '2026-12-25T05:00:00.000Z'
+date: '2026-12-26'
 tags:
   - DJI 오즈모 액션 5 Pro
   - 액션캠
   - 여행 카메라
   - 겨울 여행
   - 카메라
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: action-cameras
@@ -29,7 +28,7 @@ imageSearchKeywords:
   - action camera waterproof dive
   - product photography outdoor adventure
 automationBuffer: true
-updatedAt: '2026-12-25T05:03:25.793Z'
+updatedAt: '2026-12-26T09:13:49.947Z'
 coverImage: >-
   /images/posts/2026-action-cameras-model-deep-dive/action-camera-winter-travel-action-camera-winter-travel-cover.jpg
 coverImageAlt: 겨울 스키 슬로프 헬멧 액션캠 여행 촬영 장면 스톡 예시 이미지
@@ -39,6 +38,7 @@ coverImageProvider: pexels
 coverImageAssetId: 38459943
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/38459943/pexels-photo-38459943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-26T09:13:49.947Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

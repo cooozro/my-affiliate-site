@@ -5,15 +5,14 @@ title: >-
 description: >-
   DJI Osmo Action 5 Pro specs, native 20m depth, stabilization and mount
   ecosystem vs GoPro Hero12—travel costs checked 25 December 2026.
-date: '2026-12-25'
-createdAt: '2026-12-25T05:00:00.000Z'
+date: '2026-12-26'
 tags:
   - DJI Osmo Action 5 Pro
   - action camera
   - travel camera
   - winter travel
   - cameras
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: action-cameras
@@ -31,7 +30,7 @@ imageSearchKeywords:
   - action camera waterproof dive
   - product photography outdoor adventure
 automationBuffer: true
-updatedAt: '2026-12-26T06:33:34.593Z'
+updatedAt: '2026-12-26T09:13:52.763Z'
 coverImage: >-
   /images/posts/2026-action-cameras-model-deep-dive/action-camera-winter-travel-action-camera-winter-travel-cover.jpg
 coverImageAlt: Skier with helmet action camera on snowy winter travel slope stock photo
@@ -41,6 +40,7 @@ coverImageProvider: pexels
 coverImageAssetId: 38459943
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/38459943/pexels-photo-38459943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-26T09:13:49.947Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
