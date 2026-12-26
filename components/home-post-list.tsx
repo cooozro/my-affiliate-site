@@ -56,9 +56,9 @@ function HomePostListContent({ posts, locale, labels }: HomePostListProps) {
   const isComposingRef = useRef(false);
   const indexRequestedRef = useRef(false);
 
-  // The full-text index (both locales, all bodies) is served from its own ISR
-  // endpoint and fetched only when the visitor uses the search box, so the
-  // homepage HTML stays small.
+  // The keyword index (body keywords + metadata for all posts) is served from
+  // its own ISR endpoint and fetched only when the visitor uses the search box,
+  // so the homepage HTML stays small.
   const ensureSearchIndex = useCallback(() => {
     if (indexRequestedRef.current) return;
     indexRequestedRef.current = true;
@@ -127,9 +127,17 @@ function HomePostListContent({ posts, locale, labels }: HomePostListProps) {
   }, [query, urlReady, pushQueryToUrl]);
 
   const filtered = useMemo(() => {
-    const q = normalizeQuery(query);
-    if (!q) return posts;
-    return posts.filter((post) => textForPost(post, searchIndex).includes(q));
+    // The index stores each body as a keyword bag (no word order), so a query
+    // is matched as AND of its whitespace-separated terms: every term must
+    // appear somewhere in the post's text. A single-word query behaves exactly
+    // like the old substring match; "소니 스피커" now also finds posts holding
+    // both words without being adjacent.
+    const terms = normalizeQuery(query).split(/\s+/).filter(Boolean);
+    if (terms.length === 0) return posts;
+    return posts.filter((post) => {
+      const text = textForPost(post, searchIndex);
+      return terms.every((term) => text.includes(term));
+    });
   }, [posts, query, searchIndex]);
   const indexPending =
     Boolean(normalizeQuery(query)) && indexStatus === "loading" && !searchIndex;

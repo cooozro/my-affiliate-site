@@ -4,6 +4,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { locales, type Locale } from "@/lib/i18n/config";
+import { buildSearchText } from "@/lib/search-text";
 
 const POSTS_DIRECTORY = path.join(process.cwd(), "content", "posts");
 
@@ -41,42 +42,12 @@ export type Post = PostMeta & {
 };
 
 export type HomePost = PostMeta & {
-  /** Lowercased title, description, tags, body, and sibling locale text for client search. */
+  /**
+   * Lowercased search text (lib/search-text.ts): title, description, tags,
+   * slug, body keyword bag, and sibling locale title/description/tags.
+   */
   searchText: string;
 };
-
-function stripMarkdownForSearch(markdown: string): string {
-  return markdown
-    .replace(/```[\s\S]*?```/g, " ")
-    .replace(/`[^`]*`/g, " ")
-    .replace(/!\[[^\]]*]\([^)]*\)/g, " ")
-    .replace(/\[([^\]]*)]\([^)]*\)/g, "$1")
-    .replace(/^#{1,6}\s+/gm, "")
-    .replace(/[*_~>|]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function buildSearchText(post: Post, sibling?: Post): string {
-  const chunks: string[] = [
-    post.title,
-    post.description,
-    ...(post.tags ?? []),
-    stripMarkdownForSearch(post.content),
-    post.slug.replace(/-/g, " "),
-  ];
-
-  if (sibling) {
-    chunks.push(
-      sibling.title,
-      sibling.description,
-      ...(sibling.tags ?? []),
-      stripMarkdownForSearch(sibling.content),
-    );
-  }
-
-  return chunks.filter(Boolean).join(" ").toLowerCase();
-}
 
 function ensurePostsDirectory(): boolean {
   return fs.existsSync(POSTS_DIRECTORY);
