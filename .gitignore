@@ -43,6 +43,12 @@ data/automation/seo-audit-latest.json
 # vercel
 .vercel
 
+# cloudflare (OpenNext / Wrangler build output and local secrets)
+/.open-next/
+/.wrangler/
+.dev.vars
+.dev.vars.*
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

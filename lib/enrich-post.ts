@@ -10,6 +10,7 @@ import {
 import type { Locale } from "@/lib/i18n/config";
 import { getUsdKrwRate } from "@/lib/market-data";
 import type { Post } from "@/lib/posts";
+import { isCloudflareWorkersRuntime } from "@/lib/runtime";
 import {
   resolveLivePlaceholders,
   sanitizePipelineArtifacts,
@@ -27,6 +28,9 @@ function resolveCoverImageSrc(post: Post): string | undefined {
     return local;
   }
   if (local?.startsWith("/images/")) {
+    // On Cloudflare Workers public/ is served as static assets, not from the
+    // worker's virtual file system — keep the local path without probing disk.
+    if (isCloudflareWorkersRuntime()) return local;
     const disk = path.join(process.cwd(), "public", local.replace(/^\//, ""));
     if (fs.existsSync(disk)) return local;
     if (source?.startsWith("http")) return source;
