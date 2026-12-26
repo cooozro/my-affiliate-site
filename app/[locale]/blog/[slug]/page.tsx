@@ -13,6 +13,7 @@ import { localizedPath } from "@/lib/i18n/paths";
 import { enrichPost } from "@/lib/enrich-post";
 import { getAllStaticBlogParams } from "@/lib/posts";
 import { getPostBySlugLive } from "@/lib/posts-live";
+import { getArticleBannerProducts } from "@/lib/affiliate-banners";
 import { siteConfig } from "@/lib/site";
 
 // ISR: every known post is prerendered at build (generateStaticParams) and
@@ -78,6 +79,25 @@ export default async function BlogPostPage({ params }: PageProps) {
   const dict = await getDictionary(locale);
   const pageUrl = `${siteConfig.url}${localizedPath(locale, `/blog/${slug}`)}`;
 
+  // #780 좌·우 세로 어필리에이트 배너용 상품(글 태그·topicId·제목 키워드에 맞는 것만).
+  // 풀이 없거나 무관하면 빈 배열 — 배너를 렌더하지 않는다.
+  let bannerProducts: ReturnType<typeof getArticleBannerProducts> = [];
+  try {
+    bannerProducts = getArticleBannerProducts({
+      slug,
+      locale,
+      tags: post.tags,
+      title: post.title,
+      content: post.content,
+    });
+  } catch (error) {
+    console.error(
+      "getArticleBannerProducts failed:",
+      slug,
+      error instanceof Error ? error.message : error,
+    );
+  }
+
   let jsonLd;
   try {
     jsonLd = buildBlogPostPageJsonLd({
@@ -110,6 +130,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           published: dict.blog.published,
           updated: dict.blog.updated,
         }}
+        bannerProducts={bannerProducts}
       />
     </>
   );
