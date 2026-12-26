@@ -1,0 +1,65 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aipick-shop",
+  "main": ".open-next/worker.js",
+  // Same compatibility date the pinned adapter (@opennextjs/cloudflare 1.21.0)
+  // defaults to. Must stay >= 2024-09-23 for nodejs_compat.
+  "compatibility_date": "2026-11-10",
+  "compatibility_flags": [
+    // Node.js APIs used by the Next.js server runtime (crypto, Buffer, ...).
+    // With compatibility_date >= 2026-08-04 this is on by default; the flag is
+    // kept explicit so an earlier date still works.
+    "nodejs_compat",
+    // Let the worker fetch public URLs (GitHub raw, Frankfurter FX, ...).
+    "global_fetch_strictly_public"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      // Self-reference used by the OpenNext cache queue / revalidation.
+      // Must match "name" above.
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "aipick-shop"
+    }
+  ],
+  // ISR / data cache store (NEXT_INC_CACHE_R2_BUCKET is the binding name the
+  // R2 incremental cache in open-next.config.ts expects).
+  // Create before the first deploy:  npx wrangler r2 bucket create aipick-shop-next-cache
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "aipick-shop-next-cache"
+    }
+  ],
+  // Time-based ISR revalidation queue (revalidate = 1800 / 3600 routes).
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "NEXT_CACHE_DO_QUEUE",
+        "class_name": "DOQueueHandler"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["DOQueueHandler"]
+    }
+  ],
+  // next/image optimization backed by Cloudflare Images
+  // (free plan: 5,000 unique transformations per month).
+  "images": {
+    "binding": "IMAGES"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // Not configured yet (see issue #780 checklist):
+  // - d1_databases NEXT_TAG_CACHE_D1: on-demand revalidateTag/revalidatePath
+  //   from the admin needs a D1 tag cache; without it admin saves show up on
+  //   the next ISR window (30–60 min) like automated publishes.
+  // - routes / custom domain (www.aipick.shop): DNS move is an owner step.
+}

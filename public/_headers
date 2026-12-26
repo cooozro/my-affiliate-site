@@ -1,0 +1,4 @@
+# Cloudflare Workers Static Assets headers (read only by the Cloudflare deploy;
+# Vercel ignores this file and keeps serving public/ files as before).
+/_next/static/*
+  Cache-Control: public,max-age=31536000,immutable

@@ -13,6 +13,7 @@ import {
   readGithubFilePublic,
 } from "@/lib/admin-services";
 import { buildPublishedFrontmatter } from "../scripts/lib/publish-frontmatter.mjs";
+import { isCloudflareWorkersRuntime } from "@/lib/runtime";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 
@@ -389,7 +390,9 @@ export function isServerlessRuntime(): boolean {
   return (
     process.env.VERCEL === "1" ||
     Boolean(process.env.AWS_LAMBDA_FUNCTION_NAME) ||
-    process.env.NETLIFY === "true"
+    process.env.NETLIFY === "true" ||
+    // Cloudflare Workers (OpenNext): no writable disk, so GitHub is the store.
+    isCloudflareWorkersRuntime()
   );
 }
 
