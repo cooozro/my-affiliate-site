@@ -60,6 +60,7 @@
   // Not configured yet (see issue #780 checklist):
   // - d1_databases NEXT_TAG_CACHE_D1: on-demand revalidateTag/revalidatePath
   //   from the admin needs a D1 tag cache; without it admin saves show up on
-  //   the next ISR window (30–60 min) like automated publishes.
+  //   the next ISR window (2–6 h: home + search index 2 h, posts + feed 6 h)
+  //   like automated publishes.
   // - routes / custom domain (www.aipick.shop): DNS move is an owner step.
 }
