@@ -1,7 +1,7 @@
 {
   "schema": "aipick.post-performance/2",
-  "generatedAt": "2026-12-25T02:15:51.002Z",
-  "generatedAtKst": "2026. 12. 25. 오전 11:15",
+  "generatedAt": "2026-12-26T02:06:18.837Z",
+  "generatedAtKst": "2026. 12. 26. 오전 11:06",
   "source": "ga4-live+gsc",
   "connected": true,
   "error": null,
@@ -10,7 +10,7 @@
   "gsc": {
     "connected": true,
     "propertyUri": "sc-domain:aipick.shop",
-    "fetchedAt": "2026-12-25T02:15:51.002Z",
+    "fetchedAt": "2026-12-26T02:06:18.837Z",
     "lagDays": 3,
     "windows": {
       "week": "7d",
@@ -30,26 +30,26 @@
     "month": "28daysAgo ~ today"
   },
   "totals": {
-    "views7d": 37,
-    "views28d": 142,
-    "activeUsers7d": 35,
-    "sessions7d": 37,
+    "views7d": 56,
+    "views28d": 161,
+    "activeUsers7d": 55,
+    "sessions7d": 56,
     "affiliateClicks7d": 0,
     "affiliateClicks28d": 0,
-    "impressions7d": 90,
-    "impressions28d": 581,
+    "impressions7d": 97,
+    "impressions28d": 584,
     "clicks7d": 1,
     "clicks28d": 2,
     "engagementRate7d": null,
     "avgSessionSec7d": null
   },
   "localeSplit": {
-    "enViews7d": 33,
+    "enViews7d": 52,
     "koViews7d": 4,
-    "enImpressions7d": 88,
-    "koImpressions7d": 2,
-    "enImpressions28d": 577,
-    "koImpressions28d": 4
+    "enImpressions7d": 93,
+    "koImpressions7d": 4,
+    "enImpressions28d": 578,
+    "koImpressions28d": 6
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -78,7 +78,35 @@
       "topicId": "action-cameras",
       "indexable": true,
       "publishedAt": "2026-07-01T07:26:11.000Z",
-      "ageDays": 176
+      "ageDays": 177
+    },
+    "2026-action-cameras-model-deep-dive": {
+      "slug": "2026-action-cameras-model-deep-dive",
+      "views7d": 0,
+      "views28d": 0,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "action-cameras",
+      "indexable": false,
+      "publishedAt": "2026-12-25",
+      "ageDays": 1
     },
     "2026-air-fryers-checklist": {
       "slug": "2026-air-fryers-checklist",
@@ -106,16 +134,16 @@
       "topicId": "air-fryers",
       "indexable": true,
       "publishedAt": "2026-07-04T06:43:31.577Z",
-      "ageDays": 173
+      "ageDays": 174
     },
     "2026-air-fryers-model-deep-dive": {
       "slug": "2026-air-fryers-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -146,14 +174,14 @@
       "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 8,
+      "impressions7d": 10,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 7.3,
-      "impressions28d": 37,
+      "position7d": 8.4,
+      "impressions28d": 39,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 22.6,
+      "position28d": 22.1,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -162,7 +190,7 @@
       "topicId": "air-purifiers",
       "indexable": true,
       "publishedAt": "2026-06-30T13:06:30.000Z",
-      "ageDays": 177
+      "ageDays": 178
     },
     "2026-apartment-robot-vacuum-comparison": {
       "slug": "2026-apartment-robot-vacuum-comparison",
@@ -190,7 +218,7 @@
       "topicId": "robot-vacuums",
       "indexable": true,
       "publishedAt": "2026-09-08T01:45:57.258Z",
-      "ageDays": 108
+      "ageDays": 109
     },
     "2026-bedding-uv-mite-vacuum-cleaners-buying-guide": {
       "slug": "2026-bedding-uv-mite-vacuum-cleaners-buying-guide",
@@ -218,7 +246,7 @@
       "topicId": "bedding-vacuums",
       "indexable": true,
       "publishedAt": "2026-12-20T12:22:39.827Z",
-      "ageDays": 4
+      "ageDays": 5
     },
     "2026-bidets-bio-bidet-bb-2000-review": {
       "slug": "2026-bidets-bio-bidet-bb-2000-review",
@@ -246,7 +274,7 @@
       "topicId": "bidets",
       "indexable": true,
       "publishedAt": "2026-09-03T05:55:59.447Z",
-      "ageDays": 112
+      "ageDays": 113
     },
     "2026-bidets-checklist": {
       "slug": "2026-bidets-checklist",
@@ -274,7 +302,7 @@
       "topicId": "bidets",
       "indexable": true,
       "publishedAt": "2026-07-10T05:25:29.985Z",
-      "ageDays": 167
+      "ageDays": 168
     },
     "2026-bluetooth-speakers-sony-xg500-review": {
       "slug": "2026-bluetooth-speakers-sony-xg500-review",
@@ -302,7 +330,7 @@
       "topicId": "bluetooth-speakers",
       "indexable": true,
       "publishedAt": "2026-08-21T01:52:46.207Z",
-      "ageDays": 126
+      "ageDays": 127
     },
     "2026-budget-fitness-trackers-checklist": {
       "slug": "2026-budget-fitness-trackers-checklist",
@@ -330,7 +358,7 @@
       "topicId": "fitness-trackers",
       "indexable": true,
       "publishedAt": "2026-09-04T02:16:59.736Z",
-      "ageDays": 111
+      "ageDays": 112
     },
     "2026-budget-fitness-trackers-head-to-head": {
       "slug": "2026-budget-fitness-trackers-head-to-head",
@@ -358,7 +386,7 @@
       "topicId": "fitness-trackers",
       "indexable": true,
       "publishedAt": "2026-07-07T04:35:40.875Z",
-      "ageDays": 170
+      "ageDays": 171
     },
     "2026-budget-laptops-students-cpu-ram-display-battery": {
       "slug": "2026-budget-laptops-students-cpu-ram-display-battery",
@@ -386,7 +414,7 @@
       "topicId": "laptops",
       "indexable": true,
       "publishedAt": "2026-08-29T02:59:34.854Z",
-      "ageDays": 117
+      "ageDays": 118
     },
     "2026-budget-mechanical-keyboards-guide": {
       "slug": "2026-budget-mechanical-keyboards-guide",
@@ -414,7 +442,7 @@
       "topicId": "mechanical-keyboards",
       "indexable": true,
       "publishedAt": "2026-06-26T08:03:41.000Z",
-      "ageDays": 181
+      "ageDays": 182
     },
     "2026-budget-monitors-buying-guide": {
       "slug": "2026-budget-monitors-buying-guide",
@@ -430,10 +458,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 9,
+      "impressions28d": 8,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 9.7,
+      "position28d": 9.6,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -442,16 +470,16 @@
       "topicId": "budget-monitors",
       "indexable": true,
       "publishedAt": "2026-06-27T01:16:46.000Z",
-      "ageDays": 181
+      "ageDays": 182
     },
     "2026-budget-monitors-scenario-guide": {
       "slug": "2026-budget-monitors-scenario-guide",
-      "views7d": 1,
-      "views28d": 1,
-      "viewsEn7d": 1,
+      "views7d": 2,
+      "views28d": 2,
+      "viewsEn7d": 2,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -470,7 +498,7 @@
       "topicId": "budget-monitors",
       "indexable": true,
       "publishedAt": "2026-09-07T01:30:06.658Z",
-      "ageDays": 109
+      "ageDays": 110
     },
     "2026-budget-noise-cancelling-headphones-anc-codecs-explainer": {
       "slug": "2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
@@ -498,7 +526,7 @@
       "topicId": "noise-cancelling-headphones",
       "indexable": true,
       "publishedAt": "2026-09-01T02:36:55.338Z",
-      "ageDays": 114
+      "ageDays": 115
     },
     "2026-budget-power-banks-guide": {
       "slug": "2026-budget-power-banks-guide",
@@ -526,7 +554,7 @@
       "topicId": "meta-power-banks",
       "indexable": true,
       "publishedAt": "2026-06-25T12:06:58.000Z",
-      "ageDays": 182
+      "ageDays": 183
     },
     "2026-budget-smartphones-model-deep-dive": {
       "slug": "2026-budget-smartphones-model-deep-dive",
@@ -538,14 +566,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 0,
+      "impressions7d": 1,
       "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
+      "ctr7d": 0,
+      "position7d": 1,
+      "impressions28d": 1,
       "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null,
+      "ctr28d": 0,
+      "position28d": 1,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -554,7 +582,7 @@
       "topicId": "budget-smartphones",
       "indexable": true,
       "publishedAt": "2026-12-22T07:47:29.601Z",
-      "ageDays": 2
+      "ageDays": 3
     },
     "2026-budget-smartphones-scenario-guide": {
       "slug": "2026-budget-smartphones-scenario-guide",
@@ -582,7 +610,7 @@
       "topicId": "budget-smartphones",
       "indexable": true,
       "publishedAt": "2026-08-31T01:59:00.296Z",
-      "ageDays": 116
+      "ageDays": 117
     },
     "2026-budget-smartphones-under-300": {
       "slug": "2026-budget-smartphones-under-300",
@@ -610,7 +638,7 @@
       "topicId": "budget-smartphones",
       "indexable": true,
       "publishedAt": "2026-06-26T02:57:56.000Z",
-      "ageDays": 181
+      "ageDays": 182
     },
     "2026-budget-tablets-reading-video-scenario-guide": {
       "slug": "2026-budget-tablets-reading-video-scenario-guide",
@@ -638,7 +666,7 @@
       "topicId": "tablet-budget",
       "indexable": true,
       "publishedAt": "2026-08-22T02:33:09.027Z",
-      "ageDays": 124
+      "ageDays": 125
     },
     "2026-budget-wireless-earbuds-spec-comparison": {
       "slug": "2026-budget-wireless-earbuds-spec-comparison",
@@ -666,12 +694,12 @@
       "topicId": "wireless-earbuds",
       "indexable": true,
       "publishedAt": "2026-09-07T05:33:56.614Z",
-      "ageDays": 108
+      "ageDays": 109
     },
     "2026-budget-wireless-earbuds-top5": {
       "slug": "2026-budget-wireless-earbuds-top5",
       "views7d": 1,
-      "views28d": 7,
+      "views28d": 5,
       "viewsEn7d": 1,
       "viewsKo7d": 0,
       "activeUsers7d": 1,
@@ -682,7 +710,7 @@
       "clicks7d": 0,
       "ctr7d": 0,
       "position7d": 10,
-      "impressions28d": 12,
+      "impressions28d": 11,
       "clicks28d": 0,
       "ctr28d": 0,
       "position28d": 8.5,
@@ -694,7 +722,7 @@
       "topicId": "meta-wireless-earbuds",
       "indexable": true,
       "publishedAt": "2026-06-25T08:00:00.000Z",
-      "ageDays": 182
+      "ageDays": 183
     },
     "2026-clothes-dryers-buying-guide": {
       "slug": "2026-clothes-dryers-buying-guide",
@@ -722,7 +750,35 @@
       "topicId": "clothes-dryers",
       "indexable": true,
       "publishedAt": "2026-07-15T06:38:55.823Z",
-      "ageDays": 162
+      "ageDays": 163
+    },
+    "2026-clothes-dryers-model-deep-dive": {
+      "slug": "2026-clothes-dryers-model-deep-dive",
+      "views7d": 0,
+      "views28d": 0,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "clothes-dryers",
+      "indexable": false,
+      "publishedAt": "2026-12-25",
+      "ageDays": 1
     },
     "2026-coffee-machine-types-buying-guide": {
       "slug": "2026-coffee-machine-types-buying-guide",
@@ -750,7 +806,7 @@
       "topicId": "coffee-machines",
       "indexable": true,
       "publishedAt": "2026-09-02T01:56:55.980Z",
-      "ageDays": 114
+      "ageDays": 115
     },
     "2026-coffee-machines-head-to-head": {
       "slug": "2026-coffee-machines-head-to-head",
@@ -766,10 +822,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 7,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 2.9,
+      "position28d": 3.2,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -778,16 +834,16 @@
       "topicId": "coffee-machines",
       "indexable": true,
       "publishedAt": "2026-07-07T03:34:46.035Z",
-      "ageDays": 170
+      "ageDays": 171
     },
     "2026-coffee-machines-model-deep-dive": {
       "slug": "2026-coffee-machines-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -806,7 +862,7 @@
       "topicId": "coffee-machines",
       "indexable": true,
       "publishedAt": "2026-12-23T00:47:12.898Z",
-      "ageDays": 2
+      "ageDays": 3
     },
     "2026-compact-dishwasher-vs-portable-washer": {
       "slug": "2026-compact-dishwasher-vs-portable-washer",
@@ -834,7 +890,7 @@
       "topicId": "meta-compact-footprint-appliances",
       "indexable": true,
       "publishedAt": "2026-08-14T01:37:15.074Z",
-      "ageDays": 133
+      "ageDays": 134
     },
     "2026-compact-footprint-cross-category-head-to-head-guide": {
       "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
@@ -846,14 +902,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 19,
+      "impressions7d": 16,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 4.4,
-      "impressions28d": 112,
+      "position7d": 3.6,
+      "impressions28d": 114,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 8.3,
+      "position28d": 8.1,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -862,7 +918,7 @@
       "topicId": "meta-compact-footprint-head-to-head",
       "indexable": true,
       "publishedAt": "2026-07-17T02:23:36.986Z",
-      "ageDays": 160
+      "ageDays": 161
     },
     "2026-compact-footprint-cross-category-scenario-guide": {
       "slug": "2026-compact-footprint-cross-category-scenario-guide",
@@ -890,7 +946,7 @@
       "topicId": "meta-compact-footprint-scenario",
       "indexable": true,
       "publishedAt": "2026-07-21T10:10:16.000Z",
-      "ageDays": 156
+      "ageDays": 157
     },
     "2026-cooling-mattress-pads-buying-guide": {
       "slug": "2026-cooling-mattress-pads-buying-guide",
@@ -902,11 +958,11 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 2,
+      "impressions7d": 3,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 10,
-      "impressions28d": 39,
+      "position7d": 9.3,
+      "impressions28d": 38,
       "clicks28d": 0,
       "ctr28d": 0,
       "position28d": 9.8,
@@ -918,7 +974,7 @@
       "topicId": "cooling-mattress-pads",
       "indexable": true,
       "publishedAt": "2026-07-18T03:46:35.985Z",
-      "ageDays": 159
+      "ageDays": 160
     },
     "2026-cordless-vacuums-scenario-guide": {
       "slug": "2026-cordless-vacuums-scenario-guide",
@@ -946,7 +1002,7 @@
       "topicId": "cordless-vacuums",
       "indexable": true,
       "publishedAt": "2026-07-09T05:23:27.620Z",
-      "ageDays": 168
+      "ageDays": 169
     },
     "2026-countertop-ice-makers-buying-guide": {
       "slug": "2026-countertop-ice-makers-buying-guide",
@@ -958,14 +1014,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 0,
+      "impressions7d": 1,
       "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 16,
+      "ctr7d": 0,
+      "position7d": 4,
+      "impressions28d": 14,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 4.6,
+      "position28d": 4.7,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -974,7 +1030,7 @@
       "topicId": "ice-makers",
       "indexable": true,
       "publishedAt": "2026-07-20T08:28:51.349Z",
-      "ageDays": 157
+      "ageDays": 158
     },
     "2026-dehumidifiers-guide": {
       "slug": "2026-dehumidifiers-guide",
@@ -990,10 +1046,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 22,
+      "impressions28d": 21,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 13.7,
+      "position28d": 13,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -1002,7 +1058,7 @@
       "topicId": "meta-dehumidifiers",
       "indexable": true,
       "publishedAt": "2026-07-01T01:41:46.782Z",
-      "ageDays": 177
+      "ageDays": 178
     },
     "2026-dehumidifiers-midea-mad50c1-review": {
       "slug": "2026-dehumidifiers-midea-mad50c1-review",
@@ -1030,7 +1086,7 @@
       "topicId": "meta-dehumidifiers",
       "indexable": true,
       "publishedAt": "2026-08-20T07:48:44.525Z",
-      "ageDays": 126
+      "ageDays": 127
     },
     "2026-dishwashers-explainer": {
       "slug": "2026-dishwashers-explainer",
@@ -1058,38 +1114,10 @@
       "topicId": "dishwashers",
       "indexable": true,
       "publishedAt": "2026-07-15T01:08:30.765Z",
-      "ageDays": 163
+      "ageDays": 164
     },
     "2026-dishwashers-model-deep-dive": {
       "slug": "2026-dishwashers-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
-      "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null,
-      "topQueries": [],
-      "cohort": "v1_legacy",
-      "phase2Bucket": null,
-      "batch": null,
-      "contentProfile": "model-deep-dive",
-      "topicId": "dishwashers",
-      "indexable": false,
-      "publishedAt": "2026-12-24",
-      "ageDays": 1
-    },
-    "2026-duxtop-9600ls-induction-deep-dive": {
-      "slug": "2026-duxtop-9600ls-induction-deep-dive",
       "views7d": 0,
       "views28d": 0,
       "viewsEn7d": 0,
@@ -1111,19 +1139,47 @@
       "phase2Bucket": null,
       "batch": null,
       "contentProfile": "model-deep-dive",
+      "topicId": "dishwashers",
+      "indexable": true,
+      "publishedAt": "2026-12-25T23:14:44.530Z",
+      "ageDays": 0
+    },
+    "2026-duxtop-9600ls-induction-deep-dive": {
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
+      "viewsKo7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "contentProfile": "model-deep-dive",
       "topicId": "induction-cooktops",
-      "indexable": false,
-      "publishedAt": "2026-12-25",
+      "indexable": true,
+      "publishedAt": "2026-12-25T05:32:44.052Z",
       "ageDays": 0
     },
     "2026-electric-blankets-model-deep-dive": {
       "slug": "2026-electric-blankets-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -1142,7 +1198,7 @@
       "topicId": "electric-blankets",
       "indexable": true,
       "publishedAt": "2026-12-23T02:35:22.054Z",
-      "ageDays": 1
+      "ageDays": 2
     },
     "2026-electric-fans-buying-guide": {
       "slug": "2026-electric-fans-buying-guide",
@@ -1154,14 +1210,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 2,
+      "impressions7d": 4,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 3.5,
-      "impressions28d": 3,
+      "position7d": 5.5,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 4.3,
+      "position28d": 5.6,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -1198,7 +1254,7 @@
       "topicId": "oral-care",
       "indexable": true,
       "publishedAt": "2026-12-21T01:51:11.423Z",
-      "ageDays": 4
+      "ageDays": 5
     },
     "2026-evaporative-coolers-buying-guide": {
       "slug": "2026-evaporative-coolers-buying-guide",
@@ -1226,7 +1282,7 @@
       "topicId": "evaporative-coolers",
       "indexable": true,
       "publishedAt": "2026-07-23T06:46:19.243Z",
-      "ageDays": 154
+      "ageDays": 155
     },
     "2026-family-3-5-home-essentials-buying-guide": {
       "slug": "2026-family-3-5-home-essentials-buying-guide",
@@ -1254,7 +1310,7 @@
       "topicId": "meta-family-3-5-person",
       "indexable": false,
       "publishedAt": "2026-07-17T06:30:01.360Z",
-      "ageDays": 160
+      "ageDays": 161
     },
     "2026-family-3-5-home-essentials-scenario-guide": {
       "slug": "2026-family-3-5-home-essentials-scenario-guide",
@@ -1282,7 +1338,7 @@
       "topicId": "meta-family-3-5-person",
       "indexable": true,
       "publishedAt": "2026-07-14T03:03:54.000Z",
-      "ageDays": 163
+      "ageDays": 164
     },
     "2026-family-3-5-summer-load-scenario-guide": {
       "slug": "2026-family-3-5-summer-load-scenario-guide",
@@ -1310,16 +1366,16 @@
       "topicId": "archived-family-3-5-load",
       "indexable": false,
       "publishedAt": "2026-07-22T09:17:40.568Z",
-      "ageDays": 155
+      "ageDays": 156
     },
     "2026-fitness-trackers-model-deep-dive": {
       "slug": "2026-fitness-trackers-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -1338,7 +1394,7 @@
       "topicId": "fitness-trackers",
       "indexable": true,
       "publishedAt": "2026-12-22T23:29:34.673Z",
-      "ageDays": 2
+      "ageDays": 3
     },
     "2026-flagship-smartphone-deep-dive": {
       "slug": "2026-flagship-smartphone-deep-dive",
@@ -1394,7 +1450,7 @@
       "topicId": "flagship-smartphones",
       "indexable": false,
       "publishedAt": "2026-08-26",
-      "ageDays": 121
+      "ageDays": 122
     },
     "2026-flagship-smartphones-galaxy-z-fold-6-review": {
       "slug": "2026-flagship-smartphones-galaxy-z-fold-6-review",
@@ -1422,10 +1478,38 @@
       "topicId": "flagship-smartphones",
       "indexable": true,
       "publishedAt": "2026-08-13T02:51:56.951Z",
-      "ageDays": 133
+      "ageDays": 134
     },
     "2026-gaming-consoles-buying-guide": {
       "slug": "2026-gaming-consoles-buying-guide",
+      "views7d": 2,
+      "views28d": 2,
+      "viewsEn7d": 2,
+      "viewsKo7d": 0,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "v2_phase2",
+      "phase2Bucket": "B",
+      "batch": "batch-01",
+      "contentProfile": "buying-guide",
+      "topicId": "gaming-consoles",
+      "indexable": true,
+      "publishedAt": "2026-12-20T23:48:29.465Z",
+      "ageDays": 5
+    },
+    "2026-gaming-consoles-model-deep-dive": {
+      "slug": "2026-gaming-consoles-model-deep-dive",
       "views7d": 1,
       "views28d": 1,
       "viewsEn7d": 1,
@@ -1446,39 +1530,11 @@
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-01",
-      "contentProfile": "buying-guide",
-      "topicId": "gaming-consoles",
-      "indexable": true,
-      "publishedAt": "2026-12-20T23:48:29.465Z",
-      "ageDays": 4
-    },
-    "2026-gaming-consoles-model-deep-dive": {
-      "slug": "2026-gaming-consoles-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
-      "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null,
-      "topQueries": [],
-      "cohort": "v2_phase2",
-      "phase2Bucket": "B",
-      "batch": "batch-01",
       "contentProfile": "model-deep-dive",
       "topicId": "gaming-consoles",
       "indexable": true,
       "publishedAt": "2026-12-22T00:14:51.000Z",
-      "ageDays": 3
+      "ageDays": 4
     },
     "2026-gaming-consoles-scenario-guide": {
       "slug": "2026-gaming-consoles-scenario-guide",
@@ -1506,10 +1562,38 @@
       "topicId": "gaming-consoles",
       "indexable": true,
       "publishedAt": "2026-07-02T03:15:31.755Z",
-      "ageDays": 175
+      "ageDays": 176
     },
     "2026-gan-charger-65w-100w-guide": {
       "slug": "2026-gan-charger-65w-100w-guide",
+      "views7d": 2,
+      "views28d": 2,
+      "viewsEn7d": 2,
+      "viewsKo7d": 0,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 1,
+      "clicks7d": 0,
+      "ctr7d": 0,
+      "position7d": 10,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr28d": 0,
+      "position28d": 10,
+      "topQueries": [],
+      "cohort": "v2_phase2",
+      "phase2Bucket": "B",
+      "batch": "batch-04",
+      "contentProfile": "buying-guide",
+      "topicId": "usb-c-chargers",
+      "indexable": true,
+      "publishedAt": "2026-12-20T02:52:13.178Z",
+      "ageDays": 5
+    },
+    "2026-garment-steamers-handheld-irons-buying-guide": {
+      "slug": "2026-garment-steamers-handheld-irons-buying-guide",
       "views7d": 1,
       "views28d": 1,
       "viewsEn7d": 1,
@@ -1529,40 +1613,12 @@
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
-      "batch": "batch-04",
-      "contentProfile": "buying-guide",
-      "topicId": "usb-c-chargers",
-      "indexable": true,
-      "publishedAt": "2026-12-20T02:52:13.178Z",
-      "ageDays": 4
-    },
-    "2026-garment-steamers-handheld-irons-buying-guide": {
-      "slug": "2026-garment-steamers-handheld-irons-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
-      "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null,
-      "topQueries": [],
-      "cohort": "v2_phase2",
-      "phase2Bucket": "B",
       "batch": "batch-05",
       "contentProfile": "buying-guide",
       "topicId": "garment-steamers",
       "indexable": true,
       "publishedAt": "2026-12-21T04:12:19.377Z",
-      "ageDays": 3
+      "ageDays": 4
     },
     "2026-heatwave-blackout-home-readiness-checklist": {
       "slug": "2026-heatwave-blackout-home-readiness-checklist",
@@ -1590,16 +1646,16 @@
       "topicId": "heatwave-blackout-readiness",
       "indexable": true,
       "publishedAt": "2026-07-22T04:40:08.419Z",
-      "ageDays": 155
+      "ageDays": 156
     },
     "2026-humidifiers-model-deep-dive": {
       "slug": "2026-humidifiers-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -1618,7 +1674,7 @@
       "topicId": "humidifiers",
       "indexable": true,
       "publishedAt": "2026-12-22T05:40:57.427Z",
-      "ageDays": 2
+      "ageDays": 3
     },
     "2026-induction-cooktops-buying-guide": {
       "slug": "2026-induction-cooktops-buying-guide",
@@ -1646,7 +1702,7 @@
       "topicId": "induction-cooktops",
       "indexable": true,
       "publishedAt": "2026-07-16T02:44:53.000Z",
-      "ageDays": 161
+      "ageDays": 162
     },
     "2026-laptops-buying-guide": {
       "slug": "2026-laptops-buying-guide",
@@ -1674,16 +1730,16 @@
       "topicId": "laptops",
       "indexable": true,
       "publishedAt": "2026-07-06T03:36:25.166Z",
-      "ageDays": 171
+      "ageDays": 172
     },
     "2026-massage-guns-year-end-gift-buying-guide": {
       "slug": "2026-massage-guns-year-end-gift-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 1,
@@ -1702,7 +1758,7 @@
       "topicId": "massage-guns",
       "indexable": true,
       "publishedAt": "2026-12-20T10:12:19.147Z",
-      "ageDays": 4
+      "ageDays": 5
     },
     "2026-mechanical-keyboards-keychron-q1-pro-review": {
       "slug": "2026-mechanical-keyboards-keychron-q1-pro-review",
@@ -1730,7 +1786,7 @@
       "topicId": "mechanical-keyboards",
       "indexable": true,
       "publishedAt": "2026-09-09T00:57:59.835Z",
-      "ageDays": 107
+      "ageDays": 108
     },
     "2026-meta-solo-apartment-essentials-benchmark-head-to-head-20261224": {
       "slug": "2026-meta-solo-apartment-essentials-benchmark-head-to-head-20261224",
@@ -1758,7 +1814,7 @@
       "topicId": "meta-solo-apartment-essentials-benchmark-checklist",
       "indexable": false,
       "publishedAt": "2026-12-24",
-      "ageDays": 1
+      "ageDays": 2
     },
     "2026-meta-solo-apartment-essentials-head-to-head": {
       "slug": "2026-meta-solo-apartment-essentials-head-to-head",
@@ -1786,16 +1842,44 @@
       "topicId": "meta-solo-apartment-essentials-head-to-head",
       "indexable": false,
       "publishedAt": "2026-12-23T04:27:29.005Z",
-      "ageDays": 1
+      "ageDays": 2
     },
-    "2026-meta-under-300-cross-category-scenario-matrix-head-to-head": {
-      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+    "2026-meta-solo-apartment-essentials-scenario-guide-20261225": {
+      "slug": "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
       "views7d": 0,
       "views28d": 0,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
       "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "noindex_hold",
+      "phase2Bucket": null,
+      "batch": null,
+      "contentProfile": "scenario-guide",
+      "topicId": "meta-solo-apartment-essentials-scenario-benchmark",
+      "indexable": false,
+      "publishedAt": "2026-12-25",
+      "ageDays": 1
+    },
+    "2026-meta-under-300-cross-category-scenario-matrix-head-to-head": {
+      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
+      "viewsKo7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -1814,16 +1898,16 @@
       "topicId": "meta-under-300-cross-category",
       "indexable": true,
       "publishedAt": "2026-12-24T02:54:58.142Z",
-      "ageDays": 0
+      "ageDays": 1
     },
     "2026-mini-projectors-home-cinema-buying-guide": {
       "slug": "2026-mini-projectors-home-cinema-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -1842,16 +1926,16 @@
       "topicId": "portable-projectors",
       "indexable": true,
       "publishedAt": "2026-12-21T07:20:24.268Z",
-      "ageDays": 3
+      "ageDays": 4
     },
     "2026-monitor-light-bars-desk-lighting-buying-guide": {
       "slug": "2026-monitor-light-bars-desk-lighting-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 1,
@@ -1870,7 +1954,7 @@
       "topicId": "monitor-light-bars",
       "indexable": true,
       "publishedAt": "2026-12-21T09:17:30.886Z",
-      "ageDays": 3
+      "ageDays": 4
     },
     "2026-noise-cancelling-headphones-head-to-head": {
       "slug": "2026-noise-cancelling-headphones-head-to-head",
@@ -1898,7 +1982,7 @@
       "topicId": "noise-cancelling-headphones",
       "indexable": true,
       "publishedAt": "2026-07-03T07:10:50.785Z",
-      "ageDays": 174
+      "ageDays": 175
     },
     "2026-portable-power-stations-buying-guide": {
       "slug": "2026-portable-power-stations-buying-guide",
@@ -1910,14 +1994,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 1,
+      "impressions7d": 2,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 11,
-      "impressions28d": 8,
+      "position7d": 8.5,
+      "impressions28d": 9,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 9.1,
+      "position28d": 8.8,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -1926,7 +2010,7 @@
       "topicId": "portable-power-stations",
       "indexable": true,
       "publishedAt": "2026-07-18T08:40:18.328Z",
-      "ageDays": 159
+      "ageDays": 160
     },
     "2026-portable-ssd-explainer": {
       "slug": "2026-portable-ssd-explainer",
@@ -1938,14 +2022,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 1,
+      "impressions7d": 3,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 1,
-      "impressions28d": 1,
+      "position7d": 4.3,
+      "impressions28d": 3,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 1,
+      "position28d": 4.3,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -1954,16 +2038,16 @@
       "topicId": "portable-ssd",
       "indexable": true,
       "publishedAt": "2026-07-05T03:33:06.533Z",
-      "ageDays": 172
+      "ageDays": 173
     },
     "2026-portable-ssd-samsung-t9-review": {
       "slug": "2026-portable-ssd-samsung-t9-review",
-      "views7d": 1,
-      "views28d": 1,
-      "viewsEn7d": 1,
+      "views7d": 2,
+      "views28d": 2,
+      "viewsEn7d": 2,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -1982,7 +2066,7 @@
       "topicId": "portable-ssd",
       "indexable": true,
       "publishedAt": "2026-08-27T02:00:02.665Z",
-      "ageDays": 120
+      "ageDays": 121
     },
     "2026-portable-vs-window-ac-head-to-head": {
       "slug": "2026-portable-vs-window-ac-head-to-head",
@@ -2010,7 +2094,7 @@
       "topicId": "meta-portable-ac",
       "indexable": true,
       "publishedAt": "2026-06-27T07:15:04.000Z",
-      "ageDays": 180
+      "ageDays": 181
     },
     "2026-power-banks-anker-737-review": {
       "slug": "2026-power-banks-anker-737-review",
@@ -2038,7 +2122,7 @@
       "topicId": "power-banks",
       "indexable": true,
       "publishedAt": "2026-12-20T05:32:30.169Z",
-      "ageDays": 4
+      "ageDays": 5
     },
     "2026-refrigerators-buying-guide": {
       "slug": "2026-refrigerators-buying-guide",
@@ -2066,7 +2150,7 @@
       "topicId": "refrigerators",
       "indexable": true,
       "publishedAt": "2026-07-09T03:51:46.000Z",
-      "ageDays": 168
+      "ageDays": 169
     },
     "2026-refrigerators-model-deep-dive": {
       "slug": "2026-refrigerators-model-deep-dive",
@@ -2094,7 +2178,7 @@
       "topicId": "refrigerators",
       "indexable": false,
       "publishedAt": "2026-12-24",
-      "ageDays": 1
+      "ageDays": 2
     },
     "2026-rice-cookers-explainer": {
       "slug": "2026-rice-cookers-explainer",
@@ -2122,7 +2206,7 @@
       "topicId": "rice-cookers",
       "indexable": true,
       "publishedAt": "2026-07-05T02:44:08.822Z",
-      "ageDays": 172
+      "ageDays": 173
     },
     "2026-rice-cookers-model-deep-dive": {
       "slug": "2026-rice-cookers-model-deep-dive",
@@ -2150,16 +2234,16 @@
       "topicId": "rice-cookers",
       "indexable": false,
       "publishedAt": "2026-12-25",
-      "ageDays": 0
+      "ageDays": 1
     },
     "2026-robot-vacuums-ecovacs-deebot-x8-review": {
       "slug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2178,7 +2262,7 @@
       "topicId": "robot-vacuums",
       "indexable": true,
       "publishedAt": "2026-12-22T22:11:35.478Z",
-      "ageDays": 2
+      "ageDays": 3
     },
     "2026-robot-vacuums-scenario-guide": {
       "slug": "2026-robot-vacuums-scenario-guide",
@@ -2206,7 +2290,7 @@
       "topicId": "robot-vacuums",
       "indexable": true,
       "publishedAt": "2026-07-02T01:23:30.000Z",
-      "ageDays": 176
+      "ageDays": 177
     },
     "2026-small-room-air-purifiers-head-to-head": {
       "slug": "2026-small-room-air-purifiers-head-to-head",
@@ -2234,16 +2318,16 @@
       "topicId": "air-purifiers",
       "indexable": true,
       "publishedAt": "2026-08-15T10:58:23.783Z",
-      "ageDays": 131
+      "ageDays": 132
     },
     "2026-smart-home-cameras-explainer": {
       "slug": "2026-smart-home-cameras-explainer",
-      "views7d": 1,
+      "views7d": 0,
       "views28d": 1,
-      "viewsEn7d": 1,
+      "viewsEn7d": 0,
       "viewsKo7d": 0,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2262,16 +2346,16 @@
       "topicId": "smart-home-cameras",
       "indexable": true,
       "publishedAt": "2026-07-08T07:17:54.698Z",
-      "ageDays": 169
+      "ageDays": 170
     },
     "2026-smart-home-cameras-model-deep-dive": {
       "slug": "2026-smart-home-cameras-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2290,7 +2374,7 @@
       "topicId": "smart-home-cameras",
       "indexable": true,
       "publishedAt": "2026-12-24T06:50:21.579Z",
-      "ageDays": 0
+      "ageDays": 1
     },
     "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224": {
       "slug": "2026-solo-apartment-essentials-myth-bust-head-to-head-20261224",
@@ -2318,7 +2402,7 @@
       "topicId": "meta-solo-apartment-essentials-myth-bust",
       "indexable": false,
       "publishedAt": "2026-12-24",
-      "ageDays": 1
+      "ageDays": 2
     },
     "2026-solo-apartment-home-essentials-checklist-guide": {
       "slug": "2026-solo-apartment-home-essentials-checklist-guide",
@@ -2346,7 +2430,7 @@
       "topicId": "meta-solo-apartment-essentials",
       "indexable": false,
       "publishedAt": "2026-07-13T12:13:57.000Z",
-      "ageDays": 164
+      "ageDays": 165
     },
     "2026-solo-apartment-home-essentials-checklist-guide-20260723": {
       "slug": "2026-solo-apartment-home-essentials-checklist-guide-20260723",
@@ -2374,7 +2458,7 @@
       "topicId": "meta-solo-apartment-essentials",
       "indexable": false,
       "publishedAt": "2026-07-24T07:56:24.703Z",
-      "ageDays": 153
+      "ageDays": 154
     },
     "2026-solo-apartment-home-essentials-head-to-head-guide": {
       "slug": "2026-solo-apartment-home-essentials-head-to-head-guide",
@@ -2402,7 +2486,7 @@
       "topicId": "meta-solo-apartment-essentials-head-to-head-guide",
       "indexable": false,
       "publishedAt": "2026-12-24T00:56:15.312Z",
-      "ageDays": 1
+      "ageDays": 2
     },
     "2026-solo-apartment-home-essentials-scenario-guide": {
       "slug": "2026-solo-apartment-home-essentials-scenario-guide",
@@ -2430,16 +2514,16 @@
       "topicId": "meta-solo-apartment-essentials",
       "indexable": true,
       "publishedAt": "2026-07-11T08:43:16.000Z",
-      "ageDays": 166
+      "ageDays": 167
     },
     "2026-space-heaters-ceramic-oil-ptc-buying-guide": {
       "slug": "2026-space-heaters-ceramic-oil-ptc-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2458,7 +2542,7 @@
       "topicId": "space-heaters",
       "indexable": true,
       "publishedAt": "2026-12-22T02:52:51.869Z",
-      "ageDays": 2
+      "ageDays": 3
     },
     "2026-summer-ac-buying-checklist": {
       "slug": "2026-summer-ac-buying-checklist",
@@ -2486,26 +2570,26 @@
       "topicId": "meta-portable-ac",
       "indexable": true,
       "publishedAt": "2026-06-28T08:36:05.216Z",
-      "ageDays": 179
+      "ageDays": 180
     },
     "2026-summer-bluetooth-speakers-guide": {
       "slug": "2026-summer-bluetooth-speakers-guide",
       "views7d": 0,
-      "views28d": 5,
+      "views28d": 4,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 1,
+      "impressions7d": 2,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 4,
-      "impressions28d": 18,
+      "position7d": 2.5,
+      "impressions28d": 19,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 3.6,
+      "position28d": 3.5,
       "topQueries": [],
       "cohort": "v1_legacy",
       "phase2Bucket": "A",
@@ -2514,7 +2598,7 @@
       "topicId": "bluetooth-speakers",
       "indexable": true,
       "publishedAt": "2026-06-30T08:14:30.000Z",
-      "ageDays": 177
+      "ageDays": 178
     },
     "2026-summer-budget-tablets-buying-guide": {
       "slug": "2026-summer-budget-tablets-buying-guide",
@@ -2530,10 +2614,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 11,
+      "impressions28d": 10,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 50.5,
+      "position28d": 50.7,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -2542,7 +2626,7 @@
       "topicId": "tablet-budget",
       "indexable": true,
       "publishedAt": "2026-07-08T02:58:57.557Z",
-      "ageDays": 169
+      "ageDays": 170
     },
     "2026-summer-heat-bundle-buying-guide": {
       "slug": "2026-summer-heat-bundle-buying-guide",
@@ -2570,7 +2654,7 @@
       "topicId": "meta-summer-heat-bundle",
       "indexable": true,
       "publishedAt": "2026-08-11T08:04:01.612Z",
-      "ageDays": 135
+      "ageDays": 136
     },
     "2026-summer-solo-heat-essentials-checklist": {
       "slug": "2026-summer-solo-heat-essentials-checklist",
@@ -2598,7 +2682,7 @@
       "topicId": "meta-solo-apartment-essentials",
       "indexable": false,
       "publishedAt": "2026-07-21T02:01:11.150Z",
-      "ageDays": 157
+      "ageDays": 158
     },
     "2026-television-buying-guide": {
       "slug": "2026-television-buying-guide",
@@ -2626,7 +2710,7 @@
       "topicId": "television",
       "indexable": true,
       "publishedAt": "2026-07-10T11:32:02.328Z",
-      "ageDays": 167
+      "ageDays": 168
     },
     "2026-television-model-deep-dive": {
       "slug": "2026-television-model-deep-dive",
@@ -2654,16 +2738,16 @@
       "topicId": "television",
       "indexable": true,
       "publishedAt": "2026-12-24T10:14:42.229Z",
-      "ageDays": 0
+      "ageDays": 1
     },
     "2026-under-300-cross-category-buying-guide": {
       "slug": "2026-under-300-cross-category-buying-guide",
-      "views7d": 0,
-      "views28d": 2,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 3,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2682,7 +2766,35 @@
       "topicId": "meta-under-300-cross-category",
       "indexable": true,
       "publishedAt": "2026-07-11T13:27:19.499Z",
-      "ageDays": 166
+      "ageDays": 167
+    },
+    "2026-under-300-cross-category-winter-scenario-guide": {
+      "slug": "2026-under-300-cross-category-winter-scenario-guide",
+      "views7d": 0,
+      "views28d": 0,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "contentProfile": "scenario-guide",
+      "topicId": "meta-under-300-cross-category-scenario",
+      "indexable": false,
+      "publishedAt": "2026-12-26",
+      "ageDays": 0
     },
     "2026-usb-c-hubs-buying-guide": {
       "slug": "2026-usb-c-hubs-buying-guide",
@@ -2710,7 +2822,7 @@
       "topicId": "usb-c-hubs",
       "indexable": true,
       "publishedAt": "2026-07-06T02:59:37.169Z",
-      "ageDays": 171
+      "ageDays": 172
     },
     "2026-usb-c-hubs-caldigit-ts4-review": {
       "slug": "2026-usb-c-hubs-caldigit-ts4-review",
@@ -2738,16 +2850,16 @@
       "topicId": "usb-c-hubs",
       "indexable": true,
       "publishedAt": "2026-09-08T17:53:58.171Z",
-      "ageDays": 107
+      "ageDays": 108
     },
     "2026-washing-machines-buying-guide": {
       "slug": "2026-washing-machines-buying-guide",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2766,16 +2878,16 @@
       "topicId": "washing-machines",
       "indexable": true,
       "publishedAt": "2026-12-21T23:05:55.092Z",
-      "ageDays": 3
+      "ageDays": 4
     },
     "2026-washing-machines-model-deep-dive": {
       "slug": "2026-washing-machines-model-deep-dive",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
+      "views7d": 1,
+      "views28d": 1,
+      "viewsEn7d": 1,
       "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -2787,19 +2899,19 @@
       "ctr28d": null,
       "position28d": null,
       "topQueries": [],
-      "cohort": "v1_legacy",
+      "cohort": "v2_new",
       "phase2Bucket": null,
       "batch": null,
       "contentProfile": "model-deep-dive",
       "topicId": "washing-machines",
-      "indexable": false,
-      "publishedAt": "2026-12-24",
-      "ageDays": 1
+      "indexable": true,
+      "publishedAt": "2026-12-25T07:40:48.798Z",
+      "ageDays": 0
     },
     "2026-washing-machines-scenario-guide": {
       "slug": "2026-washing-machines-scenario-guide",
       "views7d": 0,
-      "views28d": 2,
+      "views28d": 1,
       "viewsEn7d": 0,
       "viewsKo7d": 0,
       "activeUsers7d": 0,
@@ -2822,7 +2934,7 @@
       "topicId": "washing-machines",
       "indexable": true,
       "publishedAt": "2026-07-10T07:11:46.885Z",
-      "ageDays": 167
+      "ageDays": 168
     },
     "2026-water-purifiers-buying-guide": {
       "slug": "2026-water-purifiers-buying-guide",
@@ -2850,10 +2962,38 @@
       "topicId": "water-purifiers",
       "indexable": true,
       "publishedAt": "2026-07-10T05:30:48.298Z",
-      "ageDays": 167
+      "ageDays": 168
     },
     "2026-webcams-checklist": {
       "slug": "2026-webcams-checklist",
+      "views7d": 0,
+      "views28d": 1,
+      "viewsEn7d": 0,
+      "viewsKo7d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null,
+      "topQueries": [],
+      "cohort": "v2_phase2",
+      "phase2Bucket": "B",
+      "batch": "batch-03",
+      "contentProfile": "checklist",
+      "topicId": "webcams",
+      "indexable": true,
+      "publishedAt": "2026-07-04T01:56:28.535Z",
+      "ageDays": 175
+    },
+    "2026-webcams-elgato-facecam-pro-review": {
+      "slug": "2026-webcams-elgato-facecam-pro-review",
       "views7d": 1,
       "views28d": 1,
       "viewsEn7d": 1,
@@ -2874,39 +3014,11 @@
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
       "batch": "batch-03",
-      "contentProfile": "checklist",
-      "topicId": "webcams",
-      "indexable": true,
-      "publishedAt": "2026-07-04T01:56:28.535Z",
-      "ageDays": 174
-    },
-    "2026-webcams-elgato-facecam-pro-review": {
-      "slug": "2026-webcams-elgato-facecam-pro-review",
-      "views7d": 0,
-      "views28d": 0,
-      "viewsEn7d": 0,
-      "viewsKo7d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null,
-      "topQueries": [],
-      "cohort": "v2_phase2",
-      "phase2Bucket": "B",
-      "batch": "batch-03",
       "contentProfile": "model-deep-dive",
       "topicId": "webcams",
       "indexable": true,
       "publishedAt": "2026-12-24T23:15:38.643Z",
-      "ageDays": 0
+      "ageDays": 1
     },
     "2026-webcams-remote-work-head-to-head": {
       "slug": "2026-webcams-remote-work-head-to-head",
@@ -2934,7 +3046,7 @@
       "topicId": "webcams",
       "indexable": true,
       "publishedAt": "2026-09-05T01:20:47.504Z",
-      "ageDays": 111
+      "ageDays": 112
     },
     "2026-window-ac-lg-lw1217ersm-review": {
       "slug": "2026-window-ac-lg-lw1217ersm-review",
@@ -2962,7 +3074,7 @@
       "topicId": "meta-window-ac",
       "indexable": true,
       "publishedAt": "2026-08-19T10:07:51.424Z",
-      "ageDays": 127
+      "ageDays": 128
     },
     "2026-window-ac-room-scenario-guide": {
       "slug": "2026-window-ac-room-scenario-guide",
@@ -2990,7 +3102,7 @@
       "topicId": "meta-window-ac",
       "indexable": true,
       "publishedAt": "2026-07-14T07:23:04.352Z",
-      "ageDays": 163
+      "ageDays": 164
     },
     "2026-window-wall-ac-checklist": {
       "slug": "2026-window-wall-ac-checklist",
@@ -3018,7 +3130,7 @@
       "topicId": "meta-window-ac",
       "indexable": true,
       "publishedAt": "2026-08-28T06:53:41.458Z",
-      "ageDays": 118
+      "ageDays": 119
     },
     "2026-winter-heating-mats-guide": {
       "slug": "2026-winter-heating-mats-guide",
@@ -3046,7 +3158,7 @@
       "topicId": "heating-mats",
       "indexable": true,
       "publishedAt": "2026-12-20T08:02:08.791Z",
-      "ageDays": 4
+      "ageDays": 5
     },
     "2026-wireless-earbuds-head-to-head": {
       "slug": "2026-wireless-earbuds-head-to-head",
@@ -3074,7 +3186,7 @@
       "topicId": "wireless-earbuds",
       "indexable": true,
       "publishedAt": "2026-07-13T08:28:50.000Z",
-      "ageDays": 164
+      "ageDays": 165
     },
     "adsense-seo-checklist": {
       "slug": "adsense-seo-checklist",
@@ -3102,7 +3214,7 @@
       "topicId": "adsense-seo-checklist",
       "indexable": false,
       "publishedAt": "2026-08-11",
-      "ageDays": 136
+      "ageDays": 137
     },
     "aipick-editorial-review-tozo-nc9-pro-ldac": {
       "slug": "aipick-editorial-review-tozo-nc9-pro-ldac",
@@ -3130,7 +3242,7 @@
       "topicId": "wireless-earbuds",
       "indexable": true,
       "publishedAt": "2026-10-01T13:16:17.531Z",
-      "ageDays": 84
+      "ageDays": 85
     },
     "aipick-seo-precision-report": {
       "slug": "aipick-seo-precision-report",
@@ -3158,7 +3270,7 @@
       "topicId": "aipick-seo-precision-report",
       "indexable": false,
       "publishedAt": "2026-08-14",
-      "ageDays": 133
+      "ageDays": 134
     },
     "dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026": {
       "slug": "dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026",
@@ -3186,7 +3298,7 @@
       "topicId": "dehumidifiers",
       "indexable": false,
       "publishedAt": "2026-08-26",
-      "ageDays": 121
+      "ageDays": 122
     },
     "electric-blanket-safety-timers-wash-care-2026": {
       "slug": "electric-blanket-safety-timers-wash-care-2026",
@@ -3214,7 +3326,7 @@
       "topicId": "electric-blankets",
       "indexable": true,
       "publishedAt": "2026-08-08T04:24:35.467Z",
-      "ageDays": 138
+      "ageDays": 139
     },
     "humidifier-types-explained-ultrasonic-evaporative-mold-prevention": {
       "slug": "humidifier-types-explained-ultrasonic-evaporative-mold-prevention",
@@ -3242,7 +3354,7 @@
       "topicId": "humidifiers",
       "indexable": true,
       "publishedAt": "2026-08-12T04:33:58.635Z",
-      "ageDays": 134
+      "ageDays": 135
     },
     "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300": {
       "slug": "jbl-flip-7-vs-ue-boom-4-vs-sony-srs-xe300",
@@ -3270,7 +3382,7 @@
       "topicId": "bluetooth-speakers",
       "indexable": true,
       "publishedAt": "2026-08-17T03:04:42.008Z",
-      "ageDays": 129
+      "ageDays": 130
     },
     "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026": {
       "slug": "oled-vs-qled-hdmi-2-1-screen-size-smart-os-2026",
@@ -3298,7 +3410,7 @@
       "topicId": "television",
       "indexable": true,
       "publishedAt": "2026-12-23T22:38:58.487Z",
-      "ageDays": 1
+      "ageDays": 2
     },
     "portable-ac-apartment-myth-bust-2026": {
       "slug": "portable-ac-apartment-myth-bust-2026",
@@ -3326,7 +3438,7 @@
       "topicId": "portable-ac",
       "indexable": false,
       "publishedAt": "2026-08-26",
-      "ageDays": 121
+      "ageDays": 122
     },
     "power-bank-buying-checklist-capacity-speed-ports-safety-2026": {
       "slug": "power-bank-buying-checklist-capacity-speed-ports-safety-2026",
@@ -3354,7 +3466,7 @@
       "topicId": "power-banks",
       "indexable": false,
       "publishedAt": "2026-08-26",
-      "ageDays": 121
+      "ageDays": 122
     },
     "power-bank-pre-purchase-checklist-capacity-wattage-ports-safety": {
       "slug": "power-bank-pre-purchase-checklist-capacity-wattage-ports-safety",
@@ -3382,26 +3494,26 @@
       "topicId": "power-banks",
       "indexable": false,
       "publishedAt": "2026-08-26",
-      "ageDays": 121
+      "ageDays": 122
     },
     "tozo-s8-aura": {
       "slug": "tozo-s8-aura",
-      "views7d": 4,
+      "views7d": 2,
       "views28d": 8,
-      "viewsEn7d": 3,
+      "viewsEn7d": 1,
       "viewsKo7d": 1,
-      "activeUsers7d": 2,
-      "sessions7d": 4,
+      "activeUsers7d": 1,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 21,
+      "impressions7d": 19,
       "clicks7d": 1,
-      "ctr7d": 0.0476,
-      "position7d": 7.6,
+      "ctr7d": 0.0526,
+      "position7d": 7,
       "impressions28d": 108,
       "clicks28d": 2,
       "ctr28d": 0.0185,
-      "position28d": 9.2,
+      "position28d": 9.1,
       "topQueries": [],
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -3410,7 +3522,7 @@
       "topicId": "tozo-s8-aura",
       "indexable": true,
       "publishedAt": "2026-09-30T13:15:44.026Z",
-      "ageDays": 85
+      "ageDays": 86
     },
     "under-300-cross-category-best-value-2026": {
       "slug": "under-300-cross-category-best-value-2026",
@@ -3438,7 +3550,7 @@
       "topicId": "archived-under-300-best-value",
       "indexable": false,
       "publishedAt": "2026-07-28T05:24:50.271Z",
-      "ageDays": 149
+      "ageDays": 150
     },
     "welcome": {
       "slug": "welcome",
@@ -3466,29 +3578,10 @@
       "topicId": "welcome",
       "indexable": false,
       "publishedAt": "2026-07-06T05:14:06.874Z",
-      "ageDays": 171
+      "ageDays": 172
     }
   },
   "pages": [
-    {
-      "path": "/en/blog/tozo-s8-aura",
-      "locale": "en",
-      "slug": "tozo-s8-aura",
-      "views7d": 3,
-      "views28d": 7,
-      "activeUsers7d": 1,
-      "sessions7d": 3,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 21,
-      "clicks7d": 1,
-      "ctr7d": 0.0476,
-      "position7d": 7.6,
-      "impressions28d": 108,
-      "clicks28d": 2,
-      "ctr28d": 0.0185,
-      "position28d": 9.2
-    },
     {
       "path": "/en/blog/2026-air-purifiers-guide",
       "locale": "en",
@@ -3499,14 +3592,33 @@
       "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 8,
+      "impressions7d": 10,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 7.3,
-      "impressions28d": 37,
+      "position7d": 8.4,
+      "impressions28d": 39,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 22.6
+      "position28d": 22.1
+    },
+    {
+      "path": "/en/blog/2026-budget-monitors-scenario-guide",
+      "locale": "en",
+      "slug": "2026-budget-monitors-scenario-guide",
+      "views7d": 2,
+      "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
     },
     {
       "path": "/en/blog/2026-budget-smartphones-scenario-guide",
@@ -3514,6 +3626,25 @@
       "slug": "2026-budget-smartphones-scenario-guide",
       "views7d": 2,
       "views28d": 3,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-gaming-consoles-buying-guide",
+      "locale": "en",
+      "slug": "2026-gaming-consoles-buying-guide",
+      "views7d": 2,
+      "views28d": 2,
       "activeUsers7d": 2,
       "sessions7d": 2,
       "affiliateClicks7d": 0,
@@ -3547,6 +3678,44 @@
       "position28d": null
     },
     {
+      "path": "/en/blog/2026-gan-charger-65w-100w-guide",
+      "locale": "en",
+      "slug": "2026-gan-charger-65w-100w-guide",
+      "views7d": 2,
+      "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 1,
+      "clicks7d": 0,
+      "ctr7d": 0,
+      "position7d": 10,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr28d": 0,
+      "position28d": 10
+    },
+    {
+      "path": "/en/blog/2026-portable-ssd-samsung-t9-review",
+      "locale": "en",
+      "slug": "2026-portable-ssd-samsung-t9-review",
+      "views7d": 2,
+      "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
       "path": "/en/blog/2026-usb-c-hubs-buying-guide",
       "locale": "en",
       "slug": "2026-usb-c-hubs-buying-guide",
@@ -3554,6 +3723,25 @@
       "views28d": 2,
       "activeUsers7d": 2,
       "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-air-fryers-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-air-fryers-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "impressions7d": 0,
@@ -3598,29 +3786,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 9,
+      "impressions28d": 8,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 9.7
-    },
-    {
-      "path": "/en/blog/2026-budget-monitors-scenario-guide",
-      "locale": "en",
-      "slug": "2026-budget-monitors-scenario-guide",
-      "views7d": 1,
-      "views28d": 1,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null
+      "position28d": 9.6
     },
     {
       "path": "/en/blog/2026-budget-power-banks-guide",
@@ -3665,7 +3834,7 @@
       "locale": "en",
       "slug": "2026-budget-wireless-earbuds-top5",
       "views7d": 1,
-      "views28d": 6,
+      "views28d": 4,
       "activeUsers7d": 1,
       "sessions7d": 1,
       "affiliateClicks7d": 0,
@@ -3674,10 +3843,67 @@
       "clicks7d": 0,
       "ctr7d": 0,
       "position7d": 10,
-      "impressions28d": 12,
+      "impressions28d": 11,
       "clicks28d": 0,
       "ctr28d": 0,
       "position28d": 8.5
+    },
+    {
+      "path": "/en/blog/2026-coffee-machines-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-coffee-machines-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-duxtop-9600ls-induction-deep-dive",
+      "locale": "en",
+      "slug": "2026-duxtop-9600ls-induction-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-electric-blankets-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-electric-blankets-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
     },
     {
       "path": "/en/blog/2026-evaporative-coolers-buying-guide",
@@ -3699,6 +3925,25 @@
       "position28d": 5.7
     },
     {
+      "path": "/en/blog/2026-fitness-trackers-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-fitness-trackers-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
       "path": "/en/blog/2026-flagship-smartphones-galaxy-z-fold-6-review",
       "locale": "en",
       "slug": "2026-flagship-smartphones-galaxy-z-fold-6-review",
@@ -3718,9 +3963,9 @@
       "position28d": null
     },
     {
-      "path": "/en/blog/2026-gaming-consoles-buying-guide",
+      "path": "/en/blog/2026-gaming-consoles-model-deep-dive",
       "locale": "en",
-      "slug": "2026-gaming-consoles-buying-guide",
+      "slug": "2026-gaming-consoles-model-deep-dive",
       "views7d": 1,
       "views28d": 1,
       "activeUsers7d": 1,
@@ -3737,9 +3982,9 @@
       "position28d": null
     },
     {
-      "path": "/en/blog/2026-gan-charger-65w-100w-guide",
+      "path": "/en/blog/2026-garment-steamers-handheld-irons-buying-guide",
       "locale": "en",
-      "slug": "2026-gan-charger-65w-100w-guide",
+      "slug": "2026-garment-steamers-handheld-irons-buying-guide",
       "views7d": 1,
       "views28d": 1,
       "activeUsers7d": 1,
@@ -3754,6 +3999,44 @@
       "clicks28d": 0,
       "ctr28d": null,
       "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-humidifiers-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-humidifiers-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-massage-guns-year-end-gift-buying-guide",
+      "locale": "en",
+      "slug": "2026-massage-guns-year-end-gift-buying-guide",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 1,
+      "clicks7d": 0,
+      "ctr7d": 0,
+      "position7d": 10,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr28d": 0,
+      "position28d": 10
     },
     {
       "path": "/en/blog/2026-mechanical-keyboards-keychron-q1-pro-review",
@@ -3775,9 +4058,9 @@
       "position28d": null
     },
     {
-      "path": "/en/blog/2026-portable-ssd-samsung-t9-review",
+      "path": "/en/blog/2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
       "locale": "en",
-      "slug": "2026-portable-ssd-samsung-t9-review",
+      "slug": "2026-meta-under-300-cross-category-scenario-matrix-head-to-head",
       "views7d": 1,
       "views28d": 1,
       "activeUsers7d": 1,
@@ -3792,6 +4075,44 @@
       "clicks28d": 0,
       "ctr28d": null,
       "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-mini-projectors-home-cinema-buying-guide",
+      "locale": "en",
+      "slug": "2026-mini-projectors-home-cinema-buying-guide",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-monitor-light-bars-desk-lighting-buying-guide",
+      "locale": "en",
+      "slug": "2026-monitor-light-bars-desk-lighting-buying-guide",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 1,
+      "clicks7d": 0,
+      "ctr7d": 0,
+      "position7d": 1,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr28d": 0,
+      "position28d": 1
     },
     {
       "path": "/en/blog/2026-power-banks-anker-737-review",
@@ -3832,9 +4153,47 @@
       "position28d": null
     },
     {
-      "path": "/en/blog/2026-smart-home-cameras-explainer",
+      "path": "/en/blog/2026-robot-vacuums-ecovacs-deebot-x8-review",
       "locale": "en",
-      "slug": "2026-smart-home-cameras-explainer",
+      "slug": "2026-robot-vacuums-ecovacs-deebot-x8-review",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-smart-home-cameras-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-smart-home-cameras-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-space-heaters-ceramic-oil-ptc-buying-guide",
+      "locale": "en",
+      "slug": "2026-space-heaters-ceramic-oil-ptc-buying-guide",
       "views7d": 1,
       "views28d": 1,
       "activeUsers7d": 1,
@@ -3870,6 +4229,63 @@
       "position28d": 3.5
     },
     {
+      "path": "/en/blog/2026-under-300-cross-category-buying-guide",
+      "locale": "en",
+      "slug": "2026-under-300-cross-category-buying-guide",
+      "views7d": 1,
+      "views28d": 3,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-washing-machines-buying-guide",
+      "locale": "en",
+      "slug": "2026-washing-machines-buying-guide",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-washing-machines-model-deep-dive",
+      "locale": "en",
+      "slug": "2026-washing-machines-model-deep-dive",
+      "views7d": 1,
+      "views28d": 1,
+      "activeUsers7d": 1,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
       "path": "/en/blog/2026-water-purifiers-buying-guide",
       "locale": "en",
       "slug": "2026-water-purifiers-buying-guide",
@@ -3889,9 +4305,9 @@
       "position28d": 11
     },
     {
-      "path": "/en/blog/2026-webcams-checklist",
+      "path": "/en/blog/2026-webcams-elgato-facecam-pro-review",
       "locale": "en",
-      "slug": "2026-webcams-checklist",
+      "slug": "2026-webcams-elgato-facecam-pro-review",
       "views7d": 1,
       "views28d": 1,
       "activeUsers7d": 1,
@@ -3984,6 +4400,25 @@
       "position28d": null
     },
     {
+      "path": "/en/blog/tozo-s8-aura",
+      "locale": "en",
+      "slug": "tozo-s8-aura",
+      "views7d": 1,
+      "views28d": 7,
+      "activeUsers7d": 0,
+      "sessions7d": 1,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 19,
+      "clicks7d": 1,
+      "ctr7d": 0.0526,
+      "position7d": 7,
+      "impressions28d": 108,
+      "clicks28d": 2,
+      "ctr28d": 0.0185,
+      "position28d": 9.1
+    },
+    {
       "path": "/ko/blog/2026-bidets-checklist",
       "locale": "ko",
       "slug": "2026-bidets-checklist",
@@ -4064,19 +4499,19 @@
       "locale": "en",
       "slug": "2026-summer-bluetooth-speakers-guide",
       "views7d": 0,
-      "views28d": 5,
+      "views28d": 4,
       "activeUsers7d": 0,
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 1,
+      "impressions7d": 2,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 4,
-      "impressions28d": 18,
+      "position7d": 2.5,
+      "impressions28d": 19,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 3.6
+      "position28d": 3.5
     },
     {
       "path": "/en/blog/2026-solo-apartment-home-essentials-checklist-guide",
@@ -4187,10 +4622,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 7,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 2.9
+      "position28d": 3.2
     },
     {
       "path": "/en/blog/2026-compact-footprint-cross-category-head-to-head-guide",
@@ -4202,14 +4637,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 19,
+      "impressions7d": 16,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 4.4,
-      "impressions28d": 112,
+      "position7d": 3.6,
+      "impressions28d": 114,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 8.3
+      "position28d": 8.1
     },
     {
       "path": "/en/blog/2026-cooling-mattress-pads-buying-guide",
@@ -4221,11 +4656,11 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 2,
+      "impressions7d": 3,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 10,
-      "impressions28d": 39,
+      "position7d": 9.3,
+      "impressions28d": 38,
       "clicks28d": 0,
       "ctr28d": 0,
       "position28d": 9.8
@@ -4244,10 +4679,10 @@
       "clicks7d": 0,
       "ctr7d": null,
       "position7d": null,
-      "impressions28d": 22,
+      "impressions28d": 21,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 13.7
+      "position28d": 13
     },
     {
       "path": "/en/blog/2026-induction-cooktops-buying-guide",
@@ -4324,44 +4759,6 @@
       "clicks28d": 0,
       "ctr28d": null,
       "position28d": null
-    },
-    {
-      "path": "/en/blog/2026-under-300-cross-category-buying-guide",
-      "locale": "en",
-      "slug": "2026-under-300-cross-category-buying-guide",
-      "views7d": 0,
-      "views28d": 2,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "ctr28d": null,
-      "position28d": null
-    },
-    {
-      "path": "/en/blog/2026-washing-machines-scenario-guide",
-      "locale": "en",
-      "slug": "2026-washing-machines-scenario-guide",
-      "views7d": 0,
-      "views28d": 2,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "impressions7d": 0,
-      "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 5,
-      "clicks28d": 0,
-      "ctr28d": 0,
-      "position28d": 19.6
     },
     {
       "path": "/en/blog/2026-window-ac-lg-lw1217ersm-review",
@@ -4715,14 +5112,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 0,
+      "impressions7d": 1,
       "clicks7d": 0,
-      "ctr7d": null,
-      "position7d": null,
-      "impressions28d": 16,
+      "ctr7d": 0,
+      "position7d": 4,
+      "impressions28d": 14,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 4.6
+      "position28d": 4.7
     },
     {
       "path": "/en/blog/2026-dehumidifiers-midea-mad50c1-review",
@@ -4772,14 +5169,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 2,
+      "impressions7d": 4,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 3.5,
-      "impressions28d": 3,
+      "position7d": 5.5,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 4.3
+      "position28d": 5.6
     },
     {
       "path": "/en/blog/2026-family-3-5-home-essentials-buying-guide",
@@ -4924,14 +5321,14 @@
       "sessions7d": 0,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
-      "impressions7d": 1,
+      "impressions7d": 3,
       "clicks7d": 0,
       "ctr7d": 0,
-      "position7d": 1,
-      "impressions28d": 1,
+      "position7d": 4.3,
+      "impressions28d": 3,
       "clicks28d": 0,
       "ctr28d": 0,
-      "position28d": 1
+      "position28d": 4.3
     },
     {
       "path": "/en/blog/2026-portable-vs-window-ac-head-to-head",
@@ -4951,6 +5348,25 @@
       "clicks28d": 0,
       "ctr28d": 0,
       "position28d": 10
+    },
+    {
+      "path": "/en/blog/2026-smart-home-cameras-explainer",
+      "locale": "en",
+      "slug": "2026-smart-home-cameras-explainer",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
     },
     {
       "path": "/en/blog/2026-summer-solo-heat-essentials-checklist",
@@ -5013,6 +5429,44 @@
       "path": "/en/blog/2026-usb-c-hubs-caldigit-ts4-review",
       "locale": "en",
       "slug": "2026-usb-c-hubs-caldigit-ts4-review",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "ctr28d": null,
+      "position28d": null
+    },
+    {
+      "path": "/en/blog/2026-washing-machines-scenario-guide",
+      "locale": "en",
+      "slug": "2026-washing-machines-scenario-guide",
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "impressions7d": 0,
+      "clicks7d": 0,
+      "ctr7d": null,
+      "position7d": null,
+      "impressions28d": 5,
+      "clicks28d": 0,
+      "ctr28d": 0,
+      "position28d": 19.6
+    },
+    {
+      "path": "/en/blog/2026-webcams-checklist",
+      "locale": "en",
+      "slug": "2026-webcams-checklist",
       "views7d": 0,
       "views28d": 1,
       "activeUsers7d": 0,
@@ -5227,11 +5681,11 @@
       "topicId": "tozo-s8-aura",
       "contentProfile": "editorial",
       "publishedAt": "2026-09-30T13:15:44.026Z",
-      "ageDays": 85,
-      "views7d": 4,
+      "ageDays": 86,
+      "views7d": 2,
       "views28d": 8,
-      "activeUsers7d": 2,
-      "sessions7d": 4,
+      "activeUsers7d": 1,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     },
@@ -5242,7 +5696,7 @@
       "topicId": "budget-smartphones",
       "contentProfile": "scenario-guide",
       "publishedAt": "2026-08-31T01:59:00.296Z",
-      "ageDays": 116,
+      "ageDays": 117,
       "views7d": 2,
       "views28d": 3,
       "activeUsers7d": 2,
@@ -5257,7 +5711,37 @@
       "topicId": "air-purifiers",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-06-30T13:06:30.000Z",
-      "ageDays": 177,
+      "ageDays": 178,
+      "views7d": 2,
+      "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "slug": "2026-budget-monitors-scenario-guide",
+      "title": "Which Budget Monitor Should You Buy? A Scenario Guide",
+      "titleKo": "예산 모니터, 어떤 걸 사야 할까? 시나리오별 가이드",
+      "topicId": "budget-monitors",
+      "contentProfile": "scenario-guide",
+      "publishedAt": "2026-09-07T01:30:06.658Z",
+      "ageDays": 110,
+      "views7d": 2,
+      "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0
+    },
+    {
+      "slug": "2026-gaming-consoles-buying-guide",
+      "title": "Console Buying Guide: PS5 vs Xbox Series X vs Switch 2 After the Price Hikes",
+      "titleKo": "콘솔 구매 가이드: 가격이 오른 지금, PS5·Xbox 시리즈 X·스위치 2 중 무엇을 살까",
+      "topicId": "gaming-consoles",
+      "contentProfile": "buying-guide",
+      "publishedAt": "2026-12-20T23:48:29.465Z",
+      "ageDays": 5,
       "views7d": 2,
       "views28d": 2,
       "activeUsers7d": 2,
@@ -5272,7 +5756,7 @@
       "topicId": "gaming-consoles",
       "contentProfile": "scenario-guide",
       "publishedAt": "2026-07-02T03:15:31.755Z",
-      "ageDays": 175,
+      "ageDays": 176,
       "views7d": 2,
       "views28d": 2,
       "activeUsers7d": 2,
@@ -5281,13 +5765,13 @@
       "affiliateClicks28d": 0
     },
     {
-      "slug": "2026-usb-c-hubs-buying-guide",
-      "title": "USB-C hubs: pass-through watts and port mix before the port count",
-      "titleKo": "USB-C 허브, PD 통과 전력과 포트 구성부터 따지는 다섯 모델",
-      "topicId": "usb-c-hubs",
+      "slug": "2026-gan-charger-65w-100w-guide",
+      "title": "GaN Charger Guide: What 65W, 67W, and 100W Really Deliver When Several Ports Are Busy",
+      "titleKo": "GaN 고속 충전기 가이드: 65W·67W·100W는 여러 포트를 꽂으면 실제로 얼마가 나오나",
+      "topicId": "usb-c-chargers",
       "contentProfile": "buying-guide",
-      "publishedAt": "2026-07-06T02:59:37.169Z",
-      "ageDays": 171,
+      "publishedAt": "2026-12-20T02:52:13.178Z",
+      "ageDays": 5,
       "views7d": 2,
       "views28d": 2,
       "activeUsers7d": 2,
@@ -5296,47 +5780,17 @@
       "affiliateClicks28d": 0
     },
     {
-      "slug": "2026-budget-wireless-earbuds-top5",
-      "title": "Budget Wireless Earbuds: When LDAC and ANC Beat Brand Names",
-      "titleKo": "5만 원 이하 무선 이어폰, ANC·코덱·통화 품질로 가리는 다섯 모델",
-      "topicId": "meta-wireless-earbuds",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-06-25T08:00:00.000Z",
-      "ageDays": 182,
-      "views7d": 1,
-      "views28d": 7,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "slug": "2026-small-room-air-purifiers-head-to-head",
-      "title": "Small-room air purifiers head to head: Philips, Winix and Oa at 19 m², noise and filter cost",
-      "titleKo": "작은 방 공기청정기 5종 비교: 필립스·위닉스·오아를 19㎡·소음·유지비로 가르면",
-      "topicId": "air-purifiers",
-      "contentProfile": "head-to-head",
-      "publishedAt": "2026-08-15T10:58:23.783Z",
-      "ageDays": 131,
-      "views7d": 1,
-      "views28d": 4,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0
-    },
-    {
-      "slug": "2026-water-purifiers-buying-guide",
-      "title": "Water purifiers: countertop, faucet, under-sink, or pitcher — which fits your kitchen?",
-      "titleKo": "정수기, 카운터탑·수전 직수·언더싱크·피처형 중 우리 주방에 맞는 방식은?",
-      "topicId": "water-purifiers",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-07-10T05:30:48.298Z",
-      "ageDays": 167,
-      "views7d": 1,
-      "views28d": 4,
-      "activeUsers7d": 1,
-      "sessions7d": 1,
+      "slug": "2026-portable-ssd-samsung-t9-review",
+      "title": "Samsung T9 Portable SSD review: 2,000 MB/s and USB 3.2 Gen 2x2 for today's backups",
+      "titleKo": "삼성 T9 포터블 SSD 점검: 2,000MB/s와 USB 3.2 Gen 2x2, 지금 백업용으로 맞는가",
+      "topicId": "portable-ssd",
+      "contentProfile": "model-deep-dive",
+      "publishedAt": "2026-08-27T02:00:02.665Z",
+      "ageDays": 121,
+      "views7d": 2,
+      "views28d": 2,
+      "activeUsers7d": 2,
+      "sessions7d": 2,
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0
     }
@@ -5349,7 +5803,23 @@
       "topicId": "bedding-vacuums",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-12-20T12:22:39.827Z",
-      "ageDays": 4,
+      "ageDays": 5,
+      "views7d": 0,
+      "views28d": 0,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": true
+    },
+    {
+      "slug": "2026-budget-smartphones-model-deep-dive",
+      "title": "Galaxy A17 5G: Does the Exynos 1330 Beat Last Year's A-Series on Battery and Cameras?",
+      "titleKo": "갤럭시 A17 5G: 엑시노스 1330·배터리·카메라가 작년 A시리즈를 넘을까?",
+      "topicId": "budget-smartphones",
+      "contentProfile": "model-deep-dive",
+      "publishedAt": "2026-12-22T07:47:29.601Z",
+      "ageDays": 3,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -5365,7 +5835,7 @@
       "topicId": "oral-care",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-12-21T01:51:11.423Z",
-      "ageDays": 4,
+      "ageDays": 5,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -5391,93 +5861,13 @@
       "zeroViews28d": true
     },
     {
-      "slug": "2026-gaming-consoles-model-deep-dive",
-      "title": "PlayStation 5 Pro: storage, 4K ray tracing, and whether PS Plus tilts the math",
-      "titleKo": "플레이스테이션 5 프로: 저장공간, 4K 레이트레이싱, PS 플러스까지 포함한 선택",
-      "topicId": "gaming-consoles",
-      "contentProfile": "model-deep-dive",
-      "publishedAt": "2026-12-22T00:14:51.000Z",
-      "ageDays": 3,
-      "views7d": 0,
-      "views28d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": true
-    },
-    {
-      "slug": "2026-garment-steamers-handheld-irons-buying-guide",
-      "title": "Handheld or Stand Steamer? Picking a Garment Steamer by Steam Rate, Tank Size, and Heat-Up Time",
-      "titleKo": "겨울 니트·코트를 위한 스팀 다리미, 핸디형과 스탠드형은 스팀량·물통·예열로 고른다",
-      "topicId": "garment-steamers",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-12-21T04:12:19.377Z",
-      "ageDays": 3,
-      "views7d": 0,
-      "views28d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": true
-    },
-    {
-      "slug": "2026-massage-guns-year-end-gift-buying-guide",
-      "title": "Massage Gun Buying Guide: Amplitude, Stall Force, Weight, and Noise Before You Pick a Year-End Gift",
-      "titleKo": "연말 선물 마사지건, 진폭·스톨포스·무게·소음으로 비교하면 가격대가 달라진다",
-      "topicId": "massage-guns",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-12-20T10:12:19.147Z",
-      "ageDays": 4,
-      "views7d": 0,
-      "views28d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": true
-    },
-    {
-      "slug": "2026-mini-projectors-home-cinema-buying-guide",
-      "title": "Mini Projectors: Native Resolution, ISO Lumens, and Throw Distance Matter More Than 4K Support",
-      "titleKo": "미니 빔프로젝터, 4K 지원보다 네이티브 해상도·밝기·투사 거리를 먼저 본다",
-      "topicId": "portable-projectors",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-12-21T07:20:24.268Z",
-      "ageDays": 3,
-      "views7d": 0,
-      "views28d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": true
-    },
-    {
-      "slug": "2026-monitor-light-bars-desk-lighting-buying-guide",
-      "title": "Monitor Light Bars: Asymmetric Beam, CRI, and Monitor Fit Matter More Than Lumen Count",
-      "titleKo": "모니터 라이트바, 밝기(lux)보다 연색성·비대칭 배광·모니터 두께 호환을 먼저 본다",
-      "topicId": "monitor-light-bars",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-12-21T09:17:30.886Z",
-      "ageDays": 3,
-      "views7d": 0,
-      "views28d": 0,
-      "activeUsers7d": 0,
-      "sessions7d": 0,
-      "affiliateClicks7d": 0,
-      "affiliateClicks28d": 0,
-      "zeroViews28d": true
-    },
-    {
       "slug": "2026-refrigerators-buying-guide",
       "title": "Refrigerators for one to four people: capacity, running cost, and kitchen noise",
       "titleKo": "냉장고, 1~4인 가구 용량·전기료·주방 소음으로 고르는 다섯 모델",
       "topicId": "refrigerators",
       "contentProfile": "buying-guide",
       "publishedAt": "2026-07-09T03:51:46.000Z",
-      "ageDays": 168,
+      "ageDays": 169,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -5493,7 +5883,7 @@
       "topicId": "robot-vacuums",
       "contentProfile": "scenario-guide",
       "publishedAt": "2026-07-02T01:23:30.000Z",
-      "ageDays": 176,
+      "ageDays": 177,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -5509,7 +5899,7 @@
       "topicId": "meta-portable-ac",
       "contentProfile": "checklist",
       "publishedAt": "2026-06-28T08:36:05.216Z",
-      "ageDays": 179,
+      "ageDays": 180,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -5519,13 +5909,13 @@
       "zeroViews28d": true
     },
     {
-      "slug": "2026-washing-machines-buying-guide",
-      "title": "Drum vs Top-Load Washer: Choosing by Price, Running Cost, and Laundry-Room Space",
-      "titleKo": "드럼세탁기와 통돌이 세탁기: 가격·유지비·설치 공간으로 고르는 기준",
-      "topicId": "washing-machines",
-      "contentProfile": "buying-guide",
-      "publishedAt": "2026-12-21T23:05:55.092Z",
-      "ageDays": 3,
+      "slug": "2026-webcams-remote-work-head-to-head",
+      "title": "Webcams for Remote Work: Logitech Brio 100 to Elgato Facecam 4K Compared",
+      "titleKo": "화상 회의용 웹캠 5종 비교: 로지텍 BRIO 100부터 엘가토 페이스캠 4K까지",
+      "topicId": "webcams",
+      "contentProfile": "head-to-head",
+      "publishedAt": "2026-09-05T01:20:47.504Z",
+      "ageDays": 112,
       "views7d": 0,
       "views28d": 0,
       "activeUsers7d": 0,
@@ -5533,18 +5923,82 @@
       "affiliateClicks7d": 0,
       "affiliateClicks28d": 0,
       "zeroViews28d": true
+    },
+    {
+      "slug": "2026-air-fryers-checklist",
+      "title": "Air Fryer Checklist: Basket Size, Wattage, Coating, and Cleanup in Seven Checks",
+      "titleKo": "에어프라이어 7가지 체크: 용량·와트·코팅·세척, 주방 발열 조건까지",
+      "topicId": "air-fryers",
+      "contentProfile": "checklist",
+      "publishedAt": "2026-07-04T06:43:31.577Z",
+      "ageDays": 174,
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": false
+    },
+    {
+      "slug": "2026-apartment-robot-vacuum-comparison",
+      "title": "Apartment Robot Vacuums: Four Specs That Matter More Than Suction Numbers",
+      "titleKo": "아파트 로봇청소기, 흡입력 숫자보다 먼저 볼 네 가지",
+      "topicId": "robot-vacuums",
+      "contentProfile": "buying-guide",
+      "publishedAt": "2026-09-08T01:45:57.258Z",
+      "ageDays": 109,
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": false
+    },
+    {
+      "slug": "2026-bluetooth-speakers-sony-xg500-review",
+      "title": "Sony SRS-XG500 review: does a 30-hour, IP66 party speaker still make sense now?",
+      "titleKo": "소니 SRS-XG500 점검: 30시간 배터리·IP66 파티 스피커는 요즘도 살 만할까",
+      "topicId": "bluetooth-speakers",
+      "contentProfile": "model-deep-dive",
+      "publishedAt": "2026-08-21T01:52:46.207Z",
+      "ageDays": 127,
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": false
+    },
+    {
+      "slug": "2026-budget-mechanical-keyboards-guide",
+      "title": "First Mechanical Keyboard? Hot-Swap, Switch Type, and Layout Come First",
+      "titleKo": "첫 기계식 키보드, 핫스왑·스위치·배열 세 가지부터 정한다",
+      "topicId": "mechanical-keyboards",
+      "contentProfile": "buying-guide",
+      "publishedAt": "2026-06-26T08:03:41.000Z",
+      "ageDays": 182,
+      "views7d": 0,
+      "views28d": 1,
+      "activeUsers7d": 0,
+      "sessions7d": 0,
+      "affiliateClicks7d": 0,
+      "affiliateClicks28d": 0,
+      "zeroViews28d": false
     }
   ],
   "topicPerformance": [
     {
       "topicId": "tozo-s8-aura",
       "posts": 1,
-      "views7d": 4,
+      "views7d": 2,
       "views28d": 8,
       "affiliateClicks28d": 0,
       "impressions28d": 108,
       "clicks28d": 2,
-      "avgViews7d": 4,
+      "avgViews7d": 2,
       "avgViews28d": 8,
       "avgCtr": 0.0185
     },
@@ -5552,12 +6006,12 @@
       "topicId": "meta-wireless-earbuds",
       "posts": 1,
       "views7d": 1,
-      "views28d": 7,
+      "views28d": 5,
       "affiliateClicks28d": 0,
-      "impressions28d": 12,
+      "impressions28d": 11,
       "clicks28d": 0,
       "avgViews7d": 1,
-      "avgViews28d": 7,
+      "avgViews28d": 5,
       "avgCtr": 0
     },
     {
@@ -5578,7 +6032,7 @@
       "views7d": 3,
       "views28d": 6,
       "affiliateClicks28d": 0,
-      "impressions28d": 55,
+      "impressions28d": 57,
       "clicks28d": 0,
       "avgViews7d": 1.5,
       "avgViews28d": 3,
@@ -5600,12 +6054,12 @@
       "topicId": "bluetooth-speakers",
       "posts": 3,
       "views7d": 1,
-      "views28d": 8,
+      "views28d": 7,
       "affiliateClicks28d": 0,
-      "impressions28d": 18,
+      "impressions28d": 19,
       "clicks28d": 0,
       "avgViews7d": 0.3,
-      "avgViews28d": 2.7,
+      "avgViews28d": 2.3,
       "avgCtr": 0
     },
     {
@@ -5645,6 +6099,18 @@
       "avgCtr": 0
     },
     {
+      "topicId": "meta-under-300-cross-category",
+      "posts": 2,
+      "views7d": 2,
+      "views28d": 4,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 2,
+      "avgCtr": null
+    },
+    {
       "topicId": "clothes-dryers",
       "posts": 1,
       "views7d": 0,
@@ -5662,7 +6128,7 @@
       "views7d": 0,
       "views28d": 2,
       "affiliateClicks28d": 0,
-      "impressions28d": 39,
+      "impressions28d": 38,
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 2,
@@ -5674,19 +6140,7 @@
       "views7d": 0,
       "views28d": 2,
       "affiliateClicks28d": 0,
-      "impressions28d": 16,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 2,
-      "avgCtr": 0
-    },
-    {
-      "topicId": "induction-cooktops",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 2,
-      "affiliateClicks28d": 0,
-      "impressions28d": 1,
+      "impressions28d": 14,
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 2,
@@ -5698,7 +6152,7 @@
       "views7d": 0,
       "views28d": 2,
       "affiliateClicks28d": 0,
-      "impressions28d": 112,
+      "impressions28d": 114,
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 2,
@@ -5729,6 +6183,42 @@
       "avgCtr": 0
     },
     {
+      "topicId": "usb-c-chargers",
+      "posts": 1,
+      "views7d": 2,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "avgViews7d": 2,
+      "avgViews28d": 2,
+      "avgCtr": 0
+    },
+    {
+      "topicId": "coffee-machines",
+      "posts": 3,
+      "views7d": 1,
+      "views28d": 5,
+      "affiliateClicks28d": 0,
+      "impressions28d": 14,
+      "clicks28d": 0,
+      "avgViews7d": 0.3,
+      "avgViews28d": 1.7,
+      "avgCtr": 0
+    },
+    {
+      "topicId": "gaming-consoles",
+      "posts": 3,
+      "views7d": 5,
+      "views28d": 5,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 1.7,
+      "avgViews28d": 1.7,
+      "avgCtr": null
+    },
+    {
       "topicId": "wireless-earbuds",
       "posts": 3,
       "views7d": 1,
@@ -5738,6 +6228,42 @@
       "clicks28d": 0,
       "avgViews7d": 0.3,
       "avgViews28d": 1.7,
+      "avgCtr": 0
+    },
+    {
+      "topicId": "budget-monitors",
+      "posts": 2,
+      "views7d": 3,
+      "views28d": 3,
+      "affiliateClicks28d": 0,
+      "impressions28d": 8,
+      "clicks28d": 0,
+      "avgViews7d": 1.5,
+      "avgViews28d": 1.5,
+      "avgCtr": 0
+    },
+    {
+      "topicId": "electric-blankets",
+      "posts": 2,
+      "views7d": 1,
+      "views28d": 3,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 0.5,
+      "avgViews28d": 1.5,
+      "avgCtr": null
+    },
+    {
+      "topicId": "induction-cooktops",
+      "posts": 2,
+      "views7d": 1,
+      "views28d": 3,
+      "affiliateClicks28d": 0,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "avgViews7d": 0.5,
+      "avgViews28d": 1.5,
       "avgCtr": 0
     },
     {
@@ -5758,7 +6284,7 @@
       "views7d": 0,
       "views28d": 3,
       "affiliateClicks28d": 0,
-      "impressions28d": 22,
+      "impressions28d": 21,
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 1.5,
@@ -5773,6 +6299,18 @@
       "impressions28d": 3,
       "clicks28d": 0,
       "avgViews7d": 0,
+      "avgViews28d": 1.5,
+      "avgCtr": 0
+    },
+    {
+      "topicId": "portable-ssd",
+      "posts": 2,
+      "views7d": 2,
+      "views28d": 3,
+      "affiliateClicks28d": 0,
+      "impressions28d": 3,
+      "clicks28d": 0,
+      "avgViews7d": 1,
       "avgViews28d": 1.5,
       "avgCtr": 0
     },
@@ -5794,95 +6332,71 @@
       "views7d": 3,
       "views28d": 4,
       "affiliateClicks28d": 0,
-      "impressions28d": 0,
+      "impressions28d": 1,
       "clicks28d": 0,
       "avgViews7d": 1,
-      "avgViews28d": 1.3,
-      "avgCtr": null
-    },
-    {
-      "topicId": "coffee-machines",
-      "posts": 3,
-      "views7d": 0,
-      "views28d": 4,
-      "affiliateClicks28d": 0,
-      "impressions28d": 16,
-      "clicks28d": 0,
-      "avgViews7d": 0,
       "avgViews28d": 1.3,
       "avgCtr": 0
     },
     {
       "topicId": "fitness-trackers",
       "posts": 3,
-      "views7d": 1,
-      "views28d": 3,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0.3,
-      "avgViews28d": 1,
-      "avgCtr": null
-    },
-    {
-      "topicId": "gaming-consoles",
-      "posts": 3,
-      "views7d": 3,
-      "views28d": 3,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 1,
-      "avgViews28d": 1,
-      "avgCtr": null
-    },
-    {
-      "topicId": "budget-monitors",
-      "posts": 2,
       "views7d": 2,
-      "views28d": 2,
+      "views28d": 4,
       "affiliateClicks28d": 0,
-      "impressions28d": 9,
+      "impressions28d": 0,
       "clicks28d": 0,
-      "avgViews7d": 1,
+      "avgViews7d": 0.7,
+      "avgViews28d": 1.3,
+      "avgCtr": null
+    },
+    {
+      "topicId": "washing-machines",
+      "posts": 3,
+      "views7d": 2,
+      "views28d": 3,
+      "affiliateClicks28d": 0,
+      "impressions28d": 5,
+      "clicks28d": 0,
+      "avgViews7d": 0.7,
       "avgViews28d": 1,
       "avgCtr": 0
     },
     {
-      "topicId": "electric-blankets",
-      "posts": 2,
-      "views7d": 0,
-      "views28d": 2,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 1,
-      "avgCtr": null
-    },
-    {
-      "topicId": "meta-under-300-cross-category",
-      "posts": 2,
-      "views7d": 0,
-      "views28d": 2,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 1,
-      "avgCtr": null
-    },
-    {
-      "topicId": "portable-ssd",
+      "topicId": "air-fryers",
       "posts": 2,
       "views7d": 1,
       "views28d": 2,
       "affiliateClicks28d": 0,
-      "impressions28d": 1,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 0.5,
+      "avgViews28d": 1,
+      "avgCtr": null
+    },
+    {
+      "topicId": "humidifiers",
+      "posts": 2,
+      "views7d": 1,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "impressions28d": 39,
       "clicks28d": 0,
       "avgViews7d": 0.5,
       "avgViews28d": 1,
       "avgCtr": 0
+    },
+    {
+      "topicId": "smart-home-cameras",
+      "posts": 2,
+      "views7d": 1,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 0.5,
+      "avgViews28d": 1,
+      "avgCtr": null
     },
     {
       "topicId": "tablet-budget",
@@ -5890,21 +6404,9 @@
       "views7d": 1,
       "views28d": 2,
       "affiliateClicks28d": 0,
-      "impressions28d": 11,
+      "impressions28d": 10,
       "clicks28d": 0,
       "avgViews7d": 0.5,
-      "avgViews28d": 1,
-      "avgCtr": 0
-    },
-    {
-      "topicId": "washing-machines",
-      "posts": 2,
-      "views7d": 0,
-      "views28d": 2,
-      "affiliateClicks28d": 0,
-      "impressions28d": 5,
-      "clicks28d": 0,
-      "avgViews7d": 0,
       "avgViews28d": 1,
       "avgCtr": 0
     },
@@ -5921,18 +6423,6 @@
       "avgCtr": 0
     },
     {
-      "topicId": "dishwashers",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 1,
-      "avgCtr": null
-    },
-    {
       "topicId": "evaporative-coolers",
       "posts": 1,
       "views7d": 1,
@@ -5943,6 +6433,18 @@
       "avgViews7d": 1,
       "avgViews28d": 1,
       "avgCtr": 0
+    },
+    {
+      "topicId": "garment-steamers",
+      "posts": 1,
+      "views7d": 1,
+      "views28d": 1,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1,
+      "avgCtr": null
     },
     {
       "topicId": "heating-mats",
@@ -5967,6 +6469,18 @@
       "avgViews7d": 0,
       "avgViews28d": 1,
       "avgCtr": null
+    },
+    {
+      "topicId": "massage-guns",
+      "posts": 1,
+      "views7d": 1,
+      "views28d": 1,
+      "affiliateClicks28d": 0,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1,
+      "avgCtr": 0
     },
     {
       "topicId": "meta-compact-footprint-appliances",
@@ -5998,7 +6512,7 @@
       "views7d": 0,
       "views28d": 1,
       "affiliateClicks28d": 0,
-      "impressions28d": 3,
+      "impressions28d": 5,
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 1,
@@ -6029,16 +6543,40 @@
       "avgCtr": 0
     },
     {
+      "topicId": "monitor-light-bars",
+      "posts": 1,
+      "views7d": 1,
+      "views28d": 1,
+      "affiliateClicks28d": 0,
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1,
+      "avgCtr": 0
+    },
+    {
       "topicId": "portable-power-stations",
       "posts": 1,
       "views7d": 0,
       "views28d": 1,
       "affiliateClicks28d": 0,
-      "impressions28d": 8,
+      "impressions28d": 9,
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 1,
       "avgCtr": 0
+    },
+    {
+      "topicId": "portable-projectors",
+      "posts": 1,
+      "views7d": 1,
+      "views28d": 1,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 1,
+      "avgViews28d": 1,
+      "avgCtr": null
     },
     {
       "topicId": "power-banks",
@@ -6065,7 +6603,7 @@
       "avgCtr": null
     },
     {
-      "topicId": "usb-c-chargers",
+      "topicId": "space-heaters",
       "posts": 1,
       "views7d": 1,
       "views28d": 1,
@@ -6077,7 +6615,31 @@
       "avgCtr": null
     },
     {
-      "topicId": "air-fryers",
+      "topicId": "robot-vacuums",
+      "posts": 3,
+      "views7d": 1,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "impressions28d": 5,
+      "clicks28d": 0,
+      "avgViews7d": 0.3,
+      "avgViews28d": 0.7,
+      "avgCtr": 0
+    },
+    {
+      "topicId": "webcams",
+      "posts": 3,
+      "views7d": 1,
+      "views28d": 2,
+      "affiliateClicks28d": 0,
+      "impressions28d": 0,
+      "clicks28d": 0,
+      "avgViews7d": 0.3,
+      "avgViews28d": 0.7,
+      "avgCtr": null
+    },
+    {
+      "topicId": "dishwashers",
       "posts": 2,
       "views7d": 0,
       "views28d": 1,
@@ -6101,18 +6663,6 @@
       "avgCtr": null
     },
     {
-      "topicId": "humidifiers",
-      "posts": 2,
-      "views7d": 0,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "impressions28d": 39,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0.5,
-      "avgCtr": 0
-    },
-    {
       "topicId": "meta-portable-ac",
       "posts": 2,
       "views7d": 0,
@@ -6122,30 +6672,6 @@
       "clicks28d": 0,
       "avgViews7d": 0,
       "avgViews28d": 0.5,
-      "avgCtr": 0
-    },
-    {
-      "topicId": "smart-home-cameras",
-      "posts": 2,
-      "views7d": 1,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0.5,
-      "avgViews28d": 0.5,
-      "avgCtr": null
-    },
-    {
-      "topicId": "robot-vacuums",
-      "posts": 3,
-      "views7d": 0,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "impressions28d": 5,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0.3,
       "avgCtr": 0
     },
     {
@@ -6161,18 +6687,6 @@
       "avgCtr": 0
     },
     {
-      "topicId": "webcams",
-      "posts": 3,
-      "views7d": 1,
-      "views28d": 1,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0.3,
-      "avgViews28d": 0.3,
-      "avgCtr": null
-    },
-    {
       "topicId": "bedding-vacuums",
       "posts": 1,
       "views7d": 0,
@@ -6183,30 +6697,6 @@
       "avgViews7d": 0,
       "avgViews28d": 0,
       "avgCtr": null
-    },
-    {
-      "topicId": "garment-steamers",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 0,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0,
-      "avgCtr": null
-    },
-    {
-      "topicId": "massage-guns",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 0,
-      "affiliateClicks28d": 0,
-      "impressions28d": 1,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0,
-      "avgCtr": 0
     },
     {
       "topicId": "meta-solo-apartment-essentials-head-to-head",
@@ -6233,18 +6723,6 @@
       "avgCtr": null
     },
     {
-      "topicId": "monitor-light-bars",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 0,
-      "affiliateClicks28d": 0,
-      "impressions28d": 1,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0,
-      "avgCtr": 0
-    },
-    {
       "topicId": "oral-care",
       "posts": 1,
       "views7d": 0,
@@ -6257,31 +6735,7 @@
       "avgCtr": 0
     },
     {
-      "topicId": "portable-projectors",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 0,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0,
-      "avgCtr": null
-    },
-    {
       "topicId": "refrigerators",
-      "posts": 1,
-      "views7d": 0,
-      "views28d": 0,
-      "affiliateClicks28d": 0,
-      "impressions28d": 0,
-      "clicks28d": 0,
-      "avgViews7d": 0,
-      "avgViews28d": 0,
-      "avgCtr": null
-    },
-    {
-      "topicId": "space-heaters",
       "posts": 1,
       "views7d": 0,
       "views28d": 0,
@@ -6295,81 +6749,81 @@
   ],
   "cohorts": {
     "v1_legacy": {
-      "posts": 12,
+      "posts": 10,
       "indexable": 9,
-      "views28d": 13,
-      "impressions28d": 21,
+      "views28d": 15,
+      "impressions28d": 22,
       "clicks28d": 0,
       "avgCtr": 0,
-      "avgPosition": 3.9
+      "avgPosition": 3.8
     },
     "v2_phase2": {
       "posts": 89,
       "indexable": 89,
-      "views28d": 116,
-      "impressions28d": 559,
+      "views28d": 130,
+      "impressions28d": 561,
       "clicks28d": 2,
       "avgCtr": 0.0036,
-      "avgPosition": 16.1,
+      "avgPosition": 15.9,
       "byBatch": {
         "batch-01": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 11,
-          "impressions28d": 0,
+          "views28d": 14,
+          "impressions28d": 1,
           "clicks28d": 0,
-          "avgCtr": null,
-          "avgPosition": null
+          "avgCtr": 0,
+          "avgPosition": 1
         },
         "batch-02": {
           "posts": 10,
           "indexable": 10,
-          "views28d": 8,
-          "impressions28d": 24,
+          "views28d": 11,
+          "impressions28d": 22,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 27.7
+          "avgPosition": 27.5
         },
         "batch-03": {
           "posts": 12,
           "indexable": 12,
-          "views28d": 21,
-          "impressions28d": 29,
+          "views28d": 20,
+          "impressions28d": 28,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.4
+          "avgPosition": 6.3
         },
         "batch-04": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 13,
-          "impressions28d": 29,
+          "views28d": 16,
+          "impressions28d": 31,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.1
+          "avgPosition": 6.5
         },
         "batch-05": {
           "posts": 12,
           "indexable": 12,
-          "views28d": 16,
-          "impressions28d": 29,
+          "views28d": 17,
+          "impressions28d": 27,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 9
+          "avgPosition": 9.3
         },
         "batch-06": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 17,
-          "impressions28d": 160,
+          "views28d": 18,
+          "impressions28d": 162,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 32.9
+          "avgPosition": 32.5
         },
         "batch-07": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 9,
+          "views28d": 12,
           "impressions28d": 48,
           "clicks28d": 0,
           "avgCtr": 0,
@@ -6378,25 +6832,25 @@
         "batch-08": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 21,
-          "impressions28d": 240,
+          "views28d": 22,
+          "impressions28d": 242,
           "clicks28d": 2,
           "avgCtr": 0.0083,
-          "avgPosition": 8.9
+          "avgPosition": 8.8
         }
       }
     },
     "v2_new": {
-      "posts": 3,
-      "indexable": 1,
-      "views28d": 0,
+      "posts": 8,
+      "indexable": 4,
+      "views28d": 3,
       "impressions28d": 0,
       "clicks28d": 0,
       "avgCtr": null,
       "avgPosition": null
     },
     "noindex_hold": {
-      "posts": 18,
+      "posts": 19,
       "indexable": 0,
       "views28d": 12,
       "impressions28d": 1,
@@ -6407,7 +6861,7 @@
   },
   "feedback": {
     "hasTraffic": true,
-    "generatedAt": "2026-12-25T02:15:51.002Z",
+    "generatedAt": "2026-12-26T02:06:18.837Z",
     "topTopics": [
       {
         "topicId": "tozo-s8-aura",
@@ -6418,8 +6872,8 @@
       {
         "topicId": "meta-wireless-earbuds",
         "posts": 1,
-        "avgViews28d": 7,
-        "views28d": 7
+        "avgViews28d": 5,
+        "views28d": 5
       },
       {
         "topicId": "water-purifiers",
@@ -6436,19 +6890,19 @@
     ],
     "lowTopics": [
       {
-        "topicId": "space-heaters",
-        "posts": 1
-      },
-      {
         "topicId": "refrigerators",
         "posts": 1
       },
       {
-        "topicId": "portable-projectors",
+        "topicId": "oral-care",
         "posts": 1
       },
       {
-        "topicId": "oral-care",
+        "topicId": "meta-solo-apartment-essentials-head-to-head-guide",
+        "posts": 1
+      },
+      {
+        "topicId": "meta-solo-apartment-essentials-head-to-head",
         "posts": 1
       }
     ],
@@ -6456,7 +6910,7 @@
       {
         "slug": "tozo-s8-aura",
         "title": "TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals",
-        "views7d": 4,
+        "views7d": 2,
         "views28d": 8,
         "affiliateClicks28d": 0
       },
@@ -6475,15 +6929,15 @@
         "affiliateClicks28d": 0
       },
       {
-        "slug": "2026-gaming-consoles-scenario-guide",
-        "title": "Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?",
+        "slug": "2026-budget-monitors-scenario-guide",
+        "title": "Which Budget Monitor Should You Buy? A Scenario Guide",
         "views7d": 2,
         "views28d": 2,
         "affiliateClicks28d": 0
       },
       {
-        "slug": "2026-usb-c-hubs-buying-guide",
-        "title": "USB-C hubs: pass-through watts and port mix before the port count",
+        "slug": "2026-gaming-consoles-buying-guide",
+        "title": "Console Buying Guide: PS5 vs Xbox Series X vs Switch 2 After the Price Hikes",
         "views7d": 2,
         "views28d": 2,
         "affiliateClicks28d": 0
@@ -6495,14 +6949,21 @@
         "title": "Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp",
         "views7d": 0,
         "views28d": 0,
-        "ageDays": 4
+        "ageDays": 5
+      },
+      {
+        "slug": "2026-budget-smartphones-model-deep-dive",
+        "title": "Galaxy A17 5G: Does the Exynos 1330 Beat Last Year's A-Series on Battery and Cameras?",
+        "views7d": 0,
+        "views28d": 0,
+        "ageDays": 3
       },
       {
         "slug": "2026-electric-toothbrush-water-flosser-gift-buying-guide",
         "title": "Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide",
         "views7d": 0,
         "views28d": 0,
-        "ageDays": 4
+        "ageDays": 5
       },
       {
         "slug": "2026-flagship-smartphone-deep-dive",
@@ -6512,30 +6973,23 @@
         "ageDays": 129
       },
       {
-        "slug": "2026-gaming-consoles-model-deep-dive",
-        "title": "PlayStation 5 Pro: storage, 4K ray tracing, and whether PS Plus tilts the math",
+        "slug": "2026-refrigerators-buying-guide",
+        "title": "Refrigerators for one to four people: capacity, running cost, and kitchen noise",
         "views7d": 0,
         "views28d": 0,
-        "ageDays": 3
-      },
-      {
-        "slug": "2026-garment-steamers-handheld-irons-buying-guide",
-        "title": "Handheld or Stand Steamer? Picking a Garment Steamer by Steam Rate, Tank Size, and Heat-Up Time",
-        "views7d": 0,
-        "views28d": 0,
-        "ageDays": 3
+        "ageDays": 169
       }
     ],
     "highViewsNoClicks": [],
     "clickLeaders": [],
     "bestLocale": "en",
     "localeSplit": {
-      "enViews7d": 33,
+      "enViews7d": 52,
       "koViews7d": 4,
-      "enImpressions7d": 88,
-      "koImpressions7d": 2,
-      "enImpressions28d": 577,
-      "koImpressions28d": 4
+      "enImpressions7d": 93,
+      "koImpressions7d": 4,
+      "enImpressions28d": 578,
+      "koImpressions28d": 6
     },
     "gsc": {
       "connected": true,
@@ -6544,34 +6998,34 @@
         {
           "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
           "title": "2026-compact-footprint-cross-category-head-to-head-guide",
-          "impressions28d": 112,
+          "impressions28d": 114,
           "ctr28d": 0,
-          "position28d": 8.3
+          "position28d": 8.1
         },
         {
           "slug": "tozo-s8-aura",
           "title": "TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals",
           "impressions28d": 108,
           "ctr28d": 0.0185,
-          "position28d": 9.2
+          "position28d": 9.1
         }
       ],
       "strikingDistance": [
         {
           "slug": "2026-compact-footprint-cross-category-head-to-head-guide",
           "title": "2026-compact-footprint-cross-category-head-to-head-guide",
-          "impressions28d": 112,
-          "position28d": 8.3
+          "impressions28d": 114,
+          "position28d": 8.1
         },
         {
           "slug": "tozo-s8-aura",
           "title": "TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals",
           "impressions28d": 108,
-          "position28d": 9.2
+          "position28d": 9.1
         }
       ],
       "notIndexed": []
     },
-    "text": "PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026. 12. 25. 오전 11:15):\n- Blog totals: 7d 37 views / 28d 142 views; affiliate_click 7d 0 / 28d 0. Language split (7d): EN 33 vs KO 4.\n- Strong topics (repeat depth, fresh angles, similar format): tozo-s8-aura (avg 28d 8, total 8); meta-wireless-earbuds (avg 28d 7, total 7); water-purifiers (avg 28d 4, total 4); air-purifiers (avg 28d 3, total 6).\n- Top articles: \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] 7d 4 / 28d 8 views, 0 clicks | \"Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options\" [2026-budget-smartphones-scenario-guide] 7d 2 / 28d 3 views, 0 clicks | \"Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost\" [2026-air-purifiers-guide] 7d 2 / 28d 2 views, 0 clicks | \"Winter-Break Gaming at Home: PS5, Xbox Series X, Switch OLED, or Switch Lite?\" [2026-gaming-consoles-scenario-guide] 7d 2 / 28d 2 views, 0 clicks | \"USB-C hubs: pass-through watts and port mix before the port count\" [2026-usb-c-hubs-buying-guide] 7d 2 / 28d 2 views, 0 clicks.\n- Weak coverage (zero 28d views — do not clone the same thin angle; only revisit with a clearly better comparison, fresher prices, deeper FAQ): space-heaters (1 post), refrigerators (1 post), portable-projectors (1 post), oral-care (1 post).\n- Low-performing posts (avoid repeating their angle/outline): \"Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp\" 28d 0 | \"Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide\" 28d 0 | \"Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?\" 28d 0 | \"PlayStation 5 Pro: storage, 4K ray tracing, and whether PS Plus tilts the math\" 28d 0 | \"Handheld or Stand Steamer? Picking a Garment Steamer by Steam Rate, Tank Size, and Heat-Up Time\" 28d 0.\n- Priority language: English (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.\n- Search performance (GSC 28d, final): impressions 581 / clicks 2 / CTR 0.3% / avg position 15.6.\n- High impressions but low CTR (title/meta/lead candidates): \"2026-compact-footprint-cross-category-head-to-head-guide\" [2026-compact-footprint-cross-category-head-to-head-guide] imp 112 ctr 0.0% pos 8.3 | \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] imp 108 ctr 1.8% pos 9.2.\n- Striking distance (4–20, add H2 answer): \"2026-compact-footprint-cross-category-head-to-head-guide\" [2026-compact-footprint-cross-category-head-to-head-guide] imp 112 pos 8.3 | \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] imp 108 pos 9.2.\n- Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body."
+    "text": "PERFORMANCE FEEDBACK (GA4, 7daysAgo ~ today / 28daysAgo ~ today, generated 2026. 12. 26. 오전 11:06):\n- Blog totals: 7d 56 views / 28d 161 views; affiliate_click 7d 0 / 28d 0. Language split (7d): EN 52 vs KO 4.\n- Strong topics (repeat depth, fresh angles, similar format): tozo-s8-aura (avg 28d 8, total 8); meta-wireless-earbuds (avg 28d 5, total 5); water-purifiers (avg 28d 4, total 4); air-purifiers (avg 28d 3, total 6).\n- Top articles: \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] 7d 2 / 28d 8 views, 0 clicks | \"Budget Phone Scenario Guide: Five Coupang Picks and Four AliExpress Options\" [2026-budget-smartphones-scenario-guide] 7d 2 / 28d 3 views, 0 clicks | \"Small Air Purifiers for Winter Heating Season: CADR, Filters, and Running Cost\" [2026-air-purifiers-guide] 7d 2 / 28d 2 views, 0 clicks | \"Which Budget Monitor Should You Buy? A Scenario Guide\" [2026-budget-monitors-scenario-guide] 7d 2 / 28d 2 views, 0 clicks | \"Console Buying Guide: PS5 vs Xbox Series X vs Switch 2 After the Price Hikes\" [2026-gaming-consoles-buying-guide] 7d 2 / 28d 2 views, 0 clicks.\n- Weak coverage (zero 28d views — do not clone the same thin angle; only revisit with a clearly better comparison, fresher prices, deeper FAQ): refrigerators (1 post), oral-care (1 post), meta-solo-apartment-essentials-head-to-head-guide (1 post), meta-solo-apartment-essentials-head-to-head (1 post).\n- Low-performing posts (avoid repeating their angle/outline): \"Bedding Vacuums: Suction, Beating Action, Filters, and Corded vs Cordless Before the UV Lamp\" 28d 0 | \"Galaxy A17 5G: Does the Exynos 1330 Beat Last Year's A-Series on Battery and Cameras?\" 28d 0 | \"Sonic or Oscillating Toothbrush, and Which Water Flosser? A Year-End Oral Care Gift Guide\" 28d 0 | \"Galaxy S26 Ultra, iPhone 17 Pro or Pixel 10 Pro: is this the year to upgrade?\" 28d 0 | \"Refrigerators for one to four people: capacity, running cost, and kitchen noise\" 28d 0.\n- Priority language: English (more traffic in 7d) — keep both locales complete, put extra model/price detail where traffic is stronger.\n- Search performance (GSC 28d, final): impressions 584 / clicks 2 / CTR 0.3% / avg position 15.4.\n- High impressions but low CTR (title/meta/lead candidates): \"2026-compact-footprint-cross-category-head-to-head-guide\" [2026-compact-footprint-cross-category-head-to-head-guide] imp 114 ctr 0.0% pos 8.1 | \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] imp 108 ctr 1.8% pos 9.1.\n- Striking distance (4–20, add H2 answer): \"2026-compact-footprint-cross-category-head-to-head-guide\" [2026-compact-footprint-cross-category-head-to-head-guide] imp 114 pos 8.1 | \"TOZO S8 Aura Smartwatch Review: Head-to-Head Comparison with Flagship and Budget Rivals\" [tozo-s8-aura] imp 108 pos 9.1.\n- Use this feedback only to sharpen topic choice, structure, comparison data, FAQ and CTA. Never paste traffic numbers or GA metrics into the article body."
   }
 }
