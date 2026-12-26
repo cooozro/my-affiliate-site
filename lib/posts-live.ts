@@ -7,10 +7,11 @@
  * - Homepage metadata, single posts and the search index are read through
  *   `unstable_cache` (Data Cache) and rendered by ISR pages / route handlers,
  *   so a request no longer re-runs GitHub reads + markdown parsing.
- * - The homepage text index is kept OUT of the page props: it is ~2.4 MB,
- *   which exceeds Vercel's 2 MB Data Cache item limit and used to inflate
- *   every homepage HTML response to ~4 MB. It is served from its own ISR
- *   endpoint (/api/search-index/[locale]) and loaded lazily by the search box.
+ * - The homepage text index is kept OUT of the page props: with full bodies
+ *   it was ~2.4 MB and inflated every homepage HTML response to ~4 MB. It is
+ *   served from its own ISR endpoint (/api/search-index/[locale]), loaded
+ *   lazily by the search box, and built as a compact keyword bag
+ *   (lib/search-text.ts) to stay far below Vercel's 4.5 MB response cap.
  */
 import "server-only";
 
@@ -32,6 +33,7 @@ import {
   type PostMeta,
 } from "@/lib/posts";
 import { usesRemotePostStore } from "@/lib/posts-admin";
+import { buildSearchText } from "@/lib/search-text";
 
 export const AIPICK_POSTS_CACHE_TAG = "aipick-posts";
 
@@ -83,37 +85,6 @@ function postFromMarkdown(slug: string, raw: string): Post {
       : undefined,
     content: content.trim(),
   };
-}
-
-function stripMarkdownForSearch(markdown: string): string {
-  return markdown
-    .replace(/```[\s\S]*?```/g, " ")
-    .replace(/`[^`]*`/g, " ")
-    .replace(/!\[[^\]]*]\([^)]*\)/g, " ")
-    .replace(/\[([^\]]*)]\([^)]*\)/g, "$1")
-    .replace(/^#{1,6}\s+/gm, "")
-    .replace(/[*_~>|]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function buildSearchText(post: Post, sibling?: Post): string {
-  const chunks: string[] = [
-    post.title,
-    post.description,
-    ...(post.tags ?? []),
-    stripMarkdownForSearch(post.content),
-    post.slug.replace(/-/g, " "),
-  ];
-  if (sibling) {
-    chunks.push(
-      sibling.title,
-      sibling.description,
-      ...(sibling.tags ?? []),
-      stripMarkdownForSearch(sibling.content),
-    );
-  }
-  return chunks.filter(Boolean).join(" ").toLowerCase();
 }
 
 function sortByPublished(a: PostMeta, b: PostMeta) {
@@ -187,8 +158,8 @@ async function loadSearchIndexFromGithub(
 ): Promise<SearchIndexEntry[]> {
   const otherLocale: Locale = locale === "en" ? "ko" : "en";
   // Cached fetches (not no-store): this loader runs inside an ISR route
-  // handler, and the assembled index (>2 MB) is too big for one Data Cache
-  // entry — the individual markdown files (~20 KB each) are cached instead.
+  // handler; the individual markdown files are cached and the route's ISR
+  // response holds the assembled (compact, <1 MB) index.
   const options = { revalidate: LIVE_HOME_REVALIDATE };
   const slugs = await listGithubPostSlugs(options);
   const rows: SearchIndexEntry[] = [];

@@ -3,9 +3,11 @@ import { isValidLocale, locales } from "@/lib/i18n/config";
 import { LIVE_HOME_REVALIDATE, getSearchIndexLive } from "@/lib/posts-live";
 
 // ISR: the homepage search box loads this index lazily on focus/first query.
-// It is deliberately separate from the homepage HTML — the index is ~2.4 MB
-// (larger than Vercel's 2 MB Data Cache item limit) and used to inflate every
-// homepage response to ~4 MB.
+// It is deliberately separate from the homepage HTML. The payload is built by
+// lib/search-text.ts as [slug, keywordBagText] pairs: metadata for both
+// locales + the post's own body as a de-duplicated keyword bag, ~0.94 MB for
+// 102 posts (it was 3.53 MB with both full bodies, ~78% of Vercel's 4.5 MB
+// function response cap). Keep it well under that cap as posts accumulate.
 export const revalidate = 1800;
 export const dynamicParams = false;
 
@@ -25,6 +27,8 @@ export async function GET(_request: Request, context: RouteContext) {
 
   const index = await getSearchIndexLive(locale);
   // Compact [slug, searchText] pairs — matches what HomePostList expects.
+  // searchText is a lowercased keyword bag (body keywords + title/description/
+  // tags/slug + sibling metadata); the client matches query terms with AND.
   const rows = index.map(({ slug, searchText }) => [slug, searchText]);
 
   return NextResponse.json(rows, {
