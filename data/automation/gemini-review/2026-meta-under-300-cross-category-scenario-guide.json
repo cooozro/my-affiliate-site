@@ -1,0 +1,38 @@
+{
+  "slug": "2026-meta-under-300-cross-category-scenario-guide",
+  "hash": "acd9175c6bfa6627d518fb31667b348c948542af2e92703685b42f02bf23c416",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides a robust cross-category budget allocation case study ($300 cap) with specific specs, pricing, metrics, and scenario analysis. Both English and Korean editions match in parity, include the required affiliate disclosures, and maintain high editorial quality with zero AdSense risks",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, thin boilerplate, or keyword stuffing. Fully policy-safe."
+    },
+    "originality": {
+      "ok": true,
+      "score": 100,
+      "note": "High value E-E-A-T content featuring specific formulas (CADR/$, CFM/W, Wh/$), concrete models, realistic pricing, and distinct winter scenario breakdowns."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Affiliate disclosure is present near the top in both English and Korean editions with honest editorial wording."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are properly qualified with specific dates (26 December 2026), public specification anchors, and logical trade-offs without absolute guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Complete parity between en.md and ko.md with matching structures, tables, calculations, and no draft markers or placeholder notes."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-26T03:30:49.420Z"
+}

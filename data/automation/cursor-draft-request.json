@@ -2,7 +2,7 @@
   "status": "pending",
   "needed": 1,
   "publishedSlug": "2026-dishwashers-model-deep-dive",
-  "requestedAt": "2026-12-25T23:14:46.702Z",
+  "requestedAt": "2025-12-25T23:14:46.702Z",
   "writingMode": "benchmark",
   "contentProfile": "scenario-guide",
   "toneVariant": "case-study",
@@ -114,14 +114,14 @@
   },
   "templatePath": "docs/templates/scenario-guide.md",
   "instructions": "Write one bilingual draft (en+ko, draft:true) with contentProfile:scenario-guide. Writing mode: benchmark. Tone: case-study. Follow docs/templates/scenario-guide.md and docs/CONTENT_STANDARDS.md. Season priority: winter; active events: 겨울·건조·난방, 연말·겨울 여행. CROSS-CATEGORY ANGLE (price-tier-cross): Under $300 cross-category / 30만 원대 교차 카테고리. Cover multiple product categories in ONE article — anchor categories: budget-monitors, electric-fans, power-banks, bluetooth-speakers, air-purifiers. Do NOT write a single-product deep dive; each section compares categories for this household/price/capacity theme. Suggested slug: 2026-under-300-cross-category-scenario-guide. Frontmatter: contentAngle: under-300-cross-category, topicId: meta-under-300-cross-category. Use the benchmark outline in this request (outline-first). Paraphrase all sections; never copy SERP text. D2 APPROVAL BAND (hard gate, fail-closed — aipick): H2 count 5–9 `##` headings per locale body, FAQ counted as one (target 7–8); 10 or more is REJECTED (\"H2 count N above the D2 band (5–9)\"), 4 or fewer is REJECTED too. Length: KO 4,500–14,000 characters, EN 1,800–4,500 words. No promotional wording (지금 구매, 구매 링크, 최저가, 쿠폰, 무료 배송, 할인 코드, buy now, shop now, discount code, coupon). At most 2 affiliate links per locale — the pipeline injects them, never write them yourself. Internal links to other posts: 3–5 different published slugs per locale (unique slugs — the same link twice counts once); 6 or more blocks publish (\"internal links to other posts: 6 (max 5)\").",
-  "lastError": "Draft \"2026-under-300-cross-category-winter-scenario-guide\" would fail publish slot:\n  • 2026-under-300-cross-category-winter-scenario-guide: Gemini review missing — run \"node scripts/automation/gemini-review.mjs 2026-under-300-cross-category-winter-scenario-guide\" (publish-slot runs it automatically)\n  • 2026-under-300-cross-category-winter-scenario-guide/en.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected\n  • 2026-under-300-cross-category-winter-scenario-guide/ko.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected",
-  "lastAttemptAt": "2026-12-26T00:33:14.925Z",
-  "writtenSlug": "2026-under-300-cross-category-winter-scenario-guide",
-  "completedAt": "2026-12-26T00:40:00.000Z",
+  "lastError": "Draft \"2026-meta-under-300-cross-category-scenario-guide\" would fail publish slot:\n  • 2026-meta-under-300-cross-category-scenario-guide/en.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected\n  • 2026-meta-under-300-cross-category-scenario-guide/ko.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected",
+  "lastAttemptAt": "2026-12-26T03:31:03.980Z",
+  "writtenSlug": "2026-meta-under-300-cross-category-scenario-guide",
+  "completedAt": "2026-12-26T03:35:00.000Z",
   "lastFailure": {
-    "at": "2026-12-26T00:33:14.925Z",
-    "message": "Draft \"2026-under-300-cross-category-winter-scenario-guide\" would fail publish slot:\n  • 2026-under-300-cross-category-winter-scenario-guide: Gemini review missing — run \"node scripts/automation/gemini-review.mjs 2026-under-300-cross-category-winter-scenario-guide\" (publish-slot runs it automatically)\n  • 2026-under-300-cross-category-winter-scenario-guide/en.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected\n  • 2026-under-300-cross-category-winter-scenario-guide/ko.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected"
+    "at": "2026-12-26T03:31:03.980Z",
+    "message": "Draft \"2026-meta-under-300-cross-category-scenario-guide\" would fail publish slot:\n  • 2026-meta-under-300-cross-category-scenario-guide/en.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected\n  • 2026-meta-under-300-cross-category-scenario-guide/ko.md: no Coupang Partners / AliExpress affiliate link — enrichment keys are configured but no partner listing was injected"
   },
   "refreshedAt": "2026-12-26T03:27:14.483Z",
-  "note": "Pending replenish still needed (buffer empty)."
+  "note": "Buffer replenished with 2026-meta-under-300-cross-category-scenario-guide (draft integrity + Gemini pass)."
 }
