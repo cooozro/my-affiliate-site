@@ -18,10 +18,14 @@ type PageProps = {
   params: Promise<{ locale: string }>;
 };
 
-// ISR: prerendered at build and refreshed at most every 30 minutes, so page
-// views and crawler hits are served from cache instead of running a Function
-// (Fluid Active CPU). New publishes still go live via the deploy they trigger.
-export const revalidate = 1800;
+// ISR: prerendered at build and refreshed at most every 2 hours (was 30 min;
+// Cloudflare Workers free plan is 10 ms CPU per request, and the home HTML is
+// the heaviest ISR render). Page views and crawler hits are served from cache
+// instead of running a Function (Fluid Active CPU). New publishes still go
+// live immediately on Vercel via the deploy they trigger; on Cloudflare a new
+// post appears on the home list within this window.
+// Keep in sync with LIVE_HOME_REVALIDATE in lib/posts-live.ts (Next needs a literal).
+export const revalidate = 7200;
 
 export async function generateMetadata({
   params,

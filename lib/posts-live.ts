@@ -37,9 +37,21 @@ import { buildSearchText } from "@/lib/search-text";
 
 export const AIPICK_POSTS_CACHE_TAG = "aipick-posts";
 
-/** Revalidation windows (seconds) for live GitHub data behind ISR pages. */
-export const LIVE_HOME_REVALIDATE = 1800;
-export const LIVE_POST_REVALIDATE = 3600;
+/**
+ * Revalidation windows (seconds) for live GitHub data behind ISR pages.
+ *
+ * Sized for the 0-cost Cloudflare Workers free plan (10 ms CPU/request):
+ * - home + search index 2h (was 30 min) — cheap for readers, 4x fewer full
+ *   re-renders of the ~100-post list / keyword index;
+ * - post pages + RSS feed 6h (was 1h) — article bodies rarely change and any
+ *   publish-slot publish triggers a fresh Vercel deploy (VERCEL_DEPLOY_HOOK),
+ *   so a new post still appears immediately on Vercel. On Cloudflare a new
+ *   post page misses the cache and renders on demand on its first request, and
+ *   the home/index/feed refresh within these windows.
+ * Keep the page `export const revalidate` literals in sync with these values.
+ */
+export const LIVE_HOME_REVALIDATE = 7200;
+export const LIVE_POST_REVALIDATE = 21600;
 
 /** Homepage list item — metadata only (the full-text index is separate). */
 export type HomePostListItem = PostMeta;
