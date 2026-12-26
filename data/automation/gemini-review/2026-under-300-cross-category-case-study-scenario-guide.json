@@ -1,0 +1,38 @@
+{
+  "slug": "2026-under-300-cross-category-case-study-scenario-guide",
+  "hash": "490b5415960b122d79b116d83021ee347d7eadd06833eb587daa391035eae29a",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article is a comprehensive, well-structured cross-category case study with complete parity between English and Korean editions. Both include clear affiliate disclosures, realistic pricing, and practical guidance without exaggerated claims or AdSense policy violations.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or doorway-style padding. Safe and compliant."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "High-value cross-category analysis with concrete metrics (CADR, CFM/W, Wh/$), specific pricing anchors, and realistic scenarios."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear, upfront affiliate disclosures are present in both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 95,
+      "note": "Claims are properly qualified with specific dates, class anchors, and realistic TCO sketches. No absolute or medical guarantees."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 95,
+      "note": "Both editions match closely in structure, tone, and practical advice, tailored naturally for their respective languages."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-26T06:29:18.706Z"
+}

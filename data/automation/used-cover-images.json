@@ -3621,6 +3621,23 @@
       "contentHash": "61417873c09fb59ff75042de57aff2db525759bdc7a90d6d8fe35e183e93a7e1",
       "provider": "pexels",
       "registeredAt": "2026-12-26T03:29:46.229Z"
+    },
+    {
+      "slug": "2026-under-300-cross-category-case-study-scenario-guide",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-26T06:26:44.257Z"
+    },
+    {
+      "slug": "2026-under-300-cross-category-case-study-scenario-guide",
+      "url": "https://images.pexels.com/photos/19387213/pexels-photo-19387213.jpeg",
+      "assetKey": "pexels:19387213",
+      "hash": "cfaea84b23382e758ad2c12b31f11525dad989450ea1d5d1b8819b2d8cb7d4b0",
+      "contentHash": "cfaea84b23382e758ad2c12b31f11525dad989450ea1d5d1b8819b2d8cb7d4b0",
+      "provider": "pexels",
+      "registeredAt": "2026-12-26T06:26:59.875Z"
     }
   ]
 }
