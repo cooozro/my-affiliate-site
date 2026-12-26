@@ -3638,6 +3638,23 @@
       "contentHash": "cfaea84b23382e758ad2c12b31f11525dad989450ea1d5d1b8819b2d8cb7d4b0",
       "provider": "pexels",
       "registeredAt": "2026-12-26T06:26:59.875Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-checklist-20261226",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-26T09:16:47.289Z"
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-checklist-20261226",
+      "url": "https://images.pexels.com/photos/29252568/pexels-photo-29252568.jpeg",
+      "assetKey": "pexels:29252568",
+      "hash": "6f48642b0f1b2e811f9f5091ad0eb1aadb4221143d88478c5a6dd72f2f4625bd",
+      "contentHash": "6f48642b0f1b2e811f9f5091ad0eb1aadb4221143d88478c5a6dd72f2f4625bd",
+      "provider": "pexels",
+      "registeredAt": "2026-12-26T09:17:02.930Z"
     }
   ]
 }
