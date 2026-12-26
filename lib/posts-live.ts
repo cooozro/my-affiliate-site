@@ -244,9 +244,11 @@ export async function getHomePostsLive(locale: Locale): Promise<HomePostListItem
 export async function getSearchIndexLive(locale: Locale): Promise<SearchIndexEntry[]> {
   if (canUseGithubListing()) {
     try {
-      // Not wrapped in unstable_cache: the index is > 2 MB (Data Cache item
-      // limit). The ISR route handler caches the response; this loader uses
-      // per-file cached fetches so the route stays statically renderable.
+      // Not wrapped in unstable_cache: the assembled index is cached as the
+      // ISR route response instead (compact keyword bag, now < 1 MB; it was
+      // > 2 MB, over the Data Cache item limit, before the slim index). This
+      // loader uses per-file cached fetches so the route stays statically
+      // renderable.
       return await loadSearchIndexFromGithub(locale);
     } catch (error) {
       console.error(

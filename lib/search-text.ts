@@ -38,7 +38,9 @@ function stripMarkdownForSearch(markdown: string): string {
   return markdown
     .replace(/```[\s\S]*?```/g, " ")
     .replace(/`[^`]*`/g, " ")
-    .replace(/<[^>]*>/g, " ")
+    // HTML comments and real tags only (tag name starts with a letter), so
+    // angle-bracket game titles such as <헤일로: 캠페인 이볼브드> stay searchable.
+    .replace(/<!--[\s\S]*?-->|<\/?[a-zA-Z][^>]*>/g, " ")
     .replace(/!\[[^\]]*]\([^)]*\)/g, " ")
     .replace(/\[([^\]]*)]\([^)]*\)/g, "$1")
     .replace(/\{\{[^}]*\}\}/g, " ")
