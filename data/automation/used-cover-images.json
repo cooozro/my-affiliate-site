@@ -3587,6 +3587,23 @@
       "contentHash": "e1ecebd05321d95f8175ca062f77fee7e1cbe1a9614e9c33831031fac487e693",
       "provider": "pexels",
       "registeredAt": "2026-12-25T23:17:50.336Z"
+    },
+    {
+      "slug": "2026-under-300-cross-category-winter-scenario-guide",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-26T00:32:01.757Z"
+    },
+    {
+      "slug": "2026-under-300-cross-category-winter-scenario-guide",
+      "url": "https://images.pexels.com/photos/31213677/pexels-photo-31213677.jpeg",
+      "assetKey": "pexels:31213677",
+      "hash": "111f722bd70fc915c1a637abc42ced7f435a379cf3a50973d335394153a0cb22",
+      "contentHash": "111f722bd70fc915c1a637abc42ced7f435a379cf3a50973d335394153a0cb22",
+      "provider": "pexels",
+      "registeredAt": "2026-12-26T00:32:13.941Z"
     }
   ]
 }
