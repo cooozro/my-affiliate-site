@@ -23,7 +23,14 @@ function toRfc822(dateStr: string): string {
   return date.toUTCString();
 }
 
-function buildItem(post: PostMeta, locale: Locale): string {
+/**
+ * Feed item metadata, optionally with the markdown body already loaded.
+ * Live ISR routes pass markdown from GitHub (the deploy bundle excludes
+ * content/ from Functions); the FS helper loaders leave content unset.
+ */
+export type FeedPost = PostMeta & { content?: string };
+
+function buildItem(post: PostMeta, locale: Locale, content?: string): string {
   const postUrl = `${siteConfig.url}${localizedPath(locale, `/blog/${post.slug}`)}`;
   const pubDate = toRfc822(post.publishedAt ?? post.date);
   const title = escapeXml(post.title);
@@ -32,14 +39,15 @@ function buildItem(post: PostMeta, locale: Locale): string {
   let contentEncoded = "";
 
   try {
-    const full = getPostBySlug(post.slug, { locale });
+    const fullContent =
+      content ?? getPostBySlug(post.slug, { locale }).content;
     const plainSummary = buildFeedPlainSummary(
-      full.content,
+      fullContent,
       locale,
       post.description,
     );
     description = escapeXml(plainSummary);
-    contentEncoded = buildFeedItemHtml(full.content, locale, post.description);
+    contentEncoded = buildFeedItemHtml(fullContent, locale, post.description);
   } catch {
     contentEncoded = `<p>${description}</p>`;
   }
@@ -75,8 +83,9 @@ function buildItem(post: PostMeta, locale: Locale): string {
 export function buildRssFeed(
   locale: Locale,
   channelDescription: string,
+  livePosts?: FeedPost[],
 ): string {
-  const posts = getAllPosts(locale);
+  const posts: FeedPost[] = livePosts ?? getAllPosts(locale);
   const channelLink = `${siteConfig.url}${localizedPath(locale)}`;
   const feedUrl = `${siteConfig.url}/${locale}/feed.xml`;
   const language = locale === "ko" ? "ko-KR" : "en-US";
@@ -98,7 +107,7 @@ export function buildRssFeed(
     </image>`
     : "";
 
-  const items = posts.slice(0, 30).map((post) => buildItem(post, locale)).join("\n");
+  const items = posts.slice(0, 30).map((post) => buildItem(post, locale, post.content)).join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"

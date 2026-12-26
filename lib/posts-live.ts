@@ -2,25 +2,50 @@
  * Public post reads that prefer GitHub on Vercel.
  * Deploy bundles lag behind admin publish commits (and content-only builds
  * may be skipped), so homepage / blog must not rely only on the FS snapshot.
+ *
+ * Caching model (Vercel Fluid Active CPU):
+ * - Homepage metadata, single posts and the search index are read through
+ *   `unstable_cache` (Data Cache) and rendered by ISR pages / route handlers,
+ *   so a request no longer re-runs GitHub reads + markdown parsing.
+ * - The homepage text index is kept OUT of the page props: it is ~2.4 MB,
+ *   which exceeds Vercel's 2 MB Data Cache item limit and used to inflate
+ *   every homepage HTML response to ~4 MB. It is served from its own ISR
+ *   endpoint (/api/search-index/[locale]) and loaded lazily by the search box.
  */
 import "server-only";
 
 import matter from "gray-matter";
 import { unstable_cache } from "next/cache";
 import type { Locale } from "@/lib/i18n/config";
-import { listGithubDirectory, readGithubFilePublic } from "@/lib/admin-services";
+import {
+  listGithubDirectory,
+  listGithubDirectoryCached,
+  readGithubFilePublic,
+} from "@/lib/admin-services";
 import {
   getHomePosts,
   getPostBySlug,
   isNoindexFrontmatter,
   isPublicListPost,
   postPublishedIso,
-  type HomePost,
   type Post,
+  type PostMeta,
 } from "@/lib/posts";
 import { usesRemotePostStore } from "@/lib/posts-admin";
 
 export const AIPICK_POSTS_CACHE_TAG = "aipick-posts";
+
+/** Revalidation windows (seconds) for live GitHub data behind ISR pages. */
+export const LIVE_HOME_REVALIDATE = 1800;
+export const LIVE_POST_REVALIDATE = 3600;
+
+/** Homepage list item — metadata only (the full-text index is separate). */
+export type HomePostListItem = PostMeta;
+
+export type SearchIndexEntry = {
+  slug: string;
+  searchText: string;
+};
 
 function postFromMarkdown(slug: string, raw: string): Post {
   const { data, content } = matter(raw);
@@ -91,7 +116,7 @@ function buildSearchText(post: Post, sibling?: Post): string {
   return chunks.filter(Boolean).join(" ").toLowerCase();
 }
 
-function sortByPublished(a: HomePost, b: HomePost) {
+function sortByPublished(a: PostMeta, b: PostMeta) {
   const ta = new Date(postPublishedIso(a)).getTime();
   const tb = new Date(postPublishedIso(b)).getTime();
   const diff = (Number.isNaN(tb) ? 0 : tb) - (Number.isNaN(ta) ? 0 : ta);
@@ -102,10 +127,12 @@ function sortByPublished(a: HomePost, b: HomePost) {
 async function readGithubPost(
   slug: string,
   locale: Locale,
+  options?: { revalidate?: number },
 ): Promise<Post | null> {
   try {
     const { content } = await readGithubFilePublic(
       `content/posts/${slug}/${locale}.md`,
+      options,
     );
     return postFromMarkdown(slug, content);
   } catch {
@@ -113,32 +140,38 @@ async function readGithubPost(
   }
 }
 
-async function listGithubPostSlugs(): Promise<string[]> {
-  const entries = await listGithubDirectory("content/posts");
+async function listGithubPostSlugs(options?: {
+  revalidate?: number;
+}): Promise<string[]> {
+  const entries =
+    options?.revalidate !== undefined
+      ? await listGithubDirectoryCached("content/posts", {
+          revalidate: options.revalidate,
+        })
+      : await listGithubDirectory("content/posts");
   return entries
     .filter((entry) => entry.type === "dir")
     .map((entry) => entry.name ?? entry.path.split("/").pop() ?? "")
     .filter(Boolean);
 }
 
-async function loadHomePostsFromGithub(locale: Locale): Promise<HomePost[]> {
-  const otherLocale: Locale = locale === "en" ? "ko" : "en";
-  const slugs = await listGithubPostSlugs();
-  const rows: HomePost[] = [];
+async function loadHomePostsFromGithub(
+  locale: Locale,
+): Promise<HomePostListItem[]> {
+  // Cached fetches (never no-store): these run inside ISR revalidation.
+  const options = { revalidate: LIVE_HOME_REVALIDATE };
+  const slugs = await listGithubPostSlugs(options);
+  const rows: HomePostListItem[] = [];
   const batchSize = 8;
 
   for (let i = 0; i < slugs.length; i += batchSize) {
     const batch = slugs.slice(i, i + batchSize);
     const built = await Promise.all(
       batch.map(async (slug) => {
-        const post = await readGithubPost(slug, locale);
+        const post = await readGithubPost(slug, locale, options);
         if (!post || !isPublicListPost(post)) return null;
-        const sibling = await readGithubPost(slug, otherLocale);
         const { content: _c, ...meta } = post;
-        return {
-          ...meta,
-          searchText: buildSearchText(post, sibling ?? undefined),
-        } satisfies HomePost;
+        return meta;
       }),
     );
     for (const row of built) {
@@ -149,10 +182,55 @@ async function loadHomePostsFromGithub(locale: Locale): Promise<HomePost[]> {
   return rows.sort(sortByPublished);
 }
 
+async function loadSearchIndexFromGithub(
+  locale: Locale,
+): Promise<SearchIndexEntry[]> {
+  const otherLocale: Locale = locale === "en" ? "ko" : "en";
+  // Cached fetches (not no-store): this loader runs inside an ISR route
+  // handler, and the assembled index (>2 MB) is too big for one Data Cache
+  // entry — the individual markdown files (~20 KB each) are cached instead.
+  const options = { revalidate: LIVE_HOME_REVALIDATE };
+  const slugs = await listGithubPostSlugs(options);
+  const rows: SearchIndexEntry[] = [];
+  const batchSize = 8;
+
+  for (let i = 0; i < slugs.length; i += batchSize) {
+    const batch = slugs.slice(i, i + batchSize);
+    const built = await Promise.all(
+      batch.map(async (slug) => {
+        const post = await readGithubPost(slug, locale, options);
+        if (!post || !isPublicListPost(post)) return null;
+        const sibling = await readGithubPost(slug, otherLocale, options);
+        return { slug, searchText: buildSearchText(post, sibling ?? undefined) };
+      }),
+    );
+    for (const row of built) {
+      if (row) rows.push(row);
+    }
+  }
+
+  return rows;
+}
+
 const cachedHomePosts = unstable_cache(
   async (locale: Locale) => loadHomePostsFromGithub(locale),
   ["aipick-home-posts-github"],
-  { revalidate: 60, tags: [AIPICK_POSTS_CACHE_TAG] },
+  { revalidate: LIVE_HOME_REVALIDATE, tags: [AIPICK_POSTS_CACHE_TAG] },
+);
+
+const cachedGithubPost = unstable_cache(
+  async (slug: string, locale: Locale) => {
+    const post = await readGithubPost(slug, locale, {
+      revalidate: LIVE_POST_REVALIDATE,
+    });
+    // Throw on a miss so misses are never stored: a cached null (API blip /
+    // rate limit / prior draft) caused intermittent /en/blog/* 404s while the
+    // homepage card still rendered.
+    if (!post) throw new Error(`GitHub post missing: ${slug}/${locale}`);
+    return post;
+  },
+  ["aipick-post-github"],
+  { revalidate: LIVE_POST_REVALIDATE, tags: [AIPICK_POSTS_CACHE_TAG] },
 );
 
 function canUseGithubListing(): boolean {
@@ -164,8 +242,8 @@ function canUseGithubPublic(): boolean {
   return usesRemotePostStore();
 }
 
-/** Homepage list — GitHub first on Vercel, FS fallback. */
-export async function getHomePostsLive(locale: Locale): Promise<HomePost[]> {
+/** Homepage list — GitHub first on Vercel, FS fallback. Metadata only. */
+export async function getHomePostsLive(locale: Locale): Promise<HomePostListItem[]> {
   if (canUseGithubListing()) {
     try {
       return await cachedHomePosts(locale);
@@ -176,7 +254,25 @@ export async function getHomePostsLive(locale: Locale): Promise<HomePost[]> {
       );
     }
   }
-  return getHomePosts(locale);
+  return getHomePosts(locale).map(({ searchText: _searchText, ...meta }) => meta);
+}
+
+/** Full-text search index for the homepage search box (served by /api/search-index). */
+export async function getSearchIndexLive(locale: Locale): Promise<SearchIndexEntry[]> {
+  if (canUseGithubListing()) {
+    try {
+      // Not wrapped in unstable_cache: the index is > 2 MB (Data Cache item
+      // limit). The ISR route handler caches the response; this loader uses
+      // per-file cached fetches so the route stays statically renderable.
+      return await loadSearchIndexFromGithub(locale);
+    } catch (error) {
+      console.error(
+        "getSearchIndexLive GitHub failed; using deploy bundle:",
+        error instanceof Error ? error.message : error,
+      );
+    }
+  }
+  return getHomePosts(locale).map(({ slug, searchText }) => ({ slug, searchText }));
 }
 
 /** Public blog post — GitHub first on Vercel so newly published slugs resolve. */
@@ -189,18 +285,21 @@ export async function getPostBySlugLive(
 
   if (canUseGithubPublic()) {
     try {
-      // Do NOT wrap misses in unstable_cache — a cached null (API blip / rate
-      // limit / prior draft) caused intermittent /en/blog/* 404s while the
-      // homepage card still rendered from a warmer list cache.
-      const remote = await readGithubPost(slug, locale);
+      // Admin draft previews must always read fresh; public reads are cached.
+      const remote = includeDrafts
+        ? await readGithubPost(slug, locale)
+        : await cachedGithubPost(slug, locale);
       if (remote && (includeDrafts || !remote.draft)) {
         return remote;
       }
     } catch (error) {
-      console.error(
-        "getPostBySlugLive GitHub failed; using deploy bundle:",
-        error instanceof Error ? error.message : error,
-      );
+      const message = error instanceof Error ? error.message : String(error);
+      if (!message.startsWith("GitHub post missing")) {
+        console.error(
+          "getPostBySlugLive GitHub failed; using deploy bundle:",
+          message,
+        );
+      }
     }
   }
 
