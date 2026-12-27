@@ -396,17 +396,30 @@ export function isServerlessRuntime(): boolean {
   );
 }
 
-/** Production deploys have a read-only bundle — mutations go through GitHub API. */
+/**
+ * Store selection for post reads/mutations.
+ *
+ * - Serverless hosts (Vercel / Lambda / Netlify / Cloudflare Workers) always use
+ *   GitHub (read-only bundle).
+ * - #780 VPS (standalone `next start` on Hetzner): disk exists, but the site is
+ *   rebuilt from git main on every publish, so admin writes MUST go to GitHub
+ *   instead of the release directory. `POST_STORE=github` in /opt/aipick-site/.env
+ *   switches this on without any serverless flag (and `POST_STORE=local` forces
+ *   local FS for local dev).
+ */
 export function usesRemotePostStore(): boolean {
+  const setting = process.env.POST_STORE?.trim().toLowerCase();
+  if (setting === "github") return true;
+  if (setting === "local") return false;
   return isServerlessRuntime();
 }
 
 export function assertGithubAdminConfigured(): void {
   if (!process.env.GITHUB_TOKEN?.trim()) {
     throw new Error(
-      "Vercel(서버리스)에서는 GITHUB_TOKEN 환경변수가 필요합니다. " +
-        "GitHub PAT(repo 권한)를 발급해 Vercel → Project → Settings → Environment Variables에 " +
-        "GITHUB_TOKEN으로 추가한 뒤 재배포하세요.",
+      "관리자 쓰기에는 GITHUB_TOKEN 환경변수가 필요합니다. " +
+        "GitHub PAT(repo 권한)를 발급해 서버 환경변수(VERCEL 또는 VPS /opt/aipick-site/.env)에 " +
+        "GITHUB_TOKEN으로 추가한 뒤 재시작하세요.",
     );
   }
 }

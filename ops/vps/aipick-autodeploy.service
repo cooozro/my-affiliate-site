@@ -1,0 +1,19 @@
+[Unit]
+Description=AI Pick & Report — main 폴링 자동 배포 (git fetch → build → 릴리스 교체 → 헬스체크/롤백)
+Documentation=file:///opt/aipick-site/repo/ops/vps/VPS_CUTOVER_RUNBOOK.md
+After=network-online.target aipick-web.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# bootstrap-aipick.sh가 설치한 고정 사본(저장소 checkout 중에도 안전). 내용이 바뀌면 스크립트가 스스로 갱신한다.
+ExecStart=/usr/local/sbin/aipick-deploy
+TimeoutStartSec=600
+# selahim 빌드·서비스와 겹칠 때 양보
+Nice=10
+IOSchedulingClass=idle
+# 빌드 피크 RAM 보호 (가용 2.0Gi 환경)
+# 실측: 241p standalone 빌드 피크 ≈ 1.5~1.9GB (로컬 샌드박스 4GB·실사용 1.7GB)
+#   → 넘으면 이 유닛만 cgroup OOM으로 중단(selahim 쪽은 보호), 정상 빌드는 통과하도록 1900M
+MemoryHigh=1600M
+MemoryMax=1900M

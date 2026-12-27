@@ -485,6 +485,8 @@ function makeCoverMutate(
   };
 }
 
+// Legacy Vercel deploy hook (#780 VPS 전환 후에는 VERCEL_DEPLOY_HOOK 미설정 → no-op).
+// VPS에서는 관리자 저장이 main에 GitHub 커밋으로 들어가고 aipick-autodeploy.timer가 재빌드한다.
 async function triggerVercelDeploy(): Promise<void> {
   const hook = process.env.VERCEL_DEPLOY_HOOK?.trim();
   if (!hook) return;

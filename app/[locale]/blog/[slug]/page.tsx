@@ -15,20 +15,19 @@ import { getAllStaticBlogParams } from "@/lib/posts";
 import { getPostBySlugLive } from "@/lib/posts-live";
 import { siteConfig } from "@/lib/site";
 
-// ISR: every known post is prerendered at build (generateStaticParams) and
-// refreshed at most once every 6 hours on revalidation (was 1h; Cloudflare
-// Workers free plan is 10 ms CPU per request) — not once per request. Post
-// bodies rarely change and every publish triggers a fresh Vercel deploy.
-// Keep in sync with LIVE_POST_REVALIDATE in lib/posts-live.ts (Next needs a literal).
-export const revalidate = 21600;
+// SSG only (#780 VPS 전환, 2026-12-27): every known post is prerendered at
+// build (generateStaticParams) and served as a static HTML file — no ISR
+// revalidation, no per-request render. A post published after the build is
+// picked up by the next rebuild (VPS: aipick-autodeploy.timer polls main and
+// rebuilds on content/posts commits), so unknown slugs 404 until that rebuild.
+export const dynamic = "force-static";
 
 type PageProps = {
   params: Promise<{ locale: string; slug: string }>;
 };
 
-// Slugs published after the build (or live GitHub-only commits) still render
-// on demand and are then cached like any other ISR page.
-export const dynamicParams = true;
+// Slugs not emitted by generateStaticParams 404 immediately (no on-demand render).
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getAllStaticBlogParams().map(({ locale, slug }) => ({ locale, slug }));
