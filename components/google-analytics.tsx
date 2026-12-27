@@ -14,6 +14,8 @@ const AFFILIATE_CLICK_SCRIPT = `
     host = String(host || "").toLowerCase();
     if (/(^|\\.)coupang\\.com$/.test(host)) return "coupang";
     if (/(^|\\.)aliexpress\\.(com|us)$/.test(host)) return "aliexpress";
+    // #780 — Toss Shopping Sharelink short links (https://toss.im/_m/...).
+    if (/(^|\\.)toss\\.im$/.test(host)) return "toss";
     return null;
   }
   document.addEventListener(
@@ -37,6 +39,7 @@ const AFFILIATE_CLICK_SCRIPT = `
           article_slug: match ? match[2] : "",
           locale: match ? match[1] : "",
           link_text: (anchor.textContent || "").trim().slice(0, 80),
+          banner_slot: anchor.getAttribute("data-banner-slot") || ""
         });
       } catch (e) { /* never block navigation */ }
     },

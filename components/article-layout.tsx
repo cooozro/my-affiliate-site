@@ -4,13 +4,15 @@ import { ArticleProtection } from "@/components/article-protection";
 import { ArticleShare } from "@/components/article-share";
 import { MarkdownContent } from "@/components/markdown-content";
 import { PublicationTagline } from "@/components/publication-tagline";
+import { SideAffiliateBanners } from "@/components/side-affiliate-banners";
+import type { BannerProduct } from "@/lib/affiliate-banners";
 import {
   ARTICLE_CHROME_RULES,
   assertTaglinePlacement,
   splitArticleBodyForTagline,
 } from "@/lib/guardian";
 import { shouldRenderCoverHero } from "@/lib/content-html";
-import { ARTICLE_SHELL } from "@/lib/layout";
+import { ARTICLE_INNER } from "@/lib/layout";
 import type { EnrichedPost } from "@/lib/enrich-post";
 import type { Locale } from "@/lib/i18n/config";
 import {
@@ -27,6 +29,8 @@ type ArticleLayoutProps = {
   shareUrl: string;
   shareLabels: Dictionary["blog"]["share"];
   dateLabels: Pick<Dictionary["blog"], "published" | "updated">;
+  /** #780 좌·우 세로 어필리에이트 배너 상품(빌드 시 고른 것). 없으면 배너를 그리지 않는다. */
+  bannerProducts?: BannerProduct[];
 };
 
 function formatDate(date: string, locale: Locale) {
@@ -101,6 +105,7 @@ export function ArticleLayout({
   shareUrl,
   shareLabels,
   dateLabels,
+  bannerProducts,
 }: ArticleLayoutProps) {
   const shareImageUrl = post.coverImage
     ? `${siteConfig.url}${post.coverImage}`
@@ -122,7 +127,15 @@ export function ArticleLayout({
   const showCoverHero = shouldRenderCoverHero(post.coverImage, body);
 
   return (
-    <article className={ARTICLE_SHELL}>
+    <div className="relative mx-auto w-full max-w-5xl">
+      {bannerProducts && bannerProducts.length > 0 ? (
+        <SideAffiliateBanners
+          locale={locale}
+          slug={post.slug}
+          products={bannerProducts}
+        />
+      ) : null}
+      <article className={ARTICLE_INNER}>
       <header className="mb-6 border-b border-border/60 pb-6">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-sm text-muted-foreground">
           <time dateTime={publishedIso}>
@@ -216,6 +229,7 @@ export function ArticleLayout({
           shareLabels={shareLabels}
         />
       ) : null}
-    </article>
+      </article>
+    </div>
   );
 }
