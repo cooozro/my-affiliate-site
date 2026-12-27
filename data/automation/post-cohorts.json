@@ -1,21 +1,21 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-26T02:06:18.837Z",
+  "generatedAt": "2026-12-27T01:17:34.119Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "d24b1293"
+    "gitHead": "c34169f3"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
     "v2NewSince": "2026-12-24T12:00:00Z"
   },
   "summary": {
-    "total": 126,
-    "v1_legacy": 10,
+    "total": 129,
+    "v1_legacy": 9,
     "v2_phase2": 89,
-    "v2_new": 8,
-    "noindex_hold": 19,
-    "indexable": 102
+    "v2_new": 11,
+    "noindex_hold": 20,
+    "indexable": 105
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -41,10 +41,10 @@
       "contentProfile": "model-deep-dive",
       "topicId": "action-cameras",
       "topicCluster": "cameras",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-26T09:13:49.947Z"
     },
     "2026-air-fryers-checklist": {
       "cohort": "v2_phase2",
@@ -900,6 +900,20 @@
       "draft": true,
       "firstPublishedAt": "2026-12-24T00:00:00.000Z"
     },
+    "2026-meta-solo-apartment-essentials-checklist-20261226": {
+      "cohort": "noindex_hold",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "checklist",
+      "topicId": "meta-solo-apartment-essentials-checklist-benchmark",
+      "topicCluster": "household-type",
+      "indexable": false,
+      "noindex": true,
+      "draft": true,
+      "firstPublishedAt": "2026-12-26T00:00:00.000Z"
+    },
     "2026-meta-solo-apartment-essentials-head-to-head": {
       "cohort": "noindex_hold",
       "phase2Bucket": "C",
@@ -927,6 +941,20 @@
       "noindex": true,
       "draft": true,
       "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+    },
+    "2026-meta-under-300-cross-category-scenario-guide": {
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "scenario-guide",
+      "topicId": "meta-under-300-cross-category-case-study",
+      "topicCluster": "price-tier-300",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-26T00:00:00.000Z"
     },
     "2026-meta-under-300-cross-category-scenario-matrix-head-to-head": {
       "cohort": "v1_legacy",
@@ -1069,7 +1097,7 @@
       "firstPublishedAt": "2026-07-09T03:51:46.000Z"
     },
     "2026-refrigerators-model-deep-dive": {
-      "cohort": "v1_legacy",
+      "cohort": "v2_new",
       "phase2Bucket": null,
       "batch": null,
       "rewrittenAt": null,
@@ -1077,10 +1105,10 @@
       "contentProfile": "model-deep-dive",
       "topicId": "refrigerators",
       "topicCluster": "large-appliances",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-24T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-26T03:27:12.103Z"
     },
     "2026-rice-cookers-explainer": {
       "cohort": "v2_phase2",
@@ -1105,10 +1133,10 @@
       "contentProfile": "model-deep-dive",
       "topicId": "rice-cookers",
       "topicCluster": "kitchen",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-26T06:23:51.421Z"
     },
     "2026-robot-vacuums-ecovacs-deebot-x8-review": {
       "cohort": "v2_phase2",
@@ -1375,6 +1403,20 @@
       "noindex": false,
       "draft": false,
       "firstPublishedAt": "2026-07-11T13:27:19.499Z"
+    },
+    "2026-under-300-cross-category-case-study-scenario-guide": {
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "scenario-guide",
+      "topicId": "meta-under-300-cross-category-benchmark",
+      "topicCluster": "price-tier-300",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-26T00:00:00.000Z"
     },
     "2026-under-300-cross-category-winter-scenario-guide": {
       "cohort": "v2_new",
