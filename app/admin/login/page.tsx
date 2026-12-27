@@ -2,6 +2,11 @@ import { redirect } from "next/navigation";
 import { AdminLoginForm } from "@/components/admin/admin-login-form";
 import { getAdminSessionFromCookies, isAdminConfigured } from "@/lib/admin-auth";
 
+// ADMIN_SECRET is runtime-only (not present at build time on the VPS), so this
+// page must render per request; otherwise it is prerendered as "Admin unavailable".
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
 export default async function AdminLoginPage() {
   if (!isAdminConfigured()) {
     return (
