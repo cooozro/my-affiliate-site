@@ -1,0 +1,42 @@
+[Unit]
+Description=AI Pick & Report (aipick.shop) — Next.js standalone web (127.0.0.1:3200)
+Documentation=file:///opt/aipick-site/repo/ops/vps/VPS_CUTOVER_RUNBOOK.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# 전용 시스템 계정 (bootstrap-aipick.sh가 생성, 로그인 불가)
+User=aipick
+Group=aipick
+WorkingDirectory=/opt/aipick-site/current
+Environment=NODE_ENV=production
+Environment=PORT=3200
+Environment=HOSTNAME=127.0.0.1
+Environment=NEXT_PUBLIC_SITE_URL=https://www.aipick.shop
+# VPS 가용 RAM 2.0Gi 보호: V8 old-space 320MB · cgroup MemoryHigh/Max
+# (상시 RSS 실측 예상 100~200MB, standalone 정적 서빙 위주)
+Environment=NODE_OPTIONS=--max-old-space-size=320
+# 시크릿은 서버에만 둔다(저장소·이슈·채팅 금지). 파일: root:root 0600, 값 미포함 템플릿은 ops/vps/env.example
+#   POST_STORE=github · GITHUB_TOKEN=... · ADMIN_SECRET=... · CONTACT_EMAIL=...
+#   WEB3FORMS_ACCESS_KEY / SMTP_* / NEXT_PUBLIC_* 등
+EnvironmentFile=/opt/aipick-site/.env
+# /opt/aipick-site/current → releases/<sha> (deploy-aipick.sh가 원자 교체)
+ExecStart=/usr/bin/env node server.js
+Restart=always
+RestartSec=3
+TimeoutStopSec=15
+KillSignal=SIGTERM
+MemoryHigh=384M
+MemoryMax=512M
+# 최소 보안 강화
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

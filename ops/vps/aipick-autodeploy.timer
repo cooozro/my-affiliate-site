@@ -1,0 +1,11 @@
+[Unit]
+Description=AI Pick & Report 자동 배포 폴링 — 2분마다 main 확인
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2min
+AccuracySec=20s
+Unit=aipick-autodeploy.service
+
+[Install]
+WantedBy=timers.target
