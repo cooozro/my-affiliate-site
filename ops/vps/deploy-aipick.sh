@@ -165,7 +165,10 @@ cp -a "$REPO_DIR/.next/standalone/." "$TMP"/
 rm -rf "$TMP/.next/static"
 mkdir -p "$TMP/.next"
 cp -a "$REPO_DIR/.next/static" "$TMP/.next/static"
-if [ ! -d "$TMP/public" ]; then cp -a "$REPO_DIR/public" "$TMP/public"; fi
+# standalone 번들의 public/ 은 outputFileTracingExcludes("./data/**") 때문에 public/data/* 같은
+# 파일이 빠져 있을 수 있다 — $TMP/public 존재 여부와 무관하게 repo public/ 전체를 덮어쓴다 (#780).
+mkdir -p "$TMP/public"
+cp -a "$REPO_DIR/public/." "$TMP/public/"
 {
   printf 'sha=%s\n' "$TARGET"
   printf 'builtAt=%s\n' "$(date -u +%FT%TZ)"
