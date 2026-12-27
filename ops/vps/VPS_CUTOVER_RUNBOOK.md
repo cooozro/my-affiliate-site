@@ -77,7 +77,8 @@ sudo /usr/local/sbin/aipick-deploy
 ```
 
 - 하는 일: `git fetch` → `npm ci`(최초, 수 분) → `next build`(standalone, 수십 초~수 분) → `/opt/aipick-site/releases/<sha>/` 조립 → `current` 심링크 교체 → `aipick-web.service` 재시작 → 로컬 헬스체크(`/ko`, `/en`, `/api/search-index/ko` = 200).
-- 가용 RAM이 1100MB 미만이면 `exit 75`로 이번 주기를 미룹니다 — 잠시 후 다시 실행.
+- 가용 RAM이 1300MB 미만이면 `exit 75`로 이번 주기를 미룹니다 — 잠시 후 다시 실행(또는 다음 타이머 주기).
+- 빌드 실측: 페이지 241p · 컴파일 ~9s + 정적 생성 ~9s(로컬 4vCPU) → VPS에서 수십 초~수 분 예상. 빌드 피크 메모리 ≈ 1.5~1.9GB.
 - 진행 로그: `sudo journalctl -u aipick-web -n 50 --no-pager` · 배포 요약은 명령 출력 `[aipick-deploy] ... 배포 성공: <sha>`
 
 **로컬 검증(DNS 전, Node 3200 직접):**
@@ -273,7 +274,7 @@ sudo systemctl disable --now aipick-web.service aipick-autodeploy.timer
 - **로그**: `journalctl -u aipick-web -n 100 --no-pager` · `journalctl -u aipick-autodeploy -n 100 --no-pager`
 - **저장소 폴더**: `/opt/aipick-site/repo` (detached HEAD — 배포가 체크아웃) · **릴리스**: `releases/<sha>/` (current + previous + 최신 1개 유지 ≈ 272MB × 3)
 - **디스크 예산**: 저장소 84MB + `node_modules` 629MB + npm 캐시 + 릴리스 3개 ≈ 1.9GB (여유 11.2GB → 넉넉)
-- **RAM 예산(가용 2.0Gi)**: `aipick-web` `MemoryMax=512M`/`MemoryHigh=384M`/`--max-old-space-size=320`(상시 RSS 100~200MB 예상) · 빌드 `aipick-autodeploy.service` `MemoryMax=1500M` + 시작 전 `MemAvailable ≥ 1100MB` 가드 + `nice 10`/`ionice idle`
+- **RAM 예산(가용 2.0Gi)**: `aipick-web` `MemoryMax=512M`/`MemoryHigh=384M`/`--max-old-space-size=320`(상시 RSS 100~200MB 예상) · 빌드 `aipick-autodeploy.service` `MemoryMax=1900M`/`MemoryHigh=1600M` + `--max-old-space-size=1536` + 시작 전 `MemAvailable ≥ 1300MB` 가드 + `nice 10`/`ionice idle` (빌드 피크 실측 1.5~1.9GB)
 - **deploy 스크립트 자가 갱신**: `ops/vps/deploy-aipick.sh`가 바뀐 커밋이 배포되면 `/usr/local/sbin/aipick-deploy`도 자동 교체됩니다.
 - **Nginx 설정 자동 반영**: `ops/vps/nginx-aipick.conf`가 바뀐 커밋이 배포되고 `/etc/nginx/sites-available/aipick.conf`가 이미 있으면 백업 후 교체·`nginx -t`·reload(실패 시 기존 파일 복원).
 - **환경변수 변경 후**: `sudo systemctl restart aipick-web` (빌드는 `.env`를 읽지 않음)
@@ -283,7 +284,8 @@ sudo systemctl disable --now aipick-web.service aipick-autodeploy.timer
 
 | 증상 | 원인/조치 |
 | --- | --- |
-| `aipick-deploy`가 `exit 75` | 가용 RAM < 1100MB — selahim 빌드와 겹칠 때. 2분 뒤 자동 재시도. 급하면 `AIPICK_SKIP_MEMGUARD=1` |
+| `aipick-deploy`가 `exit 75` | 가용 RAM < 1300MB — selahim 빌드와 겹칠 때. 2분 뒤 자동 재시도. 급하면 `AIPICK_SKIP_MEMGUARD=1` |
+| 빌드가 OOM으로 죽음 (`Killed` · `heap out of memory` · `journalctl -u aipick-autodeploy`) | 빌드 피크(1.5~1.9GB)가 가용 RAM을 넘음. ① 다음 주기 재시도(타이머) ② 스와프 2GB 추가(권장): `sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile && echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab` ③ 실패 커밋은 새 커밋이 오면 자동 해제 |
 | `nginx -t` upstream 중복 | `sites-enabled`에 `aipick-http.conf`와 `aipick.conf`가 동시에 있음 → `aipick-http.conf` 링크 삭제 |
 | certbot `Invalid response ... 404` | STEP 5 DNS 전파 전이거나 `aipick-http.conf` 미적용. `dig +short www.aipick.shop @8.8.8.8`가 `167.233.21.73`인지, `curl -H 'Host: www.aipick.shop' http://127.0.0.1/.well-known/acme-challenge/x` 확인 |
 | `/admin` 로그인 후 401/리다이렉트 반복 | `.env`의 `ADMIN_SECRET` 비어 있음 → 입력 후 `systemctl restart aipick-web` |

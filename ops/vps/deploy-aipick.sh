@@ -14,13 +14,13 @@
 #   · content/posts·public·app·lib·components·scripts·messages·next.config.js·
 #     package*.json 이 바뀐 커밋만 빌드한다. data/automation/state.json 전용 커밋
 #     (publish-slot이 15분마다 쓰는 카운터 등)·docs·.github 전용 커밋은 건너뛴다.
-#   · 가용 RAM이 AIPICK_MIN_AVAIL_MB(기본 1100MB) 미만이면 빌드를 다음 주기로 미룬다(exit 75).
+#   · 가용 RAM이 AIPICK_MIN_AVAIL_MB(기본 1300MB) 미만이면 빌드를 다음 주기로 미룬다(exit 75).
 #   · 빌드 실패·헬스체크 실패는 이전 릴리스로 되돌리고, 같은 실패 커밋은 자동 재시도하지 않는다
 #     (state/failed.sha — 새 커밋이 올라오면 다시 시도, 수동 재시도는 AIPICK_FORCE=1).
 #   · .env 값(시크릿)은 읽지도 출력하지도 않는다 — services/aipick-web.service가 직접 로드한다.
 #
 # 환경변수(기본값): AIPICK_ROOT=/opt/aipick-site · AIPICK_SERVICE=aipick-web.service ·
-#   AIPICK_HEALTH_URL=http://127.0.0.1:3200 · AIPICK_MIN_AVAIL_MB=1100 · AIPICK_FORCE=0
+#   AIPICK_HEALTH_URL=http://127.0.0.1:3200 · AIPICK_MIN_AVAIL_MB=1300 · AIPICK_FORCE=0
 # =============================================================================
 set -Eeuo pipefail
 umask 022
@@ -42,7 +42,7 @@ BRANCH="${AIPICK_BRANCH:-main}"
 SERVICE="${AIPICK_SERVICE:-aipick-web.service}"
 HEALTH_URL="${AIPICK_HEALTH_URL:-http://127.0.0.1:3200}"
 KEEP_EXTRA="${AIPICK_KEEP_EXTRA:-1}"
-MIN_AVAIL_MB="${AIPICK_MIN_AVAIL_MB:-1100}"
+MIN_AVAIL_MB="${AIPICK_MIN_AVAIL_MB:-1300}"
 FORCE="${AIPICK_FORCE:-0}"
 SITE_URL="${AIPICK_SITE_URL:-https://www.aipick.shop}"
 INSTALLED_BIN="${AIPICK_INSTALLED_BIN:-/usr/local/sbin/aipick-deploy}"
@@ -148,7 +148,7 @@ rm -rf "$REPO_DIR/.next"
 ( cd "$REPO_DIR" && \
   env -u VERCEL -u VERCEL_ENV -u CF_PAGES \
       NEXT_PUBLIC_SITE_URL="$SITE_URL" \
-      NODE_OPTIONS="--max-old-space-size=${AIPICK_BUILD_HEAP_MB:-1024}" \
+      NODE_OPTIONS="--max-old-space-size=${AIPICK_BUILD_HEAP_MB:-1536}" \
       AIPICK_BUILD_TARGET=vps \
       nice -n 10 ionice -c3 "$NPM_BIN" run build ) \
   || { log "BUILD_FAILED $SHORT"; printf '%s\n' "$TARGET" > "$FAILED_FILE"; exit 1; }
