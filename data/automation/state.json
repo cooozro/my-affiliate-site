@@ -32,12 +32,12 @@
     "water-purifiers"
   ],
   "lastPublishAt": "2026-12-27T08:30:34.350Z",
-  "nextPublishAt": "2026-12-27T10:34:47.951Z",
+  "nextPublishAt": "2026-12-27T15:37:32.069Z",
   "scheduledGapHours": 2.07,
-  "publishCountToday": 2,
-  "publishDateKst": "2026-12-27",
+  "publishCountToday": 0,
+  "publishDateKst": "2026-12-28",
   "writeCountToday": 0,
-  "writeDateKst": "2026-12-27",
+  "writeDateKst": "2026-12-28",
   "history": [
     {
       "action": "write",
@@ -1408,13 +1408,13 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-27T08:30:27.971Z",
-    "issueCount": 3,
+    "at": "2026-12-27T15:37:32.069Z",
+    "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (256min past slot, KST 2026-12-27)",
-        "severity": "error"
+        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-28)",
+        "severity": "warning"
       },
       {
         "code": "draft-integrity-issues",
@@ -1422,8 +1422,18 @@
         "severity": "warning"
       },
       {
+        "code": "all-drafts-blocked-at-slot",
+        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "severity": "error"
+      },
+      {
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 5/6",
+        "severity": "info"
+      },
+      {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 397min",
+        "message": "Cursor replenish pending 824min",
         "severity": "warning"
       }
     ],
@@ -1432,14 +1442,14 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-25T05:00:06.890Z",
+    "at": "2026-12-27T15:37:36.291Z",
     "reason": "no-publish-eligible-drafts",
     "triedSlugs": [
-      "2026-dishwashers-model-deep-dive",
-      "2026-washing-machines-model-deep-dive",
-      "2026-refrigerators-model-deep-dive",
-      "2026-duxtop-9600ls-induction-deep-dive",
-      "2026-rice-cookers-model-deep-dive"
+      "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+      "2026-under-300-cross-category-winter-scenario-guide",
+      "2026-meta-under-300-cross-category-scenario-guide",
+      "2026-meta-solo-apartment-essentials-checklist-20261226",
+      "2026-meta-solo-apartment-essentials-data-checklist-20261227"
     ],
     "deferredSkipped": 0,
     "integritySkipped": 5,
