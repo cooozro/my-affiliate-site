@@ -31,20 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-26T09:13:51.609Z",
-  "nextPublishAt": "2026-12-26T23:55:00.000Z",
-  "scheduledGapHours": 2.92,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-27T01:52:45.024Z",
+  "nextPublishAt": "2026-12-27T04:13:48.369Z",
+  "scheduledGapHours": 2.35,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-27",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-27",
   "history": [
-    {
-      "action": "write",
-      "slug": "dehumidifier-pint-capacity-noise-energy-cost-humid-summer-2026",
-      "at": "2026-08-26T11:32:08.669Z",
-      "topic": "dehumidifiers"
-    },
     {
       "action": "write",
       "slug": "2026-bidets-bio-bidet-bb-2000-review",
@@ -670,17 +664,24 @@
         "https://www.aipick.shop/en/blog/2026-action-cameras-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-action-cameras-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-clothes-dryers-model-deep-dive",
+      "topic": {
+        "id": "clothes-dryers",
+        "cluster": "large-appliances"
+      },
+      "at": "2026-12-27T01:52:45.024Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-clothes-dryers-model-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-clothes-dryers-model-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "laptops",
-      "category": "computing",
-      "taxonomyGroup": "IT/PC",
-      "at": "2026-12-22T14:52:37.712Z"
-    },
     {
       "id": "robot-vacuums",
       "cluster": "floor-care",
@@ -839,6 +840,11 @@
       "id": "action-cameras",
       "cluster": "cameras",
       "at": "2026-12-26T09:13:51.623Z"
+    },
+    {
+      "id": "clothes-dryers",
+      "cluster": "large-appliances",
+      "at": "2026-12-27T01:52:45.036Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-26",
@@ -849,7 +855,6 @@
     "manualReviewCount": 0
   },
   "formatDeck": [
-    "checklist",
     "buying-guide"
   ],
   "formatHistory": [
@@ -881,7 +886,8 @@
     "explainer",
     "model-deep-dive",
     "head-to-head",
-    "scenario-guide"
+    "scenario-guide",
+    "checklist"
   ],
   "metaAngleHistory": [
     {
@@ -973,6 +979,11 @@
       "id": "under-300-cross-category",
       "type": "price-tier-cross",
       "at": "2026-12-25T23:14:46.675Z"
+    },
+    {
+      "id": "solo-apartment-essentials",
+      "type": "household-type",
+      "at": "2026-12-27T01:52:45.643Z"
     }
   ],
   "roadmapPhase": "format-rotation",
@@ -1377,16 +1388,23 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-26T22:29:30.678Z",
-    "issueCount": 1,
+    "at": "2026-12-27T01:52:40.327Z",
+    "issueCount": 2,
     "issues": [
+      {
+        "code": "overdue-publish-slot",
+        "message": "Publish ready but no post went live (117min past slot, KST 2026-12-27)",
+        "severity": "error"
+      },
       {
         "code": "draft-integrity-issues",
         "message": "4 draft(s) have publish gate issues",
         "severity": "warning"
       }
     ],
-    "repairs": []
+    "repairs": [
+      "marked-slot-catch-up"
+    ]
   },
   "lastPublishSkipReason": {
     "at": "2026-12-25T05:00:06.890Z",

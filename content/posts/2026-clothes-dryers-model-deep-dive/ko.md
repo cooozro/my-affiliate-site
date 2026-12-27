@@ -4,15 +4,14 @@ description: >-
   LG 트롬 RH10WTA 10kg 듀얼 인버터 히트펌프 건조기—한국에너지공단 등록 1회 1,170.7Wh·연 30,000원,
   600×850×660mm·56kg, 2026년 12월 25일 쿠팡 909,900원과 배기식·세탁건조 일체형 비교. 공식 스펙 확인 2026년
   12월 25일.
-date: '2026-12-25'
-createdAt: '2026-12-25T05:35:00.000Z'
+date: '2026-12-27'
 tags:
   - LG 트롬
   - RH10WTA
   - 히트펌프 건조기
   - 의류건조기
   - 겨울 세탁
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: clothes-dryers
@@ -37,7 +36,8 @@ coverImageProvider: pexels
 coverImageAssetId: 17181948
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/17181948/pexels-photo-17181948.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T14:50:23.799Z'
+updatedAt: '2026-12-27T01:52:42.598Z'
+publishedAt: '2026-12-27T01:52:42.598Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 20일 제휴 API에서 조회한 판매 목록이고, 가격은 2026년 12월 25일 공개 가격 기준으로 갱신해 적었으며 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

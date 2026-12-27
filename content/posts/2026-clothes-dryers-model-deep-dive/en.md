@@ -3,16 +3,17 @@ title: >-
   LG Tromm RH10WTA Heat-Pump Dryer: 10 kg Condenser Drying, 1.17 kWh Energy
   Math, and Vented-Combo Tradeoffs
 description: >-
-  LG Tromm RH10WTA 10 kg heat-pump dryer: KEMCO 1,170.7 Wh/cycle, 56 kg, Coupang 909,900 KRW (25 Dec 2026), vs vented and combo units. Specs checked 25 Dec 2026.
-date: '2026-12-25'
-createdAt: '2026-12-25T05:35:00.000Z'
+  LG Tromm RH10WTA 10 kg heat-pump dryer: KEMCO 1,170.7 Wh/cycle, 56 kg, Coupang
+  909,900 KRW (25 Dec 2026), vs vented and combo units. Specs checked 25 Dec
+  2026.
+date: '2026-12-27'
 tags:
   - LG Tromm
   - RH10WTA
   - heat pump dryer
   - clothes dryer
   - winter laundry
-draft: true
+draft: false
 contentProfile: model-deep-dive
 writingMode: stable
 topicId: clothes-dryers
@@ -31,14 +32,16 @@ automationBuffer: true
 coverImage: >-
   /images/posts/2026-clothes-dryers-model-deep-dive/clothes-dryer-laundry-room-heat-pump-clothes-dryer-laundry-cover.jpg
 coverImageAlt: >-
-  Compact laundry room with washer and dryer cabinets (staged stock photo, not the LG RH10WTA)
+  Compact laundry room with washer and dryer cabinets (staged stock photo, not
+  the LG RH10WTA)
 coverImageAltKo: 세탁기와 건조기가 있는 컴팩트 세탁실 연출 이미지(LG RH10WTA 실물 사진 아님)
 coverImageCredit: Photo by hi room / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 17181948
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/17181948/pexels-photo-17181948.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-25T09:45:00.000Z'
+updatedAt: '2026-12-27T01:52:42.598Z'
+publishedAt: '2026-12-27T01:52:42.598Z'
 ---
 > **Affiliate disclosure:** This article includes Coupang Partners affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below were retrieved from the partner API on 20 December 2026; prices are updated to public tracking on 25 December 2026 and change often. Product selection follows published specs and listed prices — not commission rates.
 
