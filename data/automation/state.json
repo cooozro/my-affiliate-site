@@ -31,20 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-27T01:52:45.024Z",
-  "nextPublishAt": "2026-12-27T04:13:48.369Z",
-  "scheduledGapHours": 2.35,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-27T08:30:34.350Z",
+  "nextPublishAt": "2026-12-27T10:34:47.951Z",
+  "scheduledGapHours": 2.07,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-27",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-27",
   "history": [
-    {
-      "action": "write",
-      "slug": "2026-bidets-bio-bidet-bb-2000-review",
-      "at": "2026-08-26T13:18:52.673Z",
-      "topic": "bidets"
-    },
     {
       "action": "write",
       "slug": "2026-budget-monitors-scenario-guide",
@@ -677,16 +671,25 @@
         "https://www.aipick.shop/en/blog/2026-clothes-dryers-model-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-clothes-dryers-model-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-under-300-cross-category-case-study-scenario-guide",
+      "topic": {
+        "id": "meta-under-300-cross-category-benchmark",
+        "category": "cross-cutting",
+        "cluster": "price-tier-300"
+      },
+      "at": "2026-12-27T08:30:34.350Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-under-300-cross-category-case-study-scenario-guide",
+        "https://www.aipick.shop/ko/blog/2026-under-300-cross-category-case-study-scenario-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "robot-vacuums",
-      "cluster": "floor-care",
-      "at": "2026-12-22T22:11:37.084Z"
-    },
     {
       "id": "fitness-trackers",
       "cluster": "wearables",
@@ -845,6 +848,12 @@
       "id": "clothes-dryers",
       "cluster": "large-appliances",
       "at": "2026-12-27T01:52:45.036Z"
+    },
+    {
+      "id": "meta-under-300-cross-category-benchmark",
+      "category": "cross-cutting",
+      "cluster": "price-tier-300",
+      "at": "2026-12-27T08:30:34.362Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-26",
@@ -1399,17 +1408,22 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-27T01:52:40.327Z",
-    "issueCount": 2,
+    "at": "2026-12-27T08:30:27.971Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (117min past slot, KST 2026-12-27)",
+        "message": "Publish ready but no post went live (256min past slot, KST 2026-12-27)",
         "severity": "error"
       },
       {
         "code": "draft-integrity-issues",
-        "message": "4 draft(s) have publish gate issues",
+        "message": "5 draft(s) have publish gate issues",
+        "severity": "warning"
+      },
+      {
+        "code": "stale-cursor-replenish",
+        "message": "Cursor replenish pending 397min",
         "severity": "warning"
       }
     ],

@@ -3,7 +3,7 @@ title: '같은 30만 원 한도, 다섯 가지 생활 가전: 겨울 모니터·
 description: >-
   30만 원대 MSRP 상한 교차 카테고리 시나리오 가이드. 모니터·청정기·선풍기·보조배터리·블루투스 스피커를 겨울 실내 조건과 근거 스펙으로
   비교합니다.
-date: '2026-12-26'
+date: '2026-12-27'
 tags:
   - 30만원대 홈테크
   - 교차 카테고리
@@ -16,26 +16,24 @@ topicId: meta-under-300-cross-category-benchmark
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: case-study
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-26T06:30:00.000Z'
 imageSearchKeywords:
   - budget home tech desk winter monitor
   - budget home tech desk winter
   - monitor power bank speaker desk setup
 coverImage: >-
   /images/posts/2026-under-300-cross-category-case-study-scenario-guide/budget-home-tech-desk-winter-monitor-budget-home-tech-desk-cover.jpg
-coverImageAlt: >-
-  겨울 재택 책상과 듀얼 모니터·키보드가 있는 30만 원대 교차 카테고리 시나리오 가이드 연출 이미지
-coverImageAltKo: >-
-  겨울 재택 책상과 듀얼 모니터·키보드가 있는 30만 원대 교차 카테고리 시나리오 가이드 연출 이미지
+coverImageAlt: 겨울 재택 책상과 듀얼 모니터·키보드가 있는 30만 원대 교차 카테고리 시나리오 가이드 연출 이미지
+coverImageAltKo: 겨울 재택 책상과 듀얼 모니터·키보드가 있는 30만 원대 교차 카테고리 시나리오 가이드 연출 이미지
 coverImageCredit: Photo by Walls.io / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 19387213
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19387213/pexels-photo-19387213.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-26T06:28:28.473Z'
+updatedAt: '2026-12-27T08:30:32.772Z'
+publishedAt: '2026-12-27T08:30:32.772Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 26일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 

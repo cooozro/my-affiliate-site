@@ -27,7 +27,7 @@ imageSearchKeywords:
   - studio apartment appliances
   - solo apartment winter heating
 createdAt: '2026-12-27T01:55:00.000Z'
-updatedAt: '2026-12-27T01:55:54.416Z'
+updatedAt: '2026-12-27T08:30:29.168Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-data-checklist-20261227/small-apartment-living-room-essentials-studio-apartment-cover.jpg
 coverImageAlt: >-

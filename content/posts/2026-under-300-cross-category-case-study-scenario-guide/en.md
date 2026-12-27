@@ -6,7 +6,7 @@ description: >-
   Cross-category case study under a $300 MSRP cap—monitors, purifiers, fans,
   power banks, and Bluetooth speakers compared with dated anchors and winter
   scripts.
-date: '2026-12-26'
+date: '2026-12-27'
 tags:
   - under 300 home tech
   - cross category comparison
@@ -19,10 +19,9 @@ topicId: meta-under-300-cross-category-benchmark
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: case-study
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-26T06:30:00.000Z'
 imageSearchKeywords:
   - budget home tech desk winter monitor
   - budget home tech desk winter
@@ -38,7 +37,8 @@ coverImageProvider: pexels
 coverImageAssetId: 19387213
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/19387213/pexels-photo-19387213.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-26T06:28:32.826Z'
+updatedAt: '2026-12-27T08:30:32.772Z'
+publishedAt: '2026-12-27T08:30:32.772Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 26 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
