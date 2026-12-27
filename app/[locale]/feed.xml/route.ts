@@ -5,12 +5,11 @@ import { isValidLocale, locales, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { getHomePostsLive, getPostBySlugLive } from "@/lib/posts-live";
 
-// ISR: the feed is rebuilt at most once every 6 hours (was 1h; Cloudflare
-// Workers free plan is 10 ms CPU per request and the feed loads 30 full posts)
-// or on a new deployment — every publish triggers a fresh Vercel deploy —
-// instead of regenerating the whole RSS document on every request.
-// Keep in sync with LIVE_POST_REVALIDATE in lib/posts-live.ts.
-export const revalidate = 21600;
+// SSG only (#780 VPS 전환, 2026-12-27): the RSS document (30 full posts) is
+// generated once at build as a static response — no ISR revalidation, no
+// per-request render. New posts appear in the feed after the next rebuild
+// (VPS: aipick-autodeploy.timer rebuilds on content/posts commits).
+export const dynamic = "force-static";
 export const dynamicParams = false;
 
 type RouteContext = {

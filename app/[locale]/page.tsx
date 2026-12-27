@@ -18,14 +18,11 @@ type PageProps = {
   params: Promise<{ locale: string }>;
 };
 
-// ISR: prerendered at build and refreshed at most every 2 hours (was 30 min;
-// Cloudflare Workers free plan is 10 ms CPU per request, and the home HTML is
-// the heaviest ISR render). Page views and crawler hits are served from cache
-// instead of running a Function (Fluid Active CPU). New publishes still go
-// live immediately on Vercel via the deploy they trigger; on Cloudflare a new
-// post appears on the home list within this window.
-// Keep in sync with LIVE_HOME_REVALIDATE in lib/posts-live.ts (Next needs a literal).
-export const revalidate = 7200;
+// SSG only (#780 VPS 전환, 2026-12-27): the home HTML is generated once at
+// build and served as a static file — no ISR revalidation, no per-request
+// render, no Fluid CPU. A newly published post shows up after the next
+// rebuild (VPS: aipick-autodeploy.timer rebuilds on content/posts commits).
+export const dynamic = "force-static";
 
 export async function generateMetadata({
   params,

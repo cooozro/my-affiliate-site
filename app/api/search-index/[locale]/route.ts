@@ -2,15 +2,14 @@ import { NextResponse } from "next/server";
 import { isValidLocale, locales } from "@/lib/i18n/config";
 import { LIVE_HOME_REVALIDATE, getSearchIndexLive } from "@/lib/posts-live";
 
-// ISR: the homepage search box loads this index lazily on focus/first query.
-// It is deliberately separate from the homepage HTML. The payload is built by
-// lib/search-text.ts as [slug, keywordBagText] pairs: metadata for both
-// locales + the post's own body as a de-duplicated keyword bag, ~0.94 MB for
-// 102 posts (it was 3.53 MB with both full bodies, ~78% of Vercel's 4.5 MB
-// function response cap). Keep it well under that cap as posts accumulate.
-// ISR window 2h (was 30 min; Cloudflare Workers free plan is 10 ms CPU per
-// request). Keep in sync with LIVE_HOME_REVALIDATE in lib/posts-live.ts.
-export const revalidate = 7200;
+// SSG only (#780 VPS 전환, 2026-12-27): the homepage search box loads this
+// index lazily on focus/first query. It is deliberately separate from the
+// homepage HTML. The payload is built by lib/search-text.ts as
+// [slug, keywordBagText] pairs: metadata for both locales + the post's own
+// body as a de-duplicated keyword bag, ~0.94 MB for 102 posts.
+// Generated once at build as a static JSON response — no ISR revalidation and
+// no per-request render; new posts enter the index on the next rebuild.
+export const dynamic = "force-static";
 export const dynamicParams = false;
 
 type RouteContext = {
