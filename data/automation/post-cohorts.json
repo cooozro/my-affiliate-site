@@ -1,21 +1,21 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-27T01:17:34.119Z",
+  "generatedAt": "2026-12-28T01:59:00.614Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "c34169f3"
+    "gitHead": "e61cb428"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
     "v2NewSince": "2026-12-24T12:00:00Z"
   },
   "summary": {
-    "total": 129,
+    "total": 130,
     "v1_legacy": 9,
     "v2_phase2": 89,
     "v2_new": 11,
-    "noindex_hold": 20,
-    "indexable": 105
+    "noindex_hold": 21,
+    "indexable": 107
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -377,10 +377,10 @@
       "contentProfile": "model-deep-dive",
       "topicId": "clothes-dryers",
       "topicCluster": "large-appliances",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-27T01:52:42.598Z"
     },
     "2026-coffee-machine-types-buying-guide": {
       "cohort": "v2_phase2",
@@ -914,6 +914,20 @@
       "draft": true,
       "firstPublishedAt": "2026-12-26T00:00:00.000Z"
     },
+    "2026-meta-solo-apartment-essentials-data-checklist-20261227": {
+      "cohort": "noindex_hold",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "checklist",
+      "topicId": "meta-solo-apartment-essentials-data-checklist-benchmark",
+      "topicCluster": "household-type",
+      "indexable": false,
+      "noindex": true,
+      "draft": true,
+      "firstPublishedAt": "2026-12-27T00:00:00.000Z"
+    },
     "2026-meta-solo-apartment-essentials-head-to-head": {
       "cohort": "noindex_hold",
       "phase2Bucket": "C",
@@ -1413,10 +1427,10 @@
       "contentProfile": "scenario-guide",
       "topicId": "meta-under-300-cross-category-benchmark",
       "topicCluster": "price-tier-300",
-      "indexable": false,
+      "indexable": true,
       "noindex": false,
-      "draft": true,
-      "firstPublishedAt": "2026-12-26T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-27T08:30:32.772Z"
     },
     "2026-under-300-cross-category-winter-scenario-guide": {
       "cohort": "v2_new",
