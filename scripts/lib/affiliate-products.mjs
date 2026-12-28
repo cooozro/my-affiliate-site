@@ -685,12 +685,13 @@ const META_CATEGORY_LANES = [
  * still pass, and a wrong brand / wrong form factor (BOSMOO stand fan vs the
  * article's Vornado 660; 라빌리 pet purifier vs Levoit Core 300) is made of
  * ordinary main-unit words that no blocked list may contain. So the topic is
- * skipped before any partner API call: the draft stays link-free, and
- * `auditAffiliateMonetization` (publish phase, partner keys configured) turns
- * the 0-link editions into errors — `publish-draft.mjs` then treats the draft
- * as integrity-blocked and defers it to the next draft. Draft phase keeps the
- * 0-link warning, so replenish keeps the draft queued. Fail-closed, no gate
- * relaxation.
+ * skipped before any partner API call: the draft stays link-free.
+ *
+ * Policy correction (2026-12-28, selahim_platform#780 issuecomment-8146482089
+ * 몰리 정정): 소개·메타 페이지는 제휴 링크 없이 허용한다. `auditAffiliateMonetization`
+ * 은 meta 스킵 대상(isMetaTopicAffiliateSkip)의 0-link를 draft/publish 어느
+ * 단계에서도 막지 않는다(경고도 남기지 않는다). 링크가 이미 들어 있는 meta 글은
+ * 종전대로 D1 B' 검사(상한 2개·상단 고지·rel="sponsored")를 받는다.
  *
  * A scenario-guide post with no registered single-category topic (no
  * TOPIC_SEARCH_QUERIES / TOPIC_CATEGORY_TERMS entry) has no main-unit anchor
@@ -2174,7 +2175,13 @@ export function auditModelDeepDiveAffiliateCards(body, identity) {
  * locale when partner keys are configured, plus a top disclosure and
  * rel="sponsored" on every affiliate <a>.
  *
- * Phase behaviour:
+ * Meta / cross-category pages (`isMetaTopicAffiliateSkip`) are the exception
+ * (2026-12-28 몰리 정정, selahim_platform#780 issuecomment-8146482089):
+ * 소개·메타 페이지는 제휴 링크 없이 허용 — enrichment is skipped for them by
+ * policy, so 0 links is the expected state and neither error nor warning.
+ * A meta page that already carries links still gets every check below.
+ *
+ * Phase behaviour (non-meta):
  *  - publish: zero links = error (when keys exist); missing disclosure/bad rel = error.
  *  - draft:   zero links = warning only (the pipeline enriches AFTER the writer
  *             finishes, so the writer's own draft gate must not block on it).
@@ -2219,6 +2226,10 @@ export function auditAffiliateMonetization(rootDir, slug, phase = "publish", opt
     }
 
     if (links.length === 0) {
+      // 2026-12-28 몰리 정정 (selahim_platform#780 issuecomment-8146482089):
+      // 소개·메타 페이지는 제휴 링크 없이 허용한다. meta 주제는 enrichment 가
+      // 의도적으로 skip(isMetaTopicAffiliateSkip)되어 링크 0개가 정상 상태다.
+      if (isMetaTopicAffiliateSkip(entry.data ?? {})) continue;
       const message = `${label}: no Coupang Partners / AliExpress affiliate link`;
       if (phase === "publish" && keyStatus.any) {
         errors.push(`${message} — enrichment keys are configured but no partner listing was injected`);

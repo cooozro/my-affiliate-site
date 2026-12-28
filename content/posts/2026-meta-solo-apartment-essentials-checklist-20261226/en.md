@@ -1,7 +1,7 @@
 ---
 title: >-
-  Solo Apartment Appliance Myths Busted: A 2026 Cross-Category Checklist for
-  Fans, Air, Meals, Audio, and Floors
+  Solo Apartment Appliance Myths Busted: A Cross-Category Checklist for Fans,
+  Air, Meals, Audio, and Floors
 description: >-
   Eight checks for one-person rentals—cooling myths, CADR fit, desk audio,
   counter cooking, and robot docks without appliance sprawl. Verified

@@ -3309,21 +3309,54 @@ assert.deepEqual(affiliateKeyStatus(ENV), { coupang: true, aliexpress: true, any
       assert.ok(!enAfter.includes(bad) && !koAfter.includes(bad), `mismatched listing must not be re-injected: ${bad}`);
     }
 
-    // Draft phase: the 0-link warning stays non-blocking, so replenish keeps
-    // the draft queued.
+    // Draft phase: meta topic is link-free by policy (2026-12-28 몰리 정정,
+    // selahim_platform#780 issuecomment-8146482089) → no error, no warning.
     const draftGate = auditAffiliateMonetization(root, slug, "draft", { env: ENV });
     assert.deepEqual(draftGate.errors, []);
-    assert.ok(draftGate.warnings.some((w) => /en\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
-    assert.ok(draftGate.warnings.some((w) => /ko\.md.*no Coupang Partners \/ AliExpress affiliate link/.test(w)));
+    assert.deepEqual(
+      draftGate.warnings,
+      [],
+      "a meta topic is allowed link-free — no zero-link warning in draft phase",
+    );
 
-    // Publish phase with keys: 0 links = error on both editions → publish-draft.mjs
-    // counts the draft as integrity-blocked and tries the next draft (defer).
+    // Publish phase with keys: 소개·메타 페이지는 제휴 링크 없이 허용 → 0 links is
+    // NOT an error for a meta topic. publish-draft.mjs can go live link-free.
     const publishGate = auditAffiliateMonetization(root, slug, "publish", { env: ENV });
-    assert.equal(publishGate.errors.length, 2, "both 0-link editions block at publish when keys are configured");
-    assert.ok(publishGate.errors.some((e) => /en\.md: no Coupang Partners \/ AliExpress affiliate link/.test(e)));
-    assert.ok(publishGate.errors.some((e) => /ko\.md: no Coupang Partners \/ AliExpress affiliate link/.test(e)));
+    assert.deepEqual(
+      publishGate.errors,
+      [],
+      "meta topic must pass the publish gate link-free even when partner keys are configured",
+    );
+    assert.deepEqual(publishGate.warnings, [], "meta topic publish gate emits no zero-link warning");
+
+    // Control — the same 0-link publish gate still fails closed for a normal
+    // (non-meta) topic when partner keys are configured.
+    const controlRoot = fs.mkdtempSync(path.join(os.tmpdir(), "aipick-zerolink-control-"));
+    const controlSlug = "2026-electric-fans-buying-guide";
+    const controlDir = path.join(controlRoot, "content", "posts", controlSlug);
+    fs.mkdirSync(controlDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(controlDir, "en.md"),
+      en.replace(
+        "topicId: meta-solo-apartment-essentials-scenario-benchmark",
+        "topicId: electric-fans",
+      ).replace("contentProfile: scenario-guide", "contentProfile: buying-guide"),
+      "utf8",
+    );
+    fs.writeFileSync(
+      path.join(controlDir, "ko.md"),
+      ko.replace(
+        "topicId: meta-solo-apartment-essentials-scenario-benchmark",
+        "topicId: electric-fans",
+      ).replace("contentProfile: scenario-guide", "contentProfile: buying-guide"),
+      "utf8",
+    );
+    const controlGate = auditAffiliateMonetization(controlRoot, controlSlug, "publish", { env: ENV });
+    assert.equal(controlGate.errors.length, 2, "a non-meta 0-link post still blocks at publish with keys");
+    assert.ok(controlGate.errors.some((e) => /en\.md: no Coupang Partners \/ AliExpress affiliate link/.test(e)));
+    assert.ok(controlGate.errors.some((e) => /ko\.md: no Coupang Partners \/ AliExpress affiliate link/.test(e)));
     assert.ok(
-      publishGate.errors.every((e) => /enrichment keys are configured but no partner listing was injected/.test(e)),
+      controlGate.errors.every((e) => /enrichment keys are configured but no partner listing was injected/.test(e)),
     );
 
     // Publish phase without keys: the 0-link gate is unchanged (not an error).

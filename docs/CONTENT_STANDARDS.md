@@ -25,6 +25,8 @@ Reference: [Google Search Essentials](https://developers.google.com/search/docs/
 - Affiliate links are injected **only by the pipeline** from the official Coupang Partners Open API (KO pages) and AliExpress affiliate product query API (EN pages). Writers never type merchant URLs themselves.
 - Every affiliate link must use the partner-issued URL host (`link.coupang.com`, `s.click.aliexpress.com`) with `target="_blank" rel="sponsored nofollow noopener"`.
 - A clear affiliate disclosure sits at the top of **both** locales whenever affiliate links are present.
+- **Meta / cross-category pages are allowed link-free.** The pipeline skips affiliate enrichment for `meta-…` topics and unregistered cross-category scenario guides (`isMetaTopicAffiliateSkip`), and the publish gate does not require an affiliate link on them (2026-12-28 policy correction, selahim_platform#780 `issuecomment-8146482089`). If a meta page already carries links, the same host / cap-2 / top-disclosure / `rel="sponsored nofollow noopener"` rules apply.
+- Replenish writer keys (`DEEPSEEK_API_KEY`, `CURSOR_API_KEY`, `OPENAI_API_KEY`) are optional for publishing — they only feed automatic draft replenishment.
 - Product photos come from the partner API's official image CDN first; manufacturer press-kit images next; copyright-safe stock (Pexels/Pixabay/Unsplash) only when neither is available, and the photo must match the topic.
 
 **Do include:**
