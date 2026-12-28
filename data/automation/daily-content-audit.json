@@ -1,8 +1,8 @@
 {
-  "dateKst": "2026-12-26",
-  "scannedAt": "2026-12-26T09:14:15.904Z",
-  "postsScanned": 112,
-  "autoRepairCount": 6,
+  "dateKst": "2026-12-28",
+  "scannedAt": "2026-12-28T14:19:10.414Z",
+  "postsScanned": 114,
+  "autoRepairCount": 7,
   "autoRepairs": [
     {
       "slug": "2026-action-cameras-model-deep-dive",
@@ -14,6 +14,12 @@
       "slug": "2026-duxtop-9600ls-induction-deep-dive",
       "repairs": [
         "2026-duxtop-9600ls-induction-deep-dive/en.md: removed draft/preview URL links"
+      ]
+    },
+    {
+      "slug": "2026-meta-solo-apartment-essentials-data-checklist-20261227",
+      "repairs": [
+        "2026-meta-solo-apartment-essentials-data-checklist-20261227/en.md: removed draft/preview URL links"
       ]
     },
     {

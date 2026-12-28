@@ -856,11 +856,11 @@
       "at": "2026-12-27T08:30:34.362Z"
     }
   ],
-  "lastDailyContentAuditKst": "2026-12-26",
+  "lastDailyContentAuditKst": "2026-12-28",
   "lastDailyContentAudit": {
-    "at": "2026-12-26T09:14:15.904Z",
-    "postsScanned": 112,
-    "autoRepairCount": 6,
+    "at": "2026-12-28T14:19:10.414Z",
+    "postsScanned": 114,
+    "autoRepairCount": 7,
     "manualReviewCount": 0
   },
   "formatDeck": [
@@ -1408,12 +1408,12 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-28T08:39:42.536Z",
+    "at": "2026-12-28T14:18:48.203Z",
     "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (1022min past slot, KST 2026-12-28)",
+        "message": "Publish ready but no post went live (1361min past slot, KST 2026-12-28)",
         "severity": "error"
       },
       {
@@ -1433,7 +1433,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1846min",
+        "message": "Cursor replenish pending 2186min",
         "severity": "warning"
       }
     ],
@@ -1442,7 +1442,7 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-28T08:39:46.888Z",
+    "at": "2026-12-28T14:18:51.910Z",
     "reason": "no-publish-eligible-drafts",
     "triedSlugs": [
       "2026-meta-solo-apartment-essentials-scenario-guide-20261225",

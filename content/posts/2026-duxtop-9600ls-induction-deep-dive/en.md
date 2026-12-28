@@ -29,7 +29,7 @@ imageSearchKeywords:
   - induction cooktop kitchen product
   - product photography electronics lifestyle
 automationBuffer: true
-updatedAt: '2026-12-26T09:14:00.781Z'
+updatedAt: '2026-12-28T14:18:58.581Z'
 coverImage: >-
   /images/posts/2026-duxtop-9600ls-induction-deep-dive/duxtop-9600ls-product-photo-duxtop-9600ls-induction-cover.jpg
 coverImageAlt: >-

@@ -30,7 +30,7 @@ imageSearchKeywords:
   - action camera waterproof dive
   - product photography outdoor adventure
 automationBuffer: true
-updatedAt: '2026-12-26T09:13:52.763Z'
+updatedAt: '2026-12-28T14:18:52.405Z'
 coverImage: >-
   /images/posts/2026-action-cameras-model-deep-dive/action-camera-winter-travel-action-camera-winter-travel-cover.jpg
 coverImageAlt: Skier with helmet action camera on snowy winter travel slope stock photo
