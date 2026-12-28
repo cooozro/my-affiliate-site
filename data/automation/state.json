@@ -1408,12 +1408,12 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-28T07:58:21.014Z",
+    "at": "2026-12-28T08:39:42.536Z",
     "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (980min past slot, KST 2026-12-28)",
+        "message": "Publish ready but no post went live (1022min past slot, KST 2026-12-28)",
         "severity": "error"
       },
       {
@@ -1433,7 +1433,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 1805min",
+        "message": "Cursor replenish pending 1846min",
         "severity": "warning"
       }
     ],
@@ -1442,7 +1442,7 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-28T07:58:25.105Z",
+    "at": "2026-12-28T08:39:46.888Z",
     "reason": "no-publish-eligible-drafts",
     "triedSlugs": [
       "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
