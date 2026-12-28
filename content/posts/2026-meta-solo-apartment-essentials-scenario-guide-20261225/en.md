@@ -1,11 +1,11 @@
 ---
 title: >-
-  One-person apartment essentials: five scenarios from winter sealed air
-  to summer outlet math
+  One-person apartment essentials: five scenarios from winter sealed air to
+  summer outlet math
 description: >-
   Scenario checklist for solo studios—fans, purifiers, earbuds, air fryers,
   robot vacs—with specs, yearly filter math, and who should buy or skip.
-date: '2026-12-25'
+date: '2026-12-29'
 tags:
   - solo apartment
   - cross-category
@@ -18,16 +18,15 @@ topicId: meta-solo-apartment-essentials-scenario-benchmark
 topicCluster: household-solo
 writingMode: benchmark
 toneVariant: checklist-hook
-draft: true
+draft: false
 noindex: true
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-25T07:45:00.000Z'
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment appliances
   - one person home setup
-updatedAt: '2026-12-25T07:44:51.766Z'
+updatedAt: '2026-12-28T19:24:04.234Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-scenario-guide-20261225/small-apartment-living-room-essentials-studio-apartment-cover.jpg
 coverImageAlt: >-
@@ -39,6 +38,7 @@ coverImageProvider: pexels
 coverImageAssetId: 41380025
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41380025/pexels-photo-41380025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-28T19:24:04.234Z'
 ---
 > **Affiliate disclosure:** This article participates in the AliExpress affiliate program; where affiliate links are included, AI Pick & Report may earn a commission at no extra cost to you. Product listings and official product images below, when present, were retrieved from the partner APIs on 25 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 

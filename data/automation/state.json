@@ -31,20 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-27T08:30:34.350Z",
-  "nextPublishAt": "2026-12-28T16:17:47.141Z",
-  "scheduledGapHours": 2.07,
-  "publishCountToday": 0,
+  "lastPublishAt": "2026-12-28T19:24:06.434Z",
+  "nextPublishAt": "2026-12-28T21:13:00.477Z",
+  "scheduledGapHours": 1.82,
+  "publishCountToday": 1,
   "publishDateKst": "2026-12-29",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-29",
   "history": [
-    {
-      "action": "write",
-      "slug": "2026-budget-monitors-scenario-guide",
-      "at": "2026-08-26T13:28:12.794Z",
-      "topic": "budget-monitors"
-    },
     {
       "action": "publish",
       "slug": "2026-portable-ssd-samsung-t9-review",
@@ -685,16 +679,25 @@
         "https://www.aipick.shop/en/blog/2026-under-300-cross-category-case-study-scenario-guide",
         "https://www.aipick.shop/ko/blog/2026-under-300-cross-category-case-study-scenario-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+      "topic": {
+        "id": "meta-solo-apartment-essentials-scenario-benchmark",
+        "category": "cross-cutting",
+        "cluster": "household-solo"
+      },
+      "at": "2026-12-28T19:24:06.434Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-meta-solo-apartment-essentials-scenario-guide-20261225",
+        "https://www.aipick.shop/ko/blog/2026-meta-solo-apartment-essentials-scenario-guide-20261225"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "fitness-trackers",
-      "cluster": "wearables",
-      "at": "2026-12-22T23:29:36.252Z"
-    },
     {
       "id": "coffee-machines",
       "cluster": "kitchen",
@@ -854,6 +857,12 @@
       "category": "cross-cutting",
       "cluster": "price-tier-300",
       "at": "2026-12-27T08:30:34.362Z"
+    },
+    {
+      "id": "meta-solo-apartment-essentials-scenario-benchmark",
+      "category": "cross-cutting",
+      "cluster": "household-solo",
+      "at": "2026-12-28T19:24:06.443Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-28",
@@ -1408,22 +1417,12 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-28T16:17:47.141Z",
-    "issueCount": 5,
+    "at": "2026-12-28T19:23:59.773Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-29)",
-        "severity": "warning"
-      },
-      {
-        "code": "draft-integrity-issues",
-        "message": "5 draft(s) have publish gate issues",
-        "severity": "warning"
-      },
-      {
-        "code": "all-drafts-blocked-at-slot",
-        "message": "Every queued draft failed publish gates — repair drafts or replenish",
+        "message": "Publish ready but no post went live (186min past slot, KST 2026-12-29)",
         "severity": "error"
       },
       {
@@ -1433,7 +1432,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 2305min",
+        "message": "Cursor replenish pending 2491min",
         "severity": "warning"
       }
     ],

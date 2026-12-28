@@ -1,7 +1,7 @@
 ---
 title: '1인 원룸 필수 가전: 겨울 밀폐 공기부터 여름 콘센트 분배까지 다섯 시나리오'
 description: '선풍기·공기청정기·이어폰·에어프라이어·로봇청소기 교차 시나리오—스펙·연 필터비·추천·패스 기준, 검증일 2026년 12월 25일.'
-date: '2026-12-25'
+date: '2026-12-29'
 tags:
   - 1인 가구
   - 교차 카테고리
@@ -14,16 +14,15 @@ topicId: meta-solo-apartment-essentials-scenario-benchmark
 topicCluster: household-solo
 writingMode: benchmark
 toneVariant: checklist-hook
-draft: true
+draft: false
 noindex: true
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-25T07:45:00.000Z'
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment appliances
   - one person home setup
-updatedAt: '2026-12-25T07:44:52.497Z'
+updatedAt: '2026-12-28T19:24:04.234Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-scenario-guide-20261225/small-apartment-living-room-essentials-studio-apartment-cover.jpg
 coverImageAlt: 1인 원룸 거실과 간이 주방이 보이는 소형 공간 필수 가전 시나리오
@@ -33,6 +32,7 @@ coverImageProvider: pexels
 coverImageAssetId: 41380025
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/41380025/pexels-photo-41380025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-28T19:24:04.234Z'
 ---
 > **제휴 고지:** 이 포스팅은 쿠팡 파트너스 제휴(어필리에이트) 활동의 일환으로, 제휴 링크가 포함된 해당 목록이 있는 경우 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 해당 목록이 있는 경우 2026년 12월 25일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
