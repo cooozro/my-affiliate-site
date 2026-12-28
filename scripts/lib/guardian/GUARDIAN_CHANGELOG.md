@@ -4,6 +4,18 @@ All changes under `scripts/lib/guardian/` require owner approval before commit.
 
 Record **impact on other modules** when proposing a change.
 
+## 2026-12-28 — Meta pages allowed link-free (몰리 정정 · selahim_platform#780 `issuecomment-8146482089`)
+
+**Approved:** 몰리 정정 2026-12-28 18:57 KST (`selahim_platform#780` `issuecomment-8146482089`, 형님 확인 · `issuecomment-8146630933` 재확인) — 소개·메타 페이지는 제휴 링크 없이 허용, provider 키는 자동 보충용이라 필수 아님. 기존 “형님 결정 전 Draft까지만·머지/배포 금지” 기준은 대체됨.
+
+**Changed:** `scripts/lib/affiliate-products.mjs` (`auditAffiliateMonetization`)
+
+- `isMetaTopicAffiliateSkip()` 대상(`topicId: meta-…` 및 미등록 교차 카테고리 scenario-guide)은 0-link를 draft/publish 어느 단계에서도 막지 않는다(에러·경고 모두 없음). meta 주제는 enrichment가 의도적으로 skip되어 링크 0개가 정상 상태이기 때문이다.
+- 링크가 이미 들어 있는 meta 글은 종전대로 D1 B' 검사(상한 2개·상단 대가성 고지·`rel="sponsored"`)를 받는다.
+- 비meta 주제의 0-link publish 게이트(키 설정 시 에러, draft 경고)는 변경 없음.
+
+**Impact:** `scripts/lib/guardian/publish-integrity.mjs` → `auditAffiliateMonetization` 경유로 publish-slot(`publish-draft.mjs`)과 `check-integrity.mjs`에 반영. meta 버퍼 초안 5편 중 링크 0개로 막혀 있던 4편이 게이트를 통과함. `scripts/test/affiliate-products.test.mjs` 25d를 새 기준으로 갱신하고 비meta 0-link 대조군 테스트를 추가. `docs/CONTENT_STANDARDS.md` 제휴 항목에 meta 링크 없음 허용·provider 키 선택 사항 명시.
+
 ## 2026-12-25 — D1 B' + D2 approval contract gate for aipick (#780 P0-1c)
 
 **Approved:** 형님(구주형 님) 이슈 #780 1단계 P0-1c (2026-12-24 23:42 KST 지시) · 감사 문서 `selahim_v2_issue780_stage1_audit_2026-12-25.md` §2 A-P0-2 / §5 P0-1c. 2026-12-25 검수 승인 조건: 게이트 완화 0줄 — `APPROVAL_BPRIME_PROMO_RE` 오탐 정교화는 별도 P1-1 PR.
