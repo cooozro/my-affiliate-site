@@ -1417,12 +1417,12 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-29T00:45:16.150Z",
+    "at": "2026-12-29T04:48:38.468Z",
     "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (212min past slot, KST 2026-12-29)",
+        "message": "Publish ready but no post went live (455min past slot, KST 2026-12-29)",
         "severity": "error"
       },
       {
@@ -1442,7 +1442,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 2812min",
+        "message": "Cursor replenish pending 3055min",
         "severity": "warning"
       }
     ],
@@ -1451,7 +1451,7 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-29T00:45:19.458Z",
+    "at": "2026-12-29T04:48:41.675Z",
     "reason": "topic-diversity",
     "triedSlugs": [],
     "deferredSkipped": 0,
