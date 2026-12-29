@@ -32,12 +32,12 @@
     "water-purifiers"
   ],
   "lastPublishAt": "2026-12-28T19:24:06.434Z",
-  "nextPublishAt": "2026-12-28T21:13:00.477Z",
+  "nextPublishAt": "2026-12-29T16:00:52.186Z",
   "scheduledGapHours": 1.82,
-  "publishCountToday": 1,
-  "publishDateKst": "2026-12-29",
+  "publishCountToday": 0,
+  "publishDateKst": "2026-12-30",
   "writeCountToday": 0,
-  "writeDateKst": "2026-12-29",
+  "writeDateKst": "2026-12-30",
   "history": [
     {
       "action": "publish",
@@ -1417,13 +1417,13 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-29T07:45:57.303Z",
+    "at": "2026-12-29T16:00:52.186Z",
     "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (632min past slot, KST 2026-12-29)",
-        "severity": "error"
+        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-30)",
+        "severity": "warning"
       },
       {
         "code": "draft-topic-diversity-blocked",
@@ -1442,7 +1442,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 3233min",
+        "message": "Cursor replenish pending 3728min",
         "severity": "warning"
       }
     ],
@@ -1451,7 +1451,7 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-29T07:46:00.023Z",
+    "at": "2026-12-29T16:00:55.026Z",
     "reason": "topic-diversity",
     "triedSlugs": [],
     "deferredSkipped": 0,
