@@ -1,9 +1,9 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-28T01:59:00.614Z",
+  "generatedAt": "2026-12-29T04:10:14.766Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "e61cb428"
+    "gitHead": "a3cc4b03"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
@@ -953,8 +953,8 @@
       "topicCluster": "household-solo",
       "indexable": false,
       "noindex": true,
-      "draft": true,
-      "firstPublishedAt": "2026-12-25T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-28T19:24:04.234Z"
     },
     "2026-meta-under-300-cross-category-scenario-guide": {
       "cohort": "v2_new",

@@ -1,15 +1,15 @@
 {
   "schema": "aipick.performance-learning/1",
-  "generatedAt": "2026-12-28T01:59:00.614Z",
-  "snapshotGeneratedAt": "2026-12-28T01:59:00.614Z",
-  "snapshotSha256": "2ed58c6f8ca850909abdb63d95c42a0093fc51a82e4738528455cb5331e68c98",
+  "generatedAt": "2026-12-29T04:10:14.766Z",
+  "snapshotGeneratedAt": "2026-12-29T04:10:14.766Z",
+  "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
   "mode": "ACTIVE",
   "cohorts": {
     "v1_legacy": {
       "posts": 9,
       "indexable": 9,
-      "views28d": 15,
-      "impressions28d": 19,
+      "views28d": 16,
+      "impressions28d": 18,
       "clicks28d": 0,
       "avgCtr": 0,
       "avgPosition": 3.8
@@ -17,11 +17,11 @@
     "v2_phase2": {
       "posts": 89,
       "indexable": 89,
-      "views28d": 137,
-      "impressions28d": 567,
+      "views28d": 148,
+      "impressions28d": 575,
       "clicks28d": 2,
       "avgCtr": 0.0035,
-      "avgPosition": 15.5,
+      "avgPosition": 15.3,
       "byBatch": {
         "batch-01": {
           "posts": 11,
@@ -35,65 +35,65 @@
         "batch-02": {
           "posts": 10,
           "indexable": 10,
-          "views28d": 11,
-          "impressions28d": 18,
+          "views28d": 13,
+          "impressions28d": 19,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 21.6
+          "avgPosition": 20.9
         },
         "batch-03": {
           "posts": 12,
           "indexable": 12,
-          "views28d": 21,
-          "impressions28d": 29,
+          "views28d": 20,
+          "impressions28d": 27,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.8
+          "avgPosition": 6.9
         },
         "batch-04": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 20,
-          "impressions28d": 29,
+          "views28d": 22,
+          "impressions28d": 30,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 7.2
+          "avgPosition": 7.1
         },
         "batch-05": {
           "posts": 12,
           "indexable": 12,
-          "views28d": 19,
-          "impressions28d": 23,
+          "views28d": 21,
+          "impressions28d": 20,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 10.4
+          "avgPosition": 8
         },
         "batch-06": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 18,
-          "impressions28d": 161,
+          "views28d": 20,
+          "impressions28d": 164,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 32.5
+          "avgPosition": 32
         },
         "batch-07": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 10,
+          "views28d": 13,
           "impressions28d": 49,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.3
+          "avgPosition": 6.2
         },
         "batch-08": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 23,
-          "impressions28d": 257,
+          "views28d": 24,
+          "impressions28d": 265,
           "clicks28d": 2,
-          "avgCtr": 0.0078,
-          "avgPosition": 8.7
+          "avgCtr": 0.0075,
+          "avgPosition": 8.6
         }
       }
     },
@@ -109,7 +109,7 @@
     "noindex_hold": {
       "posts": 21,
       "indexable": 0,
-      "views28d": 11,
+      "views28d": 10,
       "impressions28d": 1,
       "clicks28d": 0,
       "avgCtr": 0,
@@ -151,15 +151,15 @@
         "contentProfile": "head-to-head",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 115,
+          "impressions28d": 114,
           "clicks28d": 0,
           "ctr28d": 0,
-          "position28d": 7.8,
+          "position28d": 7.5,
           "views28d": 2
         },
         "topQueries": [],
         "scope": "TITLE_AND_META_ONLY",
-        "score": 4.83
+        "score": 4.79
       },
       {
         "slug": "tozo-s8-aura",
@@ -167,15 +167,15 @@
         "contentProfile": "editorial",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 116,
+          "impressions28d": 124,
           "clicks28d": 2,
-          "ctr28d": 0.0172,
-          "position28d": 9.1,
-          "views28d": 8
+          "ctr28d": 0.0161,
+          "position28d": 9.2,
+          "views28d": 9
         },
         "topQueries": [],
         "scope": "TITLE_AND_META_ONLY",
-        "score": 0.88
+        "score": 1.22
       }
     ],
     "strikingDistance": [
@@ -185,15 +185,15 @@
         "contentProfile": "head-to-head",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 115,
+          "impressions28d": 114,
           "clicks28d": 0,
           "ctr28d": 0,
-          "position28d": 7.8,
+          "position28d": 7.5,
           "views28d": 2
         },
         "topQueries": [],
         "scope": "INTENT_AND_SECTION_PATCH",
-        "score": 4.83
+        "score": 4.79
       },
       {
         "slug": "tozo-s8-aura",
@@ -201,15 +201,15 @@
         "contentProfile": "editorial",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 116,
+          "impressions28d": 124,
           "clicks28d": 2,
-          "ctr28d": 0.0172,
-          "position28d": 9.1,
-          "views28d": 8
+          "ctr28d": 0.0161,
+          "position28d": 9.2,
+          "views28d": 9
         },
         "topQueries": [],
         "scope": "INTENT_AND_SECTION_PATCH",
-        "score": 0.88
+        "score": 1.22
       }
     ],
     "notIndexed": [],
@@ -217,21 +217,21 @@
       {
         "slug": "2026-summer-ac-buying-checklist",
         "views28d": 0,
-        "ageDays": 182,
+        "ageDays": 183,
         "cohort": "v2_phase2",
         "contentProfile": "checklist"
       },
       {
         "slug": "2026-robot-vacuums-scenario-guide",
         "views28d": 0,
-        "ageDays": 179,
+        "ageDays": 180,
         "cohort": "v2_phase2",
         "contentProfile": "scenario-guide"
       },
       {
         "slug": "2026-webcams-remote-work-head-to-head",
         "views28d": 0,
-        "ageDays": 114,
+        "ageDays": 115,
         "cohort": "v2_phase2",
         "contentProfile": "head-to-head"
       }
@@ -250,13 +250,13 @@
   "improvementCandidates": [
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261228-001",
-      "createdAt": "2026-12-28T01:59:00.614Z",
+      "id": "aipick-20261229-001",
+      "createdAt": "2026-12-29T04:10:14.766Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-28T01:59:00.614Z",
-        "snapshotSha256": "2ed58c6f8ca850909abdb63d95c42a0093fc51a82e4738528455cb5331e68c98",
+        "generatedAt": "2026-12-29T04:10:14.766Z",
+        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -270,7 +270,7 @@
         "queries": [],
         "metrics": {
           "posts": 2,
-          "maxImpressions28d": 116,
+          "maxImpressions28d": 124,
           "minCtr28d": 0
         }
       },
@@ -287,13 +287,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261228-002",
-      "createdAt": "2026-12-28T01:59:00.614Z",
+      "id": "aipick-20261229-002",
+      "createdAt": "2026-12-29T04:10:14.766Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-28T01:59:00.614Z",
-        "snapshotSha256": "2ed58c6f8ca850909abdb63d95c42a0093fc51a82e4738528455cb5331e68c98",
+        "generatedAt": "2026-12-29T04:10:14.766Z",
+        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -307,8 +307,8 @@
         "queries": [],
         "metrics": {
           "posts": 2,
-          "maxImpressions28d": 116,
-          "avgPosition28d": 8.5
+          "maxImpressions28d": 124,
+          "avgPosition28d": 8.4
         }
       },
       "targetModule": "aipick:scripts/automation/writer-system-prompt.mjs",
@@ -324,13 +324,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261228-003",
-      "createdAt": "2026-12-28T01:59:00.614Z",
+      "id": "aipick-20261229-003",
+      "createdAt": "2026-12-29T04:10:14.766Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-28T01:59:00.614Z",
-        "snapshotSha256": "2ed58c6f8ca850909abdb63d95c42a0093fc51a82e4738528455cb5331e68c98",
+        "generatedAt": "2026-12-29T04:10:14.766Z",
+        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -345,7 +345,7 @@
         "queries": [],
         "metrics": {
           "posts": 3,
-          "maxAgeDays": 182
+          "maxAgeDays": 183
         }
       },
       "targetModule": "aipick:scripts/adsense-quality-score.mjs",
@@ -361,13 +361,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261228-004",
-      "createdAt": "2026-12-28T01:59:00.614Z",
+      "id": "aipick-20261229-004",
+      "createdAt": "2026-12-29T04:10:14.766Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-28T01:59:00.614Z",
-        "snapshotSha256": "2ed58c6f8ca850909abdb63d95c42a0093fc51a82e4738528455cb5331e68c98",
+        "generatedAt": "2026-12-29T04:10:14.766Z",
+        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
         "window": "28d",
         "cohort": "v2_phase2"
       },
