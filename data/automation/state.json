@@ -1417,13 +1417,13 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-29T16:00:52.186Z",
+    "at": "2026-12-29T22:10:54.435Z",
     "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-30)",
-        "severity": "warning"
+        "message": "Publish ready but no post went live (370min past slot, KST 2026-12-30)",
+        "severity": "error"
       },
       {
         "code": "draft-topic-diversity-blocked",
@@ -1442,7 +1442,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 3728min",
+        "message": "Cursor replenish pending 4098min",
         "severity": "warning"
       }
     ],
@@ -1451,7 +1451,7 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-29T16:00:55.026Z",
+    "at": "2026-12-29T22:10:57.679Z",
     "reason": "topic-diversity",
     "triedSlugs": [],
     "deferredSkipped": 0,
