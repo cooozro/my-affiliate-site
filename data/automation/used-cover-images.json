@@ -3672,6 +3672,40 @@
       "contentHash": "eca6c63e6915887630b46737c092ba24be1f233491467ca4056a06e34a5077d9",
       "provider": "pexels",
       "registeredAt": "2026-12-27T01:55:27.303Z"
+    },
+    {
+      "slug": "2026-soundcore-liberty-4-nc-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-28T23:43:35.234Z"
+    },
+    {
+      "slug": "2026-soundcore-liberty-4-nc-deep-dive",
+      "url": "https://images.pexels.com/photos/8858287/pexels-photo-8858287.jpeg",
+      "assetKey": "pexels:8858287",
+      "hash": "7fc2dcea199479a2da9eb7888963f8d006146a567f507188c7a1f5e21cf4f66a",
+      "contentHash": "7fc2dcea199479a2da9eb7888963f8d006146a567f507188c7a1f5e21cf4f66a",
+      "provider": "pexels",
+      "registeredAt": "2026-12-28T23:43:35.234Z"
+    },
+    {
+      "slug": "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
+      "assetKey": null,
+      "hash": null,
+      "contentHash": null,
+      "provider": null,
+      "registeredAt": "2026-12-29T00:42:48.000Z"
+    },
+    {
+      "slug": "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
+      "url": "https://images.pexels.com/photos/37698747/pexels-photo-37698747.jpeg",
+      "assetKey": "pexels:37698747",
+      "hash": "6a9b7f31c9051058e1d867e358e170812017850b11aa0c4849f67c371886b5be",
+      "contentHash": "6a9b7f31c9051058e1d867e358e170812017850b11aa0c4849f67c371886b5be",
+      "provider": "pexels",
+      "registeredAt": "2026-12-29T00:42:48.000Z"
     }
   ]
 }
