@@ -1417,22 +1417,32 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-28T19:23:59.773Z",
-    "issueCount": 3,
+    "at": "2026-12-29T00:45:16.150Z",
+    "issueCount": 5,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (186min past slot, KST 2026-12-29)",
+        "message": "Publish ready but no post went live (212min past slot, KST 2026-12-29)",
+        "severity": "error"
+      },
+      {
+        "code": "draft-topic-diversity-blocked",
+        "message": "4 draft(s) blocked by topic diversity (not content defects)",
+        "severity": "error"
+      },
+      {
+        "code": "all-drafts-topic-diversity-blocked",
+        "message": "Every buffer draft is blocked by topic diversity — queue product-topic replenish",
         "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 5/6",
+        "message": "Draft buffer 4/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 2491min",
+        "message": "Cursor replenish pending 2812min",
         "severity": "warning"
       }
     ],
@@ -1441,21 +1451,15 @@
     ]
   },
   "lastPublishSkipReason": {
-    "at": "2026-12-28T16:17:52.019Z",
-    "reason": "no-publish-eligible-drafts",
-    "triedSlugs": [
-      "2026-meta-solo-apartment-essentials-scenario-guide-20261225",
-      "2026-under-300-cross-category-winter-scenario-guide",
-      "2026-meta-under-300-cross-category-scenario-guide",
-      "2026-meta-solo-apartment-essentials-checklist-20261226",
-      "2026-meta-solo-apartment-essentials-data-checklist-20261227"
-    ],
+    "at": "2026-12-29T00:45:19.458Z",
+    "reason": "topic-diversity",
+    "triedSlugs": [],
     "deferredSkipped": 0,
-    "integritySkipped": 5,
+    "integritySkipped": 0,
     "geminiSkipped": 0,
-    "diversitySkipped": 0,
+    "diversitySkipped": 4,
     "quotaSkipped": 0,
-    "publishableCount": 5,
+    "publishableCount": 4,
     "publishEligibleCount": 0
   }
 }
