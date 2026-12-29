@@ -1,0 +1,38 @@
+{
+  "slug": "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
+  "hash": "3857b3d97a283755f7492cff6d565b59f6797c84820a69c19ec50303c576e249",
+  "promptVersion": "2026-12-20.1",
+  "verdict": "pass",
+  "summary": "The article provides an original, well-structured, and comprehensive deep-dive into the Xiaomi 1S Mijia monitor light bar with concrete pricing, comparisons, electricity consumption math, and clear affiliate disclosures in both English and Korean.",
+  "checks": {
+    "adsenseRisk": {
+      "ok": true,
+      "score": 100,
+      "note": "No prohibited content, deceptive tactics, or low-quality keyword stuffing. Fully policy-safe."
+    },
+    "originality": {
+      "ok": true,
+      "score": 95,
+      "note": "Includes concrete specs (Ra95, 300 lm, ₩39,900 vs $74.39), detailed comparison tables, and practical electricity usage formulas."
+    },
+    "affiliateDisclosure": {
+      "ok": true,
+      "score": 100,
+      "note": "Clear affiliate disclosure is present near the top in both English and Korean editions."
+    },
+    "claimAccuracy": {
+      "ok": true,
+      "score": 100,
+      "note": "Claims are carefully framed as sourced from dated public listings/specs and clearly distinguish between stated facts and missing product page details."
+    },
+    "localeParity": {
+      "ok": true,
+      "score": 100,
+      "note": "Both English and Korean editions maintain complete parity, covering the same structure, tables, and details without draft markers."
+    }
+  },
+  "issues": [],
+  "model": "gemini-3.5-flash-lite",
+  "keyRole": "primary",
+  "reviewedAt": "2026-12-29T00:45:52.015Z"
+}

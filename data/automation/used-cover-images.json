@@ -3691,21 +3691,21 @@
       "registeredAt": "2026-12-28T23:43:35.234Z"
     },
     {
-      "slug": "2026-samsung-bluesky-3100-air-purifier-deep-dive",
+      "slug": "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
       "assetKey": null,
       "hash": null,
       "contentHash": null,
       "provider": null,
-      "registeredAt": "2026-12-28T23:43:35.234Z"
+      "registeredAt": "2026-12-29T00:42:48.000Z"
     },
     {
-      "slug": "2026-samsung-bluesky-3100-air-purifier-deep-dive",
-      "url": "https://images.pexels.com/photos/2123430/pexels-photo-2123430.jpeg",
-      "assetKey": "pexels:2123430",
-      "hash": "e3149d689b4ab4e4916eee9c6860f5b09e85cbd8c0a9242810b6110a9ea8532d",
-      "contentHash": "e3149d689b4ab4e4916eee9c6860f5b09e85cbd8c0a9242810b6110a9ea8532d",
+      "slug": "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
+      "url": "https://images.pexels.com/photos/37698747/pexels-photo-37698747.jpeg",
+      "assetKey": "pexels:37698747",
+      "hash": "6a9b7f31c9051058e1d867e358e170812017850b11aa0c4849f67c371886b5be",
+      "contentHash": "6a9b7f31c9051058e1d867e358e170812017850b11aa0c4849f67c371886b5be",
       "provider": "pexels",
-      "registeredAt": "2026-12-28T23:43:35.234Z"
+      "registeredAt": "2026-12-29T00:42:48.000Z"
     }
   ]
 }
