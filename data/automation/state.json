@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-30T00:36:45.730Z",
-  "nextPublishAt": "2026-12-30T02:19:53.303Z",
-  "scheduledGapHours": 1.72,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-30T02:44:24.286Z",
+  "nextPublishAt": "2026-12-30T03:52:55.920Z",
+  "scheduledGapHours": 1.14,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-30",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-30",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-window-wall-ac-checklist",
-      "topic": {
-        "id": "window-ac",
-        "cluster": "air-conditioning"
-      },
-      "at": "2026-08-28T06:53:41.458Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-window-wall-ac-checklist",
-        "https://www.aipick.shop/ko/blog/2026-window-wall-ac-checklist"
-      ]
-    },
     {
       "action": "publish",
       "slug": "2026-budget-laptops-students-cpu-ram-display-battery",
@@ -693,16 +680,25 @@
         "https://www.aipick.shop/en/blog/2026-soundcore-liberty-4-nc-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-soundcore-liberty-4-nc-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-under-300-cross-category-winter-scenario-guide",
+      "topic": {
+        "id": "meta-under-300-cross-category-scenario",
+        "category": "cross-cutting",
+        "cluster": "price-tier-300"
+      },
+      "at": "2026-12-30T02:44:24.286Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-under-300-cross-category-winter-scenario-guide",
+        "https://www.aipick.shop/ko/blog/2026-under-300-cross-category-winter-scenario-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "electric-blankets",
-      "cluster": "home-appliances",
-      "at": "2026-12-23T02:35:23.632Z"
-    },
     {
       "id": "meta-solo-apartment-essentials-head-to-head",
       "category": "cross-cutting",
@@ -863,6 +859,12 @@
       "id": "wireless-earbuds",
       "cluster": "audio",
       "at": "2026-12-30T00:36:45.738Z"
+    },
+    {
+      "id": "meta-under-300-cross-category-scenario",
+      "category": "cross-cutting",
+      "cluster": "price-tier-300",
+      "at": "2026-12-30T02:44:24.299Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-28",
@@ -1417,27 +1419,22 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-30T00:36:31.759Z",
-    "issueCount": 4,
+    "at": "2026-12-30T02:44:20.707Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (515min past slot, KST 2026-12-30)",
+        "message": "Publish ready but no post went live (24min past slot, KST 2026-12-30)",
         "severity": "error"
       },
       {
-        "code": "draft-integrity-issues",
-        "message": "6 draft(s) have publish gate issues",
-        "severity": "warning"
-      },
-      {
-        "code": "all-drafts-blocked-at-slot",
-        "message": "Every queued draft failed publish gates — repair drafts or replenish",
-        "severity": "error"
+        "code": "low-draft-buffer",
+        "message": "Draft buffer 5/6",
+        "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 4243min",
+        "message": "Cursor replenish pending 4371min",
         "severity": "warning"
       }
     ],

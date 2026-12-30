@@ -3,7 +3,7 @@ title: '겨울 원룸 지출표: 모니터·공기·선풍기·보조배터리·
 description: >-
   30만 원대 교차 시나리오 가이드—MSRP 기준 다섯 레인, 밀폐 겨울 생활 네 가지 스크립트, 추천·비추 대상을 사례 중심으로
   정리(2026년 12월 26일 검증).
-date: '2026-12-26'
+date: '2026-12-30'
 tags:
   - 30만원대 가전
   - 교차 비교
@@ -16,25 +16,23 @@ topicId: meta-under-300-cross-category-scenario
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: case-study
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-26T00:35:00.000Z'
 imageSearchKeywords:
   - budget home tech desk winter
   - monitor fan purifier travel gadgets
-updatedAt: '2026-12-26T00:32:52.248Z'
+updatedAt: '2026-12-30T02:44:22.817Z'
 coverImage: >-
   /images/posts/2026-under-300-cross-category-winter-scenario-guide/budget-home-tech-desk-winter-monitor-fan-purifier-travel-cover.jpg
-coverImageAlt: >-
-  겨울 재택 책상과 모니터·선풍기·여행용 가젯이 있는 30만 원대 교차 시나리오 가이드 연출 이미지
-coverImageAltKo: >-
-  겨울 재택 책상과 모니터·선풍기·여행용 가젯이 있는 30만 원대 교차 시나리오 가이드 연출 이미지
+coverImageAlt: 겨울 재택 책상과 모니터·선풍기·여행용 가젯이 있는 30만 원대 교차 시나리오 가이드 연출 이미지
+coverImageAltKo: 겨울 재택 책상과 모니터·선풍기·여행용 가젯이 있는 30만 원대 교차 시나리오 가이드 연출 이미지
 coverImageCredit: Photo by AEN Studio / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 31213677
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/31213677/pexels-photo-31213677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-30T02:44:22.817Z'
 ---
 > **제휴 고지:** 편집 검토 후 추가되는 파트너 링크를 통해 구매가 이루어지면 AI Pick & Report가 소액 수수료를 받을 수 있습니다. 상품은 수수료가 아니라 아래 레인 지표를 기준으로 고릅니다. 제조사 스펙과 공개 정가는 2026년 12월 26일에 대조했습니다.
 

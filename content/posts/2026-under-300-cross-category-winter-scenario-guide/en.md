@@ -5,7 +5,7 @@ title: >-
 description: >-
   Case-study scenario guide—five unrelated lanes at a $300 MSRP ceiling with
   dated anchors, winter sealed-flat scripts, and who should buy or skip.
-date: '2026-12-26'
+date: '2026-12-30'
 tags:
   - under 300 home tech
   - cross category
@@ -18,26 +18,25 @@ topicId: meta-under-300-cross-category-scenario
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: case-study
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
-createdAt: '2026-12-26T00:35:00.000Z'
 imageSearchKeywords:
   - budget home tech desk winter
   - monitor fan purifier travel gadgets
-updatedAt: '2026-12-26T00:31:51.469Z'
+updatedAt: '2026-12-30T02:44:22.817Z'
 coverImage: >-
   /images/posts/2026-under-300-cross-category-winter-scenario-guide/budget-home-tech-desk-winter-monitor-fan-purifier-travel-cover.jpg
 coverImageAlt: >-
-  Winter desk with monitor, fan, and travel gadgets for an under-$300 cross-category
-  home tech scenario guide
-coverImageAltKo: >-
-  겨울 재택 책상과 모니터·선풍기·여행용 가젯이 있는 30만 원대 교차 시나리오 가이드 연출 이미지
+  Winter desk with monitor, fan, and travel gadgets for an under-$300
+  cross-category home tech scenario guide
+coverImageAltKo: 겨울 재택 책상과 모니터·선풍기·여행용 가젯이 있는 30만 원대 교차 시나리오 가이드 연출 이미지
 coverImageCredit: Photo by AEN Studio / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 31213677
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/31213677/pexels-photo-31213677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-30T02:44:22.817Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you purchase through partner links that are added after editorial review. Listings are not chosen for commission rates; they follow the cross-lane metrics below. Manufacturer specs and public list prices were cross-checked on December 26, 2026.
 
