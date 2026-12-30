@@ -1,9 +1,9 @@
 ---
 title: '1인 원룸 가전 미신 깨기: 선풍기·공기·요리·이어폰·청소 크로스 카테고리 체크리스트'
 description: >-
-  1인 임대 8가지 점검—냉방 미신, CADR 맞춤, 재택·통근 오디오, 조리대 요리, 로봇 도크 남발 방지. {{today_ko}}
+  1인 임대 8가지 점검—냉방 미신, CADR 맞춤, 재택·통근 오디오, 조리대 요리, 로봇 도크 남발 방지. 2026년 12월 31일
   스펙·가격 대조.
-date: '2026-12-26'
+date: '2026-12-31'
 tags:
   - 체크리스트
   - 1인 가구
@@ -16,28 +16,24 @@ topicId: meta-solo-apartment-essentials-checklist-benchmark
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: myth-bust
-draft: true
+draft: false
 noindex: true
 liveData: true
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment appliances
   - solo apartment winter heating
-createdAt: '2026-12-26T09:20:00.000Z'
-updatedAt: '2026-12-26T09:16:44.595Z'
+updatedAt: '2026-12-30T22:59:50.255Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-checklist-20261226/small-apartment-living-room-essentials-studio-apartment-cover.jpg
-coverImageAlt: >-
-  소형 원룸 거실 소파와 선반 연출 이미지 — 1인 가구 크로스 카테고리 체크리스트 대표
-  사진
-coverImageAltKo: >-
-  소형 원룸 거실 소파와 선반 연출 이미지 — 1인 가구 크로스 카테고리 체크리스트 대표
-  사진
+coverImageAlt: 소형 원룸 거실 소파와 선반 연출 이미지 — 1인 가구 크로스 카테고리 체크리스트 대표 사진
+coverImageAltKo: 소형 원룸 거실 소파와 선반 연출 이미지 — 1인 가구 크로스 카테고리 체크리스트 대표 사진
 coverImageCredit: Photo by Mateusz Pielech / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 29252568
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/29252568/pexels-photo-29252568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-30T22:59:50.255Z'
 ---
 > **제휴 고지:** AI Pick은 제휴 프로그램을 통해 발생하는 구매에 대해 수수료를 받을 수 있습니다. 비교 기준은 제조사 공개 스펙, 쇼핑몰 표시 가격, 공개 리뷰이며 수수료율이 아닙니다. 제휴 상품 링크와 이미지는 검증된 뒤 별도로 삽입됩니다.
 

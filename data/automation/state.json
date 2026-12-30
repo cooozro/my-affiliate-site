@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-30T17:35:53.522Z",
-  "nextPublishAt": "2026-12-30T20:01:16.895Z",
-  "scheduledGapHours": 2.42,
-  "publishCountToday": 1,
+  "lastPublishAt": "2026-12-30T22:59:51.597Z",
+  "nextPublishAt": "2026-12-31T01:03:20.469Z",
+  "scheduledGapHours": 2.06,
+  "publishCountToday": 2,
   "publishDateKst": "2026-12-31",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-31",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
-      "topic": {
-        "id": "noise-cancelling-headphones",
-        "cluster": "audio"
-      },
-      "at": "2026-09-01T02:36:55.338Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
-        "https://www.aipick.shop/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer"
-      ]
-    },
     {
       "action": "publish",
       "slug": "2026-coffee-machine-types-buying-guide",
@@ -695,17 +682,25 @@
         "https://www.aipick.shop/en/blog/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
         "https://www.aipick.shop/ko/blog/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-meta-solo-apartment-essentials-checklist-20261226",
+      "topic": {
+        "id": "meta-solo-apartment-essentials-checklist-benchmark",
+        "category": "cross-cutting",
+        "cluster": "household-type"
+      },
+      "at": "2026-12-30T22:59:51.597Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-meta-solo-apartment-essentials-checklist-20261226",
+        "https://www.aipick.shop/ko/blog/2026-meta-solo-apartment-essentials-checklist-20261226"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "meta-solo-apartment-essentials-head-to-head-guide",
-      "category": "cross-cutting",
-      "cluster": "household-solo",
-      "at": "2026-12-24T00:56:16.955Z"
-    },
     {
       "id": "meta-under-300-cross-category",
       "category": "cross-cutting",
@@ -866,6 +861,12 @@
       "id": "monitor-light-bars",
       "cluster": "home-office",
       "at": "2026-12-30T17:35:53.531Z"
+    },
+    {
+      "id": "meta-solo-apartment-essentials-checklist-benchmark",
+      "category": "cross-cutting",
+      "cluster": "household-type",
+      "at": "2026-12-30T22:59:51.609Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-28",
@@ -1420,27 +1421,22 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-30T17:35:50.576Z",
-    "issueCount": 4,
+    "at": "2026-12-30T22:59:49.125Z",
+    "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-31)",
-        "severity": "warning"
-      },
-      {
-        "code": "draft-topic-diversity-blocked",
-        "message": "2 draft(s) blocked by topic diversity (not content defects)",
+        "message": "Publish ready but no post went live (178min past slot, KST 2026-12-31)",
         "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 3/6",
+        "message": "Draft buffer 2/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 5263min",
+        "message": "Cursor replenish pending 5587min",
         "severity": "warning"
       }
     ],

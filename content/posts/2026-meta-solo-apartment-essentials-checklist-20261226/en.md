@@ -4,9 +4,9 @@ title: >-
   Air, Meals, Audio, and Floors
 description: >-
   Eight checks for one-person rentals—cooling myths, CADR fit, desk audio,
-  counter cooking, and robot docks without appliance sprawl. Verified
-  {{today_locale}}.
-date: '2026-12-26'
+  counter cooking, and robot docks without appliance sprawl. Verified December
+  31, 2026.
+date: '2026-12-31'
 tags:
   - checklist
   - solo apartment
@@ -19,28 +19,26 @@ topicId: meta-solo-apartment-essentials-checklist-benchmark
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: myth-bust
-draft: true
+draft: false
 noindex: true
 liveData: true
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment appliances
   - solo apartment winter heating
-createdAt: '2026-12-26T09:20:00.000Z'
-updatedAt: '2026-12-26T09:16:44.543Z'
+updatedAt: '2026-12-30T22:59:50.255Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-checklist-20261226/small-apartment-living-room-essentials-studio-apartment-cover.jpg
 coverImageAlt: >-
   Compact studio living room with sofa and shelves — staged cross-category solo
   apartment essentials checklist cover
-coverImageAltKo: >-
-  소형 원룸 거실 소파와 선반 연출 이미지 — 1인 가구 크로스 카테고리 체크리스트 대표
-  사진
+coverImageAltKo: 소형 원룸 거실 소파와 선반 연출 이미지 — 1인 가구 크로스 카테고리 체크리스트 대표 사진
 coverImageCredit: Photo by Mateusz Pielech / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 29252568
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/29252568/pexels-photo-29252568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-30T22:59:50.255Z'
 ---
 > **Affiliate disclosure:** AI Pick earns from qualifying purchases through partner programs. Comparisons use published specs, listed retail prices, and open owner reports—never commission rates. Partner product links and images are added separately when listings are verified.
 
