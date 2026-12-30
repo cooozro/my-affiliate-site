@@ -1,8 +1,8 @@
 {
   "schema": "aipick.performance-learning/1",
-  "generatedAt": "2026-12-29T04:10:14.766Z",
-  "snapshotGeneratedAt": "2026-12-29T04:10:14.766Z",
-  "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
+  "generatedAt": "2026-12-30T02:31:50.974Z",
+  "snapshotGeneratedAt": "2026-12-30T02:31:50.974Z",
+  "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
   "mode": "ACTIVE",
   "cohorts": {
     "v1_legacy": {
@@ -17,53 +17,53 @@
     "v2_phase2": {
       "posts": 89,
       "indexable": 89,
-      "views28d": 148,
-      "impressions28d": 575,
+      "views28d": 151,
+      "impressions28d": 578,
       "clicks28d": 2,
       "avgCtr": 0.0035,
-      "avgPosition": 15.3,
+      "avgPosition": 14.9,
       "byBatch": {
         "batch-01": {
           "posts": 11,
           "indexable": 11,
           "views28d": 15,
-          "impressions28d": 1,
+          "impressions28d": 4,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 1
+          "avgPosition": 4.5
         },
         "batch-02": {
           "posts": 10,
           "indexable": 10,
           "views28d": 13,
-          "impressions28d": 19,
+          "impressions28d": 21,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 20.9
+          "avgPosition": 19.3
         },
         "batch-03": {
           "posts": 12,
           "indexable": 12,
-          "views28d": 20,
-          "impressions28d": 27,
+          "views28d": 21,
+          "impressions28d": 25,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.9
+          "avgPosition": 7
         },
         "batch-04": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 22,
-          "impressions28d": 30,
+          "views28d": 25,
+          "impressions28d": 33,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 7.1
+          "avgPosition": 7
         },
         "batch-05": {
           "posts": 12,
           "indexable": 12,
           "views28d": 21,
-          "impressions28d": 20,
+          "impressions28d": 19,
           "clicks28d": 0,
           "avgCtr": 0,
           "avgPosition": 8
@@ -71,7 +71,7 @@
         "batch-06": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 20,
+          "views28d": 19,
           "impressions28d": 164,
           "clicks28d": 0,
           "avgCtr": 0,
@@ -81,10 +81,10 @@
           "posts": 11,
           "indexable": 11,
           "views28d": 13,
-          "impressions28d": 49,
+          "impressions28d": 47,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.2
+          "avgPosition": 6.4
         },
         "batch-08": {
           "posts": 11,
@@ -93,14 +93,14 @@
           "impressions28d": 265,
           "clicks28d": 2,
           "avgCtr": 0.0075,
-          "avgPosition": 8.6
+          "avgPosition": 7.9
         }
       }
     },
     "v2_new": {
-      "posts": 11,
-      "indexable": 9,
-      "views28d": 3,
+      "posts": 13,
+      "indexable": 10,
+      "views28d": 8,
       "impressions28d": 0,
       "clicks28d": 0,
       "avgCtr": null,
@@ -109,7 +109,7 @@
     "noindex_hold": {
       "posts": 21,
       "indexable": 0,
-      "views28d": 10,
+      "views28d": 9,
       "impressions28d": 1,
       "clicks28d": 0,
       "avgCtr": 0,
@@ -151,15 +151,15 @@
         "contentProfile": "head-to-head",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 114,
+          "impressions28d": 111,
           "clicks28d": 0,
           "ctr28d": 0,
-          "position28d": 7.5,
+          "position28d": 6.9,
           "views28d": 2
         },
         "topQueries": [],
         "scope": "TITLE_AND_META_ONLY",
-        "score": 4.79
+        "score": 4.66
       },
       {
         "slug": "tozo-s8-aura",
@@ -167,15 +167,15 @@
         "contentProfile": "editorial",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 124,
+          "impressions28d": 127,
           "clicks28d": 2,
-          "ctr28d": 0.0161,
-          "position28d": 9.2,
-          "views28d": 9
+          "ctr28d": 0.0157,
+          "position28d": 8.2,
+          "views28d": 8
         },
         "topQueries": [],
         "scope": "TITLE_AND_META_ONLY",
-        "score": 1.22
+        "score": 1.35
       }
     ],
     "strikingDistance": [
@@ -185,15 +185,15 @@
         "contentProfile": "head-to-head",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 114,
+          "impressions28d": 111,
           "clicks28d": 0,
           "ctr28d": 0,
-          "position28d": 7.5,
+          "position28d": 6.9,
           "views28d": 2
         },
         "topQueries": [],
         "scope": "INTENT_AND_SECTION_PATCH",
-        "score": 4.79
+        "score": 4.66
       },
       {
         "slug": "tozo-s8-aura",
@@ -201,15 +201,15 @@
         "contentProfile": "editorial",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 124,
+          "impressions28d": 127,
           "clicks28d": 2,
-          "ctr28d": 0.0161,
-          "position28d": 9.2,
-          "views28d": 9
+          "ctr28d": 0.0157,
+          "position28d": 8.2,
+          "views28d": 8
         },
         "topQueries": [],
         "scope": "INTENT_AND_SECTION_PATCH",
-        "score": 1.22
+        "score": 1.35
       }
     ],
     "notIndexed": [],
@@ -217,21 +217,21 @@
       {
         "slug": "2026-summer-ac-buying-checklist",
         "views28d": 0,
-        "ageDays": 183,
+        "ageDays": 184,
         "cohort": "v2_phase2",
         "contentProfile": "checklist"
       },
       {
         "slug": "2026-robot-vacuums-scenario-guide",
         "views28d": 0,
-        "ageDays": 180,
+        "ageDays": 181,
         "cohort": "v2_phase2",
         "contentProfile": "scenario-guide"
       },
       {
         "slug": "2026-webcams-remote-work-head-to-head",
         "views28d": 0,
-        "ageDays": 115,
+        "ageDays": 116,
         "cohort": "v2_phase2",
         "contentProfile": "head-to-head"
       }
@@ -241,22 +241,22 @@
     "sampleSummary": {
       "minImpressions28d": 100,
       "minAgeDaysZeroViewReview": 14,
-      "evaluatedPosts": 107,
+      "evaluatedPosts": 108,
       "sufficientImpressionsPosts": 2,
-      "insufficientSamplePosts": 105,
+      "insufficientSamplePosts": 106,
       "status": "SUFFICIENT"
     }
   },
   "improvementCandidates": [
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261229-001",
-      "createdAt": "2026-12-29T04:10:14.766Z",
+      "id": "aipick-20261230-001",
+      "createdAt": "2026-12-30T02:31:50.974Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-29T04:10:14.766Z",
-        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
+        "generatedAt": "2026-12-30T02:31:50.974Z",
+        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -270,7 +270,7 @@
         "queries": [],
         "metrics": {
           "posts": 2,
-          "maxImpressions28d": 124,
+          "maxImpressions28d": 127,
           "minCtr28d": 0
         }
       },
@@ -287,13 +287,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261229-002",
-      "createdAt": "2026-12-29T04:10:14.766Z",
+      "id": "aipick-20261230-002",
+      "createdAt": "2026-12-30T02:31:50.974Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-29T04:10:14.766Z",
-        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
+        "generatedAt": "2026-12-30T02:31:50.974Z",
+        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -307,8 +307,8 @@
         "queries": [],
         "metrics": {
           "posts": 2,
-          "maxImpressions28d": 124,
-          "avgPosition28d": 8.4
+          "maxImpressions28d": 127,
+          "avgPosition28d": 7.6
         }
       },
       "targetModule": "aipick:scripts/automation/writer-system-prompt.mjs",
@@ -324,13 +324,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261229-003",
-      "createdAt": "2026-12-29T04:10:14.766Z",
+      "id": "aipick-20261230-003",
+      "createdAt": "2026-12-30T02:31:50.974Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-29T04:10:14.766Z",
-        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
+        "generatedAt": "2026-12-30T02:31:50.974Z",
+        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -345,7 +345,7 @@
         "queries": [],
         "metrics": {
           "posts": 3,
-          "maxAgeDays": 183
+          "maxAgeDays": 184
         }
       },
       "targetModule": "aipick:scripts/adsense-quality-score.mjs",
@@ -361,13 +361,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261229-004",
-      "createdAt": "2026-12-29T04:10:14.766Z",
+      "id": "aipick-20261230-004",
+      "createdAt": "2026-12-30T02:31:50.974Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-29T04:10:14.766Z",
-        "snapshotSha256": "6acb1556383f1ccd794f3a7d171ae8d603189d566d2d8ad7ec44996943297fb7",
+        "generatedAt": "2026-12-30T02:31:50.974Z",
+        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
         "window": "28d",
         "cohort": "v2_phase2"
       },

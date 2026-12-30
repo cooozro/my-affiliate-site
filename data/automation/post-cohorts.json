@@ -1,21 +1,21 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-29T04:10:14.766Z",
+  "generatedAt": "2026-12-30T02:31:50.974Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "a3cc4b03"
+    "gitHead": "c42ae26d"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
     "v2NewSince": "2026-12-24T12:00:00Z"
   },
   "summary": {
-    "total": 130,
+    "total": 132,
     "v1_legacy": 9,
     "v2_phase2": 89,
-    "v2_new": 11,
+    "v2_new": 13,
     "noindex_hold": 21,
-    "indexable": 107
+    "indexable": 108
   },
   "posts": {
     "2026-action-cameras-buying-guide": {
@@ -1292,6 +1292,20 @@
       "draft": false,
       "firstPublishedAt": "2026-07-11T08:43:16.000Z"
     },
+    "2026-soundcore-liberty-4-nc-deep-dive": {
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "wireless-earbuds",
+      "topicCluster": "audio",
+      "indexable": true,
+      "noindex": false,
+      "draft": false,
+      "firstPublishedAt": "2026-12-30T00:36:43.319Z"
+    },
     "2026-space-heaters-ceramic-oil-ptc-buying-guide": {
       "cohort": "v2_phase2",
       "phase2Bucket": "B",
@@ -1641,6 +1655,20 @@
       "noindex": false,
       "draft": false,
       "firstPublishedAt": "2026-07-13T08:28:50.000Z"
+    },
+    "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive": {
+      "cohort": "v2_new",
+      "phase2Bucket": null,
+      "batch": null,
+      "rewrittenAt": null,
+      "rewriteCommit": null,
+      "contentProfile": "model-deep-dive",
+      "topicId": "monitor-light-bars",
+      "topicCluster": "home-office",
+      "indexable": false,
+      "noindex": false,
+      "draft": true,
+      "firstPublishedAt": "2026-12-29T00:00:00.000Z"
     },
     "adsense-seo-checklist": {
       "cohort": "noindex_hold",
