@@ -3,14 +3,14 @@ title: 'Xiaomi 1S Mijia Monitor Light Bar Deep-Dive: Ra95, 300 lm at ₩39,900'
 description: >-
   Xiaomi 1S Mijia monitor light bar (MJGJD02YL): ₩39,900 Coupang price, Ra95,
   300 lm, 2700–6500K, 32 mm mount fit, AliExpress $74.39 listing and step-ups.
-date: '2026-12-29'
+date: '2026-12-31'
 tags:
   - Xiaomi 1S Mijia
   - monitor light bar
   - screen bar
   - desk lighting
   - home office
-draft: true
+draft: false
 noindex: false
 contentProfile: model-deep-dive
 writingMode: stable
@@ -26,8 +26,7 @@ imageSearchKeywords:
   - desk setup monitor lamp night
   - home office monitor lighting
 automationBuffer: true
-createdAt: '2026-12-29T00:30:05.000Z'
-updatedAt: '2026-12-30T00:36:39.116Z'
+updatedAt: '2026-12-30T17:35:51.609Z'
 coverImage: >-
   /images/posts/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive/monitor-light-bar-night-desk-cover.jpg
 coverImageAlt: >-
@@ -39,6 +38,7 @@ coverImageProvider: pexels
 coverImageAssetId: 37698747
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/37698747/pexels-photo-37698747.jpeg?auto=compress&cs=tinysrgb&w=1300
+publishedAt: '2026-12-30T17:35:51.609Z'
 ---
 > **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 30 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 

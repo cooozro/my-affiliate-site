@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-30T09:58:54.458Z",
-  "nextPublishAt": "2026-12-30T11:14:20.716Z",
-  "scheduledGapHours": 1.26,
-  "publishCountToday": 3,
-  "publishDateKst": "2026-12-30",
+  "lastPublishAt": "2026-12-30T17:35:53.522Z",
+  "nextPublishAt": "2026-12-30T20:01:16.895Z",
+  "scheduledGapHours": 2.42,
+  "publishCountToday": 1,
+  "publishDateKst": "2026-12-31",
   "writeCountToday": 0,
-  "writeDateKst": "2026-12-30",
+  "writeDateKst": "2026-12-31",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-budget-smartphones-scenario-guide",
-      "topic": {
-        "id": "budget-smartphones",
-        "cluster": "smartphones"
-      },
-      "at": "2026-08-31T01:59:00.296Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-budget-smartphones-scenario-guide",
-        "https://www.aipick.shop/ko/blog/2026-budget-smartphones-scenario-guide"
-      ]
-    },
     {
       "action": "publish",
       "slug": "2026-budget-noise-cancelling-headphones-anc-codecs-explainer",
@@ -695,16 +682,24 @@
         "https://www.aipick.shop/en/blog/2026-meta-under-300-cross-category-scenario-guide",
         "https://www.aipick.shop/ko/blog/2026-meta-under-300-cross-category-scenario-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
+      "topic": {
+        "id": "monitor-light-bars",
+        "cluster": "home-office"
+      },
+      "at": "2026-12-30T17:35:53.522Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive",
+        "https://www.aipick.shop/ko/blog/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "television",
-      "cluster": "large-appliances",
-      "at": "2026-12-23T22:39:01.563Z"
-    },
     {
       "id": "meta-solo-apartment-essentials-head-to-head-guide",
       "category": "cross-cutting",
@@ -866,6 +861,11 @@
       "category": "cross-cutting",
       "cluster": "price-tier-300",
       "at": "2026-12-30T09:58:54.473Z"
+    },
+    {
+      "id": "monitor-light-bars",
+      "cluster": "home-office",
+      "at": "2026-12-30T17:35:53.531Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-28",
@@ -1420,22 +1420,27 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-30T09:58:50.455Z",
-    "issueCount": 3,
+    "at": "2026-12-30T17:35:50.576Z",
+    "issueCount": 4,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (365min past slot, KST 2026-12-30)",
+        "message": "Publish ready but no post went live (0min past slot, KST 2026-12-31)",
+        "severity": "warning"
+      },
+      {
+        "code": "draft-topic-diversity-blocked",
+        "message": "2 draft(s) blocked by topic diversity (not content defects)",
         "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 4/6",
+        "message": "Draft buffer 3/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 4806min",
+        "message": "Cursor replenish pending 5263min",
         "severity": "warning"
       }
     ],

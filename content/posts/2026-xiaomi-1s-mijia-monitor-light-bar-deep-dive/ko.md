@@ -3,14 +3,14 @@ title: '샤오미 1S 미지아 모니터 조명 딥다이브: Ra95·300lm, 39,90
 description: >-
   샤오미 1S 미지아 모니터 조명(MJGJD02YL)의 Ra95·300lm·2700–6500K 표기, 쿠팡 39,900원과 알리익스프레스
   74.39달러 리스팅, 32mm 거치와 리모컨, 전기요금을 정리했습니다.
-date: '2026-12-29'
+date: '2026-12-31'
 tags:
   - 샤오미 1S 미지아
   - 모니터 조명
   - 모니터 라이트바
   - 데스크 조명
   - 재택근무
-draft: true
+draft: false
 noindex: false
 contentProfile: model-deep-dive
 writingMode: stable
@@ -26,8 +26,7 @@ imageSearchKeywords:
   - 어두운 방 모니터 데스크 램프
   - 재택근무 책상 조명
 automationBuffer: true
-createdAt: '2026-12-29T00:30:05.000Z'
-updatedAt: '2026-12-30T00:36:39.573Z'
+updatedAt: '2026-12-30T17:35:51.609Z'
 coverImage: >-
   /images/posts/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive/monitor-light-bar-night-desk-cover.jpg
 coverImageAlt: 어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
@@ -37,6 +36,7 @@ coverImageProvider: pexels
 coverImageAssetId: 37698747
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/37698747/pexels-photo-37698747.jpeg?auto=compress&cs=tinysrgb&w=1300
+publishedAt: '2026-12-30T17:35:51.609Z'
 ---
 > **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 30일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
