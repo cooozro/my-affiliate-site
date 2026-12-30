@@ -27,22 +27,20 @@ imageSearchKeywords:
   - home office monitor lighting
 automationBuffer: true
 createdAt: '2026-12-29T00:30:05.000Z'
-updatedAt: '2026-12-29T00:30:05.000Z'
+updatedAt: '2026-12-30T00:36:39.116Z'
 coverImage: >-
   /images/posts/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive/monitor-light-bar-night-desk-cover.jpg
 coverImageAlt: >-
   Computer monitor with a clip-on monitor light bar in a dimly lit room (staged
   stock photo, not the Xiaomi 1S Mijia)
-coverImageAltKo: >-
-  어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
+coverImageAltKo: 어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
 coverImageCredit: Photo by Pew Nguyen / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 37698747
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/37698747/pexels-photo-37698747.jpeg?auto=compress&cs=tinysrgb&w=1300
 ---
-
-> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 30 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 **Three-line summary:** The Xiaomi 1S Mijia monitor light bar (MJGJD02YL) was listed at **₩39,900** on Coupang on 20 December 2026 — Ra95, 300 lm, 2700–6500K and a Bluetooth remote on a 448 mm bar that clips to monitors up to 32 mm thick. The same model was live on AliExpress the same day at **$74.39**, so an English-language listing exists, but the domestic price is the one to compare. Check the top thickness of your monitor, a bezel under 10 mm and where the 5V 2A USB-C supply comes from before buying.
 
@@ -163,6 +161,22 @@ The 1S is the value anchor of the December group. The others add something speci
 The step-up arithmetic is quick. Baseus is **₩4,110 more** than the 1S and trades the wireless remote for touch control, a rear mood light and 44.2 cm of length. Elesense is **₩37,000 more** and brings front-and-rear lighting and a 50 cm span for 32-inch or ultrawide monitors. BenQ is **₩191,670 more** — 5.8 times the 1S — and earns it for colour-and-contrast-critical editing, where Ra, Rf and a measured 50 cm lux figure all have to be published, plus presence sensing and auto brightness for a desk used late at night. The NEEWER L10 is the AliExpress value play at $23.55, but 240 mm is short for a 27-inch monitor and some overseas buyers report the remote responds poorly.
 
 If your desk is a single 27–32-inch monitor and you want Ra95 with a remote around ₩40,000, the 1S is the buy. If the room stays dim and a measured lux figure is the priority, the BenQ Halo 2 is the honest step-up.
+
+## Where to buy: Xiaomi 1S Mijia Monitor Light Bar
+
+These listings were returned by the AliExpress affiliate APIs on 30 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. XIAOMI MIJIA Computer Monitor Light Bar 1S,High CRI for Student Eyes Protection Reading Learning,Wireless Remote,No Screen Glare — $69.00
+
+![XIAOMI MIJIA Computer Monitor Light Bar 1S,High CRI for Student Eyes Protection Reading Learning,Wireless Remote,No Screen Glare — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S4071bbe99283433c9ce70a1117a4ba10y.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otCwfsWXccajsSs9G6PKVZVwAwAXYaYAm87ELoOEq3xh40WOqUiCoPhnapyIsIpLg3YGuYFJ371CBeEZXPY4DqwcucG7OiQMi58MS3rXmehl46XopYFR6ZCeTppaQT30zv5XRQTbVvhhtg5ddtbiR25tAs9aO4fa1Vn2dz13qvT8syjI1gS3wofjhQicAhIQ8gcLfZ9wr1NzwLGexxhf50nekOKU1X1ciFQPuUC1vjd50QH2xthItz2psxf2hMevhEuIX3XJi28tzlPDJLlDgKu2iiebPa6hbMU3cOVoh32OwPOvF4tfFaNdw2nT40hsJMOqL6fsVMxg737KhklVzAKvzBrPLsePbiXZBuFziUQj4XfGf2Mc6YpKm4XH8qo0roXLca6HhTfF3IRo6ii5XUpRkntqW7QCRRSJrVCvMWzAzMdw8wgJWbu4Nh4nJwrurkuQ78DJ1F7nRxxCsoTnOPVCjl6ACIj7nUk2hjHEmCNgohuEXh4eJIYBPdOicY0ZhX5UrlsLmQk8Cs5cIi2IyjmvAv9bpgOQiHgaq4dEDJBt8Z7PGWaD6DF2sTXMRjYwRfH0rI7CSNHESCiXWtFHW7C4PJwzYCZQj9c0oehr2XvIOFPpXHH5C3m1UkmCHQBMRZSSPbq89xiLYzZkyMXXc3wzLd0z8A1E2FGAIAFyI0Mq0yhxhvCgdmrsv8FOofD7V90keprzKCWas" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. 2026 Xiaomi Mijia Monitor Light Bar 1S, Eye-Care LED Reading Lamp, Hanging Design for Computer Monitor, Student Learning — $68.00
+
+![2026 Xiaomi Mijia Monitor Light Bar 1S, Eye-Care LED Reading Lamp, Hanging Design for Computer Monitor, Student Learning — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S50c307f8a6ac4aeb9cd709bf4c70f1abJ.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oqUGoaDfER7NDJs4piGIWLZbBQ0CQ398OwiIVcfoXHkhcJjFPWHmQOzIxibvzjRzz6lV2DnDDxDvr0sF9cVbUXsB8CWOLqQzMc8jsRFlrWhdJtRGa7F2UQwdIGTfnFDBd1oy8URwlewAp874tcqUAnzo30l6c8jHui7MF5MMAMOLP3HUREwjMKikLYXthLL6now1Y07CrhSwqiFEmKsvxkF2bp4lgPeQ45Ejaj05Z2HwzEXdlCGZBaDrO9Ccc6kFWLqDaTgq2MJlSG1M4L0QwmOKz2YPjku6Kr8Abte1MeoCsTyMaAU6PoiX9MvzHoPzOKefJ3d2cq833sRkuYZ34hAgBgQTmwHefprunWRlm1WjTvFuM6RnNfnHytPjiMshamTDCFFzqM4NJB8BAw6L9P5sP4YlszcK6F7r14mLAt3dtgbzSfbdr2GlHw4WDG379r8Tg3SA1BMvtwkYiA6hncauumscT8h3tJhKxBbavPz22DpRwB8UURhEYhwEElnwiwUzdUIQDrvqQPnLcCsI9CzioQFYR70YIMzkJEj0o70FRtmbX09ZwwHZTQXMXbMVrarcouKdPuEYbl7YaejMjkOq08NVxItoZUMvYfEk20IAqoIDbfhJZ0gqKc1xgTTUYTWtYC6O7hBV2qwReQA2tJ0c9B3fZnVNAbGAcfGVykGrrisL701HEKXBHufCfFoThF4o5o6xHsUbi" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

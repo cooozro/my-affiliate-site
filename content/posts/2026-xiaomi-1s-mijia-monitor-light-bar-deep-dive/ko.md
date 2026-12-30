@@ -1,8 +1,8 @@
 ---
 title: '샤오미 1S 미지아 모니터 조명 딥다이브: Ra95·300lm, 39,900원의 조건'
 description: >-
-  샤오미 1S 미지아 모니터 조명(MJGJD02YL)의 Ra95·300lm·2700–6500K 표기, 쿠팡
-  39,900원과 알리익스프레스 74.39달러 리스팅, 32mm 거치와 리모컨, 전기요금을 정리했습니다.
+  샤오미 1S 미지아 모니터 조명(MJGJD02YL)의 Ra95·300lm·2700–6500K 표기, 쿠팡 39,900원과 알리익스프레스
+  74.39달러 리스팅, 32mm 거치와 리모컨, 전기요금을 정리했습니다.
 date: '2026-12-29'
 tags:
   - 샤오미 1S 미지아
@@ -27,21 +27,18 @@ imageSearchKeywords:
   - 재택근무 책상 조명
 automationBuffer: true
 createdAt: '2026-12-29T00:30:05.000Z'
-updatedAt: '2026-12-29T00:30:05.000Z'
+updatedAt: '2026-12-30T00:36:39.573Z'
 coverImage: >-
   /images/posts/2026-xiaomi-1s-mijia-monitor-light-bar-deep-dive/monitor-light-bar-night-desk-cover.jpg
-coverImageAlt: >-
-  어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
-coverImageAltKo: >-
-  어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
+coverImageAlt: 어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
+coverImageAltKo: 어두운 방에서 모니터 위에 모니터 조명을 올린 연출 스톡 이미지(샤오미 1S 미지아 실물 아님)
 coverImageCredit: Photo by Pew Nguyen / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 37698747
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/37698747/pexels-photo-37698747.jpeg?auto=compress&cs=tinysrgb&w=1300
 ---
-
-> **제휴 고지:** 이 글의 쇼핑몰 링크를 통해 구매하면 AI Pick & Report가 소액의 수수료를 받을 수 있습니다. 제품 선택은 수수료율이 아니라 공개 스펙과 표기 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 30일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 **세 줄 요약:** 샤오미 1S 미지아 모니터 조명(MJGJD02YL)은 2026년 12월 20일 쿠팡에서 **39,900원**에 조회됐습니다. Ra95, 300lm(3,900K 기준), 2700–6500K 색온도에 블루투스 무선 리모컨을 갖췄고, 길이 448mm로 최대 32mm 두께 모니터에 걸 수 있습니다. 같은 모델은 같은 날 알리익스프레스에도 **74.39달러**로 올라와 있어 영어 리스팅이 실제로 존재하지만, 가격은 국내가 기준으로 비교해야 합니다. 구매 전에는 모니터 상단 두께, 10mm 미만 베젤 여부, 5V 2A USB-C 전원 공급처를 확인하세요.
 
@@ -162,6 +159,22 @@ coverImageSourceUrl: >-
 가격 차이는 금방 계산됩니다. 베이스어스는 1S보다 **4,110원 비싸고** 무선 리모컨 대신 터치 조작, 후면 무드등, 44.2cm 길이를 줍니다. 엘레센스는 **37,000원 비싸고** 전·후면 조명과 32인치·울트라와이드용 50cm 길이를 더합니다. 벤큐는 **191,670원 비싸며** 1S의 5.8배입니다. 색과 대비가 중요한 영상·사진 편집에서 Ra·Rf와 50cm 실측 lux를 모두 공개하고, 재실 감지와 자동 밝기까지 필요할 때 값을 합니다. NEEWER L10은 23.55달러짜리 알리 가성비 선택이지만 240mm는 27인치 모니터에 짧고, 해외 후기에는 리모컨 반응이 나쁘다는 지적이 있습니다.
 
 27–32인치 모니터 한 대에 4만 원 안팎으로 Ra95와 리모컨을 원하면 1S가 답입니다. 방을 어둡게 두고 실측 lux 수치가 우선이라면 벤큐 헤일로2가 정직한 상위 선택입니다.
+
+## 구매 정보: Xiaomi 1S Mijia Monitor Light Bar
+
+아래 목록은 2026년 12월 30일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. 샤오미 1S 미지아 모니터 장착 램프 MJGJD02YL — 39,010원
+
+![샤오미 1S 미지아 모니터 장착 램프 MJGJD02YL (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/4t0er6BgTZOXpY4Z4tkaFrsGZuF_iJfYsF4ECHRHiUDFiO12VxGbfbWRfKL_eta_BNcW1GHyloRKIhdbOhNcCbg30VZw-CZfEWUN_MdFRZnrA_uMOUxNbOIwW3umup_hkCIHIP_X_j7BAQaeTaVilorHWFzJqD3E9p52c2czbCQcmBglDDyXpMbevnnwbXu-hJ_H3XtGMnJ1naaCb2vk8RgJdK8HwUVvtqBE28mPNDg6KrcrewmF-mpIN1iqQDOaCYywNqgvBbBA4z36poD2JCTzyuvaZrKrpTCfAQGOGcw3rkJoUwdhClPT_2ejVmUQnvQnPq0Jcee4_4uWSyUPSl6tcEpDeBwQNqHFEtpUp3pMyyouEKeA7EY4H2OdqppHgCRAxS27KN3uaPrz5moWknP4EiKENtDnubN9XpH3ss2zG1BFFQ-bLP_U8tp66zbfssQiWDPdGQY6crWwVdvhwnMNTtvjFmTmg1KnNRfy6ZRREL3ovUNPgF_1DIODGiTAea2tpCRm8OhX7d2N_4Fo4HBLgeT9JHz-iXvbk3iEvmSupw==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9637206781&itemId=28792579322&vendorItemId=91690719945&traceid=V0-153-b845e92a1d784f88&requestid=20261230093639239204059313&token=31850C%7CMIXED&pt=0&slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. 샤오미 미지아 모니터 1S 2세대 MJGJD02YL LED 라이트 스크린바 — 32,000원
+
+![샤오미 미지아 모니터 1S 2세대 MJGJD02YL LED 라이트 스크린바 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/249eyiEtdflXz5sR2ydmibt84WyyP-99jGYfrHbjL9gv7PcBPhV0Ja5KH3GwWPfpRwcr4dZh76cQYL2EV4x50lLCH3VValw7MaQV_uR7M3TbK16W71Zxjobpj-u246IbyQHv7mQm5liKQWWnQpmKQv3hU5pmGKFsmXJlWghTcr5gjZPukeNAmAKEZwqDG9F3Bo4xtQ2B1gYRMz5rOjE5R4q2b34Mfz5gvBi819J8t9NCMVpxSMkSXgvSHcLGXmEBn_NMzcR-pPj4ubXXZdEjXxmHZtLb9k7xPAnlVmdmngCoajCenQmJuUcJjAYJc_KLq6rE-B42-HspNHRrZyBUWDhRO24Pg4HvKzT5H-f8MGXO_UUuL-AN3I0EZVPiuResngCRHEOpsgZD6fDfar_ifbilC_44h6kTxEHAUPfmek8-gKiwuf6sKaT4rw51Y4JF5rG0FkcyqmacH0XUT82qMhnYmJScBTMbpNAZxJkYa2ZumFrZlngWJPLjEuxXKc_EWJwh2QOpSV3Q5gInfN_JgqSH25vXko6iPWgNVL_yDznJkNY=)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9417705418&itemId=27960335301&vendorItemId=96002896889&traceid=V0-153-accf354f2daf5abc&requestid=20261230093639239204059313&token=31850C%7CMIXED&pt=0&slot=8" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 

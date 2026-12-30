@@ -5,14 +5,14 @@ title: >-
 description: >-
   Anker Soundcore Liberty 4 NC at ₩68,600: the listing's claims, ANC and codec
   checks, battery verification, and how it compares with the Liberty 5.
-date: '2026-12-29'
+date: '2026-12-30'
 tags:
   - Soundcore Liberty 4 NC
   - Anker
   - noise cancelling earbuds
   - wireless earbuds
   - ANC
-draft: true
+draft: false
 noindex: false
 contentProfile: model-deep-dive
 writingMode: stable
@@ -28,23 +28,21 @@ imageSearchKeywords:
   - noise cancelling earbuds desk
   - black wireless earbuds
 automationBuffer: true
-createdAt: '2026-12-29T00:30:00.000Z'
-updatedAt: '2026-12-29T00:30:00.000Z'
+updatedAt: '2026-12-30T00:36:43.319Z'
 coverImage: >-
   /images/posts/2026-soundcore-liberty-4-nc-deep-dive/black-earbuds-charging-case-cover.jpg
 coverImageAlt: >-
   Black wireless earbuds sitting in an open charging case on a wooden table
   (staged stock photo, not the Soundcore Liberty 4 NC)
-coverImageAltKo: >-
-  나무 테이블 위 열린 충전 케이스에 담긴 검은 무선 이어폰 스톡 연출 이미지(사운드코어 리버티 4 NC 실물 아님)
+coverImageAltKo: 나무 테이블 위 열린 충전 케이스에 담긴 검은 무선 이어폰 스톡 연출 이미지(사운드코어 리버티 4 NC 실물 아님)
 coverImageCredit: Photo by SpotwizardLee / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 8858287
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8858287/pexels-photo-8858287.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-30T00:36:43.319Z'
 ---
-
-> **Affiliate disclosure:** AI Pick & Report may earn a commission when you buy through retailer links in this article. Model choice follows public specs and listed prices—not commission rates.
+> **Affiliate disclosure:** This article includes AliExpress affiliate links. If you buy through them, AI Pick & Report may earn a commission at no extra cost to you. The product listings and official product images below were retrieved from the partner APIs on 30 December 2026; prices and availability change often. Product selection follows published specs and listed prices — not commission rates.
 
 **Three-line summary:** The Anker Soundcore Liberty 4 NC was listed at **₩68,600** on Coupang on 20 December 2026 — the cheapest of the four Coupang ANC picks we checked that day. The listing title states **noise cancelling** and nothing about codec, battery hours, ANC depth or water resistance, so those are the four things to confirm on the product page before you pay. It fits a first ANC earbud with a ₩70,000 ceiling and domestic delivery and service; step up to the Liberty 5 (A3957, ₩99,900) only if the newer line's features are worth ₩31,300 more to you.
 
@@ -145,6 +143,22 @@ At ₩68,600 the Soundcore Liberty 4 NC is a "yes, if" buy: yes to a first ANC e
 - [Wireless earbuds head-to-head: what separates ₩70,000 TWS from ₩130,000 TWS](/en/blog/2026-wireless-earbuds-head-to-head)
 - [Budget ANC headphones: how deep noise cancellation really goes under $100](/en/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer)
 - [Wireless earbuds under ₩50,000: how ANC, codecs and call quality separate five models](/en/blog/2026-budget-wireless-earbuds-top5)
+
+## Where to buy: Anker Soundcore Liberty 4 NC
+
+These listings were returned by the AliExpress affiliate APIs on 30 December 2026. Prices, stock and discounts change often — confirm on the retailer page before buying.
+
+### 1. RLSOCO Hard Case for Anker Soundcore Liberty 4 NC Wireless Earbuds - Black | Travel Organzier Case Cover Shockproof, Dustproof, — $20.03
+
+![RLSOCO Hard Case for Anker Soundcore Liberty 4 NC Wireless Earbuds - Black | Travel Organzier Case Cover Shockproof, Dustproof, — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/Se951033e58aa44f79985de2c0fbcf5e8u.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mKapk7ytEVxQsw9kAReP6vnCIobBS3pBGMK5ByGIxwkio4clZxo7FCaMJIuzqZ5MzVdTqnhZBwTNNohWvR8MwYoCb42qVDf11QvlH1mOYlJGpVkj8cIHqMl7RKaRNeFT0aqgxXKYsZaCPg1KXk6yARytur04hCBqofPMSK1olImc3j9Nxbb3wU9jpPqHk4QgwbEvyyF5410Sc2wve3lQPUEfRGiMzyGKQicNqfp5agFTrarrBTkjLQd5fq4PFXn79ED4r349lOiElgnBqBC6Bi9aAYlzz91jNT26IEKi93BowDHViRF89fHASWVLvZUWm2yBaac8SbL96GRfZ26UbqUcL0jZRfJR6dYUdpV06HV9sSmQkk5Y1h6ZAPTcAlUzgxH3DiMnFRobN7giThRLLWlAzSsIIsspHgKBvQ54bNGsIucWSGeaNtJKsvr7mUcYcqL1xvyMWXGwduJbgQvYLWMDKJ0vgNtmhYEHalMMWysCuNxnxwhN4lx3IcsiPkCE8GNyiDnhfL1J8yPXQtbAFAK68iXrtXaP2eoLsoilkMLwaa18d2PyAW9QXw3GQi96u1cmKxd6Iaf7ysokitbk2pyTWQex9YLnZxQoLC6aCVcRFVhHftoCfEAxmGmQDkPCnb623SL4xUdWN1jMaZSvqlhV9b5jrCnfXi0EDWh6jT6u5RjcT11RbKdsHt4k7QWAqHHSxIBqn7HUM" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
+
+### 2. Case for Anker Soundcore Liberty 4 NC Silicone Cover Cute Pig Earbuds Soft Protective Headphone Headset Skin — $11.63
+
+![Case for Anker Soundcore Liberty 4 NC Silicone Cover Cute Pig Earbuds Soft Protective Headphone Headset Skin — official AliExpress listing image](https://ae-pic-a1.aliexpress-media.com/kf/S88d22bb00e324748aae34690f54f742e6.jpg)
+
+<p><a href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FCWnle5bQRjJnuFNwbfqQnYz3ASnwvGgALuEam3yGwfEpWZcH7EW6Vb15Oc9OVg0Fj3UkA3uoOTDbDV3CewQCLhKEmHK0KSUbClE2mlqer1HcSlEQ7hoJEkW9JR6PgiVwYctKHAjEYXYmDFDHVG4eQzSuWoYLel83zD98jXpwLx8buU29fwhFyBEN48rXXA25jKVXBrW2HUL7Jm1thsAefokozuOJt0CgUzjgcBWYjbTQ8DfUxv9sG8KcLEepcXRMbyW1mCdTcgUXszZ4Drt9RVtlt94i0KMTtOYtJBvQ3GSBEqVag4XPMBImKDO5a9IFMdh12CDJJlkZNUQTMGUkBfO6dWHphWVk77Wu6K0mgN2Sls8A9wu8p2JSD40EVpEEn1e5oX4rQD8145uPmdJmNmzuUs1kv8XmcafY8tyUmHuHwqrIjEwCq50ejjBIsC4J0WI388xTpieHeTyZeBD97HSgl12v8Ocq0Pl8zNAGXT9ODCznQhUDjuLPULVJStoWx5VkFe4iivKykHSTPCfIxqLLDOKM5VbklH2dTiJRN1XEZeyAcn4NmqTeTHg9YSGiE7y81T5fPh0041cfZCmlBRzZf24DXLCDIcAZs6JQd754w3xelZlZIeeySAQVnoJSktWdzdVREBJHey5RSS97tYn1DevRVpWs1hZpnqSyFPFwTStSB97x4BZIu7hIPKYf6sfU5qg88IvS" target="_blank" rel="sponsored nofollow noopener"><strong>Check the current price on AliExpress →</strong></a></p>
 
 ## FAQ
 

@@ -1,38 +1,38 @@
 {
   "slug": "2026-soundcore-liberty-4-nc-deep-dive",
-  "hash": "c828ac2c796020f12dff43f9195b643f1f8e83eaab1097f0917187d8fd02d259",
+  "hash": "d496b006b8c34a58862d9ebe6f74a65891cb6197e9497ea6a9693cfaa9011649",
   "promptVersion": "2026-12-20.1",
   "verdict": "pass",
-  "summary": "The article is comprehensive, well-structured, features transparent affiliate disclosures in both English and Korean editions, includes exact pricing and comparative specs from Dec 2026, and maintains full parity between locales without AdSense risks.",
+  "summary": "The article pair is well-researched, substantive, and maintains full parity between English and Korean editions. Affiliate disclosures are present and clearly worded in both locales, providing honest context without policy risks.",
   "checks": {
     "adsenseRisk": {
       "ok": true,
       "score": 100,
-      "note": "No prohibited content, doorway tactics, or spammy keyword stuffing. Clean, policy-safe consumer tech review."
+      "note": "Content is original, transparent about being a spec/listing review, and free of prohibited claims or spammy keyword stuffing."
     },
     "originality": {
       "ok": true,
       "score": 95,
-      "note": "Provides specific models, exact prices (₩68,600 vs ₩99,900), realistic scenarios, and clear buying advice comparing domestic Coupang listings to AliExpress alternatives."
+      "note": "Includes concrete comparative prices, specific dates, model numbers (A3957, A3954), and a balanced evaluation of listings versus actual user needs."
     },
     "affiliateDisclosure": {
       "ok": true,
       "score": 100,
-      "note": "Clear affiliate disclosures are placed prominently near the top in both the English and Korean editions."
+      "note": "Clear and conspicuous affiliate/ad disclosure present near the top in both the English and Korean editions."
     },
     "claimAccuracy": {
       "ok": true,
       "score": 95,
-      "note": "Claims are carefully qualified against actual listing data, noting what is stated and what is left blank on product pages."
+      "note": "Carefully distinguishes between seller claims, unstated listing details, and verified facts without making absolute guarantees."
     },
     "localeParity": {
       "ok": true,
       "score": 100,
-      "note": "Both English and Korean editions are complete, fully translated, and maintain identical structure and data points."
+      "note": "Both editions are complete, structurally aligned, and contain no leftover draft markers or editor notes."
     }
   },
   "issues": [],
   "model": "gemini-3.5-flash-lite",
   "keyRole": "primary",
-  "reviewedAt": "2026-12-28T23:50:13.706Z"
+  "reviewedAt": "2026-12-30T00:36:40.955Z"
 }

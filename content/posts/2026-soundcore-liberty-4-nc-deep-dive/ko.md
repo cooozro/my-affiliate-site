@@ -1,14 +1,14 @@
 ---
 title: '앤커 사운드코어 리버티 4 NC 딥다이브: 68,600원 ANC 이어폰, 리스팅이 비워 둔 것'
 description: '앤커 사운드코어 리버티 4 NC(68,600원)의 리스팅 주장과 ANC·코덱·배터리 확인 항목, 리버티 5와의 차이를 정리했습니다.'
-date: '2026-12-29'
+date: '2026-12-30'
 tags:
   - 사운드코어 리버티 4 NC
   - 앤커
   - 노이즈캔슬링 이어폰
   - 무선 이어폰
   - ANC
-draft: true
+draft: false
 noindex: false
 contentProfile: model-deep-dive
 writingMode: stable
@@ -24,8 +24,7 @@ imageSearchKeywords:
   - noise cancelling earbuds desk
   - black wireless earbuds
 automationBuffer: true
-createdAt: '2026-12-29T00:30:00.000Z'
-updatedAt: '2026-12-28T23:49:48.813Z'
+updatedAt: '2026-12-30T00:36:43.319Z'
 coverImage: >-
   /images/posts/2026-soundcore-liberty-4-nc-deep-dive/black-earbuds-charging-case-cover.jpg
 coverImageAlt: 나무 테이블 위 열린 충전 케이스에 담긴 검은 무선 이어폰 스톡 연출 이미지(사운드코어 리버티 4 NC 실물 아님)
@@ -35,8 +34,9 @@ coverImageProvider: pexels
 coverImageAssetId: 8858287
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/8858287/pexels-photo-8858287.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-30T00:36:43.319Z'
 ---
-> **제휴 고지:** 이 글의 쇼핑몰 링크를 통해 구매하면 AI Pick & Report가 소액의 수수료를 받을 수 있습니다. 제품 선택은 수수료율이 아니라 공개 스펙과 표기 가격을 기준으로 했습니다.
+> **제휴 고지:** 이 글에는 쿠팡 파트너스 제휴(어필리에이트) 링크가 포함되어 있으며, 링크를 통해 구매하시면 추가 비용 없이 AI Pick & Report가 일정액의 수수료를 받을 수 있습니다. 아래 제품 정보와 공식 상품 이미지는 2026년 12월 30일 제휴 API에서 조회한 판매 목록이며 가격·재고는 수시로 바뀝니다. 제품 선정은 수수료율이 아니라 공개 스펙과 표시 가격을 기준으로 했습니다.
 
 **세 줄 요약:** 앤커 사운드코어 리버티 4 NC는 2026년 12월 20일 쿠팡에서 **68,600원**으로 조회된, 그날 확인한 쿠팡 ANC 모델 네 개 중 가장 저렴한 이어폰입니다. 리스팅 제목에는 **노이즈캔슬링**만 적혀 있고 코덱, 배터리 시간, ANC 감쇠 수치, 생활방수는 비어 있으니 결제 전에 상세 페이지에서 이 네 가지를 확인해야 합니다. 7만 원 이하 첫 ANC 이어폰이면서 국내 배송과 반품을 원한다면 맞는 선택이고, 리버티 5(A3957, 99,900원)는 그 차액 31,300원만큼 새 라인의 기능이 값어치 있을 때만 올리면 됩니다.
 
@@ -137,6 +137,22 @@ ANC(능동 소음 제거)는 마이크로 주변 소음을 읽고 반대 위상�
 - [무선 이어폰 헤드투헤드: 7만 원대 TWS와 13만 원대 TWS를 가르는 것](/ko/blog/2026-wireless-earbuds-head-to-head)
 - [예산형 ANC 헤드폰: 10만 원 아래에서 노이즈캔슬링은 실제로 얼마나 깊은가](/ko/blog/2026-budget-noise-cancelling-headphones-anc-codecs-explainer)
 - [5만 원 이하 무선 이어폰: ANC·코덱·통화 품질로 다섯 모델 가르기](/ko/blog/2026-budget-wireless-earbuds-top5)
+
+## 구매 정보: Anker Soundcore Liberty 4 NC
+
+아래 목록은 2026년 12월 30일 쿠팡 파트너스 제휴 API에서 실제로 조회된 판매 상품입니다. 가격·재고·할인율은 수시로 바뀌니 구매 전 판매 페이지에서 확인하세요.
+
+### 1. Anker Soundcore Liberty 4 NC (Blueooth 3.0  5.3)[완전 무선 이어폰울트라 노이즈 — 128,500원
+
+![Anker Soundcore Liberty 4 NC (Blueooth 3.0 5.3)완전 무선 이어폰울트라 노이즈 (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/OdgdHTY1HiaKv1RPOdvzPMnHMcKRiT6WtE44PfjapYGeCR3dvWYXS0zZAtxbMAEiXEnBbNyTQpChfwS9gQzh07y_wfhwJoCZBYpgIo-h0byVmqTTkiYedaI8TsCfWIW-vld8pE0aEBjyoSJo5RtYhXZTpYtTWfbFo5MIpxqeTxagPzd-ncXS54zJ4QWcVrz-pXV_gTSfaXi2IrcKqrj6yHUomgxX95SulfMUpi8ouFTfFqtxHQ68jxatEl4jGrWTSgmAWycBJGouLwKd95ybFNr05u35ERpDuebAlAoMeYQqZzRA8MCTjcGge90lR0TzkaY26sbgxEv3iglLVizEPUhv1ZCMScqF8QO4KC_qx7Y5_1s_cRRnpZkZEdGQXtUSXqRDDjaXQGp31dXGAsZFpaQQBg1gQYtEdoN9nx8QLhQRda4fgKYIP9gwMM2DBGCXnFPtJsBoXViUMQWCUzQe1OdjfWYBb5ZCzxRKrCoo_lN0GgQem95-zEGQytDU8l-MsrUJ7sAnO8BOw7cPyXT9NXEVzNrwoDnFiVw28FtLHQ==)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9869041555&itemId=29563646014&vendorItemId=96468633487&traceid=V0-153-b03ad6d4bf769253&requestid=20261230093636962024447227&token=31850C%7CGM&pt=0&slot=7" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
+
+### 2. Anker Soundcore Liberty 4 NC(Blueooth 5.3) — 139,550원
+
+![Anker Soundcore Liberty 4 NC(Blueooth 5.3) (쿠팡 파트너스 API 공식 상품 이미지)](https://ads-partners.coupang.com/image1/_OnwJdG73YR_L_M5_LYtBUe4lr6M6P6leQaC9bFT-2g4_TbLBROSSoDw1l4XLjoBSk6Mur9wPZcswNFh6G9htfH6P7wg61zG_8g7adkPA2XB5oC68keiNq1Sg0j9DNDwcBDPYOpy6pKseC9LJna3bspSemmkXaEz9_XsaF3vUHj-kEvAOkSM76GNCjTJIDmTTOyLUwmeYOHNoRk2pmeIsMIC4GrvByW4IFD4rMm6F9xd1ZZZoi2b6XDDUcp3ziWvy9GaLPGsqlhGSEyReSEwVI3Y2QHqFflxtXATrGjT5W8Li0WPuifLGm83wGB2OhGGQvAF-RJvGAk1b0tKPlxfoEs03rPqunXsm_G6Pa-SE5adIjHjjxIGR1rRGJb8v59xEcYi9q_UuwlHhLFHheqjxHjSr782-vdhHLOFlWqnUTlLbBAwwtMjDIWScF0WJmrCM9CAyLRQqqw0S_M9IcxV9HOJyT_VJ63r-KSm7NS8wTOxgyHGwGnSJh-VnwqgjJtc2jG0eWR4tzr7oBXZwifN3wUYiYoYV93vTLUlq_C9Ea1A)
+
+<p><a href="https://link.coupang.com/re/AFFSDP?lptag=AF1366204&pageKey=9864281751&itemId=29545303004&vendorItemId=96451179350&traceid=V0-153-7b31adc2b36e3c51&requestid=20261230093636962024447227&token=31850C%7CGM&pt=0&slot=4" target="_blank" rel="sponsored nofollow noopener"><strong>쿠팡에서 현재 가격 보기 →</strong></a></p>
 
 ## 자주 묻는 질문
 
