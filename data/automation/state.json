@@ -31,27 +31,14 @@
     "clothes-dryers",
     "water-purifiers"
   ],
-  "lastPublishAt": "2026-12-30T02:44:24.286Z",
-  "nextPublishAt": "2026-12-30T03:52:55.920Z",
-  "scheduledGapHours": 1.14,
-  "publishCountToday": 2,
+  "lastPublishAt": "2026-12-30T09:58:54.458Z",
+  "nextPublishAt": "2026-12-30T11:14:20.716Z",
+  "scheduledGapHours": 1.26,
+  "publishCountToday": 3,
   "publishDateKst": "2026-12-30",
   "writeCountToday": 0,
   "writeDateKst": "2026-12-30",
   "history": [
-    {
-      "action": "publish",
-      "slug": "2026-budget-laptops-students-cpu-ram-display-battery",
-      "topic": {
-        "id": "laptops",
-        "cluster": "computing"
-      },
-      "at": "2026-08-29T02:59:34.854Z",
-      "urls": [
-        "https://www.aipick.shop/en/blog/2026-budget-laptops-students-cpu-ram-display-battery",
-        "https://www.aipick.shop/ko/blog/2026-budget-laptops-students-cpu-ram-display-battery"
-      ]
-    },
     {
       "action": "publish",
       "slug": "2026-budget-smartphones-scenario-guide",
@@ -694,17 +681,25 @@
         "https://www.aipick.shop/en/blog/2026-under-300-cross-category-winter-scenario-guide",
         "https://www.aipick.shop/ko/blog/2026-under-300-cross-category-winter-scenario-guide"
       ]
+    },
+    {
+      "action": "publish",
+      "slug": "2026-meta-under-300-cross-category-scenario-guide",
+      "topic": {
+        "id": "meta-under-300-cross-category-case-study",
+        "category": "cross-cutting",
+        "cluster": "price-tier-300"
+      },
+      "at": "2026-12-30T09:58:54.458Z",
+      "urls": [
+        "https://www.aipick.shop/en/blog/2026-meta-under-300-cross-category-scenario-guide",
+        "https://www.aipick.shop/ko/blog/2026-meta-under-300-cross-category-scenario-guide"
+      ]
     }
   ],
   "schedulerPaused": false,
   "scheduledSlots": [],
   "topicHistory": [
-    {
-      "id": "meta-solo-apartment-essentials-head-to-head",
-      "category": "cross-cutting",
-      "cluster": "household-solo",
-      "at": "2026-12-23T04:27:30.496Z"
-    },
     {
       "id": "television",
       "cluster": "large-appliances",
@@ -865,6 +860,12 @@
       "category": "cross-cutting",
       "cluster": "price-tier-300",
       "at": "2026-12-30T02:44:24.299Z"
+    },
+    {
+      "id": "meta-under-300-cross-category-case-study",
+      "category": "cross-cutting",
+      "cluster": "price-tier-300",
+      "at": "2026-12-30T09:58:54.473Z"
     }
   ],
   "lastDailyContentAuditKst": "2026-12-28",
@@ -1419,22 +1420,22 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-30T02:44:20.707Z",
+    "at": "2026-12-30T09:58:50.455Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (24min past slot, KST 2026-12-30)",
+        "message": "Publish ready but no post went live (365min past slot, KST 2026-12-30)",
         "severity": "error"
       },
       {
         "code": "low-draft-buffer",
-        "message": "Draft buffer 5/6",
+        "message": "Draft buffer 4/6",
         "severity": "info"
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 4371min",
+        "message": "Cursor replenish pending 4806min",
         "severity": "warning"
       }
     ],

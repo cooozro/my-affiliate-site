@@ -1,7 +1,7 @@
 ---
 title: '30만 원 한 장, 다섯 카테고리: 겨울 책상·공기·선풍기·보조배터리·스피커 사례 가이드'
 description: 모니터·공기청정기·선풍기·보조배터리·블루투스 스피커를 30만 원 상한으로 비교한 시나리오 가이드. 제원 확인일 2026년 12월 26일.
-date: '2026-12-26'
+date: '2026-12-30'
 tags:
   - 30만 원 가전
   - 교차 카테고리
@@ -14,7 +14,7 @@ topicId: meta-under-300-cross-category-case-study
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: case-study
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
 imageSearchKeywords:
@@ -30,8 +30,8 @@ coverImageProvider: pexels
 coverImageAssetId: 1635974
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1635974/pexels-photo-1635974.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-26T03:29:48.300Z'
-createdAt: '2026-12-26T03:31:03.681Z'
+updatedAt: '2026-12-30T09:58:52.835Z'
+publishedAt: '2026-12-30T09:58:52.835Z'
 ---
 > **제휴 고지:** 편집 검수 후 추가되는 파트너 링크를 통해 구매 시 AI Pick & Report에 수수료가 지급될 수 있습니다. 선정 기준은 공개 제원과 표시 가격이며, 수수료율이 아닙니다. 제조사 자료와 공개 리뷰는 2026년 12월 26일에 대조했습니다.
 

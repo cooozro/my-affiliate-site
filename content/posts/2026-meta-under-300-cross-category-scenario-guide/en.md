@@ -5,7 +5,7 @@ title: >-
 description: >-
   Case-study scenario guide comparing monitors, purifiers, fans, power banks,
   and Bluetooth speakers at a $300 cap—specs checked 26 December 2026.
-date: '2026-12-26'
+date: '2026-12-30'
 tags:
   - under 300 home tech
   - cross category
@@ -18,7 +18,7 @@ topicId: meta-under-300-cross-category-case-study
 topicCluster: price-tier-300
 writingMode: benchmark
 toneVariant: case-study
-draft: true
+draft: false
 liveData: true
 automationBuffer: true
 imageSearchKeywords:
@@ -36,8 +36,8 @@ coverImageProvider: pexels
 coverImageAssetId: 1635974
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/1635974/pexels-photo-1635974.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-updatedAt: '2026-12-26T03:29:48.258Z'
-createdAt: '2026-12-26T03:31:03.681Z'
+updatedAt: '2026-12-30T09:58:52.835Z'
+publishedAt: '2026-12-30T09:58:52.835Z'
 ---
 > **Affiliate disclosure:** AI Pick & Report may earn a commission when you purchase through partner links that are added after editorial review. Shortlists follow published specs and list prices, not commission rates. Manufacturer sheets and open reviews were cross-checked on 26 December 2026.
 
