@@ -1,6 +1,6 @@
 {
   "status": "pending",
-  "needed": 5,
+  "needed": 6,
   "publishedSlug": "2026-clothes-dryers-model-deep-dive",
   "requestedAt": "2026-12-27T01:52:45.665Z",
   "writingMode": "benchmark",
@@ -130,6 +130,6 @@
     "reason": "provider-error",
     "provider": "cursor"
   },
-  "refreshedAt": "2026-12-30T22:59:51.747Z",
+  "refreshedAt": "2026-12-31T03:38:30.488Z",
   "note": "Pending replenish still needed (buffer empty)."
 }

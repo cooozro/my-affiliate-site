@@ -1,9 +1,9 @@
 ---
 title: '1인 가구 필수 가전: 15–25㎡ 기준 선풍기·공기청정기·에어프라이어·이어버드·로봇청소기'
 description: >-
-  겨울 밀폐 공간 CADR·회로 와트·데스크 오디오·소형 조리·바닥 케어를 숫자로 점검. {{today_ko}} 제조사·리테일 스펙 교차
+  겨울 밀폐 공간 CADR·회로 와트·데스크 오디오·소형 조리·바닥 케어를 숫자로 점검. 2026년 12월 31일 제조사·리테일 스펙 교차
   확인.
-date: '2026-12-27'
+date: '2026-12-31'
 tags:
   - checklist
   - solo apartment
@@ -16,28 +16,25 @@ topicId: meta-solo-apartment-essentials-data-checklist-benchmark
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: data-driven
-draft: true
+draft: false
 noindex: true
 liveData: true
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment appliances
   - solo apartment winter heating
-createdAt: '2026-12-27T01:55:00.000Z'
-updatedAt: '2026-12-27T01:55:00.000Z'
+updatedAt: '2026-12-31T03:38:27.645Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-data-checklist-20261227/small-apartment-living-room-essentials-studio-apartment-cover.jpg
-coverImageAlt: >-
-  소형 원룸 거실 소파와 주방 연출 이미지 — 1인 가구 겨울 밀폐 실 크로스 카테고리 체크리스트 대표 사진
-coverImageAltKo: >-
-  소형 원룸 거실 소파와 주방 연출 이미지 — 1인 가구 겨울 밀폐 실 크로스 카테고리 체크리스트 대표 사진
+coverImageAlt: 소형 원룸 거실 소파와 주방 연출 이미지 — 1인 가구 겨울 밀폐 실 크로스 카테고리 체크리스트 대표 사진
+coverImageAltKo: 소형 원룸 거실 소파와 주방 연출 이미지 — 1인 가구 겨울 밀폐 실 크로스 카테고리 체크리스트 대표 사진
 coverImageCredit: Photo by Max Vakhtbovych / Pexels
 coverImageProvider: pexels
 coverImageAssetId: 7060814
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7060814/pexels-photo-7060814.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-31T03:38:27.645Z'
 ---
-
 > **제휴 고지:** AI Pick은 파트너 프로그램을 통해 일부 구매에서 수익이 발생할 수 있습니다. 비교는 제조사 스펙·공개 리테일 가격·오픈 리뷰를 기준이며 수수료율이 아닙니다. 제휴 링크와 상품 이미지는 검증된 리스팅이 확보되면 별도로 삽입됩니다.
 
 **세 줄 요약:** 1인 임대는 대개 **15–25㎡ 밀폐 공간**입니다. 겨울에는 난방기나 벽걸이 냉난방으로 공기가 건조해지고 창문이 며칠씩 닫히며, 여름에는 한 **15 A 분기**에 압축식 냉방기를 중복으로 두면 누진 요금 부담이 커집니다. 이 체크리스트는 **선풍기·공기청정기·에어프라이어·무선 이어버드·로봇청소기** 다섯 축을 제조사 와트·리스팅 가격대·필터·도크 연간 비용으로 맞춥니다. 근거는 스펙과 오픈 리뷰 교차 확인이며 실물 실험실 해체가 아닙니다. 수치는 {{today_ko}} 제조사 자료·리테일 목록과 대조했습니다(환율 렌더: USD 1달러당 {{usd_krw_rate}}원).

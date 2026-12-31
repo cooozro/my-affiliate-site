@@ -4,9 +4,9 @@ title: >-
   Vacuums Sized to 15–25 m²
 description: >-
   Data-driven checks for solo rentals—winter sealed-air CADR, circuit watts,
-  desk audio, compact cooking, and floor robots. Specs verified
-  {{today_locale}}.
-date: '2026-12-27'
+  desk audio, compact cooking, and floor robots. Specs verified December 31,
+  2026.
+date: '2026-12-31'
 tags:
   - checklist
   - solo apartment
@@ -19,15 +19,14 @@ topicId: meta-solo-apartment-essentials-data-checklist-benchmark
 topicCluster: household-type
 writingMode: benchmark
 toneVariant: data-driven
-draft: true
+draft: false
 noindex: true
 liveData: true
 imageSearchKeywords:
   - small apartment living room essentials
   - studio apartment appliances
   - solo apartment winter heating
-createdAt: '2026-12-27T01:55:00.000Z'
-updatedAt: '2026-12-30T22:59:49.407Z'
+updatedAt: '2026-12-31T03:38:27.645Z'
 coverImage: >-
   /images/posts/2026-meta-solo-apartment-essentials-data-checklist-20261227/small-apartment-living-room-essentials-studio-apartment-cover.jpg
 coverImageAlt: >-
@@ -39,6 +38,7 @@ coverImageProvider: pexels
 coverImageAssetId: 7060814
 coverImageSourceUrl: >-
   https://images.pexels.com/photos/7060814/pexels-photo-7060814.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+publishedAt: '2026-12-31T03:38:27.645Z'
 ---
 > **Affiliate disclosure:** AI Pick earns from qualifying purchases through partner programs. Comparisons use published specs, listed retail prices, and open owner reports—not commission rates. Partner product links and images are added separately when listings are verified.
 
