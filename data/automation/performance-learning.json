@@ -1,8 +1,8 @@
 {
   "schema": "aipick.performance-learning/1",
-  "generatedAt": "2026-12-30T02:31:50.974Z",
-  "snapshotGeneratedAt": "2026-12-30T02:31:50.974Z",
-  "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
+  "generatedAt": "2026-12-31T02:19:12.067Z",
+  "snapshotGeneratedAt": "2026-12-31T02:19:12.067Z",
+  "snapshotSha256": "744d098f17a22d982701897bf5935ef869127dcf191e3782bc1b58a77dd19fc5",
   "mode": "ACTIVE",
   "cohorts": {
     "v1_legacy": {
@@ -17,44 +17,44 @@
     "v2_phase2": {
       "posts": 89,
       "indexable": 89,
-      "views28d": 151,
-      "impressions28d": 578,
+      "views28d": 157,
+      "impressions28d": 572,
       "clicks28d": 2,
       "avgCtr": 0.0035,
-      "avgPosition": 14.9,
+      "avgPosition": 14.6,
       "byBatch": {
         "batch-01": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 15,
-          "impressions28d": 4,
+          "views28d": 19,
+          "impressions28d": 6,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 4.5
+          "avgPosition": 5
         },
         "batch-02": {
           "posts": 10,
           "indexable": 10,
-          "views28d": 13,
-          "impressions28d": 21,
+          "views28d": 14,
+          "impressions28d": 25,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 19.3
+          "avgPosition": 18.4
         },
         "batch-03": {
           "posts": 12,
           "indexable": 12,
           "views28d": 21,
-          "impressions28d": 25,
+          "impressions28d": 22,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 7
+          "avgPosition": 7.4
         },
         "batch-04": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 25,
-          "impressions28d": 33,
+          "views28d": 26,
+          "impressions28d": 34,
           "clicks28d": 0,
           "avgCtr": 0,
           "avgPosition": 7
@@ -62,8 +62,8 @@
         "batch-05": {
           "posts": 12,
           "indexable": 12,
-          "views28d": 21,
-          "impressions28d": 19,
+          "views28d": 20,
+          "impressions28d": 18,
           "clicks28d": 0,
           "avgCtr": 0,
           "avgPosition": 8
@@ -71,36 +71,36 @@
         "batch-06": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 19,
-          "impressions28d": 164,
+          "views28d": 18,
+          "impressions28d": 154,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 32
+          "avgPosition": 32.6
         },
         "batch-07": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 13,
-          "impressions28d": 47,
+          "views28d": 16,
+          "impressions28d": 42,
           "clicks28d": 0,
           "avgCtr": 0,
-          "avgPosition": 6.4
+          "avgPosition": 6.7
         },
         "batch-08": {
           "posts": 11,
           "indexable": 11,
-          "views28d": 24,
-          "impressions28d": 265,
+          "views28d": 23,
+          "impressions28d": 271,
           "clicks28d": 2,
-          "avgCtr": 0.0075,
-          "avgPosition": 7.9
+          "avgCtr": 0.0074,
+          "avgPosition": 7.5
         }
       }
     },
     "v2_new": {
       "posts": 13,
-      "indexable": 10,
-      "views28d": 8,
+      "indexable": 13,
+      "views28d": 12,
       "impressions28d": 0,
       "clicks28d": 0,
       "avgCtr": null,
@@ -109,7 +109,7 @@
     "noindex_hold": {
       "posts": 21,
       "indexable": 0,
-      "views28d": 9,
+      "views28d": 7,
       "impressions28d": 1,
       "clicks28d": 0,
       "avgCtr": 0,
@@ -151,15 +151,15 @@
         "contentProfile": "head-to-head",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 111,
+          "impressions28d": 113,
           "clicks28d": 0,
           "ctr28d": 0,
-          "position28d": 6.9,
-          "views28d": 2
+          "position28d": 6,
+          "views28d": 1
         },
         "topQueries": [],
         "scope": "TITLE_AND_META_ONLY",
-        "score": 4.66
+        "score": 4.75
       },
       {
         "slug": "tozo-s8-aura",
@@ -167,15 +167,15 @@
         "contentProfile": "editorial",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 127,
+          "impressions28d": 130,
           "clicks28d": 2,
-          "ctr28d": 0.0157,
+          "ctr28d": 0.0154,
           "position28d": 8.2,
           "views28d": 8
         },
         "topQueries": [],
         "scope": "TITLE_AND_META_ONLY",
-        "score": 1.35
+        "score": 1.46
       }
     ],
     "strikingDistance": [
@@ -185,15 +185,15 @@
         "contentProfile": "head-to-head",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 111,
+          "impressions28d": 113,
           "clicks28d": 0,
           "ctr28d": 0,
-          "position28d": 6.9,
-          "views28d": 2
+          "position28d": 6,
+          "views28d": 1
         },
         "topQueries": [],
         "scope": "INTENT_AND_SECTION_PATCH",
-        "score": 4.66
+        "score": 4.75
       },
       {
         "slug": "tozo-s8-aura",
@@ -201,15 +201,15 @@
         "contentProfile": "editorial",
         "sampleStatus": "SUFFICIENT",
         "evidence": {
-          "impressions28d": 127,
+          "impressions28d": 130,
           "clicks28d": 2,
-          "ctr28d": 0.0157,
+          "ctr28d": 0.0154,
           "position28d": 8.2,
           "views28d": 8
         },
         "topQueries": [],
         "scope": "INTENT_AND_SECTION_PATCH",
-        "score": 1.35
+        "score": 1.46
       }
     ],
     "notIndexed": [],
@@ -217,21 +217,21 @@
       {
         "slug": "2026-summer-ac-buying-checklist",
         "views28d": 0,
-        "ageDays": 184,
+        "ageDays": 185,
         "cohort": "v2_phase2",
         "contentProfile": "checklist"
       },
       {
-        "slug": "2026-robot-vacuums-scenario-guide",
+        "slug": "electric-blanket-safety-timers-wash-care-2026",
         "views28d": 0,
-        "ageDays": 181,
+        "ageDays": 144,
         "cohort": "v2_phase2",
-        "contentProfile": "scenario-guide"
+        "contentProfile": "explainer"
       },
       {
         "slug": "2026-webcams-remote-work-head-to-head",
         "views28d": 0,
-        "ageDays": 116,
+        "ageDays": 117,
         "cohort": "v2_phase2",
         "contentProfile": "head-to-head"
       }
@@ -241,22 +241,22 @@
     "sampleSummary": {
       "minImpressions28d": 100,
       "minAgeDaysZeroViewReview": 14,
-      "evaluatedPosts": 108,
+      "evaluatedPosts": 111,
       "sufficientImpressionsPosts": 2,
-      "insufficientSamplePosts": 106,
+      "insufficientSamplePosts": 109,
       "status": "SUFFICIENT"
     }
   },
   "improvementCandidates": [
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261230-001",
-      "createdAt": "2026-12-30T02:31:50.974Z",
+      "id": "aipick-20261231-001",
+      "createdAt": "2026-12-31T02:19:12.067Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-30T02:31:50.974Z",
-        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
+        "generatedAt": "2026-12-31T02:19:12.067Z",
+        "snapshotSha256": "744d098f17a22d982701897bf5935ef869127dcf191e3782bc1b58a77dd19fc5",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -270,7 +270,7 @@
         "queries": [],
         "metrics": {
           "posts": 2,
-          "maxImpressions28d": 127,
+          "maxImpressions28d": 130,
           "minCtr28d": 0
         }
       },
@@ -287,13 +287,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261230-002",
-      "createdAt": "2026-12-30T02:31:50.974Z",
+      "id": "aipick-20261231-002",
+      "createdAt": "2026-12-31T02:19:12.067Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-30T02:31:50.974Z",
-        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
+        "generatedAt": "2026-12-31T02:19:12.067Z",
+        "snapshotSha256": "744d098f17a22d982701897bf5935ef869127dcf191e3782bc1b58a77dd19fc5",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -307,8 +307,8 @@
         "queries": [],
         "metrics": {
           "posts": 2,
-          "maxImpressions28d": 127,
-          "avgPosition28d": 7.6
+          "maxImpressions28d": 130,
+          "avgPosition28d": 7.1
         }
       },
       "targetModule": "aipick:scripts/automation/writer-system-prompt.mjs",
@@ -324,13 +324,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261230-003",
-      "createdAt": "2026-12-30T02:31:50.974Z",
+      "id": "aipick-20261231-003",
+      "createdAt": "2026-12-31T02:19:12.067Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-30T02:31:50.974Z",
-        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
+        "generatedAt": "2026-12-31T02:19:12.067Z",
+        "snapshotSha256": "744d098f17a22d982701897bf5935ef869127dcf191e3782bc1b58a77dd19fc5",
         "window": "28d",
         "cohort": "v2_phase2"
       },
@@ -338,14 +338,14 @@
       "evidence": {
         "cohort": "v2_phase2",
         "slugs": [
-          "2026-robot-vacuums-scenario-guide",
           "2026-summer-ac-buying-checklist",
-          "2026-webcams-remote-work-head-to-head"
+          "2026-webcams-remote-work-head-to-head",
+          "electric-blanket-safety-timers-wash-care-2026"
         ],
         "queries": [],
         "metrics": {
           "posts": 3,
-          "maxAgeDays": 184
+          "maxAgeDays": 185
         }
       },
       "targetModule": "aipick:scripts/adsense-quality-score.mjs",
@@ -361,13 +361,13 @@
     },
     {
       "schema": "aipick.improvement-candidate/1",
-      "id": "aipick-20261230-004",
-      "createdAt": "2026-12-30T02:31:50.974Z",
+      "id": "aipick-20261231-004",
+      "createdAt": "2026-12-31T02:19:12.067Z",
       "siteKey": "aipick",
       "source": {
         "snapshot": "data/automation/post-performance.json",
-        "generatedAt": "2026-12-30T02:31:50.974Z",
-        "snapshotSha256": "146b1274b41bb1e191758ced24e3ec8c954896f69482a5d6e0acefb7853ff6ea",
+        "generatedAt": "2026-12-31T02:19:12.067Z",
+        "snapshotSha256": "744d098f17a22d982701897bf5935ef869127dcf191e3782bc1b58a77dd19fc5",
         "window": "28d",
         "cohort": "v2_phase2"
       },
