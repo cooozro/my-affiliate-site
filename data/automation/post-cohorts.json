@@ -1,9 +1,9 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2026-12-31T02:19:12.067Z",
+  "generatedAt": "2027-01-01T02:32:42.038Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "b6d1228f"
+    "gitHead": "dcd0b00b"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
@@ -925,8 +925,8 @@
       "topicCluster": "household-type",
       "indexable": false,
       "noindex": true,
-      "draft": true,
-      "firstPublishedAt": "2026-12-27T00:00:00.000Z"
+      "draft": false,
+      "firstPublishedAt": "2026-12-31T03:38:27.645Z"
     },
     "2026-meta-solo-apartment-essentials-head-to-head": {
       "cohort": "noindex_hold",
