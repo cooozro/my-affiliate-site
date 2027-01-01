@@ -1422,13 +1422,13 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2026-12-31T19:04:48.003Z",
+    "at": "2027-01-01T00:42:11.351Z",
     "issueCount": 3,
     "issues": [
       {
         "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (0min past slot, KST 2027-01-01)",
-        "severity": "warning"
+        "message": "Publish ready but no post went live (337min past slot, KST 2027-01-01)",
+        "severity": "error"
       },
       {
         "code": "low-draft-buffer",
@@ -1437,7 +1437,7 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 6792min",
+        "message": "Cursor replenish pending 7129min",
         "severity": "warning"
       }
     ],
