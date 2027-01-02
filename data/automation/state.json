@@ -32,12 +32,12 @@
     "water-purifiers"
   ],
   "lastPublishAt": "2026-12-31T03:38:30.443Z",
-  "nextPublishAt": "2027-01-01T16:08:44.224Z",
+  "nextPublishAt": "2027-01-02T16:56:42.683Z",
   "scheduledGapHours": 2.02,
   "publishCountToday": 0,
-  "publishDateKst": "2027-01-02",
+  "publishDateKst": "2027-01-03",
   "writeCountToday": 0,
-  "writeDateKst": "2027-01-02",
+  "writeDateKst": "2027-01-03",
   "history": [
     {
       "action": "publish",
@@ -1422,14 +1422,9 @@
   ],
   "dailyPublishCap": 4,
   "lastHealthCheck": {
-    "at": "2027-01-02T10:03:16.633Z",
-    "issueCount": 3,
+    "at": "2027-01-02T16:56:42.682Z",
+    "issueCount": 2,
     "issues": [
-      {
-        "code": "overdue-publish-slot",
-        "message": "Publish ready but no post went live (1074min past slot, KST 2027-01-02)",
-        "severity": "error"
-      },
       {
         "code": "low-draft-buffer",
         "message": "Draft buffer 0/6",
@@ -1437,13 +1432,11 @@
       },
       {
         "code": "stale-cursor-replenish",
-        "message": "Cursor replenish pending 9130min",
+        "message": "Cursor replenish pending 9543min",
         "severity": "warning"
       }
     ],
-    "repairs": [
-      "marked-slot-catch-up"
-    ]
+    "repairs": []
   },
   "lastPublishSkipReason": {
     "at": "2026-12-29T22:10:57.679Z",
