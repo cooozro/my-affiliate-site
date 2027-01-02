@@ -1,9 +1,9 @@
 {
   "schema": "aipick.post-cohorts/1",
-  "generatedAt": "2027-01-01T02:32:42.038Z",
+  "generatedAt": "2027-01-02T02:30:37.681Z",
   "source": {
     "manifest": "data/automation/phase2-classification.json",
-    "gitHead": "dcd0b00b"
+    "gitHead": "3891aefa"
   },
   "rules": {
     "v2Phase2CommitPattern": "^fix\\(content\\): Phase 2 (batch-\\d+|C 버킷)",
